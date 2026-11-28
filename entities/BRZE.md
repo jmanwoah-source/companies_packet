@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_convexity
-wiki_state_hash: 1788075814527c8725f0ceab20461a387fdcb041d364ab4d324816316ca29dc9
+wiki_state_hash: 8e39f0be51522e6338c328c2bfe1b911883787a8820d66ef6ab7e022cdadd7d2
 ---
 
 # Braze, Inc. (BRZE)
@@ -53,5 +52,5 @@ wiki_state_hash: 1788075814527c8725f0ceab20461a387fdcb041d364ab4d324816316ca29dc
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-08 (days: 10, tag: PRE_EARNINGS_RUNUP)
-- Constituent ETFs: IGV (0.17%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

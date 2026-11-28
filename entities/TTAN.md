@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/blocked_earnings
   - liquidity/normal
-wiki_state_hash: 593edb2981d944dc41348ccf943d918e481812f462e21e751a00cb5610bda0c3
+wiki_state_hash: 4a36ca4266e379d707e1da456b0df8b1af92e29bc6ac147ab61d2590cb599b84
 ---
 
 # ServiceTitan, Inc. (TTAN)
@@ -53,5 +52,5 @@ wiki_state_hash: 593edb2981d944dc41348ccf943d918e481812f462e21e751a00cb5610bda0c
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: 5, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: IGV (0.18%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

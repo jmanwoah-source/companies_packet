@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 520b929cfa592cc21fc9ee2a506bc9bb8e7ebc23cd9aaf0731d964e86393879b
+wiki_state_hash: 3dc1eeddb7cb2a034097e685b5396e51ac1883f6a31fc8eed916b744f0d97078
 ---
 
 # Fair Isaac Corporation (FICO)
@@ -53,5 +52,5 @@ wiki_state_hash: 520b929cfa592cc21fc9ee2a506bc9bb8e7ebc23cd9aaf0731d964e86393879
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 60, tag: CLEAN_WINDOW)
-- Constituent ETFs: IGV (0.58%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

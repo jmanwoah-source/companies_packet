@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/blocked_earnings
-wiki_state_hash: 9f5fa382ebf0b8fa3d76795daefbf874d1ab288b4a39ce1d8135f39dab40064f
+wiki_state_hash: 3cdad4fc040e1dd456d8b43636987f46058965359bc4b58d36a8a594ee75849d
 ---
 
 # Asana, Inc. (ASAN)
@@ -53,5 +52,5 @@ wiki_state_hash: 9f5fa382ebf0b8fa3d76795daefbf874d1ab288b4a39ce1d8135f39dab40064
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: 3, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: IGV (0.04%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

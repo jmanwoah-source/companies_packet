@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - etf/qtum
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 90f21904ecc4c22a1e09da5f7c1bdf3ff07ab636668ada32fc8abe71618dbe04
+wiki_state_hash: ee0dc770fd3f934879cfe7039d080ce18380ae79cb329bf885de91c11bcff1d3
 ---
 
 # Nutanix, Inc. (NTNX)
@@ -55,4 +54,4 @@ wiki_state_hash: 90f21904ecc4c22a1e09da5f7c1bdf3ff07ab636668ada32fc8abe71618dbe0
 ## Catalyst & Constituent ETFs
 
 - Earnings: 2026-11-24 (days: -4, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: QTUM (1.41%), IGV (0.48%)
+- Constituent ETFs: QTUM (1.41%)

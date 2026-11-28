@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: f945a310c6392b1b92ebbe0e575242beb9ef7efe5d1f77beb24b53e9fb969e00
+wiki_state_hash: 91e6d8f457c748c2cd5b2042265fdb17d49f4e1ccfe05d436fbe578a9779f1a4
 ---
 
 # Dynatrace, Inc. (DT)
@@ -54,4 +53,4 @@ wiki_state_hash: f945a310c6392b1b92ebbe0e575242beb9ef7efe5d1f77beb24b53e9fb969e0
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.53%)
+- Constituent ETFs: None

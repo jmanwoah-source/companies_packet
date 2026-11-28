@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mega_corridor
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: d89c83b8d568aa329447044e3c6ce71faaf3d7accb3e6177f11ee0536da9b68d
+wiki_state_hash: cb5816f3fadc86012cfe0161b8d1a2047ac94507b9973262b4a8e79d769ccbea
 ---
 
 # ServiceNow, Inc. (NOW)
@@ -52,5 +51,5 @@ wiki_state_hash: d89c83b8d568aa329447044e3c6ce71faaf3d7accb3e6177f11ee0536da9b68
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 60, tag: CLEAN_WINDOW)
-- Constituent ETFs: IGV (3.37%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

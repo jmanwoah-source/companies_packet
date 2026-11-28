@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/rejected_liquidity
-wiki_state_hash: 9c05850c5ebc7fa1843e086fc167648d3c1908678fb502a8e007d62d33010260
+wiki_state_hash: 358933948b21e087c99287693e46056979f9d5cbae011e28bdaa2fb20ee5f2b0
 ---
 
 # Agilysys, Inc. (AGYS)
@@ -53,5 +52,5 @@ wiki_state_hash: 9c05850c5ebc7fa1843e086fc167648d3c1908678fb502a8e007d62d3301026
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-25 (days: 58, tag: CLEAN_WINDOW)
-- Constituent ETFs: IGV (0.12%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

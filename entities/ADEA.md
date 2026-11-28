@@ -16,11 +16,10 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/small
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: c5ef9dd72298afb3a06996adfc0cace261ad821525071a3fd095731bd0374b3b
+wiki_state_hash: a458c384d7c6b3d387773534548964aa021fb241954cf99c4b64f06d90db0f2f
 ---
 
 # Adeia Inc. (ADEA)
@@ -53,7 +52,7 @@ wiki_state_hash: c5ef9dd72298afb3a06996adfc0cace261ad821525071a3fd095731bd0374b3
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.06%)
+- Constituent ETFs: None
 
 ## Supply-Chain & Entity Edges
 

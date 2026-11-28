@@ -16,11 +16,10 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/small
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 369598d7dc0a4bad72ecc48438a32e8ef2deb7995c9fbd48ed208d126284df96
+wiki_state_hash: 91b36a713e07aa1fd25e32a0fd72df3e2c5ff5300a0ca8d614448fa7a017c770
 ---
 
 # Five9, Inc. (FIVN)
@@ -53,4 +52,4 @@ wiki_state_hash: 369598d7dc0a4bad72ecc48438a32e8ef2deb7995c9fbd48ed208d126284df9
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.07%)
+- Constituent ETFs: None

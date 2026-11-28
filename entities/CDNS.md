@@ -16,7 +16,6 @@ pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 tags:
   - pillar/semi_subsystems
-  - etf/igv
   - etf/qtum
   - etf/robo
   - etf/smh
@@ -24,7 +23,7 @@ tags:
   - tier/watchlist
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 4bb5c4fccde2d1f17d60848263d6dbb6bce6ab70eced3f9b1cc67794845edb47
+wiki_state_hash: cb80662802ed184b64b1f6afcbb8bc9fe8bb40d25960e5252ac58bbc3fee5e80
 ---
 
 # Cadence Design Systems, Inc. (CDNS)
@@ -56,4 +55,4 @@ wiki_state_hash: 4bb5c4fccde2d1f17d60848263d6dbb6bce6ab70eced3f9b1cc67794845edb4
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (3.12%), SMH (2.47%), ROBO (1.54%), QTUM (1.16%)
+- Constituent ETFs: SMH (2.47%), ROBO (1.54%), QTUM (1.16%)

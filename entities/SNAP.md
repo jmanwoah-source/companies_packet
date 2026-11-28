@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_convexity
-wiki_state_hash: 4e12ccd563bcce2e05885f815375cb8b22ffc179366f0733245d4e90835a1498
+wiki_state_hash: a66832529c66b161f51332589e5b41c12418bd49a9fa3dba7ef9339489eeb8f1
 ---
 
 # Snap Inc. (SNAP)
@@ -54,4 +53,4 @@ wiki_state_hash: 4e12ccd563bcce2e05885f815375cb8b22ffc179366f0733245d4e90835a149
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.22%)
+- Constituent ETFs: None

@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - etf/robo
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 5db7a21235524d04eb13670bdb705092004ff47419924a7cf839516b293a04ad
+wiki_state_hash: 19da6fec45a32ed91b80113ba02de668982e67907853a323af09aece337477e3
 ---
 
 # Autodesk, Inc. (ADSK)
@@ -55,4 +54,4 @@ wiki_state_hash: 5db7a21235524d04eb13670bdb705092004ff47419924a7cf839516b293a04a
 ## Catalyst & Constituent ETFs
 
 - Earnings: 2026-11-24 (days: -4, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: IGV (2.00%), ROBO (1.44%)
+- Constituent ETFs: ROBO (1.44%)

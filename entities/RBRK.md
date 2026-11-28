@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/blocked_earnings
   - liquidity/thin_risk
-wiki_state_hash: c35abc92b17ed8983bb4a85250fdf8d6042ba498f46eeba5d25a5d50e914c420
+wiki_state_hash: b41c96854f11ca699067a1e9fde0a82887ad6edb25c4eb1111357941481c9b4c
 ---
 
 # Rubrik, Inc. (RBRK)
@@ -53,5 +52,5 @@ wiki_state_hash: c35abc92b17ed8983bb4a85250fdf8d6042ba498f46eeba5d25a5d50e914c42
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-30 (days: 2, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: IGV (0.67%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_convexity
-wiki_state_hash: face728e84f5357ed98796cad7338d14edb6898863ec4a31dfb5d2af275d0f86
+wiki_state_hash: 3b84416ebba7552f996bfcccab2b2ea112bbbc036e5c44c23161eaafff9c1319
 ---
 
 # Clear Secure, Inc. (YOU)
@@ -54,4 +53,4 @@ wiki_state_hash: face728e84f5357ed98796cad7338d14edb6898863ec4a31dfb5d2af275d0f8
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.20%)
+- Constituent ETFs: None

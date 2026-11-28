@@ -16,11 +16,10 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/small
   - tier/neutral
   - gate/blocked_earnings
-wiki_state_hash: 4d3f5f1c1b0f6109fe294fb0d626ab23c5b23bc2b17b7aeda928f050da7c834b
+wiki_state_hash: 709f1d6e7a16be095d162f7cb81390c2bdde5d1aaf713a85fa742318aed09fce
 ---
 
 # PagerDuty, Inc. (PD)
@@ -52,5 +51,5 @@ wiki_state_hash: 4d3f5f1c1b0f6109fe294fb0d626ab23c5b23bc2b17b7aeda928f050da7c834
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: 5, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: IGV (0.05%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 52138edc106e9d2868fd91aed1e0487a120a3c0e57a230b894ed3a9271762760
+wiki_state_hash: e94e449f8494756f78aa9f4574b651d6786d1dcdd271969462c76a76bd0f7f76
 ---
 
 # RingCentral, Inc. (RNG)
@@ -54,4 +53,4 @@ wiki_state_hash: 52138edc106e9d2868fd91aed1e0487a120a3c0e57a230b894ed3a927176276
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.20%)
+- Constituent ETFs: None

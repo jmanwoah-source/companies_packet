@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mega_corridor
   - tier/emerging_edge
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 0eadca3fc6e0e58cda78c2bc8123a3704ddb0826eff4663f74b69616853cbbf0
+wiki_state_hash: 7634d90e285fbe421a2c5489a8676416fbae3a118f446264eae5bf98a9e4a618
 ---
 
 # Adobe Inc. (ADBE)
@@ -52,8 +51,8 @@ wiki_state_hash: 0eadca3fc6e0e58cda78c2bc8123a3704ddb0826eff4663f74b69616853cbbf
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-09 (days: 11, tag: PRE_EARNINGS_RUNUP)
-- Constituent ETFs: IGV (3.56%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None
 
 ## Adversarial Red Team
 

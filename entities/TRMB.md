@@ -17,13 +17,12 @@ related_links: []
 tags:
   - pillar/ai_infra
   - etf/grid
-  - etf/igv
   - etf/robo
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_convexity
-wiki_state_hash: c6bf0ae1fc59309363d2794c1d1925719b1a83233f01457e414223001d887716
+wiki_state_hash: 3a5aae0e45fe601681b4d4249b07b96d16de9fde734e5f0f725fe6d9fc314bc1
 ---
 
 # Trimble Inc. (TRMB)
@@ -56,4 +55,4 @@ wiki_state_hash: c6bf0ae1fc59309363d2794c1d1925719b1a83233f01457e414223001d88771
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: ROBO (1.40%), IGV (0.50%), GRID (0.06%)
+- Constituent ETFs: ROBO (1.40%), GRID (0.06%)

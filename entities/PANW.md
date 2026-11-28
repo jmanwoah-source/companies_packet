@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mega_corridor
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 4ce2dac105b6011b4dc54b0f983a31a9d11fba45ad7acaa3fa9a76d3dd6255e5
+wiki_state_hash: f322a458efa9301304cf5536caaf2ea027fdacf38935070681781a56e1bffa15
 ---
 
 # Palo Alto Networks, Inc. (PANW)
@@ -52,5 +51,5 @@ wiki_state_hash: 4ce2dac105b6011b4dc54b0f983a31a9d11fba45ad7acaa3fa9a76d3dd6255e
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-18 (days: -10, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: IGV (9.61%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

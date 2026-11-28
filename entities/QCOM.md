@@ -19,11 +19,12 @@ tags:
   - etf/qtum
   - etf/robo
   - etf/smh
+  - etf/xsd
   - mcap/mega_corridor
   - tier/mirage_short
   - gate/approved
   - liquidity/tight
-wiki_state_hash: afdf440dc64e610bb849a40ed9d8a8fd32358ce0bad449cfa4aadd7a1242e5d6
+wiki_state_hash: 9375754ec3c081270ceabe6af043914d78c05106cd94ca8861b63527a606d8be
 ---
 
 # QUALCOMM Incorporated (QCOM)
@@ -55,7 +56,7 @@ wiki_state_hash: afdf440dc64e610bb849a40ed9d8a8fd32358ce0bad449cfa4aadd7a1242e5d
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SMH (4.91%), ROBO (1.57%), QTUM (1.33%)
+- Constituent ETFs: SMH (4.91%), XSD (3.14%), ROBO (1.57%), QTUM (1.33%)
 
 ## Adversarial Red Team
 

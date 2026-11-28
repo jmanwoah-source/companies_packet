@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/watchlist
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 6d648064975a3060a5e1aeffb819c3450aa2e052d3500b852bdf900599749b4b
+wiki_state_hash: 6c5cd357d990ddceabce7f25f9660d5e53c4551ab89df2a34a471ce03a9ca874
 ---
 
 # Bitmine Immersion Technologies, Inc. (BMNR)
@@ -53,5 +52,5 @@ wiki_state_hash: 6d648064975a3060a5e1aeffb819c3450aa2e052d3500b852bdf900599749b4
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-12 (days: 45, tag: CLEAN_WINDOW)
-- Constituent ETFs: IGV (0.31%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

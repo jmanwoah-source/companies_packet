@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 07c5b83d3b2c877345f3ec0dab6288bfb6cb5b13ccb938015713157d345c2f0c
+wiki_state_hash: 624ebe7acc1d8f8fe57319a8e2f252258445785415bed6852938a8ad3a872c52
 ---
 
 # Tyler Technologies, Inc. (TYL)
@@ -54,4 +53,4 @@ wiki_state_hash: 07c5b83d3b2c877345f3ec0dab6288bfb6cb5b13ccb938015713157d345c2f0
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.62%)
+- Constituent ETFs: None

@@ -17,12 +17,13 @@ related_links: []
 tags:
   - pillar/nextgen_compute
   - etf/qtum
+  - etf/xsd
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 7a1c6186ad12acd701062f2882ff15e16e714bf7075939069c4624edf4c0c697
+wiki_state_hash: e770ab4ff91f9ab1f5d7f61a0addda21b99dd9b2cf4fd0351c4c9b92ed73a7ff
 ---
 
 # Rigetti Computing, Inc. (RGTI)
@@ -54,4 +55,4 @@ wiki_state_hash: 7a1c6186ad12acd701062f2882ff15e16e714bf7075939069c4624edf4c0c69
 ## Catalyst & Constituent ETFs
 
 - Earnings: 2026-11-10 (days: -18, tag: CLEAN_WINDOW)
-- Constituent ETFs: QTUM (0.61%)
+- Constituent ETFs: XSD (1.69%), QTUM (0.61%)

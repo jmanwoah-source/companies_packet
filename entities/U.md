@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_convexity
-wiki_state_hash: f308a20235ba04484e81f5618bc106975bd1d649752574ae2af2bdc0bc963f92
+wiki_state_hash: b478c6b49e30aed1f2eac76ec0d770bd54f36c651f213f2f3ff9784e7a19bfb6
 ---
 
 # Unity Software Inc. (U)
@@ -54,4 +53,4 @@ wiki_state_hash: f308a20235ba04484e81f5618bc106975bd1d649752574ae2af2bdc0bc963f9
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.67%)
+- Constituent ETFs: None

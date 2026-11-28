@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/golden
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 3f9560ce05204d9e2ea27b85c008098d01eb30fb7538ff158b0684848155c5ab
+wiki_state_hash: 0573040189f37453a7cfc113e144934c2ddc02265800c59197a1bdb0c818271a
 ---
 
 # Zoom Communications, Inc. (ZM)
@@ -53,8 +52,8 @@ wiki_state_hash: 3f9560ce05204d9e2ea27b85c008098d01eb30fb7538ff158b0684848155c5a
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -5, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: IGV (0.90%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None
 
 ## Adversarial Red Team
 

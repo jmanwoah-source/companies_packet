@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: bcd62e932895e544599f98aaaee8f81305d30d79a6fc169010d701313a6b57df
+wiki_state_hash: d9593cc0105a9a4e2504b6ed702435307514c3284afa905bf97e72e46a5ccd73
 ---
 
 # BlackBerry Limited (BB)
@@ -53,5 +52,5 @@ wiki_state_hash: bcd62e932895e544599f98aaaee8f81305d30d79a6fc169010d701313a6b57d
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-17 (days: 19, tag: PRE_EARNINGS_RUNUP)
-- Constituent ETFs: IGV (0.19%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

@@ -16,14 +16,13 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - etf/qtum
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 2ad8ad849a29be6f31f94865b346590711bea766fd460fe1ea2f48f9b671759a
+wiki_state_hash: 3abdb65979eda28046f1abacc4eafb830983d690b0c2654b30372163c302655f
 ---
 
 # D-Wave Quantum Inc. (QBTS)
@@ -55,4 +54,4 @@ wiki_state_hash: 2ad8ad849a29be6f31f94865b346590711bea766fd460fe1ea2f48f9b671759
 ## Catalyst & Constituent ETFs
 
 - Earnings: 2026-11-10 (days: -18, tag: CLEAN_WINDOW)
-- Constituent ETFs: QTUM (0.45%), IGV (0.10%)
+- Constituent ETFs: QTUM (0.45%)

@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_convexity
-wiki_state_hash: 1f1a9713b4354bf12ea9d0f8c7d7c6301447dfebfea39d86e0830e0226636681
+wiki_state_hash: dc26bec445dbc381fa50601ebef346884da94757db8105a69c7ef1bb7861b743
 ---
 
 # Freshworks Inc. (FRSH)
@@ -54,4 +53,4 @@ wiki_state_hash: 1f1a9713b4354bf12ea9d0f8c7d7c6301447dfebfea39d86e0830e022663668
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.11%)
+- Constituent ETFs: None

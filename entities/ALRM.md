@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: ae40d2e2ce22b67851dffa9827c14301a7e0a351f2ff70ad991a6a415996925d
+wiki_state_hash: c3a814f68b0e1dd0f9ca88b0bab36015f12dfe22b04d4d6d56f5ae8af40fa004
 ---
 
 # Alarm.com Holdings, Inc. (ALRM)
@@ -54,4 +53,4 @@ wiki_state_hash: ae40d2e2ce22b67851dffa9827c14301a7e0a351f2ff70ad991a6a415996925
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.12%)
+- Constituent ETFs: None

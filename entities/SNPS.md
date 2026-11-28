@@ -16,14 +16,13 @@ pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 tags:
   - pillar/semi_subsystems
-  - etf/igv
   - etf/qtum
   - etf/smh
   - mcap/mega_corridor
   - tier/neutral
   - gate/approved
   - liquidity/normal
-wiki_state_hash: cd7f47568aa904dfe1861f70d23740d2754211e5ff8b150354b1ad0f4e874912
+wiki_state_hash: 468a8af3fd181ad0b6882ef2b5eb32645825d9272dd2138765fec18f65a6ef1a
 ---
 
 # Synopsys, Inc. (SNPS)
@@ -55,4 +54,4 @@ wiki_state_hash: cd7f47568aa904dfe1861f70d23740d2754211e5ff8b150354b1ad0f4e87491
 ## Catalyst & Constituent ETFs
 
 - Earnings: 2026-12-08 (days: 10, tag: PRE_EARNINGS_RUNUP)
-- Constituent ETFs: IGV (2.98%), SMH (2.39%), QTUM (1.33%)
+- Constituent ETFs: SMH (2.39%), QTUM (1.33%)

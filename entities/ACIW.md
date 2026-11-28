@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 28af42b67d794adea39b49886f4cc9c0f2466a7d300e986d9da70a11f7a3ff3a
+wiki_state_hash: 9c0b656b727d921e8dfd9443f9d62d05708e9d2bf0f90b0fd6dd6071b4de042e
 ---
 
 # ACI Worldwide, Inc. (ACIW)
@@ -54,4 +53,4 @@ wiki_state_hash: 28af42b67d794adea39b49886f4cc9c0f2466a7d300e986d9da70a11f7a3ff3
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.20%)
+- Constituent ETFs: None

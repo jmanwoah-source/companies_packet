@@ -19,11 +19,12 @@ tags:
   - etf/grid
   - etf/qtum
   - etf/smh
+  - etf/xsd
   - mcap/mega_corridor
   - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 9a68922f3ca3521702aacec132abde5a1bdab82e490dba1a6f331c27245b67e5
+wiki_state_hash: b828c90afec6ccdf841454106c976c1eab0bfc6763ad7859a34a6f8bf2e11297
 ---
 
 # Analog Devices, Inc. (ADI)
@@ -55,4 +56,4 @@ wiki_state_hash: 9a68922f3ca3521702aacec132abde5a1bdab82e490dba1a6f331c27245b67e
 ## Catalyst & Constituent ETFs
 
 - Earnings: 2026-11-24 (days: -4, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: SMH (4.90%), QTUM (1.28%), GRID (0.81%)
+- Constituent ETFs: SMH (4.90%), XSD (3.00%), QTUM (1.28%), GRID (0.81%)

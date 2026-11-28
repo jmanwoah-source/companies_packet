@@ -17,11 +17,12 @@ related_links: []
 tags:
   - pillar/nextgen_compute
   - etf/qtum
+  - etf/xsd
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_convexity
-wiki_state_hash: 6afebca064d888ad62fabd39317032542e0e0ca0fbe285eafadb689ceaa86e93
+wiki_state_hash: d9fa6ceb9cdef05c9630394ec1d62e93e2577ae7c0d5aec5bd32d8894d88a153
 ---
 
 # IonQ, Inc. (IONQ)
@@ -54,7 +55,7 @@ wiki_state_hash: 6afebca064d888ad62fabd39317032542e0e0ca0fbe285eafadb689ceaa86e9
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.63%)
+- Constituent ETFs: XSD (2.03%), QTUM (0.63%)
 
 ## Adversarial Red Team
 

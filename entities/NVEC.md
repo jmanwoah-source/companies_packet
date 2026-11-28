@@ -17,10 +17,11 @@ related_links: []
 tags:
   - pillar/nextgen_compute
   - etf/qtum
+  - etf/xsd
   - mcap/small
   - tier/neutral
   - gate/rejected_convexity
-wiki_state_hash: caa9a1c2cae002ebf595fa3eed0fb030d590dc92349e37bb765c5b6bc30fbbba
+wiki_state_hash: 0436ad74f47b7b1f3aeff99ff3ada0473333773184ad3afb7b571b743fdef752
 ---
 
 # NVE Corporation (NVEC)
@@ -53,4 +54,4 @@ wiki_state_hash: caa9a1c2cae002ebf595fa3eed0fb030d590dc92349e37bb765c5b6bc30fbbb
 ## Catalyst & Constituent ETFs
 
 - Earnings: 2027-01-20 (days: 53, tag: CLEAN_WINDOW)
-- Constituent ETFs: QTUM (1.07%)
+- Constituent ETFs: QTUM (1.07%), XSD (0.44%)

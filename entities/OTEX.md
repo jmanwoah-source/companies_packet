@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 01905a1230c5bb0fa5fc6110c11cc17dea91b7a10aa72cebd4c34c0228453995
+wiki_state_hash: d5910fff8c5822a4719a4b7c01af4ced279acba4546f30fdcf85947a30ac56ff
 ---
 
 # Open Text Corporation (OTEX)
@@ -54,4 +53,4 @@ wiki_state_hash: 01905a1230c5bb0fa5fc6110c11cc17dea91b7a10aa72cebd4c34c022845399
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.22%)
+- Constituent ETFs: None

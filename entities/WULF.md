@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/watchlist
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 50588a667a6bccb8d799b4a410309a6149908e2bd06f0e220d57ea9af31c94cb
+wiki_state_hash: a88da3812f52a9264b30f29a580954f850e0af98ed00d779a426723afbbfed15
 ---
 
 # TeraWulf Inc. (WULF)
@@ -54,4 +53,4 @@ wiki_state_hash: 50588a667a6bccb8d799b4a410309a6149908e2bd06f0e220d57ea9af31c94c
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.17%)
+- Constituent ETFs: None

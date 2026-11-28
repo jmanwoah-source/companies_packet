@@ -16,11 +16,10 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/small
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 33b77bb3b3f9942e459517ee9920338e0cb230250f57db70e26f293f36474383
+wiki_state_hash: 5d4abe3686627d007250cef9cac6513e7a017d320585db36a1c7b14a1d80af3f
 ---
 
 # BlackLine, Inc. (BL)
@@ -53,4 +52,4 @@ wiki_state_hash: 33b77bb3b3f9942e459517ee9920338e0cb230250f57db70e26f293f3647438
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.05%)
+- Constituent ETFs: None

@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/blocked_earnings
-wiki_state_hash: e6b586a5a5f0d29254b7c0d05ba258ad4abc4e7aef0a12c4c62a18349b35cab1
+wiki_state_hash: e3871e6b2ce2cbb0fd835973596deac464a2429822a4733924f278aea4a77e55
 ---
 
 # SentinelOne, Inc. (S)
@@ -53,5 +52,5 @@ wiki_state_hash: e6b586a5a5f0d29254b7c0d05ba258ad4abc4e7aef0a12c4c62a18349b35cab
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: 5, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: IGV (0.31%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

@@ -3,11 +3,11 @@ hub_type: pillar
 hub_id: HUB_ENERGY_MATERIALS
 pillar: ENERGY_MATERIALS
 benchmark: URA
-entity_count: 57
+entity_count: 62
 tags:
   - hub/pillar
   - pillar/energy_materials
-wiki_state_hash: a6dc38bedb04e745d5814cea25e7d8254df373b9db15566e58b781f59d26d19c
+wiki_state_hash: 0b6f0f889ca999cac0cbc4b126f7dfa02645037afb21b3164e58c7953dd39c7c
 ---
 
 # Energy & Critical Materials (HUB_ENERGY_MATERIALS)
@@ -26,18 +26,22 @@ wiki_state_hash: a6dc38bedb04e745d5814cea25e7d8254df373b9db15566e58b781f59d26d19
 
 | Ticker | Net Score | Gate | Liquidity | Sweet Spot |
 |---|---|---|---|---|
+| [[FCEL]] | -78.56 | UNSCANNED | N/A | No |
 | [[AMSC]] | -73.50 | APPROVED | NORMAL | No |
+| [[AMPX]] | -72.84 | UNSCANNED | N/A | No |
 | [[SEDG]] | -71.61 | APPROVED | THIN_RISK | No |
 
-## All Entities (57)
+## All Entities (62)
 
 - [[AEIS]] — NEUTRAL (net -2.83, REJECTED_CONVEXITY)
 - [[AES]] — NEUTRAL (net -21.13, REJECTED_CONVEXITY)
 - [[ALB]] — NEUTRAL (net -29.02, APPROVED)
 - [[ALM]] — NEUTRAL (net -15.60, REJECTED_CONVEXITY)
+- [[AMPX]] — MIRAGE_SHORT (net -72.84, UNSCANNED)
 - [[AMSC]] — MIRAGE_SHORT (net -73.50, APPROVED)
 - [[AZZ]] — NEUTRAL (net 25.27, REJECTED_LIQUIDITY)
 - [[BDC]] — NEUTRAL (net -19.76, REJECTED_LIQUIDITY)
+- [[BE]] — NEUTRAL (net 24.07, UNSCANNED)
 - [[DGII]] — NEUTRAL (net 18.45, REJECTED_CONVEXITY)
 - [[ELVR]] — NEUTRAL (net 27.93, REJECTED_CONVEXITY)
 - [[EMR]] — EMERGING_EDGE (net 39.73, APPROVED)
@@ -45,6 +49,7 @@ wiki_state_hash: a6dc38bedb04e745d5814cea25e7d8254df373b9db15566e58b781f59d26d19
 - [[ENS]] — NEUTRAL (net 33.13, REJECTED_LIQUIDITY)
 - [[ESE]] — NEUTRAL (net 16.90, REJECTED_LIQUIDITY)
 - [[ETN]] — NEUTRAL (net -58.82, APPROVED)
+- [[FCEL]] — MIRAGE_SHORT (net -78.56, UNSCANNED)
 - [[FLNC]] — NEUTRAL (net -41.68, REJECTED_LIQUIDITY)
 - [[FPS]] — NEUTRAL (net -49.54, APPROVED)
 - [[GEV]] — NEUTRAL (net -10.56, APPROVED)
@@ -84,7 +89,9 @@ wiki_state_hash: a6dc38bedb04e745d5814cea25e7d8254df373b9db15566e58b781f59d26d19
 - [[UEC]] — NEUTRAL (net -7.23, REJECTED_CONVEXITY)
 - [[URG]] — NEUTRAL (net -42.86, REJECTED_CONVEXITY)
 - [[UROY]] — NEUTRAL (net -34.43, REJECTED_CONVEXITY)
+- [[VGNT]] — EMERGING_EDGE (net 50.47, UNSCANNED)
 - [[VMI]] — NEUTRAL (net 14.27, REJECTED_LIQUIDITY)
+- [[VRT]] — NEUTRAL (net -6.42, UNSCANNED)
 - [[WCC]] — NEUTRAL (net -23.86, REJECTED_LIQUIDITY)
 - [[WLDN]] — NEUTRAL (net 29.25, REJECTED_LIQUIDITY)
 - [[XE]] — NEUTRAL (net -39.28, REJECTED_CONVEXITY)

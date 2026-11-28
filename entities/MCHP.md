@@ -20,11 +20,12 @@ tags:
   - etf/qtum
   - etf/robo
   - etf/smh
+  - etf/xsd
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: fd418728f386b98af8668a83e759c38efbc6811abf971d89cee6a9b78a271564
+wiki_state_hash: 97ee9bdafd66dd10e4361bdac05b5b89d0b4b00555bdb74a8f06bffeeae78eaf
 ---
 
 # Microchip Technology Incorporated (MCHP)
@@ -57,4 +58,4 @@ wiki_state_hash: fd418728f386b98af8668a83e759c38efbc6811abf971d89cee6a9b78a27156
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: DTCR (1.65%), ROBO (1.27%), QTUM (0.99%), SMH (0.83%)
+- Constituent ETFs: XSD (2.60%), DTCR (1.65%), ROBO (1.27%), QTUM (0.99%), SMH (0.83%)

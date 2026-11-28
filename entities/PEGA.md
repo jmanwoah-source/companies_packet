@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_convexity
-wiki_state_hash: 81d0e867d3b121638f44f65a9fc732d2f3b5ab1659f98355255a2fc0ebe0fa3f
+wiki_state_hash: b05625cffedd94bdeab18935e28318809c95fa190c9f780361d0bc38b24b6db9
 ---
 
 # Pegasystems Inc. (PEGA)
@@ -54,4 +53,4 @@ wiki_state_hash: 81d0e867d3b121638f44f65a9fc732d2f3b5ab1659f98355255a2fc0ebe0fa3
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.10%)
+- Constituent ETFs: None

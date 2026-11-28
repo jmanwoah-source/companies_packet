@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/blocked_earnings
   - liquidity/thin_risk
-wiki_state_hash: c18eff31de30b426b4630dcf5b4bdad32bb2b0484401cab539c673661c359b37
+wiki_state_hash: fa6272108f53ded14d7cdb164de3aa1ae65df235b05b18447b3ccc0ada1b5f70
 ---
 
 # Box, Inc. (BOX)
@@ -53,5 +52,5 @@ wiki_state_hash: c18eff31de30b426b4630dcf5b4bdad32bb2b0484401cab539c673661c359b3
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: 3, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: IGV (0.25%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

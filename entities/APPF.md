@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: e844dd9642a3af7f2fb42b5b456624b7bcb0541c18c3ea9fa1d2355e698a005a
+wiki_state_hash: 53fed02a98258e7b16fe4ab8647028b1f9339231d863bb66fb9dae2c3c8ee540
 ---
 
 # AppFolio Inc. (APPF)
@@ -54,4 +53,4 @@ wiki_state_hash: e844dd9642a3af7f2fb42b5b456624b7bcb0541c18c3ea9fa1d2355e698a005
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.20%)
+- Constituent ETFs: None

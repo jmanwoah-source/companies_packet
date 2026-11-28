@@ -16,14 +16,13 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - etf/qtum
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_convexity
   - liquidity/thin_risk
-wiki_state_hash: 146711611345984009b927ac479a0a042062d18d7363ed4990d25372cbfb7150
+wiki_state_hash: 29d163d5705b1212a6ed2c0143dd8d4bac3cc00de67a9c0cfa1060245e1a5a5a
 ---
 
 # Teradata Corporation (TDC)
@@ -56,4 +55,4 @@ wiki_state_hash: 146711611345984009b927ac479a0a042062d18d7363ed4990d25372cbfb715
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (1.71%), IGV (0.13%)
+- Constituent ETFs: QTUM (1.71%)

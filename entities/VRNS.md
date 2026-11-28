@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_convexity
-wiki_state_hash: 90af36ca33225546588d4cca62d867ed4928b5ef4435405e1b0a07edc6ea63ca
+wiki_state_hash: 59aa9d73e565a8d8e28d5e4ffc74461a893f53d7176aaa01f8a1cee5b46e06ef
 ---
 
 # Varonis Systems, Inc. (VRNS)
@@ -54,4 +53,4 @@ wiki_state_hash: 90af36ca33225546588d4cca62d867ed4928b5ef4435405e1b0a07edc6ea63c
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.22%)
+- Constituent ETFs: None

@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 02ee1d37ad1c29bdd5a7e434a8218bcc60005a6730dd84202164d5560f903499
+wiki_state_hash: c4291797303453a2458fed4ea3c2801c95398fb608f39571ea46b7ad92ee4f1c
 ---
 
 # Strategy Inc (MSTR)
@@ -54,4 +53,4 @@ wiki_state_hash: 02ee1d37ad1c29bdd5a7e434a8218bcc60005a6730dd84202164d5560f90349
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (1.12%)
+- Constituent ETFs: None

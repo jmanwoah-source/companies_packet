@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/blocked_earnings
-wiki_state_hash: 546a900c1a11b82c9ddc2c489643446b5d09665f1cee71bac5e95d1913b6dbb4
+wiki_state_hash: 0884ff24e4c3af8a36e0869249fc8cba9ee270e1312f1fd55e734c93f797eab9
 ---
 
 # The Descartes Systems Group Inc. (DSGX)
@@ -53,5 +52,5 @@ wiki_state_hash: 546a900c1a11b82c9ddc2c489643446b5d09665f1cee71bac5e95d1913b6dbb
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: 4, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: IGV (0.30%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

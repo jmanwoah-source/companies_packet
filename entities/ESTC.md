@@ -16,14 +16,13 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - etf/qtum
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 41362c7b6d62afd7734bfe3c154648c72c5fbd13c15f2e5386bfb341be7dacd3
+wiki_state_hash: 5a1c7241df113f667302087ada0acdd528e3ef16f9eaa3dd080bc86afd02c649
 ---
 
 # Elastic N.V. (ESTC)
@@ -55,4 +54,4 @@ wiki_state_hash: 41362c7b6d62afd7734bfe3c154648c72c5fbd13c15f2e5386bfb341be7dacd
 ## Catalyst & Constituent ETFs
 
 - Earnings: 2026-11-19 (days: -9, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: QTUM (2.06%), IGV (0.29%)
+- Constituent ETFs: QTUM (2.06%)

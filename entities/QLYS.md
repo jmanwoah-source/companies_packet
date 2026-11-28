@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: c871aad1b75fab7149bb02977895525261fd2699407ecbffa374c54e0dff88f2
+wiki_state_hash: c6a43e1c1f6be92b8c6a9792015f04cdb23839bc7ed121bcbfd31628b2091c73
 ---
 
 # Qualys, Inc. (QLYS)
@@ -53,5 +52,5 @@ wiki_state_hash: c871aad1b75fab7149bb02977895525261fd2699407ecbffa374c54e0dff88f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-09 (days: -19, tag: CLEAN_WINDOW)
-- Constituent ETFs: IGV (0.26%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

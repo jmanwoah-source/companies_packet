@@ -18,11 +18,12 @@ tags:
   - pillar/semi_subsystems
   - etf/qtum
   - etf/smh
+  - etf/xsd
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 1d197cb9b7ef50003474d836b63b40099d0492063498e08831393635a663213e
+wiki_state_hash: 64777240a39c45bb61d1359128307aeabb947fda60bc5f37c40e2d71a40a0cc2
 ---
 
 # Astera Labs, Inc. Common Stock (ALAB)
@@ -55,7 +56,7 @@ wiki_state_hash: 1d197cb9b7ef50003474d836b63b40099d0492063498e08831393635a663213
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.87%), SMH (0.87%)
+- Constituent ETFs: XSD (2.08%), QTUM (0.87%), SMH (0.87%)
 
 ## Adversarial Red Team
 

@@ -19,11 +19,12 @@ tags:
   - etf/dtcr
   - etf/qtum
   - etf/smh
+  - etf/xsd
   - mcap/mega_corridor
   - tier/neutral
   - gate/blocked_earnings
   - liquidity/tight
-wiki_state_hash: 3f8e238ea733f860338dc01f4d747800ec84b6a24d3f77e6e753987cbf2c1e58
+wiki_state_hash: e3de2044b3f74164111a87124a62f25497caaf61722ccf359c896099bcf52dbe
 ---
 
 # Marvell Technology, Inc. (MRVL)
@@ -55,4 +56,4 @@ wiki_state_hash: 3f8e238ea733f860338dc01f4d747800ec84b6a24d3f77e6e753987cbf2c1e5
 ## Catalyst & Constituent ETFs
 
 - Earnings: 2026-12-01 (days: 3, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: SMH (3.19%), DTCR (1.57%), QTUM (0.78%)
+- Constituent ETFs: SMH (3.19%), XSD (1.83%), DTCR (1.57%), QTUM (0.78%)

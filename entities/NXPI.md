@@ -19,12 +19,13 @@ tags:
   - etf/grid
   - etf/qtum
   - etf/smh
+  - etf/xsd
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/mirage_short
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: e8aa29669fcae8b9a347452d1726f4cc0330e55465ba6bbbdf1829f184d8b2f9
+wiki_state_hash: fd43f2f77102abc0c5933a01ab86ea38bbeee66bf3c45072ba98a71846749e80
 ---
 
 # NXP Semiconductors N.V. (NXPI)
@@ -56,7 +57,7 @@ wiki_state_hash: e8aa29669fcae8b9a347452d1726f4cc0330e55465ba6bbbdf1829f184d8b2f
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SMH (1.49%), QTUM (1.28%), GRID (0.30%)
+- Constituent ETFs: XSD (3.58%), SMH (1.49%), QTUM (1.28%), GRID (0.30%)
 
 ## Adversarial Red Team
 

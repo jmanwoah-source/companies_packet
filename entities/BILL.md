@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 24e14e4a2de5b04ae94955c4dd129f93aa92545bc56f9b5ef674aa9375a34937
+wiki_state_hash: 2637603f75c8ed512aa965831c1454c59156745e7044622bfb0f676baf2ef72c
 ---
 
 # Bill.com Holdings, Inc. (BILL)
@@ -54,4 +53,4 @@ wiki_state_hash: 24e14e4a2de5b04ae94955c4dd129f93aa92545bc56f9b5ef674aa9375a3493
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.19%)
+- Constituent ETFs: None

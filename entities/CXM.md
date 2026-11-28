@@ -16,11 +16,10 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/small
   - tier/neutral
   - gate/blocked_earnings
-wiki_state_hash: 214e7f108e26cddd45cefd1a7482121cdfe9a15493a579342e8bbebba1edcfa0
+wiki_state_hash: ce3f17352702b9a24d1aa9373c348e1ad133101cd6f2e71387d92871ea1f152b
 ---
 
 # Sprinklr, Inc. (CXM)
@@ -52,5 +51,5 @@ wiki_state_hash: 214e7f108e26cddd45cefd1a7482121cdfe9a15493a579342e8bbebba1edcfa
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: 4, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: IGV (0.03%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

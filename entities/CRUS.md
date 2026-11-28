@@ -17,11 +17,12 @@ related_links: []
 tags:
   - pillar/nextgen_compute
   - etf/qtum
+  - etf/xsd
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: abf797345b55c9a6383def67916cd2af38226f716a5a8aa4f122b6cf851fee54
+wiki_state_hash: 074ed11fbff5c1fe3bcf125a8191f2e17b7ad6119f4d30b959b9dea1d8a28ddb
 ---
 
 # Cirrus Logic, Inc. (CRUS)
@@ -54,4 +55,4 @@ wiki_state_hash: abf797345b55c9a6383def67916cd2af38226f716a5a8aa4f122b6cf851fee5
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (1.13%)
+- Constituent ETFs: XSD (3.50%), QTUM (1.13%)

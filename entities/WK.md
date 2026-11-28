@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 1b889d3c6801ee6c3ca799c2f3ecfbfd945eb086093f22feb6c875412a02ef33
+wiki_state_hash: 41973089cf07cf85b92bdd746ea41b1e29465bc937aaf2858e31959c2418b321
 ---
 
 # Workiva Inc. (WK)
@@ -54,4 +53,4 @@ wiki_state_hash: 1b889d3c6801ee6c3ca799c2f3ecfbfd945eb086093f22feb6c875412a02ef3
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.14%)
+- Constituent ETFs: None

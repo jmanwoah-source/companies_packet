@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - etf/robo
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/blocked_earnings
-wiki_state_hash: 480e658ae77afc29e73878f862a429d61f68e047c261490ac2dd8b29beb3285a
+wiki_state_hash: b6f210e99cc608fb4ded53832759a9b446452234c67b71d37bc4a0f9fa60b048
 ---
 
 # Samsara Inc. (IOT)
@@ -55,4 +54,4 @@ wiki_state_hash: 480e658ae77afc29e73878f862a429d61f68e047c261490ac2dd8b29beb3285
 ## Catalyst & Constituent ETFs
 
 - Earnings: 2026-12-03 (days: 5, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: ROBO (1.56%), IGV (0.56%)
+- Constituent ETFs: ROBO (1.56%)

@@ -16,11 +16,10 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/small
   - tier/neutral
   - gate/rejected_convexity
-wiki_state_hash: 1c5662a446f9e134ce15d0388634f67e76a9fb190df827c6d1961b8bfcbac560
+wiki_state_hash: f6965d7c5dd4a860988a6272194a198c5da66a923968ca6ee330e08ab0274c5b
 ---
 
 # NCR Voyix Corporation (VYX)
@@ -53,4 +52,4 @@ wiki_state_hash: 1c5662a446f9e134ce15d0388634f67e76a9fb190df827c6d1961b8bfcbac56
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.06%)
+- Constituent ETFs: None

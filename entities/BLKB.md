@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 3b5e34f64e57c12966aeb2a17a48d591866c2077c79a45854b935885074fc983
+wiki_state_hash: 0cc54fce40caecf78ab373905ac1fa6d48fc7910844ffd1054b7ad0e348b1b30
 ---
 
 # Blackbaud, Inc. (BLKB)
@@ -54,4 +53,4 @@ wiki_state_hash: 3b5e34f64e57c12966aeb2a17a48d591866c2077c79a45854b935885074fc98
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.07%)
+- Constituent ETFs: None

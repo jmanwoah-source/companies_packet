@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - etf/jedi
   - mcap/small
   - tier/neutral
   - gate/blocked_earnings
-wiki_state_hash: d5ba11dd04b0b9b417a56e329b9eeb6f683eba89bc5d7ea9cefbff35fd6247fd
+wiki_state_hash: a2cc89c9e74ac9493d4b51c84cd6e16dfc93954013dd9fdd6dd026d5eabda28d
 ---
 
 # C3.ai, Inc. (AI)
@@ -54,4 +53,4 @@ wiki_state_hash: d5ba11dd04b0b9b417a56e329b9eeb6f683eba89bc5d7ea9cefbff35fd6247f
 ## Catalyst & Constituent ETFs
 
 - Earnings: 2026-12-02 (days: 4, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: JEDI (3.77%), IGV (0.05%)
+- Constituent ETFs: JEDI (3.77%)

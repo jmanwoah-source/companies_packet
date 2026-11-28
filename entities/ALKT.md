@@ -16,11 +16,10 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/small
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: bc9bed05a945e8ba5147f73f2021a6967f721f577fe4b8d62059f2f61d43750f
+wiki_state_hash: 815b8f2b18f026a62265bf3f94a9ad27543c312ea833b903a5c531893bd60894
 ---
 
 # Alkami Technology, Inc. (ALKT)
@@ -53,4 +52,4 @@ wiki_state_hash: bc9bed05a945e8ba5147f73f2021a6967f721f577fe4b8d62059f2f61d43750
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.04%)
+- Constituent ETFs: None

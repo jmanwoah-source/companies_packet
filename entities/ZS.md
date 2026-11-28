@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/watchlist
   - gate/approved
   - liquidity/normal
-wiki_state_hash: c8e8ca9a8d8b9a371ab2295f231ce49fdac88200d7b44a3a36e517bfc9e041fb
+wiki_state_hash: 09f2bd315d3c2de95965478223a3e19d79988b0f6d5c3258942cc1cb456d9c7e
 ---
 
 # Zscaler, Inc. (ZS)
@@ -53,5 +52,5 @@ wiki_state_hash: c8e8ca9a8d8b9a371ab2295f231ce49fdac88200d7b44a3a36e517bfc9e041f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -5, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: IGV (0.93%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

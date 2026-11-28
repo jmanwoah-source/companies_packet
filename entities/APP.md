@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mega_corridor
   - tier/emerging_edge
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 04e309e698328130608e460a561a909447b5d8b44c89b229872341ad836b75ec
+wiki_state_hash: b64134b01765ce3849ce7b7d81ccb6942092b35021545f222c8eed143aa76be0
 ---
 
 # AppLovin Corporation (APP)
@@ -53,4 +52,4 @@ wiki_state_hash: 04e309e698328130608e460a561a909447b5d8b44c89b229872341ad836b75e
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (3.95%)
+- Constituent ETFs: None

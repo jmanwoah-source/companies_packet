@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/small
   - tier/emerging_edge
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 7597eda2c5b176c623193ddf57407652a4a56afc96c944edf3a112c373cbbec8
+wiki_state_hash: c25156f385e15aeec82165ce06b6693cc28a84c7efbe220fc149531dd94da79b
 ---
 
 # NextNav Inc. (NN)
@@ -52,5 +51,5 @@ wiki_state_hash: 7597eda2c5b176c623193ddf57407652a4a56afc96c944edf3a112c373cbbec
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-10 (days: -18, tag: CLEAN_WINDOW)
-- Constituent ETFs: IGV (0.04%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

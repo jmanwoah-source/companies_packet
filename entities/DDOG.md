@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 7c4737e1b34aa9432fc69dce27c750f7ba7a32f5b548c0ae02d019fd7b99a561
+wiki_state_hash: 414e509b23fcfb94f4a58ffb5b3be513f8edfd1c43599790d8f7c2e808ecd263
 ---
 
 # Datadog, Inc. (DDOG)
@@ -54,4 +53,4 @@ wiki_state_hash: 7c4737e1b34aa9432fc69dce27c750f7ba7a32f5b548c0ae02d019fd7b99a56
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (2.04%)
+- Constituent ETFs: None

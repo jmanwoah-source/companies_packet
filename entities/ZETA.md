@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 7a56e882a131efea72ee347d12ebdf64389de34de85aed4cc22541d1d1980aab
+wiki_state_hash: f4c74dd597874a2ca1ceefa8d022be4633d980bd4e96ed70bfbd7a22e84c4a3f
 ---
 
 # Zeta Global Holdings Corp. (ZETA)
@@ -53,5 +52,5 @@ wiki_state_hash: 7a56e882a131efea72ee347d12ebdf64389de34de85aed4cc22541d1d1980aa
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-09 (days: -19, tag: CLEAN_WINDOW)
-- Constituent ETFs: IGV (0.28%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

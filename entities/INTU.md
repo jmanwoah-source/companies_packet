@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/golden
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 861567b1adfa4bd23cec13377d93a920102862a18e195fb42ccaec8d858a3764
+wiki_state_hash: f67888df7f20642cd01ddf2e35bc8f96de508d0ece9ba43d4b3e71ce50cb172d
 ---
 
 # Intuit Inc. (INTU)
@@ -53,8 +52,8 @@ wiki_state_hash: 861567b1adfa4bd23cec13377d93a920102862a18e195fb42ccaec8d858a376
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-19 (days: -9, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: IGV (2.86%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None
 
 ## Adversarial Red Team
 

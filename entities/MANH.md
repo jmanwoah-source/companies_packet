@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 3dac3b8668c06885f0821b4edd92cb67e94ec44c3ed95f1bdab1b536ccae8ad5
+wiki_state_hash: a60d6638f52e559c2ce81bb879e5a9da32251fd8b397304558d3b8b6b0f63ba3
 ---
 
 # Manhattan Associates, Inc. (MANH)
@@ -54,4 +53,4 @@ wiki_state_hash: 3dac3b8668c06885f0821b4edd92cb67e94ec44c3ed95f1bdab1b536ccae8ad
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.56%)
+- Constituent ETFs: None

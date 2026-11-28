@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mega_corridor
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 02f2f294f59bd36b8b87ac2fe96ccc1029e402c98e81696578a9639a817bb192
+wiki_state_hash: 6df3a3aff420d229c69f5aac9774a43f85939c828a66e5044fc462b298f32f7a
 ---
 
 # CrowdStrike Holdings, Inc. (CRWD)
@@ -52,5 +51,5 @@ wiki_state_hash: 02f2f294f59bd36b8b87ac2fe96ccc1029e402c98e81696578a9639a817bb19
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -5, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: IGV (7.78%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

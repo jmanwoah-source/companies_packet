@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_convexity
-wiki_state_hash: 46b0568767f01ae273ea090bee121f85cf3c4a9c6184038198c32f1057985ef3
+wiki_state_hash: ad8c1981aef30b7174e61cfaa66d42fcb3c7fd2204e54479d4d0c8a02b8c77d7
 ---
 
 # Aurora Innovation, Inc. (AUR)
@@ -54,4 +53,4 @@ wiki_state_hash: 46b0568767f01ae273ea090bee121f85cf3c4a9c6184038198c32f1057985ef
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.21%)
+- Constituent ETFs: None

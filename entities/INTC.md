@@ -19,11 +19,12 @@ tags:
   - etf/dtcr
   - etf/qtum
   - etf/smh
+  - etf/xsd
   - mcap/mega_corridor
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: fb2d423f7c75b51a4784edbc3a7c9855ca3eaa12e98327e006afb53ebb77fdce
+wiki_state_hash: dc97426397286ec4c1610d37207a5c7a877eb8424d5c64acf2c04ecc2c39140f
 ---
 
 # Intel Corp. (INTC)
@@ -55,4 +56,4 @@ wiki_state_hash: fb2d423f7c75b51a4784edbc3a7c9855ca3eaa12e98327e006afb53ebb77fdc
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SMH (3.15%), DTCR (1.31%), QTUM (0.77%)
+- Constituent ETFs: SMH (3.15%), XSD (1.68%), DTCR (1.31%), QTUM (0.77%)

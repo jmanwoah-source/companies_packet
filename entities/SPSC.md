@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/rejected_liquidity
-wiki_state_hash: 12dca14df2c6e95141d84c558519ad3bc003081277fe89992ec18ccbfe790e88
+wiki_state_hash: 4c17ebb68d69ca81f44fbe6fa0abc34a6e469badddb3ad296f62ba337df91ed0
 ---
 
 # SPS Commerce, Inc. (SPSC)
@@ -54,4 +53,4 @@ wiki_state_hash: 12dca14df2c6e95141d84c558519ad3bc003081277fe89992ec18ccbfe790e8
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.11%)
+- Constituent ETFs: None

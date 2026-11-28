@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/rejected_liquidity
-wiki_state_hash: b7e6bb5a9cbffac6484cdf571e4041e4957c293ce600ef761d6a6e61f2377913
+wiki_state_hash: 370064096d2f1ab66dcfc08daf47776177d7967054df10888edc13979feb49cc
 ---
 
 # Dropbox, Inc. (DBX)
@@ -54,4 +53,4 @@ wiki_state_hash: b7e6bb5a9cbffac6484cdf571e4041e4957c293ce600ef761d6a6e61f237791
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.20%)
+- Constituent ETFs: None

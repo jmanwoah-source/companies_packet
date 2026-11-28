@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_convexity
-wiki_state_hash: 371cbf4799c8f2ab1d5e157ac022b395c79ccb3acaffdda1716671c214982619
+wiki_state_hash: b22bbba825b63a02c41b7cb1551acac0dcb5fad3689cb84f738c4f5323fa1acc
 ---
 
 # A10 Networks, Inc. (ATEN)
@@ -54,4 +53,4 @@ wiki_state_hash: 371cbf4799c8f2ab1d5e157ac022b395c79ccb3acaffdda1716671c21498261
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.09%)
+- Constituent ETFs: None

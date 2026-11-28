@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/blocked_earnings
   - liquidity/tight
-wiki_state_hash: 37d88952cfc9221c4dd81419b882afbea93a5a1de8bcd482a4f01cf5a0789883
+wiki_state_hash: 84281810ace85bd405d18cf0562afa8a23c264619d52c7e38f6643b7a14593fb
 ---
 
 # Guidewire Software, Inc. (GWRE)
@@ -54,5 +53,5 @@ wiki_state_hash: 37d88952cfc9221c4dd81419b882afbea93a5a1de8bcd482a4f01cf5a078988
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: 5, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: IGV (0.48%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

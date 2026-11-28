@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 064669a8e0dde0137280e6451163362bf3e1d3e0fa8360bbe8a44a7961a81633
+wiki_state_hash: fbc59bc5f50d6faae645536b7b98f7f5fedfd29298dc4b3919011b191d5c0ec4
 ---
 
 # Commvault Systems, Inc. (CVLT)
@@ -53,5 +52,5 @@ wiki_state_hash: 064669a8e0dde0137280e6451163362bf3e1d3e0fa8360bbe8a44a7961a8163
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 59, tag: CLEAN_WINDOW)
-- Constituent ETFs: IGV (0.25%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

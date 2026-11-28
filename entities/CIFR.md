@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 70b31d3aad85b18a32cfc16450d5c8da62ace8d721dd3f73a39913ec369a61e2
+wiki_state_hash: 5d6cf5d1902f49a4441f58f2c8ad32a8e608aef89668f7b7e463bbf84feebdfb
 ---
 
 # Cipher Mining Inc. (CIFR)
@@ -54,4 +53,4 @@ wiki_state_hash: 70b31d3aad85b18a32cfc16450d5c8da62ace8d721dd3f73a39913ec369a61e
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.07%)
+- Constituent ETFs: None

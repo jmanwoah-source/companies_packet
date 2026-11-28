@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 390a2ddef53a939a1dec94f358dc31fdd3bbb2255a5eb8b107e897cee3f5c536
+wiki_state_hash: 1d90fc266cb5aaccfb50fde00649051d02465516f2292c6e702f0b70abf9d696
 ---
 
 # Bentley Systems, Incorporated (BSY)
@@ -54,4 +53,4 @@ wiki_state_hash: 390a2ddef53a939a1dec94f358dc31fdd3bbb2255a5eb8b107e897cee3f5c53
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.27%)
+- Constituent ETFs: None

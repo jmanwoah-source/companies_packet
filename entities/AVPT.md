@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 4acc86d5435e29ea828b19782c71439ed73123941aa65f90a1034f6eeeb9c82b
+wiki_state_hash: 8266e3d0cea0995f6e59666e5a1b70bc4586d2ae45606c82e62757d79604afe8
 ---
 
 # AvePoint, Inc. (AVPT)
@@ -54,4 +53,4 @@ wiki_state_hash: 4acc86d5435e29ea828b19782c71439ed73123941aa65f90a1034f6eeeb9c82
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.10%)
+- Constituent ETFs: None

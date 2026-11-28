@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 0200bae146fa8e1653898f6577201ec107cb57a9c0c6a4306a454e323e04ab25
+wiki_state_hash: 4237c990877cfb46853fe6e3b41a963cdc7591b437e4032f9e519440a518121c
 ---
 
 # Appian Corporation (APPN)
@@ -54,4 +53,4 @@ wiki_state_hash: 0200bae146fa8e1653898f6577201ec107cb57a9c0c6a4306a454e323e04ab2
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.08%)
+- Constituent ETFs: None

@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: cc4d7c3a3410548eab2f6076385cd34bb5626180afb479f6a954b2f6d2c2aaf4
+wiki_state_hash: 4509a8b02eb36b3294f37c249a65813bca7277f63b51a6254f1a10a6dd3789ef
 ---
 
 # Vertex, Inc. (VERX)
@@ -54,4 +53,4 @@ wiki_state_hash: cc4d7c3a3410548eab2f6076385cd34bb5626180afb479f6a954b2f6d2c2aaf
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.05%)
+- Constituent ETFs: None

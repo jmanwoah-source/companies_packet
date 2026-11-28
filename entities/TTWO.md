@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 9e8459462f89bba48352da157070cb024145de70c0711c679e99323413f6d41f
+wiki_state_hash: 55f5903ac8c10d4756e3bc0858df9c5760727de17a045e06c28f99676051bc76
 ---
 
 # Take-Two Interactive Software, Inc. (TTWO)
@@ -53,5 +52,5 @@ wiki_state_hash: 9e8459462f89bba48352da157070cb024145de70c0711c679e99323413f6d41
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-09 (days: -19, tag: CLEAN_WINDOW)
-- Constituent ETFs: IGV (1.54%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

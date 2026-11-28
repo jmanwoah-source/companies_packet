@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 6e08d9d8f693c4757b060fb21a440b27b299f35411a39d6e2b749ce2d233aebc
+wiki_state_hash: 0576eeeedce2a5d459dc527e8d67d4f5e9877d2b4a5c0acd4dcda001664c270b
 ---
 
 # Atlassian Corporation (TEAM)
@@ -54,4 +53,4 @@ wiki_state_hash: 6e08d9d8f693c4757b060fb21a440b27b299f35411a39d6e2b749ce2d233aeb
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.89%)
+- Constituent ETFs: None

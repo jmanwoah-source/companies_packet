@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 3fe5c45e30d8c2182c3a4266a7b57e1f6d985c798ebe907e32a854613436cf2a
+wiki_state_hash: ea62cc9f884ebc24badc6941553064e4e18461a8d546fea8ff0e65d5c6d772e9
 ---
 
 # Workday, Inc. (WDAY)
@@ -53,5 +52,5 @@ wiki_state_hash: 3fe5c45e30d8c2182c3a4266a7b57e1f6d985c798ebe907e32a854613436cf2
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-24 (days: -4, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: IGV (1.39%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

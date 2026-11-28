@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/small
   - tier/watchlist
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: de204f513e20040d562f9a96cf4fc4f93289c2a809e1cbeb61b5d01663e862ae
+wiki_state_hash: 6cfe5ccecd4bd855d516719861ddbe500f65cd06b67be92f1581d3b8a2a98458
 ---
 
 # SoundHound AI, Inc. (SOUN)
@@ -53,4 +52,4 @@ wiki_state_hash: de204f513e20040d562f9a96cf4fc4f93289c2a809e1cbeb61b5d01663e862a
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.04%)
+- Constituent ETFs: None

@@ -17,12 +17,13 @@ related_links: []
 tags:
   - pillar/semi_subsystems
   - etf/smh
+  - etf/xsd
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_convexity
   - liquidity/thin_risk
-wiki_state_hash: ef1c68543c3d72163903c66a3c9b2e1ff64163fc0eeacea77fffba31a624aad0
+wiki_state_hash: ed33ab0e4f6420d97458af32e2ad37bf879d1e214b540920f5c469f9fcc1de0e
 ---
 
 # Monolithic Power Systems, Inc. (MPWR)
@@ -55,7 +56,7 @@ wiki_state_hash: ef1c68543c3d72163903c66a3c9b2e1ff64163fc0eeacea77fffba31a624aad
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SMH (1.52%)
+- Constituent ETFs: XSD (3.26%), SMH (1.52%)
 
 ## Adversarial Red Team
 

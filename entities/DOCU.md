@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/blocked_earnings
   - liquidity/normal
-wiki_state_hash: 3527aeca344ac4c92752b342143ac09612b3e46e5d2c050a95c7f623580828bc
+wiki_state_hash: aab79855a671b013669d860039c7a89484cc6ad7a9648f957435b87be3d21842
 ---
 
 # DocuSign, Inc. (DOCU)
@@ -53,5 +52,5 @@ wiki_state_hash: 3527aeca344ac4c92752b342143ac09612b3e46e5d2c050a95c7f623580828b
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: 5, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: IGV (0.59%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

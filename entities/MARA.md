@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/watchlist
   - gate/approved
   - liquidity/tight
-wiki_state_hash: e12b4fc5b46b4efd21315f5dca15879bb69b4f29bf7dca82c0d6894ce5406135
+wiki_state_hash: 23b6dd1e6fb8757a0180a11e1e7760e6ebd13461f7f307ae88cc6c3c71b4bb9b
 ---
 
 # MARA Holdings, Inc. (MARA)
@@ -53,5 +52,5 @@ wiki_state_hash: e12b4fc5b46b4efd21315f5dca15879bb69b4f29bf7dca82c0d6894ce540613
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-09 (days: -19, tag: CLEAN_WINDOW)
-- Constituent ETFs: IGV (0.08%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

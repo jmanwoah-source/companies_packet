@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/blocked_earnings
   - liquidity/normal
-wiki_state_hash: 086ae02bdc1c51caff5354f3eab073980d5d491f3c6c3d468107b1b7048dd210
+wiki_state_hash: d85064d4540be9a80124696e0a17d88b520c8499f60e31a1efc6c86475bdbab5
 ---
 
 # UiPath Inc. (PATH)
@@ -53,5 +52,5 @@ wiki_state_hash: 086ae02bdc1c51caff5354f3eab073980d5d491f3c6c3d468107b1b7048dd21
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: 5, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: IGV (0.20%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

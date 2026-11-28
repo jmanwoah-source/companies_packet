@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/watchlist
   - gate/approved
   - liquidity/tight
-wiki_state_hash: c36816e8786cb12e6aea56f35901f9330193b4ba78abf69115532c6b16e57d43
+wiki_state_hash: 07bafafbe915898daa5765b8b278b8e450e5f988a48e77a1235a1843d1cf25ad
 ---
 
 # Hut 8 Corp. (HUT)
@@ -54,4 +53,4 @@ wiki_state_hash: c36816e8786cb12e6aea56f35901f9330193b4ba78abf69115532c6b16e57d4
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.21%)
+- Constituent ETFs: None

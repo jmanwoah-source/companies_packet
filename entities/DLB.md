@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/rejected_convexity
-wiki_state_hash: 3e6ec1835404eb37031568f3786c749d56e13e7396f80c039bdabfa40a2b764a
+wiki_state_hash: 214f90c285e7e1355b28bfe5231a97bbff9953ee24aec04743be8a295892e805
 ---
 
 # Dolby Laboratories, Inc. (DLB)
@@ -53,5 +52,5 @@ wiki_state_hash: 3e6ec1835404eb37031568f3786c749d56e13e7396f80c039bdabfa40a2b764
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-17 (days: -11, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: IGV (0.13%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

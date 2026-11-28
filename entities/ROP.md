@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 8ef93ea03ee7f4224251466089498579a81eb7e65483829cc83d9859ea0dc793
+wiki_state_hash: 46fca12745339fd7f0a34640c4eb9281fb82f88875e7aac174feb99199eec2e4
 ---
 
 # Roper Technologies, Inc. (ROP)
@@ -53,5 +52,5 @@ wiki_state_hash: 8ef93ea03ee7f4224251466089498579a81eb7e65483829cc83d9859ea0dc79
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 59, tag: CLEAN_WINDOW)
-- Constituent ETFs: IGV (1.84%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

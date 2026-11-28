@@ -16,11 +16,10 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/small
   - tier/emerging_edge
   - gate/rejected_liquidity
-wiki_state_hash: 4b2ea10d09a880eb2ea6431849f1a7a3b2d3e7693b01bdf197a0c637ca099a50
+wiki_state_hash: a6842f893aa26d3787754bbcd6c26b9d17b6b897349613e394510a623ce648bc
 ---
 
 # Progress Software Corporation (PRGS)
@@ -52,5 +51,5 @@ wiki_state_hash: 4b2ea10d09a880eb2ea6431849f1a7a3b2d3e7693b01bdf197a0c637ca099a5
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-19 (days: 52, tag: CLEAN_WINDOW)
-- Constituent ETFs: IGV (0.07%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

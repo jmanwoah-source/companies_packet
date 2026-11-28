@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: ea21bae4cb35645e7f51b46db5d403c9acbd9bfcb6176398e48de6a08ced1fb0
+wiki_state_hash: c78be09e76f29856f8658ae27054b63c0448e4fc386c81e72db4cf2de4b9d500
 ---
 
 # Tenable Holdings, Inc. (TENB)
@@ -54,4 +53,4 @@ wiki_state_hash: ea21bae4cb35645e7f51b46db5d403c9acbd9bfcb6176398e48de6a08ced1fb
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.20%)
+- Constituent ETFs: None

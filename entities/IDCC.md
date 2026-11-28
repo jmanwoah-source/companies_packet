@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 502b42311d0c641caea1b4f5b45f1cfa7e123e236edb2374185764b8b948187b
+wiki_state_hash: 13f4e0c10007312b31ecb85d323005d581d70140f100fad79e813affadb04c46
 ---
 
 # InterDigital, Inc. (IDCC)
@@ -54,4 +53,4 @@ wiki_state_hash: 502b42311d0c641caea1b4f5b45f1cfa7e123e236edb2374185764b8b948187
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.25%)
+- Constituent ETFs: None

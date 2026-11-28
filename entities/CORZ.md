@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/watchlist
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 101913621e4a6607f05e3591c1b783c9ad1ab95f8e845de693f08cd9f1231967
+wiki_state_hash: 694fdf74047c57c402395e462df2bfed4551692591aaeb188bde45ca68bac758
 ---
 
 # Core Scientific, Inc. (CORZ)
@@ -54,4 +53,4 @@ wiki_state_hash: 101913621e4a6607f05e3591c1b783c9ad1ab95f8e845de693f08cd9f123196
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.13%)
+- Constituent ETFs: None

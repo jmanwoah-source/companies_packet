@@ -19,11 +19,12 @@ tags:
   - etf/grid
   - etf/qtum
   - etf/smh
+  - etf/xsd
   - mcap/mega_corridor
   - tier/watchlist
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 9d76701c34cc4458854259b343781c8a5074be657ff8f33f8c5c826e00a0fded
+wiki_state_hash: f81ea128847e6bfa4f009b78ec83c1cff3b3e4302ac0e728c83c860ea47421d2
 ---
 
 # Texas Instruments Incorporated (TXN)
@@ -55,7 +56,7 @@ wiki_state_hash: 9d76701c34cc4458854259b343781c8a5074be657ff8f33f8c5c826e00a0fde
 ## Catalyst & Constituent ETFs
 
 - Earnings: 2027-01-26 (days: 59, tag: CLEAN_WINDOW)
-- Constituent ETFs: SMH (6.34%), QTUM (1.45%), GRID (1.26%)
+- Constituent ETFs: SMH (6.34%), XSD (3.39%), QTUM (1.45%), GRID (1.26%)
 
 ## Adversarial Red Team
 

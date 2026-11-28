@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mega_corridor
   - tier/neutral
   - gate/approved
   - liquidity/normal
-wiki_state_hash: bb84a8c27ce783e87bf6ea730edcbc39f535faa4cfa1c8138d0214249f79a5ee
+wiki_state_hash: 1ae529e7f86e2e03429cf8c04c69e36c81826ea96516f1c36a67b25fb0a69baf
 ---
 
 # Fortinet, Inc. (FTNT)
@@ -53,4 +52,4 @@ wiki_state_hash: bb84a8c27ce783e87bf6ea730edcbc39f535faa4cfa1c8138d0214249f79a5e
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (3.20%)
+- Constituent ETFs: None

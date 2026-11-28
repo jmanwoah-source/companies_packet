@@ -17,12 +17,13 @@ related_links: []
 tags:
   - pillar/nextgen_compute
   - etf/qtum
+  - etf/xsd
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/watchlist
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 89d4de2f697f3389dbe4659c0cb8295f031e61f3472cec12eb4a22da724913ca
+wiki_state_hash: ff226f45832e8f932ef238ee3259222d9b80ace552ba5610a3e255ea6cbb4249
 ---
 
 # Lattice Semiconductor Corporation (LSCC)
@@ -54,7 +55,7 @@ wiki_state_hash: 89d4de2f697f3389dbe4659c0cb8295f031e61f3472cec12eb4a22da724913c
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (1.12%)
+- Constituent ETFs: XSD (2.80%), QTUM (1.12%)
 
 ## Adversarial Red Team
 

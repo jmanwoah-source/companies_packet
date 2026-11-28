@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/watchlist
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 942e6c9b19f4dcb8fce64dabe88f6b434ec47a9df96033f05d9e46603f23ee13
+wiki_state_hash: 19565907edf30a1edeefc90e5c8c21d045d4e49739ccc60035208eca10a15a15
 ---
 
 # Riot Platforms, Inc. (RIOT)
@@ -54,4 +53,4 @@ wiki_state_hash: 942e6c9b19f4dcb8fce64dabe88f6b434ec47a9df96033f05d9e46603f23ee1
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.22%)
+- Constituent ETFs: None

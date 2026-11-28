@@ -16,11 +16,10 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/small
   - tier/neutral
   - gate/rejected_convexity
-wiki_state_hash: 86bccbdd8247d47314d93e492556b7db00c61afe1beeecd7e25b4d511097f4e0
+wiki_state_hash: 4902fb25408d55a78c37dec7662c983d0bf114175af886ad30f269d987facbe6
 ---
 
 # Lightspeed Commerce Inc. (LSPD)
@@ -53,4 +52,4 @@ wiki_state_hash: 86bccbdd8247d47314d93e492556b7db00c61afe1beeecd7e25b4d511097f4e
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.05%)
+- Constituent ETFs: None

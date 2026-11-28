@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/blocked_earnings
-wiki_state_hash: b1ad729141a5848615b8492a0207de6f52dca961d287af1c0212b5b133a69af8
+wiki_state_hash: 668c219ae431692addf3612ec11892e661334ddecbebfc2fc989ca6f7bc72dd1
 ---
 
 # nCino, Inc. (NCNO)
@@ -53,5 +52,5 @@ wiki_state_hash: b1ad729141a5848615b8492a0207de6f52dca961d287af1c0212b5b133a69af
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: 3, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: IGV (0.09%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

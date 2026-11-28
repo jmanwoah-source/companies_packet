@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/rejected_liquidity
-wiki_state_hash: d306128d519fe0d7abaae08fab790d7124c60fe0a6019785fd71e9db37a59771
+wiki_state_hash: d72f8e6ceaccd32ba93d432689522f9db9a73f8c25a833d1b5bef96a1903d15e
 ---
 
 # Klaviyo, Inc. (KVYO)
@@ -54,4 +53,4 @@ wiki_state_hash: d306128d519fe0d7abaae08fab790d7124c60fe0a6019785fd71e9db37a5977
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.12%)
+- Constituent ETFs: None

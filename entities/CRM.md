@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mega_corridor
   - tier/neutral
   - gate/blocked_earnings
   - liquidity/tight
-wiki_state_hash: 679b0eb647d9e547e6c6ae1522632e2f4375826f49d4ddf38aa140beac5ea98c
+wiki_state_hash: 760921ff95df88d45a231b5da89c234371213770daffa70dcc391eab7c456e6a
 ---
 
 # Salesforce, Inc. (CRM)
@@ -52,5 +51,5 @@ wiki_state_hash: 679b0eb647d9e547e6c6ae1522632e2f4375826f49d4ddf38aa140beac5ea98
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: 4, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: IGV (3.87%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

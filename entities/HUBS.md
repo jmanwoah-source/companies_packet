@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 9d63b9a8f480275bb9c6faa5d55981d14e5cb1e1ad329616c61a007ad50f140b
+wiki_state_hash: 75ad6572f0c6af23a379eb1dcd511f80f4d85c7b2d64d91d893c4d3f1d46bbf0
 ---
 
 # HubSpot, Inc. (HUBS)
@@ -54,4 +53,4 @@ wiki_state_hash: 9d63b9a8f480275bb9c6faa5d55981d14e5cb1e1ad329616c61a007ad50f140
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.40%)
+- Constituent ETFs: None

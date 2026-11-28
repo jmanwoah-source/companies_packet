@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_convexity
-wiki_state_hash: 8f1535af941fb0f1581ac4530a55ba5ded0d79203ce818f5eb76d1f72d1582c5
+wiki_state_hash: d317fad849b43dc6cd2c2634e48cbab2256bd194bca82eb1d2960fb1667537d7
 ---
 
 # Q2 Holdings, Inc. (QTWO)
@@ -54,4 +53,4 @@ wiki_state_hash: 8f1535af941fb0f1581ac4530a55ba5ded0d79203ce818f5eb76d1f72d1582c
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.17%)
+- Constituent ETFs: None

@@ -18,11 +18,12 @@ tags:
   - pillar/semi_subsystems
   - etf/qtum
   - etf/smh
+  - etf/xsd
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 36635e90fe4eb06a00a559811a02c48d81d8016bf03a426a88ac4b57b18a1766
+wiki_state_hash: 933383b83769e0cba4f15d1d358782d231abb034c7ba497148d68ed03598cf62
 ---
 
 # ON Semiconductor Corporation (ON)
@@ -55,7 +56,7 @@ wiki_state_hash: 36635e90fe4eb06a00a559811a02c48d81d8016bf03a426a88ac4b57b18a176
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.86%), SMH (0.56%)
+- Constituent ETFs: XSD (2.89%), QTUM (0.86%), SMH (0.56%)
 
 ## Adversarial Red Team
 

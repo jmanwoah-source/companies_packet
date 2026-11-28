@@ -17,11 +17,12 @@ related_links: []
 tags:
   - pillar/physical_ai_robotics
   - etf/robo
+  - etf/xsd
   - mcap/small
   - tier/neutral
   - gate/rejected_convexity
   - liquidity/thin_risk
-wiki_state_hash: ca0ef7c3646b086e2f600cf2bd0cbab35d8e87e0f9390eb87dc86f9324cf3374
+wiki_state_hash: 6d46dc994cf1fb771fb1e19f2033b1089e1cbb55fae8c88a763c53fc5fbc2b1b
 ---
 
 # Ambarella, Inc. (AMBA)
@@ -54,4 +55,4 @@ wiki_state_hash: ca0ef7c3646b086e2f600cf2bd0cbab35d8e87e0f9390eb87dc86f9324cf337
 ## Catalyst & Constituent ETFs
 
 - Earnings: 2026-11-24 (days: -4, tag: CLEAN_WINDOW)
-- Constituent ETFs: ROBO (1.02%)
+- Constituent ETFs: XSD (1.70%), ROBO (1.02%)

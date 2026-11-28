@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/small
   - tier/watchlist
   - gate/approved
   - liquidity/normal
-wiki_state_hash: b28f3791a5e201f1ab1cb74074f5087c801e677ded39660fc72d8cb85852175a
+wiki_state_hash: cab74fd74dc3b84462859e4159ec61980aa0f365eb39b5dc7f36cb6837d54781
 ---
 
 # CleanSpark, Inc. (CLSK)
@@ -52,5 +51,5 @@ wiki_state_hash: b28f3791a5e201f1ab1cb74074f5087c801e677ded39660fc72d8cb85852175
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-24 (days: -4, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: IGV (0.05%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

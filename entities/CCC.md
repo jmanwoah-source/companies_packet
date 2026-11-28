@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_convexity
-wiki_state_hash: 530d97ac9873008482312ff2ac29d15c4f9600634987215efa56110b6be298e7
+wiki_state_hash: 4bf2fa5d8a0a85bf438386b68fc9c4dc8b3322f66b3c00707b9d232a6c03d321
 ---
 
 # CCC Intelligent Solutions Holdings Inc. (CCC)
@@ -54,4 +53,4 @@ wiki_state_hash: 530d97ac9873008482312ff2ac29d15c4f9600634987215efa56110b6be298e
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.16%)
+- Constituent ETFs: None

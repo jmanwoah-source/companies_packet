@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/watchlist
   - gate/approved
   - liquidity/tight
-wiki_state_hash: bd75a64ace04df1bb9e2f9521baf9e06c56504c7ba1f819c78b33c4d60981102
+wiki_state_hash: ced510d1519a53771d4669d58b2570e3d5ac254ce1aadd7dbb03254b0905525b
 ---
 
 # Circle Internet Group (CRCL)
@@ -54,4 +53,4 @@ wiki_state_hash: bd75a64ace04df1bb9e2f9521baf9e06c56504c7ba1f819c78b33c4d6098110
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.37%)
+- Constituent ETFs: None

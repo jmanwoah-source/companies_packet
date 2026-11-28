@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_liquidity
-wiki_state_hash: 8c928f0f739e4d97ad0cb4912ab4ee3f2091c95ec5784af4167deca81d6f9d23
+wiki_state_hash: 14dfb00faebe882d379279b112e50b7ef22e1a17aa9140c734172ac0d41a551c
 ---
 
 # Life360, Inc. (LIF)
@@ -53,5 +52,5 @@ wiki_state_hash: 8c928f0f739e4d97ad0cb4912ab4ee3f2091c95ec5784af4167deca81d6f9d2
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-09 (days: -19, tag: CLEAN_WINDOW)
-- Constituent ETFs: IGV (0.12%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None

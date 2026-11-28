@@ -16,12 +16,11 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_convexity
-wiki_state_hash: 55ba994a600dc489f09a8f8c32226a02207b8a428afbe8b26cce387c959a552c
+wiki_state_hash: c0df19b378553b70e9ceac0c588786d253ac4a3c2ac3e1309fbc41db2420ec03
 ---
 
 # Intapp, Inc. (INTA)
@@ -54,4 +53,4 @@ wiki_state_hash: 55ba994a600dc489f09a8f8c32226a02207b8a428afbe8b26cce387c959a552
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.09%)
+- Constituent ETFs: None

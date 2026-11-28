@@ -3,11 +3,11 @@ hub_type: pillar
 hub_id: HUB_DEFENSE
 pillar: DEFENSE
 benchmark: SHLD
-entity_count: 32
+entity_count: 46
 tags:
   - hub/pillar
   - pillar/defense
-wiki_state_hash: a2e8dce8e027510c35b1e49de4fef8e510573b69d5b2186452ca8fc562ae32a5
+wiki_state_hash: 9dd8ce409dc2756d00d28145604b4fd67acd63c16160dd543a7c69939140fb97
 ---
 
 # Defense & Aerospace (HUB_DEFENSE)
@@ -23,29 +23,46 @@ wiki_state_hash: a2e8dce8e027510c35b1e49de4fef8e510573b69d5b2186452ca8fc562ae32a
 | Ticker | Net Score | Gate | Liquidity | Sweet Spot |
 |---|---|---|---|---|
 | [[UMAC]] | 85.40 | APPROVED | THIN_RISK | No |
+| [[HWM]] | 78.52 | UNSCANNED | N/A | No |
 | [[AMTM]] | 73.59 | APPROVED | NORMAL | Yes |
+| [[ATRO]] | 64.09 | UNSCANNED | N/A | Yes |
 
 ## MIRAGE_SHORT Setups
 
 | Ticker | Net Score | Gate | Liquidity | Sweet Spot |
 |---|---|---|---|---|
 | [[RCAT]] | -84.90 | APPROVED | TIGHT | No |
+| [[FTAI]] | -79.53 | UNSCANNED | N/A | Yes |
 | [[LUNR]] | -76.61 | APPROVED | THIN_RISK | Yes |
+| [[YSS]] | -70.95 | NOTE_EARNINGS | N/A | No |
 
-## All Entities (32)
+## All Entities (46)
 
+- [[AADX]] — NEUTRAL (net -49.09, NOTE_EARNINGS)
 - [[ACHR]] — NEUTRAL (net 23.59, REJECTED_CONVEXITY)
 - [[AIRO]] — NEUTRAL (net 18.35, REJECTED_CONVEXITY)
 - [[AMTM]] — GOLDEN (net 73.59, APPROVED)
+- [[ARXS]] — NEUTRAL (net -41.15, UNSCANNED)
+- [[ASTS]] — NEUTRAL (net -36.91, UNSCANNED)
+- [[ATRO]] — GOLDEN (net 64.09, UNSCANNED)
 - [[AVAV]] — NEUTRAL (net -56.91, APPROVED)
+- [[AVEX]] — NEUTRAL (net -45.20, UNSCANNED)
+- [[AXON]] — NEUTRAL (net -23.34, UNSCANNED)
+- [[BA]] — NEUTRAL (net -56.27, UNSCANNED)
 - [[BBAI]] — NEUTRAL (net -8.84, REJECTED_CONVEXITY)
+- [[BETA]] — NEUTRAL (net -32.53, UNSCANNED)
 - [[BKSY]] — NEUTRAL (net -32.34, REJECTED_LIQUIDITY)
 - [[BWXT]] — NEUTRAL (net -3.37, REJECTED_LIQUIDITY)
 - [[CACI]] — NEUTRAL (net 20.98, REJECTED_LIQUIDITY)
+- [[CDRE]] — NEUTRAL (net -13.71, UNSCANNED)
 - [[ESLT]] — NEUTRAL (net -11.55, REJECTED_CONVEXITY)
 - [[FEIM]] — NEUTRAL (net 8.08, REJECTED_LIQUIDITY)
+- [[FTAI]] — MIRAGE_SHORT (net -79.53, UNSCANNED)
 - [[GD]] — NEUTRAL (net 33.65, REJECTED_LIQUIDITY)
+- [[HAWK]] — NEUTRAL (net -28.01, UNSCANNED)
 - [[HII]] — NEUTRAL (net 31.19, REJECTED_LIQUIDITY)
+- [[HONA]] — EMERGING_EDGE (net 57.83, UNSCANNED)
+- [[HWM]] — GOLDEN (net 78.52, UNSCANNED)
 - [[IRDM]] — NEUTRAL (net -0.64, REJECTED_CONVEXITY)
 - [[KRMN]] — NEUTRAL (net -14.25, REJECTED_LIQUIDITY)
 - [[KTOS]] — NEUTRAL (net 25.56, APPROVED)
@@ -66,3 +83,4 @@ wiki_state_hash: a2e8dce8e027510c35b1e49de4fef8e510573b69d5b2186452ca8fc562ae32a
 - [[TLS]] — NEUTRAL (net -16.92, REJECTED_LIQUIDITY)
 - [[UMAC]] — GOLDEN (net 85.40, APPROVED)
 - [[VOYG]] — NEUTRAL (net -34.77, REJECTED_LIQUIDITY)
+- [[YSS]] — MIRAGE_SHORT (net -70.95, NOTE_EARNINGS)

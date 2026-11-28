@@ -9,14 +9,15 @@ tags:
   - etf/dtcr
   - etf/qtum
   - etf/smh
-wiki_state_hash: 318254c100ee42353b852467d0025238fcbff4843936e8d0db77cda599e888b7
+  - etf/xsd
+wiki_state_hash: d75ae1e41c5afcbd53659d4fe7b5026f4fa0b54117cb93f7ff62e28bdc5cb01f
 ---
 
 # Mega-Cap Catalyst Hub: Broadcom Inc (AVGO)
 
 - Role: Upstream / sector catalyst bellwether (not scored in $500M-$300B entity set)
 - Primary Pillar Hub: [[HUB_SEMI_SUBSYSTEMS]]
-- ETF Benchmark Weights: SMH (6.42%), DTCR (1.89%), QTUM (1.22%)
+- ETF Benchmark Weights: SMH (6.42%), XSD (2.71%), DTCR (1.89%), QTUM (1.22%)
 
 ## Linked Corridor Entities
 

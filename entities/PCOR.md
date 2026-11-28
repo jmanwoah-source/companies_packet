@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/watchlist
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 8589d1123cd2a0b24289d890e5b018eefed558917315b7921f25e51d038940b4
+wiki_state_hash: 017a3f6924b3fdde78fd8876a6a4b75f5519f88542676595eec05d3bf157f0e3
 ---
 
 # Procore Technologies, Inc. (PCOR)
@@ -54,4 +53,4 @@ wiki_state_hash: 8589d1123cd2a0b24289d890e5b018eefed558917315b7921f25e51d038940b
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.35%)
+- Constituent ETFs: None

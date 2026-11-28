@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - etf/robo
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/rejected_convexity
-wiki_state_hash: 5a862af1e7218ad55e47b2aefdd30c2fbfb7e8705a567167647b3f808724a8b0
+wiki_state_hash: ff7d3d237b0493f5df44e1dcd2448e7f70e952b0eba5d922cdc8a190c5a0b7af
 ---
 
 # PTC Inc. (PTC)
@@ -55,4 +54,4 @@ wiki_state_hash: 5a862af1e7218ad55e47b2aefdd30c2fbfb7e8705a567167647b3f808724a8b
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: ROBO (2.14%), IGV (0.82%)
+- Constituent ETFs: ROBO (2.14%)

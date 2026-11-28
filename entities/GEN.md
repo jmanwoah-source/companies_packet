@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 2fbe7ea5b9d5f23e8c6a7c6787bd9d0dcd21f7d92feba72522267a94d9db451e
+wiki_state_hash: 4416c31e97987d3627a2e78f3787bf4460fb3798a80b3a9302858fe0013ce4dd
 ---
 
 # Gen Digital Inc. (GEN)
@@ -54,7 +53,7 @@ wiki_state_hash: 2fbe7ea5b9d5f23e8c6a7c6787bd9d0dcd21f7d92feba72522267a94d9db451
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: IGV (0.62%)
+- Constituent ETFs: None
 
 ## Adversarial Red Team
 

@@ -16,13 +16,12 @@ pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
-  - etf/igv
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/blocked_earnings
   - liquidity/thin_risk
-wiki_state_hash: f3231a0137071a766476247db262be79c24441f0242ac18876d6b8e1166d2bd0
+wiki_state_hash: cb56cd5aa5dcd25b7dabecb2c7937e1342ba12f6016d7067001de3b285c3f225
 ---
 
 # GitLab Inc. (GTLB)
@@ -53,5 +52,5 @@ wiki_state_hash: f3231a0137071a766476247db262be79c24441f0242ac18876d6b8e1166d2bd
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: 3, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: IGV (0.26%)
+- Earnings: None scheduled in window
+- Constituent ETFs: None
