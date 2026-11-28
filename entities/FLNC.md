@@ -20,7 +20,7 @@ tags:
   - mcap/small
   - tier/mirage_short
   - gate/note_low_liq
-wiki_state_hash: 7145b36fd39fa9920154f2612e36f12023c4098ba6c41c8bd4d72a9289328975
+wiki_state_hash: 6f9a2af26b042538bbb787b4d32466cd13422198ed8c8706797078bc34901f8e
 ---
 
 # Fluence Energy, Inc. (FLNC)
@@ -54,3 +54,13 @@ wiki_state_hash: 7145b36fd39fa9920154f2612e36f12023c4098ba6c41c8bd4d72a928932897
 
 - Earnings: 2026-11-23 (days: -5, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.06%)
+
+## Adversarial Red Team
+
+| Field | Value |
+|---|---|
+| As-Of / Direction | 2026-11-28 / PUT |
+| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
+| 10-K Corpus / Degraded | 12000 chars / No |
+| Primary Risk | No bear-trap indicators. AltmanZ 1.01 and PiotroskiF 0/9 confirm severe fundamental fragility and operational distress. |
+| Tribunal Summary | Fundamentals are abysmal (Piotroski 0/9). Risks include supply chain disruption and IP litigation. No evidence of a turnaround floor, strong cash balance, or backlog surge to support a short squeeze. |

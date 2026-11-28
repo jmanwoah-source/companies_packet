@@ -22,7 +22,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/normal
-wiki_state_hash: aa79c1844ee9017864ea8ebb9121105d29260e3566586274ee06fe446a78a844
+wiki_state_hash: 0c73a9b975ce22fdcd365d27f0b7e08f2cb7d7f7b55d54104f04aba6581d2605
 ---
 
 # Ouster, Inc. (OUST)
@@ -61,7 +61,7 @@ wiki_state_hash: aa79c1844ee9017864ea8ebb9121105d29260e3566586274ee06fe446a78a84
 | Field | Value |
 |---|---|
 | As-Of / Direction | 2026-11-28 / PUT |
-| Triage / Kill Risk / Score Adj | CAUTION / 55% / -5.0 |
+| Triage / Kill Risk / Score Adj | FAIL / 45% / -5.0 |
 | 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | AltmanZ=12.13 indicates a fortress balance sheet, contradicting the distress thesis. High cash reserves provide a fundamental floor, increasing the risk of a short squeeze or valuation rebound despite ongoing losses. |
-| Tribunal Summary | The PUT thesis relies on financial distress, but Ouster's AltmanZ of 12.13 signals extreme financial safety. This fortress balance sheet negates the distress catalyst, creating a significant bear-trap risk where the stock may hold firm or rebound due to lack of bankruptcy risk. |
+| Primary Risk | Fortress balance sheet (AltmanZ 12.13) provides liquidity cushion against short-term distress, mitigating immediate bankruptcy risk despite heavy cash burn. |
+| Tribunal Summary | While fundamentals are weak (losses, deficit), the extremely high AltmanZ score (12.13) indicates a 'fortress' balance sheet. This creates a bear-trap risk as the company has sufficient liquidity to survive without immediate dilution or bankruptcy, potentially supporting the stock price despite poor operational metrics. |

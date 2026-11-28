@@ -21,7 +21,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 7297ceb2881f48a99e2ea531aa345f1352d6236a0520c60988cfea3c04eda4d3
+wiki_state_hash: 921899a50bd62a837bb4fe63dbe3a66be13d9d756a83d7f5efe18a650a006fe9
 ---
 
 # FTAI Aviation Ltd. (FTAI)
@@ -54,3 +54,13 @@ wiki_state_hash: 7297ceb2881f48a99e2ea531aa345f1352d6236a0520c60988cfea3c04eda4d
 
 - Earnings: None scheduled in window
 - Constituent ETFs: None
+
+## Adversarial Red Team
+
+| Field | Value |
+|---|---|
+| As-Of / Direction | 2026-11-28 / PUT |
+| Triage / Kill Risk / Score Adj | CAUTION / 45% / -2.0 |
+| 10-K Corpus / Degraded | 12000 chars / No |
+| Primary Risk | Fortress balance sheet (AltmanZ 4.31) provides downside cushion. Russian asset exposure creates uncertainty but also potential for distressed asset sales. Weak fundamentals (P/F 2) support bearish view. |
+| Tribunal Summary | FTAI's strong balance sheet (AltmanZ 4.31) contradicts typical distress thesis. However, PiotroskiF of 2 indicates poor operational quality. The trapped Russian assets (8 aircraft, 17 engines) pose a significant liquidity and valuation risk, potentially limiting downside or causing volatility, but do not constitute a 'turnaround' catalyst. The thin liquidity and high IV suggest market is pricing i |

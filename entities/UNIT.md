@@ -20,7 +20,7 @@ tags:
   - mcap/small
   - tier/mirage_short
   - gate/note_convexity
-wiki_state_hash: 6d3c39b9cbd6720219d2c26518d685e4cb3e3fb905a60d580446fca885ecf720
+wiki_state_hash: 7346151509ff155280d8694b8572fc3ac67ba71ef9d92c9111c292198da45443
 ---
 
 # Uniti Group Inc. (UNIT)
@@ -54,3 +54,13 @@ wiki_state_hash: 6d3c39b9cbd6720219d2c26518d685e4cb3e3fb905a60d580446fca885ecf72
 
 - Earnings: 2026-11-09 (days: -19, tag: CLEAN_WINDOW)
 - Constituent ETFs: DTCR (1.74%)
+
+## Adversarial Red Team
+
+| Field | Value |
+|---|---|
+| As-Of / Direction | 2026-11-28 / PUT |
+| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
+| 10-K Corpus / Degraded | 12000 chars / No |
+| Primary Risk | No bear traps. Extreme distress (AltmanZ 0.05), massive debt burden ($9.5B), and competitive churn risks confirm PUT thesis. No rebound floor. |
+| Tribunal Summary | Put thesis strongly supported by severe financial distress (AltmanZ 0.05), high leverage ($9.5B debt), and competitive headwinds. No evidence of turnaround or fortress balance sheet. |

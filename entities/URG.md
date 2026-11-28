@@ -20,7 +20,7 @@ tags:
   - mcap/small
   - tier/mirage_short
   - gate/note_convexity
-wiki_state_hash: f6bae81bf795557042e4ef4fc77eb93646c35056b7770f58ceb62f89048c7501
+wiki_state_hash: b460f6f3fa48b688d38762715f729a29b310ba14ce9ba5b1a68dbb9423e16118
 ---
 
 # Ur-Energy Inc. (URG)
@@ -54,3 +54,13 @@ wiki_state_hash: f6bae81bf795557042e4ef4fc77eb93646c35056b7770f58ceb62f89048c750
 
 - Earnings: 2026-11-09 (days: -19, tag: CLEAN_WINDOW)
 - Constituent ETFs: URA (0.26%)
+
+## Adversarial Red Team
+
+| Field | Value |
+|---|---|
+| As-Of / Direction | 2026-11-28 / PUT |
+| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
+| 10-K Corpus / Degraded | 12000 chars / No |
+| Primary Risk | No bear traps. High distress (AltmanZ -2.37), weak fundamentals (PiotroskiF 2), and explicit risk of failing to secure future sales contracts confirm PUT thesis fragility. |
+| Tribunal Summary | PUT thesis strongly supported by financial distress (AltmanZ -2.37) and weak fundamentals (PiotroskiF 2). Risks include inability to secure term sales contracts and high competition. No fortress cash or backlog inflection to trigger short squeeze. |
