@@ -2,9 +2,9 @@
 ticker: NRGV
 name: "Energy Vault Holdings, Inc."
 pillar: ENERGY_MATERIALS
-tier: WATCHLIST
-net_score: -77.33
-quant_composite_score: 11.33
+tier: MIRAGE_SHORT
+net_score: -80.12
+quant_composite_score: 9.94
 market_cap: 586489159.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -18,9 +18,9 @@ tags:
   - pillar/energy_materials
   - etf/grid
   - mcap/small
-  - tier/watchlist
+  - tier/mirage_short
   - gate/note_low_liq
-wiki_state_hash: 5567e5493863a92f6a6dabb62cf937e9fb9a48658ad1c38a2655ab957e9c9314
+wiki_state_hash: f5d5f851bbfe2e0a88010d981359c145cb9b05a3249d15fe367eb6f2919bf98c
 ---
 
 # Energy Vault Holdings, Inc. (NRGV)
@@ -30,13 +30,13 @@ wiki_state_hash: 5567e5493863a92f6a6dabb62cf937e9fb9a48658ad1c38a2655ab957e9c931
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -77.33 / 11.33 |
+| Tier | MIRAGE_SHORT |
+| Net Score / Quant Composite | -80.12 / 9.94 |
 | Market Cap | $586.5M (Sweet Spot $2B-$80B: No) |
 | Price | 3.18 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.074 / 0.948 |
+| Bull / Bear Edge | 0.048 / 0.984 |
 
 ## 45-DTE Options Surface
 
@@ -54,3 +54,13 @@ wiki_state_hash: 5567e5493863a92f6a6dabb62cf937e9fb9a48658ad1c38a2655ab957e9c931
 
 - Earnings: 2026-11-10 (days: -18, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.06%)
+
+## Adversarial Red Team
+
+| Field | Value |
+|---|---|
+| As-Of / Direction | 2026-11-28 / PUT |
+| Triage / Kill Risk / Score Adj | CAUTION / 15% / +5.0 |
+| 10-K Corpus / Degraded | 5482 chars / No |
+| Primary Risk | No fortress balance sheet or rebound catalysts. Distress confirmed by tariff cancellations and supply chain fragility. No bear-trap indicators present. |
+| Tribunal Summary | PUT thesis reinforced by AltmanZ -0.80 and explicit risk of project cancellations due to tariffs. No evidence of liquidity fortress, backlog inflection, or short-squeeze mechanics. |

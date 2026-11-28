@@ -3,8 +3,8 @@ ticker: ESTC
 name: "Elastic N.V."
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 38.2
-quant_composite_score: 69.1
+net_score: 41.39
+quant_composite_score: 70.69
 market_cap: 8908337594.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/emerging_edge
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 946bf06836f4f8d22ccb3cd897191fafffada08b265fef2de514c32332d4101f
+wiki_state_hash: bc65a50c48519e136e87f3194ca5d35ff0a12fc83060192787bdc136cd486c95
 ---
 
 # Elastic N.V. (ESTC)
@@ -33,12 +33,12 @@ wiki_state_hash: 946bf06836f4f8d22ccb3cd897191fafffada08b265fef2de514c32332d4101
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 38.20 / 69.10 |
+| Net Score / Quant Composite | 41.39 / 70.69 |
 | Market Cap | $8.91B (Sweet Spot $2B-$80B: Yes) |
 | Price | 84.28 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.701 / 0.359 |
+| Bull / Bear Edge | 0.716 / 0.341 |
 
 ## 45-DTE Options Surface
 

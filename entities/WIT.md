@@ -2,9 +2,9 @@
 ticker: WIT
 name: "Wipro Limited"
 pillar: NEXTGEN_COMPUTE
-tier: NEUTRAL
-net_score: 8.98
-quant_composite_score: 54.49
+tier: EMERGING_EDGE
+net_score: 42.62
+quant_composite_score: 71.31
 market_cap: 21865807427.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -19,9 +19,9 @@ tags:
   - etf/qtum
   - mcap/large
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
+  - tier/emerging_edge
   - gate/note_convexity
-wiki_state_hash: 80ae42d6a5e5c601de98875ed19062632192df4e5b2c567c01d3e339cdefc0a5
+wiki_state_hash: 5464f94fe9149e7078440de3c1e9208e5da5c96072947e19005dc9424b22348f
 ---
 
 # Wipro Limited (WIT)
@@ -31,13 +31,13 @@ wiki_state_hash: 80ae42d6a5e5c601de98875ed19062632192df4e5b2c567c01d3e339cdefc0a
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 8.98 / 54.49 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 42.62 / 71.31 |
 | Market Cap | $21.87B (Sweet Spot $2B-$80B: Yes) |
 | Price | 2.21 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.475 / 0.398 |
+| Bull / Bear Edge | 0.606 / 0.219 |
 
 ## 45-DTE Options Surface
 

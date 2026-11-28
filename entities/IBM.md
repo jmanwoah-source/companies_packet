@@ -3,8 +3,8 @@ ticker: IBM
 name: "International Business Machines Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -23.23
-quant_composite_score: 38.39
+net_score: -25.12
+quant_composite_score: 37.44
 market_cap: 234465569304.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/normal
-wiki_state_hash: c2795df24e914da7a5ab09d3d7b0c59c6ac14937716ad3ce6b2d3a3ae88d9471
+wiki_state_hash: 22de906cc0e7ca95b7d2724265ec0894d0f59c4a9c662bd2714e37b4e5e3619f
 ---
 
 # International Business Machines Corporation (IBM)
@@ -33,12 +33,12 @@ wiki_state_hash: c2795df24e914da7a5ab09d3d7b0c59c6ac14937716ad3ce6b2d3a3ae88d947
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -23.23 / 38.39 |
+| Net Score / Quant Composite | -25.12 / 37.44 |
 | Market Cap | $234.47B (Sweet Spot $2B-$80B: No) |
 | Price | 248.08 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.358 / 0.559 |
+| Bull / Bear Edge | 0.351 / 0.569 |
 
 ## 45-DTE Options Surface
 

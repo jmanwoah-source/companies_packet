@@ -2,9 +2,9 @@
 ticker: EMR
 name: "Emerson Electric Co."
 pillar: ENERGY_MATERIALS
-tier: EMERGING_EDGE
-net_score: 40.21
-quant_composite_score: 70.1
+tier: NEUTRAL
+net_score: 15.6
+quant_composite_score: 57.8
 market_cap: 89032294000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -19,10 +19,10 @@ tags:
   - etf/grid
   - etf/robo
   - mcap/mega_corridor
-  - tier/emerging_edge
+  - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 1b8dbd354e2d61a8e0b7cb2d3b95088f03cdd2b31028320af6a4ab9637527cae
+wiki_state_hash: 56d07832924d85c2bfe28fd5c5b81a2cf62dd97292b607f84451ebaf6e1e6ddd
 ---
 
 # Emerson Electric Co. (EMR)
@@ -32,13 +32,13 @@ wiki_state_hash: 1b8dbd354e2d61a8e0b7cb2d3b95088f03cdd2b31028320af6a4ab9637527ca
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 40.21 / 70.10 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 15.60 / 57.80 |
 | Market Cap | $89.03B (Sweet Spot $2B-$80B: No) |
 | Price | 162.29 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.683 / 0.321 |
+| Bull / Bear Edge | 0.585 / 0.451 |
 
 ## 45-DTE Options Surface
 

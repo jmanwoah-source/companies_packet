@@ -2,9 +2,9 @@
 ticker: NOVT
 name: "Novanta Inc."
 pillar: PHYSICAL_AI_ROBOTICS
-tier: NEUTRAL
-net_score: -55.91
-quant_composite_score: 22.05
+tier: WATCHLIST
+net_score: -68.07
+quant_composite_score: 15.97
 market_cap: 4414567382.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -19,9 +19,9 @@ tags:
   - etf/robo
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
+  - tier/watchlist
   - gate/note_low_liq
-wiki_state_hash: 4b13b048b92b2a7d0067403c6475e5aca6d72d94f58f0d9f3cc7d480e3f23439
+wiki_state_hash: e4e6d2a24e01f71a9af88825cd3901c363fb5027f44f4b15bb1a8675cb993992
 ---
 
 # Novanta Inc. (NOVT)
@@ -31,13 +31,13 @@ wiki_state_hash: 4b13b048b92b2a7d0067403c6475e5aca6d72d94f58f0d9f3cc7d480e3f2343
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -55.91 / 22.05 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -68.07 / 15.97 |
 | Market Cap | $4.41B (Sweet Spot $2B-$80B: Yes) |
 | Price | 116.72 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.237 / 0.774 |
+| Bull / Bear Edge | 0.159 / 0.865 |
 
 ## 45-DTE Options Surface
 

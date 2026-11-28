@@ -3,8 +3,8 @@ ticker: FCEL
 name: "FuelCell Energy, Inc."
 pillar: ENERGY_MATERIALS
 tier: WATCHLIST
-net_score: -78.56
-quant_composite_score: 10.72
+net_score: -79.11
+quant_composite_score: 10.45
 market_cap: 639633568.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -19,7 +19,7 @@ tags:
   - mcap/small
   - tier/watchlist
   - gate/note_low_liq
-wiki_state_hash: e07be8d635da8ab83f8eddb0320015432d8a85b79d9d9969f3e3011b0a2a04b8
+wiki_state_hash: daebcc3a237418ed8c3c89ec0a2d3166f8635ff7c426bfd371464e5e6570c183
 ---
 
 # FuelCell Energy, Inc. (FCEL)
@@ -30,12 +30,12 @@ wiki_state_hash: e07be8d635da8ab83f8eddb0320015432d8a85b79d9d9969f3e3011b0a2a04b
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -78.56 / 10.72 |
+| Net Score / Quant Composite | -79.11 / 10.45 |
 | Market Cap | $639.6M (Sweet Spot $2B-$80B: No) |
 | Price | 8.00 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.098 / 0.999 |
+| Bull / Bear Edge | 0.093 / 1.006 |
 
 ## 45-DTE Options Surface
 

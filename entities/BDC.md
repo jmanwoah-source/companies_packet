@@ -3,8 +3,8 @@ ticker: BDC
 name: "Belden Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -47.16
-quant_composite_score: 26.42
+net_score: -40.91
+quant_composite_score: 29.54
 market_cap: 4033556000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: 2b065314e5ef08382a99416c44855451ab821bc672d98d4e8a535455ff4df0d9
+wiki_state_hash: edc247b016bf108926d45aeaaea2cf3f6a3ec92f7eb5ac492d6c51949bfaad9f
 ---
 
 # Belden Inc. (BDC)
@@ -32,12 +32,12 @@ wiki_state_hash: 2b065314e5ef08382a99416c44855451ab821bc672d98d4e8a535455ff4df0d
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -47.16 / 26.42 |
+| Net Score / Quant Composite | -40.91 / 29.54 |
 | Market Cap | $4.03B (Sweet Spot $2B-$80B: Yes) |
 | Price | 103.16 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.259 / 0.694 |
+| Bull / Bear Edge | 0.287 / 0.656 |
 
 ## 45-DTE Options Surface
 

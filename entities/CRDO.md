@@ -3,8 +3,8 @@ ticker: CRDO
 name: "Credo Technology Group Holding Ltd"
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 49.94
-quant_composite_score: 74.97
+net_score: 53.55
+quant_composite_score: 76.77
 market_cap: 21721603163.0
 execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
@@ -22,7 +22,7 @@ tags:
   - tier/emerging_edge
   - gate/note_earnings
   - liquidity/normal
-wiki_state_hash: affc69bb167d0cb152d81b040dae6a2ecd7d691e51c89dd9e70089678793ef2a
+wiki_state_hash: 468ea04453fc55cc1740b9e5b43c2fe8f602d39b7c95dfdec88d2a06835a03a8
 ---
 
 # Credo Technology Group Holding Ltd (CRDO)
@@ -33,12 +33,12 @@ wiki_state_hash: affc69bb167d0cb152d81b040dae6a2ecd7d691e51c89dd9e70089678793ef2
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 49.94 / 74.97 |
+| Net Score / Quant Composite | 53.55 / 76.77 |
 | Market Cap | $21.72B (Sweet Spot $2B-$80B: Yes) |
 | Price | 115.57 |
 | Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.790 / 0.324 |
+| Bull / Bear Edge | 0.810 / 0.302 |
 
 ## 45-DTE Options Surface
 

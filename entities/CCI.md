@@ -3,8 +3,8 @@ ticker: CCI
 name: "Crown Castle Inc."
 pillar: AI_INFRA
 tier: WATCHLIST
-net_score: -63.93
-quant_composite_score: 18.04
+net_score: -63.09
+quant_composite_score: 18.45
 market_cap: 35825516114.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/watchlist
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 95ff068eb2bf1d567f59b31f176b5bfe44cd8e5d199391e2356dab4f8a4e35c6
+wiki_state_hash: 8cece05687d979a760db834a0847edbfb488ea6902d49139c49b4948497d0ef4
 ---
 
 # Crown Castle Inc. (CCI)
@@ -33,12 +33,12 @@ wiki_state_hash: 95ff068eb2bf1d567f59b31f176b5bfe44cd8e5d199391e2356dab4f8a4e35c
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -63.93 / 18.04 |
+| Net Score / Quant Composite | -63.09 / 18.45 |
 | Market Cap | $35.83B (Sweet Spot $2B-$80B: Yes) |
 | Price | 84.20 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.193 / 0.836 |
+| Bull / Bear Edge | 0.198 / 0.830 |
 
 ## 45-DTE Options Surface
 

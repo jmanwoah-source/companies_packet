@@ -3,8 +3,8 @@ ticker: HONA
 name: "Honeywell Aerospace Inc"
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 60.92
-quant_composite_score: 80.46
+net_score: 60.73
+quant_composite_score: 80.37
 market_cap: 53134534708.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/emerging_edge
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 4c896292730ecae0245ada0cba0cb05a17a5e2a684cad9183d42fba6882c859a
+wiki_state_hash: 6954be7ee77e65db8f07cd6ddd5c871410c8c76cd527f40fa93e90d2dfd9d846
 ---
 
 # Honeywell Aerospace Inc (HONA)
@@ -33,12 +33,12 @@ wiki_state_hash: 4c896292730ecae0245ada0cba0cb05a17a5e2a684cad9183d42fba6882c859
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 60.92 / 80.46 |
+| Net Score / Quant Composite | 60.73 / 80.37 |
 | Market Cap | $53.13B (Sweet Spot $2B-$80B: Yes) |
 | Price | 167.60 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.860 / 0.258 |
+| Bull / Bear Edge | 0.859 / 0.260 |
 
 ## 45-DTE Options Surface
 

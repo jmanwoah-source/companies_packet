@@ -3,8 +3,8 @@ ticker: NOK
 name: "Nokia Oyj"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -35.79
-quant_composite_score: 32.11
+net_score: -24.17
+quant_composite_score: 37.91
 market_cap: 42894731992.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: b214d60407be1e5c34821fb0b84cd62cb897f7a08acf29a4c83a038c0a30f0df
+wiki_state_hash: 9107d65fe14bc4923d4b6e32cfa2e5d65206a6be22be240b50593405322f5a0f
 ---
 
 # Nokia Oyj (NOK)
@@ -33,12 +33,12 @@ wiki_state_hash: b214d60407be1e5c34821fb0b84cd62cb897f7a08acf29a4c83a038c0a30f0d
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -35.79 / 32.11 |
+| Net Score / Quant Composite | -24.17 / 37.91 |
 | Market Cap | $42.89B (Sweet Spot $2B-$80B: Yes) |
 | Price | 7.58 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.203 / 0.521 |
+| Bull / Bear Edge | 0.245 / 0.455 |
 
 ## 45-DTE Options Surface
 

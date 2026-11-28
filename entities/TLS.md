@@ -3,8 +3,8 @@ ticker: TLS
 name: "Telos Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -18.58
-quant_composite_score: 40.71
+net_score: -30.74
+quant_composite_score: 34.63
 market_cap: 631648470.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -20,7 +20,7 @@ tags:
   - mcap/small
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: d17dae859bebae71ff2fd8394ef45a2260758b4732eeefe347ac783fb3cb7f36
+wiki_state_hash: 17dd106d1a7019e03fe4ca355266a9f96939cc9377fbb3e8922c20a0a3ad0fbe
 ---
 
 # Telos Corporation (TLS)
@@ -31,12 +31,12 @@ wiki_state_hash: d17dae859bebae71ff2fd8394ef45a2260758b4732eeefe347ac783fb3cb7f3
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -18.58 / 40.71 |
+| Net Score / Quant Composite | -30.74 / 34.63 |
 | Market Cap | $631.6M (Sweet Spot $2B-$80B: No) |
 | Price | 8.59 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.411 / 0.571 |
+| Bull / Bear Edge | 0.360 / 0.630 |
 
 ## 45-DTE Options Surface
 

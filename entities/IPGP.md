@@ -3,8 +3,8 @@ ticker: IPGP
 name: "IPG Photonics Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: EMERGING_EDGE
-net_score: 51.97
-quant_composite_score: 75.98
+net_score: 47.69
+quant_composite_score: 73.85
 market_cap: 2707343437.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: 935c000c4eaa5293410d32b9d37798b5eb58d85cf147b94470e791da08537ecf
+wiki_state_hash: 697e2b425361850642a17640cf3dc1e55bbddd58cabda41005ab3242b7e035ae
 ---
 
 # IPG Photonics Corporation (IPGP)
@@ -32,12 +32,12 @@ wiki_state_hash: 935c000c4eaa5293410d32b9d37798b5eb58d85cf147b94470e791da08537ec
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 51.97 / 75.98 |
+| Net Score / Quant Composite | 47.69 / 73.85 |
 | Market Cap | $2.71B (Sweet Spot $2B-$80B: Yes) |
 | Price | 63.69 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.711 / 0.221 |
+| Bull / Bear Edge | 0.688 / 0.247 |
 
 ## 45-DTE Options Surface
 

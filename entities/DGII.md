@@ -3,8 +3,8 @@ ticker: DGII
 name: "Digi International Inc."
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 42.37
-quant_composite_score: 71.19
+net_score: 52.89
+quant_composite_score: 76.45
 market_cap: 2122317983.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_convexity
-wiki_state_hash: 400e62669128ef2ba9028cc8c3f12c456e812b0f8db3e05a076537c2592b3625
+wiki_state_hash: 2ecfb9fdfb299c1b81078fafa62f0661f4bed51776476bca9e144594c8ac0269
 ---
 
 # Digi International Inc. (DGII)
@@ -32,12 +32,12 @@ wiki_state_hash: 400e62669128ef2ba9028cc8c3f12c456e812b0f8db3e05a076537c2592b362
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 42.37 / 71.19 |
+| Net Score / Quant Composite | 52.89 / 76.45 |
 | Market Cap | $2.12B (Sweet Spot $2B-$80B: Yes) |
 | Price | 55.75 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.605 / 0.220 |
+| Bull / Bear Edge | 0.653 / 0.153 |
 
 ## 45-DTE Options Surface
 

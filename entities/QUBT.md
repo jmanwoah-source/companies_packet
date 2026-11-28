@@ -2,9 +2,9 @@
 ticker: QUBT
 name: "Quantum Computing, Inc."
 pillar: NEXTGEN_COMPUTE
-tier: NEUTRAL
-net_score: 30.12
-quant_composite_score: 65.06
+tier: GOLDEN
+net_score: 67.01
+quant_composite_score: 83.51
 market_cap: 1096080391.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -18,9 +18,9 @@ tags:
   - pillar/nextgen_compute
   - etf/qtum
   - mcap/small
-  - tier/neutral
+  - tier/golden
   - gate/note_low_liq
-wiki_state_hash: 463a6b0065cfbee288111311c9e7dc73317dbef0d27f4ab238fd7d2052269c14
+wiki_state_hash: 013f8b2bd441969197f1ecc68f46286a1de2a32e4c4b6fb3030050ecdc125023
 ---
 
 # Quantum Computing, Inc. (QUBT)
@@ -30,13 +30,13 @@ wiki_state_hash: 463a6b0065cfbee288111311c9e7dc73317dbef0d27f4ab238fd7d2052269c1
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 30.12 / 65.06 |
+| Tier | GOLDEN |
+| Net Score / Quant Composite | 67.01 / 83.51 |
 | Market Cap | $1.10B (Sweet Spot $2B-$80B: No) |
 | Price | 4.83 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.554 / 0.290 |
+| Bull / Bear Edge | 0.733 / 0.044 |
 
 ## 45-DTE Options Surface
 
@@ -54,3 +54,13 @@ wiki_state_hash: 463a6b0065cfbee288111311c9e7dc73317dbef0d27f4ab238fd7d2052269c1
 
 - Earnings: 2026-11-09 (days: -19, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (0.73%)
+
+## Adversarial Red Team
+
+| Field | Value |
+|---|---|
+| As-Of / Direction | 2026-11-28 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 35% / -5.0 |
+| 10-K Corpus / Degraded | 5347 chars / No |
+| Primary Risk | Piotroski F=2/9 indicates weak fundamentals/operations. Litigation history suggests governance/execution risks, though balance sheet is strong. |
+| Tribunal Summary | Strong balance sheet (AltmanZ 14.19) and oversold technicals (MFI 26.7) support the call thesis. However, critically weak fundamentals (Piotroski F=2/9) and ongoing legal disputes with BV Advisory create execution risk. No customer concentration data available to verify revenue stability. |

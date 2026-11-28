@@ -2,9 +2,9 @@
 ticker: HPE
 name: "Hewlett Packard Enterprise Company"
 pillar: AI_INFRA
-tier: NEUTRAL
-net_score: 33.05
-quant_composite_score: 66.53
+tier: EMERGING_EDGE
+net_score: 36.81
+quant_composite_score: 68.4
 market_cap: 56272160000.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -20,10 +20,10 @@ tags:
   - etf/qtum
   - mcap/large
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
+  - tier/emerging_edge
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 6539e087f313216b8e8439f707b2064c2f9bec999195b622a09d379dbfa3d244
+wiki_state_hash: 8defec7b96c2c032f144c7260e7b0eeb22cee2bb8234f0a8c7d23097fac6f0b4
 ---
 
 # Hewlett Packard Enterprise Company (HPE)
@@ -33,13 +33,13 @@ wiki_state_hash: 6539e087f313216b8e8439f707b2064c2f9bec999195b622a09d379dbfa3d24
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 33.05 / 66.53 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 36.81 / 68.40 |
 | Market Cap | $56.27B (Sweet Spot $2B-$80B: Yes) |
 | Price | 42.76 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 0.782 / 0.490 |
+| Bull / Bear Edge | 0.799 / 0.471 |
 
 ## 45-DTE Options Surface
 

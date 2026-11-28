@@ -3,8 +3,8 @@ ticker: HQ
 name: "Horizon Quantum Holdings Ltd. Class A Ordinary Shares"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -56.91
-quant_composite_score: 21.55
+net_score: -54.58
+quant_composite_score: 22.71
 market_cap: 511523706.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -20,7 +20,7 @@ tags:
   - mcap/small
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: ed2651ffede00fc48493f0880756bc23c4d8a605817520cc2a007ef0afb327f0
+wiki_state_hash: b925c45fd7764a1ea90593c2d1529d36d7eb7c24feee9aac66c871c3f8a87a0c
 ---
 
 # Horizon Quantum Holdings Ltd. Class A Ordinary Shares (HQ)
@@ -31,12 +31,12 @@ wiki_state_hash: ed2651ffede00fc48493f0880756bc23c4d8a605817520cc2a007ef0afb327f
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -56.91 / 21.55 |
+| Net Score / Quant Composite | -54.58 / 22.71 |
 | Market Cap | $511.5M (Sweet Spot $2B-$80B: No) |
 | Price | 9.30 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.211 / 0.760 |
+| Bull / Bear Edge | 0.223 / 0.744 |
 
 ## 45-DTE Options Surface
 

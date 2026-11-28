@@ -3,8 +3,8 @@ ticker: OUST
 name: "Ouster, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: MIRAGE_SHORT
-net_score: -84.32
-quant_composite_score: 7.84
+net_score: -83.34
+quant_composite_score: 8.33
 market_cap: 2060710081.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 0c73a9b975ce22fdcd365d27f0b7e08f2cb7d7f7b55d54104f04aba6581d2605
+wiki_state_hash: 4c2798f0c0bc26bef105e6b89c2920fff4f910f39625d1e8e76a7dcb6f9733ee
 ---
 
 # Ouster, Inc. (OUST)
@@ -33,12 +33,12 @@ wiki_state_hash: 0c73a9b975ce22fdcd365d27f0b7e08f2cb7d7f7b55d54104f04aba6581d260
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -84.32 / 7.84 |
+| Net Score / Quant Composite | -83.34 / 8.33 |
 | Market Cap | $2.06B (Sweet Spot $2B-$80B: Yes) |
 | Price | 28.23 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.081 / 1.129 |
+| Bull / Bear Edge | 0.095 / 1.114 |
 
 ## 45-DTE Options Surface
 
@@ -61,7 +61,7 @@ wiki_state_hash: 0c73a9b975ce22fdcd365d27f0b7e08f2cb7d7f7b55d54104f04aba6581d260
 | Field | Value |
 |---|---|
 | As-Of / Direction | 2026-11-28 / PUT |
-| Triage / Kill Risk / Score Adj | FAIL / 45% / -5.0 |
+| Triage / Kill Risk / Score Adj | FAIL / 35% / -2.0 |
 | 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | Fortress balance sheet (AltmanZ 12.13) provides liquidity cushion against short-term distress, mitigating immediate bankruptcy risk despite heavy cash burn. |
-| Tribunal Summary | While fundamentals are weak (losses, deficit), the extremely high AltmanZ score (12.13) indicates a 'fortress' balance sheet. This creates a bear-trap risk as the company has sufficient liquidity to survive without immediate dilution or bankruptcy, potentially supporting the stock price despite poor operational metrics. |
+| Primary Risk | AltmanZ 12.13 indicates fortress balance sheet, providing liquidity cushion to survive losses and avoid immediate bankruptcy risk. |
+| Tribunal Summary | Strong balance sheet (AltmanZ 12.13) mitigates distress risk. High cash reserves allow continued operation despite significant losses ($60M net loss, $973M deficit) and high R&D burn ($65M). No immediate solvency threat. |

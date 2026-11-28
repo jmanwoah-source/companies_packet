@@ -3,8 +3,8 @@ ticker: MDB
 name: "MongoDB, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: EMERGING_EDGE
-net_score: 63.67
-quant_composite_score: 81.84
+net_score: 61.82
+quant_composite_score: 80.91
 market_cap: 25747868471.0
 execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
@@ -22,7 +22,7 @@ tags:
   - tier/emerging_edge
   - gate/note_earnings
   - liquidity/normal
-wiki_state_hash: 6c5d30201021d434a24bf0eafd7624328dbd8a75d4e5024540cd7d32e61089c7
+wiki_state_hash: dff63bad43970a93df9abb6924470eb6d1eb62cbdc537440f12a2deb9ab11c1e
 ---
 
 # MongoDB, Inc. (MDB)
@@ -33,12 +33,12 @@ wiki_state_hash: 6c5d30201021d434a24bf0eafd7624328dbd8a75d4e5024540cd7d32e61089c
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 63.67 / 81.84 |
+| Net Score / Quant Composite | 61.82 / 80.91 |
 | Market Cap | $25.75B (Sweet Spot $2B-$80B: Yes) |
 | Price | 320.12 |
 | Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.712 / 0.072 |
+| Bull / Bear Edge | 0.701 / 0.087 |
 
 ## 45-DTE Options Surface
 

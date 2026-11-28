@@ -3,8 +3,8 @@ ticker: IRDM
 name: "Iridium Communications Inc."
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 34.59
-quant_composite_score: 67.29
+net_score: 40.36
+quant_composite_score: 70.18
 market_cap: 4675906074.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_convexity
-wiki_state_hash: a44148fd450ee27e306cddbdab2b60f2fec602c0c2effa8520bdca2ac290bb55
+wiki_state_hash: 799c74ce495000de8d33198ee599d1f528569f5059c61b531b15f59655cd0378
 ---
 
 # Iridium Communications Inc. (IRDM)
@@ -32,12 +32,12 @@ wiki_state_hash: a44148fd450ee27e306cddbdab2b60f2fec602c0c2effa8520bdca2ac290bb5
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 34.59 / 67.29 |
+| Net Score / Quant Composite | 40.36 / 70.18 |
 | Market Cap | $4.68B (Sweet Spot $2B-$80B: Yes) |
 | Price | 44.12 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.626 / 0.320 |
+| Bull / Bear Edge | 0.652 / 0.289 |
 
 ## 45-DTE Options Surface
 

@@ -3,8 +3,8 @@ ticker: VSAT
 name: "Viasat, Inc."
 pillar: AI_INFRA
 tier: WATCHLIST
-net_score: -75.13
-quant_composite_score: 12.43
+net_score: -77.53
+quant_composite_score: 11.24
 market_cap: 8991646803.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -21,7 +21,7 @@ tags:
   - tier/watchlist
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 83a2c03e0cfc1236513b55f2d2a7a4d0d4556a0072ce3bc64e90a86d8473ef3d
+wiki_state_hash: 9f26f88b15d7f1c79508ca54aec968b23f81702e7f5064bd773bada4b7ec2891
 ---
 
 # Viasat, Inc. (VSAT)
@@ -32,12 +32,12 @@ wiki_state_hash: 83a2c03e0cfc1236513b55f2d2a7a4d0d4556a0072ce3bc64e90a86d8473ef3
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -75.13 / 12.43 |
+| Net Score / Quant Composite | -77.53 / 11.24 |
 | Market Cap | $8.99B (Sweet Spot $2B-$80B: Yes) |
 | Price | 64.60 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.201 / 1.031 |
+| Bull / Bear Edge | 0.178 / 1.057 |
 
 ## 45-DTE Options Surface
 

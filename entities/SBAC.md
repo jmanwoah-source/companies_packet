@@ -3,8 +3,8 @@ ticker: SBAC
 name: "SBA Communications Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 16.22
-quant_composite_score: 58.11
+net_score: 19.6
+quant_composite_score: 59.8
 market_cap: 18549545640.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: 7c0842baa5569f3511cfab6bdf3172b48a19c117ba329e1d8e92956ee7d7d6c3
+wiki_state_hash: 844f20f829ae8cc289d0a8adc33de9ed5db56bc09af7efeb6fc13a5c80ea5989
 ---
 
 # SBA Communications Corporation (SBAC)
@@ -32,12 +32,12 @@ wiki_state_hash: 7c0842baa5569f3511cfab6bdf3172b48a19c117ba329e1d8e92956ee7d7d6c
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 16.22 / 58.11 |
+| Net Score / Quant Composite | 19.60 / 59.80 |
 | Market Cap | $18.55B (Sweet Spot $2B-$80B: Yes) |
 | Price | 177.63 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.549 / 0.410 |
+| Bull / Bear Edge | 0.562 / 0.394 |
 
 ## 45-DTE Options Surface
 

@@ -3,8 +3,8 @@ ticker: AMBA
 name: "Ambarella, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 21.05
-quant_composite_score: 60.52
+net_score: 11.36
+quant_composite_score: 55.68
 market_cap: 1555527818.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/note_convexity
   - liquidity/thin_risk
-wiki_state_hash: c0298ca12407b5c817b966be09404c87eef3a4a3b7b096b96e1a270fa997c2be
+wiki_state_hash: 1768451d5a553039c67f2cc7497057bbf2b73e14b3e10f6f29477009952c2097
 ---
 
 # Ambarella, Inc. (AMBA)
@@ -33,12 +33,12 @@ wiki_state_hash: c0298ca12407b5c817b966be09404c87eef3a4a3b7b096b96e1a270fa997c2b
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 21.05 / 60.52 |
+| Net Score / Quant Composite | 11.36 / 55.68 |
 | Market Cap | $1.56B (Sweet Spot $2B-$80B: No) |
 | Price | 35.24 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / UNKNOWN |
-| Bull / Bear Edge | 0.568 / 0.387 |
+| Bull / Bear Edge | 0.529 / 0.432 |
 
 ## 45-DTE Options Surface
 

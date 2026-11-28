@@ -3,8 +3,8 @@ ticker: LHX
 name: "L3Harris Technologies, Inc."
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 66.93
-quant_composite_score: 83.46
+net_score: 64.81
+quant_composite_score: 82.41
 market_cap: 49546224090.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -22,7 +22,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: 0da330741d0f9078d6a610ea9f2af4b955e716d775b0af2610ac337bd3ef9a67
+wiki_state_hash: ca2a72d43222c7f2f183c82447042b1e3bbffe7ad975ea4f75429e7187d4925a
 ---
 
 # L3Harris Technologies, Inc. (LHX)
@@ -33,12 +33,12 @@ wiki_state_hash: 0da330741d0f9078d6a610ea9f2af4b955e716d775b0af2610ac337bd3ef9a6
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 66.93 / 83.46 |
+| Net Score / Quant Composite | 64.81 / 82.41 |
 | Market Cap | $49.55B (Sweet Spot $2B-$80B: Yes) |
 | Price | 266.09 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.802 / 0.114 |
+| Bull / Bear Edge | 0.787 / 0.131 |
 
 ## 45-DTE Options Surface
 

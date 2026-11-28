@@ -3,8 +3,8 @@ ticker: CIEN
 name: "Ciena Corporation"
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 52.59
-quant_composite_score: 76.3
+net_score: 55.95
+quant_composite_score: 77.98
 market_cap: 36385231345.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -21,7 +21,7 @@ tags:
   - tier/emerging_edge
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 8b9a22f2877e92f3201e35058d96375fbac1be89cca43d635c6a4753592c8c7d
+wiki_state_hash: 8d981cec06082f36f909e5ba8bc718f587d18a06a0d58fcab99af785ddf6be08
 ---
 
 # Ciena Corporation (CIEN)
@@ -32,12 +32,12 @@ wiki_state_hash: 8b9a22f2877e92f3201e35058d96375fbac1be89cca43d635c6a4753592c8c7
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 52.59 / 76.30 |
+| Net Score / Quant Composite | 55.95 / 77.98 |
 | Market Cap | $36.39B (Sweet Spot $2B-$80B: Yes) |
 | Price | 256.58 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.850 / 0.353 |
+| Bull / Bear Edge | 0.869 / 0.332 |
 
 ## 45-DTE Options Surface
 

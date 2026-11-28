@@ -3,8 +3,8 @@ ticker: ALM
 name: "Almonty Industries Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -38.74
-quant_composite_score: 30.63
+net_score: -29.23
+quant_composite_score: 35.38
 market_cap: 2082666280.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/note_convexity
   - liquidity/normal
-wiki_state_hash: 0a0954d7c71909c4dec118045030b009083edf40f421aee9ec2c403d834ebfdc
+wiki_state_hash: ab56e46b45626fe827cfe9bd10f4e727c62d2fc6a377da54a594117de98264aa
 ---
 
 # Almonty Industries Inc. (ALM)
@@ -33,12 +33,12 @@ wiki_state_hash: 0a0954d7c71909c4dec118045030b009083edf40f421aee9ec2c403d834ebfd
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -38.74 / 30.63 |
+| Net Score / Quant Composite | -29.23 / 35.38 |
 | Market Cap | $2.08B (Sweet Spot $2B-$80B: Yes) |
 | Price | 7.34 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / UNKNOWN |
-| Bull / Bear Edge | 0.296 / 0.643 |
+| Bull / Bear Edge | 0.335 / 0.591 |
 
 ## 45-DTE Options Surface
 

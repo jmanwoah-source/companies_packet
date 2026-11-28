@@ -3,8 +3,8 @@ ticker: VOYG
 name: "Voyager Technologies, Inc."
 pillar: DEFENSE
 tier: WATCHLIST
-net_score: -75.56
-quant_composite_score: 12.22
+net_score: -80.78
+quant_composite_score: 9.61
 market_cap: 1094119285.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -20,7 +20,7 @@ tags:
   - mcap/small
   - tier/watchlist
   - gate/note_low_liq
-wiki_state_hash: 6a4c8157985e888de2396ff6df2beda9a2b7bcb0d1c612dd2cb2ce3941b45999
+wiki_state_hash: b8f4f39190ed0f0b457cb1eace32fbc6a843574b0d9fe56191e92d444db4e326
 ---
 
 # Voyager Technologies, Inc. (VOYG)
@@ -31,12 +31,12 @@ wiki_state_hash: 6a4c8157985e888de2396ff6df2beda9a2b7bcb0d1c612dd2cb2ce3941b4599
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -75.56 / 12.22 |
+| Net Score / Quant Composite | -80.78 / 9.61 |
 | Market Cap | $1.09B (Sweet Spot $2B-$80B: No) |
 | Price | 19.42 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.098 / 0.936 |
+| Bull / Bear Edge | 0.045 / 0.998 |
 
 ## 45-DTE Options Surface
 

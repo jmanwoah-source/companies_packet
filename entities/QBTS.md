@@ -3,8 +3,8 @@ ticker: QBTS
 name: "D-Wave Quantum Inc."
 pillar: AI_INFRA
 tier: GOLDEN
-net_score: 83.52
-quant_composite_score: 91.76
+net_score: 83.47
+quant_composite_score: 91.73
 market_cap: 2856802679.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/golden
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 3e85ffd78cb9189987c4585a4c37644760e239d4ebbcdba85d8057aa6e5592d9
+wiki_state_hash: 2cee82c6326081806f81ac539b18d7ed3e6117503406b7daa6bedad1015dcccc
 ---
 
 # D-Wave Quantum Inc. (QBTS)
@@ -33,12 +33,12 @@ wiki_state_hash: 3e85ffd78cb9189987c4585a4c37644760e239d4ebbcdba85d8057aa6e5592d
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | GOLDEN |
-| Net Score / Quant Composite | 83.52 / 91.76 |
+| Net Score / Quant Composite | 83.47 / 91.73 |
 | Market Cap | $2.86B (Sweet Spot $2B-$80B: Yes) |
 | Price | 7.58 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.054 / 0.029 |
+| Bull / Bear Edge | 1.053 / 0.030 |
 
 ## 45-DTE Options Surface
 

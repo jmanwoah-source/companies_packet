@@ -3,8 +3,8 @@ ticker: QMCO
 name: "Quantum Corporation"
 pillar: AI_INFRA
 tier: WATCHLIST
-net_score: -76.63
-quant_composite_score: 11.68
+net_score: -71.2
+quant_composite_score: 14.4
 market_cap: 528486770.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -19,7 +19,7 @@ tags:
   - mcap/small
   - tier/watchlist
   - gate/note_low_liq
-wiki_state_hash: 3e210dc877b56e5505735169f67eb901b9e4d3688692ff5d2453d325b3643a8e
+wiki_state_hash: 1f7690e2ad1e3f807ae7f0f35e2ec8e0ca88d26b71d3e0dafa6e713ea6b0895d
 ---
 
 # Quantum Corporation (QMCO)
@@ -30,12 +30,12 @@ wiki_state_hash: 3e210dc877b56e5505735169f67eb901b9e4d3688692ff5d2453d325b3643a8
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -76.63 / 11.68 |
+| Net Score / Quant Composite | -71.20 / 14.40 |
 | Market Cap | $528.5M (Sweet Spot $2B-$80B: No) |
 | Price | 13.36 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.088 / 0.948 |
+| Bull / Bear Edge | 0.135 / 0.892 |
 
 ## 45-DTE Options Surface
 

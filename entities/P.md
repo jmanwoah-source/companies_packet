@@ -3,8 +3,8 @@ ticker: P
 name: "Everpure, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 14.56
-quant_composite_score: 57.28
+net_score: 18.23
+quant_composite_score: 59.12
 market_cap: 33809211420.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -21,7 +21,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: d5303e510787b8504473e2fe9bf9e0ca6245e20f3d49aaa1742c9e776dece778
+wiki_state_hash: 0a0aa34ca6aa13701df949f7fdd44d610ece6f803de200d45664cfb0733c1722
 ---
 
 # Everpure, Inc. (P)
@@ -32,12 +32,12 @@ wiki_state_hash: d5303e510787b8504473e2fe9bf9e0ca6245e20f3d49aaa1742c9e776dece77
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 14.56 / 57.28 |
+| Net Score / Quant Composite | 18.23 / 59.12 |
 | Market Cap | $33.81B (Sweet Spot $2B-$80B: Yes) |
 | Price | 101.46 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 0.703 / 0.578 |
+| Bull / Bear Edge | 0.718 / 0.561 |
 
 ## 45-DTE Options Surface
 

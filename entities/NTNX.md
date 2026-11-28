@@ -3,8 +3,8 @@ ticker: NTNX
 name: "Nutanix, Inc."
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 76.9
-quant_composite_score: 88.45
+net_score: 76.73
+quant_composite_score: 88.37
 market_cap: 12682038000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: f445020163e01144de337d17ebc40c2893bb238bd5d8e597282e3c1de10b9ac8
+wiki_state_hash: cba9d33b4d72bac65f5bab11e623ad4804e57ae270dcb72af2f26fcb0b72ff1e
 ---
 
 # Nutanix, Inc. (NTNX)
@@ -32,12 +32,12 @@ wiki_state_hash: f445020163e01144de337d17ebc40c2893bb238bd5d8e597282e3c1de10b9ac
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 76.90 / 88.45 |
+| Net Score / Quant Composite | 76.73 / 88.37 |
 | Market Cap | $12.68B (Sweet Spot $2B-$80B: Yes) |
 | Price | 46.50 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.942 / 0.077 |
+| Bull / Bear Edge | 0.941 / 0.079 |
 
 ## 45-DTE Options Surface
 

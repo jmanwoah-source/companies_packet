@@ -3,8 +3,8 @@ ticker: AMPX
 name: "Amprius Technologies, Inc."
 pillar: ENERGY_MATERIALS
 tier: WATCHLIST
-net_score: -76.75
-quant_composite_score: 11.62
+net_score: -78.75
+quant_composite_score: 10.63
 market_cap: 903324656.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -20,7 +20,7 @@ tags:
   - tier/watchlist
   - gate/approved
   - liquidity/normal
-wiki_state_hash: ce13f79f0c77eacf2c80485b47af8d7155ca0189c078acea07043015343ba4d0
+wiki_state_hash: 48bbdfb5c68f66113c739835b979612f2d0d143ccf7df6f29fd7644f52f65324
 ---
 
 # Amprius Technologies, Inc. (AMPX)
@@ -31,12 +31,12 @@ wiki_state_hash: ce13f79f0c77eacf2c80485b47af8d7155ca0189c078acea07043015343ba4d
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -76.75 / 11.62 |
+| Net Score / Quant Composite | -78.75 / 10.63 |
 | Market Cap | $903.3M (Sweet Spot $2B-$80B: No) |
 | Price | 6.16 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.170 / 1.032 |
+| Bull / Bear Edge | 0.151 / 1.057 |
 
 ## 45-DTE Options Surface
 

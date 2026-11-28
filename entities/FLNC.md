@@ -3,8 +3,8 @@ ticker: FLNC
 name: "Fluence Energy, Inc."
 pillar: ENERGY_MATERIALS
 tier: MIRAGE_SHORT
-net_score: -82.31
-quant_composite_score: 8.85
+net_score: -83.09
+quant_composite_score: 8.46
 market_cap: 1042989334.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -20,7 +20,7 @@ tags:
   - mcap/small
   - tier/mirage_short
   - gate/note_low_liq
-wiki_state_hash: 6f9a2af26b042538bbb787b4d32466cd13422198ed8c8706797078bc34901f8e
+wiki_state_hash: eb4dd59af833c31939ba8e8d0dc644f6f2ebbf35427f0ee8461a4334edc18fdb
 ---
 
 # Fluence Energy, Inc. (FLNC)
@@ -31,12 +31,12 @@ wiki_state_hash: 6f9a2af26b042538bbb787b4d32466cd13422198ed8c8706797078bc34901f8
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -82.31 / 8.85 |
+| Net Score / Quant Composite | -83.09 / 8.46 |
 | Market Cap | $1.04B (Sweet Spot $2B-$80B: No) |
 | Price | 5.19 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.025 / 1.016 |
+| Bull / Bear Edge | 0.016 / 1.028 |
 
 ## 45-DTE Options Surface
 
@@ -62,5 +62,5 @@ wiki_state_hash: 6f9a2af26b042538bbb787b4d32466cd13422198ed8c8706797078bc34901f8
 | As-Of / Direction | 2026-11-28 / PUT |
 | Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
 | 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | No bear-trap indicators. AltmanZ 1.01 and PiotroskiF 0/9 confirm severe fundamental fragility and operational distress. |
-| Tribunal Summary | Fundamentals are abysmal (Piotroski 0/9). Risks include supply chain disruption and IP litigation. No evidence of a turnaround floor, strong cash balance, or backlog surge to support a short squeeze. |
+| Primary Risk | No fortress balance sheet or rebound catalyst. Distress metrics (Z=1.01, F=0) and operational headwinds confirm fragility. |
+| Tribunal Summary | PUT thesis supported by severe financial distress (Z=1.01, F=0) and operational risks (supply chain/quality). No bear-trap indicators like fortress cash or backlog inflection found. |

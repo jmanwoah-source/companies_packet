@@ -3,8 +3,8 @@ ticker: CRWV
 name: "CoreWeave, Inc. Class A Common Stock"
 pillar: NEXTGEN_COMPUTE
 tier: MIRAGE_SHORT
-net_score: -89.03
-quant_composite_score: 5.48
+net_score: -88.65
+quant_composite_score: 5.67
 market_cap: 24552949876.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 08110163e66263ed63798bde061ea649556a32f150096f7e3ab9997722c248d6
+wiki_state_hash: 813f6b67f967ddaf7a7e0e0cb950146cb872fb2829e2cdba4564afe4a447898e
 ---
 
 # CoreWeave, Inc. Class A Common Stock (CRWV)
@@ -33,12 +33,12 @@ wiki_state_hash: 08110163e66263ed63798bde061ea649556a32f150096f7e3ab9997722c248d
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -89.03 / 5.48 |
+| Net Score / Quant Composite | -88.65 / 5.67 |
 | Market Cap | $24.55B (Sweet Spot $2B-$80B: Yes) |
 | Price | 44.15 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.004 / 1.214 |
+| Bull / Bear Edge | 0.011 / 1.205 |
 
 ## 45-DTE Options Surface
 
@@ -61,7 +61,7 @@ wiki_state_hash: 08110163e66263ed63798bde061ea649556a32f150096f7e3ab9997722c248d
 | Field | Value |
 |---|---|
 | As-Of / Direction | 2026-11-28 / PUT |
-| Triage / Kill Risk / Score Adj | PASS / 15% / +10.0 |
+| Triage / Kill Risk / Score Adj | PASS / 40% / -3.0 |
 | 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | No fortress balance sheet. High distress (AltmanZ 0.03) and cash burn confirm PUT thesis. No short-squeeze floor. |
-| Tribunal Summary | RPO growth ($15.1B to $60.7B) and 5-yr weighted avg contract duration provide revenue visibility, potentially capping downside. However, massive capital expenditure needs and net losses create fragility, supporting the bearish view. |
+| Primary Risk | Massive RPO ($60.7B) and take-or-pay contracts create a valuation floor and liquidity cushion, mitigating pure distress risk despite high losses. |
+| Tribunal Summary | While AltmanZ 0.03 and net losses confirm fragility, the $60.7B RPO and multi-year take-or-pay contracts provide a significant structural floor, reducing the probability of a total collapse or short squeeze failure. |

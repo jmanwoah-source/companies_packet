@@ -3,8 +3,8 @@ ticker: JOBY
 name: "Joby Aviation, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -26.29
-quant_composite_score: 36.85
+net_score: -40.17
+quant_composite_score: 29.91
 market_cap: 4117392000.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_convexity
-wiki_state_hash: b248b9aa11c411cdf043990112a9d347709e59feec772c523bfa18a4b263fd87
+wiki_state_hash: 08f971f2a59da81681b45b263985b7f191ae1d53008720e00a4aca0996151e09
 ---
 
 # Joby Aviation, Inc. (JOBY)
@@ -33,12 +33,12 @@ wiki_state_hash: b248b9aa11c411cdf043990112a9d347709e59feec772c523bfa18a4b263fd8
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -26.29 / 36.85 |
+| Net Score / Quant Composite | -40.17 / 29.91 |
 | Market Cap | $4.12B (Sweet Spot $2B-$80B: Yes) |
 | Price | 4.05 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.379 / 0.608 |
+| Bull / Bear Edge | 0.318 / 0.679 |
 
 ## 45-DTE Options Surface
 

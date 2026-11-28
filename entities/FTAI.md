@@ -3,8 +3,8 @@ ticker: FTAI
 name: "FTAI Aviation Ltd."
 pillar: DEFENSE
 tier: MIRAGE_SHORT
-net_score: -83.19
-quant_composite_score: 8.4
+net_score: -86.24
+quant_composite_score: 6.88
 market_cap: 16933564580.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -21,7 +21,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 921899a50bd62a837bb4fe63dbe3a66be13d9d756a83d7f5efe18a650a006fe9
+wiki_state_hash: f8961870b8b5d2d543ed51c819b8dff610aa8ba1b5dae0b5e38c5e88cf1e2935
 ---
 
 # FTAI Aviation Ltd. (FTAI)
@@ -32,12 +32,12 @@ wiki_state_hash: 921899a50bd62a837bb4fe63dbe3a66be13d9d756a83d7f5efe18a650a006fe
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -83.19 / 8.40 |
+| Net Score / Quant Composite | -86.24 / 6.88 |
 | Market Cap | $16.93B (Sweet Spot $2B-$80B: Yes) |
 | Price | 165.59 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.114 / 1.129 |
+| Bull / Bear Edge | 0.070 / 1.177 |
 
 ## 45-DTE Options Surface
 
@@ -60,7 +60,7 @@ wiki_state_hash: 921899a50bd62a837bb4fe63dbe3a66be13d9d756a83d7f5efe18a650a006fe
 | Field | Value |
 |---|---|
 | As-Of / Direction | 2026-11-28 / PUT |
-| Triage / Kill Risk / Score Adj | CAUTION / 45% / -2.0 |
+| Triage / Kill Risk / Score Adj | CAUTION / 35% / -2.0 |
 | 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | Fortress balance sheet (AltmanZ 4.31) provides downside cushion. Russian asset exposure creates uncertainty but also potential for distressed asset sales. Weak fundamentals (P/F 2) support bearish view. |
-| Tribunal Summary | FTAI's strong balance sheet (AltmanZ 4.31) contradicts typical distress thesis. However, PiotroskiF of 2 indicates poor operational quality. The trapped Russian assets (8 aircraft, 17 engines) pose a significant liquidity and valuation risk, potentially limiting downside or causing volatility, but do not constitute a 'turnaround' catalyst. The thin liquidity and high IV suggest market is pricing i |
+| Primary Risk | Fortress balance sheet (AltmanZ 4.31) provides liquidity cushion against distress. Weak fundamentals (PiotroskiF 2) limit upside but don't guarantee crash. Geopolitical risk is a headwind, not a squeeze catalyst. |
+| Tribunal Summary | FTAI's strong liquidity (AltmanZ 4.31) mitigates bankruptcy risk, acting as a floor. However, weak operational metrics (PiotroskiF 2) and cyclical exposure support the bearish thesis. Geopolitical risks in Russia are a negative catalyst, not a short-squeeze driver. |

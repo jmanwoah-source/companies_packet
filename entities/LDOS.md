@@ -3,8 +3,8 @@ ticker: LDOS
 name: "Leidos Holdings, Inc."
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 74.38
-quant_composite_score: 87.19
+net_score: 76.22
+quant_composite_score: 88.11
 market_cap: 16076501100.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -22,7 +22,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: 7bc15cca2bc9f6582b4f200e363aeae37e5df631c19adc448bae996daf524a33
+wiki_state_hash: 91e54e1e174f298d960f425827c10a16e252106cf55ef843e6171fb271bea9a3
 ---
 
 # Leidos Holdings, Inc. (LDOS)
@@ -33,12 +33,12 @@ wiki_state_hash: 7bc15cca2bc9f6582b4f200e363aeae37e5df631c19adc448bae996daf524a3
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 74.38 / 87.19 |
+| Net Score / Quant Composite | 76.22 / 88.11 |
 | Market Cap | $16.08B (Sweet Spot $2B-$80B: Yes) |
 | Price | 131.78 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.861 / 0.046 |
+| Bull / Bear Edge | 0.877 / 0.026 |
 
 ## 45-DTE Options Surface
 

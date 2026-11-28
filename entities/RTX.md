@@ -3,8 +3,8 @@ ticker: RTX
 name: "RTX Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -5.72
-quant_composite_score: 47.14
+net_score: -33.24
+quant_composite_score: 33.38
 market_cap: 267836851200.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -23,7 +23,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 6725556cae0be7940e5123a3699bdb81fd8b91b6cc32529d493006a2cb38781a
+wiki_state_hash: 857fe57ec554c2fd2af58b20d412960e35629571a68af6faa57176d2b8781f84
 ---
 
 # RTX Corporation (RTX)
@@ -34,12 +34,12 @@ wiki_state_hash: 6725556cae0be7940e5123a3699bdb81fd8b91b6cc32529d493006a2cb38781
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -5.72 / 47.14 |
+| Net Score / Quant Composite | -33.24 / 33.38 |
 | Market Cap | $267.84B (Sweet Spot $2B-$80B: No) |
 | Price | 198.48 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.422 / 0.471 |
+| Bull / Bear Edge | 0.319 / 0.613 |
 
 ## 45-DTE Options Surface
 

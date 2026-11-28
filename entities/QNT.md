@@ -3,8 +3,8 @@ ticker: QNT
 name: "Quantinuum Inc. Class A Common Stock"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -51.73
-quant_composite_score: 24.13
+net_score: -48.05
+quant_composite_score: 25.98
 market_cap: 8957742549.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: e8b6cde4331ceb08e593cbc204f8e48c4a06c241495287d6b2f155d9ae2a5fdb
+wiki_state_hash: 450f5f29b4a8cda8f4a66ae7e7bde14def5147dca6549c615510aeb7fdd2e704
 ---
 
 # Quantinuum Inc. Class A Common Stock (QNT)
@@ -32,12 +32,12 @@ wiki_state_hash: e8b6cde4331ceb08e593cbc204f8e48c4a06c241495287d6b2f155d9ae2a5fd
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -51.73 / 24.13 |
+| Net Score / Quant Composite | -48.05 / 25.98 |
 | Market Cap | $8.96B (Sweet Spot $2B-$80B: Yes) |
 | Price | 34.02 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.237 / 0.724 |
+| Bull / Bear Edge | 0.255 / 0.700 |
 
 ## 45-DTE Options Surface
 

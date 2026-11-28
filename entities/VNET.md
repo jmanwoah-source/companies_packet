@@ -3,8 +3,8 @@ ticker: VNET
 name: "VNET Group, Inc."
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 59.3
-quant_composite_score: 79.65
+net_score: 62.13
+quant_composite_score: 81.06
 market_cap: 513988988.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -20,7 +20,7 @@ tags:
   - mcap/small
   - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: 5681dd59e6b0a68cd59f5a4846ceb1adfa6ceeaf2811f27db22ed9147f2873c3
+wiki_state_hash: 531559acbcad2a188ca55e1e044525b68478e84821cf7fde884029285a0d3bb5
 ---
 
 # VNET Group, Inc. (VNET)
@@ -31,12 +31,12 @@ wiki_state_hash: 5681dd59e6b0a68cd59f5a4846ceb1adfa6ceeaf2811f27db22ed9147f2873c
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 59.30 / 79.65 |
+| Net Score / Quant Composite | 62.13 / 81.06 |
 | Market Cap | $514.0M (Sweet Spot $2B-$80B: No) |
 | Price | 1.83 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.810 / 0.231 |
+| Bull / Bear Edge | 0.828 / 0.210 |
 
 ## 45-DTE Options Surface
 

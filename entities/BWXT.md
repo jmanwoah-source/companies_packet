@@ -3,8 +3,8 @@ ticker: BWXT
 name: "BWX Technologies, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 20.78
-quant_composite_score: 60.39
+net_score: 14.02
+quant_composite_score: 57.01
 market_cap: 10680749214.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: c2b7bab2f123f74f56dd13f093ca8e820379b8066d6ce06548c4bb886e4e8bdc
+wiki_state_hash: 39de7dcd8d6b7528cb6dca3d2149d51af775ee2e282c37f2c05290db8c4ca5dc
 ---
 
 # BWX Technologies, Inc. (BWXT)
@@ -32,12 +32,12 @@ wiki_state_hash: c2b7bab2f123f74f56dd13f093ca8e820379b8066d6ce06548c4bb886e4e8bd
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 20.78 / 60.39 |
+| Net Score / Quant Composite | 14.02 / 57.01 |
 | Market Cap | $10.68B (Sweet Spot $2B-$80B: Yes) |
 | Price | 116.57 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.567 / 0.388 |
+| Bull / Bear Edge | 0.540 / 0.420 |
 
 ## 45-DTE Options Surface
 

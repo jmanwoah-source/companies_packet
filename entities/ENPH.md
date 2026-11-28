@@ -2,9 +2,9 @@
 ticker: ENPH
 name: "Enphase Energy, Inc."
 pillar: ENERGY_MATERIALS
-tier: NEUTRAL
-net_score: 22.89
-quant_composite_score: 61.45
+tier: EMERGING_EDGE
+net_score: 46.75
+quant_composite_score: 73.37
 market_cap: 2869890660.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -19,10 +19,10 @@ tags:
   - etf/grid
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
+  - tier/emerging_edge
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 1af0e855e1f9c00f56ef85297f8a60dee08ae942008a88fd8c19d3c60226386f
+wiki_state_hash: 72e2907523d1638d4dabe2eba27c1386d2c9b5ed6b9c8d1a9def22fec565b816
 ---
 
 # Enphase Energy, Inc. (ENPH)
@@ -32,13 +32,13 @@ wiki_state_hash: 1af0e855e1f9c00f56ef85297f8a60dee08ae942008a88fd8c19d3c60226386
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 22.89 / 61.45 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 46.75 / 73.37 |
 | Market Cap | $2.87B (Sweet Spot $2B-$80B: Yes) |
 | Price | 21.69 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.607 / 0.409 |
+| Bull / Bear Edge | 0.708 / 0.277 |
 
 ## 45-DTE Options Surface
 

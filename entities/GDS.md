@@ -3,8 +3,8 @@ ticker: GDS
 name: "GDS Holdings Limited"
 pillar: AI_INFRA
 tier: WATCHLIST
-net_score: -76.0
-quant_composite_score: 12.0
+net_score: -75.89
+quant_composite_score: 12.06
 market_cap: 2422857542.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/watchlist
   - gate/note_low_liq
-wiki_state_hash: 0e9f09e2ada0f9777bc88366fd00f5506f72f0ffee18e13f39e78d06a3942686
+wiki_state_hash: 3db1721ed1eb9adce93fa2ba56f632bcdc45828772dbaef21d14dd95064ec904
 ---
 
 # GDS Holdings Limited (GDS)
@@ -32,12 +32,12 @@ wiki_state_hash: 0e9f09e2ada0f9777bc88366fd00f5506f72f0ffee18e13f39e78d06a394268
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -76.00 / 12.00 |
+| Net Score / Quant Composite | -75.89 / 12.06 |
 | Market Cap | $2.42B (Sweet Spot $2B-$80B: Yes) |
 | Price | 13.49 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.152 / 0.999 |
+| Bull / Bear Edge | 0.153 / 0.998 |
 
 ## 45-DTE Options Surface
 

@@ -3,8 +3,8 @@ ticker: IONQ
 name: "IonQ, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: WATCHLIST
-net_score: -79.61
-quant_composite_score: 10.19
+net_score: -78.47
+quant_composite_score: 10.77
 market_cap: 10798601110.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/watchlist
   - gate/note_convexity
-wiki_state_hash: ccb2d91db8efd62818cefcd3124bb9839e2f6a770c391550842a20573cbc8b2a
+wiki_state_hash: c85cbacaed0110b297478e19f87a12ebd6c54764c6bc0b59a6b9e32000b2a360
 ---
 
 # IonQ, Inc. (IONQ)
@@ -33,12 +33,12 @@ wiki_state_hash: ccb2d91db8efd62818cefcd3124bb9839e2f6a770c391550842a20573cbc8b2
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -79.61 / 10.19 |
+| Net Score / Quant Composite | -78.47 / 10.77 |
 | Market Cap | $10.80B (Sweet Spot $2B-$80B: Yes) |
 | Price | 24.97 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.053 / 0.978 |
+| Bull / Bear Edge | 0.064 / 0.963 |
 
 ## 45-DTE Options Surface
 

@@ -2,9 +2,9 @@
 ticker: BIDU
 name: "Baidu, Inc."
 pillar: NEXTGEN_COMPUTE
-tier: NEUTRAL
-net_score: 33.23
-quant_composite_score: 66.62
+tier: EMERGING_EDGE
+net_score: 62.98
+quant_composite_score: 81.49
 market_cap: 21591078902.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -19,10 +19,10 @@ tags:
   - etf/qtum
   - mcap/large
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
+  - tier/emerging_edge
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 69b260b40d0d9aebf81e9c59e32f981f0409a7dc86091fe5e73c43bd21b7c643
+wiki_state_hash: ba2704dc3302461dff6da762e38b2eb2b75384acad74fa7213abceb6e1341268
 ---
 
 # Baidu, Inc. (BIDU)
@@ -32,13 +32,13 @@ wiki_state_hash: 69b260b40d0d9aebf81e9c59e32f981f0409a7dc86091fe5e73c43bd21b7c64
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 33.23 / 66.62 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 62.98 / 81.49 |
 | Market Cap | $21.59B (Sweet Spot $2B-$80B: Yes) |
 | Price | 63.49 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.619 / 0.326 |
+| Bull / Bear Edge | 0.761 / 0.131 |
 
 ## 45-DTE Options Surface
 

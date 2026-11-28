@@ -3,8 +3,8 @@ ticker: AEIS
 name: "Advanced Energy Industries, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -9.84
-quant_composite_score: 45.08
+net_score: -12.26
+quant_composite_score: 43.87
 market_cap: 8379974547.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/note_convexity
   - liquidity/thin_risk
-wiki_state_hash: 54622c1f25238576e4f85bb041a26d3f3dbeace0bee58c72806f3c69d4369918
+wiki_state_hash: c77ff4da963c20da8400fdc879a9bc72770ec6abcc566c17e77c05416b269c6d
 ---
 
 # Advanced Energy Industries, Inc. (AEIS)
@@ -33,12 +33,12 @@ wiki_state_hash: 54622c1f25238576e4f85bb041a26d3f3dbeace0bee58c72806f3c69d436991
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -9.84 / 45.08 |
+| Net Score / Quant Composite | -12.26 / 43.87 |
 | Market Cap | $8.38B (Sweet Spot $2B-$80B: Yes) |
 | Price | 207.00 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / UNKNOWN |
-| Bull / Bear Edge | 0.407 / 0.491 |
+| Bull / Bear Edge | 0.398 / 0.503 |
 
 ## 45-DTE Options Surface
 

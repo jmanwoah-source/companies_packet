@@ -3,8 +3,8 @@ ticker: LSCC
 name: "Lattice Semiconductor Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: WATCHLIST
-net_score: -71.93
-quant_composite_score: 14.04
+net_score: -70.87
+quant_composite_score: 14.56
 market_cap: 14737426101.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -23,7 +23,7 @@ tags:
   - tier/watchlist
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: a54c67065fdffe581de7ce12f310d4499496cb6d22d7c8e5a383e4317757a0f0
+wiki_state_hash: fc58c3b207e96f5857d6ea468478ae7b53236ddeead5c802cb9033321d109410
 ---
 
 # Lattice Semiconductor Corporation (LSCC)
@@ -34,12 +34,12 @@ wiki_state_hash: a54c67065fdffe581de7ce12f310d4499496cb6d22d7c8e5a383e4317757a0f
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -71.93 / 14.04 |
+| Net Score / Quant Composite | -70.87 / 14.56 |
 | Market Cap | $14.74B (Sweet Spot $2B-$80B: Yes) |
 | Price | 103.62 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.194 / 0.964 |
+| Bull / Bear Edge | 0.202 / 0.954 |
 
 ## 45-DTE Options Surface
 

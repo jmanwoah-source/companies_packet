@@ -3,8 +3,8 @@ ticker: ZBRA
 name: "Zebra Technologies Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -14.75
-quant_composite_score: 42.63
+net_score: -28.27
+quant_composite_score: 35.87
 market_cap: 15609506250.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: 977a84057f04dfd23acaaf328bb9b244520a8d44bb82b71d6da72288549df2bf
+wiki_state_hash: d9973f8e9c6bbd33358afb083eb1b3cc489cf6fd70d54d14e9c44fed5b69f3d8
 ---
 
 # Zebra Technologies Corporation (ZBRA)
@@ -32,12 +32,12 @@ wiki_state_hash: 977a84057f04dfd23acaaf328bb9b244520a8d44bb82b71d6da72288549df2b
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -14.75 / 42.63 |
+| Net Score / Quant Composite | -28.27 / 35.87 |
 | Market Cap | $15.61B (Sweet Spot $2B-$80B: Yes) |
 | Price | 331.50 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.426 / 0.553 |
+| Bull / Bear Edge | 0.371 / 0.618 |
 
 ## 45-DTE Options Surface
 

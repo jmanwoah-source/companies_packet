@@ -3,8 +3,8 @@ ticker: AMSC
 name: "American Superconductor Corporation"
 pillar: ENERGY_MATERIALS
 tier: WATCHLIST
-net_score: -71.87
-quant_composite_score: 14.07
+net_score: -73.37
+quant_composite_score: 13.32
 market_cap: 1113497210.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -21,7 +21,7 @@ tags:
   - tier/watchlist
   - gate/approved
   - liquidity/normal
-wiki_state_hash: f473f607048bc6a4021d7196af00ac3cc1568ae355de76bbf5e145ae25208aee
+wiki_state_hash: bdd3837e2a89e5a9fa0288e7bafe44ef5bb5f2fd89b00cc233e29b44b9506400
 ---
 
 # American Superconductor Corporation (AMSC)
@@ -32,12 +32,12 @@ wiki_state_hash: f473f607048bc6a4021d7196af00ac3cc1568ae355de76bbf5e145ae25208ae
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -71.87 / 14.07 |
+| Net Score / Quant Composite | -73.37 / 13.32 |
 | Market Cap | $1.11B (Sweet Spot $2B-$80B: No) |
 | Price | 22.98 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.195 / 0.964 |
+| Bull / Bear Edge | 0.183 / 0.979 |
 
 ## 45-DTE Options Surface
 

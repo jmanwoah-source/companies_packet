@@ -3,8 +3,8 @@ ticker: NBIS
 name: "Nebius Group N.V."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -21.01
-quant_composite_score: 39.49
+net_score: -16.87
+quant_composite_score: 41.57
 market_cap: 21470400000.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 2d2d208ba5e1cb35532e1288b1d8544d3e9154945d2d74a2a0d4a003af625c62
+wiki_state_hash: fa3a785966cf5db9ca0d1bb689b07b7c31f694bf3346757df780f27d182cbefd
 ---
 
 # Nebius Group N.V. (NBIS)
@@ -33,12 +33,12 @@ wiki_state_hash: 2d2d208ba5e1cb35532e1288b1d8544d3e9154945d2d74a2a0d4a003af625c6
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -21.01 / 39.49 |
+| Net Score / Quant Composite | -16.87 / 41.57 |
 | Market Cap | $21.47B (Sweet Spot $2B-$80B: Yes) |
 | Price | 89.46 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.443 / 0.625 |
+| Bull / Bear Edge | 0.459 / 0.604 |
 
 ## 45-DTE Options Surface
 

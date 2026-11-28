@@ -3,8 +3,8 @@ ticker: GD
 name: "General Dynamics Corporation"
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 76.54
-quant_composite_score: 88.27
+net_score: 73.71
+quant_composite_score: 86.86
 market_cap: 98188592640.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/mega_corridor
   - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: 870c7ab2e9d078eb20e3ab44e158090969e74faa09b7a96f659a422dd3737421
+wiki_state_hash: d82cda7b81b3a02129d7a2ca757b3aa92e8eff6dd5376140d3365311b87a26e9
 ---
 
 # General Dynamics Corporation (GD)
@@ -32,12 +32,12 @@ wiki_state_hash: 870c7ab2e9d078eb20e3ab44e158090969e74faa09b7a96f659a422dd373742
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 76.54 / 88.27 |
+| Net Score / Quant Composite | 73.71 / 86.86 |
 | Market Cap | $98.19B (Sweet Spot $2B-$80B: No) |
 | Price | 363.36 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.880 / 0.023 |
+| Bull / Bear Edge | 0.855 / 0.052 |
 
 ## 45-DTE Options Surface
 

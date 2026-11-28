@@ -3,8 +3,8 @@ ticker: VIAV
 name: "Viavi Solutions Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -51.08
-quant_composite_score: 24.46
+net_score: -49.83
+quant_composite_score: 25.08
 market_cap: 6922707734.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -20,7 +20,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: 6c7e96286c788e6a3be07afe03c6a59cd5f8e7d170c49035eb456708e4072f65
+wiki_state_hash: cec3d98ac4f63401895c00a7de50996f07b9955a7a689cd320d60d55d6f5b093
 ---
 
 # Viavi Solutions Inc. (VIAV)
@@ -31,12 +31,12 @@ wiki_state_hash: 6c7e96286c788e6a3be07afe03c6a59cd5f8e7d170c49035eb456708e4072f6
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -51.08 / 24.46 |
+| Net Score / Quant Composite | -49.83 / 25.08 |
 | Market Cap | $6.92B (Sweet Spot $2B-$80B: Yes) |
 | Price | 28.15 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.263 / 0.743 |
+| Bull / Bear Edge | 0.270 / 0.735 |
 
 ## 45-DTE Options Surface
 

@@ -3,8 +3,8 @@ ticker: CACI
 name: "CACI International Inc"
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 50.8
-quant_composite_score: 75.4
+net_score: 49.5
+quant_composite_score: 74.75
 market_cap: 14022753576.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: e8dd7be76fbb24c8395e15883fd3b3d49dbea8d1be80dba85406f47f18c44123
+wiki_state_hash: aa95a36d86cbdd0bc4a7d25860aac525f026f1a4fd635c41a05fc77312a39064
 ---
 
 # CACI International Inc (CACI)
@@ -32,12 +32,12 @@ wiki_state_hash: e8dd7be76fbb24c8395e15883fd3b3d49dbea8d1be80dba85406f47f18c4412
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 50.80 / 75.40 |
+| Net Score / Quant Composite | 49.50 / 74.75 |
 | Market Cap | $14.02B (Sweet Spot $2B-$80B: Yes) |
 | Price | 631.32 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.704 / 0.228 |
+| Bull / Bear Edge | 0.698 / 0.236 |
 
 ## 45-DTE Options Surface
 

@@ -3,8 +3,8 @@ ticker: OSIS
 name: "OSI Systems, Inc."
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 38.89
-quant_composite_score: 69.45
+net_score: 45.05
+quant_composite_score: 72.52
 market_cap: 3160109944.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: 3fa52130fa9361e7c51051122ef0efe3fc6332543e5810eb3356c71444277b10
+wiki_state_hash: 87b6cfdfa1b7ce5c8c39bfbb3a5f94766b1f7f5e71923d7fc42cc3ce81611d78
 ---
 
 # OSI Systems, Inc. (OSIS)
@@ -32,12 +32,12 @@ wiki_state_hash: 3fa52130fa9361e7c51051122ef0efe3fc6332543e5810eb3356c71444277b1
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 38.89 / 69.45 |
+| Net Score / Quant Composite | 45.05 / 72.52 |
 | Market Cap | $3.16B (Sweet Spot $2B-$80B: Yes) |
 | Price | 200.92 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.646 / 0.297 |
+| Bull / Bear Edge | 0.675 / 0.263 |
 
 ## 45-DTE Options Surface
 

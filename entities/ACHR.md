@@ -3,8 +3,8 @@ ticker: ACHR
 name: "Archer Aviation Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 11.09
-quant_composite_score: 55.54
+net_score: 30.34
+quant_composite_score: 65.17
 market_cap: 2519833540.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_convexity
-wiki_state_hash: 7a156a509c1d951207ad825e1a2a9b9b99a9dd34b4db83d5aee8b63300a5cb5c
+wiki_state_hash: 8225ac15a6606091e2b8f2b8adef778a4bff727b5fc0277a131a2793917edbd5
 ---
 
 # Archer Aviation Inc. (ACHR)
@@ -32,12 +32,12 @@ wiki_state_hash: 7a156a509c1d951207ad825e1a2a9b9b99a9dd34b4db83d5aee8b63300a5cb5
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 11.09 / 55.54 |
+| Net Score / Quant Composite | 30.34 / 65.17 |
 | Market Cap | $2.52B (Sweet Spot $2B-$80B: Yes) |
 | Price | 3.22 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.528 / 0.434 |
+| Bull / Bear Edge | 0.608 / 0.341 |
 
 ## 45-DTE Options Surface
 

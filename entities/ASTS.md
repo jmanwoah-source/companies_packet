@@ -3,8 +3,8 @@ ticker: ASTS
 name: "AST SpaceMobile, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -40.19
-quant_composite_score: 29.9
+net_score: -44.52
+quant_composite_score: 27.74
 market_cap: 10997642451.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: c4728546bcab42ff87e8fdfaf7444720cddd670f15b8ee00dc28d2948d4a7e9b
+wiki_state_hash: 0a0508df8efa369c1218b709e96d63a88bbfc8aac68bceda3ef3b2c3643085eb
 ---
 
 # AST SpaceMobile, Inc. (ASTS)
@@ -33,12 +33,12 @@ wiki_state_hash: c4728546bcab42ff87e8fdfaf7444720cddd670f15b8ee00dc28d2948d4a7e9
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -40.19 / 29.90 |
+| Net Score / Quant Composite | -44.52 / 27.74 |
 | Market Cap | $11.00B (Sweet Spot $2B-$80B: Yes) |
 | Price | 26.85 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.399 / 0.761 |
+| Bull / Bear Edge | 0.378 / 0.785 |
 
 ## 45-DTE Options Surface
 

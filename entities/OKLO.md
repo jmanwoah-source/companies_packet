@@ -3,8 +3,8 @@ ticker: OKLO
 name: "Oklo Inc."
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 53.43
-quant_composite_score: 76.71
+net_score: 64.54
+quant_composite_score: 82.27
 market_cap: 4071788014.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/emerging_edge
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: db33d38bb5afaaccd4a96b3075d0983dfb849aa33fa57890f4d52826a7d3c20d
+wiki_state_hash: 547611696cea88a006c07999a789d9d2ae7f3580da8134ecfc54a69fbf035f4b
 ---
 
 # Oklo Inc. (OKLO)
@@ -33,12 +33,12 @@ wiki_state_hash: db33d38bb5afaaccd4a96b3075d0983dfb849aa33fa57890f4d52826a7d3c20
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 53.43 / 76.71 |
+| Net Score / Quant Composite | 64.54 / 82.27 |
 | Market Cap | $4.07B (Sweet Spot $2B-$80B: Yes) |
 | Price | 20.85 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.740 / 0.234 |
+| Bull / Bear Edge | 0.803 / 0.151 |
 
 ## 45-DTE Options Surface
 

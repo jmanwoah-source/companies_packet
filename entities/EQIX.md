@@ -3,8 +3,8 @@ ticker: EQIX
 name: "Equinix, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -55.1
-quant_composite_score: 22.45
+net_score: -54.02
+quant_composite_score: 22.99
 market_cap: 97490607021.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
   - tier/neutral
   - gate/note_convexity
   - liquidity/tight
-wiki_state_hash: ee0f20bc230e84b65f0d63d34ab864f6b584d5589aa61e8a262755bfff48e0e1
+wiki_state_hash: d8be154f219d88d70a617e54869050884b69eddec63dde1d3bb3b634a56cbda6
 ---
 
 # Equinix, Inc. (EQIX)
@@ -32,12 +32,12 @@ wiki_state_hash: ee0f20bc230e84b65f0d63d34ab864f6b584d5589aa61e8a262755bfff48e0e
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -55.10 / 22.45 |
+| Net Score / Quant Composite | -54.02 / 22.99 |
 | Market Cap | $97.49B (Sweet Spot $2B-$80B: No) |
 | Price | 984.87 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | TIGHT / UNKNOWN |
-| Bull / Bear Edge | 0.241 / 0.768 |
+| Bull / Bear Edge | 0.247 / 0.761 |
 
 ## 45-DTE Options Surface
 

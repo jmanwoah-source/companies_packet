@@ -3,8 +3,8 @@ ticker: SMCI
 name: "Super Micro Computer, Inc."
 pillar: AI_INFRA
 tier: WATCHLIST
-net_score: -78.42
-quant_composite_score: 10.79
+net_score: -77.97
+quant_composite_score: 11.02
 market_cap: 15663233520.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/watchlist
   - gate/approved
   - liquidity/normal
-wiki_state_hash: eebfc183992032d43b9f4890e6f05bbbab6d92189b3e8cc8e98e7890a344d574
+wiki_state_hash: 9f3e5ffd8f90b7d421f892d3d650cebb2a5263c1159ce6b3e163ee18ae7a63d4
 ---
 
 # Super Micro Computer, Inc. (SMCI)
@@ -33,12 +33,12 @@ wiki_state_hash: eebfc183992032d43b9f4890e6f05bbbab6d92189b3e8cc8e98e7890a344d57
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -78.42 / 10.79 |
+| Net Score / Quant Composite | -77.97 / 11.02 |
 | Market Cap | $15.66B (Sweet Spot $2B-$80B: Yes) |
 | Price | 23.76 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.152 / 1.050 |
+| Bull / Bear Edge | 0.157 / 1.044 |
 
 ## 45-DTE Options Surface
 

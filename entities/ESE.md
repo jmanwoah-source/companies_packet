@@ -3,8 +3,8 @@ ticker: ESE
 name: "ESCO Technologies Inc."
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 45.54
-quant_composite_score: 72.77
+net_score: 51.04
+quant_composite_score: 75.52
 market_cap: 5563650013.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: d8b6d56fb25a481f8d0bf4cbbaa3e264f037708c5e33b65f34a75d14d3009807
+wiki_state_hash: aa2f84ffe596b36eec8c499a89ae0fe1a12b5fbc192297d3544b08574d0e14a6
 ---
 
 # ESCO Technologies Inc. (ESE)
@@ -32,12 +32,12 @@ wiki_state_hash: d8b6d56fb25a481f8d0bf4cbbaa3e264f037708c5e33b65f34a75d14d300980
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 45.54 / 72.77 |
+| Net Score / Quant Composite | 51.04 / 75.52 |
 | Market Cap | $5.56B (Sweet Spot $2B-$80B: Yes) |
 | Price | 214.75 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.672 / 0.254 |
+| Bull / Bear Edge | 0.698 / 0.219 |
 
 ## 45-DTE Options Surface
 

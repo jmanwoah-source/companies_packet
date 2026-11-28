@@ -3,8 +3,8 @@ ticker: NET
 name: "Cloudflare, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: MIRAGE_SHORT
-net_score: -82.27
-quant_composite_score: 8.87
+net_score: -79.8
+quant_composite_score: 10.1
 market_cap: 106367235878.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -21,7 +21,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 2d2c4ed342c509f011bf38abcf140c6a57aa5005dc024d88eb875b1d2ce7fbb9
+wiki_state_hash: 1d6f222b9c6492a8c5ff80f9ec834575de9ba21e1e06597cb22f66498ae0c090
 ---
 
 # Cloudflare, Inc. (NET)
@@ -32,12 +32,12 @@ wiki_state_hash: 2d2c4ed342c509f011bf38abcf140c6a57aa5005dc024d88eb875b1d2ce7fbb
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -82.27 / 8.87 |
+| Net Score / Quant Composite | -79.80 / 10.10 |
 | Market Cap | $106.37B (Sweet Spot $2B-$80B: No) |
 | Price | 296.79 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.099 / 1.089 |
+| Bull / Bear Edge | 0.126 / 1.054 |
 
 ## 45-DTE Options Surface
 
@@ -60,7 +60,7 @@ wiki_state_hash: 2d2c4ed342c509f011bf38abcf140c6a57aa5005dc024d88eb875b1d2ce7fbb
 | Field | Value |
 |---|---|
 | As-Of / Direction | 2026-11-28 / PUT |
-| Triage / Kill Risk / Score Adj | CAUTION / 45% / +5.0 |
+| Triage / Kill Risk / Score Adj | CAUTION / 65% / -8.0 |
 | 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | AltmanZ 10.91 indicates fortress balance sheet, creating a potential bear trap via liquidity cushion despite weak fundamentals (PiotroskiF=3) and persistent losses. |
-| Tribunal Summary | Cloudflare has a massive cash fortress (AltmanZ 10.91) and low debt, which contradicts the distress thesis for a PUT. While fundamentals are weak (PiotroskiF=3, net losses), the strong balance sheet provides a floor against bankruptcy risk, increasing short-squeeze/bear-trap probability. |
+| Primary Risk | AltmanZ 10.91 indicates fortress balance sheet, creating severe bear-trap risk for a PUT trade despite weak fundamentals. |
+| Tribunal Summary | Strong balance sheet (Z=10.91) and SaaS model provide downside cushion. High cash reserves prevent distress-driven collapse, risking short squeeze despite profitability issues. |

@@ -2,9 +2,9 @@
 ticker: RDW
 name: "Redwire Corp"
 pillar: DEFENSE
-tier: NEUTRAL
-net_score: -52.77
-quant_composite_score: 23.61
+tier: WATCHLIST
+net_score: -65.07
+quant_composite_score: 17.47
 market_cap: 1608908170.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -18,9 +18,9 @@ tags:
   - pillar/defense
   - etf/jedi
   - mcap/small
-  - tier/neutral
+  - tier/watchlist
   - gate/note_low_liq
-wiki_state_hash: 953d15280f8837a24b28dfc04d81ea3dde30e73c4cd91445c6a6b23396358f25
+wiki_state_hash: a64a96674f789527ab1257024843cdffc26b072e46fdce7f114edaeb658bddd1
 ---
 
 # Redwire Corp (RDW)
@@ -30,13 +30,13 @@ wiki_state_hash: 953d15280f8837a24b28dfc04d81ea3dde30e73c4cd91445c6a6b23396358f2
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -52.77 / 23.61 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -65.07 / 17.47 |
 | Market Cap | $1.61B (Sweet Spot $2B-$80B: No) |
 | Price | 6.43 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.254 / 0.753 |
+| Bull / Bear Edge | 0.180 / 0.840 |
 
 ## 45-DTE Options Surface
 

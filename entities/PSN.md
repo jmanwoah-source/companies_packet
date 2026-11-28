@@ -3,8 +3,8 @@ ticker: PSN
 name: "Parsons Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 15.98
-quant_composite_score: 57.99
+net_score: 8.36
+quant_composite_score: 54.18
 market_cap: 5684330540.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -22,7 +22,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: ffdb929afbbbcdffd0b5e1f95c9da55f25c5cd4587ba0bfe141b81bd9d28b53a
+wiki_state_hash: 11c00ae5f02e556b93f9f54b54516e2d091fc55fd5c7c8bbed7748ea221ef8ae
 ---
 
 # Parsons Corporation (PSN)
@@ -33,12 +33,12 @@ wiki_state_hash: ffdb929afbbbcdffd0b5e1f95c9da55f25c5cd4587ba0bfe141b81bd9d28b53
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 15.98 / 57.99 |
+| Net Score / Quant Composite | 8.36 / 54.18 |
 | Market Cap | $5.68B (Sweet Spot $2B-$80B: Yes) |
 | Price | 53.86 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.548 / 0.411 |
+| Bull / Bear Edge | 0.517 / 0.446 |
 
 ## 45-DTE Options Surface
 

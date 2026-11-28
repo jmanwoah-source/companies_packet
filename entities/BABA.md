@@ -2,9 +2,9 @@
 ticker: BABA
 name: "Alibaba Group Holding Limited"
 pillar: NEXTGEN_COMPUTE
-tier: NEUTRAL
-net_score: -12.66
-quant_composite_score: 43.67
+tier: EMERGING_EDGE
+net_score: 42.59
+quant_composite_score: 71.29
 market_cap: 217746144632.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -18,10 +18,10 @@ tags:
   - pillar/nextgen_compute
   - etf/qtum
   - mcap/mega_corridor
-  - tier/neutral
+  - tier/emerging_edge
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 8efb69bb31fa552b034441b7aa98ffe010f94633d49e7c83bee3cd310c4bb1aa
+wiki_state_hash: accacf2ac0d9e1cf23daa5d288c2a74d6692c89dbeb854c69470cf03a5e787e4
 ---
 
 # Alibaba Group Holding Limited (BABA)
@@ -31,13 +31,13 @@ wiki_state_hash: 8efb69bb31fa552b034441b7aa98ffe010f94633d49e7c83bee3cd310c4bb1a
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -12.66 / 43.67 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 42.59 / 71.29 |
 | Market Cap | $217.75B (Sweet Spot $2B-$80B: No) |
 | Price | 89.68 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.475 / 0.583 |
+| Bull / Bear Edge | 0.689 / 0.302 |
 
 ## 45-DTE Options Surface
 

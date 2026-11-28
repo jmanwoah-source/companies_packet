@@ -3,8 +3,8 @@ ticker: SAIC
 name: "Science Applications International Corporation"
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 54.4
-quant_composite_score: 77.2
+net_score: 53.7
+quant_composite_score: 76.85
 market_cap: 6335760365.0
 execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_earnings
-wiki_state_hash: b78141a0996b0070ce777e8b0abf67bd7988ea7ce2660322422f21713e58348a
+wiki_state_hash: 8a9d65e0ed140d66d2cfb6895198f0731473cae73becafa602ef9a1c9a6f7f32
 ---
 
 # Science Applications International Corporation (SAIC)
@@ -32,12 +32,12 @@ wiki_state_hash: b78141a0996b0070ce777e8b0abf67bd7988ea7ce2660322422f21713e58348
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 54.40 / 77.20 |
+| Net Score / Quant Composite | 53.70 / 76.85 |
 | Market Cap | $6.34B (Sweet Spot $2B-$80B: Yes) |
 | Price | 151.22 |
 | Options Gate / Structure | NOTE_EARNINGS / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.724 / 0.205 |
+| Bull / Bear Edge | 0.720 / 0.210 |
 
 ## 45-DTE Options Surface
 

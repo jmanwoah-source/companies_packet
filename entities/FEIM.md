@@ -2,9 +2,9 @@
 ticker: FEIM
 name: "Frequency Electronics, Inc."
 pillar: DEFENSE
-tier: EMERGING_EDGE
-net_score: 49.68
-quant_composite_score: 74.84
+tier: NEUTRAL
+net_score: 32.8
+quant_composite_score: 66.4
 market_cap: 659825488.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -18,9 +18,9 @@ tags:
   - pillar/defense
   - etf/jedi
   - mcap/small
-  - tier/emerging_edge
+  - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: 73c7cf2a3b36eab75849209adc43e41a91a25c9a3fd0322a7b66fb7d0f665dae
+wiki_state_hash: 2be0fc6d419a7cc8f5c38d9be644f6724887811b7e751503a6920f2220674ddc
 ---
 
 # Frequency Electronics, Inc. (FEIM)
@@ -30,13 +30,13 @@ wiki_state_hash: 73c7cf2a3b36eab75849209adc43e41a91a25c9a3fd0322a7b66fb7d0f665da
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 49.68 / 74.84 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 32.80 / 66.40 |
 | Market Cap | $659.8M (Sweet Spot $2B-$80B: No) |
 | Price | 58.53 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.737 / 0.274 |
+| Bull / Bear Edge | 0.657 / 0.367 |
 
 ## 45-DTE Options Surface
 

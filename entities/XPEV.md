@@ -3,8 +3,8 @@ ticker: XPEV
 name: "XPeng Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: MIRAGE_SHORT
-net_score: -85.62
-quant_composite_score: 7.19
+net_score: -85.17
+quant_composite_score: 7.41
 market_cap: 8816068561.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 6ed040d7afc1b50dd7b77f43b8cd33236995babfbd156dff4a5c4211f88f7a96
+wiki_state_hash: 60bd2522daba944ee5155041f9f9987804a21a25603e9000cb9809160524b112
 ---
 
 # XPeng Inc. (XPEV)
@@ -33,12 +33,12 @@ wiki_state_hash: 6ed040d7afc1b50dd7b77f43b8cd33236995babfbd156dff4a5c4211f88f7a9
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -85.62 / 7.19 |
+| Net Score / Quant Composite | -85.17 / 7.41 |
 | Market Cap | $8.82B (Sweet Spot $2B-$80B: Yes) |
 | Price | 9.28 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.057 / 1.144 |
+| Bull / Bear Edge | 0.064 / 1.137 |
 
 ## 45-DTE Options Surface
 
@@ -61,7 +61,7 @@ wiki_state_hash: 6ed040d7afc1b50dd7b77f43b8cd33236995babfbd156dff4a5c4211f88f7a9
 | Field | Value |
 |---|---|
 | As-Of / Direction | 2026-11-28 / PUT |
-| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
+| Triage / Kill Risk / Score Adj | PASS / 25% / +5.0 |
 | 10-K Corpus / Degraded | 0 chars / No |
-| Primary Risk | No fortress balance sheet or rebound catalysts found; distress metrics support bearish thesis. |
-| Tribunal Summary | Extreme distress (AltmanZ 0.52) and weak fundamentals (PiotroskiF 2) strongly support PUT. No bear-trap indicators like fortress cash or turnaround signals present in available data. |
+| Primary Risk | No fortress balance sheet or rebound evidence found. Distress metrics support bearish thesis. |
+| Tribunal Summary | AltmanZ 0.52 and PiotroskiF 2 confirm severe financial distress and weak fundamentals, strongly supporting the PUT thesis with no identified bear-trap risks. |

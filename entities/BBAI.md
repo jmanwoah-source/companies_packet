@@ -3,8 +3,8 @@ ticker: BBAI
 name: "BigBear.ai Holdings, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -3.84
-quant_composite_score: 48.08
+net_score: -8.8
+quant_composite_score: 45.6
 market_cap: 818364627.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -20,7 +20,7 @@ tags:
   - mcap/small
   - tier/neutral
   - gate/note_convexity
-wiki_state_hash: b5d5d55a82e84d5b4b364a6ddd460667efef27e1fd2d1c2ad68a5f002b4ea1c8
+wiki_state_hash: 025be191e4987eb6b49feb49926af6308d2ad769f257147bb6eac8f518074e88
 ---
 
 # BigBear.ai Holdings, Inc. (BBAI)
@@ -31,12 +31,12 @@ wiki_state_hash: b5d5d55a82e84d5b4b364a6ddd460667efef27e1fd2d1c2ad68a5f002b4ea1c
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -3.84 / 48.08 |
+| Net Score / Quant Composite | -8.80 / 45.60 |
 | Market Cap | $818.4M (Sweet Spot $2B-$80B: No) |
 | Price | 1.70 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.469 / 0.502 |
+| Bull / Bear Edge | 0.450 / 0.525 |
 
 ## 45-DTE Options Surface
 

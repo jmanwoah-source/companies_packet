@@ -3,8 +3,8 @@ ticker: TRMB
 name: "Trimble Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -37.64
-quant_composite_score: 31.18
+net_score: -35.84
+quant_composite_score: 32.08
 market_cap: 12787174596.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_convexity
-wiki_state_hash: b0a6ff7bcb7b15076286d9fd0f49d270c18f6e832d26d328bb9dc6b7d597d2ae
+wiki_state_hash: e00f1eb605f0f9581fc5306a5dc05986e92780ce2538beb79652ce4011f406a6
 ---
 
 # Trimble Inc. (TRMB)
@@ -33,12 +33,12 @@ wiki_state_hash: b0a6ff7bcb7b15076286d9fd0f49d270c18f6e832d26d328bb9dc6b7d597d2a
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -37.64 / 31.18 |
+| Net Score / Quant Composite | -35.84 / 32.08 |
 | Market Cap | $12.79B (Sweet Spot $2B-$80B: Yes) |
 | Price | 55.78 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.329 / 0.666 |
+| Bull / Bear Edge | 0.338 / 0.656 |
 
 ## 45-DTE Options Surface
 

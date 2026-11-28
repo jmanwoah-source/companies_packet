@@ -3,8 +3,8 @@ ticker: WLDN
 name: "Willdan Group, Inc."
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 66.22
-quant_composite_score: 83.11
+net_score: 67.01
+quant_composite_score: 83.51
 market_cap: 1069148736.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -20,7 +20,7 @@ tags:
   - mcap/small
   - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: 280383f38886c90748d0ac555d61a20bb98d2c5571f26ce4d098216b0054431d
+wiki_state_hash: 50b74088a24cb064681da36c5d006528cd68290f629cd11fc6f2352005e2d215
 ---
 
 # Willdan Group, Inc. (WLDN)
@@ -31,12 +31,12 @@ wiki_state_hash: 280383f38886c90748d0ac555d61a20bb98d2c5571f26ce4d098216b0054431
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 66.22 / 83.11 |
+| Net Score / Quant Composite | 67.01 / 83.51 |
 | Market Cap | $1.07B (Sweet Spot $2B-$80B: No) |
 | Price | 69.76 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.728 / 0.051 |
+| Bull / Bear Edge | 0.733 / 0.044 |
 
 ## 45-DTE Options Surface
 

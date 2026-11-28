@@ -3,8 +3,8 @@ ticker: WDC
 name: "Western Digital Corporation"
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 76.49
-quant_composite_score: 88.25
+net_score: 76.22
+quant_composite_score: 88.11
 market_cap: 109343491530.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -20,7 +20,7 @@ tags:
   - tier/emerging_edge
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 77da0c819218cc9f915ea1de241e6a8917511a12cb29e0c54a81e58ef78bc8f4
+wiki_state_hash: d5e19832eb39b039bca0e1527bff40dbab8810ac1605edfffa5dee36dd486843
 ---
 
 # Western Digital Corporation (WDC)
@@ -31,12 +31,12 @@ wiki_state_hash: 77da0c819218cc9f915ea1de241e6a8917511a12cb29e0c54a81e58ef78bc8f
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 76.49 / 88.25 |
+| Net Score / Quant Composite | 76.22 / 88.11 |
 | Market Cap | $109.34B (Sweet Spot $2B-$80B: No) |
 | Price | 292.11 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.975 / 0.118 |
+| Bull / Bear Edge | 0.972 / 0.121 |
 
 ## 45-DTE Options Surface
 

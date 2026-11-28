@@ -3,8 +3,8 @@ ticker: ARXS
 name: "Arxis, Inc. Class A Common Stock"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -41.15
-quant_composite_score: 29.43
+net_score: -49.83
+quant_composite_score: 25.08
 market_cap: 22609730312.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -20,7 +20,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: f04d9bdbdae3fbb56a91bf2daeea9e39e24be1d4db18e8265625212ac250517e
+wiki_state_hash: f72acf92f27fe13751604e31c0ebfbfdfd69cd3935ae2421e390fe59724bd129
 ---
 
 # Arxis, Inc. Class A Common Stock (ARXS)
@@ -31,12 +31,12 @@ wiki_state_hash: f04d9bdbdae3fbb56a91bf2daeea9e39e24be1d4db18e8265625212ac250517
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -41.15 / 29.43 |
+| Net Score / Quant Composite | -49.83 / 25.08 |
 | Market Cap | $22.61B (Sweet Spot $2B-$80B: Yes) |
 | Price | 52.53 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.313 / 0.685 |
+| Bull / Bear Edge | 0.270 / 0.735 |
 
 ## 45-DTE Options Surface
 

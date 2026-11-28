@@ -3,8 +3,8 @@ ticker: ESLT
 name: "Elbit Systems Ltd."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 25.52
-quant_composite_score: 62.76
+net_score: 2.65
+quant_composite_score: 51.32
 market_cap: 32132194905.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/note_convexity
   - liquidity/thin_risk
-wiki_state_hash: 865a9e66b8b0c0db75c074ba934290fec6c5bddc6eed3ee76beceeaa37c78830
+wiki_state_hash: b1808063837ad2e478a05df3efb44350630f6409380cd0c75884ca219181b38e
 ---
 
 # Elbit Systems Ltd. (ESLT)
@@ -33,12 +33,12 @@ wiki_state_hash: 865a9e66b8b0c0db75c074ba934290fec6c5bddc6eed3ee76beceeaa37c7883
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 25.52 / 62.76 |
+| Net Score / Quant Composite | 2.65 / 51.32 |
 | Market Cap | $32.13B (Sweet Spot $2B-$80B: Yes) |
 | Price | 685.40 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / UNKNOWN |
-| Bull / Bear Edge | 0.587 / 0.365 |
+| Bull / Bear Edge | 0.495 / 0.472 |
 
 ## 45-DTE Options Surface
 

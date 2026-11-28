@@ -3,8 +3,8 @@ ticker: SYM
 name: "Symbotic Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: EMERGING_EDGE
-net_score: 55.42
-quant_composite_score: 77.71
+net_score: 50.32
+quant_composite_score: 75.16
 market_cap: 23592958247.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/emerging_edge
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: f8e62d14da72c50faacc2dd20813a112c2c992f6ecc36d436a4653ef723f9c94
+wiki_state_hash: 1e90310bf51f07bcbae9ee9e75e326844655c03e6dbd9ef9c722487eeb67e454
 ---
 
 # Symbotic Inc. (SYM)
@@ -33,12 +33,12 @@ wiki_state_hash: f8e62d14da72c50faacc2dd20813a112c2c992f6ecc36d436a4653ef723f9c9
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 55.42 / 77.71 |
+| Net Score / Quant Composite | 50.32 / 75.16 |
 | Market Cap | $23.59B (Sweet Spot $2B-$80B: Yes) |
 | Price | 38.70 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 0.807 / 0.276 |
+| Bull / Bear Edge | 0.779 / 0.309 |
 
 ## 45-DTE Options Surface
 

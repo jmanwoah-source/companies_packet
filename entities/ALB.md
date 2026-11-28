@@ -2,9 +2,9 @@
 ticker: ALB
 name: "Albemarle Corporation"
 pillar: ENERGY_MATERIALS
-tier: NEUTRAL
-net_score: -29.62
-quant_composite_score: 35.19
+tier: WATCHLIST
+net_score: -60.53
+quant_composite_score: 19.73
 market_cap: 9786556778.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -19,10 +19,10 @@ tags:
   - etf/remx
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
+  - tier/watchlist
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 66bb9396d71c6d3b3a1ac218d405aa0e81bbb06d36cd1fe7148b735ec464f97d
+wiki_state_hash: 6460ac4da7ad9c66451adeba269fb45d1e8ab65e06a220d72085693384cdb81d
 ---
 
 # Albemarle Corporation (ALB)
@@ -32,13 +32,13 @@ wiki_state_hash: 66bb9396d71c6d3b3a1ac218d405aa0e81bbb06d36cd1fe7148b735ec464f97
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -29.62 / 35.19 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -60.53 / 19.73 |
 | Market Cap | $9.79B (Sweet Spot $2B-$80B: Yes) |
 | Price | 82.93 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 0.333 / 0.593 |
+| Bull / Bear Edge | 0.191 / 0.787 |
 
 ## 45-DTE Options Surface
 

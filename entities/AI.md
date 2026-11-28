@@ -3,8 +3,8 @@ ticker: AI
 name: "C3.ai, Inc."
 pillar: AI_INFRA
 tier: WATCHLIST
-net_score: -65.71
-quant_composite_score: 17.14
+net_score: -65.07
+quant_composite_score: 17.47
 market_cap: 1588691611.0
 execution_sweet_spot: false
 options_gate: "NOTE_EARNINGS"
@@ -20,7 +20,7 @@ tags:
   - mcap/small
   - tier/watchlist
   - gate/note_earnings
-wiki_state_hash: 8f51a7efaeb6c80c9710f8ad3318d55a0ac75269168c10bcc766e4633947c5a7
+wiki_state_hash: 49e2d64162f2cb0f8e93b9df548b06491c1c60129f2db3d29e909b76ede65efe
 ---
 
 # C3.ai, Inc. (AI)
@@ -31,12 +31,12 @@ wiki_state_hash: 8f51a7efaeb6c80c9710f8ad3318d55a0ac75269168c10bcc766e4633947c5a
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -65.71 / 17.14 |
+| Net Score / Quant Composite | -65.07 / 17.47 |
 | Market Cap | $1.59B (Sweet Spot $2B-$80B: No) |
 | Price | 10.22 |
 | Options Gate / Structure | NOTE_EARNINGS / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.176 / 0.845 |
+| Bull / Bear Edge | 0.180 / 0.840 |
 
 ## 45-DTE Options Surface
 

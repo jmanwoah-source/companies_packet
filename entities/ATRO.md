@@ -3,8 +3,8 @@ ticker: ATRO
 name: "Astronics Corporation"
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 64.09
-quant_composite_score: 82.04
+net_score: 61.36
+quant_composite_score: 80.68
 market_cap: 2663680080.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -20,7 +20,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_convexity
-wiki_state_hash: 8c03594c50663df68ca82fe51c2c21e08d06aa38f169faadcf1591ce53ec252d
+wiki_state_hash: e27e373e0bdedfb4e8c2995742160e4e94c2312c5ac5a1185bd00d30f8aa40d7
 ---
 
 # Astronics Corporation (ATRO)
@@ -31,12 +31,12 @@ wiki_state_hash: 8c03594c50663df68ca82fe51c2c21e08d06aa38f169faadcf1591ce53ec252
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 64.09 / 82.04 |
+| Net Score / Quant Composite | 61.36 / 80.68 |
 | Market Cap | $2.66B (Sweet Spot $2B-$80B: Yes) |
 | Price | 60.00 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.783 / 0.137 |
+| Bull / Bear Edge | 0.765 / 0.158 |
 
 ## 45-DTE Options Surface
 

@@ -3,8 +3,8 @@ ticker: MTZ
 name: "MasTec, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 6.3
-quant_composite_score: 53.15
+net_score: 10.47
+quant_composite_score: 55.23
 market_cap: 12660075052.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 91220f4ed0476785f72a0b724faea0f572e0edbcfa440ccf5fbc205e472ddd9c
+wiki_state_hash: d2643b89bfad4ddfd2c868ac6aeef89f7572bd0795ab65a9c58fb41297ba3547
 ---
 
 # MasTec, Inc. (MTZ)
@@ -33,12 +33,12 @@ wiki_state_hash: 91220f4ed0476785f72a0b724faea0f572e0edbcfa440ccf5fbc205e472ddd9
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 6.30 / 53.15 |
+| Net Score / Quant Composite | 10.47 / 55.23 |
 | Market Cap | $12.66B (Sweet Spot $2B-$80B: Yes) |
 | Price | 157.65 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.550 / 0.496 |
+| Bull / Bear Edge | 0.565 / 0.476 |
 
 ## 45-DTE Options Surface
 

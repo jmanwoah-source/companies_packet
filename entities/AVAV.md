@@ -3,8 +3,8 @@ ticker: AVAV
 name: "AeroVironment, Inc."
 pillar: DEFENSE
 tier: WATCHLIST
-net_score: -65.97
-quant_composite_score: 17.02
+net_score: -72.36
+quant_composite_score: 13.82
 market_cap: 4867606646.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -23,7 +23,7 @@ tags:
   - tier/watchlist
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 8e3e042d51a9b29b9690e082ba9ce5f69611f9f9325254caf9065b573af7b0ec
+wiki_state_hash: fa5b9a3e0fc345f7f26b773bf4eaa62de1ef435fd9f6533768eb913e9c508dc2
 ---
 
 # AeroVironment, Inc. (AVAV)
@@ -34,12 +34,12 @@ wiki_state_hash: 8e3e042d51a9b29b9690e082ba9ce5f69611f9f9325254caf9065b573af7b0e
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -65.97 / 17.02 |
+| Net Score / Quant Composite | -72.36 / 13.82 |
 | Market Cap | $4.87B (Sweet Spot $2B-$80B: Yes) |
 | Price | 95.78 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.298 / 0.971 |
+| Bull / Bear Edge | 0.248 / 1.026 |
 
 ## 45-DTE Options Surface
 

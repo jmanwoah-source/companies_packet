@@ -3,8 +3,8 @@ ticker: NTAP
 name: "NetApp, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -26.22
-quant_composite_score: 36.89
+net_score: -23.29
+quant_composite_score: 38.36
 market_cap: 33915668730.0
 execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
@@ -21,7 +21,7 @@ tags:
   - tier/neutral
   - gate/note_earnings
   - liquidity/normal
-wiki_state_hash: fb96a5f7b8c1fbbe0163ff5df2061339630887bc42ae4abcb93a8ab4b3196919
+wiki_state_hash: 5674019bc8e4e0d344aeaf07f47fde90dcc8d4fcead973e17ffb5c20fc0339e2
 ---
 
 # NetApp, Inc. (NTAP)
@@ -32,12 +32,12 @@ wiki_state_hash: fb96a5f7b8c1fbbe0163ff5df2061339630887bc42ae4abcb93a8ab4b319691
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -26.22 / 36.89 |
+| Net Score / Quant Composite | -23.29 / 38.36 |
 | Market Cap | $33.92B (Sweet Spot $2B-$80B: Yes) |
 | Price | 172.67 |
 | Options Gate / Structure | NOTE_EARNINGS / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.468 / 0.696 |
+| Bull / Bear Edge | 0.481 / 0.682 |
 
 ## 45-DTE Options Surface
 

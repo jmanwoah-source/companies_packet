@@ -3,8 +3,8 @@ ticker: IOT
 name: "Samsara Inc."
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 65.21
-quant_composite_score: 82.6
+net_score: 64.81
+quant_composite_score: 82.41
 market_cap: 23494481507.0
 execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_earnings
-wiki_state_hash: 3d84c0c44905adbdf780c2024f07406643e5451d579f2369b22dcdc7deff4eb0
+wiki_state_hash: b6e7ee85a87b4b9ea0f1c66d6feaa27b77ddb1da0b026a56dd8a471cbc416d8b
 ---
 
 # Samsara Inc. (IOT)
@@ -32,12 +32,12 @@ wiki_state_hash: 3d84c0c44905adbdf780c2024f07406643e5451d579f2369b22dcdc7deff4eb
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 65.21 / 82.60 |
+| Net Score / Quant Composite | 64.81 / 82.41 |
 | Market Cap | $23.49B (Sweet Spot $2B-$80B: Yes) |
 | Price | 40.12 |
 | Options Gate / Structure | NOTE_EARNINGS / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.790 / 0.128 |
+| Bull / Bear Edge | 0.787 / 0.131 |
 
 ## 45-DTE Options Surface
 

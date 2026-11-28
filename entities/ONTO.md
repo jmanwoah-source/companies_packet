@@ -3,8 +3,8 @@ ticker: ONTO
 name: "Onto Innovation Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -33.79
-quant_composite_score: 33.11
+net_score: -40.91
+quant_composite_score: 29.54
 market_cap: 8757620806.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/note_convexity
   - liquidity/thin_risk
-wiki_state_hash: 049e4642e956def763c31cdb3a136656780bfe073a7e6ee0fd7b6583686df699
+wiki_state_hash: 6ea88cb2a2bbb4bee0a5cebe0a8a974088b76db8484ad958c7fecf2c042a0072
 ---
 
 # Onto Innovation Inc. (ONTO)
@@ -33,12 +33,12 @@ wiki_state_hash: 049e4642e956def763c31cdb3a136656780bfe073a7e6ee0fd7b6583686df69
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -33.79 / 33.11 |
+| Net Score / Quant Composite | -40.91 / 29.54 |
 | Market Cap | $8.76B (Sweet Spot $2B-$80B: Yes) |
 | Price | 178.42 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / UNKNOWN |
-| Bull / Bear Edge | 0.317 / 0.616 |
+| Bull / Bear Edge | 0.287 / 0.656 |
 
 ## 45-DTE Options Surface
 

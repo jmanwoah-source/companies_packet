@@ -3,8 +3,8 @@ ticker: PTC
 name: "PTC Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -6.02
-quant_composite_score: 46.99
+net_score: 2.65
+quant_composite_score: 51.32
 market_cap: 21384406050.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_convexity
-wiki_state_hash: 1b814eb169d192282ab6a706e89a0faf834f89d71257cc8c3de5967c50201d52
+wiki_state_hash: 0aec6c8045820dce651950418f6a52185bcc1015f66c9e3575c2be26389020e4
 ---
 
 # PTC Inc. (PTC)
@@ -32,12 +32,12 @@ wiki_state_hash: 1b814eb169d192282ab6a706e89a0faf834f89d71257cc8c3de5967c50201d5
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -6.02 / 46.99 |
+| Net Score / Quant Composite | 2.65 / 51.32 |
 | Market Cap | $21.38B (Sweet Spot $2B-$80B: Yes) |
 | Price | 196.85 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.461 / 0.512 |
+| Bull / Bear Edge | 0.495 / 0.472 |
 
 ## 45-DTE Options Surface
 

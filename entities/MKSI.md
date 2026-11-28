@@ -3,8 +3,8 @@ ticker: MKSI
 name: "MKS Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -4.39
-quant_composite_score: 47.8
+net_score: -5.12
+quant_composite_score: 47.44
 market_cap: 12817461036.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 48f201cbe124f024630edb1cab57ce5470391fa6c4b3ad2d57e35c629fcd393c
+wiki_state_hash: 155dbfec3bb980fc764e5aee61960fe2f444bd67171a1985c59779391dd69aae
 ---
 
 # MKS Inc. (MKSI)
@@ -33,12 +33,12 @@ wiki_state_hash: 48f201cbe124f024630edb1cab57ce5470391fa6c4b3ad2d57e35c629fcd393
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -4.39 / 47.80 |
+| Net Score / Quant Composite | -5.12 / 47.44 |
 | Market Cap | $12.82B (Sweet Spot $2B-$80B: Yes) |
 | Price | 189.55 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.511 / 0.548 |
+| Bull / Bear Edge | 0.508 / 0.551 |
 
 ## 45-DTE Options Surface
 

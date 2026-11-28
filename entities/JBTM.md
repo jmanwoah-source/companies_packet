@@ -3,8 +3,8 @@ ticker: JBTM
 name: "JBT Marel Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: EMERGING_EDGE
-net_score: 67.36
-quant_composite_score: 83.68
+net_score: 65.79
+quant_composite_score: 82.89
 market_cap: 6343875180.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: 234df9eea64ea7b5e22c5ba469481a57a0dd7c78ba1ed44988e8b9fd3e251ae8
+wiki_state_hash: 9c5fc1399f06d73eb8f80da0d369ee5cbd3c4d6a396ee12e7c936f92bc321de0
 ---
 
 # JBT Marel Corporation (JBTM)
@@ -32,12 +32,12 @@ wiki_state_hash: 234df9eea64ea7b5e22c5ba469481a57a0dd7c78ba1ed44988e8b9fd3e251ae
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 67.36 / 83.68 |
+| Net Score / Quant Composite | 65.79 / 82.89 |
 | Market Cap | $6.34B (Sweet Spot $2B-$80B: Yes) |
 | Price | 124.20 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.805 / 0.111 |
+| Bull / Bear Edge | 0.794 / 0.123 |
 
 ## 45-DTE Options Surface
 

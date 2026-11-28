@@ -2,9 +2,9 @@
 ticker: NDSN
 name: "Nordson Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
-tier: EMERGING_EDGE
-net_score: 65.34
-quant_composite_score: 82.67
+tier: GOLDEN
+net_score: 76.52
+quant_composite_score: 88.26
 market_cap: 18056074498.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -19,9 +19,9 @@ tags:
   - etf/robo
   - mcap/large
   - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
+  - tier/golden
   - gate/note_low_liq
-wiki_state_hash: 11617eb3f33cf4685f3bc27c64e3d3d9b7f605181858049b0b1d099b1e23c2d6
+wiki_state_hash: 103bd99ddf1a5ee1de3d427da8578775429d3b789f70a2eb590819200be7d98f
 ---
 
 # Nordson Corporation (NDSN)
@@ -31,13 +31,13 @@ wiki_state_hash: 11617eb3f33cf4685f3bc27c64e3d3d9b7f605181858049b0b1d099b1e23c2d
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 65.34 / 82.67 |
+| Tier | GOLDEN |
+| Net Score / Quant Composite | 76.52 / 88.26 |
 | Market Cap | $18.06B (Sweet Spot $2B-$80B: Yes) |
 | Price | 324.17 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.830 / 0.166 |
+| Bull / Bear Edge | 0.919 / 0.062 |
 
 ## 45-DTE Options Surface
 
@@ -55,3 +55,13 @@ wiki_state_hash: 11617eb3f33cf4685f3bc27c64e3d3d9b7f605181858049b0b1d099b1e23c2d
 
 - Earnings: 2026-12-15 (days: 17, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: ROBO (1.75%)
+
+## Adversarial Red Team
+
+| Field | Value |
+|---|---|
+| As-Of / Direction | 2026-11-28 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 35% / -2.0 |
+| 10-K Corpus / Degraded | 12000 chars / No |
+| Primary Risk | Geopolitical risk: 67% revenue from outside US creates exposure to trade tensions, tariffs, and conflicts in Europe/Middle East, potentially impacting margins and supply chain stability. |
+| Tribunal Summary | While fundamentals are pristine (Z-score 6.26), the heavy reliance on international markets (67%) introduces significant binary risk from ongoing geopolitical conflicts and trade policy volatility. This creates a moderate thesis kill probability due to potential margin compression and demand slowdowns in key end-markets like electronics and industrial. |

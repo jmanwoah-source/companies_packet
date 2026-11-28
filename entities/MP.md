@@ -3,8 +3,8 @@ ticker: MP
 name: "MP Materials Corp."
 pillar: ENERGY_MATERIALS
 tier: WATCHLIST
-net_score: -64.99
-quant_composite_score: 17.5
+net_score: -74.06
+quant_composite_score: 12.97
 market_cap: 6383776221.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/watchlist
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: a6c1c4847715f4cbbb45d63b0aa4a6e8197605092c76b84fd08fcf051350ed3f
+wiki_state_hash: e64dcff4cd7e2b47e6f6d038bbdea891fbccd5d51d8f9c05ac7a63132ea4d9c3
 ---
 
 # MP Materials Corp. (MP)
@@ -33,12 +33,12 @@ wiki_state_hash: a6c1c4847715f4cbbb45d63b0aa4a6e8197605092c76b84fd08fcf051350ed3
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -64.99 / 17.50 |
+| Net Score / Quant Composite | -74.06 / 12.97 |
 | Market Cap | $6.38B (Sweet Spot $2B-$80B: Yes) |
 | Price | 35.81 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.237 / 0.896 |
+| Bull / Bear Edge | 0.172 / 0.981 |
 
 ## 45-DTE Options Surface
 

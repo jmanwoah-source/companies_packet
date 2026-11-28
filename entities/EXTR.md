@@ -3,8 +3,8 @@ ticker: EXTR
 name: "Extreme Networks, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -11.57
-quant_composite_score: 44.21
+net_score: -8.8
+quant_composite_score: 45.6
 market_cap: 3380792070.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -20,7 +20,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_convexity
-wiki_state_hash: d61a1a046de405f33e39a863ec728fe1bb7e1d7fd43f1786de9bf6d2ee1eefac
+wiki_state_hash: 2afc31289beeb3ea5c7726e8e15a00be63b94fa9e40260ac14ac8642fd0e444f
 ---
 
 # Extreme Networks, Inc. (EXTR)
@@ -31,12 +31,12 @@ wiki_state_hash: d61a1a046de405f33e39a863ec728fe1bb7e1d7fd43f1786de9bf6d2ee1eefa
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -11.57 / 44.21 |
+| Net Score / Quant Composite | -8.80 / 45.60 |
 | Market Cap | $3.38B (Sweet Spot $2B-$80B: Yes) |
 | Price | 25.77 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.439 / 0.538 |
+| Bull / Bear Edge | 0.450 / 0.525 |
 
 ## 45-DTE Options Surface
 

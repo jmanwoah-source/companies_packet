@@ -2,9 +2,9 @@
 ticker: LMT
 name: "Lockheed Martin Corporation"
 pillar: NEXTGEN_COMPUTE
-tier: EMERGING_EDGE
-net_score: 50.77
-quant_composite_score: 75.39
+tier: NEUTRAL
+net_score: 25.56
+quant_composite_score: 62.78
 market_cap: 139961091283.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -19,10 +19,10 @@ tags:
   - etf/qtum
   - etf/shld
   - mcap/mega_corridor
-  - tier/emerging_edge
+  - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 33c6311ae5f06d60bf9aeb7bd70b89dd9a88900ca532f86f31866102ee8ff54f
+wiki_state_hash: f5b1d52d57a7cfd3ad2da871cf98704046177536f526f337259aca5000ff5441
 ---
 
 # Lockheed Martin Corporation (LMT)
@@ -32,13 +32,13 @@ wiki_state_hash: 33c6311ae5f06d60bf9aeb7bd70b89dd9a88900ca532f86f31866102ee8ff54
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 50.77 / 75.39 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 25.56 / 62.78 |
 | Market Cap | $139.96B (Sweet Spot $2B-$80B: No) |
 | Price | 605.88 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.732 / 0.257 |
+| Bull / Bear Edge | 0.623 / 0.401 |
 
 ## 45-DTE Options Surface
 

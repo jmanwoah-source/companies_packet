@@ -3,8 +3,8 @@ ticker: PENG
 name: "Penguin Solutions, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -32.76
-quant_composite_score: 33.62
+net_score: -30.74
+quant_composite_score: 34.63
 market_cap: 2370499090.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: 923bbc9200f05798f4c004de75b2984ecc6b23ec0925b73560c2302cb3b0c498
+wiki_state_hash: 6b77eba0038155e9e5317131d9e99f6da3b16cdc222c6b0d067c15f3a582cf13
 ---
 
 # Penguin Solutions, Inc. (PENG)
@@ -32,12 +32,12 @@ wiki_state_hash: 923bbc9200f05798f4c004de75b2984ecc6b23ec0925b73560c2302cb3b0c49
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -32.76 / 33.62 |
+| Net Score / Quant Composite | -30.74 / 34.63 |
 | Market Cap | $2.37B (Sweet Spot $2B-$80B: Yes) |
 | Price | 39.35 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.351 / 0.640 |
+| Bull / Bear Edge | 0.360 / 0.630 |
 
 ## 45-DTE Options Surface
 

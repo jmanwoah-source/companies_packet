@@ -3,8 +3,8 @@ ticker: RGTI
 name: "Rigetti Computing, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -29.09
-quant_composite_score: 35.45
+net_score: -6.59
+quant_composite_score: 46.7
 market_cap: 2923938990.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -23,7 +23,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/normal
-wiki_state_hash: d945d1a8d70747897a6d884e4817fcec47330cdf15cef52fe6f0e8e2761b883d
+wiki_state_hash: 65e9cafc417bfbf28d1ccdc957c34a88dcfd28e35a14d68293309e0653e757f9
 ---
 
 # Rigetti Computing, Inc. (RGTI)
@@ -34,12 +34,12 @@ wiki_state_hash: d945d1a8d70747897a6d884e4817fcec47330cdf15cef52fe6f0e8e2761b883
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -29.09 / 35.45 |
+| Net Score / Quant Composite | -6.59 / 46.70 |
 | Market Cap | $2.92B (Sweet Spot $2B-$80B: Yes) |
 | Price | 8.53 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.411 / 0.666 |
+| Bull / Bear Edge | 0.497 / 0.553 |
 
 ## 45-DTE Options Surface
 

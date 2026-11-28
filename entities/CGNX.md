@@ -2,9 +2,9 @@
 ticker: CGNX
 name: "Cognex Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
-tier: GOLDEN
-net_score: 73.44
-quant_composite_score: 86.72
+tier: EMERGING_EDGE
+net_score: 57.43
+quant_composite_score: 78.71
 market_cap: 8151178980.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -19,10 +19,10 @@ tags:
   - etf/robo
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/golden
+  - tier/emerging_edge
   - gate/note_convexity
   - liquidity/thin_risk
-wiki_state_hash: 4348bb90b89f8dcdc35e64dcf5e8a806e831fa1a17c40f20227514ff18fa08cb
+wiki_state_hash: 0ffda184a1fb43da118e87d8eecfcdb1fda90d8c840716d85d6159b1f8df69b3
 ---
 
 # Cognex Corporation (CGNX)
@@ -32,13 +32,13 @@ wiki_state_hash: 4348bb90b89f8dcdc35e64dcf5e8a806e831fa1a17c40f20227514ff18fa08c
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
-| Tier | GOLDEN |
-| Net Score / Quant Composite | 73.44 / 86.72 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 57.43 / 78.71 |
 | Market Cap | $8.15B (Sweet Spot $2B-$80B: Yes) |
 | Price | 48.41 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / UNKNOWN |
-| Bull / Bear Edge | 0.853 / 0.055 |
+| Bull / Bear Edge | 0.741 / 0.185 |
 
 ## 45-DTE Options Surface
 

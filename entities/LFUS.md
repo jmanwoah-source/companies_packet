@@ -3,8 +3,8 @@ ticker: LFUS
 name: "Littelfuse, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 3.9
-quant_composite_score: 51.95
+net_score: 5.48
+quant_composite_score: 52.74
 market_cap: 9644438775.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/note_convexity
   - liquidity/thin_risk
-wiki_state_hash: 731542c67d47cf08a722533719ab3791182d95c3bc27ab181a0cb457534d9d7d
+wiki_state_hash: 4e34b4802fce9950fd8e296c0e9e36db07443e549722b9d11f06eb7da99abf3c
 ---
 
 # Littelfuse, Inc. (LFUS)
@@ -33,12 +33,12 @@ wiki_state_hash: 731542c67d47cf08a722533719ab3791182d95c3bc27ab181a0cb457534d9d7
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 3.90 / 51.95 |
+| Net Score / Quant Composite | 5.48 / 52.74 |
 | Market Cap | $9.64B (Sweet Spot $2B-$80B: Yes) |
 | Price | 379.65 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / UNKNOWN |
-| Bull / Bear Edge | 0.457 / 0.423 |
+| Bull / Bear Edge | 0.462 / 0.416 |
 
 ## 45-DTE Options Surface
 

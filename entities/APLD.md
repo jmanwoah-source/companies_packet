@@ -3,8 +3,8 @@ ticker: APLD
 name: "Applied Digital Corp."
 pillar: AI_INFRA
 tier: MIRAGE_SHORT
-net_score: -86.64
-quant_composite_score: 6.68
+net_score: -86.52
+quant_composite_score: 6.74
 market_cap: 3928008949.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 0d2a3bdd85b2511a885706935b0f6d12105e5b44f9d29eb86ca642ee7baa0c31
+wiki_state_hash: b45464cb1865ce708cc12c348fa6b4e25430df115d18491c1151c1b05a95d093
 ---
 
 # Applied Digital Corp. (APLD)
@@ -33,12 +33,12 @@ wiki_state_hash: 0d2a3bdd85b2511a885706935b0f6d12105e5b44f9d29eb86ca642ee7baa0c3
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -86.64 / 6.68 |
+| Net Score / Quant Composite | -86.52 / 6.74 |
 | Market Cap | $3.93B (Sweet Spot $2B-$80B: Yes) |
 | Price | 12.99 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.047 / 1.167 |
+| Bull / Bear Edge | 0.049 / 1.165 |
 
 ## 45-DTE Options Surface
 
@@ -63,5 +63,6 @@ wiki_state_hash: 0d2a3bdd85b2511a885706935b0f6d12105e5b44f9d29eb86ca642ee7baa0c3
 | As-Of / Direction | 2026-11-28 / PUT |
 | Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
 | 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | No fortress balance sheet. Explicit risk factors cite inability to refinance debt or access capital, confirming high distress risk for PUT thesis. |
-| Tribunal Summary | CoreWeave is a major customer, but the 10-K explicitly warns of capital access and refinancing risks. The distress metrics (AltmanZ 0.46) and risk factors strongly support the bearish thesis rather than acting as a floor. |
+| Customer Concentration | 65.0% |
+| Primary Risk | No fortress cash or FCF. High customer concentration (CoreWeave) and execution risk support bearish thesis. No short-squeeze catalysts. |
+| Tribunal Summary | CoreWeave lease provides revenue visibility, but high customer concentration and construction execution risks outweigh this. Distress metrics (AltmanZ 0.46) confirm fragility, supporting the PUT thesis. |

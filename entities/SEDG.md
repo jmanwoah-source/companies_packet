@@ -3,8 +3,8 @@ ticker: SEDG
 name: "SolarEdge Technologies, Inc."
 pillar: ENERGY_MATERIALS
 tier: WATCHLIST
-net_score: -67.53
-quant_composite_score: 16.23
+net_score: -77.04
+quant_composite_score: 11.48
 market_cap: 1300202400.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -21,7 +21,7 @@ tags:
   - tier/watchlist
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 8f10c0032558a427b566f25cde445d2cde490fc0a36e0850be6e56656c55aecd
+wiki_state_hash: 82ca1edda248f841b88d12809e16e3b6fa19077c9f3120d8c0a05cfe61d76544
 ---
 
 # SolarEdge Technologies, Inc. (SEDG)
@@ -32,12 +32,12 @@ wiki_state_hash: 8f10c0032558a427b566f25cde445d2cde490fc0a36e0850be6e56656c55aec
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -67.53 / 16.23 |
+| Net Score / Quant Composite | -77.04 / 11.48 |
 | Market Cap | $1.30B (Sweet Spot $2B-$80B: No) |
 | Price | 21.00 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.166 / 0.864 |
+| Bull / Bear Edge | 0.094 / 0.963 |
 
 ## 45-DTE Options Surface
 

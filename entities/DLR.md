@@ -3,8 +3,8 @@ ticker: DLR
 name: "Digital Realty Trust, Inc."
 pillar: AI_INFRA
 tier: WATCHLIST
-net_score: -62.41
-quant_composite_score: 18.79
+net_score: -61.64
+quant_composite_score: 19.18
 market_cap: 63240954769.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
   - tier/watchlist
   - gate/note_convexity
   - liquidity/thin_risk
-wiki_state_hash: 22cdf9e09c3697620054ec943d46e73bb90c3b81a9cf4fb5558bf66c6900263f
+wiki_state_hash: ff39b0087828c1f0227238ce4807e48ab1a972ed756ffcdc08c3f97f94622181
 ---
 
 # Digital Realty Trust, Inc. (DLR)
@@ -33,12 +33,12 @@ wiki_state_hash: 22cdf9e09c3697620054ec943d46e73bb90c3b81a9cf4fb5558bf66c6900263
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -62.41 / 18.79 |
+| Net Score / Quant Composite | -61.64 / 19.18 |
 | Market Cap | $63.24B (Sweet Spot $2B-$80B: Yes) |
 | Price | 167.16 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / UNKNOWN |
-| Bull / Bear Edge | 0.198 / 0.820 |
+| Bull / Bear Edge | 0.203 / 0.814 |
 
 ## 45-DTE Options Surface
 

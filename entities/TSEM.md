@@ -3,8 +3,8 @@ ticker: TSEM
 name: "Tower Semiconductor Ltd."
 pillar: NEXTGEN_COMPUTE
 tier: EMERGING_EDGE
-net_score: 36.66
-quant_composite_score: 68.33
+net_score: 49.6
+quant_composite_score: 74.8
 market_cap: 14744809637.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: 12be48412ec0d7387aba191f920130435598569372c764c6271ef512fdf8c939
+wiki_state_hash: 9dea5ab9cdc18744f838edb948049d155c2cb909386ad80fd8a12d79f1866b5c
 ---
 
 # Tower Semiconductor Ltd. (TSEM)
@@ -32,12 +32,12 @@ wiki_state_hash: 12be48412ec0d7387aba191f920130435598569372c764c6271ef512fdf8c93
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 36.66 / 68.33 |
+| Net Score / Quant Composite | 49.60 / 74.80 |
 | Market Cap | $14.74B (Sweet Spot $2B-$80B: Yes) |
 | Price | 129.89 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.580 / 0.254 |
+| Bull / Bear Edge | 0.637 / 0.175 |
 
 ## 45-DTE Options Surface
 

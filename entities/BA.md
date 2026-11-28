@@ -3,8 +3,8 @@ ticker: BA
 name: "The Boeing Company"
 pillar: DEFENSE
 tier: WATCHLIST
-net_score: -67.15
-quant_composite_score: 16.43
+net_score: -77.97
+quant_composite_score: 11.02
 market_cap: 132529327966.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -20,7 +20,7 @@ tags:
   - tier/watchlist
   - gate/approved
   - liquidity/tight
-wiki_state_hash: bb012be9a9d6c45894519fa4fc18104cc77fd28f4039bc9ed694d8e7a79a184f
+wiki_state_hash: 0fbdf347dcf0f43d4c8f5e59d8b311c9fd36ba67649317641201916cb42b7be5
 ---
 
 # The Boeing Company (BA)
@@ -31,12 +31,12 @@ wiki_state_hash: bb012be9a9d6c45894519fa4fc18104cc77fd28f4039bc9ed694d8e7a79a184
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -67.15 / 16.43 |
+| Net Score / Quant Composite | -77.97 / 11.02 |
 | Market Cap | $132.53B (Sweet Spot $2B-$80B: No) |
 | Price | 167.24 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.249 / 0.941 |
+| Bull / Bear Edge | 0.157 / 1.044 |
 
 ## 45-DTE Options Surface
 

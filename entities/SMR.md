@@ -3,8 +3,8 @@ ticker: SMR
 name: "NuScale Power Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -16.58
-quant_composite_score: 41.71
+net_score: -12.64
+quant_composite_score: 43.68
 market_cap: 1037659224.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -21,7 +21,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: d972608d7c33ac57e869f137867faf538a4d44ea7b4d697eb4702641146a2d6b
+wiki_state_hash: 4920f122a8b16ecfdad1b740e4e34a85e4a29ac7e48cf0d576becfbfac474ea9
 ---
 
 # NuScale Power Corporation (SMR)
@@ -32,12 +32,12 @@ wiki_state_hash: d972608d7c33ac57e869f137867faf538a4d44ea7b4d697eb4702641146a2d6
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -16.58 / 41.71 |
+| Net Score / Quant Composite | -12.64 / 43.68 |
 | Market Cap | $1.04B (Sweet Spot $2B-$80B: No) |
 | Price | 3.48 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.481 / 0.623 |
+| Bull / Bear Edge | 0.496 / 0.604 |
 
 ## 45-DTE Options Surface
 

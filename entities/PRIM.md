@@ -3,8 +3,8 @@ ticker: PRIM
 name: "Primoris Services Corporation"
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 55.43
-quant_composite_score: 77.71
+net_score: 64.49
+quant_composite_score: 82.25
 market_cap: 3047715290.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: 398d964bf03394984a0af33ed04fac938e4975eac729c99d8ab5d6fd6abb0e98
+wiki_state_hash: ee0104f17276d3066f424d9f62c06d3b57e72c86f3e31f3cf78d5f3f89a467c2
 ---
 
 # Primoris Services Corporation (PRIM)
@@ -32,12 +32,12 @@ wiki_state_hash: 398d964bf03394984a0af33ed04fac938e4975eac729c99d8ab5d6fd6abb0e9
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 55.43 / 77.71 |
+| Net Score / Quant Composite | 64.49 / 82.25 |
 | Market Cap | $3.05B (Sweet Spot $2B-$80B: Yes) |
 | Price | 58.02 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.666 / 0.136 |
+| Bull / Bear Edge | 0.717 / 0.066 |
 
 ## 45-DTE Options Surface
 

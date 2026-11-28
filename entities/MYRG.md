@@ -3,8 +3,8 @@ ticker: MYRG
 name: "MYR Group Inc."
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 47.86
-quant_composite_score: 73.93
+net_score: 49.6
+quant_composite_score: 74.8
 market_cap: 4225853700.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: 69d6492aa13ece63f8c8c9ad6945e025daf75c3a7cb44758cc6ca9e29f7523d8
+wiki_state_hash: af698d8538df1f832f7990f3850043a79cec72ca9e567160fdcc7e10752041bc
 ---
 
 # MYR Group Inc. (MYRG)
@@ -32,12 +32,12 @@ wiki_state_hash: 69d6492aa13ece63f8c8c9ad6945e025daf75c3a7cb44758cc6ca9e29f7523d
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 47.86 / 73.93 |
+| Net Score / Quant Composite | 49.60 / 74.80 |
 | Market Cap | $4.23B (Sweet Spot $2B-$80B: Yes) |
 | Price | 271.41 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.629 / 0.186 |
+| Bull / Bear Edge | 0.637 / 0.175 |
 
 ## 45-DTE Options Surface
 

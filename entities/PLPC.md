@@ -3,8 +3,8 @@ ticker: PLPC
 name: "Preformed Line Products Company"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 0.45
-quant_composite_score: 50.22
+net_score: -7.84
+quant_composite_score: 46.08
 market_cap: 1315346225.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -20,7 +20,7 @@ tags:
   - mcap/small
   - tier/neutral
   - gate/note_convexity
-wiki_state_hash: 25908ffbdd801d86b29797445a36906f1ee6c90813b3adf6e14264945cae3102
+wiki_state_hash: 6cfac73cdaa17b7a6c60217ac058eb2ae169476d46a48f6f0578ce97c0ea20b1
 ---
 
 # Preformed Line Products Company (PLPC)
@@ -31,12 +31,12 @@ wiki_state_hash: 25908ffbdd801d86b29797445a36906f1ee6c90813b3adf6e14264945cae310
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 0.45 / 50.22 |
+| Net Score / Quant Composite | -7.84 / 46.08 |
 | Market Cap | $1.32B (Sweet Spot $2B-$80B: No) |
 | Price | 269.50 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.444 / 0.440 |
+| Bull / Bear Edge | 0.414 / 0.481 |
 
 ## 45-DTE Options Surface
 

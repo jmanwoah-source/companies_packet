@@ -3,8 +3,8 @@ ticker: HUBB
 name: "Hubbell Incorporated"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 7.33
-quant_composite_score: 53.66
+net_score: 1.02
+quant_composite_score: 50.51
 market_cap: 22930918350.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: 60ea59c52622123e36020b7eb9af826facff76518a57e58c22753f8e57793992
+wiki_state_hash: ca9697dfa7bd827e4357325e597c65655fc70738f3fb7d8bc96ea1a625521ed1
 ---
 
 # Hubbell Incorporated (HUBB)
@@ -32,12 +32,12 @@ wiki_state_hash: 60ea59c52622123e36020b7eb9af826facff76518a57e58c22753f8e5779399
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 7.33 / 53.66 |
+| Net Score / Quant Composite | 1.02 / 50.51 |
 | Market Cap | $22.93B (Sweet Spot $2B-$80B: Yes) |
 | Price | 434.01 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.469 / 0.406 |
+| Bull / Bear Edge | 0.446 / 0.438 |
 
 ## 45-DTE Options Surface
 

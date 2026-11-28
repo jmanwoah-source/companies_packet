@@ -3,8 +3,8 @@ ticker: ONDS
 name: "Ondas Holdings Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 13.65
-quant_composite_score: 56.82
+net_score: -15.29
+quant_composite_score: 42.35
 market_cap: 2424912200.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -23,7 +23,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 950209e7606cabf33fc1853e942a2a137e75c42f11470b17c1122f6b0a229caf
+wiki_state_hash: 55c3ccd053fc98adc0e1d446e34e1c6623f1d85006e8163404dee1fab5b0b6f1
 ---
 
 # Ondas Holdings Inc. (ONDS)
@@ -34,12 +34,12 @@ wiki_state_hash: 950209e7606cabf33fc1853e942a2a137e75c42f11470b17c1122f6b0a229ca
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 13.65 / 56.82 |
+| Net Score / Quant Composite | -15.29 / 42.35 |
 | Market Cap | $2.42B (Sweet Spot $2B-$80B: Yes) |
 | Price | 4.10 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.625 / 0.508 |
+| Bull / Bear Edge | 0.508 / 0.639 |
 
 ## 45-DTE Options Surface
 

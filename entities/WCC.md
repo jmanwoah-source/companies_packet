@@ -2,9 +2,9 @@
 ticker: WCC
 name: "WESCO International, Inc."
 pillar: ENERGY_MATERIALS
-tier: NEUTRAL
-net_score: -54.79
-quant_composite_score: 22.6
+tier: WATCHLIST
+net_score: -65.87
+quant_composite_score: 17.07
 market_cap: 14727489650.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -19,9 +19,9 @@ tags:
   - etf/grid
   - mcap/large
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
+  - tier/watchlist
   - gate/note_low_liq
-wiki_state_hash: 0cde81b06cabea161e2156e97a489632f3bc7d64bb47c7fe584c82981ee4f64d
+wiki_state_hash: bb1597b793234a4f4def2fd11ad81e36d6a3f2d5f20e82c40585ee39fd823783
 ---
 
 # WESCO International, Inc. (WCC)
@@ -31,13 +31,13 @@ wiki_state_hash: 0cde81b06cabea161e2156e97a489632f3bc7d64bb47c7fe584c82981ee4f64
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -54.79 / 22.60 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -65.87 / 17.07 |
 | Market Cap | $14.73B (Sweet Spot $2B-$80B: Yes) |
 | Price | 302.60 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.222 / 0.745 |
+| Bull / Bear Edge | 0.159 / 0.831 |
 
 ## 45-DTE Options Surface
 

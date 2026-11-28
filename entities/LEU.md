@@ -3,8 +3,8 @@ ticker: LEU
 name: "Centrus Energy Corp."
 pillar: ENERGY_MATERIALS
 tier: WATCHLIST
-net_score: -69.42
-quant_composite_score: 15.29
+net_score: -63.12
+quant_composite_score: 18.44
 market_cap: 1699988656.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -21,7 +21,7 @@ tags:
   - tier/watchlist
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 40ce10b814b6fdb1ea98b0205b57958054404c94a4d6ae9b27c75c5ff8425d6b
+wiki_state_hash: fe13012fa19720254b398fa4621dee4cace96be2ec10947a1c98c8d7b65bca75
 ---
 
 # Centrus Energy Corp. (LEU)
@@ -32,12 +32,12 @@ wiki_state_hash: 40ce10b814b6fdb1ea98b0205b57958054404c94a4d6ae9b27c75c5ff8425d6
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -69.42 / 15.29 |
+| Net Score / Quant Composite | -63.12 / 18.44 |
 | Market Cap | $1.70B (Sweet Spot $2B-$80B: No) |
 | Price | 85.43 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.207 / 0.935 |
+| Bull / Bear Edge | 0.249 / 0.880 |
 
 ## 45-DTE Options Surface
 

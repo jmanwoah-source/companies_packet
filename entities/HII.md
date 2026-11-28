@@ -3,8 +3,8 @@ ticker: HII
 name: "Huntington Ingalls Industries, Inc."
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 61.05
-quant_composite_score: 80.52
+net_score: 68.02
+quant_composite_score: 84.01
 market_cap: 11998357149.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: 822cadfc9e26aa1c9b8e1865bf9d0599604cdd61b6fa6f3b1870dedfe95a3b75
+wiki_state_hash: 768287eedcbc806ab9d401adae0dca6e37fff34408f0d649becd22272fa30e77
 ---
 
 # Huntington Ingalls Industries, Inc. (HII)
@@ -32,12 +32,12 @@ wiki_state_hash: 822cadfc9e26aa1c9b8e1865bf9d0599604cdd61b6fa6f3b1870dedfe95a3b7
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 61.05 / 80.52 |
+| Net Score / Quant Composite | 68.02 / 84.01 |
 | Market Cap | $12.00B (Sweet Spot $2B-$80B: Yes) |
 | Price | 304.48 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.763 / 0.160 |
+| Bull / Bear Edge | 0.810 / 0.105 |
 
 ## 45-DTE Options Surface
 

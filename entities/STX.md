@@ -3,8 +3,8 @@ ticker: STX
 name: "Seagate Technology Holdings plc"
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 73.84
-quant_composite_score: 86.92
+net_score: 73.71
+quant_composite_score: 86.86
 market_cap: 116998059260.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -19,7 +19,7 @@ tags:
   - mcap/mega_corridor
   - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: 4e04bfcdc61911eedd92ccaca8dde7c17140a2827657e6da3fc968861a55a0f1
+wiki_state_hash: d8ae889cb5a2110a734210e0cb27cf30d80f7980882026a45dd5d3e21ebda10c
 ---
 
 # Seagate Technology Holdings plc (STX)
@@ -30,12 +30,12 @@ wiki_state_hash: 4e04bfcdc61911eedd92ccaca8dde7c17140a2827657e6da3fc968861a55a0f
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 73.84 / 86.92 |
+| Net Score / Quant Composite | 73.71 / 86.86 |
 | Market Cap | $117.00B (Sweet Spot $2B-$80B: No) |
 | Price | 509.66 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.856 / 0.051 |
+| Bull / Bear Edge | 0.855 / 0.052 |
 
 ## 45-DTE Options Surface
 

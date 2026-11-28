@@ -3,8 +3,8 @@ ticker: DELL
 name: "Dell Technologies Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -8.65
-quant_composite_score: 45.68
+net_score: -5.7
+quant_composite_score: 47.15
 market_cap: 201527197512.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -20,7 +20,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 9873e244ba1123e0fecf6b2093c772c4ffa297deabde578af7039195066cdd1b
+wiki_state_hash: 83ada55a178822757aae454eb07d7844162bcae05441ba95753690792219683c
 ---
 
 # Dell Technologies Inc. (DELL)
@@ -31,12 +31,12 @@ wiki_state_hash: 9873e244ba1123e0fecf6b2093c772c4ffa297deabde578af7039195066cdd1
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -8.65 / 45.68 |
+| Net Score / Quant Composite | -5.70 / 47.15 |
 | Market Cap | $201.53B (Sweet Spot $2B-$80B: No) |
 | Price | 316.96 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.604 / 0.677 |
+| Bull / Bear Edge | 0.616 / 0.664 |
 
 ## 45-DTE Options Surface
 

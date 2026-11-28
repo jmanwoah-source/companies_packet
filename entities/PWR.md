@@ -3,8 +3,8 @@ ticker: PWR
 name: "Quanta Services, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -46.34
-quant_composite_score: 26.83
+net_score: -43.64
+quant_composite_score: 28.18
 market_cap: 87483066200.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -21,7 +21,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 9170a51930539fcf6d17e87f07b296ac1c1fc6e9a3099b3559f95045366f83d4
+wiki_state_hash: 946076bc60b9539141ac6ae97f3a96b7dfe88b1fc8ba03362acb2badf2c06112
 ---
 
 # Quanta Services, Inc. (PWR)
@@ -32,12 +32,12 @@ wiki_state_hash: 9170a51930539fcf6d17e87f07b296ac1c1fc6e9a3099b3559f95045366f83d
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -46.34 / 26.83 |
+| Net Score / Quant Composite | -43.64 / 28.18 |
 | Market Cap | $87.48B (Sweet Spot $2B-$80B: No) |
 | Price | 580.60 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.343 / 0.769 |
+| Bull / Bear Edge | 0.355 / 0.753 |
 
 ## 45-DTE Options Surface
 

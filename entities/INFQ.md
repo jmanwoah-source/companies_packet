@@ -3,8 +3,8 @@ ticker: INFQ
 name: "Infleqtion Inc"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -46.14
-quant_composite_score: 26.93
+net_score: 9.89
+quant_composite_score: 54.95
 market_cap: 1595040962.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -20,7 +20,7 @@ tags:
   - mcap/small
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: b714ae803210c672c2aa45d84b0177d2728e79c03079b7c7094e53daba38b2ac
+wiki_state_hash: 7e951c0e4db090df54f16ce14ed28e0483bcf22177b619570f99ea7258cfbbc0
 ---
 
 # Infleqtion Inc (INFQ)
@@ -31,12 +31,12 @@ wiki_state_hash: b714ae803210c672c2aa45d84b0177d2728e79c03079b7c7094e53daba38b2a
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -46.14 / 26.93 |
+| Net Score / Quant Composite | 9.89 / 54.95 |
 | Market Cap | $1.60B (Sweet Spot $2B-$80B: No) |
 | Price | 7.05 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.264 / 0.688 |
+| Bull / Bear Edge | 0.478 / 0.394 |
 
 ## 45-DTE Options Surface
 

@@ -3,8 +3,8 @@ ticker: VISN
 name: "Vistance Networks, Inc."
 pillar: AI_INFRA
 tier: WATCHLIST
-net_score: -74.22
-quant_composite_score: 12.89
+net_score: -76.41
+quant_composite_score: 11.8
 market_cap: 830624931.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -19,7 +19,7 @@ tags:
   - mcap/small
   - tier/watchlist
   - gate/note_low_liq
-wiki_state_hash: 63a668b3727047f2653ad6c5cb620888af1e091cb386de0b2f171654af45c80b
+wiki_state_hash: 954ab1ff7ecbec84b6dc96449ecac66dffe65d01a553ddb378598233003ea833
 ---
 
 # Vistance Networks, Inc. (VISN)
@@ -30,12 +30,12 @@ wiki_state_hash: 63a668b3727047f2653ad6c5cb620888af1e091cb386de0b2f171654af45c80
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -74.22 / 12.89 |
+| Net Score / Quant Composite | -76.41 / 11.80 |
 | Market Cap | $830.6M (Sweet Spot $2B-$80B: No) |
 | Price | 4.08 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.110 / 0.922 |
+| Bull / Bear Edge | 0.090 / 0.945 |
 
 ## 45-DTE Options Surface
 

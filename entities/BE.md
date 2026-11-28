@@ -2,9 +2,9 @@
 ticker: BE
 name: "Bloom Energy Corporation"
 pillar: ENERGY_MATERIALS
-tier: NEUTRAL
-net_score: 30.37
-quant_composite_score: 65.18
+tier: EMERGING_EDGE
+net_score: 38.24
+quant_composite_score: 69.12
 market_cap: 48197953441.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -18,10 +18,10 @@ tags:
   - pillar/energy_materials
   - mcap/large
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
+  - tier/emerging_edge
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 7b140734bc7cb6198d50600ec38a30502b2982145227853abf91de044db6cc7b
+wiki_state_hash: f84904d0ba7a28bc0230a68629315d010db5c5242d5ba57e7baf08423ed62454
 ---
 
 # Bloom Energy Corporation (BE)
@@ -31,13 +31,13 @@ wiki_state_hash: 7b140734bc7cb6198d50600ec38a30502b2982145227853abf91de044db6cc7
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 30.37 / 65.18 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 38.24 / 69.12 |
 | Market Cap | $48.20B (Sweet Spot $2B-$80B: Yes) |
 | Price | 163.02 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.637 / 0.370 |
+| Bull / Bear Edge | 0.669 / 0.327 |
 
 ## 45-DTE Options Surface
 

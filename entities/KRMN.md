@@ -3,8 +3,8 @@ ticker: KRMN
 name: "Karman Holdings Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -8.8
-quant_composite_score: 45.6
+net_score: -14.46
+quant_composite_score: 42.77
 market_cap: 4096616667.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: 09847cb5ec522247f02a275350b3db7ba3a96c1bc4a8edcfe5c13d1004d5d1a9
+wiki_state_hash: d0a0277e481baad5b6983c68b1b61d473f2b5e112b989c149571061d3f6821b9
 ---
 
 # Karman Holdings Inc. (KRMN)
@@ -32,12 +32,12 @@ wiki_state_hash: 09847cb5ec522247f02a275350b3db7ba3a96c1bc4a8edcfe5c13d1004d5d1a
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -8.80 / 45.60 |
+| Net Score / Quant Composite | -14.46 / 42.77 |
 | Market Cap | $4.10B (Sweet Spot $2B-$80B: Yes) |
 | Price | 30.91 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.450 / 0.525 |
+| Bull / Bear Edge | 0.427 / 0.551 |
 
 ## 45-DTE Options Surface
 

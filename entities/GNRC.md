@@ -3,8 +3,8 @@ ticker: GNRC
 name: "Generac Holdings Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -52.42
-quant_composite_score: 23.79
+net_score: -55.4
+quant_composite_score: 22.3
 market_cap: 12928619130.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/normal
-wiki_state_hash: cdd3ece5849f87102d61b334f217463b54af8ec5c790e1c9f4daf635f862398a
+wiki_state_hash: 2cc9d235587acc1820de8a89e3ca182cfe54eb9a5883c2514e7a2d13e995bc30
 ---
 
 # Generac Holdings Inc. (GNRC)
@@ -33,12 +33,12 @@ wiki_state_hash: cdd3ece5849f87102d61b334f217463b54af8ec5c790e1c9f4daf635f862398
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -52.42 / 23.79 |
+| Net Score / Quant Composite | -55.40 / 22.30 |
 | Market Cap | $12.93B (Sweet Spot $2B-$80B: Yes) |
 | Price | 219.17 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.313 / 0.808 |
+| Bull / Bear Edge | 0.298 / 0.828 |
 
 ## 45-DTE Options Surface
 

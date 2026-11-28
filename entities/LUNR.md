@@ -2,9 +2,9 @@
 ticker: LUNR
 name: "Intuitive Machines, Inc."
 pillar: DEFENSE
-tier: WATCHLIST
-net_score: -82.25
-quant_composite_score: 8.87
+tier: MIRAGE_SHORT
+net_score: -86.52
+quant_composite_score: 6.74
 market_cap: 2230850620.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -19,10 +19,10 @@ tags:
   - etf/jedi
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/watchlist
+  - tier/mirage_short
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 7b1a9273fb9f3f7bae266ea3e51772b4ebb09af5383c433b146a4f2739600ec7
+wiki_state_hash: a7badbae53a3ca36bd9f39a0d8f3d30bac5519a0ed7dce880cede3e772c0c60e
 ---
 
 # Intuitive Machines, Inc. (LUNR)
@@ -32,13 +32,13 @@ wiki_state_hash: 7b1a9273fb9f3f7bae266ea3e51772b4ebb09af5383c433b146a4f2739600ec
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -82.25 / 8.87 |
+| Tier | MIRAGE_SHORT |
+| Net Score / Quant Composite | -86.52 / 6.74 |
 | Market Cap | $2.23B (Sweet Spot $2B-$80B: Yes) |
 | Price | 10.00 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.108 / 1.098 |
+| Bull / Bear Edge | 0.049 / 1.165 |
 
 ## 45-DTE Options Surface
 
@@ -63,5 +63,5 @@ wiki_state_hash: 7b1a9273fb9f3f7bae266ea3e51772b4ebb09af5383c433b146a4f2739600ec
 | As-Of / Direction | 2026-11-28 / PUT |
 | Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
 | 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | No bear traps. High distress (Z=1.51) and weak fundamentals (F=3) confirm fragility. Integration risks and cash burn support PUT thesis. |
-| Tribunal Summary | Thesis is clean. Metrics show distress (Z<1.8, F<=3). No fortress cash or strong FCF to support a rebound. Integration risks and cash burn are headwinds, not tailwinds. |
+| Primary Risk | No bear-trap indicators. High distress (Z<1.8) and weak fundamentals (F<=3) confirm fragility. No cash fortress or rebound floor. |
+| Tribunal Summary | PUT thesis supported by clear financial distress (AltmanZ 1.51) and weak operational fundamentals (PiotroskiF 3). Risks include integration failure and cash burn, which align with bearish outlook. No evidence of a turnaround or fortress balance sheet to trap shorts. |

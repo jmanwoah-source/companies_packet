@@ -3,8 +3,8 @@ ticker: AAOI
 name: "Applied Optoelectronics, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 15.36
-quant_composite_score: 57.68
+net_score: 19.17
+quant_composite_score: 59.59
 market_cap: 3712521630.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -21,7 +21,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 43fa2e2075bb1d7e51981aea2d41c75da2155fcf3add3b76f9c56e523327e651
+wiki_state_hash: 533e26c25e02346270e89343ffc2d63972d65462af523348d505001f02dabc95
 ---
 
 # Applied Optoelectronics, Inc. (AAOI)
@@ -32,12 +32,12 @@ wiki_state_hash: 43fa2e2075bb1d7e51981aea2d41c75da2155fcf3add3b76f9c56e523327e65
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 15.36 / 57.68 |
+| Net Score / Quant Composite | 19.17 / 59.59 |
 | Market Cap | $3.71B (Sweet Spot $2B-$80B: Yes) |
 | Price | 40.90 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.632 / 0.501 |
+| Bull / Bear Edge | 0.648 / 0.483 |
 
 ## 45-DTE Options Surface
 

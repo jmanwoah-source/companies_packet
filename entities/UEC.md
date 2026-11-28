@@ -3,8 +3,8 @@ ticker: UEC
 name: "Uranium Energy Corp."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -19.64
-quant_composite_score: 40.18
+net_score: 16.96
+quant_composite_score: 58.48
 market_cap: 2963596297.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_convexity
-wiki_state_hash: 0c23f3c622f626155f5191cc1be7260657e5fb3d9ddb767ac03324c3e1e5c05d
+wiki_state_hash: 2f2feb383a50a2c54fdf72e51d00695952afb8ed3cf4e7102a968318006623d1
 ---
 
 # Uranium Energy Corp. (UEC)
@@ -32,12 +32,12 @@ wiki_state_hash: 0c23f3c622f626155f5191cc1be7260657e5fb3d9ddb767ac03324c3e1e5c05
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -19.64 / 40.18 |
+| Net Score / Quant Composite | 16.96 / 58.48 |
 | Market Cap | $2.96B (Sweet Spot $2B-$80B: Yes) |
 | Price | 5.98 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.407 / 0.576 |
+| Bull / Bear Edge | 0.539 / 0.394 |
 
 ## 45-DTE Options Surface
 

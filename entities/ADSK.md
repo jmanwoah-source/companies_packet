@@ -3,8 +3,8 @@ ticker: ADSK
 name: "Autodesk, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 12.22
-quant_composite_score: 56.11
+net_score: 9.59
+quant_composite_score: 54.79
 market_cap: 52391040756.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: d2c93c5ca61e7581d52678e9963351f4d932d70e2937712b10420e123cf34ad0
+wiki_state_hash: 9777adb999137f52ef21e832d7584d920a920dc9f6b6a0fbd87ace48bc6fae4f
 ---
 
 # Autodesk, Inc. (ADSK)
@@ -32,12 +32,12 @@ wiki_state_hash: d2c93c5ca61e7581d52678e9963351f4d932d70e2937712b10420e123cf34ad
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 12.22 / 56.11 |
+| Net Score / Quant Composite | 9.59 / 54.79 |
 | Market Cap | $52.39B (Sweet Spot $2B-$80B: Yes) |
 | Price | 251.88 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.591 / 0.487 |
+| Bull / Bear Edge | 0.581 / 0.499 |
 
 ## 45-DTE Options Surface
 

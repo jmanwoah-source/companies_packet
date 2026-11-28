@@ -3,8 +3,8 @@ ticker: CRUS
 name: "Cirrus Logic, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: GOLDEN
-net_score: 67.85
-quant_composite_score: 83.93
+net_score: 71.63
+quant_composite_score: 85.81
 market_cap: 6052012388.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -22,7 +22,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/golden
   - gate/note_low_liq
-wiki_state_hash: 28ec7853b4bb42ff837319d8b3f799a48f6f5e9ad3570bb7c23d5fa719db3819
+wiki_state_hash: 0c0f0b3a5600bcd27127706a3909562a86503549112043a916931d20d307f0fa
 ---
 
 # Cirrus Logic, Inc. (CRUS)
@@ -33,12 +33,12 @@ wiki_state_hash: 28ec7853b4bb42ff837319d8b3f799a48f6f5e9ad3570bb7c23d5fa719db381
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | GOLDEN |
-| Net Score / Quant Composite | 67.85 / 83.93 |
+| Net Score / Quant Composite | 71.63 / 85.81 |
 | Market Cap | $6.05B (Sweet Spot $2B-$80B: Yes) |
 | Price | 121.38 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.739 / 0.036 |
+| Bull / Bear Edge | 0.765 / 0.000 |
 
 ## 45-DTE Options Surface
 
@@ -64,5 +64,5 @@ wiki_state_hash: 28ec7853b4bb42ff837319d8b3f799a48f6f5e9ad3570bb7c23d5fa719db381
 | As-Of / Direction | 2026-11-28 / CALL |
 | Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
 | 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | No bull traps detected. Strong balance sheet, no dilution, no customer concentration, no inventory stall. Clean CALL setup. |
-| Tribunal Summary | Clean 10-K with fortress balance sheet (AltmanZ 11.24). No dilution, churn, or inventory risks. Buyback program supports thesis. Low risk of thesis failure. |
+| Primary Risk | No bull traps detected. Strong balance sheet, no dilution, no customer concentration risks, and no inventory stalls identified in the 10-K. |
+| Tribunal Summary | Clean CALL setup. Fortress balance sheet (AltmanZ 11.24). No dilution, churn, or margin compression risks. Share buybacks support thesis. Low risk of thesis failure. |

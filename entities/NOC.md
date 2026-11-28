@@ -2,9 +2,9 @@
 ticker: NOC
 name: "Northrop Grumman Corporation"
 pillar: NEXTGEN_COMPUTE
-tier: EMERGING_EDGE
-net_score: 36.43
-quant_composite_score: 68.21
+tier: NEUTRAL
+net_score: 11.14
+quant_composite_score: 55.57
 market_cap: 79764674080.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -20,10 +20,10 @@ tags:
   - etf/shld
   - mcap/large
   - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
+  - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: ff8030098f28b577119714497da3108e0fb99ee183e9bc10dca29dd1daa2bc72
+wiki_state_hash: c9a194cad1356f0a9e00f750814a87277dcfa1a4848f1f9f1298d686b769e2fa
 ---
 
 # Northrop Grumman Corporation (NOC)
@@ -33,13 +33,13 @@ wiki_state_hash: ff8030098f28b577119714497da3108e0fb99ee183e9bc10dca29dd1daa2bc7
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 36.43 / 68.21 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 11.14 / 55.57 |
 | Market Cap | $79.76B (Sweet Spot $2B-$80B: Yes) |
 | Price | 561.47 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.584 / 0.259 |
+| Bull / Bear Edge | 0.487 / 0.392 |
 
 ## 45-DTE Options Surface
 

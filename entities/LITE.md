@@ -3,8 +3,8 @@ ticker: LITE
 name: "Lumentum Holdings Inc."
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 39.46
-quant_composite_score: 69.73
+net_score: 43.27
+quant_composite_score: 71.64
 market_cap: 46669177292.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -21,7 +21,7 @@ tags:
   - tier/emerging_edge
   - gate/approved
   - liquidity/normal
-wiki_state_hash: f3ca78cc33588045638459f933b1500b476553014b8b90cad6635b14d5427eaf
+wiki_state_hash: 0bf8d7449b7cb596c7522bdf74cf885722bbf039c2938114337c6bd0e1baccaa
 ---
 
 # Lumentum Holdings Inc. (LITE)
@@ -32,12 +32,12 @@ wiki_state_hash: f3ca78cc33588045638459f933b1500b476553014b8b90cad6635b14d5427ea
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 39.46 / 69.73 |
+| Net Score / Quant Composite | 43.27 / 71.64 |
 | Market Cap | $46.67B (Sweet Spot $2B-$80B: Yes) |
 | Price | 514.63 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.738 / 0.383 |
+| Bull / Bear Edge | 0.756 / 0.362 |
 
 ## 45-DTE Options Surface
 

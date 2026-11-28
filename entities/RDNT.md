@@ -3,8 +3,8 @@ ticker: RDNT
 name: "RadNet, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: WATCHLIST
-net_score: -76.76
-quant_composite_score: 11.62
+net_score: -74.8
+quant_composite_score: 12.6
 market_cap: 5748991618.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
   - tier/watchlist
   - gate/note_convexity
   - liquidity/thin_risk
-wiki_state_hash: af7bdbfdf052e501df1d1f7aa2f755cb9d281c52c941db4e367b6e70c9dd17ae
+wiki_state_hash: 7e371656397063ba0f54ea8e772f20fc961fb6ecf10c87aba73972bd368124bc
 ---
 
 # RadNet, Inc. (RDNT)
@@ -33,12 +33,12 @@ wiki_state_hash: af7bdbfdf052e501df1d1f7aa2f755cb9d281c52c941db4e367b6e70c9dd17a
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -76.76 / 11.62 |
+| Net Score / Quant Composite | -74.80 / 12.60 |
 | Market Cap | $5.75B (Sweet Spot $2B-$80B: Yes) |
 | Price | 72.98 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / UNKNOWN |
-| Bull / Bear Edge | 0.079 / 0.941 |
+| Bull / Bear Edge | 0.096 / 0.919 |
 
 ## 45-DTE Options Surface
 

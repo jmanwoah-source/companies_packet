@@ -3,8 +3,8 @@ ticker: ANET
 name: "Arista Networks, Inc."
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 47.71
-quant_composite_score: 73.86
+net_score: 51.55
+quant_composite_score: 75.77
 market_cap: 220753882000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -20,7 +20,7 @@ tags:
   - tier/emerging_edge
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 3d353949272775c671e469d343748283614943e21e176d782ff63ddc558fc200
+wiki_state_hash: 67818f20d298b288a5b8c2dfe4fcf031c55440c54df39814282c161491c63ce7
 ---
 
 # Arista Networks, Inc. (ANET)
@@ -31,12 +31,12 @@ wiki_state_hash: 3d353949272775c671e469d343748283614943e21e176d782ff63ddc558fc20
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 47.71 / 73.86 |
+| Net Score / Quant Composite | 51.55 / 75.77 |
 | Market Cap | $220.75B (Sweet Spot $2B-$80B: No) |
 | Price | 174.73 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.784 / 0.343 |
+| Bull / Bear Edge | 0.805 / 0.320 |
 
 ## 45-DTE Options Surface
 

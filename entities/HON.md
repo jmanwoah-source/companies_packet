@@ -3,8 +3,8 @@ ticker: HON
 name: "Honeywell International Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 19.04
-quant_composite_score: 59.52
+net_score: 29.0
+quant_composite_score: 64.5
 market_cap: 72510074193.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -23,7 +23,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 8413d98ce5c8b87ae1b4f5c685a2450a88ebc1cc802493616a6df8cf28964a80
+wiki_state_hash: 79a6d1aee26557e34a47fdaf53612c26046e1fea0452b0abfb3de5f8da4a3a63
 ---
 
 # Honeywell International Inc. (HON)
@@ -34,12 +34,12 @@ wiki_state_hash: 8413d98ce5c8b87ae1b4f5c685a2450a88ebc1cc802493616a6df8cf28964a8
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 19.04 / 59.52 |
+| Net Score / Quant Composite | 29.00 / 64.50 |
 | Market Cap | $72.51B (Sweet Spot $2B-$80B: Yes) |
 | Price | 228.48 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.592 / 0.428 |
+| Bull / Bear Edge | 0.631 / 0.377 |
 
 ## 45-DTE Options Surface
 

@@ -2,9 +2,9 @@
 ticker: NVT
 name: "nVent Electric plc"
 pillar: ENERGY_MATERIALS
-tier: NEUTRAL
-net_score: 25.88
-quant_composite_score: 62.94
+tier: EMERGING_EDGE
+net_score: 35.02
+quant_composite_score: 67.51
 market_cap: 17366943508.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -19,10 +19,10 @@ tags:
   - etf/grid
   - mcap/large
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
+  - tier/emerging_edge
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 6d6baa8a82501ff17e32acb54adc6124e2fe00771990faef5888a5962bce862c
+wiki_state_hash: 112a32be6cb0c7e9a9e4048c8d25991c1e29de2746cb04e05ddb8605023a825b
 ---
 
 # nVent Electric plc (NVT)
@@ -32,13 +32,13 @@ wiki_state_hash: 6d6baa8a82501ff17e32acb54adc6124e2fe00771990faef5888a5962bce862
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 25.88 / 62.94 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 35.02 / 67.51 |
 | Market Cap | $17.37B (Sweet Spot $2B-$80B: Yes) |
 | Price | 107.47 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.624 / 0.399 |
+| Bull / Bear Edge | 0.661 / 0.350 |
 
 ## 45-DTE Options Surface
 

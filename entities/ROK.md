@@ -3,8 +3,8 @@ ticker: ROK
 name: "Rockwell Automation, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 32.24
-quant_composite_score: 66.12
+net_score: 24.42
+quant_composite_score: 62.21
 market_cap: 43272485750.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/note_convexity
   - liquidity/normal
-wiki_state_hash: a40272cf584954d05987ccbb4e9da735bf0d2e60923ca07789955c44136d3125
+wiki_state_hash: f2abdca1a628918033bc281dab5d99e7d075e8d1e51b328b3b7ba593c7354669
 ---
 
 # Rockwell Automation, Inc. (ROK)
@@ -33,12 +33,12 @@ wiki_state_hash: a40272cf584954d05987ccbb4e9da735bf0d2e60923ca07789955c44136d312
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 32.24 / 66.12 |
+| Net Score / Quant Composite | 24.42 / 62.21 |
 | Market Cap | $43.27B (Sweet Spot $2B-$80B: Yes) |
 | Price | 394.25 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / UNKNOWN |
-| Bull / Bear Edge | 0.616 / 0.332 |
+| Bull / Bear Edge | 0.582 / 0.370 |
 
 ## 45-DTE Options Surface
 
