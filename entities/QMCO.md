@@ -3,15 +3,15 @@ ticker: QMCO
 name: "Quantum Corporation"
 pillar: AI_INFRA
 tier: WATCHLIST
-net_score: -71.2
-quant_composite_score: 14.4
+net_score: -76.86
+quant_composite_score: 11.57
 market_cap: 528486770.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NO_DATA"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
@@ -19,7 +19,7 @@ tags:
   - mcap/small
   - tier/watchlist
   - gate/note_low_liq
-wiki_state_hash: 1f7690e2ad1e3f807ae7f0f35e2ec8e0ca88d26b71d3e0dafa6e713ea6b0895d
+wiki_state_hash: 03c11d81062dd219d4ddf8669cdc4aa0738b784a0fb5651b9359e7d476253a02
 ---
 
 # Quantum Corporation (QMCO)
@@ -30,24 +30,24 @@ wiki_state_hash: 1f7690e2ad1e3f807ae7f0f35e2ec8e0ca88d26b71d3e0dafa6e713ea6b0895
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -71.20 / 14.40 |
+| Net Score / Quant Composite | -76.86 / 11.57 |
 | Market Cap | $528.5M (Sweet Spot $2B-$80B: No) |
 | Price | 13.36 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.135 / 0.892 |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.162 / 1.026 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 1.3533 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 194.20% / 1 / N/A |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.3533 / 1.6013 / 0.845 |
+| Primary 0.45d Spread / OI / DTE | 194.20% / 1 / 48 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 194.20289855072463 |
+| 25d Put Wing (Spread / OI) | 194.37% / 0.0 |
+| Risk Note |  | convexity_gate: spread 194.2%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 

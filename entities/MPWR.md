@@ -3,15 +3,15 @@ ticker: MPWR
 name: "Monolithic Power Systems, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -7.99
-quant_composite_score: 46.0
+net_score: -15.57
+quant_composite_score: 42.21
 market_cap: 61692495360.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: "THIN_RISK"
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 tags:
@@ -23,7 +23,7 @@ tags:
   - tier/neutral
   - gate/note_convexity
   - liquidity/thin_risk
-wiki_state_hash: 32de8841540cb011ff8f2d407bdabe03df75bf9cb3d3522d187b1d6566c92c41
+wiki_state_hash: 478d4bbba17a272858921c5196f92841164a1c47001857972bd633314adf632a
 ---
 
 # Monolithic Power Systems, Inc. (MPWR)
@@ -34,23 +34,23 @@ wiki_state_hash: 32de8841540cb011ff8f2d407bdabe03df75bf9cb3d3522d187b1d6566c92c4
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -7.99 / 46.00 |
+| Net Score / Quant Composite | -15.57 / 42.21 |
 | Market Cap | $61.69B (Sweet Spot $2B-$80B: Yes) |
 | Price | 1265.02 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / UNKNOWN |
-| Bull / Bear Edge | 0.414 / 0.482 |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.469 / 0.603 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.6855 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 15.25% / 37 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6855 / 1.1370 / 0.603 |
+| Primary 0.45d Spread / OI / DTE | 15.25% / 37 / 48 |
+| 25d Skew Norm / 5d Delta | 0.2248 / N/A |
+| 25d Call Wing (Spread / OI) | 36.53% / 19.0 |
+| 25d Put Wing (Spread / OI) | 13.83% / 134.0 |
 | Risk Note |  | convexity_gate: OI 37 < 100 |
 
 ## Catalyst & Constituent ETFs

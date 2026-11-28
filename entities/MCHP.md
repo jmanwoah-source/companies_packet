@@ -3,15 +3,15 @@ ticker: MCHP
 name: "Microchip Technology Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: WATCHLIST
-net_score: -61.08
-quant_composite_score: 19.46
+net_score: -71.38
+quant_composite_score: 14.31
 market_cap: 32854780362.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NO_DATA"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 tags:
@@ -25,7 +25,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/watchlist
   - gate/note_low_liq
-wiki_state_hash: f0ce627ac6a8c49836a636156ec85b51f57ae6505048ac16dcb688361264962b
+wiki_state_hash: 463331269eb6a4ea68fb6b0dd4df2e5b6a8808034a33c3650360e154094c285d
 ---
 
 # Microchip Technology Incorporated (MCHP)
@@ -36,24 +36,24 @@ wiki_state_hash: f0ce627ac6a8c49836a636156ec85b51f57ae6505048ac16dcb688361264962
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -61.08 / 19.46 |
+| Net Score / Quant Composite | -71.38 / 14.31 |
 | Market Cap | $32.85B (Sweet Spot $2B-$80B: Yes) |
 | Price | 60.37 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.188 / 0.792 |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.198 / 0.959 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.5334 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 25.00% / 518 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 25.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5334 / 0.8828 / 0.604 |
+| Primary 0.45d Spread / OI / DTE | 25.00% / 518 / 48 |
+| 25d Skew Norm / 5d Delta | 0.2600 / N/A |
+| 25d Call Wing (Spread / OI) | 19.35% / 3676.0 |
+| 25d Put Wing (Spread / OI) | 27.91% / 2696.0 |
+| Risk Note |  | convexity_gate: spread 25.0% |
 
 ## Catalyst & Constituent ETFs
 

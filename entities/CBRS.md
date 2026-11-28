@@ -22,7 +22,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/normal
-wiki_state_hash: a512b5dda10c55fa45ab490639ea8dcd09d82fed3b46b8e1bbd31fbc2f85a8fe
+wiki_state_hash: a5836db36dd03209e2cdbc188d74bf017e235d19663c20f888670a162b0be90e
 ---
 
 # Cerebras Systems Inc. (CBRS)
@@ -61,7 +61,7 @@ wiki_state_hash: a512b5dda10c55fa45ab490639ea8dcd09d82fed3b46b8e1bbd31fbc2f85a8f
 | Field | Value |
 |---|---|
 | As-Of / Direction | 2026-11-28 / PUT |
-| Triage / Kill Risk / Score Adj | CAUTION / 40% / -2.0 |
-| 10-K Corpus / Degraded | 0 chars / No |
-| Primary Risk | AltmanZ 5.04 indicates fortress balance sheet, creating a potential floor against downside despite weak Piotroski score and no operational data. |
-| Tribunal Summary | PUT thesis supported by weak fundamentals (Piotroski 3) and high IV skew. However, AltmanZ 5.04 is a significant bear-trap risk, suggesting financial resilience that could cap downside or support a bounce. No operational data to confirm distress. |
+| Triage / Kill Risk / Score Adj | PASS / 35% / -5.0 |
+| 10-K Corpus / Degraded | 4081 chars / No |
+| Primary Risk | High AltmanZ (5.04) indicates fortress balance sheet, creating potential for short squeeze or floor despite weak fundamentals (PiotroskiF=3). |
+| Tribunal Summary | Strong balance sheet (Z=5.04) and lack of explicit guidance cuts in transcript limit bearish conviction. Risk of squeeze if AI demand narrative holds. |

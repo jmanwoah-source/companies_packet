@@ -21,7 +21,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 6f69df88ba2e972fd5e776328ce9d174fbf67bf8b3f3e09799b3ca76b0f6750a
+wiki_state_hash: 92d37772d3106f1b169c3415e03f051fbe583ad3e8dc2cef8ff1c6f504ccedb9
 ---
 
 # Wolfspeed Inc. (WOLF)
@@ -60,7 +60,7 @@ wiki_state_hash: 6f69df88ba2e972fd5e776328ce9d174fbf67bf8b3f3e09799b3ca76b0f6750
 | Field | Value |
 |---|---|
 | As-Of / Direction | 2026-11-28 / PUT |
-| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
-| 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | No bear-trap risks. Extreme distress (AltmanZ 0.33) and recent bankruptcy confirm PUT thesis. No hidden backlog or liquidity cushion. |
-| Tribunal Summary | Wolfspeed is a distressed asset post-bankruptcy. AltmanZ 0.33 indicates high failure risk. The PUT thesis is supported by the company's fragile financial state and lack of operational stability. |
+| Triage / Kill Risk / Score Adj | PASS / 35% / -3.0 |
+| 10-K Corpus / Degraded | 13894 chars / No |
+| Primary Risk | Moderate bear-trap risk: Post-bankruptcy 'fresh start' balance sheet and $1.5B DoD backstop provide a structural floor, mitigating pure distress risk despite low AltmanZ. |
+| Tribunal Summary | Wolfspeed is a distressed asset that has already undergone Chapter 11 restructuring. The thesis relies on operational execution post-restructuring. The $1.5B DoD loan and emerging from bankruptcy provide a significant 'floor' against total insolvency, reducing the probability of a catastrophic free-fall compared to a standard distressed equity. However, the stock remains highly speculative with mi |

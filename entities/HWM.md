@@ -20,7 +20,7 @@ tags:
   - tier/golden
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: c28c443daee4ddb81a4b7e175bdda9e0e2a9c29c79314e2bf2b811613477f1c3
+wiki_state_hash: 1c7f7a2ddeba71416e16cf4fd90ca578dd54032665a37c55649cefd18148341d
 ---
 
 # Howmet Aerospace Inc. (HWM)
@@ -59,7 +59,7 @@ wiki_state_hash: c28c443daee4ddb81a4b7e175bdda9e0e2a9c29c79314e2bf2b811613477f1c
 | Field | Value |
 |---|---|
 | As-Of / Direction | 2026-11-28 / CALL |
-| Triage / Kill Risk / Score Adj | PASS / 20% / +0.0 |
-| 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | No bull traps found. Strong balance sheet (Z=9.06) and fundamentals (F=7). Risks are standard cyclical/operational, not structural dilution or churn. |
-| Tribunal Summary | Clean CALL setup. Fortress balance sheet (AltmanZ 9.06) and strong fundamentals (Piotroski 7/9) mitigate standard cyclical risks. No hidden dilution, customer concentration, or inventory stalls detected in the provided 10-K corpus. |
+| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
+| 10-K Corpus / Degraded | 13140 chars / No |
+| Primary Risk | No bull traps found. Strong fundamentals, fortress balance sheet, accelerating growth, and clear margin expansion. Defense tailwinds intact. |
+| Tribunal Summary | Labor disputes and environmental compliance are standard operational risks for industrial manufacturers, not thesis-breakers. Valuation is supported by accelerating growth and margin expansion. No dilution or customer concentration risks identified. |

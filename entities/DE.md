@@ -8,10 +8,10 @@ quant_composite_score: 24.58
 market_cap: 176399729547.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 tags:
@@ -20,7 +20,7 @@ tags:
   - mcap/mega_corridor
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: 88d3f5d2e3ff00ea2b937af5e62efc741a78de8886e9424bd137e498127491e3
+wiki_state_hash: 62923e06e58f2a5a68756d39a48466b159e08ad4e4ba77e5aaeac4b1310a9dcc
 ---
 
 # Deere & Company (DE)
@@ -34,21 +34,21 @@ wiki_state_hash: 88d3f5d2e3ff00ea2b937af5e62efc741a78de8886e9424bd137e498127491e
 | Net Score / Quant Composite | -50.84 / 24.58 |
 | Market Cap | $176.40B (Sweet Spot $2B-$80B: No) |
 | Price | 654.24 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.265 / 0.741 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.3291 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 22.48% / 31 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 22.48062015503876 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3291 / 0.3202 / 1.028 |
+| Primary 0.45d Spread / OI / DTE | 22.48% / 31 / 48 |
+| 25d Skew Norm / 5d Delta | 0.1209 / N/A |
+| 25d Call Wing (Spread / OI) | 42.32% / 27.0 |
+| 25d Put Wing (Spread / OI) | 17.87% / 414.0 |
+| Risk Note |  | convexity_gate: spread 22.5%; OI 31 < 100 |
 
 ## Catalyst & Constituent ETFs
 

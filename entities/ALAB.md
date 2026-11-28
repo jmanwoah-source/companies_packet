@@ -3,15 +3,15 @@ ticker: ALAB
 name: "Astera Labs, Inc. Common Stock"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 23.06
-quant_composite_score: 61.53
+net_score: 20.87
+quant_composite_score: 60.44
 market_cap: 36151923359.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NO_DATA"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 tags:
@@ -23,7 +23,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: 0616780425e43443cbc8e9ecd685a72961c3380768d03bc9844300fc896157c2
+wiki_state_hash: 5a77ac1f44cba69dae56cddb739ceee4761afc4a859f4589c926f8cbe53b490f
 ---
 
 # Astera Labs, Inc. Common Stock (ALAB)
@@ -34,24 +34,24 @@ wiki_state_hash: 0616780425e43443cbc8e9ecd685a72961c3380768d03bc9844300fc896157c
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 23.06 / 61.53 |
+| Net Score / Quant Composite | 20.87 / 60.44 |
 | Market Cap | $36.15B (Sweet Spot $2B-$80B: Yes) |
 | Price | 206.84 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.527 / 0.327 |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.605 / 0.424 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.8978 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 20.91% / 973 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 20.91020910209102 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8978 / 1.6046 / 0.559 |
+| Primary 0.45d Spread / OI / DTE | 20.91% / 973 / 48 |
+| 25d Skew Norm / 5d Delta | 0.2619 / N/A |
+| 25d Call Wing (Spread / OI) | 39.49% / 582.0 |
+| 25d Put Wing (Spread / OI) | 28.28% / 471.0 |
+| Risk Note |  | convexity_gate: spread 20.9% |
 
 ## Catalyst & Constituent ETFs
 

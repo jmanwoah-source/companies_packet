@@ -3,15 +3,15 @@ ticker: ONTO
 name: "Onto Innovation Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -40.91
-quant_composite_score: 29.54
+net_score: -51.69
+quant_composite_score: 24.16
 market_cap: 8757620806.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "THIN_RISK"
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 tags:
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/note_convexity
   - liquidity/thin_risk
-wiki_state_hash: 6ea88cb2a2bbb4bee0a5cebe0a8a974088b76db8484ad958c7fecf2c042a0072
+wiki_state_hash: 40747558a63fa6e03a6766624320d740fe9fce363e8dbbfc287f42b8ab2ba4e2
 ---
 
 # Onto Innovation Inc. (ONTO)
@@ -33,23 +33,23 @@ wiki_state_hash: 6ea88cb2a2bbb4bee0a5cebe0a8a974088b76db8484ad958c7fecf2c042a007
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -40.91 / 29.54 |
+| Net Score / Quant Composite | -51.69 / 24.16 |
 | Market Cap | $8.76B (Sweet Spot $2B-$80B: Yes) |
 | Price | 178.42 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / UNKNOWN |
-| Bull / Bear Edge | 0.287 / 0.656 |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.317 / 0.803 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.7841 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 17.93% / 12 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7841 / 1.2632 / 0.621 |
+| Primary 0.45d Spread / OI / DTE | 17.93% / 12 / 48 |
+| 25d Skew Norm / 5d Delta | 0.2566 / N/A |
+| 25d Call Wing (Spread / OI) | 38.85% / 40.0 |
+| 25d Put Wing (Spread / OI) | 27.49% / 6.0 |
 | Risk Note |  | convexity_gate: OI 12 < 100 |
 
 ## Catalyst & Constituent ETFs

@@ -2,7 +2,7 @@
 ticker: LRCX
 name: "Lam Research Corporation"
 pillar: SEMI_SUBSYSTEMS
-tier: GOLDEN
+tier: EMERGING_EDGE
 net_score: 70.02
 quant_composite_score: 85.01
 market_cap: 240702759990.0
@@ -19,10 +19,10 @@ tags:
   - etf/qtum
   - etf/smh
   - mcap/mega_corridor
-  - tier/golden
+  - tier/emerging_edge
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 7d085c62cbeae38c581471d3d638c45e50329ab3b9e13960415b6b5e63fa062c
+wiki_state_hash: 7a05af5df991deb9147e5c9f7642845e6fac707de6ff1235d56b5495d25f211f
 ---
 
 # Lam Research Corporation (LRCX)
@@ -32,7 +32,7 @@ wiki_state_hash: 7d085c62cbeae38c581471d3d638c45e50329ab3b9e13960415b6b5e63fa062
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | GOLDEN |
+| Tier | EMERGING_EDGE |
 | Net Score / Quant Composite | 70.02 / 85.01 |
 | Market Cap | $240.70B (Sweet Spot $2B-$80B: No) |
 | Price | 192.69 |

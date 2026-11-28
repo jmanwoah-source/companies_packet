@@ -2,7 +2,7 @@
 ticker: UNIT
 name: "Uniti Group Inc."
 pillar: AI_INFRA
-tier: MIRAGE_SHORT
+tier: WATCHLIST
 net_score: -82.68
 quant_composite_score: 8.66
 market_cap: 976163804.0
@@ -18,9 +18,9 @@ tags:
   - pillar/ai_infra
   - etf/dtcr
   - mcap/small
-  - tier/mirage_short
+  - tier/watchlist
   - gate/note_convexity
-wiki_state_hash: 92a3cec601420c056a5e3924362ad408b8ae839feaa753bd41c406f2004dd99c
+wiki_state_hash: bd623dc5cbb3a44daeffd8bfaa4278ab3ec95c3ff52dcf41cd84cb711e002644
 ---
 
 # Uniti Group Inc. (UNIT)
@@ -30,7 +30,7 @@ wiki_state_hash: 92a3cec601420c056a5e3924362ad408b8ae839feaa753bd41c406f2004dd99
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | MIRAGE_SHORT |
+| Tier | WATCHLIST |
 | Net Score / Quant Composite | -82.68 / 8.66 |
 | Market Cap | $976.2M (Sweet Spot $2B-$80B: No) |
 | Price | 4.02 |

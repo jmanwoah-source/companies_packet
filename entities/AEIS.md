@@ -3,15 +3,15 @@ ticker: AEIS
 name: "Advanced Energy Industries, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -12.26
-quant_composite_score: 43.87
+net_score: -11.77
+quant_composite_score: 44.11
 market_cap: 8379974547.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "THIN_RISK"
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 tags:
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/note_convexity
   - liquidity/thin_risk
-wiki_state_hash: c77ff4da963c20da8400fdc879a9bc72770ec6abcc566c17e77c05416b269c6d
+wiki_state_hash: fe19471c3768a89993c0da4d40dcee9c8e2d9e13ac813b684baf11c24148ab68
 ---
 
 # Advanced Energy Industries, Inc. (AEIS)
@@ -33,23 +33,23 @@ wiki_state_hash: c77ff4da963c20da8400fdc879a9bc72770ec6abcc566c17e77c05416b269c6
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -12.26 / 43.87 |
+| Net Score / Quant Composite | -11.77 / 44.11 |
 | Market Cap | $8.38B (Sweet Spot $2B-$80B: Yes) |
 | Price | 207.00 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / UNKNOWN |
-| Bull / Bear Edge | 0.398 / 0.503 |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.478 / 0.579 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.7083 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 16.84% / 55 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7083 / 1.1397 / 0.622 |
+| Primary 0.45d Spread / OI / DTE | 16.84% / 55 / 48 |
+| 25d Skew Norm / 5d Delta | 0.1200 / N/A |
+| 25d Call Wing (Spread / OI) | 16.95% / 65.0 |
+| 25d Put Wing (Spread / OI) | 29.21% / 97.0 |
 | Risk Note |  | convexity_gate: OI 55 < 100 |
 
 ## Catalyst & Constituent ETFs

@@ -2,16 +2,16 @@
 ticker: OCTV
 name: "Octave Intelligence plc"
 pillar: PHYSICAL_AI_ROBOTICS
-tier: GOLDEN
-net_score: 78.52
-quant_composite_score: 89.26
+tier: EMERGING_EDGE
+net_score: 62.99
+quant_composite_score: 81.49
 market_cap: 5935159426.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+conv_flag: "RICH_VOL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "THIN_RISK"
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 tags:
@@ -19,10 +19,10 @@ tags:
   - etf/robo
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/golden
+  - tier/emerging_edge
   - gate/note_convexity
   - liquidity/thin_risk
-wiki_state_hash: ed1d4178ee057d1e5fbb4141b6033511e0e66240f16601d6cbf72acb9c125f65
+wiki_state_hash: 94959628b3d9d5657a1643d2240e956885fd00e18e30c6d6a71dd309a943f4ec
 ---
 
 # Octave Intelligence plc (OCTV)
@@ -32,24 +32,24 @@ wiki_state_hash: ed1d4178ee057d1e5fbb4141b6033511e0e66240f16601d6cbf72acb9c125f6
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
-| Tier | GOLDEN |
-| Net Score / Quant Composite | 78.52 / 89.26 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 62.99 / 81.49 |
 | Market Cap | $5.94B (Sweet Spot $2B-$80B: Yes) |
 | Price | 22.11 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / UNKNOWN |
-| Bull / Bear Edge | 0.900 / 0.000 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.630 / 0.000 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.4307 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 14.81% / 6 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | NOTE_CONVEXITY / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.4307 / 0.3652 / 1.179 |
+| Primary 0.45d Spread / OI / DTE | 14.81% / 6 / 48 |
+| 25d Skew Norm / 5d Delta | 0.0648 / N/A |
+| 25d Call Wing (Spread / OI) | 28.57% / 27.0 |
+| 25d Put Wing (Spread / OI) | 9.52% / 60.0 |
 | Risk Note |  | convexity_gate: OI 6 < 100 |
 
 ## Catalyst & Constituent ETFs

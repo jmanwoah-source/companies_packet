@@ -22,7 +22,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: a7badbae53a3ca36bd9f39a0d8f3d30bac5519a0ed7dce880cede3e772c0c60e
+wiki_state_hash: fd0e21ed8826d1ed48085302f28b60309485e6b5225d4faaffd6e348a9106339
 ---
 
 # Intuitive Machines, Inc. (LUNR)
@@ -61,7 +61,7 @@ wiki_state_hash: a7badbae53a3ca36bd9f39a0d8f3d30bac5519a0ed7dce880cede3e772c0c60
 | Field | Value |
 |---|---|
 | As-Of / Direction | 2026-11-28 / PUT |
-| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
-| 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | No bear-trap indicators. High distress (Z<1.8) and weak fundamentals (F<=3) confirm fragility. No cash fortress or rebound floor. |
-| Tribunal Summary | PUT thesis supported by clear financial distress (AltmanZ 1.51) and weak operational fundamentals (PiotroskiF 3). Risks include integration failure and cash burn, which align with bearish outlook. No evidence of a turnaround or fortress balance sheet to trap shorts. |
+| Triage / Kill Risk / Score Adj | PASS / 65% / -5.0 |
+| 10-K Corpus / Degraded | 13146 chars / No |
+| Primary Risk | Massive $1.9B backlog and positive FCF/EBITDA create a fundamental floor. High Z-score (1.51) with improving fundamentals suggests distress is resolving, not accelerating. |
+| Tribunal Summary | Despite low AltmanZ, the company reports record revenue, positive adjusted EBITDA, and $1.9B backlog. The transcript highlights successful integration of acquisitions and strong government/commercial demand, suggesting the 'distress' metrics are lagging indicators of a turnaround rather than imminent collapse. |

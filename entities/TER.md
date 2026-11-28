@@ -3,15 +3,15 @@ ticker: TER
 name: "Teradyne, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 68.05
-quant_composite_score: 84.02
+net_score: 72.05
+quant_composite_score: 86.03
 market_cap: 34809630000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NO_DATA"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 tags:
@@ -23,7 +23,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: 4f57437ed3cdf8b2a61953fc4e0d0196269e4d2666451042bead9a8753c2dd67
+wiki_state_hash: f2c2bb5b9c7918e7f7e95fd7a643edfa308cef0ab2510a9e92f96b42629f7774
 ---
 
 # Teradyne, Inc. (TER)
@@ -34,24 +34,24 @@ wiki_state_hash: 4f57437ed3cdf8b2a61953fc4e0d0196269e4d2666451042bead9a8753c2dd6
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 68.05 / 84.02 |
+| Net Score / Quant Composite | 72.05 / 86.03 |
 | Market Cap | $34.81B (Sweet Spot $2B-$80B: Yes) |
 | Price | 222.96 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.740 / 0.034 |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.860 / 0.088 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.7693 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 28.88% / 148 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 28.877005347593578 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7693 / 1.1716 / 0.657 |
+| Primary 0.45d Spread / OI / DTE | 28.88% / 148 / 48 |
+| 25d Skew Norm / 5d Delta | 0.1889 / N/A |
+| 25d Call Wing (Spread / OI) | 39.49% / 338.0 |
+| 25d Put Wing (Spread / OI) | 27.03% / 119.0 |
+| Risk Note |  | convexity_gate: spread 28.9% |
 
 ## Catalyst & Constituent ETFs
 

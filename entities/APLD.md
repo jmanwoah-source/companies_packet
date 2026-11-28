@@ -22,7 +22,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/normal
-wiki_state_hash: b45464cb1865ce708cc12c348fa6b4e25430df115d18491c1151c1b05a95d093
+wiki_state_hash: 752143648a0e490aac0bd918d0c80878e88481ce4e12c73b473e595033059cc5
 ---
 
 # Applied Digital Corp. (APLD)
@@ -61,8 +61,7 @@ wiki_state_hash: b45464cb1865ce708cc12c348fa6b4e25430df115d18491c1151c1b05a95d09
 | Field | Value |
 |---|---|
 | As-Of / Direction | 2026-11-28 / PUT |
-| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
-| 10-K Corpus / Degraded | 12000 chars / No |
-| Customer Concentration | 65.0% |
-| Primary Risk | No fortress cash or FCF. High customer concentration (CoreWeave) and execution risk support bearish thesis. No short-squeeze catalysts. |
-| Tribunal Summary | CoreWeave lease provides revenue visibility, but high customer concentration and construction execution risks outweigh this. Distress metrics (AltmanZ 0.46) confirm fragility, supporting the PUT thesis. |
+| Triage / Kill Risk / Score Adj | PASS / 35% / +2.5 |
+| 10-K Corpus / Degraded | 13894 chars / No |
+| Primary Risk | Moderate risk: CEO highlights bond market challenges and refinancing needs, suggesting liquidity pressure despite high demand. |
+| Tribunal Summary | Low AltmanZ (0.46) confirms distress thesis. However, CEO explicitly notes bond market challenges and reliance on refinancing, introducing liquidity risk that could support stock if debt is restructured favorably. |

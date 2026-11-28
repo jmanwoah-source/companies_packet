@@ -2,7 +2,7 @@
 ticker: OUST
 name: "Ouster, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
-tier: MIRAGE_SHORT
+tier: WATCHLIST
 net_score: -83.34
 quant_composite_score: 8.33
 market_cap: 2060710081.0
@@ -19,10 +19,10 @@ tags:
   - etf/robo
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/mirage_short
+  - tier/watchlist
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 4c2798f0c0bc26bef105e6b89c2920fff4f910f39625d1e8e76a7dcb6f9733ee
+wiki_state_hash: 8262c90787fdb17e5ea4a443842043bd6171f1c5e0ae46e6f12307b97d1979f4
 ---
 
 # Ouster, Inc. (OUST)
@@ -32,7 +32,7 @@ wiki_state_hash: 4c2798f0c0bc26bef105e6b89c2920fff4f910f39625d1e8e76a7dcb6f9733e
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
-| Tier | MIRAGE_SHORT |
+| Tier | WATCHLIST |
 | Net Score / Quant Composite | -83.34 / 8.33 |
 | Market Cap | $2.06B (Sweet Spot $2B-$80B: Yes) |
 | Price | 28.23 |

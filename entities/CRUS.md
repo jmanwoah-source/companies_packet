@@ -2,16 +2,16 @@
 ticker: CRUS
 name: "Cirrus Logic, Inc."
 pillar: NEXTGEN_COMPUTE
-tier: GOLDEN
-net_score: 71.63
-quant_composite_score: 85.81
+tier: EMERGING_EDGE
+net_score: 75.77
+quant_composite_score: 87.88
 market_cap: 6052012388.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NO_DATA"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 tags:
@@ -20,9 +20,9 @@ tags:
   - etf/xsd
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/golden
+  - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: 0c0f0b3a5600bcd27127706a3909562a86503549112043a916931d20d307f0fa
+wiki_state_hash: 1ca12dd3ed16ded11168583444f1d5934e554201280fe0e3a9dcabb4133c370d
 ---
 
 # Cirrus Logic, Inc. (CRUS)
@@ -32,25 +32,25 @@ wiki_state_hash: 0c0f0b3a5600bcd27127706a3909562a86503549112043a916931d20d307f0f
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | GOLDEN |
-| Net Score / Quant Composite | 71.63 / 85.81 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 75.77 / 87.88 |
 | Market Cap | $6.05B (Sweet Spot $2B-$80B: Yes) |
 | Price | 121.38 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.765 / 0.000 |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.890 / 0.048 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.3450 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 28.57% / 1 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 28.57142857142856 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.3450 / 0.4416 / 0.781 |
+| Primary 0.45d Spread / OI / DTE | 28.57% / 1 / 48 |
+| 25d Skew Norm / 5d Delta | 0.2623 / N/A |
+| 25d Call Wing (Spread / OI) | 108.57% / 0.0 |
+| 25d Put Wing (Spread / OI) | 40.78% / 9.0 |
+| Risk Note |  | convexity_gate: spread 28.6%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 

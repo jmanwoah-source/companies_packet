@@ -3,15 +3,15 @@ ticker: NDSN
 name: "Nordson Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: GOLDEN
-net_score: 76.52
-quant_composite_score: 88.26
+net_score: 83.79
+quant_composite_score: 91.89
 market_cap: 18056074498.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NO_DATA"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 tags:
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/golden
   - gate/note_low_liq
-wiki_state_hash: 103bd99ddf1a5ee1de3d427da8578775429d3b789f70a2eb590819200be7d98f
+wiki_state_hash: b95f3a034cdd2df80fa824969cacd80ca561e9bf116191cff7bfd66a7adbd4d4
 ---
 
 # Nordson Corporation (NDSN)
@@ -32,24 +32,24 @@ wiki_state_hash: 103bd99ddf1a5ee1de3d427da8578775429d3b789f70a2eb590819200be7d98
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | GOLDEN |
-| Net Score / Quant Composite | 76.52 / 88.26 |
+| Net Score / Quant Composite | 83.79 / 91.89 |
 | Market Cap | $18.06B (Sweet Spot $2B-$80B: Yes) |
 | Price | 324.17 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.919 / 0.062 |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.103 / 0.071 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.2810 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 24.66% / 1 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 24.657534246575356 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.2810 / 0.3807 / 0.738 |
+| Primary 0.45d Spread / OI / DTE | 24.66% / 1 / 48 |
+| 25d Skew Norm / 5d Delta | 0.1416 / N/A |
+| 25d Call Wing (Spread / OI) | 74.42% / 1.0 |
+| 25d Put Wing (Spread / OI) | 60.00% / 1.0 |
+| Risk Note |  | convexity_gate: spread 24.7%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -61,7 +61,7 @@ wiki_state_hash: 103bd99ddf1a5ee1de3d427da8578775429d3b789f70a2eb590819200be7d98
 | Field | Value |
 |---|---|
 | As-Of / Direction | 2026-11-28 / CALL |
-| Triage / Kill Risk / Score Adj | PASS / 35% / -2.0 |
-| 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | Geopolitical risk: 67% revenue from outside US creates exposure to trade tensions, tariffs, and conflicts in Europe/Middle East, potentially impacting margins and supply chain stability. |
-| Tribunal Summary | While fundamentals are pristine (Z-score 6.26), the heavy reliance on international markets (67%) introduces significant binary risk from ongoing geopolitical conflicts and trade policy volatility. This creates a moderate thesis kill probability due to potential margin compression and demand slowdowns in key end-markets like electronics and industrial. |
+| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
+| 10-K Corpus / Degraded | 13146 chars / No |
+| Primary Risk | No material bull traps detected. Strong fundamentals, high AltmanZ, positive earnings momentum, and no dilution or concentration risks. |
+| Tribunal Summary | Low risk. Strong balance sheet, positive earnings momentum, no dilution, no customer concentration, no inventory stall. Thin short wing is the only structural risk. |

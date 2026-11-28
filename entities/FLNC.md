@@ -3,15 +3,15 @@ ticker: FLNC
 name: "Fluence Energy, Inc."
 pillar: ENERGY_MATERIALS
 tier: MIRAGE_SHORT
-net_score: -83.09
-quant_composite_score: 8.46
+net_score: -87.84
+quant_composite_score: 6.08
 market_cap: 1042989334.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NO_DATA"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 tags:
@@ -20,7 +20,7 @@ tags:
   - mcap/small
   - tier/mirage_short
   - gate/note_low_liq
-wiki_state_hash: eb4dd59af833c31939ba8e8d0dc644f6f2ebbf35427f0ee8461a4334edc18fdb
+wiki_state_hash: b8404692488c543c3a9d550e570c084bc8c055566c7099ba249db0b379af5188
 ---
 
 # Fluence Energy, Inc. (FLNC)
@@ -31,24 +31,24 @@ wiki_state_hash: eb4dd59af833c31939ba8e8d0dc644f6f2ebbf35427f0ee8461a4334edc18fd
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -83.09 / 8.46 |
+| Net Score / Quant Composite | -87.84 / 6.08 |
 | Market Cap | $1.04B (Sweet Spot $2B-$80B: No) |
 | Price | 5.19 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.016 / 1.028 |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.019 / 1.182 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 1.0553 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 28.57% / 1092 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 28.571428571428566 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.0553 / 1.2843 / 0.822 |
+| Primary 0.45d Spread / OI / DTE | 28.57% / 1092 / 48 |
+| 25d Skew Norm / 5d Delta | 0.0510 / N/A |
+| 25d Call Wing (Spread / OI) | 15.38% / 601.0 |
+| 25d Put Wing (Spread / OI) | 33.33% / 1452.0 |
+| Risk Note |  | convexity_gate: spread 28.6% |
 
 ## Catalyst & Constituent ETFs
 
@@ -61,6 +61,6 @@ wiki_state_hash: eb4dd59af833c31939ba8e8d0dc644f6f2ebbf35427f0ee8461a4334edc18fd
 |---|---|
 | As-Of / Direction | 2026-11-28 / PUT |
 | Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
-| 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | No fortress balance sheet or rebound catalyst. Distress metrics (Z=1.01, F=0) and operational headwinds confirm fragility. |
-| Tribunal Summary | PUT thesis supported by severe financial distress (Z=1.01, F=0) and operational risks (supply chain/quality). No bear-trap indicators like fortress cash or backlog inflection found. |
+| 10-K Corpus / Degraded | 7220 chars / No |
+| Primary Risk | No fortress balance sheet, interim management, weak fundamentals confirm distress. No bear trap signals. |
+| Tribunal Summary | Interim leadership and zero Piotroski score indicate severe operational fragility. No evidence of turnaround or cash fortress. High distress supports PUT thesis. |

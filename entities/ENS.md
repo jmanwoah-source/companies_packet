@@ -2,16 +2,16 @@
 ticker: ENS
 name: "EnerSys"
 pillar: ENERGY_MATERIALS
-tier: GOLDEN
-net_score: 71.63
-quant_composite_score: 85.81
+tier: EMERGING_EDGE
+net_score: 75.77
+quant_composite_score: 87.88
 market_cap: 4711682920.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NO_DATA"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 tags:
@@ -19,9 +19,9 @@ tags:
   - etf/grid
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/golden
+  - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: 3c46e40875d0e37c93f5ca00e2146d9ac12c4be754e48d188035917f7f855f98
+wiki_state_hash: bae15c98c39b2bec9829f441daa03b7482ac7116d5a0af8cc94704921c7177da
 ---
 
 # EnerSys (ENS)
@@ -31,25 +31,25 @@ wiki_state_hash: 3c46e40875d0e37c93f5ca00e2146d9ac12c4be754e48d188035917f7f855f9
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | GOLDEN |
-| Net Score / Quant Composite | 71.63 / 85.81 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 75.77 / 87.88 |
 | Market Cap | $4.71B (Sweet Spot $2B-$80B: Yes) |
 | Price | 132.40 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.765 / 0.000 |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.890 / 0.048 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.4725 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 41.56% / 1 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 41.55844155844157 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.4725 / 0.6515 / 0.725 |
+| Primary 0.45d Spread / OI / DTE | 41.56% / 1 / 48 |
+| 25d Skew Norm / 5d Delta | 0.1642 / N/A |
+| 25d Call Wing (Spread / OI) | 96.55% / 0.0 |
+| 25d Put Wing (Spread / OI) | 65.31% / 0.0 |
+| Risk Note |  | convexity_gate: spread 41.6%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,15 +3,15 @@ ticker: GDS
 name: "GDS Holdings Limited"
 pillar: AI_INFRA
 tier: WATCHLIST
-net_score: -75.89
-quant_composite_score: 12.06
+net_score: -74.03
+quant_composite_score: 12.98
 market_cap: 2422857542.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NO_DATA"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/watchlist
   - gate/note_low_liq
-wiki_state_hash: 3db1721ed1eb9adce93fa2ba56f632bcdc45828772dbaef21d14dd95064ec904
+wiki_state_hash: 4f55262ab630155a01514ad477db8243d5471042bec6f09727af62f6248e09d0
 ---
 
 # GDS Holdings Limited (GDS)
@@ -32,24 +32,24 @@ wiki_state_hash: 3db1721ed1eb9adce93fa2ba56f632bcdc45828772dbaef21d14dd95064ec90
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -75.89 / 12.06 |
+| Net Score / Quant Composite | -74.03 / 12.98 |
 | Market Cap | $2.42B (Sweet Spot $2B-$80B: Yes) |
 | Price | 13.49 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.153 / 0.998 |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.189 / 0.998 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.8907 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 36.73% / 225 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 36.73469387755102 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.8907 / 0.8528 / 1.044 |
+| Primary 0.45d Spread / OI / DTE | 36.73% / 225 / 48 |
+| 25d Skew Norm / 5d Delta | 0.0357 / N/A |
+| 25d Call Wing (Spread / OI) | 93.33% / 159.0 |
+| 25d Put Wing (Spread / OI) | 47.06% / 367.0 |
+| Risk Note |  | convexity_gate: spread 36.7% |
 
 ## Catalyst & Constituent ETFs
 

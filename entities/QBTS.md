@@ -22,7 +22,7 @@ tags:
   - tier/golden
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 2cee82c6326081806f81ac539b18d7ed3e6117503406b7daa6bedad1015dcccc
+wiki_state_hash: 4b1f98cd0a716a53c18a62e3159474989b53c2cdb6a6fbad1e23b062cd1cff71
 ---
 
 # D-Wave Quantum Inc. (QBTS)
@@ -61,7 +61,7 @@ wiki_state_hash: 2cee82c6326081806f81ac539b18d7ed3e6117503406b7daa6bedad1015dccc
 | Field | Value |
 |---|---|
 | As-Of / Direction | 2026-11-28 / CALL |
-| Triage / Kill Risk / Score Adj | PASS / 45% / -5.0 |
-| 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | PiotroskiF=1/9 indicates severe fundamental weakness. $982M accumulated deficit and $355M annual loss suggest high dilution risk and cash burn, threatening long-term viability despite strong balance sheet liquidity. |
-| Tribunal Summary | Strong balance sheet (AltmanZ 18.33) masks critical profitability failure (PiotroskiF 1/9). $982M deficit and $355M loss indicate unsustainable burn. Thin short wing amplifies gamma risk if volatility crushes or dilution occurs. High thesis kill risk due to fundamental insolvency trajectory. |
+| Triage / Kill Risk / Score Adj | PASS / 35% / -2.0 |
+| 10-K Corpus / Degraded | 13900 chars / No |
+| Primary Risk | PiotroskiF=1/9 indicates severe fundamental weakness despite revenue growth. Thin short wing in 45D spread amplifies downside risk if execution stalls or RPO conversion delays. |
+| Tribunal Summary | High growth bookings mask underlying profitability issues (Piotroski 1/9). Thin short wing creates gamma risk. Reliance on large enterprise deals (Fortune 100) introduces execution risk. No immediate dilution, but fundamental health is fragile. |

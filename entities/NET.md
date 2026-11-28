@@ -2,7 +2,7 @@
 ticker: NET
 name: "Cloudflare, Inc."
 pillar: NEXTGEN_COMPUTE
-tier: MIRAGE_SHORT
+tier: WATCHLIST
 net_score: -79.8
 quant_composite_score: 10.1
 market_cap: 106367235878.0
@@ -18,10 +18,10 @@ tags:
   - pillar/nextgen_compute
   - etf/qtum
   - mcap/mega_corridor
-  - tier/mirage_short
+  - tier/watchlist
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 1d6f222b9c6492a8c5ff80f9ec834575de9ba21e1e06597cb22f66498ae0c090
+wiki_state_hash: a9ee3da90d309be926684338fcffdbd2eea38bcd4267ff0ef303989ec3b46c39
 ---
 
 # Cloudflare, Inc. (NET)
@@ -31,7 +31,7 @@ wiki_state_hash: 1d6f222b9c6492a8c5ff80f9ec834575de9ba21e1e06597cb22f66498ae0c09
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | MIRAGE_SHORT |
+| Tier | WATCHLIST |
 | Net Score / Quant Composite | -79.80 / 10.10 |
 | Market Cap | $106.37B (Sweet Spot $2B-$80B: No) |
 | Price | 296.79 |

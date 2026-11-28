@@ -3,15 +3,15 @@ ticker: ALM
 name: "Almonty Industries Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -29.23
-quant_composite_score: 35.38
+net_score: -31.54
+quant_composite_score: 34.23
 market_cap: 2082666280.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "NORMAL"
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 tags:
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/note_convexity
   - liquidity/normal
-wiki_state_hash: ab56e46b45626fe827cfe9bd10f4e727c62d2fc6a377da54a594117de98264aa
+wiki_state_hash: bb0c7ab69d565aa0319ec108577a01a6e0369e2cf9a537da2e8181b748e81ef4
 ---
 
 # Almonty Industries Inc. (ALM)
@@ -33,23 +33,23 @@ wiki_state_hash: ab56e46b45626fe827cfe9bd10f4e727c62d2fc6a377da54a594117de98264a
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -29.23 / 35.38 |
+| Net Score / Quant Composite | -31.54 / 34.23 |
 | Market Cap | $2.08B (Sweet Spot $2B-$80B: Yes) |
 | Price | 7.34 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / UNKNOWN |
-| Bull / Bear Edge | 0.335 / 0.591 |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.402 / 0.679 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.9083 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 11.76% / 89 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9083 / 1.0254 / 0.886 |
+| Primary 0.45d Spread / OI / DTE | 11.76% / 89 / 48 |
+| 25d Skew Norm / 5d Delta | 0.0873 / N/A |
+| 25d Call Wing (Spread / OI) | 22.22% / 336.0 |
+| 25d Put Wing (Spread / OI) | 11.76% / 100.0 |
 | Risk Note |  | convexity_gate: OI 89 < 100 |
 
 ## Catalyst & Constituent ETFs

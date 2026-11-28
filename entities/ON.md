@@ -3,15 +3,15 @@ ticker: ON
 name: "ON Semiconductor Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -11.46
-quant_composite_score: 44.27
+net_score: -19.55
+quant_composite_score: 40.23
 market_cap: 25786204551.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NO_DATA"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 tags:
@@ -23,7 +23,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: d43a315a340e157f58705f799b90c7e304abddd002130bb81838385d957f0149
+wiki_state_hash: 371936548dbd02ae031ce4b51ab143d8133843c2ee586967f544d47851f593d0
 ---
 
 # ON Semiconductor Corporation (ON)
@@ -34,24 +34,24 @@ wiki_state_hash: d43a315a340e157f58705f799b90c7e304abddd002130bb81838385d957f014
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -11.46 / 44.27 |
+| Net Score / Quant Composite | -19.55 / 40.23 |
 | Market Cap | $25.79B (Sweet Spot $2B-$80B: Yes) |
 | Price | 66.24 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.401 / 0.499 |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.454 / 0.622 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.6014 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 20.45% / 1434 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 20.454545454545443 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6014 / 0.8466 / 0.710 |
+| Primary 0.45d Spread / OI / DTE | 20.45% / 1434 / 48 |
+| 25d Skew Norm / 5d Delta | 0.1613 / N/A |
+| 25d Call Wing (Spread / OI) | 40.24% / 2754.0 |
+| 25d Put Wing (Spread / OI) | 17.14% / 4098.0 |
+| Risk Note |  | convexity_gate: spread 20.5% |
 
 ## Catalyst & Constituent ETFs
 

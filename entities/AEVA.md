@@ -2,24 +2,24 @@
 ticker: AEVA
 name: "Aeva Technologies, Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: WATCHLIST
-net_score: -81.11
-quant_composite_score: 9.44
+tier: MIRAGE_SHORT
+net_score: -86.11
+quant_composite_score: 6.95
 market_cap: 627668541.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NO_DATA"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 tags:
   - pillar/semi_subsystems
   - mcap/small
-  - tier/watchlist
+  - tier/mirage_short
   - gate/note_low_liq
-wiki_state_hash: 047bcb6af38290a742439eb57d1d77ab7b36eb2c673aec85bcc796ff63539193
+wiki_state_hash: 474522fe3e188cd165a8f021a9099b4ad4a60c864b5958f2e3e01b35f8d1ac3a
 ---
 
 # Aeva Technologies, Inc. (AEVA)
@@ -29,27 +29,37 @@ wiki_state_hash: 047bcb6af38290a742439eb57d1d77ab7b36eb2c673aec85bcc796ff6353919
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -81.11 / 9.44 |
+| Tier | MIRAGE_SHORT |
+| Net Score / Quant Composite | -86.11 / 6.95 |
 | Market Cap | $627.7M (Sweet Spot $2B-$80B: No) |
 | Price | 8.98 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.038 / 0.998 |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.045 / 1.148 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.9847 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 22.22% / 1702 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 22.222222222222214 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9847 / 1.4420 / 0.683 |
+| Primary 0.45d Spread / OI / DTE | 22.22% / 1702 / 48 |
+| 25d Skew Norm / 5d Delta | 0.1046 / N/A |
+| 25d Call Wing (Spread / OI) | 40.00% / 363.0 |
+| 25d Put Wing (Spread / OI) | 100.00% / 2729.0 |
+| Risk Note |  | convexity_gate: spread 22.2% |
 
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
 - Constituent ETFs: None
+
+## Adversarial Red Team
+
+| Field | Value |
+|---|---|
+| As-Of / Direction | 2026-11-28 / PUT |
+| Triage / Kill Risk / Score Adj | PASS / 65% / -8.0 |
+| 10-K Corpus / Degraded | 13900 chars / No |
+| Primary Risk | Record revenue growth, 50% seq increase, and hyperscaler ramp timeline (mid-2027) provide strong fundamental floor. High AltmanZ not present, but growth contradicts distress thesis. |
+| Tribunal Summary | Despite AltmanZ of -3.18, the company reports record Q3 revenue with 50% sequential growth and has generated first sales in optical connectivity. A JDA partner is on track for hyperscaler qualification by mid-2027, indicating strong commercial traction and reducing near-term bankruptcy risk significantly. |

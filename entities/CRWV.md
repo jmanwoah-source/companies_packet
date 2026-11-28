@@ -22,7 +22,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 813f6b67f967ddaf7a7e0e0cb950146cb872fb2829e2cdba4564afe4a447898e
+wiki_state_hash: 909cf6cc424780baf0246de2982cf99f870c6897c540ee32eb8460e64572303c
 ---
 
 # CoreWeave, Inc. Class A Common Stock (CRWV)
@@ -61,7 +61,7 @@ wiki_state_hash: 813f6b67f967ddaf7a7e0e0cb950146cb872fb2829e2cdba4564afe4a447898
 | Field | Value |
 |---|---|
 | As-Of / Direction | 2026-11-28 / PUT |
-| Triage / Kill Risk / Score Adj | PASS / 40% / -3.0 |
-| 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | Massive RPO ($60.7B) and take-or-pay contracts create a valuation floor and liquidity cushion, mitigating pure distress risk despite high losses. |
-| Tribunal Summary | While AltmanZ 0.03 and net losses confirm fragility, the $60.7B RPO and multi-year take-or-pay contracts provide a significant structural floor, reducing the probability of a total collapse or short squeeze failure. |
+| Triage / Kill Risk / Score Adj | PASS / 75% / -10.0 |
+| 10-K Corpus / Degraded | 13949 chars / No |
+| Primary Risk | Massive $133B backlog and sold-out capacity through 2027 create a fundamental floor. High growth offsets distress metrics, making a 20-30% drop unlikely despite low AltmanZ. |
+| Tribunal Summary | Despite AltmanZ 0.03 indicating distress, the company has $133B backlog, 168% YoY revenue growth, and is sold out through 2027. The PUT thesis is invalidated by overwhelming demand and pricing power, creating a severe bear-trap risk for short sellers. |

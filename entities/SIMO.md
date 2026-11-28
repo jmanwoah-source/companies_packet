@@ -2,25 +2,25 @@
 ticker: SIMO
 name: "Silicon Motion Technology Corporation"
 pillar: SEMI_SUBSYSTEMS
-tier: EMERGING_EDGE
-net_score: 50.05
-quant_composite_score: 75.03
+tier: NEUTRAL
+net_score: 29.71
+quant_composite_score: 64.86
 market_cap: 5034640663.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NO_DATA"
+conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 tags:
   - pillar/semi_subsystems
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
+  - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: fe8d457a37b8049cffab201b99c6d07bd7c2c610e928fafdadb174fc01512389
+wiki_state_hash: 28b1acb4a16db3d4d3a89f2b716e27cd4b7a29382f43efa5f6da515b2eaf351b
 ---
 
 # Silicon Motion Technology Corporation (SIMO)
@@ -30,25 +30,25 @@ wiki_state_hash: fe8d457a37b8049cffab201b99c6d07bd7c2c610e928fafdadb174fc0151238
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 50.05 / 75.03 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 29.71 / 64.86 |
 | Market Cap | $5.03B (Sweet Spot $2B-$80B: Yes) |
 | Price | 150.04 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.640 / 0.172 |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.432 / 0.171 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.7943 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 31.93% / 81 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 31.9327731092437 |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.7943 / 0.5676 / 1.399 |
+| Primary 0.45d Spread / OI / DTE | 31.93% / 81 / 48 |
+| 25d Skew Norm / 5d Delta | 0.2124 / N/A |
+| 25d Call Wing (Spread / OI) | 100.00% / 2.0 |
+| 25d Put Wing (Spread / OI) | 45.83% / 1.0 |
+| Risk Note |  | convexity_gate: spread 31.9%; OI 81 < 100 |
 
 ## Catalyst & Constituent ETFs
 

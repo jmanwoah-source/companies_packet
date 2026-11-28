@@ -21,7 +21,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: f8961870b8b5d2d543ed51c819b8dff610aa8ba1b5dae0b5e38c5e88cf1e2935
+wiki_state_hash: 8d6e4351241bb6ddd5211e1bf539ee18bba858971b4dfe80e064eaedd4613b20
 ---
 
 # FTAI Aviation Ltd. (FTAI)
@@ -60,7 +60,7 @@ wiki_state_hash: f8961870b8b5d2d543ed51c819b8dff610aa8ba1b5dae0b5e38c5e88cf1e293
 | Field | Value |
 |---|---|
 | As-Of / Direction | 2026-11-28 / PUT |
-| Triage / Kill Risk / Score Adj | CAUTION / 35% / -2.0 |
-| 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | Fortress balance sheet (AltmanZ 4.31) provides liquidity cushion against distress. Weak fundamentals (PiotroskiF 2) limit upside but don't guarantee crash. Geopolitical risk is a headwind, not a squeeze catalyst. |
-| Tribunal Summary | FTAI's strong liquidity (AltmanZ 4.31) mitigates bankruptcy risk, acting as a floor. However, weak operational metrics (PiotroskiF 2) and cyclical exposure support the bearish thesis. Geopolitical risks in Russia are a negative catalyst, not a short-squeeze driver. |
+| Triage / Kill Risk / Score Adj | CAUTION / 65% / -8.0 |
+| 10-K Corpus / Degraded | 13146 chars / No |
+| Primary Risk | High AltmanZ (4.31) and strong 2027 EBITDA/FCF guidance create a fundamental floor. Fortress balance sheet and positive cash flow trajectory are direct bear-trap risks for a PUT. |
+| Tribunal Summary | FTAI exhibits fortress balance sheet (Z=4.31) and positive operational inflection. Management guides for substantial EBITDA growth in 2027 with improving FCF conversion. The lack of distress signals and strong liquidity cushion significantly increases the risk of a short squeeze or valuation rebound, invalidating the bearish PUT thesis. |

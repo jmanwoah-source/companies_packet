@@ -3,15 +3,15 @@ ticker: HUBB
 name: "Hubbell Incorporated"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 1.02
-quant_composite_score: 50.51
+net_score: -5.12
+quant_composite_score: 47.44
 market_cap: 22930918350.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NO_DATA"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 tags:
@@ -21,7 +21,7 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/neutral
   - gate/note_low_liq
-wiki_state_hash: ca9697dfa7bd827e4357325e597c65655fc70738f3fb7d8bc96ea1a625521ed1
+wiki_state_hash: 30bfca5bddf71e0d678030a868b02ce969409e2c1af920b34d610256f7dd47de
 ---
 
 # Hubbell Incorporated (HUBB)
@@ -32,24 +32,24 @@ wiki_state_hash: ca9697dfa7bd827e4357325e597c65655fc70738f3fb7d8bc96ea1a625521ed
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 1.02 / 50.51 |
+| Net Score / Quant Composite | -5.12 / 47.44 |
 | Market Cap | $22.93B (Sweet Spot $2B-$80B: Yes) |
 | Price | 434.01 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.446 / 0.438 |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.508 / 0.551 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.3389 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 27.10% / 8 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 27.096774193548395 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.3389 / 0.5003 / 0.677 |
+| Primary 0.45d Spread / OI / DTE | 27.10% / 8 / 48 |
+| 25d Skew Norm / 5d Delta | 0.2322 / N/A |
+| 25d Call Wing (Spread / OI) | 49.01% / 1.0 |
+| 25d Put Wing (Spread / OI) | 53.16% / 1.0 |
+| Risk Note |  | convexity_gate: spread 27.1%; OI 8 < 100 |
 
 ## Catalyst & Constituent ETFs
 

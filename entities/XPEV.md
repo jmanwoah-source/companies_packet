@@ -22,7 +22,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 60bd2522daba944ee5155041f9f9987804a21a25603e9000cb9809160524b112
+wiki_state_hash: 171078160c5092510941dd753dcc932e9ba6b75e3689b3ec6e99697c6b29504a
 ---
 
 # XPeng Inc. (XPEV)
@@ -61,7 +61,7 @@ wiki_state_hash: 60bd2522daba944ee5155041f9f9987804a21a25603e9000cb9809160524b11
 | Field | Value |
 |---|---|
 | As-Of / Direction | 2026-11-28 / PUT |
-| Triage / Kill Risk / Score Adj | PASS / 25% / +5.0 |
-| 10-K Corpus / Degraded | 0 chars / No |
-| Primary Risk | No fortress balance sheet or rebound evidence found. Distress metrics support bearish thesis. |
-| Tribunal Summary | AltmanZ 0.52 and PiotroskiF 2 confirm severe financial distress and weak fundamentals, strongly supporting the PUT thesis with no identified bear-trap risks. |
+| Triage / Kill Risk / Score Adj | PASS / 35% / -3.0 |
+| 10-K Corpus / Degraded | 9289 chars / No |
+| Primary Risk | Margin expansion to 13% and positive OCF provide liquidity cushion. VW partnership and tech licensing create potential revenue floor, mitigating pure distress risk. |
+| Tribunal Summary | While AltmanZ/Piotroski signal distress, the PUT thesis is weakened by improving unit economics (13% margin) and positive operating cash flow. The VW partnership and tech licensing strategy offer a fundamental turnaround narrative that could support the stock price despite the 'challenging environment'. |

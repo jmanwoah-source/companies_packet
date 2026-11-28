@@ -2,25 +2,25 @@
 ticker: QUBT
 name: "Quantum Computing, Inc."
 pillar: NEXTGEN_COMPUTE
-tier: GOLDEN
-net_score: 67.01
-quant_composite_score: 83.51
+tier: EMERGING_EDGE
+net_score: 75.12
+quant_composite_score: 87.56
 market_cap: 1096080391.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NO_DATA"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 tags:
   - pillar/nextgen_compute
   - etf/qtum
   - mcap/small
-  - tier/golden
+  - tier/emerging_edge
   - gate/note_low_liq
-wiki_state_hash: 013f8b2bd441969197f1ecc68f46286a1de2a32e4c4b6fb3030050ecdc125023
+wiki_state_hash: 7ee334f9b4584357f9509833467ad46220266b04117f6ba9bbee9ebd47f7546b
 ---
 
 # Quantum Computing, Inc. (QUBT)
@@ -30,25 +30,25 @@ wiki_state_hash: 013f8b2bd441969197f1ecc68f46286a1de2a32e4c4b6fb3030050ecdc12502
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | GOLDEN |
-| Net Score / Quant Composite | 67.01 / 83.51 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 75.12 / 87.56 |
 | Market Cap | $1.10B (Sweet Spot $2B-$80B: No) |
 | Price | 4.83 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.733 / 0.044 |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.880 / 0.050 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.7373 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 20.83% / 2410 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 20.83333333333334 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7373 / 1.0132 / 0.728 |
+| Primary 0.45d Spread / OI / DTE | 20.83% / 2410 / 48 |
+| 25d Skew Norm / 5d Delta | 0.0835 / N/A |
+| 25d Call Wing (Spread / OI) | 26.09% / 2796.0 |
+| 25d Put Wing (Spread / OI) | 18.18% / 914.0 |
+| Risk Note |  | convexity_gate: spread 20.8% |
 
 ## Catalyst & Constituent ETFs
 

@@ -2,16 +2,16 @@
 ticker: SAIC
 name: "Science Applications International Corporation"
 pillar: DEFENSE
-tier: EMERGING_EDGE
-net_score: 53.7
-quant_composite_score: 76.85
+tier: NEUTRAL
+net_score: 32.17
+quant_composite_score: 66.08
 market_cap: 6335760365.0
 execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+conv_flag: "RICH_VOL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 tags:
@@ -19,9 +19,9 @@ tags:
   - etf/jedi
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
+  - tier/neutral
   - gate/note_earnings
-wiki_state_hash: 8a9d65e0ed140d66d2cfb6895198f0731473cae73becafa602ef9a1c9a6f7f32
+wiki_state_hash: 087a2ecf1af6068de919998dba68714a6a278434fadc7f91bdb859a9e1c9d9db
 ---
 
 # Science Applications International Corporation (SAIC)
@@ -31,25 +31,25 @@ wiki_state_hash: 8a9d65e0ed140d66d2cfb6895198f0731473cae73becafa602ef9a1c9a6f7f3
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 53.70 / 76.85 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 32.17 / 66.08 |
 | Market Cap | $6.34B (Sweet Spot $2B-$80B: Yes) |
 | Price | 151.22 |
-| Options Gate / Structure | NOTE_EARNINGS / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.720 / 0.210 |
+| Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.485 / 0.202 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | 0.4361 / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | 30.30% / 0 / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 30.303030303030305 |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.4361 / 0.2269 / 1.922 |
+| Primary 0.45d Spread / OI / DTE | 30.30% / 0 / 48 |
+| 25d Skew Norm / 5d Delta | 0.1926 / N/A |
+| 25d Call Wing (Spread / OI) | 56.25% / 8.0 |
+| 25d Put Wing (Spread / OI) | 88.20% / 0.0 |
+| Risk Note |  | convexity_gate: spread 30.3%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

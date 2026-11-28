@@ -20,7 +20,7 @@ tags:
   - tier/golden
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 8ca3f8d6d5827468437b16967c1bd90337c9204a5a4fd9f45466e5ddd1259570
+wiki_state_hash: 208255b338671430f210ad3b233cd166f9ac05ef4a6f5bc9dfbc4bc9c3ade1e1
 ---
 
 # Sandisk Corporation (SNDK)
@@ -60,6 +60,6 @@ wiki_state_hash: 8ca3f8d6d5827468437b16967c1bd90337c9204a5a4fd9f45466e5ddd125957
 |---|---|
 | As-Of / Direction | 2026-11-28 / CALL |
 | Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
-| 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | No bull traps found. Strong balance sheet (AltmanZ 12.91), high Piotroski score (7/9), and no evidence of dilution, churn, or inventory stall in the 10-K. |
-| Tribunal Summary | Clean CALL setup. Recent spin-off from WDC creates standalone entity with fortress balance sheet and strong fundamentals. No hidden dilution, customer concentration, or margin compression risks identified in the provided 10-K corpus. |
+| 10-K Corpus / Degraded | 7958 chars / No |
+| Primary Risk | No bull traps found. Fortress balance sheet (Z=12.91), strong margins, AI tailwinds, and post-spin operational clarity support CALL thesis. |
+| Tribunal Summary | Risk is low. Post-spin integration is complete. High margins and strong cash flow support valuation. No dilution or customer concentration risks identified in the provided materials. |
