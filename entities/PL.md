@@ -3,8 +3,8 @@ ticker: PL
 name: "Planet Labs PBC"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -46.64
-quant_composite_score: 26.68
+net_score: -53.85
+quant_composite_score: 23.07
 market_cap: 3811964800.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -23,7 +23,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: dea0e261f83bea64d6fe08abb335453c8c80ef6832dc6a791935acb3d3f94d0c
+wiki_state_hash: 083b1054603c18cc10fe069dd6434fa9fcc319c23e9f142d9d8dff4d6acd23ab
 ---
 
 # Planet Labs PBC (PL)
@@ -34,12 +34,12 @@ wiki_state_hash: dea0e261f83bea64d6fe08abb335453c8c80ef6832dc6a791935acb3d3f94d0
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -46.64 / 26.68 |
+| Net Score / Quant Composite | -53.85 / 23.07 |
 | Market Cap | $3.81B (Sweet Spot $2B-$80B: Yes) |
 | Price | 11.20 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.325 / 0.755 |
+| Bull / Bear Edge | 0.287 / 0.799 |
 
 ## 45-DTE Options Surface
 
@@ -47,7 +47,7 @@ wiki_state_hash: dea0e261f83bea64d6fe08abb335453c8c80ef6832dc6a791935acb3d3f94d0
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
 | IV 45d / RV 20d / Vol Ratio | 0.9431 / 1.0067 / 0.937 |
-| Primary 0.45d Spread / OI / DTE | 8.00% / 2339 / 49 |
+| Primary 0.45d Spread / OI / DTE | 8.00% / 2339 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1355 / N/A |
 | 25d Call Wing (Spread / OI) | 15.38% / 132.0 |
 | 25d Put Wing (Spread / OI) | 46.15% / 44.0 |

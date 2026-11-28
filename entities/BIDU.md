@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: d7c208f97231121462348f154c50341ab9f4f1e65efb26f1b606cde30c9d74fb
+wiki_state_hash: 69b260b40d0d9aebf81e9c59e32f981f0409a7dc86091fe5e73c43bd21b7c643
 ---
 
 # Baidu, Inc. (BIDU)
@@ -46,7 +46,7 @@ wiki_state_hash: d7c208f97231121462348f154c50341ab9f4f1e65efb26f1b606cde30c9d74f
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
 | IV 45d / RV 20d / Vol Ratio | 0.4958 / 0.5097 / 0.973 |
-| Primary 0.45d Spread / OI / DTE | 17.07% / 630 / 49 |
+| Primary 0.45d Spread / OI / DTE | 17.07% / 630 / 48 |
 | 25d Skew Norm / 5d Delta | 0.0855 / N/A |
 | 25d Call Wing (Spread / OI) | 10.61% / 1668.0 |
 | 25d Put Wing (Spread / OI) | 25.17% / 1457.0 |

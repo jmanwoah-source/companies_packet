@@ -2,9 +2,9 @@
 ticker: AMSC
 name: "American Superconductor Corporation"
 pillar: ENERGY_MATERIALS
-tier: MIRAGE_SHORT
-net_score: -73.5
-quant_composite_score: 13.25
+tier: WATCHLIST
+net_score: -71.87
+quant_composite_score: 14.07
 market_cap: 1113497210.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -18,10 +18,10 @@ tags:
   - pillar/energy_materials
   - etf/grid
   - mcap/small
-  - tier/mirage_short
+  - tier/watchlist
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 0c9114d8500e0ef83d3f07ae5b67b3f0e54b3afaf9da063de39334921f1f4d01
+wiki_state_hash: f473f607048bc6a4021d7196af00ac3cc1568ae355de76bbf5e145ae25208aee
 ---
 
 # American Superconductor Corporation (AMSC)
@@ -31,13 +31,13 @@ wiki_state_hash: 0c9114d8500e0ef83d3f07ae5b67b3f0e54b3afaf9da063de39334921f1f4d0
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -73.50 / 13.25 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -71.87 / 14.07 |
 | Market Cap | $1.11B (Sweet Spot $2B-$80B: No) |
 | Price | 22.98 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.182 / 0.980 |
+| Bull / Bear Edge | 0.195 / 0.964 |
 
 ## 45-DTE Options Surface
 
@@ -45,7 +45,7 @@ wiki_state_hash: 0c9114d8500e0ef83d3f07ae5b67b3f0e54b3afaf9da063de39334921f1f4d0
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.7207 / 0.9202 / 0.783 |
-| Primary 0.45d Spread / OI / DTE | 10.75% / 324 / 49 |
+| Primary 0.45d Spread / OI / DTE | 10.75% / 324 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1553 / N/A |
 | 25d Call Wing (Spread / OI) | 113.04% / 2.0 |
 | 25d Put Wing (Spread / OI) | 31.11% / 263.0 |

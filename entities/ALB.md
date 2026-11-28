@@ -3,8 +3,8 @@ ticker: ALB
 name: "Albemarle Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -29.02
-quant_composite_score: 35.49
+net_score: -29.62
+quant_composite_score: 35.19
 market_cap: 9786556778.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: bb2456e1a8b1de5b5174e709fdbc499e44ef3d194dfea32906fd1435c3e8926c
+wiki_state_hash: 66bb9396d71c6d3b3a1ac218d405aa0e81bbb06d36cd1fe7148b735ec464f97d
 ---
 
 # Albemarle Corporation (ALB)
@@ -33,12 +33,12 @@ wiki_state_hash: bb2456e1a8b1de5b5174e709fdbc499e44ef3d194dfea32906fd1435c3e8926
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -29.02 / 35.49 |
+| Net Score / Quant Composite | -29.62 / 35.19 |
 | Market Cap | $9.79B (Sweet Spot $2B-$80B: Yes) |
 | Price | 82.93 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 0.336 / 0.590 |
+| Bull / Bear Edge | 0.333 / 0.593 |
 
 ## 45-DTE Options Surface
 
@@ -46,7 +46,7 @@ wiki_state_hash: bb2456e1a8b1de5b5174e709fdbc499e44ef3d194dfea32906fd1435c3e8926
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
 | IV 45d / RV 20d / Vol Ratio | 0.5041 / 0.5076 / 0.993 |
-| Primary 0.45d Spread / OI / DTE | 13.21% / 551 / 49 |
+| Primary 0.45d Spread / OI / DTE | 13.21% / 551 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1311 / N/A |
 | 25d Call Wing (Spread / OI) | 17.66% / 1537.0 |
 | 25d Put Wing (Spread / OI) | 11.04% / 550.0 |

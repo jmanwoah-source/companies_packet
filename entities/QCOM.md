@@ -2,9 +2,9 @@
 ticker: QCOM
 name: "QUALCOMM Incorporated"
 pillar: SEMI_SUBSYSTEMS
-tier: MIRAGE_SHORT
-net_score: -87.89
-quant_composite_score: 6.06
+tier: WATCHLIST
+net_score: -84.05
+quant_composite_score: 7.98
 market_cap: 191818900000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -21,10 +21,10 @@ tags:
   - etf/smh
   - etf/xsd
   - mcap/mega_corridor
-  - tier/mirage_short
+  - tier/watchlist
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 9375754ec3c081270ceabe6af043914d78c05106cd94ca8861b63527a606d8be
+wiki_state_hash: 6957b9faee762cfffbe046845fa5038c93e57ce636517486966d581c2ff8e63a
 ---
 
 # QUALCOMM Incorporated (QCOM)
@@ -34,13 +34,13 @@ wiki_state_hash: 9375754ec3c081270ceabe6af043914d78c05106cd94ca8861b63527a606d8b
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -87.89 / 6.06 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -84.05 / 7.98 |
 | Market Cap | $191.82B (Sweet Spot $2B-$80B: No) |
 | Price | 179.27 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.024 / 1.189 |
+| Bull / Bear Edge | 0.078 / 1.117 |
 
 ## 45-DTE Options Surface
 
@@ -48,7 +48,7 @@ wiki_state_hash: 9375754ec3c081270ceabe6af043914d78c05106cd94ca8861b63527a606d8b
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.4944 / 0.8181 / 0.604 |
-| Primary 0.45d Spread / OI / DTE | 7.93% / 2818 / 49 |
+| Primary 0.45d Spread / OI / DTE | 7.93% / 2818 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1701 / N/A |
 | 25d Call Wing (Spread / OI) | 11.94% / 10821.0 |
 | 25d Put Wing (Spread / OI) | 8.40% / 4807.0 |

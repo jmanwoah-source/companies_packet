@@ -3,8 +3,8 @@ ticker: SNPS
 name: "Synopsys, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -21.11
-quant_composite_score: 39.44
+net_score: -51.4
+quant_composite_score: 24.3
 market_cap: 80500805885.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 468a8af3fd181ad0b6882ef2b5eb32645825d9272dd2138765fec18f65a6ef1a
+wiki_state_hash: 45548033d15ae542c423d21f48d6f924e7e59e8e222971790206b4298ebf2dd5
 ---
 
 # Synopsys, Inc. (SNPS)
@@ -33,12 +33,12 @@ wiki_state_hash: 468a8af3fd181ad0b6882ef2b5eb32645825d9272dd2138765fec18f65a6ef1
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -21.11 / 39.44 |
+| Net Score / Quant Composite | -51.40 / 24.30 |
 | Market Cap | $80.50B (Sweet Spot $2B-$80B: No) |
 | Price | 420.07 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.401 / 0.583 |
+| Bull / Bear Edge | 0.274 / 0.757 |
 
 ## 45-DTE Options Surface
 
@@ -46,7 +46,7 @@ wiki_state_hash: 468a8af3fd181ad0b6882ef2b5eb32645825d9272dd2138765fec18f65a6ef1
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
 | IV 45d / RV 20d / Vol Ratio | 0.5056 / 0.5550 / 0.911 |
-| Primary 0.45d Spread / OI / DTE | 10.91% / 208 / 49 |
+| Primary 0.45d Spread / OI / DTE | 10.91% / 208 / 48 |
 | 25d Skew Norm / 5d Delta | 0.0979 / N/A |
 | 25d Call Wing (Spread / OI) | 17.62% / 98.0 |
 | 25d Put Wing (Spread / OI) | 9.21% / 455.0 |

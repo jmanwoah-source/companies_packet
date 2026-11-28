@@ -2,12 +2,12 @@
 ticker: TER
 name: "Teradyne, Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: NEUTRAL
-net_score: 29.02
-quant_composite_score: 64.51
+tier: EMERGING_EDGE
+net_score: 68.05
+quant_composite_score: 84.02
 market_cap: 34809630000.0
 execution_sweet_spot: true
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -21,9 +21,9 @@ tags:
   - etf/smh
   - mcap/large
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: 4b25e0adfe229161ecec16efbba20adc08c543aefc5d4fd3063fa516a2ef6223
+  - tier/emerging_edge
+  - gate/note_low_liq
+wiki_state_hash: 4f57437ed3cdf8b2a61953fc4e0d0196269e4d2666451042bead9a8753c2dd67
 ---
 
 # Teradyne, Inc. (TER)
@@ -33,19 +33,19 @@ wiki_state_hash: 4b25e0adfe229161ecec16efbba20adc08c543aefc5d4fd3063fa516a2ef622
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 29.02 / 64.51 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 68.05 / 84.02 |
 | Market Cap | $34.81B (Sweet Spot $2B-$80B: Yes) |
 | Price | 222.96 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.614 / 0.050 |
+| Bull / Bear Edge | 0.740 / 0.034 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.7693 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 28.88% / 148 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

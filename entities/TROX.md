@@ -2,12 +2,12 @@
 ticker: TROX
 name: "Tronox Holdings plc"
 pillar: ENERGY_MATERIALS
-tier: NEUTRAL
-net_score: -40.49
-quant_composite_score: 29.75
+tier: WATCHLIST
+net_score: -79.96
+quant_composite_score: 10.02
 market_cap: 375305956.0
 execution_sweet_spot: false
-options_gate: "REJECTED_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -18,9 +18,9 @@ tags:
   - pillar/energy_materials
   - etf/remx
   - mcap/small
-  - tier/neutral
-  - gate/rejected_convexity
-wiki_state_hash: b28468138b86944b2080d33757f03297c287750608290d22a18384f8fa3925bb
+  - tier/watchlist
+  - gate/note_convexity
+wiki_state_hash: eef4c8e03b9b2d15f446691b2eaf489657f8db72f3f26f1d8a844d820d2bb7f3
 ---
 
 # Tronox Holdings plc (TROX)
@@ -30,19 +30,19 @@ wiki_state_hash: b28468138b86944b2080d33757f03297c287750608290d22a18384f8fa3925b
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -40.49 / 29.75 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -79.96 / 10.02 |
 | Market Cap | $375.3M (Sweet Spot $2B-$80B: No) |
 | Price | 2.35 |
-| Options Gate / Structure | REJECTED_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.034 / 0.846 |
+| Bull / Bear Edge | 0.049 / 0.982 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_CONVEXITY / NO_DATA |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

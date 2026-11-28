@@ -21,7 +21,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: dc353b25a5ca8aead4813ff0c7e2ab91b61ce22e1c9bfa99d8ab1d2b1191a7e1
+wiki_state_hash: 8efb69bb31fa552b034441b7aa98ffe010f94633d49e7c83bee3cd310c4bb1aa
 ---
 
 # Alibaba Group Holding Limited (BABA)
@@ -45,7 +45,7 @@ wiki_state_hash: dc353b25a5ca8aead4813ff0c7e2ab91b61ce22e1c9bfa99d8ab1d2b1191a7e
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.4570 / 0.5200 / 0.879 |
-| Primary 0.45d Spread / OI / DTE | 5.00% / 4067 / 49 |
+| Primary 0.45d Spread / OI / DTE | 5.00% / 4067 / 48 |
 | 25d Skew Norm / 5d Delta | 0.0696 / N/A |
 | 25d Call Wing (Spread / OI) | 6.06% / 21679.0 |
 | 25d Put Wing (Spread / OI) | 6.77% / 17822.0 |

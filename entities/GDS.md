@@ -2,12 +2,12 @@
 ticker: GDS
 name: "GDS Holdings Limited"
 pillar: AI_INFRA
-tier: NEUTRAL
-net_score: -35.32
-quant_composite_score: 32.34
+tier: WATCHLIST
+net_score: -76.0
+quant_composite_score: 12.0
 market_cap: 2422857542.0
 execution_sweet_spot: true
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -19,9 +19,9 @@ tags:
   - etf/dtcr
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: b130957558c087ad6637af6a9effb6844b3218b01e8a36ff3bbf772278c52258
+  - tier/watchlist
+  - gate/note_low_liq
+wiki_state_hash: 0e9f09e2ada0f9777bc88366fd00f5506f72f0ffee18e13f39e78d06a3942686
 ---
 
 # GDS Holdings Limited (GDS)
@@ -31,19 +31,19 @@ wiki_state_hash: b130957558c087ad6637af6a9effb6844b3218b01e8a36ff3bbf772278c5225
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -35.32 / 32.34 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -76.00 / 12.00 |
 | Market Cap | $2.42B (Sweet Spot $2B-$80B: Yes) |
 | Price | 13.49 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.140 / 0.837 |
+| Bull / Bear Edge | 0.152 / 0.999 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.8907 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 36.73% / 225 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

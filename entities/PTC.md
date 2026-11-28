@@ -3,11 +3,11 @@ ticker: PTC
 name: "PTC Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -17.3
-quant_composite_score: 41.35
+net_score: -6.02
+quant_composite_score: 46.99
 market_cap: 21384406050.0
 execution_sweet_spot: true
-options_gate: "REJECTED_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -20,8 +20,8 @@ tags:
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
-  - gate/rejected_convexity
-wiki_state_hash: ff7d3d237b0493f5df44e1dcd2448e7f70e952b0eba5d922cdc8a190c5a0b7af
+  - gate/note_convexity
+wiki_state_hash: 1b814eb169d192282ab6a706e89a0faf834f89d71257cc8c3de5967c50201d52
 ---
 
 # PTC Inc. (PTC)
@@ -32,18 +32,18 @@ wiki_state_hash: ff7d3d237b0493f5df44e1dcd2448e7f70e952b0eba5d922cdc8a190c5a0b7a
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -17.30 / 41.35 |
+| Net Score / Quant Composite | -6.02 / 46.99 |
 | Market Cap | $21.38B (Sweet Spot $2B-$80B: Yes) |
 | Price | 196.85 |
-| Options Gate / Structure | REJECTED_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.260 / 0.590 |
+| Bull / Bear Edge | 0.461 / 0.512 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_CONVEXITY / NO_DATA |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

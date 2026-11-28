@@ -3,8 +3,8 @@ ticker: OUST
 name: "Ouster, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: MIRAGE_SHORT
-net_score: -85.4
-quant_composite_score: 7.3
+net_score: -84.32
+quant_composite_score: 7.84
 market_cap: 2060710081.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/normal
-wiki_state_hash: f6500991a2ac2fa6cd196e8049ba0399927b30fcceaee6143eed3935c61e83aa
+wiki_state_hash: aa79c1844ee9017864ea8ebb9121105d29260e3566586274ee06fe446a78a844
 ---
 
 # Ouster, Inc. (OUST)
@@ -33,12 +33,12 @@ wiki_state_hash: f6500991a2ac2fa6cd196e8049ba0399927b30fcceaee6143eed3935c61e83a
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -85.40 / 7.30 |
+| Net Score / Quant Composite | -84.32 / 7.84 |
 | Market Cap | $2.06B (Sweet Spot $2B-$80B: Yes) |
 | Price | 28.23 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.066 / 1.146 |
+| Bull / Bear Edge | 0.081 / 1.129 |
 
 ## 45-DTE Options Surface
 
@@ -46,7 +46,7 @@ wiki_state_hash: f6500991a2ac2fa6cd196e8049ba0399927b30fcceaee6143eed3935c61e83a
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.9051 / 1.4184 / 0.638 |
-| Primary 0.45d Spread / OI / DTE | 8.13% / 2032 / 49 |
+| Primary 0.45d Spread / OI / DTE | 8.13% / 2032 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1806 / N/A |
 | 25d Call Wing (Spread / OI) | 45.45% / 347.0 |
 | 25d Put Wing (Spread / OI) | 12.24% / 527.0 |

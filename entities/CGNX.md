@@ -2,12 +2,12 @@
 ticker: CGNX
 name: "Cognex Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
-tier: NEUTRAL
-net_score: 20.27
-quant_composite_score: 60.13
+tier: GOLDEN
+net_score: 73.44
+quant_composite_score: 86.72
 market_cap: 8151178980.0
 execution_sweet_spot: true
-options_gate: "REJECTED_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: "THIN_RISK"
@@ -19,10 +19,10 @@ tags:
   - etf/robo
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/rejected_convexity
+  - tier/golden
+  - gate/note_convexity
   - liquidity/thin_risk
-wiki_state_hash: db891d181c6c6d75ce674c934ae4c4cd37ef5e61389478bd17587dbac6d21027
+wiki_state_hash: 4348bb90b89f8dcdc35e64dcf5e8a806e831fa1a17c40f20227514ff18fa08cb
 ---
 
 # Cognex Corporation (CGNX)
@@ -32,19 +32,19 @@ wiki_state_hash: db891d181c6c6d75ce674c934ae4c4cd37ef5e61389478bd17587dbac6d2102
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 20.27 / 60.13 |
+| Tier | GOLDEN |
+| Net Score / Quant Composite | 73.44 / 86.72 |
 | Market Cap | $8.15B (Sweet Spot $2B-$80B: Yes) |
 | Price | 48.41 |
-| Options Gate / Structure | REJECTED_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / UNKNOWN |
-| Bull / Bear Edge | 0.591 / 0.203 |
+| Bull / Bear Edge | 0.853 / 0.055 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_CONVEXITY / NO_DATA |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.4863 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 17.54% / 15 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
@@ -56,3 +56,13 @@ wiki_state_hash: db891d181c6c6d75ce674c934ae4c4cd37ef5e61389478bd17587dbac6d2102
 
 - Earnings: None scheduled in window
 - Constituent ETFs: ROBO (1.14%)
+
+## Adversarial Red Team
+
+| Field | Value |
+|---|---|
+| As-Of / Direction | 2026-11-28 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
+| 10-K Corpus / Degraded | 5466 chars / No |
+| Primary Risk | No material bull traps found. Strong balance sheet, no customer concentration, no inventory stall, no dilution or non-binding LOIs. |
+| Tribunal Summary | Clean CALL setup. Fortress balance sheet (AltmanZ 10.5) and strong fundamentals (Piotroski 7/9) support thesis. No customer concentration, inventory stall, or dilution risks identified in the 10-K excerpt. |

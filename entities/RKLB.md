@@ -3,8 +3,8 @@ ticker: RKLB
 name: "Rocket Lab USA, Inc."
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 47.29
-quant_composite_score: 73.65
+net_score: 37.39
+quant_composite_score: 68.7
 market_cap: 32157224155.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/emerging_edge
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 899c6015c616f16230a4fd32dfd5b1edf80367a306dccfc9bb83e000c7a661c2
+wiki_state_hash: fe152318560ec08c5fcd185b4daccd38f3457de300ca8e3a225697b3db95be4b
 ---
 
 # Rocket Lab USA, Inc. (RKLB)
@@ -33,12 +33,12 @@ wiki_state_hash: 899c6015c616f16230a4fd32dfd5b1edf80367a306dccfc9bb83e000c7a661c
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 47.29 / 73.65 |
+| Net Score / Quant Composite | 37.39 / 68.70 |
 | Market Cap | $32.16B (Sweet Spot $2B-$80B: Yes) |
 | Price | 50.88 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.776 / 0.340 |
+| Bull / Bear Edge | 0.728 / 0.394 |
 
 ## 45-DTE Options Surface
 
@@ -46,7 +46,7 @@ wiki_state_hash: 899c6015c616f16230a4fd32dfd5b1edf80367a306dccfc9bb83e000c7a661c
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.7992 / 1.1857 / 0.674 |
-| Primary 0.45d Spread / OI / DTE | 4.49% / 5593 / 49 |
+| Primary 0.45d Spread / OI / DTE | 4.49% / 5593 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1396 / N/A |
 | 25d Call Wing (Spread / OI) | 6.67% / 14177.0 |
 | 25d Put Wing (Spread / OI) | 7.38% / 3393.0 |

@@ -2,12 +2,12 @@
 ticker: PDYN
 name: "Palladyne AI Corp."
 pillar: DEFENSE
-tier: NEUTRAL
-net_score: -19.57
-quant_composite_score: 40.21
+tier: WATCHLIST
+net_score: -62.71
+quant_composite_score: 18.65
 market_cap: 134104671.0
 execution_sweet_spot: false
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -18,9 +18,9 @@ tags:
   - pillar/defense
   - etf/jedi
   - mcap/small
-  - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: 462c0422e06a821aa804af6cb351121836955315619a03755dde6cfb8a237765
+  - tier/watchlist
+  - gate/note_low_liq
+wiki_state_hash: a346cbc17b0e8ade34ab96b191632708e7dc6252e1ec071de0fe959a844af67f
 ---
 
 # Palladyne AI Corp. (PDYN)
@@ -30,19 +30,19 @@ wiki_state_hash: 462c0422e06a821aa804af6cb351121836955315619a03755dde6cfb8a23776
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -19.57 / 40.21 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -62.71 / 18.65 |
 | Market Cap | $134.1M (Sweet Spot $2B-$80B: No) |
 | Price | 2.61 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.239 / 0.614 |
+| Bull / Bear Edge | 0.196 / 0.822 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.9231 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 50.00% / 219 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

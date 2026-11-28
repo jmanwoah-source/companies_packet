@@ -3,15 +3,15 @@ ticker: NVTS
 name: "Navitas Semiconductor Corp"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -46.22
-quant_composite_score: 26.89
+net_score: -57.09
+quant_composite_score: 21.45
 market_cap: 1956624653.0
 execution_sweet_spot: false
-options_gate: "UNSCANNED"
-conv_flag: null
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: null
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 tags:
@@ -19,8 +19,9 @@ tags:
   - etf/xsd
   - mcap/small
   - tier/neutral
-  - gate/unscanned
-wiki_state_hash: 62cfc5469e02ca416c2a77099bad72c5240dcfba08ef40700ba82159bf0628da
+  - gate/approved
+  - liquidity/normal
+wiki_state_hash: 3510cf34f35fc77b934f4a2fd2621f779f28edb954f2f47f1f392444ef0827ad
 ---
 
 # Navitas Semiconductor Corp (NVTS)
@@ -31,23 +32,23 @@ wiki_state_hash: 62cfc5469e02ca416c2a77099bad72c5240dcfba08ef40700ba82159bf0628d
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -46.22 / 26.89 |
+| Net Score / Quant Composite | -57.09 / 21.45 |
 | Market Cap | $1.96B (Sweet Spot $2B-$80B: No) |
 | Price | 7.26 |
-| Options Gate / Structure | UNSCANNED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / N/A |
-| Bull / Bear Edge | 0.263 / 0.689 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.288 / 0.840 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | N/A / N/A |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9485 / 1.5548 / 0.610 |
+| Primary 0.45d Spread / OI / DTE | 9.52% / 939 / 48 |
+| 25d Skew Norm / 5d Delta | 0.1598 / N/A |
+| 25d Call Wing (Spread / OI) | 25.45% / 12402.0 |
+| 25d Put Wing (Spread / OI) | 31.88% / 2672.0 |
 
 ## Catalyst & Constituent ETFs
 

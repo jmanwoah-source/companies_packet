@@ -23,7 +23,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/normal
-wiki_state_hash: e770ab4ff91f9ab1f5d7f61a0addda21b99dd9b2cf4fd0351c4c9b92ed73a7ff
+wiki_state_hash: d945d1a8d70747897a6d884e4817fcec47330cdf15cef52fe6f0e8e2761b883d
 ---
 
 # Rigetti Computing, Inc. (RGTI)
@@ -47,7 +47,7 @@ wiki_state_hash: e770ab4ff91f9ab1f5d7f61a0addda21b99dd9b2cf4fd0351c4c9b92ed73a7f
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.8832 / 1.3141 / 0.672 |
-| Primary 0.45d Spread / OI / DTE | 8.60% / 765 / 49 |
+| Primary 0.45d Spread / OI / DTE | 8.60% / 765 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1445 / N/A |
 | 25d Call Wing (Spread / OI) | 17.39% / 7791.0 |
 | 25d Put Wing (Spread / OI) | 8.16% / 4605.0 |

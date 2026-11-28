@@ -2,12 +2,12 @@
 ticker: PRIM
 name: "Primoris Services Corporation"
 pillar: ENERGY_MATERIALS
-tier: NEUTRAL
-net_score: 22.56
-quant_composite_score: 61.28
+tier: EMERGING_EDGE
+net_score: 55.43
+quant_composite_score: 77.71
 market_cap: 3047715290.0
 execution_sweet_spot: true
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -19,9 +19,9 @@ tags:
   - etf/grid
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: ae5977a34acc5493dc5445af822214953c4e9370e3ed357f748b4c5fa8da8452
+  - tier/emerging_edge
+  - gate/note_low_liq
+wiki_state_hash: 398d964bf03394984a0af33ed04fac938e4975eac729c99d8ab5d6fd6abb0e98
 ---
 
 # Primoris Services Corporation (PRIM)
@@ -31,19 +31,19 @@ wiki_state_hash: ae5977a34acc5493dc5445af822214953c4e9370e3ed357f748b4c5fa8da845
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 22.56 / 61.28 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 55.43 / 77.71 |
 | Market Cap | $3.05B (Sweet Spot $2B-$80B: Yes) |
 | Price | 58.02 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.559 / 0.125 |
+| Bull / Bear Edge | 0.666 / 0.136 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.6970 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 45.78% / 477 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

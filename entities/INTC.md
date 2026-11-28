@@ -2,9 +2,9 @@
 ticker: INTC
 name: "Intel Corp."
 pillar: SEMI_SUBSYSTEMS
-tier: NEUTRAL
-net_score: -55.71
-quant_composite_score: 22.14
+tier: WATCHLIST
+net_score: -61.88
+quant_composite_score: 19.06
 market_cap: 289508050000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -21,10 +21,10 @@ tags:
   - etf/smh
   - etf/xsd
   - mcap/mega_corridor
-  - tier/neutral
+  - tier/watchlist
   - gate/approved
   - liquidity/tight
-wiki_state_hash: dc97426397286ec4c1610d37207a5c7a877eb8424d5c64acf2c04ecc2c39140f
+wiki_state_hash: 3ad235dd039a345de81cc043647e8ae1f90dae86ca52cb9dcdb70c054b6edc8d
 ---
 
 # Intel Corp. (INTC)
@@ -34,13 +34,13 @@ wiki_state_hash: dc97426397286ec4c1610d37207a5c7a877eb8424d5c64acf2c04ecc2c39140
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -55.71 / 22.14 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -61.88 / 19.06 |
 | Market Cap | $289.51B (Sweet Spot $2B-$80B: No) |
 | Price | 54.47 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.119 / 0.653 |
+| Bull / Bear Edge | 0.088 / 0.702 |
 
 ## 45-DTE Options Surface
 
@@ -48,7 +48,7 @@ wiki_state_hash: dc97426397286ec4c1610d37207a5c7a877eb8424d5c64acf2c04ecc2c39140
 |---|---|
 | Status / Conv Flag | APPROVED / RICH_VOL |
 | IV 45d / RV 20d / Vol Ratio | 0.7379 / 0.5869 / 1.257 |
-| Primary 0.45d Spread / OI / DTE | 4.40% / 9267 / 49 |
+| Primary 0.45d Spread / OI / DTE | 4.40% / 9267 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1312 / N/A |
 | 25d Call Wing (Spread / OI) | 5.45% / 44143.0 |
 | 25d Put Wing (Spread / OI) | 3.23% / 22973.0 |

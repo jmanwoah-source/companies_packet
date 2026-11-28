@@ -7,11 +7,11 @@ net_score: 5.99
 quant_composite_score: 53.0
 market_cap: 3673544508.0
 execution_sweet_spot: true
-options_gate: "UNSCANNED"
-conv_flag: null
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: null
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 tags:
@@ -20,8 +20,8 @@ tags:
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
-  - gate/unscanned
-wiki_state_hash: 024f4c9da2966dbe69fb30690076c24a1bffd2665e4a06633188097e5e99e1e1
+  - gate/note_low_liq
+wiki_state_hash: acb1bb8989b7d0ceb3b44bae8907d2ba4f5c4ff2cbd38f88167678129c0f0bbc
 ---
 
 # Diodes Incorporated (DIOD)
@@ -35,20 +35,21 @@ wiki_state_hash: 024f4c9da2966dbe69fb30690076c24a1bffd2665e4a06633188097e5e99e1e
 | Net Score / Quant Composite | 5.99 / 53.00 |
 | Market Cap | $3.67B (Sweet Spot $2B-$80B: Yes) |
 | Price | 79.77 |
-| Options Gate / Structure | UNSCANNED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / N/A |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.464 / 0.413 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | N/A / N/A |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | 0.5897 / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | 50.51% / 0 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 50.505050505050505 |
 
 ## Catalyst & Constituent ETFs
 

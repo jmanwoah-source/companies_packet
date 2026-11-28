@@ -3,8 +3,8 @@ ticker: FPS
 name: "Forgent Power Solutions, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -49.54
-quant_composite_score: 25.23
+net_score: -48.8
+quant_composite_score: 25.6
 market_cap: 5397202786.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/normal
-wiki_state_hash: f0f206d5a713f6e86846cf96ababfd6afd0a1c07f53c2358924123bd3e232263
+wiki_state_hash: 255f03174750563205b517c8941725e3ce61f73dfcdb017aba6da92c9a1222be
 ---
 
 # Forgent Power Solutions, Inc. (FPS)
@@ -33,12 +33,12 @@ wiki_state_hash: f0f206d5a713f6e86846cf96ababfd6afd0a1c07f53c2358924123bd3e23226
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -49.54 / 25.23 |
+| Net Score / Quant Composite | -48.80 / 25.60 |
 | Market Cap | $5.40B (Sweet Spot $2B-$80B: Yes) |
 | Price | 19.66 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.322 / 0.784 |
+| Bull / Bear Edge | 0.326 / 0.779 |
 
 ## 45-DTE Options Surface
 
@@ -46,7 +46,7 @@ wiki_state_hash: f0f206d5a713f6e86846cf96ababfd6afd0a1c07f53c2358924123bd3e23226
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.9433 / 1.6943 / 0.557 |
-| Primary 0.45d Spread / OI / DTE | 11.76% / 339 / 49 |
+| Primary 0.45d Spread / OI / DTE | 11.76% / 339 / 48 |
 | 25d Skew Norm / 5d Delta | 0.0949 / N/A |
 | 25d Call Wing (Spread / OI) | 24.39% / 6217.0 |
 | 25d Put Wing (Spread / OI) | 26.09% / 397.0 |

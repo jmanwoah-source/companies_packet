@@ -2,12 +2,12 @@
 ticker: AI
 name: "C3.ai, Inc."
 pillar: AI_INFRA
-tier: NEUTRAL
-net_score: -30.0
-quant_composite_score: 35.0
+tier: WATCHLIST
+net_score: -65.71
+quant_composite_score: 17.14
 market_cap: 1588691611.0
 execution_sweet_spot: false
-options_gate: "BLOCKED_EARNINGS"
+options_gate: "NOTE_EARNINGS"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -18,9 +18,9 @@ tags:
   - pillar/ai_infra
   - etf/jedi
   - mcap/small
-  - tier/neutral
-  - gate/blocked_earnings
-wiki_state_hash: a2cc89c9e74ac9493d4b51c84cd6e16dfc93954013dd9fdd6dd026d5eabda28d
+  - tier/watchlist
+  - gate/note_earnings
+wiki_state_hash: 8f51a7efaeb6c80c9710f8ad3318d55a0ac75269168c10bcc766e4633947c5a7
 ---
 
 # C3.ai, Inc. (AI)
@@ -30,19 +30,19 @@ wiki_state_hash: a2cc89c9e74ac9493d4b51c84cd6e16dfc93954013dd9fdd6dd026d5eabda28
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -30.00 / 35.00 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -65.71 / 17.14 |
 | Market Cap | $1.59B (Sweet Spot $2B-$80B: No) |
 | Price | 10.22 |
-| Options Gate / Structure | BLOCKED_EARNINGS / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_EARNINGS / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.041 / 0.845 |
+| Bull / Bear Edge | 0.176 / 0.845 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_CONVEXITY / NO_DATA |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

@@ -3,8 +3,8 @@ ticker: APLD
 name: "Applied Digital Corp."
 pillar: AI_INFRA
 tier: MIRAGE_SHORT
-net_score: -86.76
-quant_composite_score: 6.62
+net_score: -86.64
+quant_composite_score: 6.68
 market_cap: 3928008949.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 7c6b530785c9264e01445f2ac92d1bd4973f3298d388f20b77fc99966a961307
+wiki_state_hash: 0d2a3bdd85b2511a885706935b0f6d12105e5b44f9d29eb86ca642ee7baa0c31
 ---
 
 # Applied Digital Corp. (APLD)
@@ -33,12 +33,12 @@ wiki_state_hash: 7c6b530785c9264e01445f2ac92d1bd4973f3298d388f20b77fc99966a96130
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -86.76 / 6.62 |
+| Net Score / Quant Composite | -86.64 / 6.68 |
 | Market Cap | $3.93B (Sweet Spot $2B-$80B: Yes) |
 | Price | 12.99 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.045 / 1.170 |
+| Bull / Bear Edge | 0.047 / 1.167 |
 
 ## 45-DTE Options Surface
 
@@ -46,7 +46,7 @@ wiki_state_hash: 7c6b530785c9264e01445f2ac92d1bd4973f3298d388f20b77fc99966a96130
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 1.0778 / 1.5265 / 0.706 |
-| Primary 0.45d Spread / OI / DTE | 10.37% / 8102 / 49 |
+| Primary 0.45d Spread / OI / DTE | 10.37% / 8102 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1550 / N/A |
 | 25d Call Wing (Spread / OI) | 7.23% / 7035.0 |
 | 25d Put Wing (Spread / OI) | 8.06% / 938.0 |

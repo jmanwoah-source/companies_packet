@@ -3,11 +3,11 @@ ticker: RDW
 name: "Redwire Corp"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -27.34
-quant_composite_score: 36.33
+net_score: -52.77
+quant_composite_score: 23.61
 market_cap: 1608908170.0
 execution_sweet_spot: false
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -19,8 +19,8 @@ tags:
   - etf/jedi
   - mcap/small
   - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: c917bac3a0761a75b13f2c00e4a2bb27ba603140d0c03077717fbdf8672afd36
+  - gate/note_low_liq
+wiki_state_hash: 953d15280f8837a24b28dfc04d81ea3dde30e73c4cd91445c6a6b23396358f25
 ---
 
 # Redwire Corp (RDW)
@@ -31,18 +31,18 @@ wiki_state_hash: c917bac3a0761a75b13f2c00e4a2bb27ba603140d0c03077717fbdf8672afd3
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -27.34 / 36.33 |
+| Net Score / Quant Composite | -52.77 / 23.61 |
 | Market Cap | $1.61B (Sweet Spot $2B-$80B: No) |
 | Price | 6.43 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.167 / 0.697 |
+| Bull / Bear Edge | 0.254 / 0.753 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.8037 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 18.18% / 1371 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

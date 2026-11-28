@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 64b7b5b3791cae2330ffb5bbce5f8895b0254981fb0476ecc9c85aea65708491
+wiki_state_hash: 48f201cbe124f024630edb1cab57ce5470391fa6c4b3ad2d57e35c629fcd393c
 ---
 
 # MKS Inc. (MKSI)
@@ -46,7 +46,7 @@ wiki_state_hash: 64b7b5b3791cae2330ffb5bbce5f8895b0254981fb0476ecc9c85aea6570849
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.6525 / 0.9552 / 0.683 |
-| Primary 0.45d Spread / OI / DTE | 13.08% / 221 / 49 |
+| Primary 0.45d Spread / OI / DTE | 13.08% / 221 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1968 / N/A |
 | 25d Call Wing (Spread / OI) | 43.48% / 166.0 |
 | 25d Put Wing (Spread / OI) | 27.98% / 69.0 |

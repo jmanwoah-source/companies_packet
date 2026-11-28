@@ -2,12 +2,12 @@
 ticker: ENS
 name: "EnerSys"
 pillar: ENERGY_MATERIALS
-tier: NEUTRAL
-net_score: 33.13
-quant_composite_score: 66.56
+tier: GOLDEN
+net_score: 71.63
+quant_composite_score: 85.81
 market_cap: 4711682920.0
 execution_sweet_spot: true
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -19,9 +19,9 @@ tags:
   - etf/grid
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: 27a85c16262ca5003f64124e647a337d91e0e869e6871d69446f5eee1c3c5f96
+  - tier/golden
+  - gate/note_low_liq
+wiki_state_hash: 3c46e40875d0e37c93f5ca00e2146d9ac12c4be754e48d188035917f7f855f98
 ---
 
 # EnerSys (ENS)
@@ -31,19 +31,19 @@ wiki_state_hash: 27a85c16262ca5003f64124e647a337d91e0e869e6871d69446f5eee1c3c5f9
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 33.13 / 66.56 |
+| Tier | GOLDEN |
+| Net Score / Quant Composite | 71.63 / 85.81 |
 | Market Cap | $4.71B (Sweet Spot $2B-$80B: Yes) |
 | Price | 132.40 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.650 / 0.000 |
+| Bull / Bear Edge | 0.765 / 0.000 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.4725 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 41.56% / 1 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
@@ -55,3 +55,13 @@ wiki_state_hash: 27a85c16262ca5003f64124e647a337d91e0e869e6871d69446f5eee1c3c5f9
 
 - Earnings: 2026-11-11 (days: -17, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.02%)
+
+## Adversarial Red Team
+
+| Field | Value |
+|---|---|
+| As-Of / Direction | 2026-11-28 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
+| 10-K Corpus / Degraded | 12000 chars / No |
+| Primary Risk | No bull traps found. Strong financials (AltmanZ 4.51, P-F 8/9). Risks are macro (weather) and regulatory, not structural or operational failures. |
+| Tribunal Summary | CALL thesis supported by fortress balance sheet and strong fundamentals. Primary risks are external (weather/climate) rather than internal operational failures. No dilution or customer concentration red flags. |

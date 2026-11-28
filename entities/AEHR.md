@@ -2,24 +2,24 @@
 ticker: AEHR
 name: "Aehr Test Systems"
 pillar: SEMI_SUBSYSTEMS
-tier: GOLDEN
+tier: EMERGING_EDGE
 net_score: 69.88
 quant_composite_score: 84.94
 market_cap: 1429852888.0
 execution_sweet_spot: false
-options_gate: "UNSCANNED"
-conv_flag: null
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NO_DATA"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: null
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 tags:
   - pillar/semi_subsystems
   - mcap/small
-  - tier/golden
-  - gate/unscanned
-wiki_state_hash: 0174b4d924e5e894dd2c9df02f6f85e98ba1cc67f416bd05c705aceba7da71b1
+  - tier/emerging_edge
+  - gate/note_low_liq
+wiki_state_hash: 6ad49d7bac926caffa0c9d9ecb4de2b71424b56408bbc96cd03848eb872e33e1
 ---
 
 # Aehr Test Systems (AEHR)
@@ -29,24 +29,25 @@ wiki_state_hash: 0174b4d924e5e894dd2c9df02f6f85e98ba1cc67f416bd05c705aceba7da71b
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | GOLDEN |
+| Tier | EMERGING_EDGE |
 | Net Score / Quant Composite | 69.88 / 84.94 |
 | Market Cap | $1.43B (Sweet Spot $2B-$80B: No) |
 | Price | 43.60 |
-| Options Gate / Structure | UNSCANNED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / N/A |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.752 / 0.017 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | N/A / N/A |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | 1.0931 / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | 18.95% / 345 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 18.947368421052637 |
 
 ## Catalyst & Constituent ETFs
 

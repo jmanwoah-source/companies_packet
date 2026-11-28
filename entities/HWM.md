@@ -3,23 +3,24 @@ ticker: HWM
 name: "Howmet Aerospace Inc."
 pillar: DEFENSE
 tier: GOLDEN
-net_score: 78.52
-quant_composite_score: 89.26
+net_score: 85.4
+quant_composite_score: 92.7
 market_cap: 86455367131.0
 execution_sweet_spot: false
-options_gate: "UNSCANNED"
-conv_flag: null
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: null
+liquidity_tier: "THIN_RISK"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 tags:
   - pillar/defense
   - mcap/mega_corridor
   - tier/golden
-  - gate/unscanned
-wiki_state_hash: 92027385d538f3c9dd1e8f8a91339558853fe1b1d6de2e3514133d4d23ee14d1
+  - gate/approved
+  - liquidity/thin_risk
+wiki_state_hash: c28c443daee4ddb81a4b7e175bdda9e0e2a9c29c79314e2bf2b811613477f1c3
 ---
 
 # Howmet Aerospace Inc. (HWM)
@@ -30,23 +31,23 @@ wiki_state_hash: 92027385d538f3c9dd1e8f8a91339558853fe1b1d6de2e3514133d4d23ee14d
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | GOLDEN |
-| Net Score / Quant Composite | 78.52 / 89.26 |
+| Net Score / Quant Composite | 85.40 / 92.70 |
 | Market Cap | $86.46B (Sweet Spot $2B-$80B: No) |
 | Price | 217.41 |
-| Options Gate / Structure | UNSCANNED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / N/A |
-| Bull / Bear Edge | 0.900 / 0.000 |
+| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / OK |
+| Bull / Bear Edge | 1.080 / 0.000 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | N/A / N/A |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.4048 / 0.5814 / 0.696 |
+| Primary 0.45d Spread / OI / DTE | 15.64% / 368 / 48 |
+| 25d Skew Norm / 5d Delta | 0.0627 / N/A |
+| 25d Call Wing (Spread / OI) | 16.67% / 609.0 |
+| 25d Put Wing (Spread / OI) | 7.55% / 281.0 |
 
 ## Catalyst & Constituent ETFs
 

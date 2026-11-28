@@ -3,11 +3,11 @@ ticker: BDC
 name: "Belden Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -19.76
-quant_composite_score: 40.12
+net_score: -47.16
+quant_composite_score: 26.42
 market_cap: 4033556000.0
 execution_sweet_spot: true
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -20,8 +20,8 @@ tags:
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: 8dffb91fc4bee2e55a21b0d0f7dcc54803b7736667c8c1bf97fc5868aa63b170
+  - gate/note_low_liq
+wiki_state_hash: 2b065314e5ef08382a99416c44855451ab821bc672d98d4e8a535455ff4df0d9
 ---
 
 # Belden Inc. (BDC)
@@ -32,18 +32,18 @@ wiki_state_hash: 8dffb91fc4bee2e55a21b0d0f7dcc54803b7736667c8c1bf97fc5868aa63b17
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -19.76 / 40.12 |
+| Net Score / Quant Composite | -47.16 / 26.42 |
 | Market Cap | $4.03B (Sweet Spot $2B-$80B: Yes) |
 | Price | 103.16 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.217 / 0.595 |
+| Bull / Bear Edge | 0.259 / 0.694 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.5010 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 44.96% / 0 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

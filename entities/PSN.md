@@ -3,11 +3,11 @@ ticker: PSN
 name: "Parsons Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -6.11
-quant_composite_score: 46.95
+net_score: 15.98
+quant_composite_score: 57.99
 market_cap: 5684330540.0
 execution_sweet_spot: true
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -21,8 +21,8 @@ tags:
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: 38c3d7efeb6cbc99f9c332c431328552d02eddb6dc324a8f0713802292ac396d
+  - gate/note_low_liq
+wiki_state_hash: ffdb929afbbbcdffd0b5e1f95c9da55f25c5cd4587ba0bfe141b81bd9d28b53a
 ---
 
 # Parsons Corporation (PSN)
@@ -33,18 +33,18 @@ wiki_state_hash: 38c3d7efeb6cbc99f9c332c431328552d02eddb6dc324a8f0713802292ac396
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -6.11 / 46.95 |
+| Net Score / Quant Composite | 15.98 / 57.99 |
 | Market Cap | $5.68B (Sweet Spot $2B-$80B: Yes) |
 | Price | 53.86 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.359 / 0.474 |
+| Bull / Bear Edge | 0.548 / 0.411 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.4055 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 114.29% / 6 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

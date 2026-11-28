@@ -3,8 +3,8 @@ ticker: STM
 name: "STMicroelectronics N.V."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -3.13
-quant_composite_score: 48.44
+net_score: -14.87
+quant_composite_score: 42.57
 market_cap: 36592527142.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -24,7 +24,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: c0bf93faa723faac0291bfd6f91d60bbc1e93d7abf49c40c903a32182a1013b1
+wiki_state_hash: c7fddbefdddee8a39148dec66fbbc5e1397899d8aac05f1081af142b707b2da9
 ---
 
 # STMicroelectronics N.V. (STM)
@@ -35,12 +35,12 @@ wiki_state_hash: c0bf93faa723faac0291bfd6f91d60bbc1e93d7abf49c40c903a32182a1013b
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -3.13 / 48.44 |
+| Net Score / Quant Composite | -14.87 / 42.57 |
 | Market Cap | $36.59B (Sweet Spot $2B-$80B: Yes) |
 | Price | 41.01 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.510 / 0.537 |
+| Bull / Bear Edge | 0.467 / 0.594 |
 
 ## 45-DTE Options Surface
 
@@ -48,7 +48,7 @@ wiki_state_hash: c0bf93faa723faac0291bfd6f91d60bbc1e93d7abf49c40c903a32182a1013b
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.5809 / 0.9455 / 0.614 |
-| Primary 0.45d Spread / OI / DTE | 5.50% / 365 / 49 |
+| Primary 0.45d Spread / OI / DTE | 5.50% / 365 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1405 / N/A |
 | 25d Call Wing (Spread / OI) | 8.33% / 1833.0 |
 | 25d Put Wing (Spread / OI) | 9.84% / 172.0 |

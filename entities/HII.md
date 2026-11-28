@@ -2,12 +2,12 @@
 ticker: HII
 name: "Huntington Ingalls Industries, Inc."
 pillar: DEFENSE
-tier: NEUTRAL
-net_score: 31.19
-quant_composite_score: 65.6
+tier: EMERGING_EDGE
+net_score: 61.05
+quant_composite_score: 80.52
 market_cap: 11998357149.0
 execution_sweet_spot: true
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -19,9 +19,9 @@ tags:
   - etf/shld
   - mcap/large
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: 1c758613bfa9db9c0bb4fad92db6beb30977e0ea8cf4b9c7906de65115de0260
+  - tier/emerging_edge
+  - gate/note_low_liq
+wiki_state_hash: 822cadfc9e26aa1c9b8e1865bf9d0599604cdd61b6fa6f3b1870dedfe95a3b75
 ---
 
 # Huntington Ingalls Industries, Inc. (HII)
@@ -31,19 +31,19 @@ wiki_state_hash: 1c758613bfa9db9c0bb4fad92db6beb30977e0ea8cf4b9c7906de65115de026
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 31.19 / 65.60 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 61.05 / 80.52 |
 | Market Cap | $12.00B (Sweet Spot $2B-$80B: Yes) |
 | Price | 304.48 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.693 / 0.084 |
+| Bull / Bear Edge | 0.763 / 0.160 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.3236 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 26.94% / 1 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

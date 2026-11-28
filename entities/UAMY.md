@@ -2,12 +2,12 @@
 ticker: UAMY
 name: "United States Antimony Corporation"
 pillar: ENERGY_MATERIALS
-tier: NEUTRAL
-net_score: -35.59
-quant_composite_score: 32.2
+tier: WATCHLIST
+net_score: -75.92
+quant_composite_score: 12.04
 market_cap: 337484521.0
 execution_sweet_spot: false
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -18,9 +18,9 @@ tags:
   - pillar/energy_materials
   - etf/remx
   - mcap/small
-  - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: c97188f0574077d44b3aa366b52503c45aec4ca6729e2463bbddd009a5f40794
+  - tier/watchlist
+  - gate/note_low_liq
+wiki_state_hash: daea287906379d8b5327489fdbdd313b6d9b4b620fa3b2abb2932fcc9068901e
 ---
 
 # United States Antimony Corporation (UAMY)
@@ -30,19 +30,19 @@ wiki_state_hash: c97188f0574077d44b3aa366b52503c45aec4ca6729e2463bbddd009a5f4079
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -35.59 / 32.20 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -75.92 / 12.04 |
 | Market Cap | $337.5M (Sweet Spot $2B-$80B: No) |
 | Price | 2.26 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.080 / 0.783 |
+| Bull / Bear Edge | 0.086 / 0.931 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 1.0044 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 40.00% / 5172 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

@@ -2,12 +2,12 @@
 ticker: LHX
 name: "L3Harris Technologies, Inc."
 pillar: DEFENSE
-tier: NEUTRAL
-net_score: 13.0
-quant_composite_score: 56.5
+tier: EMERGING_EDGE
+net_score: 66.93
+quant_composite_score: 83.46
 market_cap: 49546224090.0
 execution_sweet_spot: true
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -20,9 +20,9 @@ tags:
   - etf/shld
   - mcap/large
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: 879c0877d441fe5502680c5304d6ec433087aecc30ea4768ffe382167294467b
+  - tier/emerging_edge
+  - gate/note_low_liq
+wiki_state_hash: 0da330741d0f9078d6a610ea9f2af4b955e716d775b0af2610ac337bd3ef9a67
 ---
 
 # L3Harris Technologies, Inc. (LHX)
@@ -32,19 +32,19 @@ wiki_state_hash: 879c0877d441fe5502680c5304d6ec433087aecc30ea4768ffe382167294467
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 13.00 / 56.50 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 66.93 / 83.46 |
 | Market Cap | $49.55B (Sweet Spot $2B-$80B: Yes) |
 | Price | 266.09 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.526 / 0.279 |
+| Bull / Bear Edge | 0.802 / 0.114 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.2543 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 27.54% / 248 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

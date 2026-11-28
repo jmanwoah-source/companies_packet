@@ -2,9 +2,9 @@
 ticker: COHR
 name: "Coherent, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
-tier: WATCHLIST
-net_score: -77.24
-quant_composite_score: 11.38
+tier: NEUTRAL
+net_score: -58.21
+quant_composite_score: 20.89
 market_cap: 44077380536.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -20,10 +20,10 @@ tags:
   - etf/robo
   - mcap/large
   - mcap/sweet_spot_2b_80b
-  - tier/watchlist
+  - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: afa9710cdb875f7e5ea5342916d18f9174e13986f1e61a852f4aa03cfb52bddc
+wiki_state_hash: bd6b589c342022231bc1a99d28026338dc3b445ec6e098fd7e732bff6143913a
 ---
 
 # Coherent, Inc. (COHR)
@@ -33,13 +33,13 @@ wiki_state_hash: afa9710cdb875f7e5ea5342916d18f9174e13986f1e61a852f4aa03cfb52bdd
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -77.24 / 11.38 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -58.21 / 20.89 |
 | Market Cap | $44.08B (Sweet Spot $2B-$80B: Yes) |
 | Price | 223.79 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.164 / 1.036 |
+| Bull / Bear Edge | 0.309 / 0.875 |
 
 ## 45-DTE Options Surface
 
@@ -47,7 +47,7 @@ wiki_state_hash: afa9710cdb875f7e5ea5342916d18f9174e13986f1e61a852f4aa03cfb52bdd
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.8581 / 1.3954 / 0.615 |
-| Primary 0.45d Spread / OI / DTE | 5.84% / 3171 / 49 |
+| Primary 0.45d Spread / OI / DTE | 5.84% / 3171 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1644 / N/A |
 | 25d Call Wing (Spread / OI) | 11.32% / 939.0 |
 | 25d Put Wing (Spread / OI) | 7.41% / 1764.0 |

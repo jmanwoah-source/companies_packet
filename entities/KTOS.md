@@ -3,8 +3,8 @@ ticker: KTOS
 name: "Kratos Defense & Security Solutions, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 25.56
-quant_composite_score: 62.78
+net_score: 4.2
+quant_composite_score: 52.1
 market_cap: 5721631908.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -23,7 +23,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 2da937c13fe4ecd4a69661bfc54fd036c7d4506de04c7ada8a55538bdd92fd64
+wiki_state_hash: a7a751bd4407f7438aae616e48dcedd012cb481b669138c79dbd505d57b02006
 ---
 
 # Kratos Defense & Security Solutions, Inc. (KTOS)
@@ -34,12 +34,12 @@ wiki_state_hash: 2da937c13fe4ecd4a69661bfc54fd036c7d4506de04c7ada8a55538bdd92fd6
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 25.56 / 62.78 |
+| Net Score / Quant Composite | 4.20 / 52.10 |
 | Market Cap | $5.72B (Sweet Spot $2B-$80B: Yes) |
 | Price | 30.39 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.675 / 0.453 |
+| Bull / Bear Edge | 0.587 / 0.551 |
 
 ## 45-DTE Options Surface
 
@@ -47,7 +47,7 @@ wiki_state_hash: 2da937c13fe4ecd4a69661bfc54fd036c7d4506de04c7ada8a55538bdd92fd6
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.6789 / 0.8706 / 0.780 |
-| Primary 0.45d Spread / OI / DTE | 6.59% / 572 / 49 |
+| Primary 0.45d Spread / OI / DTE | 6.59% / 572 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1377 / N/A |
 | 25d Call Wing (Spread / OI) | 11.76% / 444.0 |
 | 25d Put Wing (Spread / OI) | 13.70% / 204.0 |

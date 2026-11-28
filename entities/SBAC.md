@@ -3,11 +3,11 @@ ticker: SBAC
 name: "SBA Communications Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -10.39
-quant_composite_score: 44.8
+net_score: 16.22
+quant_composite_score: 58.11
 market_cap: 18549545640.0
 execution_sweet_spot: true
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -20,8 +20,8 @@ tags:
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: 3c751ec74415ea04a113aa4fd10f58265dd6e245b7e36b212ee778b01c29bcae
+  - gate/note_low_liq
+wiki_state_hash: 7c0842baa5569f3511cfab6bdf3172b48a19c117ba329e1d8e92956ee7d7d6c3
 ---
 
 # SBA Communications Corporation (SBAC)
@@ -32,18 +32,18 @@ wiki_state_hash: 3c751ec74415ea04a113aa4fd10f58265dd6e245b7e36b212ee778b01c29bca
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -10.39 / 44.80 |
+| Net Score / Quant Composite | 16.22 / 58.11 |
 | Market Cap | $18.55B (Sweet Spot $2B-$80B: Yes) |
 | Price | 177.63 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.321 / 0.518 |
+| Bull / Bear Edge | 0.549 / 0.410 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.3662 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 25.88% / 0 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

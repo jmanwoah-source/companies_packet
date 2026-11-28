@@ -3,11 +3,11 @@ ticker: INFQ
 name: "Infleqtion Inc"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -18.86
-quant_composite_score: 40.57
+net_score: -46.14
+quant_composite_score: 26.93
 market_cap: 1595040962.0
 execution_sweet_spot: false
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -19,8 +19,8 @@ tags:
   - etf/qtum
   - mcap/small
   - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: 43926668143e964e66f89d1785bf2aee7070ab30133adc4ffbd236dfa2e2ce87
+  - gate/note_low_liq
+wiki_state_hash: b714ae803210c672c2aa45d84b0177d2728e79c03079b7c7094e53daba38b2ac
 ---
 
 # Infleqtion Inc (INFQ)
@@ -31,18 +31,18 @@ wiki_state_hash: 43926668143e964e66f89d1785bf2aee7070ab30133adc4ffbd236dfa2e2ce8
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -18.86 / 40.57 |
+| Net Score / Quant Composite | -46.14 / 26.93 |
 | Market Cap | $1.60B (Sweet Spot $2B-$80B: No) |
 | Price | 7.05 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.224 / 0.585 |
+| Bull / Bear Edge | 0.264 / 0.688 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.9131 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 19.35% / 759 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

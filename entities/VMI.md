@@ -3,11 +3,11 @@ ticker: VMI
 name: "Valmont Industries, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 14.27
-quant_composite_score: 57.13
+net_score: 33.54
+quant_composite_score: 66.77
 market_cap: 8015416116.0
 execution_sweet_spot: true
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -20,8 +20,8 @@ tags:
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: 00d3f708d6f55b70bc8fad9b569dbc192889cc84f28872a761eb3a3c19f05a96
+  - gate/note_low_liq
+wiki_state_hash: f58a00271d528e139102e5cbbc9b3a9f65d680d0f857055e3ef8fd9c194d809d
 ---
 
 # Valmont Industries, Inc. (VMI)
@@ -32,18 +32,18 @@ wiki_state_hash: 00d3f708d6f55b70bc8fad9b569dbc192889cc84f28872a761eb3a3c19f05a9
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 14.27 / 57.13 |
+| Net Score / Quant Composite | 33.54 / 66.77 |
 | Market Cap | $8.02B (Sweet Spot $2B-$80B: Yes) |
 | Price | 418.78 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.490 / 0.219 |
+| Bull / Bear Edge | 0.568 / 0.271 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.3326 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 38.99% / 0 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

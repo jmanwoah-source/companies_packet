@@ -3,15 +3,15 @@ ticker: AXTI
 name: "AXT, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 16.33
-quant_composite_score: 58.17
+net_score: 21.56
+quant_composite_score: 60.78
 market_cap: 2390321906.0
 execution_sweet_spot: true
-options_gate: "UNSCANNED"
-conv_flag: null
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: null
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 tags:
@@ -19,8 +19,9 @@ tags:
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
-  - gate/unscanned
-wiki_state_hash: 4fc5bf6e9996ee5e602b0db1d5f3408f14cc943c26321c35f830eca5b780b46c
+  - gate/approved
+  - liquidity/thin_risk
+wiki_state_hash: 32cfaffe34efc0a70dfb31fdb3921c0a14482740a08d9f0c32e1eba8f5e07369
 ---
 
 # AXT, Inc. (AXTI)
@@ -31,23 +32,23 @@ wiki_state_hash: 4fc5bf6e9996ee5e602b0db1d5f3408f14cc943c26321c35f830eca5b780b46
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 16.33 / 58.17 |
+| Net Score / Quant Composite | 21.56 / 60.78 |
 | Market Cap | $2.39B (Sweet Spot $2B-$80B: Yes) |
 | Price | 36.37 |
-| Options Gate / Structure | UNSCANNED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / N/A |
-| Bull / Bear Edge | 0.502 / 0.361 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / OK |
+| Bull / Bear Edge | 0.602 / 0.416 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | N/A / N/A |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.1438 / 1.8139 / 0.631 |
+| Primary 0.45d Spread / OI / DTE | 14.43% / 495 / 48 |
+| 25d Skew Norm / 5d Delta | 0.1433 / N/A |
+| 25d Call Wing (Spread / OI) | 4.65% / 1550.0 |
+| 25d Put Wing (Spread / OI) | 8.96% / 4080.0 |
 
 ## Catalyst & Constituent ETFs
 

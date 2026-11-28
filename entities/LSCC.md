@@ -23,7 +23,7 @@ tags:
   - tier/watchlist
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: ff226f45832e8f932ef238ee3259222d9b80ace552ba5610a3e255ea6cbb4249
+wiki_state_hash: a54c67065fdffe581de7ce12f310d4499496cb6d22d7c8e5a383e4317757a0f0
 ---
 
 # Lattice Semiconductor Corporation (LSCC)
@@ -47,7 +47,7 @@ wiki_state_hash: ff226f45832e8f932ef238ee3259222d9b80ace552ba5610a3e255ea6cbb424
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.7355 / 1.1154 / 0.659 |
-| Primary 0.45d Spread / OI / DTE | 13.64% / 128 / 49 |
+| Primary 0.45d Spread / OI / DTE | 13.64% / 128 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1982 / N/A |
 | 25d Call Wing (Spread / OI) | 35.29% / 77.0 |
 | 25d Put Wing (Spread / OI) | 15.87% / 60.0 |

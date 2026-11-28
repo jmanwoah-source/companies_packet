@@ -3,15 +3,15 @@ ticker: AXON
 name: "Axon Enterprise, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -23.34
-quant_composite_score: 38.33
+net_score: -24.54
+quant_composite_score: 37.73
 market_cap: 29599157796.0
 execution_sweet_spot: true
-options_gate: "UNSCANNED"
-conv_flag: null
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: null
+liquidity_tier: "THIN_RISK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 tags:
@@ -19,8 +19,9 @@ tags:
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
-  - gate/unscanned
-wiki_state_hash: b2c97cd7a06c38d2be954cba143e22fe5b27dd9d2348d3d4f1de7b7aa18fbc9b
+  - gate/approved
+  - liquidity/thin_risk
+wiki_state_hash: ba89c76a43b8234d9ea21ad668960ad939010093bdec4dc49534ca66c59a2be7
 ---
 
 # Axon Enterprise, Inc. (AXON)
@@ -31,23 +32,23 @@ wiki_state_hash: b2c97cd7a06c38d2be954cba143e22fe5b27dd9d2348d3d4f1de7b7aa18fbc9
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -23.34 / 38.33 |
+| Net Score / Quant Composite | -24.54 / 37.73 |
 | Market Cap | $29.60B (Sweet Spot $2B-$80B: Yes) |
 | Price | 363.48 |
-| Options Gate / Structure | UNSCANNED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / N/A |
-| Bull / Bear Edge | 0.391 / 0.594 |
+| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.470 / 0.682 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | N/A / N/A |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6280 / 0.8945 / 0.702 |
+| Primary 0.45d Spread / OI / DTE | 14.01% / 157 / 48 |
+| 25d Skew Norm / 5d Delta | 0.0806 / N/A |
+| 25d Call Wing (Spread / OI) | 30.84% / 61.0 |
+| 25d Put Wing (Spread / OI) | 30.15% / 483.0 |
 
 ## Catalyst & Constituent ETFs
 

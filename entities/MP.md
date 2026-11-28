@@ -3,8 +3,8 @@ ticker: MP
 name: "MP Materials Corp."
 pillar: ENERGY_MATERIALS
 tier: WATCHLIST
-net_score: -66.76
-quant_composite_score: 16.62
+net_score: -64.99
+quant_composite_score: 17.5
 market_cap: 6383776221.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/watchlist
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 2692039d7f79bdd1b6150b2a5bf21d1801cb56d025ad20085113dad86e809e8f
+wiki_state_hash: a6c1c4847715f4cbbb45d63b0aa4a6e8197605092c76b84fd08fcf051350ed3f
 ---
 
 # MP Materials Corp. (MP)
@@ -33,12 +33,12 @@ wiki_state_hash: 2692039d7f79bdd1b6150b2a5bf21d1801cb56d025ad20085113dad86e809e8
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -66.76 / 16.62 |
+| Net Score / Quant Composite | -64.99 / 17.50 |
 | Market Cap | $6.38B (Sweet Spot $2B-$80B: Yes) |
 | Price | 35.81 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.226 / 0.911 |
+| Bull / Bear Edge | 0.237 / 0.896 |
 
 ## 45-DTE Options Surface
 
@@ -46,7 +46,7 @@ wiki_state_hash: 2692039d7f79bdd1b6150b2a5bf21d1801cb56d025ad20085113dad86e809e8
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.6342 / 0.7549 / 0.840 |
-| Primary 0.45d Spread / OI / DTE | 15.65% / 1333 / 49 |
+| Primary 0.45d Spread / OI / DTE | 15.65% / 1333 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1108 / N/A |
 | 25d Call Wing (Spread / OI) | 24.46% / 3319.0 |
 | 25d Put Wing (Spread / OI) | 20.32% / 3735.0 |

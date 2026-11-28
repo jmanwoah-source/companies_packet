@@ -2,9 +2,9 @@
 ticker: NXPI
 name: "NXP Semiconductors N.V."
 pillar: SEMI_SUBSYSTEMS
-tier: MIRAGE_SHORT
-net_score: -84.32
-quant_composite_score: 7.84
+tier: WATCHLIST
+net_score: -62.36
+quant_composite_score: 18.82
 market_cap: 63817299070.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,10 +22,10 @@ tags:
   - etf/xsd
   - mcap/large
   - mcap/sweet_spot_2b_80b
-  - tier/mirage_short
+  - tier/watchlist
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: fd43f2f77102abc0c5933a01ab86ea38bbeee66bf3c45072ba98a71846749e80
+wiki_state_hash: fb2fcf853fa5be78781b9e5b2f80a77b74f8a70e6f2dfcede4e03d0ef31179f8
 ---
 
 # NXP Semiconductors N.V. (NXPI)
@@ -35,13 +35,13 @@ wiki_state_hash: fd43f2f77102abc0c5933a01ab86ea38bbeee66bf3c45072ba98a71846749e8
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -84.32 / 7.84 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -62.36 / 18.82 |
 | Market Cap | $63.82B (Sweet Spot $2B-$80B: Yes) |
 | Price | 253.19 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.074 / 1.122 |
+| Bull / Bear Edge | 0.258 / 0.880 |
 
 ## 45-DTE Options Surface
 
@@ -49,7 +49,7 @@ wiki_state_hash: fd43f2f77102abc0c5933a01ab86ea38bbeee66bf3c45072ba98a71846749e8
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.4947 / 0.6109 / 0.810 |
-| Primary 0.45d Spread / OI / DTE | 17.83% / 1020 / 49 |
+| Primary 0.45d Spread / OI / DTE | 17.83% / 1020 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1973 / N/A |
 | 25d Call Wing (Spread / OI) | 27.03% / 6020.0 |
 | 25d Put Wing (Spread / OI) | 23.59% / 840.0 |

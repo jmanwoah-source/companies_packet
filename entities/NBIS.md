@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 546002144f8632ee4f706ee62155c309a3a1b083a2bd5c369c6c8c2d58d4f60e
+wiki_state_hash: 2d2d208ba5e1cb35532e1288b1d8544d3e9154945d2d74a2a0d4a003af625c62
 ---
 
 # Nebius Group N.V. (NBIS)
@@ -46,7 +46,7 @@ wiki_state_hash: 546002144f8632ee4f706ee62155c309a3a1b083a2bd5c369c6c8c2d58d4f60
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 1.1059 / 1.7466 / 0.633 |
-| Primary 0.45d Spread / OI / DTE | 3.26% / 1963 / 49 |
+| Primary 0.45d Spread / OI / DTE | 3.26% / 1963 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1246 / N/A |
 | 25d Call Wing (Spread / OI) | 6.52% / 2351.0 |
 | 25d Put Wing (Spread / OI) | 4.36% / 11990.0 |

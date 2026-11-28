@@ -2,12 +2,12 @@
 ticker: VNET
 name: "VNET Group, Inc."
 pillar: AI_INFRA
-tier: NEUTRAL
-net_score: 3.05
-quant_composite_score: 51.53
+tier: EMERGING_EDGE
+net_score: 59.3
+quant_composite_score: 79.65
 market_cap: 513988988.0
 execution_sweet_spot: false
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -18,9 +18,9 @@ tags:
   - pillar/ai_infra
   - etf/dtcr
   - mcap/small
-  - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: ac249cb647ecc28272658f29750e76e588489f7bd1c20097c8b3409656737054
+  - tier/emerging_edge
+  - gate/note_low_liq
+wiki_state_hash: 5681dd59e6b0a68cd59f5a4846ceb1adfa6ceeaf2811f27db22ed9147f2873c3
 ---
 
 # VNET Group, Inc. (VNET)
@@ -30,19 +30,19 @@ wiki_state_hash: ac249cb647ecc28272658f29750e76e588489f7bd1c20097c8b340965673705
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 3.05 / 51.53 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 59.30 / 79.65 |
 | Market Cap | $514.0M (Sweet Spot $2B-$80B: No) |
 | Price | 1.83 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.488 / 0.430 |
+| Bull / Bear Edge | 0.810 / 0.231 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 1.0634 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 22.22% / 62 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

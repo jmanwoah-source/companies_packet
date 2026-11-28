@@ -2,9 +2,9 @@
 ticker: ESTC
 name: "Elastic N.V."
 pillar: AI_INFRA
-tier: NEUTRAL
-net_score: -16.45
-quant_composite_score: 41.77
+tier: EMERGING_EDGE
+net_score: 38.2
+quant_composite_score: 69.1
 market_cap: 8908337594.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -19,10 +19,10 @@ tags:
   - etf/qtum
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
+  - tier/emerging_edge
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 5a1c7241df113f667302087ada0acdd528e3ef16f9eaa3dd080bc86afd02c649
+wiki_state_hash: 946bf06836f4f8d22ccb3cd897191fafffada08b265fef2de514c32332d4101f
 ---
 
 # Elastic N.V. (ESTC)
@@ -32,13 +32,13 @@ wiki_state_hash: 5a1c7241df113f667302087ada0acdd528e3ef16f9eaa3dd080bc86afd02c64
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -16.45 / 41.77 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 38.20 / 69.10 |
 | Market Cap | $8.91B (Sweet Spot $2B-$80B: Yes) |
 | Price | 84.28 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.478 / 0.619 |
+| Bull / Bear Edge | 0.701 / 0.359 |
 
 ## 45-DTE Options Surface
 
@@ -46,7 +46,7 @@ wiki_state_hash: 5a1c7241df113f667302087ada0acdd528e3ef16f9eaa3dd080bc86afd02c64
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
 | IV 45d / RV 20d / Vol Ratio | 0.5629 / 0.6023 / 0.935 |
-| Primary 0.45d Spread / OI / DTE | 14.71% / 116 / 49 |
+| Primary 0.45d Spread / OI / DTE | 14.71% / 116 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1151 / N/A |
 | 25d Call Wing (Spread / OI) | 41.98% / 534.0 |
 | 25d Put Wing (Spread / OI) | 25.00% / 194.0 |

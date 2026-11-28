@@ -2,9 +2,9 @@
 ticker: SMCI
 name: "Super Micro Computer, Inc."
 pillar: AI_INFRA
-tier: MIRAGE_SHORT
-net_score: -86.15
-quant_composite_score: 6.92
+tier: WATCHLIST
+net_score: -78.42
+quant_composite_score: 10.79
 market_cap: 15663233520.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -19,10 +19,10 @@ tags:
   - etf/dtcr
   - mcap/large
   - mcap/sweet_spot_2b_80b
-  - tier/mirage_short
+  - tier/watchlist
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 7eac81ab1a4a5c4f03336398d62ce54fb1a6577f8a9a030e64ca68f1b942c8e7
+wiki_state_hash: eebfc183992032d43b9f4890e6f05bbbab6d92189b3e8cc8e98e7890a344d574
 ---
 
 # Super Micro Computer, Inc. (SMCI)
@@ -32,13 +32,13 @@ wiki_state_hash: 7eac81ab1a4a5c4f03336398d62ce54fb1a6577f8a9a030e64ca68f1b942c8e
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -86.15 / 6.92 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -78.42 / 10.79 |
 | Market Cap | $15.66B (Sweet Spot $2B-$80B: Yes) |
 | Price | 23.76 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.054 / 1.159 |
+| Bull / Bear Edge | 0.152 / 1.050 |
 
 ## 45-DTE Options Surface
 
@@ -46,7 +46,7 @@ wiki_state_hash: 7eac81ab1a4a5c4f03336398d62ce54fb1a6577f8a9a030e64ca68f1b942c8e
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.8249 / 1.0564 / 0.781 |
-| Primary 0.45d Spread / OI / DTE | 8.70% / 3873 / 49 |
+| Primary 0.45d Spread / OI / DTE | 8.70% / 3873 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1869 / N/A |
 | 25d Call Wing (Spread / OI) | 12.77% / 13405.0 |
 | 25d Put Wing (Spread / OI) | 7.72% / 30926.0 |

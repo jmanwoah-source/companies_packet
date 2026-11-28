@@ -3,8 +3,8 @@ ticker: JCI
 name: "Johnson Controls International plc"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -19.14
-quant_composite_score: 40.43
+net_score: -21.58
+quant_composite_score: 39.21
 market_cap: 82323432000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -21,7 +21,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: ef4373099c3722aaa81ba22cf3f50f448a8ccaf1332a9af210852c4e0f02a743
+wiki_state_hash: 6d6a13715cb9d658bbaf381be69247f9d1925ba7e77a97fc98846b1cd326b872
 ---
 
 # Johnson Controls International plc (JCI)
@@ -32,12 +32,12 @@ wiki_state_hash: ef4373099c3722aaa81ba22cf3f50f448a8ccaf1332a9af210852c4e0f02a74
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -19.14 / 40.43 |
+| Net Score / Quant Composite | -21.58 / 39.21 |
 | Market Cap | $82.32B (Sweet Spot $2B-$80B: No) |
 | Price | 137.16 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.456 / 0.620 |
+| Bull / Bear Edge | 0.446 / 0.633 |
 
 ## 45-DTE Options Surface
 
@@ -45,7 +45,7 @@ wiki_state_hash: ef4373099c3722aaa81ba22cf3f50f448a8ccaf1332a9af210852c4e0f02a74
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.3571 / 0.5925 / 0.603 |
-| Primary 0.45d Spread / OI / DTE | 12.70% / 579 / 49 |
+| Primary 0.45d Spread / OI / DTE | 12.70% / 579 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1736 / N/A |
 | 25d Call Wing (Spread / OI) | 27.59% / 443.0 |
 | 25d Put Wing (Spread / OI) | 10.75% / 337.0 |

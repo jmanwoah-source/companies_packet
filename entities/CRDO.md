@@ -3,15 +3,15 @@ ticker: CRDO
 name: "Credo Technology Group Holding Ltd"
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 41.64
-quant_composite_score: 70.82
+net_score: 49.94
+quant_composite_score: 74.97
 market_cap: 21721603163.0
 execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
-conv_flag: null
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: null
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
@@ -21,7 +21,8 @@ tags:
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
   - gate/note_earnings
-wiki_state_hash: f60d63a84a7ed201b8f065a2b5e0390a92965c23f96c62a3f63c2a2d89f0d3e7
+  - liquidity/normal
+wiki_state_hash: affc69bb167d0cb152d81b040dae6a2ecd7d691e51c89dd9e70089678793ef2a
 ---
 
 # Credo Technology Group Holding Ltd (CRDO)
@@ -32,23 +33,23 @@ wiki_state_hash: f60d63a84a7ed201b8f065a2b5e0390a92965c23f96c62a3f63c2a2d89f0d3e
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 41.64 / 70.82 |
+| Net Score / Quant Composite | 49.94 / 74.97 |
 | Market Cap | $21.72B (Sweet Spot $2B-$80B: Yes) |
 | Price | 115.57 |
-| Options Gate / Structure | NOTE_EARNINGS / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / N/A |
-| Bull / Bear Edge | 0.658 / 0.282 |
+| Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.790 / 0.324 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | N/A / N/A |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.0505 / 1.5729 / 0.668 |
+| Primary 0.45d Spread / OI / DTE | 9.52% / 556 / 48 |
+| 25d Skew Norm / 5d Delta | 0.1215 / N/A |
+| 25d Call Wing (Spread / OI) | 9.09% / 1027.0 |
+| 25d Put Wing (Spread / OI) | 11.54% / 2263.0 |
 
 ## Catalyst & Constituent ETFs
 

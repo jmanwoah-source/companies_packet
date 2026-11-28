@@ -3,15 +3,15 @@ ticker: HONA
 name: "Honeywell Aerospace Inc"
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 57.83
-quant_composite_score: 78.91
+net_score: 60.92
+quant_composite_score: 80.46
 market_cap: 53134534708.0
 execution_sweet_spot: true
-options_gate: "UNSCANNED"
-conv_flag: null
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: null
+liquidity_tier: "NORMAL"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 tags:
@@ -20,8 +20,9 @@ tags:
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/emerging_edge
-  - gate/unscanned
-wiki_state_hash: a693eb76f2c0cd00be0f8286fc5bbdbac6cebdfbd97789d04f63f8a33dda2e41
+  - gate/approved
+  - liquidity/normal
+wiki_state_hash: 4c896292730ecae0245ada0cba0cb05a17a5e2a684cad9183d42fba6882c859a
 ---
 
 # Honeywell Aerospace Inc (HONA)
@@ -32,23 +33,23 @@ wiki_state_hash: a693eb76f2c0cd00be0f8286fc5bbdbac6cebdfbd97789d04f63f8a33dda2e4
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 57.83 / 78.91 |
+| Net Score / Quant Composite | 60.92 / 80.46 |
 | Market Cap | $53.13B (Sweet Spot $2B-$80B: Yes) |
 | Price | 167.60 |
-| Options Gate / Structure | UNSCANNED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / N/A |
-| Bull / Bear Edge | 0.744 / 0.183 |
+| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.860 / 0.258 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | N/A / N/A |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.4098 / 0.5896 / 0.695 |
+| Primary 0.45d Spread / OI / DTE | 11.89% / 152 / 48 |
+| 25d Skew Norm / 5d Delta | 0.1581 / N/A |
+| 25d Call Wing (Spread / OI) | 24.56% / 173.0 |
+| 25d Put Wing (Spread / OI) | 33.77% / 185.0 |
 
 ## Catalyst & Constituent ETFs
 

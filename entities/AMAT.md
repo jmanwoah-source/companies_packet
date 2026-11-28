@@ -3,8 +3,8 @@ ticker: AMAT
 name: "Applied Materials, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 55.81
-quant_composite_score: 77.9
+net_score: 39.51
+quant_composite_score: 69.76
 market_cap: 255570120544.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/emerging_edge
   - gate/approved
   - liquidity/normal
-wiki_state_hash: f0d13055944fc7d46025965102bfb21b2c233c1ce8b1c5d8abd5e1d9a7f11ad6
+wiki_state_hash: 1b73ca5b326634ad992a0db499df68e2cc0c1efd440f2c114eac85317d678560
 ---
 
 # Applied Materials, Inc. (AMAT)
@@ -33,12 +33,12 @@ wiki_state_hash: f0d13055944fc7d46025965102bfb21b2c233c1ce8b1c5d8abd5e1d9a7f11ad
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 55.81 / 77.90 |
+| Net Score / Quant Composite | 39.51 / 69.76 |
 | Market Cap | $255.57B (Sweet Spot $2B-$80B: No) |
 | Price | 322.04 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.535 / 0.000 |
+| Bull / Bear Edge | 0.465 / 0.110 |
 
 ## 45-DTE Options Surface
 
@@ -46,7 +46,7 @@ wiki_state_hash: f0d13055944fc7d46025965102bfb21b2c233c1ce8b1c5d8abd5e1d9a7f11ad
 |---|---|
 | Status / Conv Flag | APPROVED / RICH_VOL |
 | IV 45d / RV 20d / Vol Ratio | 0.6690 / 0.4924 / 1.359 |
-| Primary 0.45d Spread / OI / DTE | 9.54% / 820 / 49 |
+| Primary 0.45d Spread / OI / DTE | 9.54% / 820 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1453 / N/A |
 | 25d Call Wing (Spread / OI) | 17.20% / 1060.0 |
 | 25d Put Wing (Spread / OI) | 14.43% / 1687.0 |

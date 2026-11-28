@@ -3,15 +3,15 @@ ticker: AMKR
 name: "Amkor Technology, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -18.31
-quant_composite_score: 40.85
+net_score: -27.29
+quant_composite_score: 36.35
 market_cap: 8507323788.0
 execution_sweet_spot: true
-options_gate: "UNSCANNED"
-conv_flag: null
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: null
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 tags:
@@ -19,8 +19,9 @@ tags:
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
-  - gate/unscanned
-wiki_state_hash: 171348c7529fe996c8af15f020e8c6525b4006d0c4fbc78996be11f685a0f082
+  - gate/approved
+  - liquidity/thin_risk
+wiki_state_hash: c84c37a66ad25058f61d465e3f1c56c01deb8625fcc2d88c7e85be15f335023b
 ---
 
 # Amkor Technology, Inc. (AMKR)
@@ -31,23 +32,23 @@ wiki_state_hash: 171348c7529fe996c8af15f020e8c6525b4006d0c4fbc78996be11f685a0f08
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -18.31 / 40.85 |
+| Net Score / Quant Composite | -27.29 / 36.35 |
 | Market Cap | $8.51B (Sweet Spot $2B-$80B: Yes) |
 | Price | 34.33 |
-| Options Gate / Structure | UNSCANNED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / N/A |
-| Bull / Bear Edge | 0.376 / 0.534 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.424 / 0.662 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | N/A / N/A |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7120 / 1.1831 / 0.602 |
+| Primary 0.45d Spread / OI / DTE | 17.54% / 666 / 48 |
+| 25d Skew Norm / 5d Delta | 0.2702 / N/A |
+| 25d Call Wing (Spread / OI) | 43.48% / 256.0 |
+| 25d Put Wing (Spread / OI) | 15.38% / 1800.0 |
 
 ## Catalyst & Constituent ETFs
 

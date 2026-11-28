@@ -3,11 +3,11 @@ ticker: ADSK
 name: "Autodesk, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -14.86
-quant_composite_score: 42.57
+net_score: 12.22
+quant_composite_score: 56.11
 market_cap: 52391040756.0
 execution_sweet_spot: true
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -20,8 +20,8 @@ tags:
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: 19da6fec45a32ed91b80113ba02de668982e67907853a323af09aece337477e3
+  - gate/note_low_liq
+wiki_state_hash: d2c93c5ca61e7581d52678e9963351f4d932d70e2937712b10420e123cf34ad0
 ---
 
 # Autodesk, Inc. (ADSK)
@@ -32,18 +32,18 @@ wiki_state_hash: 19da6fec45a32ed91b80113ba02de668982e67907853a323af09aece337477e
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -14.86 / 42.57 |
+| Net Score / Quant Composite | 12.22 / 56.11 |
 | Market Cap | $52.39B (Sweet Spot $2B-$80B: Yes) |
 | Price | 251.88 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.331 / 0.614 |
+| Bull / Bear Edge | 0.591 / 0.487 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.3758 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 18.52% / 665 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

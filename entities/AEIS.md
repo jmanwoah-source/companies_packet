@@ -3,11 +3,11 @@ ticker: AEIS
 name: "Advanced Energy Industries, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -2.83
-quant_composite_score: 48.59
+net_score: -9.84
+quant_composite_score: 45.08
 market_cap: 8379974547.0
 execution_sweet_spot: true
-options_gate: "REJECTED_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "THIN_RISK"
@@ -20,9 +20,9 @@ tags:
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
-  - gate/rejected_convexity
+  - gate/note_convexity
   - liquidity/thin_risk
-wiki_state_hash: 8bc2121a6105f00c5f7ec39fc92fdfbc680e6216bd569314248322854e9d6437
+wiki_state_hash: 54622c1f25238576e4f85bb041a26d3f3dbeace0bee58c72806f3c69d4369918
 ---
 
 # Advanced Energy Industries, Inc. (AEIS)
@@ -33,18 +33,18 @@ wiki_state_hash: 8bc2121a6105f00c5f7ec39fc92fdfbc680e6216bd569314248322854e9d643
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -2.83 / 48.59 |
+| Net Score / Quant Composite | -9.84 / 45.08 |
 | Market Cap | $8.38B (Sweet Spot $2B-$80B: Yes) |
 | Price | 207.00 |
-| Options Gate / Structure | REJECTED_CONVEXITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / UNKNOWN |
-| Bull / Bear Edge | 0.354 / 0.407 |
+| Bull / Bear Edge | 0.407 / 0.491 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_CONVEXITY / NO_DATA |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.7083 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 16.84% / 55 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

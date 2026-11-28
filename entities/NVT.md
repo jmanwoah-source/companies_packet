@@ -3,8 +3,8 @@ ticker: NVT
 name: "nVent Electric plc"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 24.03
-quant_composite_score: 62.02
+net_score: 25.88
+quant_composite_score: 62.94
 market_cap: 17366943508.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 2189bc4b61f4464f97029eab05e23eba403fef41934e9e42eaa87e63763e02bd
+wiki_state_hash: 6d6baa8a82501ff17e32acb54adc6124e2fe00771990faef5888a5962bce862c
 ---
 
 # nVent Electric plc (NVT)
@@ -33,12 +33,12 @@ wiki_state_hash: 2189bc4b61f4464f97029eab05e23eba403fef41934e9e42eaa87e63763e02b
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 24.03 / 62.02 |
+| Net Score / Quant Composite | 25.88 / 62.94 |
 | Market Cap | $17.37B (Sweet Spot $2B-$80B: Yes) |
 | Price | 107.47 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.617 / 0.408 |
+| Bull / Bear Edge | 0.624 / 0.399 |
 
 ## 45-DTE Options Surface
 
@@ -46,7 +46,7 @@ wiki_state_hash: 2189bc4b61f4464f97029eab05e23eba403fef41934e9e42eaa87e63763e02b
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.6224 / 1.0221 / 0.609 |
-| Primary 0.45d Spread / OI / DTE | 17.98% / 141 / 49 |
+| Primary 0.45d Spread / OI / DTE | 17.98% / 141 / 48 |
 | 25d Skew Norm / 5d Delta | 0.2402 / N/A |
 | 25d Call Wing (Spread / OI) | 33.33% / 205.0 |
 | 25d Put Wing (Spread / OI) | 50.51% / 51.0 |

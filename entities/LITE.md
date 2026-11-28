@@ -2,25 +2,26 @@
 ticker: LITE
 name: "Lumentum Holdings Inc."
 pillar: AI_INFRA
-tier: NEUTRAL
-net_score: 31.97
-quant_composite_score: 65.99
+tier: EMERGING_EDGE
+net_score: 39.46
+quant_composite_score: 69.73
 market_cap: 46669177292.0
 execution_sweet_spot: true
-options_gate: "UNSCANNED"
-conv_flag: null
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: null
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
   - mcap/large
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/unscanned
-wiki_state_hash: 0c3931e9e2377e46d6ebf27f15352a1a63e70d65f05300bd26733e1d67a85982
+  - tier/emerging_edge
+  - gate/approved
+  - liquidity/normal
+wiki_state_hash: f3ca78cc33588045638459f933b1500b476553014b8b90cad6635b14d5427eaf
 ---
 
 # Lumentum Holdings Inc. (LITE)
@@ -30,24 +31,24 @@ wiki_state_hash: 0c3931e9e2377e46d6ebf27f15352a1a63e70d65f05300bd26733e1d67a8598
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 31.97 / 65.99 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 39.46 / 69.73 |
 | Market Cap | $46.67B (Sweet Spot $2B-$80B: Yes) |
 | Price | 514.63 |
-| Options Gate / Structure | UNSCANNED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / N/A |
-| Bull / Bear Edge | 0.615 / 0.333 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.738 / 0.383 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | N/A / N/A |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8868 / 1.5719 / 0.564 |
+| Primary 0.45d Spread / OI / DTE | 10.79% / 113 / 48 |
+| 25d Skew Norm / 5d Delta | 0.1449 / N/A |
+| 25d Call Wing (Spread / OI) | 11.59% / 378.0 |
+| 25d Put Wing (Spread / OI) | 9.67% / 373.0 |
 
 ## Catalyst & Constituent ETFs
 

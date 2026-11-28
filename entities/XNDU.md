@@ -2,12 +2,12 @@
 ticker: XNDU
 name: "Xanadu Quantum Technologies Limited"
 pillar: NEXTGEN_COMPUTE
-tier: NEUTRAL
-net_score: 22.76
-quant_composite_score: 61.38
+tier: EMERGING_EDGE
+net_score: 54.1
+quant_composite_score: 77.05
 market_cap: 116876296.0
 execution_sweet_spot: false
-options_gate: "BLOCKED_EARNINGS"
+options_gate: "NOTE_EARNINGS"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -18,9 +18,9 @@ tags:
   - pillar/nextgen_compute
   - etf/qtum
   - mcap/small
-  - tier/neutral
-  - gate/blocked_earnings
-wiki_state_hash: 8cdc05da840bf7a0e9b4a7026bd68b4c3725d8da69e0e9ab587eb59c5f259c6f
+  - tier/emerging_edge
+  - gate/note_earnings
+wiki_state_hash: 5af0438cbabdf5967ec4c545247ce2840712b611ff61fae235037bc338cb3349
 ---
 
 # Xanadu Quantum Technologies Limited (XNDU)
@@ -30,19 +30,19 @@ wiki_state_hash: 8cdc05da840bf7a0e9b4a7026bd68b4c3725d8da69e0e9ab587eb59c5f259c6
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 22.76 / 61.38 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 54.10 / 77.05 |
 | Market Cap | $116.9M (Sweet Spot $2B-$80B: No) |
 | Price | 2.10 |
-| Options Gate / Structure | BLOCKED_EARNINGS / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.561 / 0.123 |
+| Bull / Bear Edge | 0.659 / 0.145 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 1.2169 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 111.11% / 260 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

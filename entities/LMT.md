@@ -22,7 +22,7 @@ tags:
   - tier/emerging_edge
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: fa45b540d05da557c76cdd7dcb9a18f992948139c82b1c180c2b9c6b227c4b1b
+wiki_state_hash: 33c6311ae5f06d60bf9aeb7bd70b89dd9a88900ca532f86f31866102ee8ff54f
 ---
 
 # Lockheed Martin Corporation (LMT)
@@ -46,7 +46,7 @@ wiki_state_hash: fa45b540d05da557c76cdd7dcb9a18f992948139c82b1c180c2b9c6b227c4b1
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.2624 / 0.3754 / 0.699 |
-| Primary 0.45d Spread / OI / DTE | 17.66% / 372 / 49 |
+| Primary 0.45d Spread / OI / DTE | 17.66% / 372 / 48 |
 | 25d Skew Norm / 5d Delta | 0.2012 / N/A |
 | 25d Call Wing (Spread / OI) | 41.71% / 570.0 |
 | 25d Put Wing (Spread / OI) | 29.11% / 7.0 |

@@ -2,12 +2,12 @@
 ticker: BTQ
 name: "BTQ Technologies Corp."
 pillar: NEXTGEN_COMPUTE
-tier: NEUTRAL
-net_score: 25.41
-quant_composite_score: 62.71
+tier: EMERGING_EDGE
+net_score: 59.1
+quant_composite_score: 79.55
 market_cap: 203994862.0
 execution_sweet_spot: false
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -18,9 +18,9 @@ tags:
   - pillar/nextgen_compute
   - etf/qtum
   - mcap/small
-  - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: a48ed9f0ef852b811b0c6809d90828e3506a315a50740a70a489c39e3ca36812
+  - tier/emerging_edge
+  - gate/note_low_liq
+wiki_state_hash: 5301d89c9f8818c8841a9ec9c67a21d1d0e46cf1293d48cf0c2a1514c6474247
 ---
 
 # BTQ Technologies Corp. (BTQ)
@@ -30,19 +30,19 @@ wiki_state_hash: a48ed9f0ef852b811b0c6809d90828e3506a315a50740a70a489c39e3ca3681
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 25.41 / 62.71 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 59.10 / 79.55 |
 | Market Cap | $204.0M (Sweet Spot $2B-$80B: No) |
 | Price | 1.36 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.583 / 0.092 |
+| Bull / Bear Edge | 0.686 / 0.109 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.9286 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 120.00% / 600 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

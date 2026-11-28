@@ -2,9 +2,9 @@
 ticker: AVAV
 name: "AeroVironment, Inc."
 pillar: DEFENSE
-tier: NEUTRAL
-net_score: -56.91
-quant_composite_score: 21.55
+tier: WATCHLIST
+net_score: -65.97
+quant_composite_score: 17.02
 market_cap: 4867606646.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -20,10 +20,10 @@ tags:
   - etf/shld
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
+  - tier/watchlist
   - gate/approved
   - liquidity/normal
-wiki_state_hash: ffb12e0282438b8a42e27eeddd5b66861503c78599f031ea31a81cb89d46a208
+wiki_state_hash: 8e3e042d51a9b29b9690e082ba9ce5f69611f9f9325254caf9065b573af7b0ec
 ---
 
 # AeroVironment, Inc. (AVAV)
@@ -33,13 +33,13 @@ wiki_state_hash: ffb12e0282438b8a42e27eeddd5b66861503c78599f031ea31a81cb89d46a20
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -56.91 / 21.55 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -65.97 / 17.02 |
 | Market Cap | $4.87B (Sweet Spot $2B-$80B: Yes) |
 | Price | 95.78 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.356 / 0.906 |
+| Bull / Bear Edge | 0.298 / 0.971 |
 
 ## 45-DTE Options Surface
 
@@ -47,7 +47,7 @@ wiki_state_hash: ffb12e0282438b8a42e27eeddd5b66861503c78599f031ea31a81cb89d46a20
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.8805 / 0.9840 / 0.895 |
-| Primary 0.45d Spread / OI / DTE | 10.23% / 244 / 49 |
+| Primary 0.45d Spread / OI / DTE | 10.23% / 244 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1433 / N/A |
 | 25d Call Wing (Spread / OI) | 16.51% / 174.0 |
 | 25d Put Wing (Spread / OI) | 12.66% / 121.0 |

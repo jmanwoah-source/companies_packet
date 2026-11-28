@@ -3,11 +3,11 @@ ticker: TRMB
 name: "Trimble Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -25.52
-quant_composite_score: 37.24
+net_score: -37.64
+quant_composite_score: 31.18
 market_cap: 12787174596.0
 execution_sweet_spot: true
-options_gate: "REJECTED_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -21,8 +21,8 @@ tags:
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
-  - gate/rejected_convexity
-wiki_state_hash: 3a5aae0e45fe601681b4d4249b07b96d16de9fde734e5f0f725fe6d9fc314bc1
+  - gate/note_convexity
+wiki_state_hash: b0a6ff7bcb7b15076286d9fd0f49d270c18f6e832d26d328bb9dc6b7d597d2ae
 ---
 
 # Trimble Inc. (TRMB)
@@ -33,18 +33,18 @@ wiki_state_hash: 3a5aae0e45fe601681b4d4249b07b96d16de9fde734e5f0f725fe6d9fc314bc
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -25.52 / 37.24 |
+| Net Score / Quant Composite | -37.64 / 31.18 |
 | Market Cap | $12.79B (Sweet Spot $2B-$80B: Yes) |
 | Price | 55.78 |
-| Options Gate / Structure | REJECTED_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.184 / 0.677 |
+| Bull / Bear Edge | 0.329 / 0.666 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_CONVEXITY / NO_DATA |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

@@ -3,11 +3,11 @@ ticker: ARQQ
 name: "Arqit Quantum Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 8.99
-quant_composite_score: 54.5
+net_score: 23.15
+quant_composite_score: 61.57
 market_cap: 239544036.0
 execution_sweet_spot: false
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -19,8 +19,8 @@ tags:
   - etf/qtum
   - mcap/small
   - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: 78d5557363b250979d0941e47767f31ab07b670d50d01bc708b9168f44446c2a
+  - gate/note_low_liq
+wiki_state_hash: 4ffc941d0be38f0609305a782f724534230b5ece5e5a16107749d9f0a930aec2
 ---
 
 # Arqit Quantum Inc. (ARQQ)
@@ -31,18 +31,18 @@ wiki_state_hash: 78d5557363b250979d0941e47767f31ab07b670d50d01bc708b9168f44446c2
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 8.99 / 54.50 |
+| Net Score / Quant Composite | 23.15 / 61.57 |
 | Market Cap | $239.5M (Sweet Spot $2B-$80B: No) |
 | Price | 13.77 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.478 / 0.308 |
+| Bull / Bear Edge | 0.562 / 0.362 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 1.2904 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 45.78% / 107 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

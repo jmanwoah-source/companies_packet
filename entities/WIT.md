@@ -3,11 +3,11 @@ ticker: WIT
 name: "Wipro Limited"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 3.44
-quant_composite_score: 51.72
+net_score: 8.98
+quant_composite_score: 54.49
 market_cap: 21865807427.0
 execution_sweet_spot: true
-options_gate: "REJECTED_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -20,8 +20,8 @@ tags:
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
-  - gate/rejected_convexity
-wiki_state_hash: 3b48d9ba381b3c33bbb7b66364de0e94edf9b1dfdc4bbac7a27ef76dd2646735
+  - gate/note_convexity
+wiki_state_hash: 80ae42d6a5e5c601de98875ed19062632192df4e5b2c567c01d3e339cdefc0a5
 ---
 
 # Wipro Limited (WIT)
@@ -32,18 +32,18 @@ wiki_state_hash: 3b48d9ba381b3c33bbb7b66364de0e94edf9b1dfdc4bbac7a27ef76dd264673
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 3.44 / 51.72 |
+| Net Score / Quant Composite | 8.98 / 54.49 |
 | Market Cap | $21.87B (Sweet Spot $2B-$80B: Yes) |
 | Price | 2.21 |
-| Options Gate / Structure | REJECTED_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.404 / 0.339 |
+| Bull / Bear Edge | 0.475 / 0.398 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_CONVEXITY / NO_DATA |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

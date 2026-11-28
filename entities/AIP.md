@@ -19,7 +19,7 @@ tags:
   - mcap/small
   - tier/watchlist
   - gate/note_low_liq
-wiki_state_hash: 2e4feaa8d34977f722251b0862d575fa6c499decb606c1b456906a9b5649212d
+wiki_state_hash: b226b89a56cce356e3817fce146cf528a00e609f555f110e3ad587bc53e88c88
 ---
 
 # Arteris, Inc. (AIP)
@@ -41,7 +41,7 @@ wiki_state_hash: 2e4feaa8d34977f722251b0862d575fa6c499decb606c1b456906a9b5649212
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.7860 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 36.73% / 600 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

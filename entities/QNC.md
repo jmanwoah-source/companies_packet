@@ -2,12 +2,12 @@
 ticker: QNC
 name: "Quantum eMotion Corp."
 pillar: NEXTGEN_COMPUTE
-tier: NEUTRAL
-net_score: 33.13
-quant_composite_score: 66.56
+tier: GOLDEN
+net_score: 71.63
+quant_composite_score: 85.81
 market_cap: 194844671.0
 execution_sweet_spot: false
-options_gate: "REJECTED_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -18,9 +18,9 @@ tags:
   - pillar/nextgen_compute
   - etf/qtum
   - mcap/small
-  - tier/neutral
-  - gate/rejected_convexity
-wiki_state_hash: 391043171b478c7326bca48210ec5617d58b3a37d7ccef096f982de0dddbe40f
+  - tier/golden
+  - gate/note_convexity
+wiki_state_hash: be7c991c778e1de7f16e46c4bf537306c72dde730e837bc68c10dbc387d5dd16
 ---
 
 # Quantum eMotion Corp. (QNC)
@@ -30,19 +30,19 @@ wiki_state_hash: 391043171b478c7326bca48210ec5617d58b3a37d7ccef096f982de0dddbe40
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 33.13 / 66.56 |
+| Tier | GOLDEN |
+| Net Score / Quant Composite | 71.63 / 85.81 |
 | Market Cap | $194.8M (Sweet Spot $2B-$80B: No) |
 | Price | 0.89 |
-| Options Gate / Structure | REJECTED_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.650 / 0.000 |
+| Bull / Bear Edge | 0.765 / 0.000 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_CONVEXITY / NO_DATA |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
@@ -54,3 +54,13 @@ wiki_state_hash: 391043171b478c7326bca48210ec5617d58b3a37d7ccef096f982de0dddbe40
 
 - Earnings: 2026-11-13 (days: -15, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (0.47%)
+
+## Adversarial Red Team
+
+| Field | Value |
+|---|---|
+| As-Of / Direction | 2026-11-28 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 35% / -5.0 |
+| 10-K Corpus / Degraded | 0 chars / No |
+| Primary Risk | Missing 10-K prevents verification of dilution, churn, or inventory. High uncertainty despite strong Z-score. |
+| Tribunal Summary | No 10-K to verify bull trap risks like dilution or churn. While balance sheet is fortress-like, lack of operational transparency creates significant blind spot for a 30-60 DTE call. |

@@ -3,15 +3,15 @@ ticker: SMTC
 name: "Semtech Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 29.85
-quant_composite_score: 64.92
+net_score: 29.17
+quant_composite_score: 64.59
 market_cap: 9129520123.0
 execution_sweet_spot: true
-options_gate: "UNSCANNED"
-conv_flag: null
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: null
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 tags:
@@ -20,8 +20,9 @@ tags:
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
-  - gate/unscanned
-wiki_state_hash: efa9f3462b300e0bcf086ccc7bb80ce2a839dbf0745e979175f271832a3374e9
+  - gate/approved
+  - liquidity/thin_risk
+wiki_state_hash: 44fe39d15c506378b0a1f948fa126fb5b41a995f499063d4e99f6bc00693b9ab
 ---
 
 # Semtech Corporation (SMTC)
@@ -32,23 +33,23 @@ wiki_state_hash: efa9f3462b300e0bcf086ccc7bb80ce2a839dbf0745e979175f271832a3374e
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 29.85 / 64.92 |
+| Net Score / Quant Composite | 29.17 / 64.59 |
 | Market Cap | $9.13B (Sweet Spot $2B-$80B: Yes) |
 | Price | 97.36 |
-| Options Gate / Structure | UNSCANNED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / N/A |
-| Bull / Bear Edge | 0.606 / 0.344 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.700 / 0.444 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | N/A / N/A |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8669 / 1.4041 / 0.617 |
+| Primary 0.45d Spread / OI / DTE | 16.45% / 782 / 48 |
+| 25d Skew Norm / 5d Delta | 0.2152 / N/A |
+| 25d Call Wing (Spread / OI) | 35.90% / 87.0 |
+| 25d Put Wing (Spread / OI) | 17.24% / 369.0 |
 
 ## Catalyst & Constituent ETFs
 

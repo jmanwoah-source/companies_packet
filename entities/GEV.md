@@ -3,8 +3,8 @@ ticker: GEV
 name: "GE Vernova Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -10.56
-quant_composite_score: 44.72
+net_score: -9.79
+quant_composite_score: 45.1
 market_cap: 194619693400.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -21,7 +21,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/normal
-wiki_state_hash: d31417019cdfd07a37ca50443093d695d4a58e778ac297a26ddaa58895c6d86a
+wiki_state_hash: e38b7aa01c0f209273174c39483af71ea702f3899419f6c865ddd588e239cab7
 ---
 
 # GE Vernova Inc. (GEV)
@@ -32,12 +32,12 @@ wiki_state_hash: d31417019cdfd07a37ca50443093d695d4a58e778ac297a26ddaa58895c6d86
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -10.56 / 44.72 |
+| Net Score / Quant Composite | -9.79 / 45.10 |
 | Market Cap | $194.62B (Sweet Spot $2B-$80B: No) |
 | Price | 735.31 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.488 / 0.578 |
+| Bull / Bear Edge | 0.491 / 0.574 |
 
 ## 45-DTE Options Surface
 
@@ -45,7 +45,7 @@ wiki_state_hash: d31417019cdfd07a37ca50443093d695d4a58e778ac297a26ddaa58895c6d86
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.5545 / 0.7819 / 0.709 |
-| Primary 0.45d Spread / OI / DTE | 10.66% / 411 / 49 |
+| Primary 0.45d Spread / OI / DTE | 10.66% / 411 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1867 / N/A |
 | 25d Call Wing (Spread / OI) | 16.80% / 229.0 |
 | 25d Put Wing (Spread / OI) | 11.25% / 793.0 |

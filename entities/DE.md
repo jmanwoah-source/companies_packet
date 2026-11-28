@@ -2,12 +2,12 @@
 ticker: DE
 name: "Deere & Company"
 pillar: PHYSICAL_AI_ROBOTICS
-tier: NEUTRAL
-net_score: -22.91
-quant_composite_score: 38.55
+tier: WATCHLIST
+net_score: -70.29
+quant_composite_score: 14.85
 market_cap: 176399729547.0
 execution_sweet_spot: false
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -18,9 +18,9 @@ tags:
   - pillar/physical_ai_robotics
   - etf/robo
   - mcap/mega_corridor
-  - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: c9e27b07bb2c9ef2ca4f9f4b2b65a0a43d7107ecca3edb5bdffd537baab9428f
+  - tier/watchlist
+  - gate/note_low_liq
+wiki_state_hash: 0d9aa62c86f97f9a67a11c8c1d3ec3caa2ad4c3bc425651d7f63dcd9339a37f1
 ---
 
 # Deere & Company (DE)
@@ -30,19 +30,19 @@ wiki_state_hash: c9e27b07bb2c9ef2ca4f9f4b2b65a0a43d7107ecca3edb5bdffd537baab9428
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -22.91 / 38.55 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -70.29 / 14.85 |
 | Market Cap | $176.40B (Sweet Spot $2B-$80B: No) |
 | Price | 654.24 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.209 / 0.649 |
+| Bull / Bear Edge | 0.142 / 0.884 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.3291 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 22.48% / 31 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

@@ -3,11 +3,11 @@ ticker: QUBT
 name: "Quantum Computing, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 11.84
-quant_composite_score: 55.92
+net_score: 30.12
+quant_composite_score: 65.06
 market_cap: 1096080391.0
 execution_sweet_spot: false
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -19,8 +19,8 @@ tags:
   - etf/qtum
   - mcap/small
   - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: f97df8925ffd6a33e130af88ca47b5f334f63dc3889a956f85af42eeb03277b8
+  - gate/note_low_liq
+wiki_state_hash: 463a6b0065cfbee288111311c9e7dc73317dbef0d27f4ab238fd7d2052269c14
 ---
 
 # Quantum Computing, Inc. (QUBT)
@@ -31,18 +31,18 @@ wiki_state_hash: f97df8925ffd6a33e130af88ca47b5f334f63dc3889a956f85af42eeb03277b
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 11.84 / 55.92 |
+| Net Score / Quant Composite | 30.12 / 65.06 |
 | Market Cap | $1.10B (Sweet Spot $2B-$80B: No) |
 | Price | 4.83 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.471 / 0.246 |
+| Bull / Bear Edge | 0.554 / 0.290 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.7373 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 20.83% / 2410 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

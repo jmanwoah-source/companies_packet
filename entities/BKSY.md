@@ -2,12 +2,12 @@
 ticker: BKSY
 name: "BlackSky Technology Inc."
 pillar: DEFENSE
-tier: NEUTRAL
-net_score: -32.34
-quant_composite_score: 33.83
+tier: WATCHLIST
+net_score: -68.39
+quant_composite_score: 15.81
 market_cap: 715169719.0
 execution_sweet_spot: false
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -19,9 +19,9 @@ tags:
   - etf/jedi
   - etf/shld
   - mcap/small
-  - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: 0228945861e7035aacff44127f4a780c637ce408d9ad52386960851745f899ff
+  - tier/watchlist
+  - gate/note_low_liq
+wiki_state_hash: c58adee5ff181f7e79d98ede0627781d26676afda56b3f0da8398ffd897f0480
 ---
 
 # BlackSky Technology Inc. (BKSY)
@@ -31,19 +31,19 @@ wiki_state_hash: 0228945861e7035aacff44127f4a780c637ce408d9ad52386960851745f899f
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -32.34 / 33.83 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -68.39 / 15.81 |
 | Market Cap | $715.2M (Sweet Spot $2B-$80B: No) |
 | Price | 17.40 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.119 / 0.753 |
+| Bull / Bear Edge | 0.157 / 0.867 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.8548 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 28.57% / 123 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

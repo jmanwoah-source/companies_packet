@@ -3,8 +3,8 @@ ticker: ETN
 name: "Eaton Corporation plc"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -58.82
-quant_composite_score: 20.59
+net_score: -57.45
+quant_composite_score: 21.28
 market_cap: 126619920000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -21,7 +21,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/normal
-wiki_state_hash: b698441c43726e76fe442c22616e55844ddfc8b79f52351c3ba4235f467ba5ab
+wiki_state_hash: 3309af8d869317e370780aa6b3773f9d06b4f6dd08323a4af3cd230eef8ea145
 ---
 
 # Eaton Corporation plc (ETN)
@@ -32,12 +32,12 @@ wiki_state_hash: b698441c43726e76fe442c22616e55844ddfc8b79f52351c3ba4235f467ba5a
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -58.82 / 20.59 |
+| Net Score / Quant Composite | -57.45 / 21.28 |
 | Market Cap | $126.62B (Sweet Spot $2B-$80B: No) |
 | Price | 325.92 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.274 / 0.847 |
+| Bull / Bear Edge | 0.281 / 0.837 |
 
 ## 45-DTE Options Surface
 
@@ -45,7 +45,7 @@ wiki_state_hash: b698441c43726e76fe442c22616e55844ddfc8b79f52351c3ba4235f467ba5a
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.4501 / 0.7622 / 0.591 |
-| Primary 0.45d Spread / OI / DTE | 9.35% / 196 / 49 |
+| Primary 0.45d Spread / OI / DTE | 9.35% / 196 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1391 / N/A |
 | 25d Call Wing (Spread / OI) | 10.99% / 448.0 |
 | 25d Put Wing (Spread / OI) | 10.43% / 470.0 |

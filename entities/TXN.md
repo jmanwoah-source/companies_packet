@@ -2,9 +2,9 @@
 ticker: TXN
 name: "Texas Instruments Incorporated"
 pillar: SEMI_SUBSYSTEMS
-tier: WATCHLIST
-net_score: -79.8
-quant_composite_score: 10.1
+tier: NEUTRAL
+net_score: -11.55
+quant_composite_score: 44.23
 market_cap: 257546074500.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -21,10 +21,10 @@ tags:
   - etf/smh
   - etf/xsd
   - mcap/mega_corridor
-  - tier/watchlist
+  - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: f81ea128847e6bfa4f009b78ec83c1cff3b3e4302ac0e728c83c860ea47421d2
+wiki_state_hash: 0f6f886a3e60a45f0f7f43bf24eaca320a63eedb325f3762140b9cd9459714fd
 ---
 
 # Texas Instruments Incorporated (TXN)
@@ -34,13 +34,13 @@ wiki_state_hash: f81ea128847e6bfa4f009b78ec83c1cff3b3e4302ac0e728c83c860ea47421d
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -79.80 / 10.10 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -11.55 / 44.23 |
 | Market Cap | $257.55B (Sweet Spot $2B-$80B: No) |
 | Price | 281.85 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.126 / 1.054 |
+| Bull / Bear Edge | 0.484 / 0.583 |
 
 ## 45-DTE Options Surface
 
@@ -48,7 +48,7 @@ wiki_state_hash: f81ea128847e6bfa4f009b78ec83c1cff3b3e4302ac0e728c83c860ea47421d
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.4767 / 0.7344 / 0.649 |
-| Primary 0.45d Spread / OI / DTE | 16.49% / 723 / 49 |
+| Primary 0.45d Spread / OI / DTE | 16.49% / 723 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1833 / N/A |
 | 25d Call Wing (Spread / OI) | 28.57% / 4103.0 |
 | 25d Put Wing (Spread / OI) | 20.20% / 1011.0 |

@@ -3,11 +3,11 @@ ticker: QNT
 name: "Quantinuum Inc. Class A Common Stock"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -21.56
-quant_composite_score: 39.22
+net_score: -51.73
+quant_composite_score: 24.13
 market_cap: 8957742549.0
 execution_sweet_spot: true
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -20,8 +20,8 @@ tags:
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: cbfa5437491c74da90bde019a2aaa8a117e87da8b05910dabec5c3f895bec674
+  - gate/note_low_liq
+wiki_state_hash: e8b6cde4331ceb08e593cbc204f8e48c4a06c241495287d6b2f155d9ae2a5fdb
 ---
 
 # Quantinuum Inc. Class A Common Stock (QNT)
@@ -32,18 +32,18 @@ wiki_state_hash: cbfa5437491c74da90bde019a2aaa8a117e87da8b05910dabec5c3f895bec67
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -21.56 / 39.22 |
+| Net Score / Quant Composite | -51.73 / 24.13 |
 | Market Cap | $8.96B (Sweet Spot $2B-$80B: Yes) |
 | Price | 34.02 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.202 / 0.616 |
+| Bull / Bear Edge | 0.237 / 0.724 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.9154 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 44.63% / 6 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

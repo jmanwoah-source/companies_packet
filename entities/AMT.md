@@ -3,8 +3,8 @@ ticker: AMT
 name: "American Tower Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -50.39
-quant_composite_score: 24.81
+net_score: -37.98
+quant_composite_score: 31.01
 market_cap: 85763876520.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -21,7 +21,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 971c43db16e49ddd4f5e54da6845a3f91b3d8672dad32eea0a095de8c2d3da11
+wiki_state_hash: 9df7d1a684272701729d5b518d6143721d15d1e97f07733df1f0767865c10ead
 ---
 
 # American Tower Corporation (AMT)
@@ -32,12 +32,12 @@ wiki_state_hash: 971c43db16e49ddd4f5e54da6845a3f91b3d8672dad32eea0a095de8c2d3da1
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -50.39 / 24.81 |
+| Net Score / Quant Composite | -37.98 / 31.01 |
 | Market Cap | $85.76B (Sweet Spot $2B-$80B: No) |
 | Price | 184.93 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.353 / 0.825 |
+| Bull / Bear Edge | 0.415 / 0.755 |
 
 ## 45-DTE Options Surface
 
@@ -45,7 +45,7 @@ wiki_state_hash: 971c43db16e49ddd4f5e54da6845a3f91b3d8672dad32eea0a095de8c2d3da1
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.2485 / 0.2903 / 0.856 |
-| Primary 0.45d Spread / OI / DTE | 8.82% / 444 / 49 |
+| Primary 0.45d Spread / OI / DTE | 8.82% / 444 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1630 / N/A |
 | 25d Call Wing (Spread / OI) | 21.14% / 656.0 |
 | 25d Put Wing (Spread / OI) | 13.64% / 1228.0 |

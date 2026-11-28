@@ -3,11 +3,11 @@ hub_type: pillar
 hub_id: HUB_PHYSICAL_AI_ROBOTICS
 pillar: PHYSICAL_AI_ROBOTICS
 benchmark: ROBO
-entity_count: 22
+entity_count: 19
 tags:
   - hub/pillar
   - pillar/physical_ai_robotics
-wiki_state_hash: 1df0cc2bab777e1fd700a74cceb4bc02e3fbbdc1194e72664a9696d1e7f31465
+wiki_state_hash: b54b87fde74d49429567a0d7985d947b41e32cd453cc68b5d6b62e1d3a2c133f
 ---
 
 # Physical AI & Robotics (HUB_PHYSICAL_AI_ROBOTICS)
@@ -22,36 +22,34 @@ wiki_state_hash: 1df0cc2bab777e1fd700a74cceb4bc02e3fbbdc1194e72664a9696d1e7f3146
 
 | Ticker | Net Score | Gate | Liquidity | Sweet Spot |
 |---|---|---|---|---|
-| [[ISRG]] | 65.35 | APPROVED | NORMAL | No |
+| [[OCTV]] | 78.52 | NOTE_CONVEXITY | THIN_RISK | Yes |
+| [[CGNX]] | 73.44 | NOTE_CONVEXITY | THIN_RISK | Yes |
 
 ## MIRAGE_SHORT Setups
 
 | Ticker | Net Score | Gate | Liquidity | Sweet Spot |
 |---|---|---|---|---|
-| [[XPEV]] | -86.12 | APPROVED | NORMAL | Yes |
-| [[OUST]] | -85.40 | APPROVED | NORMAL | Yes |
+| [[XPEV]] | -85.62 | APPROVED | NORMAL | Yes |
+| [[OUST]] | -84.32 | APPROVED | NORMAL | Yes |
 
-## All Entities (22)
+## All Entities (19)
 
-- [[AMBA]] — NEUTRAL (net 0.62, REJECTED_CONVEXITY)
-- [[CGNX]] — NEUTRAL (net 20.27, REJECTED_CONVEXITY)
-- [[COHR]] — WATCHLIST (net -77.24, APPROVED)
-- [[DE]] — NEUTRAL (net -22.91, REJECTED_LIQUIDITY)
-- [[GMED]] — EMERGING_EDGE (net 38.42, REJECTED_LIQUIDITY)
-- [[GXO]] — NEUTRAL (net -3.37, REJECTED_LIQUIDITY)
-- [[ILMN]] — NEUTRAL (net -2.81, APPROVED)
-- [[IPGP]] — NEUTRAL (net 16.42, REJECTED_LIQUIDITY)
-- [[ISRG]] — GOLDEN (net 65.35, APPROVED)
-- [[JBTM]] — NEUTRAL (net 27.78, REJECTED_LIQUIDITY)
-- [[JOBY]] — NEUTRAL (net -15.22, REJECTED_CONVEXITY)
-- [[NDSN]] — EMERGING_EDGE (net 34.31, REJECTED_LIQUIDITY)
-- [[NOVT]] — NEUTRAL (net -26.65, REJECTED_LIQUIDITY)
-- [[OCTV]] — EMERGING_EDGE (net 34.97, REJECTED_CONVEXITY)
-- [[ONDS]] — NEUTRAL (net -19.49, APPROVED)
-- [[OUST]] — MIRAGE_SHORT (net -85.40, APPROVED)
-- [[ROK]] — NEUTRAL (net 8.57, REJECTED_CONVEXITY)
-- [[SERV]] — NEUTRAL (net -19.09, REJECTED_CONVEXITY)
-- [[SSYS]] — NEUTRAL (net -33.89, REJECTED_CONVEXITY)
-- [[SYM]] — EMERGING_EDGE (net 46.07, APPROVED)
-- [[XPEV]] — MIRAGE_SHORT (net -86.12, APPROVED)
-- [[ZBRA]] — NEUTRAL (net -11.30, REJECTED_LIQUIDITY)
+- [[AMBA]] — NEUTRAL (net 21.05, NOTE_CONVEXITY)
+- [[CGNX]] — GOLDEN (net 73.44, NOTE_CONVEXITY)
+- [[COHR]] — NEUTRAL (net -58.21, APPROVED)
+- [[DE]] — WATCHLIST (net -70.29, NOTE_LOW_LIQ)
+- [[GXO]] — NEUTRAL (net -2.79, NOTE_LOW_LIQ)
+- [[IPGP]] — EMERGING_EDGE (net 51.97, NOTE_LOW_LIQ)
+- [[JBTM]] — EMERGING_EDGE (net 67.36, NOTE_LOW_LIQ)
+- [[JOBY]] — NEUTRAL (net -26.29, NOTE_CONVEXITY)
+- [[NDSN]] — EMERGING_EDGE (net 65.34, NOTE_LOW_LIQ)
+- [[NOVT]] — NEUTRAL (net -55.91, NOTE_LOW_LIQ)
+- [[OCTV]] — GOLDEN (net 78.52, NOTE_CONVEXITY)
+- [[ONDS]] — NEUTRAL (net 13.65, APPROVED)
+- [[OUST]] — MIRAGE_SHORT (net -84.32, APPROVED)
+- [[ROK]] — NEUTRAL (net 32.24, NOTE_CONVEXITY)
+- [[SERV]] — NEUTRAL (net -37.15, NOTE_CONVEXITY)
+- [[SSYS]] — WATCHLIST (net -63.66, NOTE_CONVEXITY)
+- [[SYM]] — EMERGING_EDGE (net 55.42, APPROVED)
+- [[XPEV]] — MIRAGE_SHORT (net -85.62, APPROVED)
+- [[ZBRA]] — NEUTRAL (net -14.75, NOTE_LOW_LIQ)

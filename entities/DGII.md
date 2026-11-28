@@ -2,12 +2,12 @@
 ticker: DGII
 name: "Digi International Inc."
 pillar: ENERGY_MATERIALS
-tier: NEUTRAL
-net_score: 18.45
-quant_composite_score: 59.22
+tier: EMERGING_EDGE
+net_score: 42.37
+quant_composite_score: 71.19
 market_cap: 2122317983.0
 execution_sweet_spot: true
-options_gate: "REJECTED_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -19,9 +19,9 @@ tags:
   - etf/grid
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/rejected_convexity
-wiki_state_hash: d3aed7927555bcd0cd5c12019f24576b43084be8b1193a5228252f55a90379e1
+  - tier/emerging_edge
+  - gate/note_convexity
+wiki_state_hash: 400e62669128ef2ba9028cc8c3f12c456e812b0f8db3e05a076537c2592b3625
 ---
 
 # Digi International Inc. (DGII)
@@ -31,19 +31,19 @@ wiki_state_hash: d3aed7927555bcd0cd5c12019f24576b43084be8b1193a5228252f55a90379e
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 18.45 / 59.22 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 42.37 / 71.19 |
 | Market Cap | $2.12B (Sweet Spot $2B-$80B: Yes) |
 | Price | 55.75 |
-| Options Gate / Structure | REJECTED_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.525 / 0.172 |
+| Bull / Bear Edge | 0.605 / 0.220 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_CONVEXITY / NO_DATA |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

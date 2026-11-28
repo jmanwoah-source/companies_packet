@@ -3,11 +3,11 @@ ticker: TLS
 name: "Telos Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -16.92
-quant_composite_score: 41.54
+net_score: -18.58
+quant_composite_score: 40.71
 market_cap: 631648470.0
 execution_sweet_spot: false
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -19,8 +19,8 @@ tags:
   - etf/jedi
   - mcap/small
   - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: 37331a1c5a37e61307cdabc2ee5c2a50fdbf67cccb2ed01ca16094db9c72944b
+  - gate/note_low_liq
+wiki_state_hash: d17dae859bebae71ff2fd8394ef45a2260758b4732eeefe347ac783fb3cb7f36
 ---
 
 # Telos Corporation (TLS)
@@ -31,18 +31,18 @@ wiki_state_hash: 37331a1c5a37e61307cdabc2ee5c2a50fdbf67cccb2ed01ca16094db9c72944
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -16.92 / 41.54 |
+| Net Score / Quant Composite | -18.58 / 40.71 |
 | Market Cap | $631.6M (Sweet Spot $2B-$80B: No) |
 | Price | 8.59 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.263 / 0.586 |
+| Bull / Bear Edge | 0.411 / 0.571 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.9138 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 81.48% / 41 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

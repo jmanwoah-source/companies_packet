@@ -3,8 +3,8 @@ ticker: XPEV
 name: "XPeng Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: MIRAGE_SHORT
-net_score: -86.12
-quant_composite_score: 6.94
+net_score: -85.62
+quant_composite_score: 7.19
 market_cap: 8816068561.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 5f7b8a1adb1487a71aa59ee8430d6a8ec39241522726a46fffdf8113ab3ac13b
+wiki_state_hash: 6ed040d7afc1b50dd7b77f43b8cd33236995babfbd156dff4a5c4211f88f7a96
 ---
 
 # XPeng Inc. (XPEV)
@@ -33,12 +33,12 @@ wiki_state_hash: 5f7b8a1adb1487a71aa59ee8430d6a8ec39241522726a46fffdf8113ab3ac13
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -86.12 / 6.94 |
+| Net Score / Quant Composite | -85.62 / 7.19 |
 | Market Cap | $8.82B (Sweet Spot $2B-$80B: Yes) |
 | Price | 9.28 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.049 / 1.153 |
+| Bull / Bear Edge | 0.057 / 1.144 |
 
 ## 45-DTE Options Surface
 
@@ -46,7 +46,7 @@ wiki_state_hash: 5f7b8a1adb1487a71aa59ee8430d6a8ec39241522726a46fffdf8113ab3ac13
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.5437 / 0.7548 / 0.720 |
-| Primary 0.45d Spread / OI / DTE | 10.31% / 7891 / 49 |
+| Primary 0.45d Spread / OI / DTE | 10.31% / 7891 / 48 |
 | 25d Skew Norm / 5d Delta | 0.0953 / N/A |
 | 25d Call Wing (Spread / OI) | 16.67% / 6683.0 |
 | 25d Put Wing (Spread / OI) | 49.06% / 1903.0 |

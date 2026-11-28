@@ -22,7 +22,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/tight
-wiki_state_hash: f98f27de2f099b171f8630751a76da2093c001c18a677d9ec3de6711dbf46d32
+wiki_state_hash: 08110163e66263ed63798bde061ea649556a32f150096f7e3ab9997722c248d6
 ---
 
 # CoreWeave, Inc. Class A Common Stock (CRWV)
@@ -46,7 +46,7 @@ wiki_state_hash: f98f27de2f099b171f8630751a76da2093c001c18a677d9ec3de6711dbf46d3
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 1.0499 / 1.5861 / 0.662 |
-| Primary 0.45d Spread / OI / DTE | 4.26% / 6488 / 49 |
+| Primary 0.45d Spread / OI / DTE | 4.26% / 6488 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1553 / N/A |
 | 25d Call Wing (Spread / OI) | 4.16% / 25973.0 |
 | 25d Put Wing (Spread / OI) | 3.77% / 4361.0 |

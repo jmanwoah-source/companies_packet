@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: 87293dc5110dc0adf74307b66b519abbfc76a3f44c5d1cd55da21ccd409b2550
+wiki_state_hash: b214d60407be1e5c34821fb0b84cd62cb897f7a08acf29a4c83a038c0a30f0df
 ---
 
 # Nokia Oyj (NOK)
@@ -46,7 +46,7 @@ wiki_state_hash: 87293dc5110dc0adf74307b66b519abbfc76a3f44c5d1cd55da21ccd409b255
 |---|---|
 | Status / Conv Flag | APPROVED / RICH_VOL |
 | IV 45d / RV 20d / Vol Ratio | 0.5704 / 0.4154 / 1.373 |
-| Primary 0.45d Spread / OI / DTE | 4.26% / 6890 / 49 |
+| Primary 0.45d Spread / OI / DTE | 4.26% / 6890 / 48 |
 | 25d Skew Norm / 5d Delta | 0.0680 / N/A |
 | 25d Call Wing (Spread / OI) | 10.53% / 29555.0 |
 | 25d Put Wing (Spread / OI) | 5.41% / 25477.0 |

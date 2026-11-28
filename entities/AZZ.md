@@ -2,12 +2,12 @@
 ticker: AZZ
 name: "AZZ Inc."
 pillar: ENERGY_MATERIALS
-tier: NEUTRAL
-net_score: 25.27
-quant_composite_score: 62.63
+tier: EMERGING_EDGE
+net_score: 60.01
+quant_composite_score: 80.01
 market_cap: 3825629980.0
 execution_sweet_spot: true
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -19,9 +19,9 @@ tags:
   - etf/grid
   - mcap/mid
   - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: 2d4c5039c5bdd1166006bfadd57a185a00cb9c57128e1a0945e5f5e3c1a17bd9
+  - tier/emerging_edge
+  - gate/note_low_liq
+wiki_state_hash: 45418fac9162a93d26b5ed145545227792100dbd9a7550aac4fee9176f50daad
 ---
 
 # AZZ Inc. (AZZ)
@@ -31,19 +31,19 @@ wiki_state_hash: 2d4c5039c5bdd1166006bfadd57a185a00cb9c57128e1a0945e5f5e3c1a17bd
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 25.27 / 62.63 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 60.01 / 80.01 |
 | Market Cap | $3.83B (Sweet Spot $2B-$80B: Yes) |
 | Price | 127.85 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.582 / 0.094 |
+| Bull / Bear Edge | 0.691 / 0.102 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.4386 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 51.85% / 0 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

@@ -3,8 +3,8 @@ ticker: ADI
 name: "Analog Devices, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 14.68
-quant_composite_score: 57.34
+net_score: 9.53
+quant_composite_score: 54.77
 market_cap: 167006038898.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -24,7 +24,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: b828c90afec6ccdf841454106c976c1eab0bfc6763ad7859a34a6f8bf2e11297
+wiki_state_hash: 2b49c3a47548984dd0766aa2cc3e9c41191064f6bb92087703c85571307648be
 ---
 
 # Analog Devices, Inc. (ADI)
@@ -35,12 +35,12 @@ wiki_state_hash: b828c90afec6ccdf841454106c976c1eab0bfc6763ad7859a34a6f8bf2e1129
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 14.68 / 57.34 |
+| Net Score / Quant Composite | 9.53 / 54.77 |
 | Market Cap | $167.01B (Sweet Spot $2B-$80B: No) |
 | Price | 346.00 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.644 / 0.518 |
+| Bull / Bear Edge | 0.624 / 0.543 |
 
 ## 45-DTE Options Surface
 
@@ -48,7 +48,7 @@ wiki_state_hash: b828c90afec6ccdf841454106c976c1eab0bfc6763ad7859a34a6f8bf2e1129
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.4461 / 0.7716 / 0.578 |
-| Primary 0.45d Spread / OI / DTE | 15.30% / 189 / 49 |
+| Primary 0.45d Spread / OI / DTE | 15.30% / 189 / 48 |
 | 25d Skew Norm / 5d Delta | 0.2937 / N/A |
 | 25d Call Wing (Spread / OI) | 27.91% / 401.0 |
 | 25d Put Wing (Spread / OI) | 16.67% / 487.0 |

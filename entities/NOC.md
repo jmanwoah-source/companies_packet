@@ -23,7 +23,7 @@ tags:
   - tier/emerging_edge
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: d79ede017aaa446097ef48daaac7d1058fd83b30229e6e3d8f8ac83db355fd28
+wiki_state_hash: ff8030098f28b577119714497da3108e0fb99ee183e9bc10dca29dd1daa2bc72
 ---
 
 # Northrop Grumman Corporation (NOC)
@@ -47,7 +47,7 @@ wiki_state_hash: d79ede017aaa446097ef48daaac7d1058fd83b30229e6e3d8f8ac83db355fd2
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
 | IV 45d / RV 20d / Vol Ratio | 0.2499 / 0.2653 / 0.942 |
-| Primary 0.45d Spread / OI / DTE | 17.51% / 105 / 49 |
+| Primary 0.45d Spread / OI / DTE | 17.51% / 105 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1921 / N/A |
 | 25d Call Wing (Spread / OI) | 27.16% / 209.0 |
 | 25d Put Wing (Spread / OI) | 61.31% / 2.0 |

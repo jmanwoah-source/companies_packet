@@ -2,12 +2,12 @@
 ticker: VOYG
 name: "Voyager Technologies, Inc."
 pillar: DEFENSE
-tier: NEUTRAL
-net_score: -34.77
-quant_composite_score: 32.62
+tier: WATCHLIST
+net_score: -75.56
+quant_composite_score: 12.22
 market_cap: 1094119285.0
 execution_sweet_spot: false
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -18,9 +18,9 @@ tags:
   - pillar/defense
   - etf/shld
   - mcap/small
-  - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: 23df6b99da7309d3736ec641727cfb7d9b6f50413947cf06a4cbcf2926592d62
+  - tier/watchlist
+  - gate/note_low_liq
+wiki_state_hash: 6a4c8157985e888de2396ff6df2beda9a2b7bcb0d1c612dd2cb2ce3941b45999
 ---
 
 # Voyager Technologies, Inc. (VOYG)
@@ -30,19 +30,19 @@ wiki_state_hash: 23df6b99da7309d3736ec641727cfb7d9b6f50413947cf06a4cbcf2926592d6
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -34.77 / 32.62 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -75.56 / 12.22 |
 | Market Cap | $1.09B (Sweet Spot $2B-$80B: No) |
 | Price | 19.42 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.096 / 0.781 |
+| Bull / Bear Edge | 0.098 / 0.936 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.9519 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 47.62% / 27 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

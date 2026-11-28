@@ -3,8 +3,8 @@ ticker: HON
 name: "Honeywell International Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 19.98
-quant_composite_score: 59.99
+net_score: 19.04
+quant_composite_score: 59.52
 market_cap: 72510074193.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -23,7 +23,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 03b2314b0897c3acef8091819d0702b936ea45b0832162eaf70e1b5f7f092932
+wiki_state_hash: 8413d98ce5c8b87ae1b4f5c685a2450a88ebc1cc802493616a6df8cf28964a80
 ---
 
 # Honeywell International Inc. (HON)
@@ -34,12 +34,12 @@ wiki_state_hash: 03b2314b0897c3acef8091819d0702b936ea45b0832162eaf70e1b5f7f09293
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 19.98 / 59.99 |
+| Net Score / Quant Composite | 19.04 / 59.52 |
 | Market Cap | $72.51B (Sweet Spot $2B-$80B: Yes) |
 | Price | 228.48 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.596 / 0.424 |
+| Bull / Bear Edge | 0.592 / 0.428 |
 
 ## 45-DTE Options Surface
 
@@ -47,7 +47,7 @@ wiki_state_hash: 03b2314b0897c3acef8091819d0702b936ea45b0832162eaf70e1b5f7f09293
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.2956 / 0.3661 / 0.807 |
-| Primary 0.45d Spread / OI / DTE | 13.61% / 1320 / 49 |
+| Primary 0.45d Spread / OI / DTE | 13.61% / 1320 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1353 / N/A |
 | 25d Call Wing (Spread / OI) | 20.83% / 1082.0 |
 | 25d Put Wing (Spread / OI) | 18.75% / 799.0 |

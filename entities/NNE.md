@@ -2,12 +2,12 @@
 ticker: NNE
 name: "Nano Nuclear Energy Inc."
 pillar: ENERGY_MATERIALS
-tier: NEUTRAL
-net_score: 30.0
-quant_composite_score: 65.0
+tier: EMERGING_EDGE
+net_score: 68.1
+quant_composite_score: 84.05
 market_cap: 512280313.0
 execution_sweet_spot: false
-options_gate: "BLOCKED_EARNINGS"
+options_gate: "NOTE_EARNINGS"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -18,9 +18,9 @@ tags:
   - pillar/energy_materials
   - etf/ura
   - mcap/small
-  - tier/neutral
-  - gate/blocked_earnings
-wiki_state_hash: 130e2d798fecaa4b7d29a0498d8b861fdae6c87a3d709f6e15ef39af6d9c48df
+  - tier/emerging_edge
+  - gate/note_earnings
+wiki_state_hash: 677079d066a0adfdea50084a322e15026bb91e8868541eaac36fe571fc740434
 ---
 
 # Nano Nuclear Energy Inc. (NNE)
@@ -30,19 +30,19 @@ wiki_state_hash: 130e2d798fecaa4b7d29a0498d8b861fdae6c87a3d709f6e15ef39af6d9c48d
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 30.00 / 65.00 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 68.10 / 84.05 |
 | Market Cap | $512.3M (Sweet Spot $2B-$80B: No) |
 | Price | 9.54 |
-| Options Gate / Structure | BLOCKED_EARNINGS / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.627 / 0.031 |
+| Bull / Bear Edge | 0.740 / 0.034 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.8209 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 56.41% / 920 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

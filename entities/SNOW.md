@@ -2,12 +2,12 @@
 ticker: SNOW
 name: "Snowflake Inc."
 pillar: NEXTGEN_COMPUTE
-tier: NEUTRAL
-net_score: -30.0
-quant_composite_score: 35.0
+tier: WATCHLIST
+net_score: -66.04
+quant_composite_score: 16.98
 market_cap: 97475112000.0
 execution_sweet_spot: false
-options_gate: "BLOCKED_EARNINGS"
+options_gate: "NOTE_EARNINGS"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "NORMAL"
@@ -18,10 +18,10 @@ tags:
   - pillar/nextgen_compute
   - etf/qtum
   - mcap/mega_corridor
-  - tier/neutral
-  - gate/blocked_earnings
+  - tier/watchlist
+  - gate/note_earnings
   - liquidity/normal
-wiki_state_hash: f82355ff5b628ed52b00c4fd3cfe5ad4e729f6f9b14a74f72e7dd0446cff7209
+wiki_state_hash: cb861e0aef3ecc836f80bd4db17a3525c61a67d68d13161effea64fe08a079e6
 ---
 
 # Snowflake Inc. (SNOW)
@@ -31,11 +31,11 @@ wiki_state_hash: f82355ff5b628ed52b00c4fd3cfe5ad4e729f6f9b14a74f72e7dd0446cff720
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -30.00 / 35.00 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -66.04 / 16.98 |
 | Market Cap | $97.48B (Sweet Spot $2B-$80B: No) |
 | Price | 276.29 |
-| Options Gate / Structure | BLOCKED_EARNINGS / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
 | Bull / Bear Edge | 0.158 / 0.833 |
 
@@ -45,7 +45,7 @@ wiki_state_hash: f82355ff5b628ed52b00c4fd3cfe5ad4e729f6f9b14a74f72e7dd0446cff720
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
 | IV 45d / RV 20d / Vol Ratio | 0.6506 / 0.6309 / 1.031 |
-| Primary 0.45d Spread / OI / DTE | 11.27% / 2980 / 49 |
+| Primary 0.45d Spread / OI / DTE | 11.27% / 2980 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1328 / N/A |
 | 25d Call Wing (Spread / OI) | 17.30% / 1261.0 |
 | 25d Put Wing (Spread / OI) | 7.07% / 4903.0 |

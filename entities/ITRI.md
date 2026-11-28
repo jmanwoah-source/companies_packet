@@ -3,11 +3,11 @@ ticker: ITRI
 name: "Itron, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -12.79
-quant_composite_score: 43.61
+net_score: -32.73
+quant_composite_score: 33.64
 market_cap: 4521130032.0
 execution_sweet_spot: true
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -20,8 +20,8 @@ tags:
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: b6bbf18e0ff0ebbc931d1aab4d4ad246295313c11190c487b00d42f78fb2058c
+  - gate/note_low_liq
+wiki_state_hash: 757da461b308bbc928b6073ebcfc6383bc89cf0bacce9fe1506e0a42c3c2c3b5
 ---
 
 # Itron, Inc. (ITRI)
@@ -32,18 +32,18 @@ wiki_state_hash: b6bbf18e0ff0ebbc931d1aab4d4ad246295313c11190c487b00d42f78fb2058
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -12.79 / 43.61 |
+| Net Score / Quant Composite | -32.73 / 33.64 |
 | Market Cap | $4.52B (Sweet Spot $2B-$80B: Yes) |
 | Price | 103.08 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.274 / 0.517 |
+| Bull / Bear Edge | 0.321 / 0.610 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.3204 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 23.81% / 2 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

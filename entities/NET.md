@@ -21,7 +21,7 @@ tags:
   - tier/mirage_short
   - gate/approved
   - liquidity/normal
-wiki_state_hash: 6047d8cb477a72d0561972f8575573920e07b14c902ff224f447f77ac33734aa
+wiki_state_hash: 2d2c4ed342c509f011bf38abcf140c6a57aa5005dc024d88eb875b1d2ce7fbb9
 ---
 
 # Cloudflare, Inc. (NET)
@@ -45,7 +45,7 @@ wiki_state_hash: 6047d8cb477a72d0561972f8575573920e07b14c902ff224f447f77ac33734a
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.6483 / 0.9204 / 0.704 |
-| Primary 0.45d Spread / OI / DTE | 11.00% / 1130 / 49 |
+| Primary 0.45d Spread / OI / DTE | 11.00% / 1130 / 48 |
 | 25d Skew Norm / 5d Delta | 0.2016 / N/A |
 | 25d Call Wing (Spread / OI) | 16.62% / 922.0 |
 | 25d Put Wing (Spread / OI) | 14.38% / 902.0 |

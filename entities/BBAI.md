@@ -3,11 +3,11 @@ ticker: BBAI
 name: "BigBear.ai Holdings, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -8.84
-quant_composite_score: 45.58
+net_score: -3.84
+quant_composite_score: 48.08
 market_cap: 818364627.0
 execution_sweet_spot: false
-options_gate: "REJECTED_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -19,8 +19,8 @@ tags:
   - etf/shld
   - mcap/small
   - tier/neutral
-  - gate/rejected_convexity
-wiki_state_hash: 3cd971116e6f904378c35750bd5b952e9dc4176b4df794a26d050ec00ff3576e
+  - gate/note_convexity
+wiki_state_hash: b5d5d55a82e84d5b4b364a6ddd460667efef27e1fd2d1c2ad68a5f002b4ea1c8
 ---
 
 # BigBear.ai Holdings, Inc. (BBAI)
@@ -31,18 +31,18 @@ wiki_state_hash: 3cd971116e6f904378c35750bd5b952e9dc4176b4df794a26d050ec00ff3576
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -8.84 / 45.58 |
+| Net Score / Quant Composite | -3.84 / 48.08 |
 | Market Cap | $818.4M (Sweet Spot $2B-$80B: No) |
 | Price | 1.70 |
-| Options Gate / Structure | REJECTED_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.335 / 0.502 |
+| Bull / Bear Edge | 0.469 / 0.502 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_CONVEXITY / NO_DATA |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

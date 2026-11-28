@@ -3,8 +3,8 @@ ticker: LRCX
 name: "Lam Research Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: GOLDEN
-net_score: 61.25
-quant_composite_score: 80.63
+net_score: 70.02
+quant_composite_score: 85.01
 market_cap: 240702759990.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/golden
   - gate/approved
   - liquidity/tight
-wiki_state_hash: db06e6f81be775edd0a9e2a7901d3b0aa57da0bd5f35f86b6faa66fd04165c58
+wiki_state_hash: 7d085c62cbeae38c581471d3d638c45e50329ab3b9e13960415b6b5e63fa062c
 ---
 
 # Lam Research Corporation (LRCX)
@@ -33,12 +33,12 @@ wiki_state_hash: db06e6f81be775edd0a9e2a7901d3b0aa57da0bd5f35f86b6faa66fd04165c5
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | GOLDEN |
-| Net Score / Quant Composite | 61.25 / 80.63 |
+| Net Score / Quant Composite | 70.02 / 85.01 |
 | Market Cap | $240.70B (Sweet Spot $2B-$80B: No) |
 | Price | 192.69 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.788 / 0.182 |
+| Bull / Bear Edge | 0.845 / 0.108 |
 
 ## 45-DTE Options Surface
 
@@ -46,7 +46,7 @@ wiki_state_hash: db06e6f81be775edd0a9e2a7901d3b0aa57da0bd5f35f86b6faa66fd04165c5
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.7082 / 1.1375 / 0.623 |
-| Primary 0.45d Spread / OI / DTE | 3.34% / 824 / 49 |
+| Primary 0.45d Spread / OI / DTE | 3.34% / 824 / 48 |
 | 25d Skew Norm / 5d Delta | 0.2052 / N/A |
 | 25d Call Wing (Spread / OI) | 7.02% / 4305.0 |
 | 25d Put Wing (Spread / OI) | 7.00% / 897.0 |
@@ -63,5 +63,5 @@ wiki_state_hash: db06e6f81be775edd0a9e2a7901d3b0aa57da0bd5f35f86b6faa66fd04165c5
 | As-Of / Direction | 2026-11-28 / CALL |
 | Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
 | 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | No bull traps found. Strong balance sheet (Z=16.29) and fundamentals (F=7). Risks are standard cyclical/tech adoption, not structural failures. |
-| Tribunal Summary | Thesis holds. Fortress balance sheet and strong fundamentals mitigate standard semi-cycle risks. No hidden dilution, churn, or inventory bloat detected in the provided 10-K corpus. |
+| Primary Risk | No bull traps detected. Strong financials, no customer concentration data, no inventory stall, no dilution. |
+| Tribunal Summary | Clean CALL setup. LRCX exhibits fortress balance sheet and strong fundamentals. No material red flags like dilution, churn, or inventory stalls. Standard semi cyclicality is the only headwind. |

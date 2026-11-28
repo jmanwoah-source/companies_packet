@@ -3,11 +3,11 @@ ticker: AES
 name: "The AES Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -21.13
-quant_composite_score: 39.43
+net_score: -49.79
+quant_composite_score: 25.11
 market_cap: 10724876810.0
 execution_sweet_spot: true
-options_gate: "REJECTED_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -20,8 +20,8 @@ tags:
   - mcap/large
   - mcap/sweet_spot_2b_80b
   - tier/neutral
-  - gate/rejected_convexity
-wiki_state_hash: 47bbd939f4854e05da02e36681b93828672e6f876b91487f5b98fda6d1dc1f21
+  - gate/note_convexity
+wiki_state_hash: 6d8a68edc21d1cb5aa7d950dd74fa8b3e544ca7190869bd74b40e6a488e58a79
 ---
 
 # The AES Corporation (AES)
@@ -32,18 +32,18 @@ wiki_state_hash: 47bbd939f4854e05da02e36681b93828672e6f876b91487f5b98fda6d1dc1f2
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -21.13 / 39.43 |
+| Net Score / Quant Composite | -49.79 / 25.11 |
 | Market Cap | $10.72B (Sweet Spot $2B-$80B: Yes) |
 | Price | 15.03 |
-| Options Gate / Structure | REJECTED_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.205 / 0.611 |
+| Bull / Bear Edge | 0.247 / 0.711 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_CONVEXITY / NO_DATA |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

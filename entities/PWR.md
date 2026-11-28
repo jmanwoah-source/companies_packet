@@ -3,8 +3,8 @@ ticker: PWR
 name: "Quanta Services, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -46.28
-quant_composite_score: 26.86
+net_score: -46.34
+quant_composite_score: 26.83
 market_cap: 87483066200.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -21,7 +21,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: 51545490f118a25765e56660e3a7892a881fdaed6bab48e7ebff2f5e7d399648
+wiki_state_hash: 9170a51930539fcf6d17e87f07b296ac1c1fc6e9a3099b3559f95045366f83d4
 ---
 
 # Quanta Services, Inc. (PWR)
@@ -32,7 +32,7 @@ wiki_state_hash: 51545490f118a25765e56660e3a7892a881fdaed6bab48e7ebff2f5e7d39964
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -46.28 / 26.86 |
+| Net Score / Quant Composite | -46.34 / 26.83 |
 | Market Cap | $87.48B (Sweet Spot $2B-$80B: No) |
 | Price | 580.60 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
@@ -45,7 +45,7 @@ wiki_state_hash: 51545490f118a25765e56660e3a7892a881fdaed6bab48e7ebff2f5e7d39964
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.5248 / 0.9376 / 0.560 |
-| Primary 0.45d Spread / OI / DTE | 17.31% / 607 / 49 |
+| Primary 0.45d Spread / OI / DTE | 17.31% / 607 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1580 / N/A |
 | 25d Call Wing (Spread / OI) | 18.82% / 2.0 |
 | 25d Put Wing (Spread / OI) | 10.98% / 2436.0 |

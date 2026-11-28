@@ -23,7 +23,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/tight
-wiki_state_hash: f4dcadf172f6b5422815a0cf64e361b9e3e7f15cdfd8ceeaf71834d99f2a7834
+wiki_state_hash: 6725556cae0be7940e5123a3699bdb81fd8b91b6cc32529d493006a2cb38781a
 ---
 
 # RTX Corporation (RTX)
@@ -47,7 +47,7 @@ wiki_state_hash: f4dcadf172f6b5422815a0cf64e361b9e3e7f15cdfd8ceeaf71834d99f2a783
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
 | IV 45d / RV 20d / Vol Ratio | 0.2741 / 0.2931 / 0.935 |
-| Primary 0.45d Spread / OI / DTE | 6.02% / 2462 / 49 |
+| Primary 0.45d Spread / OI / DTE | 6.02% / 2462 / 48 |
 | 25d Skew Norm / 5d Delta | 0.1014 / N/A |
 | 25d Call Wing (Spread / OI) | 14.29% / 3937.0 |
 | 25d Put Wing (Spread / OI) | 22.22% / 976.0 |

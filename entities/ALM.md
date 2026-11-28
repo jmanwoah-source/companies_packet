@@ -3,11 +3,11 @@ ticker: ALM
 name: "Almonty Industries Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -15.6
-quant_composite_score: 42.2
+net_score: -38.74
+quant_composite_score: 30.63
 market_cap: 2082666280.0
 execution_sweet_spot: true
-options_gate: "REJECTED_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "NORMAL"
@@ -20,9 +20,9 @@ tags:
   - mcap/mid
   - mcap/sweet_spot_2b_80b
   - tier/neutral
-  - gate/rejected_convexity
+  - gate/note_convexity
   - liquidity/normal
-wiki_state_hash: 1e40da9b83cf8ef30f11aa6c3b1d7e8aba10cf96b4e68047beed609f7f4661f4
+wiki_state_hash: 0a0954d7c71909c4dec118045030b009083edf40f421aee9ec2c403d834ebfdc
 ---
 
 # Almonty Industries Inc. (ALM)
@@ -33,18 +33,18 @@ wiki_state_hash: 1e40da9b83cf8ef30f11aa6c3b1d7e8aba10cf96b4e68047beed609f7f4661f
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -15.60 / 42.20 |
+| Net Score / Quant Composite | -38.74 / 30.63 |
 | Market Cap | $2.08B (Sweet Spot $2B-$80B: Yes) |
 | Price | 7.34 |
-| Options Gate / Structure | REJECTED_CONVEXITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / UNKNOWN |
-| Bull / Bear Edge | 0.251 / 0.548 |
+| Bull / Bear Edge | 0.296 / 0.643 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_CONVEXITY / NO_DATA |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.9083 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 11.76% / 89 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

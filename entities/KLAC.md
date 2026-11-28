@@ -2,12 +2,12 @@
 ticker: KLAC
 name: "KLA Corporation"
 pillar: SEMI_SUBSYSTEMS
-tier: NEUTRAL
-net_score: 11.68
-quant_composite_score: 55.84
+tier: EMERGING_EDGE
+net_score: 47.38
+quant_composite_score: 73.69
 market_cap: 183535288594.0
 execution_sweet_spot: false
-options_gate: "REJECTED_LIQUIDITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -19,9 +19,9 @@ tags:
   - etf/qtum
   - etf/smh
   - mcap/mega_corridor
-  - tier/neutral
-  - gate/rejected_liquidity
-wiki_state_hash: 24638b57c9cfd7c822ea8a5f30af887827aecde64856d898e64e2e1a9019c804
+  - tier/emerging_edge
+  - gate/note_low_liq
+wiki_state_hash: 8704d4d7da86301338efcb92cb9130aacde623495cedee3f03046c1b312ceca1
 ---
 
 # KLA Corporation (KLAC)
@@ -31,19 +31,19 @@ wiki_state_hash: 24638b57c9cfd7c822ea8a5f30af887827aecde64856d898e64e2e1a9019c80
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 11.68 / 55.84 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 47.38 / 73.69 |
 | Market Cap | $183.54B (Sweet Spot $2B-$80B: No) |
 | Price | 140.86 |
-| Options Gate / Structure | REJECTED_LIQUIDITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.470 / 0.248 |
+| Bull / Bear Edge | 0.627 / 0.189 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | REJECTED_LIQUIDITY / NO_DATA |
+| Status / Conv Flag | NOTE_LOW_LIQ / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | 0.6503 / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | 36.00% / 1068 / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |

@@ -3,8 +3,8 @@ ticker: ENPH
 name: "Enphase Energy, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 24.17
-quant_composite_score: 62.08
+net_score: 22.89
+quant_composite_score: 61.45
 market_cap: 2869890660.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -22,7 +22,7 @@ tags:
   - tier/neutral
   - gate/approved
   - liquidity/thin_risk
-wiki_state_hash: f24210cbb107b8beb389d177f001cb268ebe6ea5a753662a6dc4e5d8d942f67c
+wiki_state_hash: 1af0e855e1f9c00f56ef85297f8a60dee08ae942008a88fd8c19d3c60226386f
 ---
 
 # Enphase Energy, Inc. (ENPH)
@@ -33,12 +33,12 @@ wiki_state_hash: f24210cbb107b8beb389d177f001cb268ebe6ea5a753662a6dc4e5d8d942f67
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 24.17 / 62.08 |
+| Net Score / Quant Composite | 22.89 / 61.45 |
 | Market Cap | $2.87B (Sweet Spot $2B-$80B: Yes) |
 | Price | 21.69 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.612 / 0.403 |
+| Bull / Bear Edge | 0.607 / 0.409 |
 
 ## 45-DTE Options Surface
 
@@ -46,7 +46,7 @@ wiki_state_hash: f24210cbb107b8beb389d177f001cb268ebe6ea5a753662a6dc4e5d8d942f67
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
 | IV 45d / RV 20d / Vol Ratio | 0.7332 / 1.0420 / 0.704 |
-| Primary 0.45d Spread / OI / DTE | 15.76% / 577 / 49 |
+| Primary 0.45d Spread / OI / DTE | 15.76% / 577 / 48 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | 23.78% / 1483.0 |

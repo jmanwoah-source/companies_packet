@@ -3,23 +3,24 @@ ticker: ANET
 name: "Arista Networks, Inc."
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 46.16
-quant_composite_score: 73.08
+net_score: 47.71
+quant_composite_score: 73.86
 market_cap: 220753882000.0
 execution_sweet_spot: false
-options_gate: "UNSCANNED"
-conv_flag: null
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: null
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 tags:
   - pillar/ai_infra
   - mcap/mega_corridor
   - tier/emerging_edge
-  - gate/unscanned
-wiki_state_hash: c706a6462fc9c22c9b5336c9ebe0b0e7226fcaf1307ed2054a2d736a0c735f0b
+  - gate/approved
+  - liquidity/normal
+wiki_state_hash: 3d353949272775c671e469d343748283614943e21e176d782ff63ddc558fc200
 ---
 
 # Arista Networks, Inc. (ANET)
@@ -30,23 +31,23 @@ wiki_state_hash: c706a6462fc9c22c9b5336c9ebe0b0e7226fcaf1307ed2054a2d736a0c735f0
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 46.16 / 73.08 |
+| Net Score / Quant Composite | 47.71 / 73.86 |
 | Market Cap | $220.75B (Sweet Spot $2B-$80B: No) |
 | Price | 174.73 |
-| Options Gate / Structure | UNSCANNED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / N/A |
-| Bull / Bear Edge | 0.680 / 0.256 |
+| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.784 / 0.343 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | N/A / N/A |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5887 / 0.9773 / 0.602 |
+| Primary 0.45d Spread / OI / DTE | 9.31% / 766 / 48 |
+| 25d Skew Norm / 5d Delta | 0.1724 / N/A |
+| 25d Call Wing (Spread / OI) | 8.80% / 2034.0 |
+| 25d Put Wing (Spread / OI) | 9.52% / 1110.0 |
 
 ## Catalyst & Constituent ETFs
 
