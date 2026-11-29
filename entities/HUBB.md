@@ -14,13 +14,23 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -8.03
+s5_sv_pct: 62.51
+s5_dtc: 4.14
+s5_pc_vol: 0.714
+s5_em_5d_pct: 5.64
+s5_div: 0.072
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/energy_materials
-  - etf/grid
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/energy_materials
+- etf/grid
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
+- signal/skew_extreme
 wiki_state_hash: 30bfca5bddf71e0d678030a868b02ce969409e2c1af920b34d610256f7dd47de
 ---
 
@@ -55,3 +65,18 @@ wiki_state_hash: 30bfca5bddf71e0d678030a868b02ce969409e2c1af920b34d610256f7dd47d
 
 - Earnings: None scheduled in window
 - Constituent ETFs: GRID (2.78%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[ETN]], [[FPS]], [[NVT]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -8.03 | 62.51% | 4.14 | 0.7143 | 5.64% | 0.0718 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `options_skew_extreme`:** HUBB 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[high] `company_kpi_trend`:** HUBB: Electrical Solutions Organic Net Sales Growth up 13.7 points year over year, Q3 2025 to Q3 2026 (favorable)
+- **[high] `company_kpi_trend`:** HUBB: Electrical Solutions Revenue up 51.1% year over year, Q3 2025 to Q3 2026 (favorable)
+<!-- STAGE5_END -->

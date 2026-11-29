@@ -14,12 +14,13 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/ai_infra
-  - etf/dtcr
-  - mcap/small
-  - tier/emerging_edge
-  - gate/note_low_liq
+- pillar/ai_infra
+- etf/dtcr
+- mcap/small
+- tier/emerging_edge
+- gate/note_low_liq
 wiki_state_hash: 7d5a11d6e0c93fd7613c1eec932532408385a8375afd292beb2dd77c0dd3197e
 ---
 
@@ -54,3 +55,8 @@ wiki_state_hash: 7d5a11d6e0c93fd7613c1eec932532408385a8375afd292beb2dd77c0dd3197
 
 - Earnings: 2026-11-23 (days: -5, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: DTCR (1.06%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

@@ -14,14 +14,24 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -22.65
+s5_sv_pct: 36.8
+s5_dtc: 2.35
+s5_pc_vol: 0.316
+s5_em_5d_pct: 5.23
+s5_div: 0.048
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/ai_infra
-  - etf/dtcr
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/watchlist
-  - gate/note_convexity
-  - liquidity/thin_risk
+- pillar/ai_infra
+- etf/dtcr
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/watchlist
+- gate/note_convexity
+- liquidity/thin_risk
+- signal/skew_extreme
 wiki_state_hash: ecfaabb7c84910f197558c917de10d77be188b304bb536cd436e5fe6aa1f60b2
 ---
 
@@ -56,3 +66,18 @@ wiki_state_hash: ecfaabb7c84910f197558c917de10d77be188b304bb536cd436e5fe6aa1f60b
 
 - Earnings: None scheduled in window
 - Constituent ETFs: DTCR (14.01%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[EQIX]], [[GDS]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -22.65 | 36.8% | 2.35 | 0.3156 | 5.23% | 0.0475 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $224.00 sits 34% above current price $167.16 for DLR (33 analysts)
+- **[medium] `options_skew_extreme`:** DLR 25-delta skew steepened to the 95th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `volume_drop_anomaly`:** DLR shows unusual volume drop: 954.26K vs 2.32M average (0.4x normal), indicating decreased interest or consolidation phase
+<!-- STAGE5_END -->

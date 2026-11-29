@@ -14,13 +14,23 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 1.37
+s5_sv_pct: 43.27
+s5_dtc: 4.19
+s5_pc_vol: 0.274
+s5_em_5d_pct: 12.1
+s5_div: -0.16
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/defense
-  - etf/jedi
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_convexity
+- pillar/defense
+- etf/jedi
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_convexity
+- signal/skew_extreme
 wiki_state_hash: 8225ac15a6606091e2b8f2b8adef778a4bff727b5fc0277a131a2793917edbd5
 ---
 
@@ -55,3 +65,18 @@ wiki_state_hash: 8225ac15a6606091e2b8f2b8adef778a4bff727b5fc0277a131a2793917edbd
 
 - Earnings: 2026-11-09 (days: -19, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (2.88%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[BETA]], [[JOBY]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1.37 | 43.27% | 4.19 | 0.2744 | 12.1% | -0.1604 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $9.98 sits 210% above current price $3.22 for ACHR (9 analysts)
+- **[medium] `price_sentiment_divergence`:** ACHR price up 5.9% with significantly lower volume (12.22M vs 30.46M average, 0.4x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** ACHR shows unusual volume drop: 12.22M vs 30.46M average (0.4x normal), indicating decreased interest or consolidation phase
+<!-- STAGE5_END -->

@@ -14,13 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 7.67
+s5_sv_pct: 56.98
+s5_dtc: 1.22
+s5_pc_vol: 0.431
+s5_em_5d_pct: 6.12
+s5_div: null
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/physical_ai_robotics
-  - etf/robo
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/physical_ai_robotics
+- etf/robo
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
 wiki_state_hash: 4958d9e90aedbb1990b08d706bc51b0ed1ab3cd32b38161c8885f4bb3616477e
 ---
 
@@ -55,3 +64,18 @@ wiki_state_hash: 4958d9e90aedbb1990b08d706bc51b0ed1ab3cd32b38161c8885f4bb3616477
 
 - Earnings: None scheduled in window
 - Constituent ETFs: ROBO (1.26%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[CGNX]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 7.67 | 56.98% | 1.22 | 0.4314 | 6.12% | None | 0.0 |
+
+### PRO Anomalies
+- **[medium] `price_sentiment_divergence`:** ZBRA price up 4.1% with lower than average volume (313.47K vs 607.77K average, 0.5x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $411.49 sits 29% above current price $318.37 for ZBRA (16 analysts)
+- **[high] `company_kpi_trend`:** ZBRA: Connected Frontline (CF) Net Sales up 34.6% year over year, Q3 2025 to Q3 2026 (favorable)
+<!-- STAGE5_END -->

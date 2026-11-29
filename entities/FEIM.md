@@ -14,12 +14,13 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/defense
-  - etf/jedi
-  - mcap/small
-  - tier/emerging_edge
-  - gate/note_low_liq
+- pillar/defense
+- etf/jedi
+- mcap/small
+- tier/emerging_edge
+- gate/note_low_liq
 wiki_state_hash: c20e743bef07c80543f7db07dfc7b14113c3884bb626f280969a27fd5880ef0b
 ---
 
@@ -54,3 +55,8 @@ wiki_state_hash: c20e743bef07c80543f7db07dfc7b14113c3884bb626f280969a27fd5880ef0
 
 - Earnings: 2026-12-10 (days: 12, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: JEDI (3.02%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

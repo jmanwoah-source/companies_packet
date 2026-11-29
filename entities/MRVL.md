@@ -14,16 +14,26 @@ liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -18.09
+s5_sv_pct: 29.45
+s5_dtc: 1.0
+s5_pc_vol: 0.547
+s5_em_5d_pct: 12.99
+s5_div: 0.009
+s5_wc_mat: 0.17
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - etf/dtcr
-  - etf/qtum
-  - etf/smh
-  - etf/xsd
-  - mcap/mega_corridor
-  - tier/emerging_edge
-  - gate/note_earnings
-  - liquidity/tight
+- pillar/semi_subsystems
+- etf/dtcr
+- etf/qtum
+- etf/smh
+- etf/xsd
+- mcap/mega_corridor
+- tier/emerging_edge
+- gate/note_earnings
+- liquidity/tight
+- signal/skew_extreme
 wiki_state_hash: 27789fe340e5d80e6da7829f368a5fdfaebe6c6c4bdfddbc6226b6da9eb6cbe9
 ---
 
@@ -57,3 +67,18 @@ wiki_state_hash: 27789fe340e5d80e6da7829f368a5fdfaebe6c6c4bdfddbc6226b6da9eb6cbe
 
 - Earnings: 2026-12-01 (days: 3, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: SMH (3.19%), XSD (1.83%), DTCR (1.57%), QTUM (0.78%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[CBRS]], [[CRDO]], [[LITE]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -18.09 | 29.45% | 1.0 | 0.5471 | 12.99% | 0.0095 | 0.17 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $292.58 sits 108% above current price $140.54 for MRVL (39 analysts)
+- **[medium] `short_interest_spike`:** Short interest in MRVL rose 25% to 32.73M shares (3.7% of float, ~1.0 days to cover)
+- **[medium] `options_skew_extreme`:** MRVL 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
+<!-- STAGE5_END -->

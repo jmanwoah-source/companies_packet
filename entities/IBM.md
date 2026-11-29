@@ -14,14 +14,23 @@ liquidity_tier: "NORMAL"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -22.88
+s5_sv_pct: 31.24
+s5_dtc: 4.71
+s5_pc_vol: 0.451
+s5_em_5d_pct: 4.81
+s5_div: 0.019
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/energy_materials
-  - etf/grid
-  - etf/qtum
-  - mcap/mega_corridor
-  - tier/neutral
-  - gate/approved
-  - liquidity/normal
+- pillar/energy_materials
+- etf/grid
+- etf/qtum
+- mcap/mega_corridor
+- tier/neutral
+- gate/approved
+- liquidity/normal
 wiki_state_hash: 22de906cc0e7ca95b7d2724265ec0894d0f59c4a9c662bd2714e37b4e5e3619f
 ---
 
@@ -55,3 +64,18 @@ wiki_state_hash: 22de906cc0e7ca95b7d2724265ec0894d0f59c4a9c662bd2714e37b4e5e3619
 
 - Earnings: 2027-01-27 (days: 60, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.35%), GRID (1.17%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -22.88 | 31.24% | 4.71 | 0.451 | 4.81% | 0.0192 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `sentiment_anomaly`:** IBM showing significant sentiment anomaly: -0.18 (2.3σ below its recent baseline)
+- **[high] `sentiment_3std_deviation`:** IBM Sentiment is significantly below, 4.1 standard deviations below baseline (current: -0.32, baseline: 0.35)
+- **[medium] `sentisense_score_3std_deviation`:** IBM SentiSense Score is significantly below, 4.0 standard deviations below baseline (current: -37.94, baseline: 27.92)
+<!-- STAGE5_END -->

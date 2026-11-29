@@ -14,13 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 67.62
+s5_dtc: 4.4
+s5_pc_vol: 1.0
+s5_em_5d_pct: 4.88
+s5_div: 0.0
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/physical_ai_robotics
-  - etf/robo
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/golden
-  - gate/note_low_liq
+- pillar/physical_ai_robotics
+- etf/robo
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/golden
+- gate/note_low_liq
 wiki_state_hash: b95f3a034cdd2df80fa824969cacd80ca561e9bf116191cff7bfd66a7adbd4d4
 ---
 
@@ -65,3 +74,22 @@ wiki_state_hash: b95f3a034cdd2df80fa824969cacd80ca561e9bf116191cff7bfd66a7adbd4d
 | 10-K Corpus / Degraded | 13146 chars / No |
 | Primary Risk | No material bull traps detected. Strong fundamentals, high AltmanZ, positive earnings momentum, and no dilution or concentration risks. |
 | Tribunal Summary | Low risk. Strong balance sheet, positive earnings momentum, no dilution, no customer concentration, no inventory stall. Thin short wing is the only structural risk. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 67.62% | 4.4 | 1.0 | 4.88% | 0.0 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `options_iv_rank_spike`:** NDSN implied volatility is at an IV rank of 95 out of 100 for the past year (ATM IV 35%): the options market is pricing unusually large moves versus this stock's own history.
+- **[high] `company_kpi_trend`:** NDSN: ATS Segment Revenue up 28.4% year over year, Q3 FY2025 to Q3 FY2026 (favorable)
+- **[medium] `company_kpi_trend`:** NDSN: EPS (Diluted) up 23.0% year over year, Q3 FY2025 to Q3 FY2026 (favorable)
+
+### Active Narratives
+- UBS lifts S&P 500 year‑end target to 8,100 while analysts tweak stock forecasts *(sent=0.27586206896551724)*
+- Nordson Posts Strong Q3 2026 Results, Raises Guidance as AI Demand Boosts Backlog *(sent=0.6428571428571429)*
+<!-- STAGE5_END -->

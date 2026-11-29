@@ -14,13 +14,23 @@ liquidity_tier: "NORMAL"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -8.03
+s5_sv_pct: 18.97
+s5_dtc: 1.0
+s5_pc_vol: 0.686
+s5_em_5d_pct: 11.75
+s5_div: -0.135
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/approved
-  - liquidity/normal
+- pillar/semi_subsystems
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/approved
+- liquidity/normal
+- signal/sympathy_lag
 wiki_state_hash: 2acc9df64afae905b7fce366b697a2346aab166809c49b82f6d1b861fa2cd5dc
 ---
 
@@ -54,3 +64,19 @@ wiki_state_hash: 2acc9df64afae905b7fce366b697a2346aab166809c49b82f6d1b861fa2cd5d
 
 - Earnings: None scheduled in window
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+- **Sympathy Peers:** [[AMKR]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -8.03 | 18.97% | 1.0 | 0.6863 | 11.75% | -0.1348 | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[AMKR]]
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $54.94 sits 75% above current price $31.34 for ASX (2 analysts)
+- **[medium] `sentiment_price_divergence`:** ASX sentiment reads bearish (-0.50) while the share price rose 6.3% on Nov 27
+- **[medium] `price_sentiment_divergence`:** ASX price up 6.3% with lower than average volume (7.15M vs 12.83M average, 0.6x), weak move that may not be sustainable
+<!-- STAGE5_END -->

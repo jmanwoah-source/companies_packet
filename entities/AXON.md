@@ -14,13 +14,24 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "VETO_SQUEEZE"
+s5_d30: 14.45
+s5_sv_pct: 71.36
+s5_dtc: 2.36
+s5_pc_vol: 0.751
+s5_em_5d_pct: 9.28
+s5_div: 0.143
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/defense
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/approved
-  - liquidity/thin_risk
+- pillar/defense
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/approved
+- liquidity/thin_risk
+- action/veto_squeeze
+- signal/squeeze_veto
 wiki_state_hash: 6e197d8babc20363fa27154ba98648ba27ec9eaea3a0b1bde2812fc517d6fa01
 ---
 
@@ -66,3 +77,18 @@ wiki_state_hash: 6e197d8babc20363fa27154ba98648ba27ec9eaea3a0b1bde2812fc517d6fa0
 | WIP Inventory Stall | Yes — low |
 | Primary Risk | none |
 | Tribunal Summary | A=67 B=53 C=65 fin={'total': 56, 'adjusted': 56, 'data_coverage': 1.0, 'sub_scores': {'revenue_growth_20': 20, 'margin_profile_20': 0, 'balance_sheet_20': 20, 'cash_liquidity_20': 8, 'profitability_20': 8}, 'gap_bands': []} mc=24485998563 kill=10% MODERATE_BULL |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 14.45 | 71.36% | 2.36 | 0.7509 | 9.28% | 0.1426 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $541.32 sits 48% above current price $363.48 for AXON (19 analysts)
+- **[medium] `short_interest_spike`:** Short interest in AXON rose 25% to 5.12M shares (6.6% of float, ~2.4 days to cover)
+- **[medium] `price_sentiment_divergence`:** AXON price up 6.0% with lower than average volume (1.15M vs 1.82M average, 0.6x), weak move that may not be sustainable
+<!-- STAGE5_END -->

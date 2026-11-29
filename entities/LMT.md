@@ -14,14 +14,24 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -45.18
+s5_sv_pct: 73.54
+s5_dtc: 2.04
+s5_pc_vol: 0.473
+s5_em_5d_pct: 4.19
+s5_div: -0.081
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/nextgen_compute
-  - etf/qtum
-  - etf/shld
-  - mcap/mega_corridor
-  - tier/neutral
-  - gate/approved
-  - liquidity/thin_risk
+- pillar/nextgen_compute
+- etf/qtum
+- etf/shld
+- mcap/mega_corridor
+- tier/neutral
+- gate/approved
+- liquidity/thin_risk
+- signal/skew_extreme
 wiki_state_hash: f5b1d52d57a7cfd3ad2da871cf98704046177536f526f337259aca5000ff5441
 ---
 
@@ -55,3 +65,18 @@ wiki_state_hash: f5b1d52d57a7cfd3ad2da871cf98704046177536f526f337259aca5000ff544
 
 - Earnings: 2027-01-26 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (10.05%), QTUM (1.72%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[GD]], [[HII]], [[NOC]], [[RTX]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -45.18 | 73.54% | 2.04 | 0.4733 | 4.19% | -0.0809 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on LMT surged to 35% of volume, well above its 20-day avg of 22%
+- **[medium] `options_skew_extreme`:** LMT 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `company_kpi_trend`:** LMT: Diluted EPS up 14.7% year over year, Q3 2025 to Q3 2026 (favorable)
+<!-- STAGE5_END -->

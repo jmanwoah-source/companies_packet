@@ -14,14 +14,15 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/defense
-  - etf/jedi
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_convexity
-  - liquidity/thin_risk
+- pillar/defense
+- etf/jedi
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_convexity
+- liquidity/thin_risk
 wiki_state_hash: cd9fdc3d34c7ba200b08582cf9b397d907ef3261fa4d52959d86a2b8778542d9
 ---
 
@@ -56,3 +57,8 @@ wiki_state_hash: cd9fdc3d34c7ba200b08582cf9b397d907ef3261fa4d52959d86a2b8778542d
 
 - Earnings: 2026-11-17 (days: -11, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (0.72%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

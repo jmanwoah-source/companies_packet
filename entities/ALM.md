@@ -14,14 +14,23 @@ liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -8.03
+s5_sv_pct: 30.17
+s5_dtc: 4.62
+s5_pc_vol: 0.168
+s5_em_5d_pct: 13.4
+s5_div: 0.195
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/energy_materials
-  - etf/remx
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_convexity
-  - liquidity/normal
+- pillar/energy_materials
+- etf/remx
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_convexity
+- liquidity/normal
 wiki_state_hash: bb0c7ab69d565aa0319ec108577a01a6e0369e2cf9a537da2e8181b748e81ef4
 ---
 
@@ -56,3 +65,18 @@ wiki_state_hash: bb0c7ab69d565aa0319ec108577a01a6e0369e2cf9a537da2e8181b748e81ef
 
 - Earnings: 2026-11-12 (days: -16, tag: CLEAN_WINDOW)
 - Constituent ETFs: REMX (3.19%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -8.03 | 30.17% | 4.62 | 0.1676 | 13.4% | 0.1945 | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $20.58 sits 180% above current price $7.34 for ALM (13 analysts)
+- **[medium] `sentiment_anomaly`:** ALM showing significant sentiment anomaly: -1.00 (2.2σ below its recent baseline)
+- **[medium] `price_sentiment_divergence`:** ALM price up 8.3% with significantly lower volume (2.52M vs 6.36M average, 0.4x), weak move that may not be sustainable
+<!-- STAGE5_END -->

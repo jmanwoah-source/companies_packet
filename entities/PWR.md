@@ -14,13 +14,23 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 51.32
+s5_dtc: 1.76
+s5_pc_vol: 1.15
+s5_em_5d_pct: 8.04
+s5_div: 0.037
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/energy_materials
-  - etf/grid
-  - mcap/mega_corridor
-  - tier/neutral
-  - gate/approved
-  - liquidity/thin_risk
+- pillar/energy_materials
+- etf/grid
+- mcap/mega_corridor
+- tier/neutral
+- gate/approved
+- liquidity/thin_risk
+- signal/skew_extreme
 wiki_state_hash: 946076bc60b9539141ac6ae97f3a96b7dfe88b1fc8ba03362acb2badf2c06112
 ---
 
@@ -54,3 +64,18 @@ wiki_state_hash: 946076bc60b9539141ac6ae97f3a96b7dfe88b1fc8ba03362acb2badf2c0611
 
 - Earnings: None scheduled in window
 - Constituent ETFs: GRID (8.86%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[ETN]], [[MYRG]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 51.32% | 1.76 | 1.1501 | 8.04% | 0.0366 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $769.78 sits 32% above current price $580.60 for PWR (30 analysts)
+- **[medium] `options_skew_extreme`:** PWR 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** PWR price up 2.7% with lower than average volume (762.92K vs 1.38M average, 0.6x), weak move that may not be sustainable
+<!-- STAGE5_END -->

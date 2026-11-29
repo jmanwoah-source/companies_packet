@@ -14,12 +14,21 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 41.45
+s5_dtc: 1.14
+s5_pc_vol: 0.043
+s5_em_5d_pct: 14.98
+s5_div: null
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/defense
-  - etf/jedi
-  - mcap/small
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/defense
+- etf/jedi
+- mcap/small
+- tier/neutral
+- gate/note_low_liq
 wiki_state_hash: 28de24c1a995b0676ca208b4ce26afb4e9568d6555632f8697ea35763f3bac1c
 ---
 
@@ -54,3 +63,18 @@ wiki_state_hash: 28de24c1a995b0676ca208b4ce26afb4e9568d6555632f8697ea35763f3bac1
 
 - Earnings: 2026-11-09 (days: -19, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (1.53%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[CACI]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 41.45% | 1.14 | 0.0426 | 14.98% | None | None |
+
+### PRO Anomalies
+- **[medium] `price_sentiment_divergence`:** TLS price up 8.3% with significantly lower volume (702.18K vs 1.61M average, 0.4x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** TLS shows unusual volume drop: 702.18K vs 1.61M average (0.4x normal), indicating decreased interest or consolidation phase
+- **[high] `company_kpi_trend`:** TLS: Secure Networks Revenue down 79.6% year over year, Q3 2025 to Q3 2026 (unfavorable)
+<!-- STAGE5_END -->

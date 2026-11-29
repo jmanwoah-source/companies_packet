@@ -14,11 +14,12 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/defense
-  - mcap/small
-  - tier/neutral
-  - gate/note_convexity
+- pillar/defense
+- mcap/small
+- tier/neutral
+- gate/note_convexity
 wiki_state_hash: 68ab93413131b6e2d0a0cb6509d64da3e48824f6df9eae1bf90cf7861e510547
 ---
 
@@ -53,3 +54,8 @@ wiki_state_hash: 68ab93413131b6e2d0a0cb6509d64da3e48824f6df9eae1bf90cf7861e51054
 
 - Earnings: None scheduled in window
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

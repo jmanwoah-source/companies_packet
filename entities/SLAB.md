@@ -14,13 +14,22 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -4.01
+s5_sv_pct: 53.2
+s5_dtc: 4.42
+s5_pc_vol: 9.333
+s5_em_5d_pct: 1.52
+s5_div: -0.7
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - etf/xsd
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_convexity
+- pillar/semi_subsystems
+- etf/xsd
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_convexity
 wiki_state_hash: 96456cf9b91acc68d0c3978c281cc8bce1c0a33abeb7da16cc2fc118ba92f2a7
 ---
 
@@ -55,3 +64,18 @@ wiki_state_hash: 96456cf9b91acc68d0c3978c281cc8bce1c0a33abeb7da16cc2fc118ba92f2a
 
 - Earnings: 2026-11-10 (days: -18, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (3.31%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[MCHP]], [[ON]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -4.01 | 53.2% | 4.42 | 9.3333 | 1.52% | -0.7 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `short_interest_spike`:** Short interest in SLAB rose 30% to 2.22M shares (6.8% of float, ~4.4 days to cover)
+- **[high] `sentiment_3std_deviation`:** SLAB Sentiment is significantly below, 4.7 standard deviations below baseline (current: -0.50, baseline: 0.70)
+- **[medium] `volume_drop_anomaly`:** SLAB shows unusual volume drop: 207.16K vs 497.26K average (0.4x normal), indicating decreased interest or consolidation phase
+<!-- STAGE5_END -->

@@ -14,13 +14,23 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -4.01
+s5_sv_pct: 33.79
+s5_dtc: 1.46
+s5_pc_vol: 0.197
+s5_em_5d_pct: 16.7
+s5_div: 0.255
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - etf/xsd
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/semi_subsystems
+- etf/xsd
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
+- signal/skew_extreme
 wiki_state_hash: f9adf914863c16b7afd138ae2334140f7d89c0da3a9d8fe4a30d67adda2c09bf
 ---
 
@@ -55,3 +65,18 @@ wiki_state_hash: f9adf914863c16b7afd138ae2334140f7d89c0da3a9d8fe4a30d67adda2c09b
 
 - Earnings: None scheduled in window
 - Constituent ETFs: XSD (1.93%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[CRDO]], [[MTSI]], [[SMTC]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -4.01 | 33.79% | 1.46 | 0.1973 | 16.7% | 0.2548 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $90.91 sits 102% above current price $44.83 for MXL (11 analysts)
+- **[medium] `options_skew_extreme`:** MXL 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** MXL price up 6.6% with significantly lower volume (959.33K vs 2.40M average, 0.4x), weak move that may not be sustainable
+<!-- STAGE5_END -->

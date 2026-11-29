@@ -14,14 +14,23 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 9.54
+s5_sv_pct: 59.16
+s5_dtc: 2.69
+s5_pc_vol: 0.857
+s5_em_5d_pct: 5.29
+s5_div: 0.0
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/ai_infra
-  - etf/grid
-  - etf/robo
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_convexity
+- pillar/ai_infra
+- etf/grid
+- etf/robo
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_convexity
 wiki_state_hash: e00f1eb605f0f9581fc5306a5dc05986e92780ce2538beb79652ce4011f406a6
 ---
 
@@ -56,3 +65,18 @@ wiki_state_hash: e00f1eb605f0f9581fc5306a5dc05986e92780ce2538beb79652ce4011f406a
 
 - Earnings: None scheduled in window
 - Constituent ETFs: ROBO (1.40%), GRID (0.06%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[ADSK]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 9.54 | 59.16% | 2.69 | 0.8571 | 5.29% | 0.0 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $74.18 sits 32% above current price $55.78 for TRMB (11 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on TRMB surged to 30% of volume, well above its 20-day avg of 12%
+- **[medium] `volume_drop_anomaly`:** TRMB shows unusual volume drop: 1.30M vs 2.71M average (0.5x normal), indicating decreased interest or consolidation phase
+<!-- STAGE5_END -->

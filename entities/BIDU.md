@@ -14,14 +14,23 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 8.83
+s5_sv_pct: 54.04
+s5_dtc: 4.06
+s5_pc_vol: 0.28
+s5_em_5d_pct: 7.22
+s5_div: -0.113
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/nextgen_compute
-  - etf/qtum
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/approved
-  - liquidity/thin_risk
+- pillar/nextgen_compute
+- etf/qtum
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/approved
+- liquidity/thin_risk
 wiki_state_hash: ba2704dc3302461dff6da762e38b2eb2b75384acad74fa7213abceb6e1341268
 ---
 
@@ -55,3 +64,18 @@ wiki_state_hash: ba2704dc3302461dff6da762e38b2eb2b75384acad74fa7213abceb6e134126
 
 - Earnings: 2026-11-16 (days: -12, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: QTUM (0.82%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[BABA]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 8.83 | 54.04% | 4.06 | 0.2798 | 7.22% | -0.1128 | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $118.24 sits 86% above current price $63.49 for BIDU (31 analysts)
+- **[medium] `analyst_called_it`:** BIDU fell 20.8% over the 5 sessions to Nov 20. Morgan Stanley cut its price target to $80 on Aug 19, 86 days before the move began. Of the 5 firms that published a price target on BIDU in the 90 days before the move, 3 had revised downward, 0 had revised upward and 2 left targets unchanged.
+- **[medium] `stock_earnings_reaction_pattern`:** BIDU has closed lower after 7 of its last 9 earnings reports.
+<!-- STAGE5_END -->

@@ -14,13 +14,24 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "VETO_SQUEEZE"
+s5_d30: 9.54
+s5_sv_pct: 47.22
+s5_dtc: 2.12
+s5_pc_vol: 14.17
+s5_em_5d_pct: 10.52
+s5_div: 0.467
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/watchlist
-  - gate/approved
-  - liquidity/thin_risk
+- pillar/semi_subsystems
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/watchlist
+- gate/approved
+- liquidity/thin_risk
+- action/veto_squeeze
+- signal/squeeze_veto
 wiki_state_hash: 250d304eea4de83d670995f4b1fd15c077a1bf1db33ca5c18310a7a33315ab24
 ---
 
@@ -54,3 +65,16 @@ wiki_state_hash: 250d304eea4de83d670995f4b1fd15c077a1bf1db33ca5c18310a7a33315ab2
 
 - Earnings: 2027-01-27 (days: 60, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+- **Sympathy Peers:** [[GFS]], [[TSEM]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 9.54 | 47.22% | 2.12 | 14.1703 | 10.52% | 0.4667 | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $17.20 sits 28% above current price $13.44 for UMC (4 analysts)
+<!-- STAGE5_END -->

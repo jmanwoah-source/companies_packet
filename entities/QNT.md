@@ -14,13 +14,23 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -3.8
+s5_sv_pct: 64.34
+s5_dtc: 1.74
+s5_pc_vol: 9.079
+s5_em_5d_pct: 13.2
+s5_div: 0.317
+s5_wc_mat: 0.256
+s5_updated: "2026-11-29"
 tags:
-  - pillar/nextgen_compute
-  - etf/qtum
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/nextgen_compute
+- etf/qtum
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
+- signal/sympathy_lag
 wiki_state_hash: fb0e57a7f68e9ceac0fc94f8e6ff920f60556fced6215fb6f2bd2ab02d2402a1
 ---
 
@@ -55,3 +65,19 @@ wiki_state_hash: fb0e57a7f68e9ceac0fc94f8e6ff920f60556fced6215fb6f2bd2ab02d2402a
 
 - Earnings: None scheduled in window
 - Constituent ETFs: QTUM (0.99%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+- **Sympathy Peers:** [[IONQ]], [[QBTS]], [[QUBT]], [[RGTI]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -3.8 | 64.34% | 1.74 | 9.0786 | 13.2% | 0.3171 | 0.256 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[QBTS]]
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $71.15 sits 109% above current price $34.02 for QNT (13 analysts)
+- **[medium] `price_sentiment_divergence`:** QNT price up 4.7% with lower than average volume (1.48M vs 2.79M average, 0.5x), weak move that may not be sustainable
+- **[medium] `analyst_called_it`:** QNT fell 20.7% over the 5 sessions to Nov 16. Jefferies cut its price target to $85 on Aug 12, 89 days before the move began. Of the 6 firms that published a price target on QNT in the 90 days before the move, 3 had revised downward, 0 had revised upward and 3 left targets unchanged.
+<!-- STAGE5_END -->

@@ -14,11 +14,12 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/ai_infra
-  - mcap/small
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/ai_infra
+- mcap/small
+- tier/neutral
+- gate/note_low_liq
 wiki_state_hash: c97939c46424e4d9224f9cc2ee8d5bcf1605b4a193ac28611f196c527f5eca4a
 ---
 
@@ -53,3 +54,8 @@ wiki_state_hash: c97939c46424e4d9224f9cc2ee8d5bcf1605b4a193ac28611f196c527f5eca4
 
 - Earnings: None scheduled in window
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

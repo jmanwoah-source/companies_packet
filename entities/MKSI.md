@@ -14,14 +14,23 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 2.48
+s5_sv_pct: 31.15
+s5_dtc: 2.74
+s5_pc_vol: 0.005
+s5_em_5d_pct: 10.52
+s5_div: -0.026
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/nextgen_compute
-  - etf/qtum
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/approved
-  - liquidity/thin_risk
+- pillar/nextgen_compute
+- etf/qtum
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/approved
+- liquidity/thin_risk
 wiki_state_hash: 155dbfec3bb980fc764e5aee61960fe2f444bd67171a1985c59779391dd69aae
 ---
 
@@ -55,3 +64,18 @@ wiki_state_hash: 155dbfec3bb980fc764e5aee61960fe2f444bd67171a1985c59779391dd69aa
 
 - Earnings: None scheduled in window
 - Constituent ETFs: QTUM (0.88%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[AEIS]], [[ENTG]], [[Q]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 2.48 | 31.15% | 2.74 | 0.0052 | 10.52% | -0.0261 | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $332.71 sits 75% above current price $189.55 for MKSI (14 analysts)
+- **[medium] `price_sentiment_divergence`:** MKSI price up 3.1% with significantly lower volume (653.29K vs 1.62M average, 0.4x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** MKSI shows unusual volume drop: 653.29K vs 1.62M average (0.4x normal), indicating decreased interest or consolidation phase
+<!-- STAGE5_END -->

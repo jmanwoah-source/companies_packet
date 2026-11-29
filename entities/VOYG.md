@@ -14,12 +14,13 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/defense
-  - etf/shld
-  - mcap/small
-  - tier/mirage_short
-  - gate/note_low_liq
+- pillar/defense
+- etf/shld
+- mcap/small
+- tier/mirage_short
+- gate/note_low_liq
 wiki_state_hash: f6dcf0c90fa5c797fe8ad58dc49302701e5c3187812b6bcb86257f7fe7749749
 ---
 
@@ -64,3 +65,8 @@ wiki_state_hash: f6dcf0c90fa5c797fe8ad58dc49302701e5c3187812b6bcb86257f7fe774974
 | 10-K Corpus / Degraded | 13146 chars / No |
 | Primary Risk | Severe bear trap: Record backlog ($742M), explosive revenue growth (+124%), and fortress defense contracts. High Z-score is misleading; fundamentals are surging. |
 | Tribunal Summary | VOYG is a high-growth defense/space stock with record backlog and revenue. Despite low AltmanZ (likely due to aggressive M&A/cash burn), the 10-K and transcript show strong operational momentum, not distress. PUT thesis is fundamentally contradicted by growth metrics. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

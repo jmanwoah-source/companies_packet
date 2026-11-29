@@ -14,14 +14,15 @@ liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/defense
-  - etf/shld
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/golden
-  - gate/approved
-  - liquidity/normal
+- pillar/defense
+- etf/shld
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/golden
+- gate/approved
+- liquidity/normal
 wiki_state_hash: 653dd240964618dd8e69d60ef9715a230894787c473d41439d3f425d354216dd
 ---
 
@@ -65,3 +66,8 @@ wiki_state_hash: 653dd240964618dd8e69d60ef9715a230894787c473d41439d3f425d354216d
 | 10-K Corpus / Degraded | 13146 chars / No |
 | Primary Risk | AltmanZ 2.08 is GREY_ZONE, not FORTRESS. While fundamentals are strong (Piotroski 8/9), the leverage and Z-score suggest moderate financial fragility risk for a long call. |
 | Tribunal Summary | Strong operational execution and margin expansion support the bull case. However, the AltmanZ score of 2.08 places the company in a grey zone for balance sheet fortress status, creating a non-trivial risk of thesis failure if liquidity tightens or leverage targets are missed. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

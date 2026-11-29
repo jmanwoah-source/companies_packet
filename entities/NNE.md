@@ -14,12 +14,13 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/energy_materials
-  - etf/ura
-  - mcap/small
-  - tier/golden
-  - gate/note_earnings
+- pillar/energy_materials
+- etf/ura
+- mcap/small
+- tier/golden
+- gate/note_earnings
 wiki_state_hash: 8a3ba72013f20019cc17f06d9ed8cd32417393a0c07edcd9ae9906f4f6d9986d
 ---
 
@@ -64,3 +65,8 @@ wiki_state_hash: 8a3ba72013f20019cc17f06d9ed8cd32417393a0c07edcd9ae9906f4f6d9986
 | 10-K Corpus / Degraded | 7304 chars / No |
 | Primary Risk | Pre-revenue stage with non-binding MOUs only. Thin short wing creates gamma risk. High IV (0.82) implies expensive premium. Binary earnings event increases theta decay risk. |
 | Tribunal Summary | High-risk CALL: Pre-revenue company relying on speculative MOUs (DOE/UIUC/BEA) with no binding contracts. Thin short wing amplifies downside. High IV makes options expensive. Binary earnings event creates significant theta/volatility risk. Thesis relies on future regulatory approvals and tech maturation, not current fundamentals. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

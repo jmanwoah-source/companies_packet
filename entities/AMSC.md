@@ -14,13 +14,22 @@ liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -8.03
+s5_sv_pct: 56.0
+s5_dtc: 4.6
+s5_pc_vol: 0.334
+s5_em_5d_pct: 10.79
+s5_div: null
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/energy_materials
-  - etf/grid
-  - mcap/small
-  - tier/watchlist
-  - gate/approved
-  - liquidity/normal
+- pillar/energy_materials
+- etf/grid
+- mcap/small
+- tier/watchlist
+- gate/approved
+- liquidity/normal
 wiki_state_hash: bdd3837e2a89e5a9fa0288e7bafe44ef5bb5f2fd89b00cc233e29b44b9506400
 ---
 
@@ -64,3 +73,18 @@ wiki_state_hash: bdd3837e2a89e5a9fa0288e7bafe44ef5bb5f2fd89b00cc233e29b44b950640
 | 10-K Corpus / Degraded | 12000 chars / No |
 | Primary Risk | Moderate risk: Recent M&A (Comtrafo/Megatran) may provide hidden revenue floor or operational synergy, offsetting weak fundamentals. |
 | Tribunal Summary | Weak fundamentals (Piotroski 3/9) support PUT, but recent acquisitions and government contract exposure create potential support levels. Backlog is not guaranteed revenue. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[HUBB]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -8.03 | 56.0% | 4.6 | 0.3342 | 10.79% | None | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $50.75 sits 120% above current price $22.98 for AMSC (4 analysts)
+- **[medium] `sentiment_price_divergence`:** AMSC sentiment reads bearish (-1.00) while the share price rose 8.2% on Nov 27
+- **[medium] `price_sentiment_divergence`:** AMSC price up 8.2% with lower than average volume (481.89K vs 835.30K average, 0.6x), weak move that may not be sustainable
+<!-- STAGE5_END -->

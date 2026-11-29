@@ -14,14 +14,25 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -8.03
+s5_sv_pct: 41.35
+s5_dtc: 5.35
+s5_pc_vol: 0.016
+s5_em_5d_pct: 8.25
+s5_div: null
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/defense
-  - etf/jedi
-  - etf/shld
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_low_liq
+- pillar/defense
+- etf/jedi
+- etf/shld
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_low_liq
+- signal/skew_extreme
+- signal/sympathy_lag
 wiki_state_hash: 54b7b842cf161042f4b5eaa1fea633ce06607f7c8ee6a0af536fc55231336517
 ---
 
@@ -56,3 +67,19 @@ wiki_state_hash: 54b7b842cf161042f4b5eaa1fea633ce06607f7c8ee6a0af536fc5523133651
 
 - Earnings: 2026-11-10 (days: -18, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (1.60%), SHLD (0.71%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+- **Sympathy Peers:** [[KRMN]], [[KTOS]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -8.03 | 41.35% | 5.35 | 0.0164 | 8.25% | None | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[KTOS]]
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $105.92 sits 40% above current price $75.36 for MRCY (12 analysts)
+- **[medium] `sentiment_price_divergence`:** MRCY sentiment reads bearish (-0.50) while the share price rose 3.1% on Nov 27
+- **[medium] `options_skew_extreme`:** MRCY 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
+<!-- STAGE5_END -->

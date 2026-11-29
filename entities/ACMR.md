@@ -14,12 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 9.54
+s5_sv_pct: 56.3
+s5_dtc: 2.1
+s5_pc_vol: 0.499
+s5_em_5d_pct: 12.99
+s5_div: 0.0
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/semi_subsystems
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
+- signal/skew_extreme
 wiki_state_hash: 75780687199d749eb8a77010b4aea7215669cf354a075e09232e936aa4e26d51
 ---
 
@@ -54,3 +64,18 @@ wiki_state_hash: 75780687199d749eb8a77010b4aea7215669cf354a075e09232e936aa4e26d5
 
 - Earnings: None scheduled in window
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[ACLS]], [[AEHR]], [[LRCX]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 9.54 | 56.3% | 2.1 | 0.4991 | 12.99% | 0.0 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $103.56 sits 138% above current price $43.42 for ACMR (9 analysts)
+- **[medium] `options_skew_extreme`:** ACMR 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[high] `company_kpi_trend`:** ACMR: EPS (Diluted) down 96.2% year over year, Q3 2025 to Q3 2026 (unfavorable)
+<!-- STAGE5_END -->

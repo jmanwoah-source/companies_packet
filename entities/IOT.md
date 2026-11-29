@@ -14,13 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -18.64
+s5_sv_pct: 50.59
+s5_dtc: 9.09
+s5_pc_vol: 0.479
+s5_em_5d_pct: 11.2
+s5_div: -0.233
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/ai_infra
-  - etf/robo
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_earnings
+- pillar/ai_infra
+- etf/robo
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_earnings
 wiki_state_hash: c01d85eaa0fc13d2a7ec52668166c1151779973a41fb191eb4540cbb27fef322
 ---
 
@@ -55,3 +64,18 @@ wiki_state_hash: c01d85eaa0fc13d2a7ec52668166c1151779973a41fb191eb4540cbb27fef32
 
 - Earnings: 2026-12-03 (days: 5, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: ROBO (1.56%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -18.64 | 50.59% | 9.09 | 0.4789 | 11.2% | -0.2333 | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $51.78 sits 29% above current price $40.12 for IOT (24 analysts)
+- **[medium] `sentiment_price_divergence`:** IOT sentiment reads bearish (-0.29) while the share price rose 3.2% on Nov 27
+- **[medium] `earnings_upcoming`:** Samsara Inc. (IOT) reports earnings on 2026-12-03 (after close). Estimated EPS: $0.19 (Q3 2027)
+<!-- STAGE5_END -->

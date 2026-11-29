@@ -14,12 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 32.15
+s5_dtc: 2.86
+s5_pc_vol: 1.25
+s5_em_5d_pct: 11.48
+s5_div: -0.093
+s5_wc_mat: 0.721
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/semi_subsystems
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
+- signal/filing_risk
 wiki_state_hash: 612a7c4118143e1ccdfd9163d2271298556c25d3ef92db4f35ee42d55a254ab9
 ---
 
@@ -54,3 +64,22 @@ wiki_state_hash: 612a7c4118143e1ccdfd9163d2271298556c25d3ef92db4f35ee42d55a254ab
 
 - Earnings: 2026-11-18 (days: -10, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+- **Sympathy Peers:** [[COHU]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 32.15% | 2.86 | 1.25 | 11.48% | -0.0933 | 0.721 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $77.00 sits 29% above current price $59.58 for KLIC (3 analysts)
+- **[medium] `price_sentiment_divergence`:** KLIC price up 3.2% with significantly lower volume (315.36K vs 855.79K average, 0.4x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** KLIC shows unusual volume drop: 315.36K vs 855.79K average (0.4x normal), indicating decreased interest or consolidation phase
+
+### SEC Item 1A Risk Diff (10-K 2026-11-19, mat=0.721)
+- [MODIFIED] The threat of terrorism or acts of war, risks and rumors of war, escalation and civil disturbances, including the geopolitical tensions in the Middle East and Eastern Europe, increases the uncertainty
+- [MODIFIED] •the relatively limited manufacturing resources and specialized production capabilities of certain of our suppliers, specifically suppliers of niche materials and custom components, which may limit th
+<!-- STAGE5_END -->

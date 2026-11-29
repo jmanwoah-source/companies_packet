@@ -14,13 +14,14 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/energy_materials
-  - etf/grid
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_convexity
+- pillar/energy_materials
+- etf/grid
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_convexity
 wiki_state_hash: 2ecfb9fdfb299c1b81078fafa62f0661f4bed51776476bca9e144594c8ac0269
 ---
 
@@ -55,3 +56,8 @@ wiki_state_hash: 2ecfb9fdfb299c1b81078fafa62f0661f4bed51776476bca9e144594c8ac026
 
 - Earnings: 2026-11-11 (days: -17, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.01%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

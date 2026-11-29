@@ -14,12 +14,22 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 58.93
+s5_dtc: 2.68
+s5_pc_vol: 0.516
+s5_em_5d_pct: 16.43
+s5_div: 0.226
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - mcap/small
-  - tier/neutral
-  - gate/note_convexity
-  - liquidity/thin_risk
+- pillar/semi_subsystems
+- mcap/small
+- tier/neutral
+- gate/note_convexity
+- liquidity/thin_risk
+- signal/skew_extreme
 wiki_state_hash: 8bd704d9c912c27148d4894549334935c406d61aca0f88cf310a61805f7b832f
 ---
 
@@ -54,3 +64,18 @@ wiki_state_hash: 8bd704d9c912c27148d4894549334935c406d61aca0f88cf310a61805f7b832
 
 - Earnings: None scheduled in window
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 58.93% | 2.68 | 0.5156 | 16.43% | 0.2262 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $101.00 sits 178% above current price $36.29 for UCTT (7 analysts)
+- **[medium] `price_sentiment_divergence`:** UCTT price up 3.1% with lower than average volume (759.43K vs 1.07M average, 0.7x), weak move that may not be sustainable
+- **[medium] `analyst_called_it`:** UCTT fell 20.3% over the 5 sessions to Nov 25. UBS cut its price target to $127 on Oct 8, 41 days before the move began. Of the 2 firms that published a price target on UCTT in the 90 days before the move, 2 had revised downward, 0 had revised upward and 0 left targets unchanged.
+<!-- STAGE5_END -->

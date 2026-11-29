@@ -14,14 +14,23 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -30.54
+s5_sv_pct: 58.35
+s5_dtc: 2.31
+s5_pc_vol: 3.237
+s5_em_5d_pct: 10.03
+s5_div: null
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/energy_materials
-  - etf/grid
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/approved
-  - liquidity/thin_risk
+- pillar/energy_materials
+- etf/grid
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/approved
+- liquidity/thin_risk
 wiki_state_hash: d2643b89bfad4ddfd2c868ac6aeef89f7572bd0795ab65a9c58fb41297ba3547
 ---
 
@@ -55,3 +64,18 @@ wiki_state_hash: d2643b89bfad4ddfd2c868ac6aeef89f7572bd0795ab65a9c58fb41297ba354
 
 - Earnings: None scheduled in window
 - Constituent ETFs: GRID (0.05%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[MYRG]], [[PRIM]], [[PWR]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -30.54 | 58.35% | 2.31 | 3.2366 | 10.03% | None | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $298.27 sits 89% above current price $157.65 for MTZ (22 analysts)
+- **[medium] `price_sentiment_divergence`:** MTZ price up 2.3% with significantly lower volume (484.42K vs 1.53M average, 0.3x), weak move that may not be sustainable
+- **[high] `volume_drop_anomaly`:** MTZ shows unusual volume drop: 484.42K vs 1.53M average (0.3x normal), indicating decreased interest or consolidation phase
+<!-- STAGE5_END -->

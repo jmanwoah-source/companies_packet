@@ -14,12 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "CLEAN_SHORT"
+s5_d30: 0.0
+s5_sv_pct: 55.58
+s5_dtc: 4.6
+s5_pc_vol: 0.25
+s5_em_5d_pct: 10.79
+s5_div: 0.058
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/mirage_short
-  - gate/note_low_liq
+- pillar/semi_subsystems
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/mirage_short
+- gate/note_low_liq
+- action/clean_short
 wiki_state_hash: dd5a693a3f404f33405221207a4bd3d9a43699d989c7afa554046c8b66f75c9e
 ---
 
@@ -64,3 +74,22 @@ wiki_state_hash: dd5a693a3f404f33405221207a4bd3d9a43699d989c7afa554046c8b66f75c9
 | 10-K Corpus / Degraded | 13900 chars / No |
 | Primary Risk | Fortress balance sheet (Z=3.19) combined with surging backlog, positive 2027 guidance, and merger floor creates significant bear-trap risk for a short position. |
 | Tribunal Summary | PUT thesis faces severe headwinds: Fortress balance sheet, strong AI-driven demand, growing backlog, and merger support. High probability of upside surprise or stability. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `CLEAN_SHORT` | **Signal Hubs:** [[HUB_SIGNAL_CLEAN_SHORT]]
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 55.58% | 4.6 | 0.25 | 10.79% | 0.0583 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $58.67 sits 53% above current price $38.20 for VECO (3 analysts)
+- **[medium] `price_sentiment_divergence`:** VECO price up 5.4% with significantly lower volume (385.88K vs 805.83K average, 0.5x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** VECO shows unusual volume drop: 385.88K vs 805.83K average (0.5x normal), indicating decreased interest or consolidation phase
+
+### Active Narratives
+- Vicor Executives Sell Shares Amid Market Turbulence *(sent=-0.7272727272727273)*
+- SEC Filings for Various Stocks *(sent=0.0)*
+<!-- STAGE5_END -->

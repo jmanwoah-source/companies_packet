@@ -14,14 +14,23 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 4.01
+s5_sv_pct: 76.51
+s5_dtc: 4.71
+s5_pc_vol: 4.889
+s5_em_5d_pct: 7.01
+s5_div: 0.276
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/defense
-  - etf/jedi
-  - etf/shld
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/defense
+- etf/jedi
+- etf/shld
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
 wiki_state_hash: 9abf3d184293fb08d0fe3766b4b6a221e0188875a00f77d80178ed411b37fbc0
 ---
 
@@ -56,3 +65,17 @@ wiki_state_hash: 9abf3d184293fb08d0fe3766b4b6a221e0188875a00f77d80178ed411b37fbc
 
 - Earnings: None scheduled in window
 - Constituent ETFs: JEDI (1.75%), SHLD (0.93%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[LDOS]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 4.01 | 76.51% | 4.71 | 4.8889 | 7.01% | 0.2762 | None |
+
+### PRO Anomalies
+- **[medium] `volume_drop_anomaly`:** PSN shows unusual volume drop: 357.52K vs 842.40K average (0.4x normal), indicating decreased interest or consolidation phase
+- **[medium] `company_kpi_trend`:** PSN: Diluted EPS (GAAP, attributable to Parsons) down 13.6% year over year, Q3 2025 to Q3 2026 (unfavorable)
+<!-- STAGE5_END -->

@@ -14,13 +14,25 @@ liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -4.45
+s5_sv_pct: 61.84
+s5_dtc: 4.68
+s5_pc_vol: 0.104
+s5_em_5d_pct: 10.65
+s5_div: 0.054
+s5_wc_mat: 0.854
+s5_updated: "2026-11-29"
 tags:
-  - pillar/ai_infra
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_earnings
-  - liquidity/normal
+- pillar/ai_infra
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_earnings
+- liquidity/normal
+- signal/filing_risk
+- signal/skew_extreme
+- signal/sympathy_lag
 wiki_state_hash: 5674019bc8e4e0d344aeaf07f47fde90dcc8d4fcead973e17ffb5c20fc0339e2
 ---
 
@@ -65,3 +77,22 @@ wiki_state_hash: 5674019bc8e4e0d344aeaf07f47fde90dcc8d4fcead973e17ffb5c20fc0339e
 | Customer Concentration | 10.0% |
 | Primary Risk | Supply chain constraints and inflationary pressures on memory components are eroding gross margins and threatening the ability to meet customer demand, creating a structural headwind to revenue growth and profitability. |
 | Tribunal Summary | NetApp is facing a direct margin squeeze from rising memory and component costs, which management admits has already impacted gross margins and is expected to persist. While the company has raised prices, the lag in customer acceptance and the tight supply environment for specific products create a risk of lost revenue if demand cannot be met. The lack of disclosed customer concentration suggests a diversified base, but the operational friction from supply chain issues poses a significant threat to the execution of the long thesis. The negative share count growth is a positive signal, but it d |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+- **Sympathy Peers:** [[DELL]], [[NTNX]], [[P]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -4.45 | 61.84% | 4.68 | 0.1037 | 10.65% | 0.0542 | 0.854 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[DELL]]
+
+### PRO Anomalies
+- **[medium] `options_skew_extreme`:** NTAP 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** NTAP price up 4.6% with significantly lower volume (845.07K vs 1.77M average, 0.5x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** NTAP shows unusual volume drop: 845.07K vs 1.77M average (0.5x normal), indicating decreased interest or consolidation phase
+
+### SEC Item 1A Risk Diff (10-Q 2026-09-02, mat=0.854)
+- [MODIFIED] Item 1A. Risk Factors. Our future business, operations and financial results are subject to various risks and uncertainties, including those described in Part I, Item 1A, “Risk Factors” in our 2026 An
+<!-- STAGE5_END -->

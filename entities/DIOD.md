@@ -14,13 +14,23 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -5.24
+s5_sv_pct: 57.32
+s5_dtc: 3.3
+s5_pc_vol: 2.444
+s5_em_5d_pct: 10.93
+s5_div: 0.031
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - etf/xsd
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/semi_subsystems
+- etf/xsd
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
+- signal/sympathy_lag
 wiki_state_hash: 9b3a085121ca5bb8f30a8e548560a77e6c06c1721428c95a688e4d2dc1062d0c
 ---
 
@@ -55,3 +65,19 @@ wiki_state_hash: 9b3a085121ca5bb8f30a8e548560a77e6c06c1721428c95a688e4d2dc1062d0
 
 - Earnings: None scheduled in window
 - Constituent ETFs: XSD (2.76%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+- **Sympathy Peers:** [[ALGM]], [[LFUS]], [[ON]], [[POWI]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -5.24 | 57.32% | 3.3 | 2.4444 | 10.93% | 0.0311 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ALGM]]
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $121.40 sits 52% above current price $79.77 for DIOD (5 analysts)
+- **[medium] `price_sentiment_divergence`:** DIOD price up 5.4% with significantly lower volume (219.72K vs 498.40K average, 0.4x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** DIOD shows unusual volume drop: 219.72K vs 498.40K average (0.4x normal), indicating decreased interest or consolidation phase
+<!-- STAGE5_END -->

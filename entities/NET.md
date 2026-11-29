@@ -14,13 +14,23 @@ liquidity_tier: "NORMAL"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -3.87
+s5_sv_pct: 72.0
+s5_dtc: 1.72
+s5_pc_vol: 0.891
+s5_em_5d_pct: 9.62
+s5_div: 0.168
+s5_wc_mat: 0.216
+s5_updated: "2026-11-29"
 tags:
-  - pillar/nextgen_compute
-  - etf/qtum
-  - mcap/mega_corridor
-  - tier/watchlist
-  - gate/approved
-  - liquidity/normal
+- pillar/nextgen_compute
+- etf/qtum
+- mcap/mega_corridor
+- tier/watchlist
+- gate/approved
+- liquidity/normal
+- signal/skew_extreme
 wiki_state_hash: a9ee3da90d309be926684338fcffdbd2eea38bcd4267ff0ef303989ec3b46c39
 ---
 
@@ -64,3 +74,18 @@ wiki_state_hash: a9ee3da90d309be926684338fcffdbd2eea38bcd4267ff0ef303989ec3b46c3
 | 10-K Corpus / Degraded | 12000 chars / No |
 | Primary Risk | AltmanZ 10.91 indicates fortress balance sheet, creating severe bear-trap risk for a PUT trade despite weak fundamentals. |
 | Tribunal Summary | Strong balance sheet (Z=10.91) and SaaS model provide downside cushion. High cash reserves prevent distress-driven collapse, risking short squeeze despite profitability issues. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -3.87 | 72.0% | 1.72 | 0.891 | 9.62% | 0.1683 | 0.216 |
+
+### PRO Anomalies
+- **[medium] `options_skew_extreme`:** NET 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** NET price up 4.8% with significantly lower volume (1.55M vs 3.75M average, 0.4x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** NET shows unusual volume drop: 1.55M vs 3.75M average (0.4x normal), indicating decreased interest or consolidation phase
+<!-- STAGE5_END -->

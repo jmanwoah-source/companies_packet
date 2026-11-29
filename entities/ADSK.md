@@ -14,13 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -6.39
+s5_sv_pct: 62.74
+s5_dtc: 4.35
+s5_pc_vol: 0.889
+s5_em_5d_pct: 5.78
+s5_div: -0.024
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/ai_infra
-  - etf/robo
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/ai_infra
+- etf/robo
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
 wiki_state_hash: 09d4e0abe82febc9ac03a0ad1ab839aee4888897ebfa9910332e707a0ff231a1
 ---
 
@@ -55,3 +64,18 @@ wiki_state_hash: 09d4e0abe82febc9ac03a0ad1ab839aee4888897ebfa9910332e707a0ff231a
 
 - Earnings: 2026-11-24 (days: -4, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: ROBO (1.44%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[PTC]], [[TRMB]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -6.39 | 62.74% | 4.35 | 0.8889 | 5.78% | -0.0244 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `price_sentiment_divergence`:** ADSK price up 2.1% with lower than average volume (1.04M vs 1.86M average, 0.6x), weak move that may not be sustainable
+- **[medium] `stock_earnings_reaction_pattern`:** ADSK has beaten the analyst estimate and still closed lower in each of its last 3 earnings sessions. Across its last 11 measured reports it fell after 5.
+- **[medium] `analyst_rating_acceleration`:** 4 analyst rating actions on ADSK in the last 7 days (reiterating only)
+<!-- STAGE5_END -->

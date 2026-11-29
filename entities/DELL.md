@@ -14,12 +14,22 @@ liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 31.84
+s5_sv_pct: 40.22
+s5_dtc: 1.19
+s5_pc_vol: 0.551
+s5_em_5d_pct: 11.68
+s5_div: -0.007
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/ai_infra
-  - mcap/mega_corridor
-  - tier/neutral
-  - gate/approved
-  - liquidity/tight
+- pillar/ai_infra
+- mcap/mega_corridor
+- tier/neutral
+- gate/approved
+- liquidity/tight
+- signal/skew_extreme
 wiki_state_hash: 83ada55a178822757aae454eb07d7844162bcae05441ba95753690792219683c
 ---
 
@@ -53,3 +63,18 @@ wiki_state_hash: 83ada55a178822757aae454eb07d7844162bcae05441ba95753690792219683
 
 - Earnings: 2026-11-24 (days: -4, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[HPE]], [[NTAP]], [[SMCI]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 31.84 | 40.22% | 1.19 | 0.5509 | 11.68% | -0.0072 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $493.96 sits 55% above current price $316.96 for DELL (25 analysts)
+- **[medium] `options_skew_extreme`:** DELL 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `analyst_reaction`:** After the Nov 24 print (after close), 7 of 23 covering firms have moved so far: 7 lowered their target (Bernstein's Mark Newman to $580, Evercore ISI Group to $400, 5 others). 16 firms have not published since.
+<!-- STAGE5_END -->

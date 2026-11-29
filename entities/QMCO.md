@@ -14,11 +14,20 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 8.03
+s5_sv_pct: 32.02
+s5_dtc: 3.27
+s5_pc_vol: 0.245
+s5_em_5d_pct: 16.7
+s5_div: null
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/ai_infra
-  - mcap/small
-  - tier/watchlist
-  - gate/note_low_liq
+- pillar/ai_infra
+- mcap/small
+- tier/watchlist
+- gate/note_low_liq
 wiki_state_hash: 03c11d81062dd219d4ddf8669cdc4aa0738b784a0fb5651b9359e7d476253a02
 ---
 
@@ -53,3 +62,18 @@ wiki_state_hash: 03c11d81062dd219d4ddf8669cdc4aa0738b784a0fb5651b9359e7d476253a0
 
 - Earnings: 2026-11-09 (days: -19, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[NTAP]], [[P]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 8.03 | 32.02% | 3.27 | 0.2449 | 16.7% | None | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $29.33 sits 119% above current price $13.36 for QMCO (3 analysts)
+- **[medium] `price_sentiment_divergence`:** QMCO price up 10.5% with significantly lower volume (504.39K vs 1.46M average, 0.3x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** QMCO shows unusual volume drop: 504.39K vs 1.46M average (0.3x normal), indicating decreased interest or consolidation phase
+<!-- STAGE5_END -->

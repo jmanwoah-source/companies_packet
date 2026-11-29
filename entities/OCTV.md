@@ -14,14 +14,15 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/physical_ai_robotics
-  - etf/robo
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_convexity
-  - liquidity/thin_risk
+- pillar/physical_ai_robotics
+- etf/robo
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_convexity
+- liquidity/thin_risk
 wiki_state_hash: 94959628b3d9d5657a1643d2240e956885fd00e18e30c6d6a71dd309a943f4ec
 ---
 
@@ -66,3 +67,8 @@ wiki_state_hash: 94959628b3d9d5657a1643d2240e956885fd00e18e30c6d6a71dd309a943f4e
 | 10-K Corpus / Degraded | 0 chars / No |
 | Primary Risk | Missing 10-K corpus prevents verification of dilution, customer concentration, or WIP stall. High MFI14 (78.7) suggests short-term overbought risk. Thin liquidity noted. |
 | Tribunal Summary | Critical data gap: 10-K is missing. Cannot verify financial health, dilution risks, or customer viability. AltmanZ is in grey zone (2.92), and Piotroski score is mixed (5/9). Technicals show overbought status (MFI14 78.7). Thin liquidity adds execution risk. Without fundamental evidence, the bullish thesis relies on speculation, increasing failure probability. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

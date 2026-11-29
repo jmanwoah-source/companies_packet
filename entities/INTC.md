@@ -14,16 +14,26 @@ liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 61.85
+s5_sv_pct: 29.44
+s5_dtc: 1.09
+s5_pc_vol: 0.542
+s5_em_5d_pct: 11.34
+s5_div: -0.065
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - etf/dtcr
-  - etf/qtum
-  - etf/smh
-  - etf/xsd
-  - mcap/mega_corridor
-  - tier/watchlist
-  - gate/approved
-  - liquidity/tight
+- pillar/semi_subsystems
+- etf/dtcr
+- etf/qtum
+- etf/smh
+- etf/xsd
+- mcap/mega_corridor
+- tier/watchlist
+- gate/approved
+- liquidity/tight
+- signal/skew_extreme
 wiki_state_hash: 3ad235dd039a345de81cc043647e8ae1f90dae86ca52cb9dcdb70c054b6edc8d
 ---
 
@@ -57,3 +67,18 @@ wiki_state_hash: 3ad235dd039a345de81cc043647e8ae1f90dae86ca52cb9dcdb70c054b6edc8
 
 - Earnings: None scheduled in window
 - Constituent ETFs: SMH (3.15%), XSD (1.68%), DTCR (1.31%), QTUM (0.77%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[GFS]], [[TSEM]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 61.85 | 29.44% | 1.09 | 0.5425 | 11.34% | -0.0652 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $89.91 sits 56% above current price $57.40 for INTC (43 analysts)
+- **[medium] `options_skew_extreme`:** INTC 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** INTC price up 5.4% with lower than average volume (76.51M vs 121.65M average, 0.6x), weak move that may not be sustainable
+<!-- STAGE5_END -->

@@ -14,13 +14,24 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 4.01
+s5_sv_pct: 32.64
+s5_dtc: 6.23
+s5_pc_vol: 0.159
+s5_em_5d_pct: 11.96
+s5_div: 0.321
+s5_wc_mat: 0.734
+s5_updated: "2026-11-29"
 tags:
-  - pillar/energy_materials
-  - etf/ura
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_convexity
+- pillar/energy_materials
+- etf/ura
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_convexity
+- signal/retail_crowded
+- signal/filing_risk
 wiki_state_hash: 2f2feb383a50a2c54fdf72e51d00695952afb8ed3cf4e7102a968318006623d1
 ---
 
@@ -55,3 +66,22 @@ wiki_state_hash: 2f2feb383a50a2c54fdf72e51d00695952afb8ed3cf4e7102a968318006623d
 
 - Earnings: 2026-12-09 (days: 11, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: URA (4.09%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 4.01 | 32.64% | 6.23 | 0.159 | 11.96% | 0.3207 | 0.734 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $15.66 sits 161% above current price $5.98 for UEC (11 analysts)
+- **[medium] `options_pc_ratio_extreme`:** UEC put/call volume ratio fell to the 4th percentile of its 1-year range (0.16): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `price_sentiment_divergence`:** UEC price up 5.1% with lower than average volume (6.48M vs 9.70M average, 0.7x), weak move that may not be sustainable
+
+### SEC Item 1A Risk Diff (10-K 2026-09-29, mat=0.734)
+- [MODIFIED] An investment in the shares of our common stock or other securities is subject to risks inherent in our businesses and the industries in which we operate. We describe below certain risks and uncertain
+- [MODIFIED] Our operations are capital intensive and we will require significant additional financing to continue with our exploration, pre-extraction and extraction activities on our existing projects and to acq
+<!-- STAGE5_END -->

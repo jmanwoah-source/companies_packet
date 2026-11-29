@@ -14,12 +14,13 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/energy_materials
-  - etf/remx
-  - mcap/small
-  - tier/watchlist
-  - gate/note_convexity
+- pillar/energy_materials
+- etf/remx
+- mcap/small
+- tier/watchlist
+- gate/note_convexity
 wiki_state_hash: 7f5335cbe65bd0461f4a32fac323d83b24b8a1f9360f9fc0a7dac51913043f6d
 ---
 
@@ -54,3 +55,8 @@ wiki_state_hash: 7f5335cbe65bd0461f4a32fac323d83b24b8a1f9360f9fc0a7dac51913043f6
 
 - Earnings: 2026-11-10 (days: -18, tag: CLEAN_WINDOW)
 - Constituent ETFs: REMX (1.57%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

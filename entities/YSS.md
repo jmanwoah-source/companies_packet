@@ -14,12 +14,13 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/defense
-  - etf/shld
-  - mcap/small
-  - tier/watchlist
-  - gate/note_earnings
+- pillar/defense
+- etf/shld
+- mcap/small
+- tier/watchlist
+- gate/note_earnings
 wiki_state_hash: 99686106563b2fa82cb8fa52002dbdb7b4834053829d438fab8eb8ff026c6962
 ---
 
@@ -54,3 +55,8 @@ wiki_state_hash: 99686106563b2fa82cb8fa52002dbdb7b4834053829d438fab8eb8ff026c696
 
 - Earnings: 2026-12-02 (days: 4, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: SHLD (0.06%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

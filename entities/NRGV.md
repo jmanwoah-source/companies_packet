@@ -14,12 +14,13 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/energy_materials
-  - etf/grid
-  - mcap/small
-  - tier/mirage_short
-  - gate/note_low_liq
+- pillar/energy_materials
+- etf/grid
+- mcap/small
+- tier/mirage_short
+- gate/note_low_liq
 wiki_state_hash: 01eec1de81ad4d953e7269dff20ee52163de4c4fbb9bb6b687eeb43060cb70e3
 ---
 
@@ -64,3 +65,8 @@ wiki_state_hash: 01eec1de81ad4d953e7269dff20ee52163de4c4fbb9bb6b687eeb43060cb70e
 | 10-K Corpus / Degraded | 13140 chars / No |
 | Primary Risk | No bear traps. High distress (Z=-0.8), tariff headwinds, and 'show-me' market skepticism confirm fragility. No cash fortress or rebound floor. |
 | Tribunal Summary | CEO admits 'show-me market' and revenue concentration risk. Tariffs caused backlog delays. AltmanZ -0.80 confirms distress. No fortress balance sheet to support squeeze. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

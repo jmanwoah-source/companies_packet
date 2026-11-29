@@ -14,13 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -22.65
+s5_sv_pct: 42.76
+s5_dtc: 2.72
+s5_pc_vol: 0.388
+s5_em_5d_pct: 5.16
+s5_div: null
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/defense
-  - etf/shld
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/golden
-  - gate/note_low_liq
+- pillar/defense
+- etf/shld
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/golden
+- gate/note_low_liq
 wiki_state_hash: 15a986a5cb9c5391fa1021b786f3b5b7a19da48c339c549e370208f17cff7eb3
 ---
 
@@ -66,3 +75,22 @@ wiki_state_hash: 15a986a5cb9c5391fa1021b786f3b5b7a19da48c339c549e370208f17cff7eb
 | Customer Concentration | 100.0% |
 | Primary Risk | No bull traps. Strong backlog ($86B), raised guidance, margin inflection. AltmanZ 2.94 is acceptable for defense prime. 100% Govt concentration is structural, not a churn risk. |
 | Tribunal Summary | Thesis holds. Defense prime with 100% gov revenue is standard. Key risk is political budget cuts, not operational. Q3 results beat, guidance raised, margins improving. AltmanZ 2.94 is safe. Thin short wing is a liquidity risk, not a fundamental kill. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[GD]], [[LMT]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -22.65 | 42.76% | 2.72 | 0.3878 | 5.16% | None | 0.0 |
+
+### PRO Anomalies
+- **[medium] `volume_drop_anomaly`:** HII shows unusual volume drop: 165.33K vs 374.16K average (0.4x normal), indicating decreased interest or consolidation phase
+- **[high] `company_kpi_trend`:** HII: Total Backlog up 54.7% year over year, Q3 2025 to Q3 2026 (favorable)
+- **[high] `company_kpi_trend`:** HII: Free Cash Flow up 2581.3% year over year, Q3 2025 to Q3 2026 (favorable)
+
+### Active Narratives
+- Vanguard Discloses Multi-Billion Dollar Stake in Several Large-Cap Stocks *(sent=0.0)*
+- Multiple Companies Initiated for Coverage by Wells Fargo & Company *(sent=0.0)*
+<!-- STAGE5_END -->

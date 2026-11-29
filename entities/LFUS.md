@@ -14,14 +14,23 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 48.94
+s5_dtc: 4.76
+s5_pc_vol: 0.083
+s5_em_5d_pct: 7.91
+s5_div: null
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/energy_materials
-  - etf/grid
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_convexity
-  - liquidity/thin_risk
+- pillar/energy_materials
+- etf/grid
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_convexity
+- liquidity/thin_risk
 wiki_state_hash: 605dffa40db3a705a85ca3582bba7ae4e4ad9ba78d483cfc1120a2964698ad75
 ---
 
@@ -56,3 +65,18 @@ wiki_state_hash: 605dffa40db3a705a85ca3582bba7ae4e4ad9ba78d483cfc1120a2964698ad7
 
 - Earnings: 2027-01-27 (days: 60, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.05%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[DIOD]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 48.94% | 4.76 | 0.0833 | 7.91% | None | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $477.00 sits 25% above current price $379.65 for LFUS (6 analysts)
+- **[medium] `sentiment_price_divergence`:** LFUS sentiment reads bearish (-1.00) while the share price rose 4.1% on Nov 27
+- **[medium] `sentiment_anomaly`:** LFUS showing significant sentiment anomaly: -1.00 (2.1σ below its recent baseline)
+<!-- STAGE5_END -->
