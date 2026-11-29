@@ -1,0 +1,87 @@
+filters:
+  and:
+    - 's5_action != null'
+views:
+  - type: table
+    name: A+ Early Longs
+    filters:
+      and:
+        - 'file.hasTag("action/a_plus_long")'
+    order:
+      - file.name
+      - tier
+      - net_score
+      - s5_d30
+      - s5_div
+      - s5_em_5d_pct
+      - s5_pc_vol
+      - conv_flag
+      - pillar
+  - type: table
+    name: Clean Shorts
+    filters:
+      and:
+        - 'file.hasTag("action/clean_short")'
+    order:
+      - file.name
+      - tier
+      - net_score
+      - s5_d30
+      - s5_sv_pct
+      - s5_dtc
+      - s5_em_5d_pct
+      - conv_flag
+      - pillar
+  - type: table
+    name: Squeeze Vetos
+    filters:
+      and:
+        - 'file.hasTag("signal/squeeze_veto")'
+    order:
+      - file.name
+      - tier
+      - net_score
+      - s5_d30
+      - s5_sv_pct
+      - s5_dtc
+      - s5_pc_vol
+      - pillar
+  - type: table
+    name: Filing Risk (10-Q/10-K)
+    filters:
+      and:
+        - 'file.hasTag("signal/filing_risk")'
+    order:
+      - file.name
+      - tier
+      - net_score
+      - s5_wc_mat
+      - s5_d30
+      - s5_em_5d_pct
+      - pillar
+  - type: table
+    name: Sympathy Laggards
+    filters:
+      and:
+        - 'file.hasTag("signal/sympathy_lag")'
+    order:
+      - file.name
+      - tier
+      - net_score
+      - s5_d30
+      - conv_flag
+      - s5_em_5d_pct
+      - pillar
+  - type: table
+    name: Full 230 Universe
+    order:
+      - file.name
+      - s5_action
+      - tier
+      - net_score
+      - s5_d30
+      - s5_sv_pct
+      - s5_dtc
+      - s5_em_5d_pct
+      - s5_div
+      - pillar
