@@ -14,14 +14,13 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "UNCOVERED"
 tags:
-- pillar/semi_subsystems
-- etf/xsd
-- mcap/small
-- tier/neutral
-- gate/note_low_liq
-wiki_state_hash: 32792570e2a86a76f238ae4445749ea12ba7588304ad308ba5525b8875d9fc38
+  - pillar/semi_subsystems
+  - etf/xsd
+  - mcap/small
+  - tier/neutral
+  - gate/note_low_liq
+wiki_state_hash: a01b35962a9c39511c5b9867b04ac0c8be56183e2b146341e74c3e4c5fb9f20c
 ---
 
 # Ambiq Micro, Inc. (AMBQ)
@@ -44,19 +43,14 @@ wiki_state_hash: 32792570e2a86a76f238ae4445749ea12ba7588304ad308ba5525b8875d9fc3
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8235 / 1.4304 / 0.576 |
-| Primary 0.45d Spread / OI / DTE | 106.67% / 9 / 48 |
-| 25d Skew Norm / 5d Delta | 0.2485 / N/A |
-| 25d Call Wing (Spread / OI) | 132.08% / 9.0 |
-| 25d Put Wing (Spread / OI) | 68.97% / 0.0 |
-| Risk Note |  | convexity_gate: spread 106.7%; OI 9 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7050 / 1.4304 / 0.493 |
+| Primary 0.45d Spread / OI / DTE | 51.57% / 9 / 46 |
+| 25d Skew Norm / 5d Delta | 0.1594 / N/A |
+| 25d Call Wing (Spread / OI) | 48.28% / 0.0 |
+| 25d Put Wing (Spread / OI) | 44.27% / 0.0 |
+| Risk Note |  | convexity_gate: spread 51.6%; OI 9 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-10 (days: -18, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-10 (days: -20, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (0.89%)
-
-<!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry
-- Status: Uncovered in SentiSense PRO.
-<!-- STAGE5_END -->

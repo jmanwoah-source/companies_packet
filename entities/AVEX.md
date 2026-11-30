@@ -14,13 +14,12 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
-s5_action: "UNCOVERED"
 tags:
-- pillar/defense
-- mcap/small
-- tier/neutral
-- gate/note_low_liq
-wiki_state_hash: 960e8afb6d62b635addc481cc0bdd3ced6b6b0865bb3cb25daf29c44f51d6d87
+  - pillar/defense
+  - mcap/small
+  - tier/neutral
+  - gate/note_low_liq
+wiki_state_hash: f754e61e5116dccf6830f7b97ef0b7d49e45f3ecf0d4a8cff8d709f702c8995d
 ---
 
 # Aevex Corp. (AVEX)
@@ -43,19 +42,14 @@ wiki_state_hash: 960e8afb6d62b635addc481cc0bdd3ced6b6b0865bb3cb25daf29c44f51d6d8
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8641 / 1.4227 / 0.607 |
-| Primary 0.45d Spread / OI / DTE | 25.45% / 865 / 48 |
-| 25d Skew Norm / 5d Delta | 0.0456 / N/A |
-| 25d Call Wing (Spread / OI) | 22.22% / 776.0 |
-| 25d Put Wing (Spread / OI) | 19.05% / 614.0 |
-| Risk Note |  | convexity_gate: spread 25.5% |
+| IV 45d / RV 20d / Vol Ratio | 0.8617 / 1.4227 / 0.606 |
+| Primary 0.45d Spread / OI / DTE | 20.41% / 13 / 46 |
+| 25d Skew Norm / 5d Delta | 0.0229 / N/A |
+| 25d Call Wing (Spread / OI) | 28.57% / 5.0 |
+| 25d Put Wing (Spread / OI) | 30.30% / 611.0 |
+| Risk Note |  | convexity_gate: spread 20.4%; OI 13 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-11 (days: -17, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-11 (days: -19, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
-
-<!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry
-- Status: Uncovered in SentiSense PRO.
-<!-- STAGE5_END -->

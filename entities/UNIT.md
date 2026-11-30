@@ -14,14 +14,13 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "UNCOVERED"
 tags:
-- pillar/ai_infra
-- etf/dtcr
-- mcap/small
-- tier/watchlist
-- gate/note_convexity
-wiki_state_hash: bd623dc5cbb3a44daeffd8bfaa4278ab3ec95c3ff52dcf41cd84cb711e002644
+  - pillar/ai_infra
+  - etf/dtcr
+  - mcap/small
+  - tier/watchlist
+  - gate/note_convexity
+wiki_state_hash: 14c151bc25a4af2a77938f41667351d94a77c317e6ca5ade1444fc094d423de1
 ---
 
 # Uniti Group Inc. (UNIT)
@@ -53,7 +52,7 @@ wiki_state_hash: bd623dc5cbb3a44daeffd8bfaa4278ab3ec95c3ff52dcf41cd84cb711e00264
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-09 (days: -19, tag: CLEAN_WINDOW)
+- Earnings: None scheduled in window
 - Constituent ETFs: DTCR (1.74%)
 
 ## Adversarial Red Team
@@ -65,8 +64,3 @@ wiki_state_hash: bd623dc5cbb3a44daeffd8bfaa4278ab3ec95c3ff52dcf41cd84cb711e00264
 | 10-K Corpus / Degraded | 12000 chars / No |
 | Primary Risk | No bear traps. Extreme distress (AltmanZ 0.05), massive debt burden ($9.5B), and competitive churn risks confirm PUT thesis. No rebound floor. |
 | Tribunal Summary | Put thesis strongly supported by severe financial distress (AltmanZ 0.05), high leverage ($9.5B debt), and competitive headwinds. No evidence of turnaround or fortress balance sheet. |
-
-<!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry
-- Status: Uncovered in SentiSense PRO.
-<!-- STAGE5_END -->

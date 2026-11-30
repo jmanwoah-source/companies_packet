@@ -3,8 +3,8 @@ ticker: PLPC
 name: "Preformed Line Products Company"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -7.84
-quant_composite_score: 46.08
+net_score: 0.74
+quant_composite_score: 50.37
 market_cap: 1315346225.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -14,14 +14,13 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "UNCOVERED"
 tags:
-- pillar/energy_materials
-- etf/grid
-- mcap/small
-- tier/neutral
-- gate/note_convexity
-wiki_state_hash: 6cfac73cdaa17b7a6c60217ac058eb2ae169476d46a48f6f0578ce97c0ea20b1
+  - pillar/energy_materials
+  - etf/grid
+  - mcap/small
+  - tier/neutral
+  - gate/note_convexity
+wiki_state_hash: 3dd2292adf1c45e760ad239e6a7e9660c4265cb0b7a2ceb0e83e3195f3e4e9f9
 ---
 
 # Preformed Line Products Company (PLPC)
@@ -32,12 +31,12 @@ wiki_state_hash: 6cfac73cdaa17b7a6c60217ac058eb2ae169476d46a48f6f0578ce97c0ea20b
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -7.84 / 46.08 |
+| Net Score / Quant Composite | 0.74 / 50.37 |
 | Market Cap | $1.32B (Sweet Spot $2B-$80B: No) |
 | Price | 269.50 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.414 / 0.481 |
+| Bull / Bear Edge | 0.487 / 0.481 |
 
 ## 45-DTE Options Surface
 
@@ -55,8 +54,3 @@ wiki_state_hash: 6cfac73cdaa17b7a6c60217ac058eb2ae169476d46a48f6f0578ce97c0ea20b
 
 - Earnings: None scheduled in window
 - Constituent ETFs: GRID (0.06%)
-
-<!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry
-- Status: Uncovered in SentiSense PRO.
-<!-- STAGE5_END -->

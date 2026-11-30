@@ -14,22 +14,13 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -19.27
-s5_sv_pct: 53.81
-s5_dtc: 1.22
-s5_pc_vol: 0.492
-s5_em_5d_pct: 12.51
-s5_div: 0.65
-s5_wc_mat: null
-s5_updated: "2026-11-29"
 tags:
-- pillar/semi_subsystems
-- mcap/mid
-- mcap/sweet_spot_2b_80b
-- tier/neutral
-- gate/note_low_liq
-wiki_state_hash: 28b1acb4a16db3d4d3a89f2b716e27cd4b7a29382f43efa5f6da515b2eaf351b
+  - pillar/semi_subsystems
+  - mcap/mid
+  - mcap/sweet_spot_2b_80b
+  - tier/neutral
+  - gate/note_low_liq
+wiki_state_hash: 1cd0046a696de4b6c69fd39cdb92d055e3cc06b0c61d62d8e45cfe8a761e2708
 ---
 
 # Silicon Motion Technology Corporation (SIMO)
@@ -52,29 +43,14 @@ wiki_state_hash: 28b1acb4a16db3d4d3a89f2b716e27cd4b7a29382f43efa5f6da515b2eaf351
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.7943 / 0.5676 / 1.399 |
-| Primary 0.45d Spread / OI / DTE | 31.93% / 81 / 48 |
-| 25d Skew Norm / 5d Delta | 0.2124 / N/A |
-| 25d Call Wing (Spread / OI) | 100.00% / 2.0 |
-| 25d Put Wing (Spread / OI) | 45.83% / 1.0 |
-| Risk Note |  | convexity_gate: spread 31.9%; OI 81 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7877 / 0.5693 / 1.383 |
+| Primary 0.45d Spread / OI / DTE | 21.54% / 72 / 46 |
+| 25d Skew Norm / 5d Delta | 0.1714 / N/A |
+| 25d Call Wing (Spread / OI) | 85.43% / 2.0 |
+| 25d Put Wing (Spread / OI) | 48.84% / 54.0 |
+| Risk Note |  | convexity_gate: spread 21.5%; OI 72 < 100 |
 
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
 - Constituent ETFs: None
-
-<!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
-- **Action:** `MONITOR` | **Signal Hubs:** None
-- **Sympathy Peers:** None
-
-| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
-|---:|---:|---:|---:|---:|---:|---:|
-| -19.27 | 53.81% | 1.22 | 0.4919 | 12.51% | 0.65 | None |
-
-### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $361.27 sits 140% above current price $150.04 for SIMO (11 analysts)
-- **[medium] `sentiment_price_divergence`:** SIMO sentiment reads bearish (-0.75) while the share price rose 8.9% on Nov 27
-- **[medium] `price_sentiment_divergence`:** SIMO price up 8.9% with lower than average volume (483.10K vs 929.62K average, 0.5x), weak move that may not be sustainable
-<!-- STAGE5_END -->

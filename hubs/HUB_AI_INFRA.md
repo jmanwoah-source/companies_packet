@@ -7,7 +7,7 @@ entity_count: 40
 tags:
   - hub/pillar
   - pillar/ai_infra
-wiki_state_hash: 0ca930c75bc9ec0538392385edf4974271ad9b4a729d2415ef92d67d567a0d42
+wiki_state_hash: 4d17db7c13c36b4cfe66c0509ef63658fd353d8bda82d4df34663afa84ef7ed5
 ---
 
 # AI Infrastructure (HUB_AI_INFRA)
@@ -16,62 +16,60 @@ wiki_state_hash: 0ca930c75bc9ec0538392385edf4974271ad9b4a729d2415ef92d67d567a0d4
 
 | Benchmark | Price | 20d RS (%) | 20d RV | Verdict | Regime Mult | US10Y |
 |---|---|---|---|---|---|---|
-| DTCR | 23.25 | -11.76 | 0.3993 | NEUTRAL | 0.90 | 4.85 |
+| DTCR | 23.46 | -8.25 | 0.3924 | NEUTRAL | 0.90 | 4.94 |
 
 ## GOLDEN Setups
 
 | Ticker | Net Score | Gate | Liquidity | Sweet Spot |
 |---|---|---|---|---|
-| [[SNDK]] | 85.40 | APPROVED | NORMAL | No |
-| [[QBTS]] | 83.47 | APPROVED | NORMAL | Yes |
-| [[NTNX]] | 80.97 | NOTE_LOW_LIQ | N/A | Yes |
-| [[STX]] | 77.83 | NOTE_LOW_LIQ | N/A | No |
+| [[SNDK]] | 86.71 | APPROVED | TIGHT | No |
+| [[QBTS]] | 83.47 | NOTE_LOW_LIQ | N/A | Yes |
+| [[STX]] | 81.31 | APPROVED | NORMAL | No |
+| [[NTNX]] | 80.97 | APPROVED | THIN_RISK | Yes |
 
 ## MIRAGE_SHORT Setups
 
-| Ticker | Net Score | Gate | Liquidity | Sweet Spot |
-|---|---|---|---|---|
-| [[APLD]] | -86.52 | APPROVED | NORMAL | Yes |
+- None
 
 ## All Entities (40)
 
 - [[AAOI]] — NEUTRAL (net 19.17, APPROVED)
-- [[ADSK]] — NEUTRAL (net 14.37, NOTE_LOW_LIQ)
+- [[ADSK]] — NEUTRAL (net 19.31, NOTE_LOW_LIQ)
 - [[AI]] — WATCHLIST (net -65.07, NOTE_EARNINGS)
-- [[AMT]] — NEUTRAL (net -35.55, APPROVED)
-- [[ANET]] — EMERGING_EDGE (net 51.55, APPROVED)
-- [[APLD]] — MIRAGE_SHORT (net -86.52, APPROVED)
+- [[AMT]] — NEUTRAL (net -27.00, APPROVED)
+- [[ANET]] — EMERGING_EDGE (net 58.17, APPROVED)
+- [[APLD]] — WATCHLIST (net -82.36, APPROVED)
 - [[ARLO]] — EMERGING_EDGE (net 69.98, NOTE_LOW_LIQ)
-- [[CCI]] — WATCHLIST (net -63.09, APPROVED)
-- [[CIEN]] — EMERGING_EDGE (net 55.95, APPROVED)
+- [[CCI]] — WATCHLIST (net -63.09, NOTE_LOW_LIQ)
+- [[CIEN]] — EMERGING_EDGE (net 55.95, NOTE_LOW_LIQ)
 - [[CRDO]] — EMERGING_EDGE (net 53.55, NOTE_EARNINGS)
-- [[CRSR]] — NEUTRAL (net -49.75, NOTE_LOW_LIQ)
+- [[CRSR]] — NEUTRAL (net -45.83, NOTE_LOW_LIQ)
 - [[DELL]] — NEUTRAL (net -5.70, APPROVED)
-- [[DLR]] — WATCHLIST (net -66.42, NOTE_CONVEXITY)
-- [[EQIX]] — WATCHLIST (net -65.01, NOTE_CONVEXITY)
-- [[ESTC]] — EMERGING_EDGE (net 41.39, APPROVED)
-- [[EXTR]] — NEUTRAL (net -8.80, NOTE_CONVEXITY)
-- [[GDS]] — WATCHLIST (net -74.03, NOTE_LOW_LIQ)
+- [[DLR]] — NEUTRAL (net -51.50, NOTE_LOW_LIQ)
+- [[EQIX]] — NEUTRAL (net -59.19, NOTE_CONVEXITY)
+- [[ESTC]] — EMERGING_EDGE (net 42.48, NOTE_LOW_LIQ)
+- [[EXTR]] — NEUTRAL (net -7.49, NOTE_LOW_LIQ)
+- [[GDS]] — WATCHLIST (net -67.11, NOTE_LOW_LIQ)
 - [[HLIT]] — NEUTRAL (net -40.73, NOTE_CONVEXITY)
-- [[HPE]] — EMERGING_EDGE (net 36.81, APPROVED)
+- [[HPE]] — EMERGING_EDGE (net 44.72, APPROVED)
 - [[IOT]] — EMERGING_EDGE (net 48.15, NOTE_EARNINGS)
 - [[LITE]] — EMERGING_EDGE (net 43.27, APPROVED)
-- [[NTAP]] — NEUTRAL (net -23.29, NOTE_EARNINGS)
-- [[NTNX]] — GOLDEN (net 80.97, NOTE_LOW_LIQ)
+- [[NTAP]] — NEUTRAL (net -14.13, NOTE_EARNINGS)
+- [[NTNX]] — GOLDEN (net 80.97, APPROVED)
 - [[P]] — NEUTRAL (net 18.23, APPROVED)
-- [[PENG]] — NEUTRAL (net -33.11, NOTE_LOW_LIQ)
-- [[PTC]] — NEUTRAL (net 2.65, NOTE_CONVEXITY)
-- [[QBTS]] — GOLDEN (net 83.47, APPROVED)
-- [[QMCO]] — WATCHLIST (net -76.86, NOTE_LOW_LIQ)
+- [[PENG]] — NEUTRAL (net -41.29, NOTE_LOW_LIQ)
+- [[PTC]] — NEUTRAL (net -3.70, NOTE_LOW_LIQ)
+- [[QBTS]] — GOLDEN (net 83.47, NOTE_LOW_LIQ)
+- [[QMCO]] — WATCHLIST (net -80.47, NOTE_LOW_LIQ)
 - [[SBAC]] — NEUTRAL (net 12.17, NOTE_LOW_LIQ)
-- [[SMCI]] — WATCHLIST (net -77.97, APPROVED)
-- [[SNDK]] — GOLDEN (net 85.40, APPROVED)
-- [[STX]] — GOLDEN (net 77.83, NOTE_LOW_LIQ)
-- [[TDC]] — EMERGING_EDGE (net 51.99, NOTE_CONVEXITY)
-- [[TRMB]] — NEUTRAL (net -35.84, NOTE_CONVEXITY)
+- [[SMCI]] — WATCHLIST (net -73.96, APPROVED)
+- [[SNDK]] — GOLDEN (net 86.71, APPROVED)
+- [[STX]] — GOLDEN (net 81.31, APPROVED)
+- [[TDC]] — EMERGING_EDGE (net 43.67, NOTE_LOW_LIQ)
+- [[TRMB]] — NEUTRAL (net -34.57, APPROVED)
 - [[UNIT]] — WATCHLIST (net -82.68, NOTE_CONVEXITY)
 - [[VIAV]] — NEUTRAL (net -54.64, NOTE_LOW_LIQ)
 - [[VISN]] — WATCHLIST (net -81.82, NOTE_LOW_LIQ)
-- [[VNET]] — EMERGING_EDGE (net 62.13, NOTE_LOW_LIQ)
+- [[VNET]] — EMERGING_EDGE (net 53.70, NOTE_CONVEXITY)
 - [[VSAT]] — WATCHLIST (net -77.53, APPROVED)
 - [[WDC]] — EMERGING_EDGE (net 76.22, APPROVED)

@@ -2,26 +2,25 @@
 ticker: HQ
 name: "Horizon Quantum Holdings Ltd. Class A Ordinary Shares"
 pillar: NEXTGEN_COMPUTE
-tier: WATCHLIST
-net_score: -65.29
-quant_composite_score: 17.35
+tier: NEUTRAL
+net_score: -51.25
+quant_composite_score: 24.38
 market_cap: 511523706.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "UNCOVERED"
 tags:
-- pillar/nextgen_compute
-- etf/qtum
-- mcap/small
-- tier/watchlist
-- gate/note_low_liq
-wiki_state_hash: 308543922335031d97df05acd8aa8084ceebfd3ddda31e115c07ef0c4195b11f
+  - pillar/nextgen_compute
+  - etf/qtum
+  - mcap/small
+  - tier/neutral
+  - gate/note_convexity
+wiki_state_hash: e6c6f4e5c28255f4d1fc2d9662cc649abe8e19f4939089844bea4c14d9c2bd7b
 ---
 
 # Horizon Quantum Holdings Ltd. Class A Ordinary Shares (HQ)
@@ -31,32 +30,27 @@ wiki_state_hash: 308543922335031d97df05acd8aa8084ceebfd3ddda31e115c07ef0c4195b11
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -65.29 / 17.35 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -51.25 / 24.38 |
 | Market Cap | $511.5M (Sweet Spot $2B-$80B: No) |
 | Price | 9.30 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.240 / 0.904 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.263 / 0.744 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.1249 / 1.2760 / 0.882 |
-| Primary 0.45d Spread / OI / DTE | 66.67% / 5 / 48 |
-| 25d Skew Norm / 5d Delta | 0.2550 / N/A |
-| 25d Call Wing (Spread / OI) | 157.89% / 2.0 |
-| 25d Put Wing (Spread / OI) | 85.71% / 0.0 |
-| Risk Note |  | convexity_gate: spread 66.7%; OI 5 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-10 (days: -18, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-10 (days: -20, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.30%)
-
-<!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry
-- Status: Uncovered in SentiSense PRO.
-<!-- STAGE5_END -->
