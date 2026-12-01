@@ -14,13 +14,23 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -4.28
+s5_sv_pct: 32.82
+s5_dtc: 2.8
+s5_pc_vol: 0.515
+s5_em_5d_pct: 6.19
+s5_div: 0.084
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/defense
-  - etf/qtum
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_low_liq
+- pillar/defense
+- etf/qtum
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_low_liq
+- signal/skew_extreme
 wiki_state_hash: a8ec2bc02056b269fe5d61390fdcc452616ee591cd624b2ddcdb9910edb03da6
 ---
 
@@ -55,3 +65,18 @@ wiki_state_hash: a8ec2bc02056b269fe5d61390fdcc452616ee591cd624b2ddcdb9910edb03da
 
 - Earnings: 2027-01-27 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (0.58%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -4.28 | 32.82% | 2.8 | 0.5147 | 6.19% | 0.0843 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `options_skew_extreme`:** HONA 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `options_oi_wall_concentration`:** HONA has a large call open-interest wall at the $210 strike for 2026-12-18: 19,861 contracts, 20% of all call open interest. Large walls often act as reference levels into expiry.
+- **[medium] `price_sentiment_divergence`:** HONA price up 6.2% with lower than average volume (1.91M vs 2.78M average, 0.7x), weak move that may not be sustainable
+<!-- STAGE5_END -->

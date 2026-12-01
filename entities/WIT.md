@@ -14,13 +14,22 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 46.33
+s5_dtc: 11.04
+s5_pc_vol: 0.0
+s5_em_5d_pct: 10.1
+s5_div: -0.064
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/nextgen_compute
-  - etf/qtum
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_convexity
+- pillar/nextgen_compute
+- etf/qtum
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_convexity
 wiki_state_hash: ef6f34b25bc0f1b65af91f5ccc14b62965e029eb6ebe874f54949b27d15a9b5c
 ---
 
@@ -55,3 +64,18 @@ wiki_state_hash: ef6f34b25bc0f1b65af91f5ccc14b62965e029eb6ebe874f54949b27d15a9b5
 
 - Earnings: 2027-01-15 (days: 46, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.56%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 46.33% | 11.04 | 0.0 | 10.1% | -0.0639 | None |
+
+### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** WIT sentiment reads bearish (-0.50) while the share price rose 1.8% on Nov 27
+- **[medium] `mention_anomaly`:** WIT experiencing significant mention volume spike: 33 mentions (2.1σ above its recent baseline)
+- **[high] `company_kpi_trend`:** WIT: Large Deal Bookings TCV (deals of $30M or more, USD) down 76.4% year over year, Q2 FY2026 to Q2 FY2027 (unfavorable)
+<!-- STAGE5_END -->

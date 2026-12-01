@@ -14,15 +14,24 @@ liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 7.6
+s5_sv_pct: 46.7
+s5_dtc: 2.15
+s5_pc_vol: 0.336
+s5_em_5d_pct: 12.78
+s5_div: 0.181
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/nextgen_compute
-  - etf/qtum
-  - etf/xsd
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/mirage_short
-  - gate/approved
-  - liquidity/tight
+- pillar/nextgen_compute
+- etf/qtum
+- etf/xsd
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/mirage_short
+- gate/approved
+- liquidity/tight
 wiki_state_hash: 0632f70b5bc4da6a4a1445e0880a87eaf7064f8204382e7b4cacc2e920830b2e
 ---
 
@@ -66,3 +75,18 @@ wiki_state_hash: 0632f70b5bc4da6a4a1445e0880a87eaf7064f8204382e7b4cacc2e920830b2
 | 10-K Corpus / Degraded | 8981 chars / No |
 | Primary Risk | High AltmanZ (3.54) and explosive revenue growth (336% YoY) create severe bear-trap risk. Fortress balance sheet supports continued burn for growth, contradicting distress thesis. |
 | Tribunal Summary | PUT thesis relies on distress, but IONQ shows fortress liquidity (Z=3.54) and hyper-growth (336% rev growth). High cash burn is strategic for scale, not distress. Risk of squeeze on momentum. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[INFQ]], [[QBTS]], [[QNT]], [[QUBT]], [[RGTI]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 7.6 | 46.7% | 2.15 | 0.3362 | 12.78% | 0.1806 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $54.28 sits 117% above current price $24.97 for IONQ (14 analysts)
+- **[medium] `sentiment_anomaly`:** IONQ showing significant sentiment anomaly: 0.74 (2.1σ above its recent baseline)
+- **[medium] `options_pc_ratio_extreme`:** IONQ put/call volume ratio fell to the 2nd percentile of its 1-year range (0.34): call activity is unusually dominant relative to this stock's own history.
+<!-- STAGE5_END -->

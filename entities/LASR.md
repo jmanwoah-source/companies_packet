@@ -14,12 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -4.01
+s5_sv_pct: 49.84
+s5_dtc: 1.76
+s5_pc_vol: 0.417
+s5_em_5d_pct: 10.1
+s5_div: 0.081
+s5_wc_mat: 0.056
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_low_liq
+- pillar/semi_subsystems
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_low_liq
+- signal/skew_extreme
 wiki_state_hash: 0e3bed541cb5cae89939de0228f106dd6916a657ed587e5a36df5a0feacc6948
 ---
 
@@ -54,3 +64,18 @@ wiki_state_hash: 0e3bed541cb5cae89939de0228f106dd6916a657ed587e5a36df5a0feacc694
 
 - Earnings: None scheduled in window
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -4.01 | 49.84% | 1.76 | 0.4167 | 10.1% | 0.0808 | 0.056 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $57.00 sits 54% above current price $36.80 for LASR (8 analysts)
+- **[medium] `options_skew_extreme`:** LASR 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** LASR price up 7.4% with significantly lower volume (339.71K vs 891.81K average, 0.4x), weak move that may not be sustainable
+<!-- STAGE5_END -->

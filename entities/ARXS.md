@@ -14,12 +14,21 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 66.94
+s5_dtc: 8.02
+s5_pc_vol: 0.038
+s5_em_5d_pct: 9.14
+s5_div: null
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/defense
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/defense
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
 wiki_state_hash: 0261a1b4d10847806e827ccef1333f08758f1e371fc0e2a6503183a04577acdf
 ---
 
@@ -54,3 +63,18 @@ wiki_state_hash: 0261a1b4d10847806e827ccef1333f08758f1e371fc0e2a6503183a04577acd
 
 - Earnings: 2027-01-27 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[HWM]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 66.94% | 8.02 | 0.0385 | 9.14% | None | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $66.50 sits 26% above current price $52.53 for ARXS (10 analysts)
+- **[medium] `price_sentiment_divergence`:** ARXS price up 3.6% with significantly lower volume (282.68K vs 662.75K average, 0.4x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** ARXS shows unusual volume drop: 282.68K vs 662.75K average (0.4x normal), indicating decreased interest or consolidation phase
+<!-- STAGE5_END -->

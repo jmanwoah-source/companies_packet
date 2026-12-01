@@ -14,12 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 8.03
+s5_sv_pct: 64.48
+s5_dtc: 3.52
+s5_pc_vol: 0.228
+s5_em_5d_pct: 12.03
+s5_div: 0.068
+s5_wc_mat: 0.722
+s5_updated: "2026-11-29"
 tags:
-  - pillar/energy_materials
-  - etf/grid
-  - mcap/small
-  - tier/watchlist
-  - gate/note_low_liq
+- pillar/energy_materials
+- etf/grid
+- mcap/small
+- tier/watchlist
+- gate/note_low_liq
+- signal/filing_risk
 wiki_state_hash: a48244467adaba4797f033b7d8e67fe82e487a20b9047dbbeb7306315b082584
 ---
 
@@ -65,3 +75,22 @@ wiki_state_hash: a48244467adaba4797f033b7d8e67fe82e487a20b9047dbbeb7306315b08258
 | Customer Concentration | 35.8% |
 | Primary Risk | No bear traps. Deep distress (AltmanZ 0.39), massive loss reduction but still negative, gross profit turnaround insufficient to offset net loss. Demand slowdown confirms fragility. |
 | Tribunal Summary | PUT thesis strongly supported by AltmanZ 0.39 distress and net losses. While gross profit improved to 16.6%, the company remains unprofitable with a $405M net loss. Demand slowdown is explicitly cited. No fortress balance sheet or short-squeeze catalysts detected. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+- **Sympathy Peers:** [[ENPH]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 8.03 | 64.48% | 3.52 | 0.2282 | 12.03% | 0.0681 | 0.722 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $29.89 sits 42% above current price $21.00 for SEDG (18 analysts)
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on SEDG surged to 28% of volume, well above its 20-day avg of 19%
+- **[medium] `short_interest_spike`:** Short interest in SEDG rose 21% to 12.51M shares (20.6% of float, ~3.5 days to cover)
+
+### SEC Item 1A Risk Diff (10-Q 2026-11-05, mat=0.722)
+- [MODIFIED] In addition to the other information set forth in this report, you should carefully consider the risks set forth below and the risk factors as described in Part I, Item 1A, “Risk Factors”, in our Annu
+- [MODIFIED] In particular, following the U.S. Supreme Court’s ruling, the U.S. Administration imposed a temporary 10% import surcharge under Section 122 of the Trade Act of 1974 (“Section 122”) on substantially a
+<!-- STAGE5_END -->

@@ -14,12 +14,23 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -14.63
+s5_sv_pct: 42.19
+s5_dtc: 3.0
+s5_pc_vol: 1.201
+s5_em_5d_pct: 11.89
+s5_div: 0.086
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/defense
-  - etf/jedi
-  - mcap/small
-  - tier/watchlist
-  - gate/note_low_liq
+- pillar/defense
+- etf/jedi
+- mcap/small
+- tier/watchlist
+- gate/note_low_liq
+- signal/skew_extreme
+- signal/sympathy_lag
 wiki_state_hash: 653ff1ceefe0de58fc40882e6812f9e62c84280bf05311db5a3c871d3cd477e3
 ---
 
@@ -54,3 +65,19 @@ wiki_state_hash: 653ff1ceefe0de58fc40882e6812f9e62c84280bf05311db5a3c871d3cd477e
 
 - Earnings: None scheduled in window
 - Constituent ETFs: JEDI (6.88%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+- **Sympathy Peers:** [[AVAV]], [[KTOS]], [[RKLB]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -14.63 | 42.19% | 3.0 | 1.2014 | 11.89% | 0.0857 | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[KTOS]]
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $11.60 sits 80% above current price $6.43 for RDW (10 analysts)
+- **[medium] `options_skew_extreme`:** RDW 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** RDW price up 9.2% with lower than average volume (8.22M vs 12.31M average, 0.7x), weak move that may not be sustainable
+<!-- STAGE5_END -->

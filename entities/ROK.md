@@ -14,13 +14,23 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -10.44
+s5_sv_pct: 69.57
+s5_dtc: 2.4
+s5_pc_vol: 3.976
+s5_em_5d_pct: 4.61
+s5_div: 0.159
+s5_wc_mat: 0.294
+s5_updated: "2026-11-29"
 tags:
-  - pillar/physical_ai_robotics
-  - etf/robo
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/physical_ai_robotics
+- etf/robo
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
+- signal/skew_extreme
 wiki_state_hash: 9308eba5c1d90310f5f60fcb877431613d476ebbe38123affbeede7360d40286
 ---
 
@@ -55,3 +65,18 @@ wiki_state_hash: 9308eba5c1d90310f5f60fcb877431613d476ebbe38123affbeede7360d4028
 
 - Earnings: None scheduled in window
 - Constituent ETFs: ROBO (1.82%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[EMR]], [[ETN]], [[HON]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -10.44 | 69.57% | 2.4 | 3.9756 | 4.61% | 0.1593 | 0.294 |
+
+### PRO Anomalies
+- **[medium] `price_sentiment_divergence`:** ROK price up 2.4% with lower than average volume (520.70K vs 1.04M average, 0.5x), weak move that may not be sustainable
+- **[medium] `options_skew_extreme`:** ROK 25-delta skew steepened to the 96th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[high] `company_kpi_trend`:** ROK: Organic Revenue Growth down 10.0 points year over year, Q4 FY2025 to Q4 FY2026 (unfavorable)
+<!-- STAGE5_END -->

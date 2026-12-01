@@ -14,13 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 61.98
+s5_dtc: 7.77
+s5_pc_vol: 0.091
+s5_em_5d_pct: 7.22
+s5_div: -0.233
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/energy_materials
-  - etf/grid
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/energy_materials
+- etf/grid
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
 wiki_state_hash: a918493462a4afd2d00f0705348b38adc2e3f30dbf7d1f363c6f1498cfa0f4ed
 ---
 
@@ -55,3 +64,18 @@ wiki_state_hash: a918493462a4afd2d00f0705348b38adc2e3f30dbf7d1f363c6f1498cfa0f4e
 
 - Earnings: None scheduled in window
 - Constituent ETFs: GRID (0.01%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 61.98% | 7.77 | 0.0909 | 7.22% | -0.2333 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $145.00 sits 40% above current price $103.16 for BDC (6 analysts)
+- **[medium] `price_sentiment_divergence`:** BDC price up 4.0% with significantly lower volume (133.72K vs 374.66K average, 0.4x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** BDC shows unusual volume drop: 133.72K vs 374.66K average (0.4x normal), indicating decreased interest or consolidation phase
+<!-- STAGE5_END -->

@@ -14,13 +14,14 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/defense
-  - etf/jedi
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_earnings
+- pillar/defense
+- etf/jedi
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_earnings
 wiki_state_hash: 572f3d66e7e2fe3a56e6897bce30d5f37c09fa8c9542437c49db053ccffd4039
 ---
 
@@ -66,3 +67,8 @@ wiki_state_hash: 572f3d66e7e2fe3a56e6897bce30d5f37c09fa8c9542437c49db053ccffd403
 | Customer Concentration | 98.0% |
 | Primary Risk | Extreme customer concentration (98% U.S. government) creates a single-point-of-failure structural risk where any budgetary impasse, CR delay, or DoW acquisition strategy shift directly halts revenue generation, a vector not de-risked by backlog evidence in the provided slice. |
 | Tribunal Summary | SAIC is a pure-play proxy for U.S. federal defense and intelligence spending, with 98% of revenue tied to a single customer entity that is currently navigating a complex appropriations landscape including recent shutdowns and CR extensions. The 10-K explicitly flags that the DoW's new Acquisition Transformation Strategy may restructure contract requirements and shift priorities, posing a direct threat to SAIC's legacy service model. While the July 2025 reconciliation package provides near-term funding visibility, the structural dependence on government budget cycles means that any future impas |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

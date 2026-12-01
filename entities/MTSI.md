@@ -14,14 +14,23 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 8.03
+s5_sv_pct: 29.02
+s5_dtc: 1.19
+s5_pc_vol: 1.212
+s5_em_5d_pct: 12.37
+s5_div: 0.263
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - etf/xsd
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_convexity
-  - liquidity/thin_risk
+- pillar/semi_subsystems
+- etf/xsd
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_convexity
+- liquidity/thin_risk
 wiki_state_hash: 4fdd0ce316b3f288616e939138eed58d2c767e2b1bf6b544441d78b6920d906d
 ---
 
@@ -68,3 +77,18 @@ wiki_state_hash: 4fdd0ce316b3f288616e939138eed58d2c767e2b1bf6b544441d78b6920d906
 | WIP Inventory Stall | Yes — low |
 | Primary Risk | none |
 | Tribunal Summary | A=73 B=58 C=95 fin=78 mc=16112732482 kill=0% MODERATE_BULL |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[CRDO]], [[MXL]], [[SMTC]], [[SWKS]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 8.03 | 29.02% | 1.19 | 1.2115 | 12.37% | 0.2629 | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $322.63 sits 53% above current price $209.55 for MTSI (16 analysts)
+- **[medium] `price_sentiment_divergence`:** MTSI price up 4.8% with lower than average volume (851.86K vs 1.70M average, 0.5x), weak move that may not be sustainable
+- **[high] `company_kpi_trend`:** MTSI: Adjusted Income from Operations (Non-GAAP, as printed) up 142.2% year over year, Q4 FY2025 to Q4 FY2026 (favorable)
+<!-- STAGE5_END -->

@@ -14,14 +14,25 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
+s5_action: "CAUTION_CROWDED"
+s5_d30: -8.03
+s5_sv_pct: 84.01
+s5_dtc: 4.26
+s5_pc_vol: 0.233
+s5_em_5d_pct: 5.98
+s5_div: 0.148
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/nextgen_compute
-  - etf/qtum
-  - etf/xsd
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/golden
-  - gate/note_low_liq
+- pillar/nextgen_compute
+- etf/qtum
+- etf/xsd
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/golden
+- gate/note_low_liq
+- action/caution_crowded
+- signal/retail_crowded
 wiki_state_hash: e8cb1e9c565bb728df64f324c9cda0c397aa1aa42a4b7e00a24be7c57d201ea2
 ---
 
@@ -66,3 +77,18 @@ wiki_state_hash: e8cb1e9c565bb728df64f324c9cda0c397aa1aa42a4b7e00a24be7c57d201ea
 | 10-K Corpus / Degraded | 12000 chars / No |
 | Primary Risk | No bull traps detected. Strong balance sheet, no dilution, no customer concentration risks, and no inventory stalls identified in the 10-K. |
 | Tribunal Summary | Clean CALL setup. Fortress balance sheet (AltmanZ 11.24). No dilution, churn, or margin compression risks. Share buybacks support thesis. Low risk of thesis failure. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `CAUTION_CROWDED` | **Signal Hubs:** None
+- **Sympathy Peers:** [[SWKS]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -8.03 | 84.01% | 4.26 | 0.2326 | 5.98% | 0.1479 | None |
+
+### PRO Anomalies
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on CRUS surged to 46% of volume, well above its 20-day avg of 20%
+- **[medium] `sentiment_price_divergence`:** CRUS sentiment reads bearish (-0.43) while the share price rose 3.0% on Nov 27
+- **[medium] `price_sentiment_divergence`:** CRUS price up 3.0% with significantly lower volume (296.53K vs 690.45K average, 0.4x), weak move that may not be sustainable
+<!-- STAGE5_END -->

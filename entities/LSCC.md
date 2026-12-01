@@ -14,14 +14,23 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 45.72
+s5_dtc: 2.16
+s5_pc_vol: 2.162
+s5_em_5d_pct: 12.03
+s5_div: -0.094
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/nextgen_compute
-  - etf/qtum
-  - etf/xsd
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/watchlist
-  - gate/note_low_liq
+- pillar/nextgen_compute
+- etf/qtum
+- etf/xsd
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/watchlist
+- gate/note_low_liq
 wiki_state_hash: a2af066e34cc2c7d946d8ce41f7e862a91b68a3f6451c1231f0dd7fcee7246c1
 ---
 
@@ -68,3 +77,18 @@ wiki_state_hash: a2af066e34cc2c7d946d8ce41f7e862a91b68a3f6451c1231f0dd7fcee7246c
 | WIP Inventory Stall | Yes — low |
 | Primary Risk | none |
 | Tribunal Summary | A=65 B=58 C=55 fin=60 mc=14915990600 kill=20% MODERATE_BULL |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[MCHP]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 45.72% | 2.16 | 2.1616 | 12.03% | -0.0942 | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $156.19 sits 50% above current price $103.62 for LSCC (13 analysts)
+- **[medium] `price_sentiment_divergence`:** LSCC price up 5.5% with significantly lower volume (858.97K vs 2.39M average, 0.4x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** LSCC shows unusual volume drop: 858.97K vs 2.39M average (0.4x normal), indicating decreased interest or consolidation phase
+<!-- STAGE5_END -->

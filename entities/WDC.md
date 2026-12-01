@@ -14,12 +14,23 @@ liquidity_tier: "NORMAL"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 4.01
+s5_sv_pct: 26.45
+s5_dtc: 2.25
+s5_pc_vol: 0.746
+s5_em_5d_pct: 11.82
+s5_div: 0.126
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/ai_infra
-  - mcap/mega_corridor
-  - tier/emerging_edge
-  - gate/approved
-  - liquidity/normal
+- pillar/ai_infra
+- mcap/mega_corridor
+- tier/emerging_edge
+- gate/approved
+- liquidity/normal
+- signal/skew_extreme
+- signal/sympathy_lag
 wiki_state_hash: 7304361bb7f689eea4816942c6984e9bb4d750332e0f440ec537094bb7eee31d
 ---
 
@@ -53,3 +64,19 @@ wiki_state_hash: 7304361bb7f689eea4816942c6984e9bb4d750332e0f440ec537094bb7eee31
 
 - Earnings: None scheduled in window
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+- **Sympathy Peers:** [[SNDK]], [[STX]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 4.01 | 26.45% | 2.25 | 0.7461 | 11.82% | 0.1256 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[SNDK]]
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $591.08 sits 102% above current price $292.11 for WDC (24 analysts)
+- **[medium] `options_skew_extreme`:** WDC 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** WDC price up 7.2% with lower than average volume (4.75M vs 6.92M average, 0.7x), weak move that may not be sustainable
+<!-- STAGE5_END -->

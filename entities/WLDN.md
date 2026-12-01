@@ -14,12 +14,13 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/energy_materials
-  - etf/grid
-  - mcap/small
-  - tier/golden
-  - gate/note_low_liq
+- pillar/energy_materials
+- etf/grid
+- mcap/small
+- tier/golden
+- gate/note_low_liq
 wiki_state_hash: 19aeeaf9f1079d4a51e168981081b72d782929dd06049d7fc6a550f7d06a0980
 ---
 
@@ -64,3 +65,8 @@ wiki_state_hash: 19aeeaf9f1079d4a51e168981081b72d782929dd06049d7fc6a550f7d06a098
 | 10-K Corpus / Degraded | 13140 chars / No |
 | Primary Risk | Strong fundamentals, fortress balance sheet, positive earnings momentum, no dilution or concentration risks identified in transcript or 10-K. |
 | Tribunal Summary | Thesis is robust. Q3 results beat with double-digit growth across revenue and EBITDA. Mantis acquisition closed, adding blue-chip clients. Guidance raised for 2027 with >$1B revenue and strong FCF conversion. Balance sheet is fortress-like (AltmanZ 4.27). No red flags for dilution, churn, or inventory stall. Thin short wing is a structural risk but not a fundamental kill. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

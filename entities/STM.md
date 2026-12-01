@@ -14,16 +14,25 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 3.15
+s5_sv_pct: 29.64
+s5_dtc: 1.06
+s5_pc_vol: 2.398
+s5_em_5d_pct: 10.31
+s5_div: -0.033
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - etf/grid
-  - etf/qtum
-  - etf/smh
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/approved
-  - liquidity/thin_risk
+- pillar/semi_subsystems
+- etf/grid
+- etf/qtum
+- etf/smh
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/approved
+- liquidity/thin_risk
 wiki_state_hash: 3a651866dcc8d59ea1cfa52807f5dc9ec1c1a8b603c12484bcf1bae565c2dbd7
 ---
 
@@ -57,3 +66,17 @@ wiki_state_hash: 3a651866dcc8d59ea1cfa52807f5dc9ec1c1a8b603c12484bcf1bae565c2dbd
 
 - Earnings: 2027-01-28 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (0.98%), QTUM (0.85%), GRID (0.04%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[ADI]], [[MCHP]], [[NXPI]], [[ON]], [[TXN]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 3.15 | 29.64% | 1.06 | 2.3978 | 10.31% | -0.0333 | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $69.96 sits 70% above current price $41.01 for STM (13 analysts)
+- **[medium] `price_sentiment_divergence`:** STM price up 3.2% with lower than average volume (8.00M vs 11.15M average, 0.7x), weak move that may not be sustainable
+<!-- STAGE5_END -->

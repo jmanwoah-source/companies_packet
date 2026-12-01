@@ -14,12 +14,13 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/nextgen_compute
-  - etf/qtum
-  - mcap/small
-  - tier/neutral
-  - gate/note_convexity
+- pillar/nextgen_compute
+- etf/qtum
+- mcap/small
+- tier/neutral
+- gate/note_convexity
 wiki_state_hash: e6c6f4e5c28255f4d1fc2d9662cc649abe8e19f4939089844bea4c14d9c2bd7b
 ---
 
@@ -54,3 +55,8 @@ wiki_state_hash: e6c6f4e5c28255f4d1fc2d9662cc649abe8e19f4939089844bea4c14d9c2bd7
 
 - Earnings: 2026-11-10 (days: -20, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.30%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

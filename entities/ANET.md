@@ -14,12 +14,22 @@ liquidity_tier: "NORMAL"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -14.45
+s5_sv_pct: 48.94
+s5_dtc: 1.47
+s5_pc_vol: 0.67
+s5_em_5d_pct: 8.94
+s5_div: 0.084
+s5_wc_mat: 0.112
+s5_updated: "2026-11-29"
 tags:
-  - pillar/ai_infra
-  - mcap/mega_corridor
-  - tier/emerging_edge
-  - gate/approved
-  - liquidity/normal
+- pillar/ai_infra
+- mcap/mega_corridor
+- tier/emerging_edge
+- gate/approved
+- liquidity/normal
+- signal/skew_extreme
 wiki_state_hash: 04a4ddfcdc3efee9f75ea2fb0257c1cee36657f4ce29521e95c16def05a404b9
 ---
 
@@ -53,3 +63,18 @@ wiki_state_hash: 04a4ddfcdc3efee9f75ea2fb0257c1cee36657f4ce29521e95c16def05a404b
 
 - Earnings: None scheduled in window
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[CIEN]], [[HPE]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -14.45 | 48.94% | 1.47 | 0.6704 | 8.94% | 0.0844 | 0.112 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $248.61 sits 42% above current price $174.73 for ANET (29 analysts)
+- **[medium] `short_interest_spike`:** Short interest in ANET rose 37% to 16.48M shares (1.6% of float, ~1.5 days to cover)
+- **[medium] `price_sentiment_divergence`:** ANET price up 6.5% with lower than average volume (4.41M vs 8.44M average, 0.5x), weak move that may not be sustainable
+<!-- STAGE5_END -->

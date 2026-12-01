@@ -14,13 +14,23 @@ liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -7.46
+s5_sv_pct: 30.97
+s5_dtc: 1.44
+s5_pc_vol: 0.742
+s5_em_5d_pct: 10.38
+s5_div: 0.067
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/energy_materials
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/approved
-  - liquidity/tight
+- pillar/energy_materials
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/approved
+- liquidity/tight
+- signal/skew_extreme
 wiki_state_hash: 31a3ac32c13d26d73401b701f815e76d1b0ce0c0fa931d5db6e835fb3f401a41
 ---
 
@@ -54,3 +64,18 @@ wiki_state_hash: 31a3ac32c13d26d73401b701f815e76d1b0ce0c0fa931d5db6e835fb3f401a4
 
 - Earnings: None scheduled in window
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[ETN]], [[FPS]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -7.46 | 30.97% | 1.44 | 0.7424 | 10.38% | 0.0668 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $326.89 sits 82% above current price $178.71 for VRT (30 analysts)
+- **[medium] `price_sentiment_divergence`:** VRT price up 3.1% with lower than average volume (3.61M vs 6.87M average, 0.5x), weak move that may not be sustainable
+- **[medium] `options_skew_extreme`:** VRT 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
+<!-- STAGE5_END -->

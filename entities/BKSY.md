@@ -14,13 +14,14 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/defense
-  - etf/jedi
-  - etf/shld
-  - mcap/small
-  - tier/watchlist
-  - gate/note_low_liq
+- pillar/defense
+- etf/jedi
+- etf/shld
+- mcap/small
+- tier/watchlist
+- gate/note_low_liq
 wiki_state_hash: da063d65670b8008a64d23a9eb5399b2437cb77cb941c1b79205310043b1bd54
 ---
 
@@ -55,3 +56,8 @@ wiki_state_hash: da063d65670b8008a64d23a9eb5399b2437cb77cb941c1b79205310043b1bd5
 
 - Earnings: None scheduled in window
 - Constituent ETFs: JEDI (4.10%), SHLD (0.08%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

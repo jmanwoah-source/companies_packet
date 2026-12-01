@@ -14,14 +14,24 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -7.59
+s5_sv_pct: 30.87
+s5_dtc: 2.98
+s5_pc_vol: 0.372
+s5_em_5d_pct: 4.13
+s5_div: 0.005
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/energy_materials
-  - etf/grid
-  - etf/qtum
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/energy_materials
+- etf/grid
+- etf/qtum
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
+- signal/skew_extreme
 wiki_state_hash: ac3e9524f5053a0a9a6f2177230fef8e809a1fab02e5bfa927f89b32c045037e
 ---
 
@@ -56,3 +66,18 @@ wiki_state_hash: ac3e9524f5053a0a9a6f2177230fef8e809a1fab02e5bfa927f89b32c045037
 
 - Earnings: None scheduled in window
 - Constituent ETFs: QTUM (0.83%), GRID (0.38%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[EMR]], [[ROK]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -7.59 | 30.87% | 2.98 | 0.3725 | 4.13% | 0.0052 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `volume_drop_anomaly`:** HON shows unusual volume drop: 1.18M vs 2.61M average (0.5x normal), indicating decreased interest or consolidation phase
+- **[medium] `options_skew_extreme`:** HON 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `company_kpi_trend`:** HON: Industrial Automation Revenue down 23.1% year over year, Q3 2025 to Q3 2026 (unfavorable)
+<!-- STAGE5_END -->

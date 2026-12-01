@@ -14,12 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -9.1
+s5_sv_pct: 41.66
+s5_dtc: 1.82
+s5_pc_vol: 0.029
+s5_em_5d_pct: 9.83
+s5_div: 0.376
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/ai_infra
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/ai_infra
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
+- signal/skew_extreme
 wiki_state_hash: 0d14c929d21da6952451556e4f2ffd894fd4a09e76ce796b81bce99eda7725bd
 ---
 
@@ -54,3 +64,18 @@ wiki_state_hash: 0d14c929d21da6952451556e4f2ffd894fd4a09e76ce796b81bce99eda7725b
 
 - Earnings: 2027-01-27 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -9.1 | 41.66% | 1.82 | 0.0294 | 9.83% | 0.3764 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $33.63 sits 30% above current price $25.77 for EXTR (8 analysts)
+- **[medium] `options_skew_extreme`:** EXTR 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** EXTR price up 6.1% with significantly lower volume (414.40K vs 1.53M average, 0.3x), weak move that may not be sustainable
+<!-- STAGE5_END -->

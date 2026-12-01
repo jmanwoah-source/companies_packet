@@ -14,12 +14,23 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 4.01
+s5_sv_pct: 26.79
+s5_dtc: 1.35
+s5_pc_vol: 0.222
+s5_em_5d_pct: 8.87
+s5_div: 0.016
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_low_liq
+- pillar/semi_subsystems
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_low_liq
+- signal/retail_crowded
+- signal/sympathy_lag
 wiki_state_hash: 78d88591531418b1ed603a4d91ec12ea4355f4299c584bae12ec23a0a9527858
 ---
 
@@ -54,3 +65,19 @@ wiki_state_hash: 78d88591531418b1ed603a4d91ec12ea4355f4299c584bae12ec23a0a952785
 
 - Earnings: None scheduled in window
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+- **Sympathy Peers:** [[INTC]], [[TSEM]], [[UMC]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 4.01 | 26.79% | 1.35 | 0.2222 | 8.87% | 0.0161 | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[INTC]]
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $64.32 sits 70% above current price $37.71 for GFS (22 analysts)
+- **[medium] `price_sentiment_divergence`:** GFS price up 4.2% with significantly lower volume (1.61M vs 3.84M average, 0.4x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** GFS shows unusual volume drop: 1.61M vs 3.84M average (0.4x normal), indicating decreased interest or consolidation phase
+<!-- STAGE5_END -->

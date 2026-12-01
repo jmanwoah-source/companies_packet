@@ -14,13 +14,22 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 9.54
+s5_sv_pct: 76.42
+s5_dtc: 4.73
+s5_pc_vol: 0.061
+s5_em_5d_pct: 12.78
+s5_div: null
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/ai_infra
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/watchlist
-  - gate/approved
-  - liquidity/thin_risk
+- pillar/ai_infra
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/watchlist
+- gate/approved
+- liquidity/thin_risk
 wiki_state_hash: dcc4f78269c66f1b8a08dfc1751b35f14f10bc163defe0b752b1ea8af0a44b84
 ---
 
@@ -54,3 +63,18 @@ wiki_state_hash: dcc4f78269c66f1b8a08dfc1751b35f14f10bc163defe0b752b1ea8af0a44b8
 
 - Earnings: None scheduled in window
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[IRDM]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 9.54 | 76.42% | 4.73 | 0.0613 | 12.78% | None | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $102.54 sits 58% above current price $64.60 for VSAT (10 analysts)
+- **[medium] `price_sentiment_divergence`:** VSAT price up 5.9% with significantly lower volume (638.24K vs 2.01M average, 0.3x), weak move that may not be sustainable
+- **[high] `volume_drop_anomaly`:** VSAT shows unusual volume drop: 638.24K vs 2.01M average (0.3x normal), indicating decreased interest or consolidation phase
+<!-- STAGE5_END -->

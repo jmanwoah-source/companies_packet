@@ -14,12 +14,13 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/defense
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_low_liq
+- pillar/defense
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_low_liq
 wiki_state_hash: dd623423a045fafa41a32f69b449f51beb857098973208499947f329de9b5d7f
 ---
 
@@ -64,3 +65,8 @@ wiki_state_hash: dd623423a045fafa41a32f69b449f51beb857098973208499947f329de9b5d7
 | 10-K Corpus / Degraded | 256 chars / No |
 | Primary Risk | No bull trap evidence found. Strong balance sheet and fundamentals support CALL thesis. No dilution or churn risks identified in available data. |
 | Tribunal Summary | Clean setup with strong financial metrics. No material red flags like dilution, churn, or inventory stalls detected. Low risk of thesis failure. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

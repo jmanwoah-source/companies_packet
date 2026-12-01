@@ -14,14 +14,24 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -31.76
+s5_sv_pct: 25.18
+s5_dtc: 2.42
+s5_pc_vol: 0.057
+s5_em_5d_pct: 3.85
+s5_div: -0.141
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/nextgen_compute
-  - etf/qtum
-  - etf/shld
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/nextgen_compute
+- etf/qtum
+- etf/shld
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
+- signal/skew_extreme
 wiki_state_hash: d9e01fa543a5942c3229f5a0f92f21beaf0679a3ab8748416cf31c350d4d8c60
 ---
 
@@ -56,3 +66,18 @@ wiki_state_hash: d9e01fa543a5942c3229f5a0f92f21beaf0679a3ab8748416cf31c350d4d8c6
 
 - Earnings: 2027-01-26 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (8.94%), QTUM (1.55%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[GD]], [[LHX]], [[LMT]], [[RTX]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -31.76 | 25.18% | 2.42 | 0.0569 | 3.85% | -0.1415 | 0.0 |
+
+### PRO Anomalies
+- **[high] `options_pc_ratio_extreme`:** NOC put/call volume ratio fell to the 0th percentile of its 1-year range (0.06): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `options_skew_extreme`:** NOC 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `company_kpi_trend`:** NOC: Aeronautics Systems Revenue up 13.8% year over year, Q3 2025 to Q3 2026 (favorable)
+<!-- STAGE5_END -->

@@ -14,13 +14,23 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -4.82
+s5_sv_pct: 46.56
+s5_dtc: 2.29
+s5_pc_vol: 0.741
+s5_em_5d_pct: 13.26
+s5_div: -0.246
+s5_wc_mat: 0.158
+s5_updated: "2026-11-29"
 tags:
-  - pillar/nextgen_compute
-  - etf/qtum
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_earnings
+- pillar/nextgen_compute
+- etf/qtum
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_earnings
+- signal/sympathy_lag
 wiki_state_hash: 8f2379f2e52c3ae546f2cdeeaa41156e0ca760025420e661a5344f4982633eb2
 ---
 
@@ -55,3 +65,19 @@ wiki_state_hash: 8f2379f2e52c3ae546f2cdeeaa41156e0ca760025420e661a5344f4982633eb
 
 - Earnings: 2026-12-01 (days: 1, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: QTUM (1.36%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+- **Sympathy Peers:** [[ESTC]], [[SNOW]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -4.82 | 46.56% | 2.29 | 0.7412 | 13.26% | -0.2461 | 0.158 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ESTC]], [[SNOW]]
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $449.13 sits 40% above current price $320.12 for MDB (38 analysts)
+- **[medium] `price_sentiment_divergence`:** MDB price up 2.1% with lower than average volume (634.54K vs 1.09M average, 0.6x), weak move that may not be sustainable
+- **[medium] `earnings_upcoming`:** MongoDB, Inc. (MDB) reports earnings on 2026-12-01 (after close). Estimated EPS: $1.61 (Q3 2027)
+<!-- STAGE5_END -->

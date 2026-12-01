@@ -14,13 +14,22 @@ liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -11.3
+s5_sv_pct: 20.61
+s5_dtc: 2.49
+s5_pc_vol: 1.814
+s5_em_5d_pct: 3.78
+s5_div: 0.055
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/ai_infra
-  - etf/dtcr
-  - mcap/mega_corridor
-  - tier/neutral
-  - gate/approved
-  - liquidity/normal
+- pillar/ai_infra
+- etf/dtcr
+- mcap/mega_corridor
+- tier/neutral
+- gate/approved
+- liquidity/normal
 wiki_state_hash: d323b3b536595a73c06b7280e9f520ee367a1887c4ecb29f9eead722f9111417
 ---
 
@@ -54,3 +63,18 @@ wiki_state_hash: d323b3b536595a73c06b7280e9f520ee367a1887c4ecb29f9eead722f911141
 
 - Earnings: None scheduled in window
 - Constituent ETFs: DTCR (16.23%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[CCI]], [[SBAC]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -11.3 | 20.61% | 2.49 | 1.8143 | 3.78% | 0.0547 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `volume_drop_anomaly`:** AMT shows unusual volume drop: 958.78K vs 2.21M average (0.4x normal), indicating decreased interest or consolidation phase
+- **[medium] `company_kpi_trend`:** AMT: Organic Tenant Billings Growth down 3.9 points year over year, Q3 2025 to Q3 2026 (unfavorable)
+- **[medium] `company_kpi_trend`:** AMT: Africa & APAC Property Revenue up 15.4% year over year, Q3 2025 to Q3 2026 (favorable)
+<!-- STAGE5_END -->

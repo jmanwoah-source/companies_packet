@@ -14,14 +14,23 @@ liquidity_tier: "NORMAL"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -6.39
+s5_sv_pct: 43.7
+s5_dtc: 1.4
+s5_pc_vol: 1.039
+s5_em_5d_pct: 8.25
+s5_div: 0.17
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/nextgen_compute
-  - etf/qtum
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/approved
-  - liquidity/normal
+- pillar/nextgen_compute
+- etf/qtum
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/approved
+- liquidity/normal
 wiki_state_hash: 965fce3811dcd4090f36b72f519fcc294e3dd79cb35a69975d95ccfecd7e33e0
 ---
 
@@ -55,3 +64,18 @@ wiki_state_hash: 965fce3811dcd4090f36b72f519fcc294e3dd79cb35a69975d95ccfecd7e33e
 
 - Earnings: 2027-01-28 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (0.82%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[CIEN]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -6.39 | 43.7% | 1.4 | 1.039 | 8.25% | 0.1704 | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $14.26 sits 88% above current price $7.58 for NOK (12 analysts)
+- **[medium] `price_sentiment_divergence`:** NOK price up 3.8% with significantly lower volume (30.42M vs 62.22M average, 0.5x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** NOK shows unusual volume drop: 30.42M vs 62.22M average (0.5x normal), indicating decreased interest or consolidation phase
+<!-- STAGE5_END -->

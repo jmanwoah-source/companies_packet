@@ -14,14 +14,24 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 62.86
+s5_dtc: 4.55
+s5_pc_vol: 0.439
+s5_em_5d_pct: 21.23
+s5_div: -0.182
+s5_wc_mat: 0.182
+s5_updated: "2026-11-29"
 tags:
-  - pillar/defense
-  - etf/jedi
-  - etf/shld
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/watchlist
-  - gate/note_low_liq
+- pillar/defense
+- etf/jedi
+- etf/shld
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/watchlist
+- gate/note_low_liq
+- signal/skew_extreme
 wiki_state_hash: fa8d95bdb04913e4c094186567746b809b4dacb63e9e4500738907c672327628
 ---
 
@@ -56,3 +66,18 @@ wiki_state_hash: fa8d95bdb04913e4c094186567746b809b4dacb63e9e4500738907c67232762
 
 - Earnings: 2026-12-10 (days: 10, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: JEDI (3.01%), SHLD (0.48%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 62.86% | 4.55 | 0.4391 | 21.23% | -0.1823 | 0.182 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $29.23 sits 160% above current price $11.20 for PL (12 analysts)
+- **[high] `options_iv_rank_spike`:** PL implied volatility is at an IV rank of 100 out of 100 for the past year (ATM IV 151%): the options market is pricing unusually large moves versus this stock's own history.
+- **[medium] `options_skew_extreme`:** PL 25-delta skew flattened to the 2nd percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
+<!-- STAGE5_END -->

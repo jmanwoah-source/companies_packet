@@ -14,11 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "VETO_SQUEEZE"
+s5_d30: 25.35
+s5_sv_pct: 50.33
+s5_dtc: 4.4
+s5_pc_vol: 0.204
+s5_em_5d_pct: 15.81
+s5_div: -0.1
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/energy_materials
-  - mcap/small
-  - tier/watchlist
-  - gate/note_low_liq
+- pillar/energy_materials
+- mcap/small
+- tier/watchlist
+- gate/note_low_liq
+- action/veto_squeeze
+- signal/squeeze_veto
 wiki_state_hash: 9b3fa449c1bb1d98f50a38a78c3d42f58a7b4567fe4449be1edc472a9564fca4
 ---
 
@@ -53,3 +64,18 @@ wiki_state_hash: 9b3fa449c1bb1d98f50a38a78c3d42f58a7b4567fe4449be1edc472a9564fca
 
 - Earnings: 2026-12-17 (days: 17, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+- **Sympathy Peers:** [[BE]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 25.35 | 50.33% | 4.4 | 0.2036 | 15.81% | -0.1004 | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $21.10 sits 163% above current price $8.00 for FCEL (10 analysts)
+- **[medium] `price_sentiment_divergence`:** FCEL price up 7.5% with lower than average volume (3.23M vs 4.72M average, 0.7x), weak move that may not be sustainable
+- **[medium] `analyst_called_it`:** FCEL fell 29.1% over the 5 sessions to Nov 18. Jefferies cut its price target to $20 on Sep 8, 64 days before the move began. Of the 4 firms that published a price target on FCEL in the 90 days before the move, 2 had revised downward, 0 had revised upward and 2 left targets unchanged.
+<!-- STAGE5_END -->

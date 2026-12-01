@@ -14,13 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 64.87
+s5_dtc: 7.94
+s5_pc_vol: 3.5
+s5_em_5d_pct: 8.52
+s5_div: 0.058
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/physical_ai_robotics
-  - etf/robo
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/watchlist
-  - gate/note_low_liq
+- pillar/physical_ai_robotics
+- etf/robo
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/watchlist
+- gate/note_low_liq
 wiki_state_hash: 816ae3fe537b88841421a7a6d8c920bad75a5d009827ec05bac442f47a5e39c0
 ---
 
@@ -55,3 +64,18 @@ wiki_state_hash: 816ae3fe537b88841421a7a6d8c920bad75a5d009827ec05bac442f47a5e39c
 
 - Earnings: None scheduled in window
 - Constituent ETFs: ROBO (1.52%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 64.87% | 7.94 | 3.5 | 8.52% | 0.0583 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $185.00 sits 58% above current price $116.72 for NOVT (2 analysts)
+- **[medium] `price_sentiment_divergence`:** NOVT price up 6.6% with significantly lower volume (274.37K vs 712.89K average, 0.4x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** NOVT shows unusual volume drop: 274.37K vs 712.89K average (0.4x normal), indicating decreased interest or consolidation phase
+<!-- STAGE5_END -->

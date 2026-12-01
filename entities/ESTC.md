@@ -14,13 +14,25 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "VETO_SQUEEZE"
+s5_d30: 13.56
+s5_sv_pct: 71.39
+s5_dtc: 2.63
+s5_pc_vol: 0.932
+s5_em_5d_pct: 8.04
+s5_div: -0.102
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/ai_infra
-  - etf/qtum
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_low_liq
+- pillar/ai_infra
+- etf/qtum
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_low_liq
+- action/veto_squeeze
+- signal/squeeze_veto
+- signal/skew_extreme
 wiki_state_hash: 4902d8ab7f51b13a1c2584559079308934f5cd74a3f5b99f7671543ff5d91be6
 ---
 
@@ -55,3 +67,18 @@ wiki_state_hash: 4902d8ab7f51b13a1c2584559079308934f5cd74a3f5b99f7671543ff5d91be
 
 - Earnings: 2026-11-19 (days: -11, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: QTUM (2.06%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+- **Sympathy Peers:** [[MDB]], [[SNOW]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 13.56 | 71.39% | 2.63 | 0.9324 | 8.04% | -0.1021 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `volume_drop_anomaly`:** ESTC shows unusual volume drop: 888.77K vs 2.49M average (0.4x normal), indicating decreased interest or consolidation phase
+- **[medium] `options_skew_extreme`:** ESTC 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `analyst_reaction`:** After the Nov 19 print (after close), 4 of 28 covering firms have moved so far: 2 lowered their target (Cantor Fitzgerald's Thomas Blakey to $75, RBC Capital's Matthew Hedberg to $105), 1 raised its target (DA Davidson's Lucky Schreiner to $85), 1 published a price target (Wedbush's Steven Wahrhaftig to $100). 24 firms have not published since.
+<!-- STAGE5_END -->

@@ -14,15 +14,27 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 56.88
+s5_dtc: 2.36
+s5_pc_vol: 1.971
+s5_em_5d_pct: 9.42
+s5_div: 0.111
+s5_wc_mat: 0.582
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - etf/qtum
-  - etf/smh
-  - etf/xsd
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/semi_subsystems
+- etf/qtum
+- etf/smh
+- etf/xsd
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
+- signal/filing_risk
+- signal/skew_extreme
+- signal/sympathy_lag
 wiki_state_hash: 365eaa5d23c23ffccdecb36bb670538c5c2680c16905401ed4f3d6e42813c04c
 ---
 
@@ -69,3 +81,23 @@ wiki_state_hash: 365eaa5d23c23ffccdecb36bb670538c5c2680c16905401ed4f3d6e42813c04
 | WIP Inventory Stall | Yes — low |
 | Primary Risk | none |
 | Tribunal Summary | A=65 B=52 C=95 fin=50 mc=24645600999 kill=50% HIGH_RISK |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+- **Sympathy Peers:** [[ALGM]], [[MCHP]], [[MPWR]], [[SLAB]], [[TXN]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 56.88% | 2.36 | 1.9708 | 9.42% | 0.1106 | 0.582 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ALGM]]
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $95.36 sits 43% above current price $66.24 for ON (25 analysts)
+- **[medium] `options_skew_extreme`:** ON 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** ON price up 6.0% with lower than average volume (6.27M vs 10.00M average, 0.6x), weak move that may not be sustainable
+
+### SEC Item 1A Risk Diff (10-Q 2026-11-02, mat=0.582)
+- [MODIFIED] On October 1, 2026, we entered into the Amended Merger Agreement with Synaptics, pursuant to which Synaptics will become a wholly owned subsidiary of onsemi. Completion of the Merger is subject to cus
+- [ADDED] As previously announced, the Amended Merger Agreement was entered into following Synaptics’ receipt of an unsolicited Acquisition Proposal from Cirrus Logic, Inc. Synaptics could in the future receive
+<!-- STAGE5_END -->

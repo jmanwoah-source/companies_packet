@@ -14,13 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 50.49
+s5_dtc: 6.02
+s5_pc_vol: null
+s5_em_5d_pct: 4.26
+s5_div: null
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/physical_ai_robotics
-  - etf/robo
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_low_liq
+- pillar/physical_ai_robotics
+- etf/robo
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_low_liq
 wiki_state_hash: 4513f4f39d63a82c3c87fd1e9cf9f407ee23d4c54f7dff9394078490fca91c0f
 ---
 
@@ -65,3 +74,21 @@ wiki_state_hash: 4513f4f39d63a82c3c87fd1e9cf9f407ee23d4c54f7dff9394078490fca91c0
 | 10-K Corpus / Degraded | 13146 chars / No |
 | Primary Risk | CPG revenue decline and supply chain synergy delays due to tariffs/logistics distract from core Protein growth. Thin short wing increases theta risk. |
 | Tribunal Summary | Thesis relies on 2028 margin target, but near-term CPG weakness and tariff-driven supply chain distractions create execution risk. Low liquidity and thin short wing amplify downside if guidance slips. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 50.49% | 6.02 | None | 4.26% | None | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $160.13 sits 28% above current price $124.20 for JBTM (8 analysts)
+- **[medium] `volume_drop_anomaly`:** JBTM shows unusual volume drop: 163.89K vs 395.66K average (0.4x normal), indicating decreased interest or consolidation phase
+- **[medium] `company_kpi_trend`:** JBTM: Adjusted EPS up 12.9% year over year, Q3 2025 to Q3 2026 (favorable)
+
+### Active Narratives
+- Several Companies Experience Changes in Benchmark Index Membership *(sent=-0.01818181818181818)*
+<!-- STAGE5_END -->

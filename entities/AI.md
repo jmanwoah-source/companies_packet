@@ -14,12 +14,13 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/ai_infra
-  - etf/jedi
-  - mcap/small
-  - tier/watchlist
-  - gate/note_earnings
+- pillar/ai_infra
+- etf/jedi
+- mcap/small
+- tier/watchlist
+- gate/note_earnings
 wiki_state_hash: dbe4b98f6c6cf7201e872a51f3d11ec052c446502aef2b61ff2f2274d86b6796
 ---
 
@@ -54,3 +55,8 @@ wiki_state_hash: dbe4b98f6c6cf7201e872a51f3d11ec052c446502aef2b61ff2f2274d86b679
 
 - Earnings: 2026-12-02 (days: 2, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: JEDI (3.77%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

@@ -14,14 +14,23 @@ liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 8.83
+s5_sv_pct: 54.04
+s5_dtc: 4.06
+s5_pc_vol: 0.28
+s5_em_5d_pct: 7.22
+s5_div: -0.113
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/nextgen_compute
-  - etf/qtum
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/golden
-  - gate/approved
-  - liquidity/tight
+- pillar/nextgen_compute
+- etf/qtum
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/golden
+- gate/approved
+- liquidity/tight
 wiki_state_hash: d3b48d5c19f98251eda92ec6f41262789e70109cdae91e96acf500e89e18f3a0
 ---
 
@@ -65,3 +74,18 @@ wiki_state_hash: d3b48d5c19f98251eda92ec6f41262789e70109cdae91e96acf500e89e18f3a
 | 10-K Corpus / Degraded | 10043 chars / No |
 | Primary Risk | AltmanZ 1.19 indicates financial distress risk. Near-term margin compression due to ad weakness and heavy AI investment. High execution risk on Kunlunxin IPO. |
 | Tribunal Summary | Bullish AI Cloud growth (94% YoY) is offset by AltmanZ 1.19 distress signal and explicit margin pressure from ad headwinds/capex. Thin short wing amplifies downside if AI monetization lags. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[BABA]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 8.83 | 54.04% | 4.06 | 0.2798 | 7.22% | -0.1128 | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $118.24 sits 86% above current price $63.49 for BIDU (31 analysts)
+- **[medium] `analyst_called_it`:** BIDU fell 20.8% over the 5 sessions to Nov 20. Morgan Stanley cut its price target to $80 on Aug 19, 86 days before the move began. Of the 5 firms that published a price target on BIDU in the 90 days before the move, 3 had revised downward, 0 had revised upward and 2 left targets unchanged.
+- **[medium] `stock_earnings_reaction_pattern`:** BIDU has closed lower after 7 of its last 9 earnings reports.
+<!-- STAGE5_END -->

@@ -14,13 +14,22 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 9.14
+s5_sv_pct: 54.14
+s5_dtc: 4.29
+s5_pc_vol: 0.66
+s5_em_5d_pct: 4.74
+s5_div: -0.192
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/physical_ai_robotics
-  - etf/robo
-  - mcap/mega_corridor
-  - tier/neutral
-  - gate/approved
-  - liquidity/thin_risk
+- pillar/physical_ai_robotics
+- etf/robo
+- mcap/mega_corridor
+- tier/neutral
+- gate/approved
+- liquidity/thin_risk
 wiki_state_hash: 52f8ce15644aa1fdb8e5d2cf2ca960501e4783e138f5a79c74c8e650b9e1d304
 ---
 
@@ -54,3 +63,18 @@ wiki_state_hash: 52f8ce15644aa1fdb8e5d2cf2ca960501e4783e138f5a79c74c8e650b9e1d30
 
 - Earnings: 2026-11-25 (days: -5, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.47%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 9.14 | 54.14% | 4.29 | 0.6605 | 4.74% | -0.1922 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `company_kpi_trend`:** DE: Production & Precision Ag Revenue down 15.2% year over year, Q4 FY2025 to Q4 FY2026 (unfavorable)
+- **[medium] `company_kpi_trend`:** DE: Construction & Forestry Revenue up 12.2% year over year, Q4 FY2025 to Q4 FY2026 (favorable)
+- **[medium] `company_kpi_trend`:** DE: Small Ag & Turf Revenue up 10.0% year over year, Q4 FY2025 to Q4 FY2026 (favorable)
+<!-- STAGE5_END -->

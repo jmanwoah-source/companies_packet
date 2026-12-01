@@ -14,14 +14,26 @@ liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "VETO_SQUEEZE"
+s5_d30: 0.0
+s5_sv_pct: 45.85
+s5_dtc: 4.79
+s5_pc_vol: 0.367
+s5_em_5d_pct: 10.1
+s5_div: 0.092
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/energy_materials
-  - etf/remx
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/watchlist
-  - gate/approved
-  - liquidity/tight
+- pillar/energy_materials
+- etf/remx
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/watchlist
+- gate/approved
+- liquidity/tight
+- action/veto_squeeze
+- signal/squeeze_veto
+- signal/retail_crowded
 wiki_state_hash: 5820e54d54aac09429ed1b1534b349b9b5110b00a3e93bd36d74ec189c1d823b
 ---
 
@@ -65,3 +77,16 @@ wiki_state_hash: 5820e54d54aac09429ed1b1534b349b9b5110b00a3e93bd36d74ec189c1d823
 | 10-K Corpus / Degraded | 6151 chars / No |
 | Primary Risk | Fortress balance sheet ($1.8B cash), major strategic floor (DoW/Apple), and high AltmanZ (3.13) strongly contradict bearish thesis. |
 | Tribunal Summary | MP Materials is a strategic national asset with fortress liquidity ($1.8B) and secured demand (DoW/Apple). The PUT thesis is severely undermined by the lack of financial distress and presence of government-backed revenue floors, creating a high risk of a squeeze or fundamental rebound. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 45.85% | 4.79 | 0.3673 | 10.1% | 0.0921 | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $64.50 sits 80% above current price $35.81 for MP (16 analysts)
+<!-- STAGE5_END -->

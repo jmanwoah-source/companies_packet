@@ -14,13 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -6.75
+s5_sv_pct: 38.96
+s5_dtc: 10.64
+s5_pc_vol: 2.0
+s5_em_5d_pct: 5.64
+s5_div: null
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/defense
-  - etf/shld
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_low_liq
+- pillar/defense
+- etf/shld
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_low_liq
 wiki_state_hash: 36ac14ba29215c1cc77c52f137cb3059daad9dc8c398aa15fd3bd7f676c0e29b
 ---
 
@@ -55,3 +64,18 @@ wiki_state_hash: 36ac14ba29215c1cc77c52f137cb3059daad9dc8c398aa15fd3bd7f676c0e29
 
 - Earnings: 2027-01-28 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (0.50%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -6.75 | 38.96% | 10.64 | 2.0 | 5.64% | None | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $271.14 sits 34% above current price $200.92 for OSIS (7 analysts)
+- **[medium] `sentiment_price_divergence`:** OSIS sentiment reads bearish (-0.11) while the share price rose 3.5% on Nov 25
+- **[medium] `price_sentiment_divergence`:** OSIS price up 2.9% with lower than average volume (139.81K vs 185.46K average, 0.8x), weak move that may not be sustainable
+<!-- STAGE5_END -->

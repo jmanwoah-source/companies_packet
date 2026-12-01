@@ -14,14 +14,24 @@ liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -4.01
+s5_sv_pct: 42.15
+s5_dtc: 2.58
+s5_pc_vol: 0.646
+s5_em_5d_pct: 12.16
+s5_div: 0.122
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - etf/qtum
-  - etf/smh
-  - mcap/mega_corridor
-  - tier/emerging_edge
-  - gate/approved
-  - liquidity/tight
+- pillar/semi_subsystems
+- etf/qtum
+- etf/smh
+- mcap/mega_corridor
+- tier/emerging_edge
+- gate/approved
+- liquidity/tight
+- signal/skew_extreme
 wiki_state_hash: 24204c0f5aa65321f4d57379cb7d3b7268909bd072cd1d181680b155b390a87d
 ---
 
@@ -55,3 +65,18 @@ wiki_state_hash: 24204c0f5aa65321f4d57379cb7d3b7268909bd072cd1d181680b155b390a87
 
 - Earnings: None scheduled in window
 - Constituent ETFs: SMH (0.91%), QTUM (0.79%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -4.01 | 42.15% | 2.58 | 0.6465 | 12.16% | 0.1223 | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $268.15 sits 56% above current price $171.55 for ARM (41 analysts)
+- **[medium] `sentiment_anomaly`:** ARM showing significant sentiment anomaly: 0.64 (2.3σ above its recent baseline)
+- **[medium] `price_sentiment_divergence`:** ARM price up 6.2% with lower than average volume (2.93M vs 5.85M average, 0.5x), weak move that may not be sustainable
+<!-- STAGE5_END -->

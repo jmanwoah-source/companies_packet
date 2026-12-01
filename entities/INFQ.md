@@ -14,12 +14,23 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
+s5_action: "VETO_SQUEEZE"
+s5_d30: 9.54
+s5_sv_pct: 53.12
+s5_dtc: 4.58
+s5_pc_vol: 1.079
+s5_em_5d_pct: 13.81
+s5_div: 0.355
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/nextgen_compute
-  - etf/qtum
-  - mcap/small
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/nextgen_compute
+- etf/qtum
+- mcap/small
+- tier/neutral
+- gate/note_low_liq
+- action/veto_squeeze
+- signal/squeeze_veto
 wiki_state_hash: 1b915267988dd870a921639fd25b63c9756ec3bdadee445742bbf56e77055dc0
 ---
 
@@ -66,3 +77,18 @@ wiki_state_hash: 1b915267988dd870a921639fd25b63c9756ec3bdadee445742bbf56e77055dc
 | WIP Inventory Stall | Yes — low |
 | Primary Risk | none |
 | Tribunal Summary | A=68 B=53 C=45 fin={'total': 46, 'adjusted': 41, 'data_coverage': 0.8, 'sub_scores': {'revenue_growth_20': 10, 'margin_profile_20': 8, 'balance_sheet_20': 20, 'cash_liquidity_20': 8, 'profitability_20': 0}, 'gap_bands': ['operating_margin']} mc=1714967166 kill=25% MODERATE_BULL |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+- **Sympathy Peers:** [[IONQ]], [[QBTS]], [[QUBT]], [[RGTI]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 9.54 | 53.12% | 4.58 | 1.0792 | 13.81% | 0.3555 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $18.14 sits 157% above current price $7.05 for INFQ (7 analysts)
+- **[medium] `sentiment_anomaly`:** INFQ showing significant sentiment anomaly: 1.00 (2.1σ above its recent baseline)
+- **[medium] `price_sentiment_divergence`:** INFQ price up 8.6% with lower than average volume (5.16M vs 6.52M average, 0.8x), weak move that may not be sustainable
+<!-- STAGE5_END -->

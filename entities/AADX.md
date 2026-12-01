@@ -14,11 +14,12 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/defense
-  - mcap/small
-  - tier/neutral
-  - gate/note_earnings
+- pillar/defense
+- mcap/small
+- tier/neutral
+- gate/note_earnings
 wiki_state_hash: 8466676b7e5d01152761181b30cb78500694d87121c4c7922fbf04f4f49419f9
 ---
 
@@ -53,3 +54,8 @@ wiki_state_hash: 8466676b7e5d01152761181b30cb78500694d87121c4c7922fbf04f4f49419f
 
 - Earnings: 2026-12-02 (days: 2, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

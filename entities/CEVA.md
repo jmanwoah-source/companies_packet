@@ -14,12 +14,13 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/semi_subsystems
-  - etf/xsd
-  - mcap/small
-  - tier/neutral
-  - gate/note_convexity
+- pillar/semi_subsystems
+- etf/xsd
+- mcap/small
+- tier/neutral
+- gate/note_convexity
 wiki_state_hash: 0e52785a9c5c92d996acfdcf7bd73cb8193619689b3b845135d0f69a6740c74b
 ---
 
@@ -54,3 +55,8 @@ wiki_state_hash: 0e52785a9c5c92d996acfdcf7bd73cb8193619689b3b845135d0f69a6740c74
 
 - Earnings: None scheduled in window
 - Constituent ETFs: XSD (0.73%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

@@ -14,12 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -4.01
+s5_sv_pct: 77.24
+s5_dtc: 4.68
+s5_pc_vol: 0.488
+s5_em_5d_pct: 14.23
+s5_div: 0.286
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/defense
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/defense
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
+- signal/retail_crowded
 wiki_state_hash: 84e90fd44f7078aa07cc3b0ee3d75e3a2af5c063714a768aa609c18a49216254
 ---
 
@@ -54,3 +64,18 @@ wiki_state_hash: 84e90fd44f7078aa07cc3b0ee3d75e3a2af5c063714a768aa609c18a4921625
 
 - Earnings: None scheduled in window
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[ACHR]], [[JOBY]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -4.01 | 77.24% | 4.68 | 0.4885 | 14.23% | 0.286 | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $31.33 sits 82% above current price $17.16 for BETA (9 analysts)
+- **[medium] `price_sentiment_divergence`:** BETA price up 4.6% with significantly lower volume (880.08K vs 2.62M average, 0.3x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** BETA shows unusual volume drop: 880.08K vs 2.62M average (0.3x normal), indicating decreased interest or consolidation phase
+<!-- STAGE5_END -->

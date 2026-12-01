@@ -14,14 +14,27 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "VETO_SQUEEZE"
+s5_d30: 13.33
+s5_sv_pct: 52.11
+s5_dtc: 3.05
+s5_pc_vol: 0.24
+s5_em_5d_pct: 12.99
+s5_div: 0.476
+s5_wc_mat: 0.727
+s5_updated: "2026-11-29"
 tags:
-  - pillar/energy_materials
-  - etf/ura
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/approved
-  - liquidity/thin_risk
+- pillar/energy_materials
+- etf/ura
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/approved
+- liquidity/thin_risk
+- action/veto_squeeze
+- signal/squeeze_veto
+- signal/filing_risk
+- signal/skew_extreme
 wiki_state_hash: 8a26adaebccf11414f2570e8dd1b2ba5efc265ec4b3a59d4e943bd4e75540203
 ---
 
@@ -65,3 +78,22 @@ wiki_state_hash: 8a26adaebccf11414f2570e8dd1b2ba5efc265ec4b3a59d4e943bd4e7554020
 | 10-K Corpus / Degraded | 12000 chars / No |
 | Primary Risk | 10-K explicitly states no binding PPAs and reliance on non-binding LOIs which may be rescinded, creating high execution risk for CALL thesis. |
 | Tribunal Summary | CALL setup faces severe thesis risk: 10-K confirms no binding revenue contracts, only non-binding LOIs (Meta, Eielson) that can be rescinded. HALEU supply chain is immature. Thin options liquidity (IV 0.87) amplifies downside if catalysts delay. Fundamental loss profile (Piotroski 3/9) further weakens conviction. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
+- **Sympathy Peers:** [[SMR]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 13.33 | 52.11% | 3.05 | 0.2404 | 12.99% | 0.4761 | 0.727 |
+
+### PRO Anomalies
+- **[medium] `options_skew_extreme`:** OKLO 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `options_pc_ratio_extreme`:** OKLO put/call volume ratio fell to the 3rd percentile of its 1-year range (0.24): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $55.43 sits 165% above current price $20.85 for OKLO (21 analysts)
+
+### SEC Item 1A Risk Diff (10-Q 2026-11-06, mat=0.727)
+- [MODIFIED] There are numerous factors that affect our business and operating results, many of which are beyond our control. Except as provided below, there are no material changes to the risk factors previously 
+- [MODIFIED] Investor expectations regarding the growth of AI and data centers, their associated electricity requirements, and the role of nuclear energy in meeting those requirements may influence the trading pri
+<!-- STAGE5_END -->

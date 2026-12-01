@@ -14,15 +14,26 @@ liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -4.01
+s5_sv_pct: 33.1
+s5_dtc: 2.93
+s5_pc_vol: 0.553
+s5_em_5d_pct: 10.03
+s5_div: 0.075
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/ai_infra
-  - etf/dtcr
-  - etf/qtum
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/approved
-  - liquidity/tight
+- pillar/ai_infra
+- etf/dtcr
+- etf/qtum
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/approved
+- liquidity/tight
+- signal/skew_extreme
+- signal/sympathy_lag
 wiki_state_hash: 88de0a5078143b68714033385f4782cbe987cd0f33e08b5f37ed37a27fe124eb
 ---
 
@@ -56,3 +67,19 @@ wiki_state_hash: 88de0a5078143b68714033385f4782cbe987cd0f33e08b5f37ed37a27fe124e
 
 - Earnings: 2026-11-23 (days: -7, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: DTCR (2.13%), QTUM (1.35%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+- **Sympathy Peers:** [[ANET]], [[DELL]], [[SMCI]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -4.01 | 33.1% | 2.93 | 0.5533 | 10.03% | 0.0749 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[DELL]]
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $65.82 sits 53% above current price $42.76 for HPE (21 analysts)
+- **[medium] `options_skew_extreme`:** HPE 25-delta skew steepened to the 96th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** HPE price up 4.8% with lower than average volume (10.65M vs 19.23M average, 0.6x), weak move that may not be sustainable
+<!-- STAGE5_END -->

@@ -14,11 +14,12 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/energy_materials
-  - mcap/small
-  - tier/watchlist
-  - gate/note_low_liq
+- pillar/energy_materials
+- mcap/small
+- tier/watchlist
+- gate/note_low_liq
 wiki_state_hash: f7143a78a76ba6928c2d865bb3e0b026b84d39dce3a53e98ee626524cb1256da
 ---
 
@@ -53,3 +54,8 @@ wiki_state_hash: f7143a78a76ba6928c2d865bb3e0b026b84d39dce3a53e98ee626524cb1256d
 
 - Earnings: 2026-11-10 (days: -20, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

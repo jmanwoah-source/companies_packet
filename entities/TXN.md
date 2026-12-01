@@ -14,16 +14,26 @@ liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -5.73
+s5_sv_pct: 39.53
+s5_dtc: 2.65
+s5_pc_vol: 1.634
+s5_em_5d_pct: 7.29
+s5_div: -0.025
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - etf/grid
-  - etf/qtum
-  - etf/smh
-  - etf/xsd
-  - mcap/mega_corridor
-  - tier/neutral
-  - gate/approved
-  - liquidity/normal
+- pillar/semi_subsystems
+- etf/grid
+- etf/qtum
+- etf/smh
+- etf/xsd
+- mcap/mega_corridor
+- tier/neutral
+- gate/approved
+- liquidity/normal
+- signal/sympathy_lag
 wiki_state_hash: d811bb86cda7ed605da8ccfbc998a41ac0dc23b04f17605924befb5f198483f9
 ---
 
@@ -68,3 +78,19 @@ wiki_state_hash: d811bb86cda7ed605da8ccfbc998a41ac0dc23b04f17605924befb5f198483f
 | Customer Concentration | 10.0% |
 | Primary Risk | The primary structural risk is not immediate insolvency but the potential for margin compression if the cyclical semiconductor upturn reverses, given the company's exposure to industrial and automotive end-markets which are sensitive to macroeconomic slowdowns. |
 | Tribunal Summary | Texas Instruments presents a fortress balance sheet with a high Altman Z-score and negligible dilution, making a fundamental collapse unlikely in the near term. However, the long thesis is vulnerable to the cyclical nature of the industrial semiconductor market, where any macroeconomic contraction could lead to sharp inventory destocking by customers. The lack of specific customer concentration data in the provided slice prevents identifying a single point of failure, but the broad exposure to industrial end-markets means the company is a beta play on global manufacturing health. The bear case |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+- **Sympathy Peers:** [[ADI]], [[MCHP]], [[MPWR]], [[NXPI]], [[QCOM]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -5.73 | 39.53% | 2.65 | 1.6336 | 7.29% | -0.0251 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[QCOM]]
+
+### PRO Anomalies
+- **[medium] `short_interest_spike`:** Short interest in TXN rose 36% to 24.90M shares (2.8% of float, ~2.7 days to cover)
+- **[medium] `trending_stock_bullish`:** TXN is trending bullish with a 4.2% price move and positive sentiment shift
+- **[medium] `analyst_target_divergence`:** Analyst mean target $339.66 sits 25% above current price $270.19 for TXN (29 analysts)
+<!-- STAGE5_END -->

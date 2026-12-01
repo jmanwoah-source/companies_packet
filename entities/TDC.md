@@ -14,13 +14,14 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/ai_infra
-  - etf/qtum
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_low_liq
+- pillar/ai_infra
+- etf/qtum
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_low_liq
 wiki_state_hash: d1d2f50c5a64d91de895b033ebcff21abaa90f86220ace42d6d31e845acfae11
 ---
 
@@ -55,3 +56,8 @@ wiki_state_hash: d1d2f50c5a64d91de895b033ebcff21abaa90f86220ace42d6d31e845acfae1
 
 - Earnings: None scheduled in window
 - Constituent ETFs: QTUM (1.71%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

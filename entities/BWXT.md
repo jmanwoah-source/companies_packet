@@ -14,14 +14,23 @@ liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -5.53
+s5_sv_pct: 41.06
+s5_dtc: 2.35
+s5_pc_vol: 0.053
+s5_em_5d_pct: 7.29
+s5_div: null
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/defense
-  - etf/shld
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/approved
-  - liquidity/normal
+- pillar/defense
+- etf/shld
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/approved
+- liquidity/normal
 wiki_state_hash: cc903e496266b7b8d30f0c76d5925c52291b94d1e1e880726bb0f3b1b02d525f
 ---
 
@@ -66,3 +75,18 @@ wiki_state_hash: cc903e496266b7b8d30f0c76d5925c52291b94d1e1e880726bb0f3b1b02d525
 | Customer Concentration | 68.0% |
 | Primary Risk | The primary structural risk is the 68% reliance on U.S. Government contracts subject to annual Congressional appropriations and potential termination for convenience, which creates a binary funding risk that cannot be fully de-risked by backlog due to the political nature of the funding source. |
 | Tribunal Summary | BWXT's long thesis is structurally tethered to the U.S. federal budget, with 68% of revenue derived from government contracts that are subject to annual appropriation and termination for convenience. While the company reports a strong Altman Z-score (6.74) and positive gross margin momentum (+139 bps QoQ), the lack of a PSFV carveout (0.0976) indicates that the current growth is not sufficiently decoupled from share count growth to justify a 'fortress' rating against dilution risks. The 0.18% YoY share count increase is minimal, but the absence of a documented backlog-to-revenue ratio in the p |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -5.53 | 41.06% | 2.35 | 0.0531 | 7.29% | None | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $199.19 sits 70% above current price $116.57 for BWXT (16 analysts)
+- **[medium] `price_sentiment_divergence`:** BWXT price up 2.7% with significantly lower volume (396.34K vs 1.20M average, 0.3x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** BWXT shows unusual volume drop: 396.34K vs 1.20M average (0.3x normal), indicating decreased interest or consolidation phase
+<!-- STAGE5_END -->

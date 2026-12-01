@@ -14,12 +14,24 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -10.77
+s5_sv_pct: 36.64
+s5_dtc: 1.41
+s5_pc_vol: 0.15
+s5_em_5d_pct: 12.92
+s5_div: 0.253
+s5_wc_mat: 0.651
+s5_updated: "2026-11-29"
 tags:
-  - pillar/ai_infra
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/ai_infra
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
+- signal/filing_risk
+- signal/skew_extreme
+- signal/sympathy_lag
 wiki_state_hash: 7faac698d6cc30f2a9c6e816c16e3545ab735944a6c65c8d24ce422158b75d62
 ---
 
@@ -54,3 +66,23 @@ wiki_state_hash: 7faac698d6cc30f2a9c6e816c16e3545ab735944a6c65c8d24ce422158b75d6
 
 - Earnings: None scheduled in window
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+- **Sympathy Peers:** [[COHR]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -10.77 | 36.64% | 1.41 | 0.15 | 12.92% | 0.2525 | 0.651 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[COHR]]
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $56.00 sits 98% above current price $28.15 for VIAV (7 analysts)
+- **[medium] `options_skew_extreme`:** VIAV 25-delta skew steepened to the 95th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** VIAV price up 3.4% with significantly lower volume (1.37M vs 5.59M average, 0.2x), weak move that may not be sustainable
+
+### SEC Item 1A Risk Diff (10-Q 2026-11-05, mat=0.651)
+- [MODIFIED] •Uncertainty around timing, investment level and demand for our products used in connection with AI, data centers and related network infrastructure; •Uncertainty around the timing of our customers’ p
+- [MODIFIED] •Longer lead times for components and resources for our products, including recent memory chip shortages which lead to higher component prices;
+<!-- STAGE5_END -->

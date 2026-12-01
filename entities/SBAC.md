@@ -14,13 +14,23 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 44.59
+s5_dtc: 2.91
+s5_pc_vol: 0.667
+s5_em_5d_pct: 4.95
+s5_div: -0.222
+s5_wc_mat: 0.471
+s5_updated: "2026-11-29"
 tags:
-  - pillar/ai_infra
-  - etf/dtcr
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/ai_infra
+- etf/dtcr
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
+- signal/filing_risk
 wiki_state_hash: 42e5492dbbfaa7a19a1363f1ceb6730664756026c96b2516106d5245473d10f3
 ---
 
@@ -55,3 +65,22 @@ wiki_state_hash: 42e5492dbbfaa7a19a1363f1ceb6730664756026c96b2516106d5245473d10f
 
 - Earnings: None scheduled in window
 - Constituent ETFs: DTCR (5.19%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+- **Sympathy Peers:** [[AMT]], [[CCI]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 44.59% | 2.91 | 0.6667 | 4.95% | -0.2217 | 0.471 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $222.19 sits 25% above current price $177.63 for SBAC (21 analysts)
+- **[medium] `volume_drop_anomaly`:** SBAC shows unusual volume drop: 345.44K vs 828.13K average (0.4x normal), indicating decreased interest or consolidation phase
+- **[high] `company_kpi_trend`:** SBAC: Site Development Revenues down 36.0% year over year, Q3 2025 to Q3 2026 (unfavorable)
+
+### SEC Item 1A Risk Diff (10-K 2026-02-27, mat=0.471)
+- [MODIFIED] Recently, the U.S. wireless service provider market has reduced to three nationwide wireless service providers, AT&T Wireless, T-Mobile, and Verizon Wireless, and our dependence on these three wireles
+- [MODIFIED] Tigo (1) 11.3% 5.8% 5.6% (1)The increase in site leasing revenue derived from Tigo was due to the sites purchased from Millicom during the year ended December 31, 2025.
+<!-- STAGE5_END -->

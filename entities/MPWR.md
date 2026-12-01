@@ -14,15 +14,25 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -29.37
+s5_sv_pct: 39.98
+s5_dtc: 1.25
+s5_pc_vol: 1.528
+s5_em_5d_pct: 10.38
+s5_div: 0.094
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - etf/smh
-  - etf/xsd
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_convexity
-  - liquidity/thin_risk
+- pillar/semi_subsystems
+- etf/smh
+- etf/xsd
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_convexity
+- liquidity/thin_risk
+- signal/skew_extreme
 wiki_state_hash: 17f208c272b51a9d2e0ce3d28dc8d737e34c5a3b023db5f7e1767cdcf4c493de
 ---
 
@@ -67,3 +77,18 @@ wiki_state_hash: 17f208c272b51a9d2e0ce3d28dc8d737e34c5a3b023db5f7e1767cdcf4c493d
 | 10-K Corpus / Degraded | 14000 chars / No |
 | Primary Risk | The restatement of FY2024 and Q1-Q3 2025 financial statements due to a material weakness in internal controls over deferred tax accounting creates a structural governance and regulatory risk that undermines the reliability of the long thesis, independent of the strong Altman Z score (11.83). |
 | Tribunal Summary | While the balance sheet is fortress-like with an Altman Z of 11.83 and minimal debt, the company has admitted to a material weakness in internal controls, necessitating a restatement of the prior year and three quarters of the current year. This restatement, driven by an error in accounting for foreign tax incentives, introduces significant legal, regulatory, and reputational risk that could depress valuation multiples. The risk factors highlight heavy dependence on Asia and China, exposing the company to geopolitical and supply chain shocks that are outside its control. Although margins are i |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[ON]], [[POWI]], [[TXN]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -29.37 | 39.98% | 1.25 | 1.5284 | 10.38% | 0.0943 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $1831.36 sits 44% above current price $1265.02 for MPWR (14 analysts)
+- **[medium] `options_skew_extreme`:** MPWR 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** MPWR price up 5.9% with lower than average volume (585.54K vs 1.05M average, 0.6x), weak move that may not be sustainable
+<!-- STAGE5_END -->

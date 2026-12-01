@@ -14,13 +14,24 @@ liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -9.54
+s5_sv_pct: 33.24
+s5_dtc: 2.31
+s5_pc_vol: 1.36
+s5_em_5d_pct: 6.94
+s5_div: 0.072
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/energy_materials
-  - etf/grid
-  - mcap/mega_corridor
-  - tier/neutral
-  - gate/approved
-  - liquidity/tight
+- pillar/energy_materials
+- etf/grid
+- mcap/mega_corridor
+- tier/neutral
+- gate/approved
+- liquidity/tight
+- signal/skew_extreme
+- signal/sympathy_lag
 wiki_state_hash: 71d81e2a3f8539831bfda43e2aaa0dc9113b36b8bc64a7ab55e674add83cc096
 ---
 
@@ -54,3 +65,19 @@ wiki_state_hash: 71d81e2a3f8539831bfda43e2aaa0dc9113b36b8bc64a7ab55e674add83cc09
 
 - Earnings: None scheduled in window
 - Constituent ETFs: GRID (7.52%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+- **Sympathy Peers:** [[EMR]], [[HUBB]], [[ROK]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -9.54 | 33.24% | 2.31 | 1.3598 | 6.94% | 0.0721 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[GNRC]]
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $465.67 sits 42% above current price $325.92 for ETN (27 analysts)
+- **[medium] `options_skew_extreme`:** ETN 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** ETN price up 2.6% with significantly lower volume (1.32M vs 2.95M average, 0.4x), weak move that may not be sustainable
+<!-- STAGE5_END -->

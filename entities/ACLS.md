@@ -14,12 +14,23 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "VETO_SQUEEZE"
+s5_d30: 0.0
+s5_sv_pct: 83.33
+s5_dtc: 2.59
+s5_pc_vol: 0.111
+s5_em_5d_pct: 10.52
+s5_div: 0.5
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/note_low_liq
+- pillar/semi_subsystems
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/note_low_liq
+- action/veto_squeeze
+- signal/squeeze_veto
 wiki_state_hash: 8bf6abde183a8706040d8cfcc730ad7ee812d950ea9f78a1787f759278b3135f
 ---
 
@@ -54,3 +65,18 @@ wiki_state_hash: 8bf6abde183a8706040d8cfcc730ad7ee812d950ea9f78a1787f759278b3135
 
 - Earnings: None scheduled in window
 - Constituent ETFs: None
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+- **Sympathy Peers:** [[ACMR]], [[AEHR]], [[AMAT]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 83.33% | 2.59 | 0.1111 | 10.52% | 0.5 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $132.00 sits 28% above current price $103.00 for ACLS (3 analysts)
+- **[medium] `price_sentiment_divergence`:** ACLS price up 6.3% with lower than average volume (254.89K vs 365.04K average, 0.7x), weak move that may not be sustainable
+- **[high] `company_kpi_trend`:** ACLS: EPS (Diluted) up 45.8% year over year, Q3 2025 to Q3 2026 (favorable)
+<!-- STAGE5_END -->

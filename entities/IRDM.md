@@ -14,13 +14,23 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -10.44
+s5_sv_pct: 40.41
+s5_dtc: 3.86
+s5_pc_vol: 0.143
+s5_em_5d_pct: 7.36
+s5_div: 0.311
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/defense
-  - etf/jedi
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_low_liq
+- pillar/defense
+- etf/jedi
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_low_liq
+- signal/sympathy_lag
 wiki_state_hash: a48e503534a37155a7ac9a32a255c6d0696ffa5a9e023a4aad513542783aee31
 ---
 
@@ -55,3 +65,19 @@ wiki_state_hash: a48e503534a37155a7ac9a32a255c6d0696ffa5a9e023a4aad513542783aee3
 
 - Earnings: None scheduled in window
 - Constituent ETFs: JEDI (2.10%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+- **Sympathy Peers:** [[ASTS]], [[VSAT]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -10.44 | 40.41% | 3.86 | 0.1429 | 7.36% | 0.3111 | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ASTS]]
+
+### PRO Anomalies
+- **[medium] `price_sentiment_divergence`:** IRDM price up 2.7% with lower than average volume (511.93K vs 774.36K average, 0.7x), weak move that may not be sustainable
+- **[high] `company_kpi_trend`:** IRDM: Operating Income (GAAP) down 54.9% year over year, Q3 2025 to Q3 2026 (unfavorable)
+- **[high] `company_kpi_trend`:** IRDM: Diluted EPS (GAAP) up 180.0% year over year, Q3 2025 to Q3 2026 (favorable)
+<!-- STAGE5_END -->

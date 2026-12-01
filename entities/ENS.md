@@ -14,13 +14,23 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -1.23
+s5_sv_pct: 68.18
+s5_dtc: 3.36
+s5_pc_vol: 1.105
+s5_em_5d_pct: 6.81
+s5_div: null
+s5_wc_mat: 0.945
+s5_updated: "2026-11-29"
 tags:
-  - pillar/energy_materials
-  - etf/grid
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/golden
-  - gate/note_low_liq
+- pillar/energy_materials
+- etf/grid
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/golden
+- gate/note_low_liq
+- signal/filing_risk
 wiki_state_hash: 017622c8d60b02df9d74ff46dd20b1dca2a354ece0a8a7d0179bb70d0fd3115d
 ---
 
@@ -65,3 +75,21 @@ wiki_state_hash: 017622c8d60b02df9d74ff46dd20b1dca2a354ece0a8a7d0179bb70d0fd3115
 | 10-K Corpus / Degraded | 12000 chars / No |
 | Primary Risk | No bull traps found. Strong financials (AltmanZ 4.51, P-F 8/9). Risks are macro (weather) and regulatory, not structural or operational failures. |
 | Tribunal Summary | CALL thesis supported by fortress balance sheet and strong fundamentals. Primary risks are external (weather/climate) rather than internal operational failures. No dilution or customer concentration red flags. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -1.23 | 68.18% | 3.36 | 1.1053 | 6.81% | None | 0.945 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $231.98 sits 75% above current price $132.40 for ENS (4 analysts)
+- **[medium] `price_sentiment_divergence`:** ENS price up 3.6% with significantly lower volume (272.66K vs 771.42K average, 0.4x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** ENS shows unusual volume drop: 272.66K vs 771.42K average (0.4x normal), indicating decreased interest or consolidation phase
+
+### SEC Item 1A Risk Diff (10-Q 2026-11-12, mat=0.945)
+- [MODIFIED] Risk Factors in our 2026 Annual Report and our Quarterly Report on Form 10-Q for the period ended July 5, 2026, which could materially affect our business, financial condition or future results. We ma
+<!-- STAGE5_END -->

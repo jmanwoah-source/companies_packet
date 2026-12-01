@@ -14,11 +14,12 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/semi_subsystems
-  - mcap/small
-  - tier/mirage_short
-  - gate/note_low_liq
+- pillar/semi_subsystems
+- mcap/small
+- tier/mirage_short
+- gate/note_low_liq
 wiki_state_hash: 7b3c1afccddc386b2148f4375100c4eaaff69bd4b1594f0761f57b581127d66d
 ---
 
@@ -63,3 +64,8 @@ wiki_state_hash: 7b3c1afccddc386b2148f4375100c4eaaff69bd4b1594f0761f57b581127d66
 | 10-K Corpus / Degraded | 13900 chars / No |
 | Primary Risk | Record revenue growth, 50% seq increase, and hyperscaler ramp timeline (mid-2027) provide strong fundamental floor. High AltmanZ not present, but growth contradicts distress thesis. |
 | Tribunal Summary | Despite AltmanZ of -3.18, the company reports record Q3 revenue with 50% sequential growth and has generated first sales in optical connectivity. A JDA partner is on track for hyperscaler qualification by mid-2027, indicating strong commercial traction and reducing near-term bankruptcy risk significantly. |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

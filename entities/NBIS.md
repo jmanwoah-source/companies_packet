@@ -14,14 +14,25 @@ liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -2.22
+s5_sv_pct: 41.23
+s5_dtc: 1.72
+s5_pc_vol: 0.637
+s5_em_5d_pct: 16.7
+s5_div: 0.069
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/nextgen_compute
-  - etf/qtum
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/approved
-  - liquidity/tight
+- pillar/nextgen_compute
+- etf/qtum
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/approved
+- liquidity/tight
+- signal/skew_extreme
+- signal/sympathy_lag
 wiki_state_hash: f98e26aaa02af63002a05ccc0f98be2e78a721ca1d00bda0c3b2834bd99bdcac
 ---
 
@@ -55,3 +66,19 @@ wiki_state_hash: f98e26aaa02af63002a05ccc0f98be2e78a721ca1d00bda0c3b2834bd99bdca
 
 - Earnings: 2026-11-12 (days: -18, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (0.61%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+- **Sympathy Peers:** [[CRWV]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -2.22 | 41.23% | 1.72 | 0.6368 | 16.7% | 0.0689 | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[CRWV]]
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $231.60 sits 158% above current price $89.46 for NBIS (20 analysts)
+- **[medium] `options_skew_extreme`:** NBIS 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** NBIS price up 5.3% with lower than average volume (20.24M vs 36.99M average, 0.5x), weak move that may not be sustainable
+<!-- STAGE5_END -->

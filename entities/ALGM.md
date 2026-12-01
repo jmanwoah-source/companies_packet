@@ -14,13 +14,24 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "VETO_SQUEEZE"
+s5_d30: 14.45
+s5_sv_pct: 45.83
+s5_dtc: 3.66
+s5_pc_vol: 0.765
+s5_em_5d_pct: 11.0
+s5_div: 0.336
+s5_wc_mat: null
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - etf/xsd
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_low_liq
+- pillar/semi_subsystems
+- etf/xsd
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_low_liq
+- action/veto_squeeze
+- signal/squeeze_veto
 wiki_state_hash: d5e0f5b4b53cfd49fb3e8469801185a61564e034d5df18cb478483e7c1dbc463
 ---
 
@@ -67,3 +78,18 @@ wiki_state_hash: d5e0f5b4b53cfd49fb3e8469801185a61564e034d5df18cb478483e7c1dbc46
 | WIP Inventory Stall | Yes — low |
 | Primary Risk | none |
 | Tribunal Summary | A=65 B=52 C=85 fin=67 mc=5253226110 kill=5% MODERATE_BULL |
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+- **Sympathy Peers:** [[DIOD]], [[MCHP]], [[ON]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 14.45 | 45.83% | 3.66 | 0.7655 | 11.0% | 0.3361 | None |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $47.64 sits 67% above current price $28.45 for ALGM (14 analysts)
+- **[medium] `price_sentiment_divergence`:** ALGM price up 4.9% with lower than average volume (1.19M vs 2.18M average, 0.5x), weak move that may not be sustainable
+- **[high] `company_kpi_trend`:** ALGM: Non-GAAP Diluted EPS up 100.0% year over year, Q2 FY2026 to Q2 FY2027 (favorable)
+<!-- STAGE5_END -->

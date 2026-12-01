@@ -14,14 +14,26 @@ liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "VETO_SQUEEZE"
+s5_d30: 14.66
+s5_sv_pct: 68.29
+s5_dtc: 2.65
+s5_pc_vol: 3.014
+s5_em_5d_pct: 8.25
+s5_div: -0.052
+s5_wc_mat: 0.337
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - etf/xsd
-  - mcap/large
-  - mcap/sweet_spot_2b_80b
-  - tier/watchlist
-  - gate/approved
-  - liquidity/normal
+- pillar/semi_subsystems
+- etf/xsd
+- mcap/large
+- mcap/sweet_spot_2b_80b
+- tier/watchlist
+- gate/approved
+- liquidity/normal
+- action/veto_squeeze
+- signal/squeeze_veto
+- signal/skew_extreme
 wiki_state_hash: 47c2304c083a045ca3d4b07a7acb9a947ccf5abbdf7cb7fefbcf1a706d66b3c3
 ---
 
@@ -55,3 +67,18 @@ wiki_state_hash: 47c2304c083a045ca3d4b07a7acb9a947ccf5abbdf7cb7fefbcf1a706d66b3c
 
 - Earnings: None scheduled in window
 - Constituent ETFs: XSD (2.39%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 14.66 | 68.29% | 2.65 | 3.014 | 8.25% | -0.0525 | 0.337 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $250.67 sits 67% above current price $149.77 for FSLR (30 analysts)
+- **[medium] `options_skew_extreme`:** FSLR 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `options_pc_ratio_extreme`:** FSLR put/call volume ratio reached the 98th percentile of its 1-year range (3.01): put activity is unusually heavy relative to this stock's own history.
+<!-- STAGE5_END -->

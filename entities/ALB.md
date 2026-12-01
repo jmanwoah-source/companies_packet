@@ -14,14 +14,23 @@ liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: -4.01
+s5_sv_pct: 63.51
+s5_dtc: 4.86
+s5_pc_vol: 0.768
+s5_em_5d_pct: 7.56
+s5_div: 0.373
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/energy_materials
-  - etf/remx
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/neutral
-  - gate/approved
-  - liquidity/normal
+- pillar/energy_materials
+- etf/remx
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/neutral
+- gate/approved
+- liquidity/normal
 wiki_state_hash: c2b9ee18ae71f163b38f2941b33da0c5cd0302b7b38f753d0631b62e7f5e3b9c
 ---
 
@@ -55,3 +64,18 @@ wiki_state_hash: c2b9ee18ae71f163b38f2941b33da0c5cd0302b7b38f753d0631b62e7f5e3b9
 
 - Earnings: None scheduled in window
 - Constituent ETFs: REMX (8.94%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** None
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| -4.01 | 63.51% | 4.86 | 0.7678 | 7.56% | 0.3733 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $140.55 sits 69% above current price $82.93 for ALB (21 analysts)
+- **[high] `company_kpi_trend`:** ALB: Adjusted EBITDA (Non-GAAP) up 186.1% year over year, Q3 2025 to Q3 2026 (favorable)
+- **[high] `company_kpi_trend`:** ALB: Energy Storage Adj. EBITDA up 351.2% year over year, Q3 2025 to Q3 2026 (favorable)
+<!-- STAGE5_END -->

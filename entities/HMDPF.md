@@ -14,12 +14,13 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/energy_materials
-  - etf/grid
-  - mcap/small
-  - tier/watchlist
-  - gate/note_convexity
+- pillar/energy_materials
+- etf/grid
+- mcap/small
+- tier/watchlist
+- gate/note_convexity
 wiki_state_hash: 6647bb942863ab757c58799e916ee56d9e0b15f15313cd486d251d1905bc00a1
 ---
 
@@ -54,3 +55,8 @@ wiki_state_hash: 6647bb942863ab757c58799e916ee56d9e0b15f15313cd486d251d1905bc00a
 
 - Earnings: None scheduled in window
 - Constituent ETFs: GRID (0.18%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->

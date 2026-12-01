@@ -14,13 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 73.84
+s5_dtc: 5.12
+s5_pc_vol: 0.0
+s5_em_5d_pct: 9.49
+s5_div: -0.175
+s5_wc_mat: 0.0
+s5_updated: "2026-11-29"
 tags:
-  - pillar/semi_subsystems
-  - etf/xsd
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_low_liq
+- pillar/semi_subsystems
+- etf/xsd
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_low_liq
 wiki_state_hash: 1e0a9cb9693666f032bde20cf85e13caf41856c29a708a38afff8d6bbf96e3ed
 ---
 
@@ -55,3 +64,18 @@ wiki_state_hash: 1e0a9cb9693666f032bde20cf85e13caf41856c29a708a38afff8d6bbf96e3e
 
 - Earnings: None scheduled in window
 - Constituent ETFs: XSD (2.74%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry (2026-11-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[DIOD]], [[MPWR]], [[NVTS]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 73.84% | 5.12 | 0.0 | 9.49% | -0.175 | 0.0 |
+
+### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $58.50 sits 35% above current price $43.23 for POWI (4 analysts)
+- **[medium] `price_sentiment_divergence`:** POWI price up 4.4% with lower than average volume (467.21K vs 752.64K average, 0.6x), weak move that may not be sustainable
+- **[high] `company_kpi_trend`:** POWI: Non-GAAP Diluted EPS up 27.8% year over year, Q3 2025 to Q3 2026 (favorable)
+<!-- STAGE5_END -->

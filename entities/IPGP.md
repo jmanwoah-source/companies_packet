@@ -14,13 +14,14 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
+s5_action: "UNCOVERED"
 tags:
-  - pillar/physical_ai_robotics
-  - etf/robo
-  - mcap/mid
-  - mcap/sweet_spot_2b_80b
-  - tier/emerging_edge
-  - gate/note_low_liq
+- pillar/physical_ai_robotics
+- etf/robo
+- mcap/mid
+- mcap/sweet_spot_2b_80b
+- tier/emerging_edge
+- gate/note_low_liq
 wiki_state_hash: a8a7a91b1aacc1aae940e1c367182a02f37876c96205e572d60eae5d4b5ee77b
 ---
 
@@ -55,3 +56,8 @@ wiki_state_hash: a8a7a91b1aacc1aae940e1c367182a02f37876c96205e572d60eae5d4b5ee77
 
 - Earnings: None scheduled in window
 - Constituent ETFs: ROBO (1.52%)
+
+<!-- STAGE5_START -->
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
+<!-- STAGE5_END -->
