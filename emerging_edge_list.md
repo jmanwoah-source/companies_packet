@@ -1,6 +1,6 @@
 ---
 list_type: emerging_edge
-generated: "2026-11-30 23:41 EST"
+generated: "2026-12-01 09:57 EST"
 count: 67
 tags:
   - hub/tier_list
@@ -9,7 +9,7 @@ tags:
 
 # Emerging Edge List — Secondary Bull Setups
 
-**Generated:** 2026-11-30 23:41 EST · **Tickers:** 67
+**Generated:** 2026-12-01 09:57 EST · **Tickers:** 67
 
 | # | Ticker | Pillar | Net Score | Quant | Gate | Structure | Liquidity | Short Wing | Sweet Spot | Mcap |
 |---:|---|---|---:|---:|---|---|---|---|---|---|

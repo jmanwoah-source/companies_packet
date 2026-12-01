@@ -25,16 +25,16 @@ asof: 2026-11-30
 | Information Technology | -0.12 |
 | Utilities | -0.17 |
 
-## 7-Layer Macro Friction (2026-11-30)
-- **Regime:** `RETAIL_CAPITULATION_SNAPBACK` | **Friction Score:** `-30.86`
-- **30-60 DTE Directive:** `DEBIT_SPREAD_45D_PREF (CCC tail / repo tightness — limit outright convexity to A+)`
-- **Fast Referees:** `VIX/VIX3M=0.9713` | `HYG-IEF=0.046%` | `IWM-SPY=-0.701%` | `UUP=0.37012%`
-- **Plumbing & Credit Tail:** `CCC OAS=14.09%` (20d `0.82`) | `SOFR-IORB=8.0 bps` | `NetLiq=$5829.76B` (4w `84.21B`) | `Real10Y=2.79%` | `DGS2=4.69%`
+## 7-Layer Macro Friction (2026-12-01)
+- **Regime:** `RETAIL_CAPITULATION_SNAPBACK` | **Friction Score:** `-23.79`
+- **30-60 DTE Directive:** `DEBIT_SPREAD_45D_ONLY (cap vega / event-vol guard)`
+- **Fast Referees:** `VIX/VIX3M=0.9474` | `HYG-IEF=0.52%` | `IWM-SPY=-0.507%` | `UUP=0.0335233%`
+- **Plumbing & Credit Tail:** `CCC OAS=14.09%` (20d `0.82`) | `SOFR-IORB=13.0 bps` | `NetLiq=$5829.76B` (4w `84.21B`) | `Real10Y=2.79%` | `DGS2=4.69%`
 
 ### Qwen 3.8 Contradiction Brief
-1. Retail capitulation (Mood=34.46, RetSent=0.0642) clashes with tight credit plumbing (CCC_OAS=14.09, HY_OAS=3.68), signaling forced deleveraging despite low volatility (VIX/VIX3M=0.9713).
-2. The regime mandates limiting convexity to A+ due to CCC tail risk and repo tightness, contradicting the apparent stability shown by the narrow HYG-IEF spread (0.046%) and flat events horizon.
-3. Confluence exists in the divergence between weak sentiment (AnaSent=0.103, Div=-0.0388) and resilient liquidity (NetLiq=$5829.76B, 4w=84.21B), forcing a defensive 45D debit spread strategy rather than outright long positions.
+*   **Regime Contradiction:** The "Retail Capitulation Snapback" regime clashes with the Fast Market Referee’s VIX/VIX3M ratio of 0.9474, indicating backwardation and suppressed near-term vol, while the directive mandates a DEBIT_SPREAD_45D_ONLY structure to cap vega against the upcoming Nov 4 Nonfarm Payrolls events.
+*   **Credit Plumbing Stress:** CCC OAS at 14.09 (20d=0.82) and HY_OAS at 3.68 signal widening credit spreads, contradicting the calm retail sentiment (Mood=34.46) and suggesting hidden plumbing stress in the repo market despite the UUP_1d=0.0335233% stability.
+*   **Narrative Divergence:** Retail Sentiment (RetSent=0.0642) and Analyst Sentiment (AnaSent=0.103) are mildly positive, yet the Div=-0.0388 and IWM-SPY_1d=-0.507% show small-cap underperformance, creating a disconnect between the "Snapback" label and the actual market mechanics driven by the NetLiq=$5829.76B liquidity buffer.
 
 ### Per-Pillar Friction
 | Pillar | Covered | Avg d30 | Squeeze Vetoes | Crowded |

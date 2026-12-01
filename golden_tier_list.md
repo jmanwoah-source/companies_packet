@@ -1,6 +1,6 @@
 ---
 list_type: golden
-generated: "2026-11-30 23:41 EST"
+generated: "2026-12-01 09:57 EST"
 count: 12
 tags:
   - hub/tier_list
@@ -9,7 +9,7 @@ tags:
 
 # Golden Tier List — Top Call Dislocations
 
-**Generated:** 2026-11-30 23:41 EST · **Tickers:** 12
+**Generated:** 2026-12-01 09:57 EST · **Tickers:** 12
 
 | # | Ticker | Pillar | Net Score | Quant | Gate | Structure | Liquidity | Short Wing | Sweet Spot | Mcap |
 |---:|---|---|---:|---:|---|---|---|---|---|---|
