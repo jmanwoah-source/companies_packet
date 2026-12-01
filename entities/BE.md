@@ -3,36 +3,37 @@ ticker: BE
 name: "Bloom Energy Corporation"
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 49.44
-quant_composite_score: 74.72
+net_score: 53.18
+quant_composite_score: 76.59
 market_cap: 48197953441.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -28.1
-s5_sv_pct: 56.31
+s5_action: "VETO_SQUEEZE"
+s5_d30: 48.61
+s5_sv_pct: 64.53
 s5_dtc: 1.08
-s5_pc_vol: 0.782
-s5_em_5d_pct: 14.02
-s5_div: 0.178
+s5_pc_vol: 0.76
+s5_em_5d_pct: 13.75
+s5_div: -0.035
 s5_wc_mat: 0.0
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/energy_materials
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/approved
-- liquidity/normal
+- liquidity/tight
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 3d971640b7d99a77a50cdcbd434d9b4382463ded507450efd36f5fa22ff9c8a6
+wiki_state_hash: 349b29c7300b4518c1db2de51c19b3eb122697d88a736fc201d8e4b0bf30d09f
 ---
 
 # Bloom Energy Corporation (BE)
@@ -43,23 +44,23 @@ wiki_state_hash: 3d971640b7d99a77a50cdcbd434d9b4382463ded507450efd36f5fa22ff9c8a
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 49.44 / 74.72 |
+| Net Score / Quant Composite | 53.18 / 76.59 |
 | Market Cap | $48.20B (Sweet Spot $2B-$80B: Yes) |
 | Price | 163.02 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.787 / 0.327 |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.831 / 0.327 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9421 / 1.4456 / 0.652 |
-| Primary 0.45d Spread / OI / DTE | 9.45% / 2085 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0667 / N/A |
-| 25d Call Wing (Spread / OI) | 14.61% / 3907.0 |
-| 25d Put Wing (Spread / OI) | 11.87% / 4895.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8634 / 1.6791 / 0.514 |
+| Primary 0.45d Spread / OI / DTE | 0.52% / 3945 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0290 / N/A |
+| 25d Call Wing (Spread / OI) | 7.83% / 3023.0 |
+| 25d Put Wing (Spread / OI) | 2.33% / 1347.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,17 +68,16 @@ wiki_state_hash: 3d971640b7d99a77a50cdcbd434d9b4382463ded507450efd36f5fa22ff9c8a
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-01)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[ENPH]], [[FCEL]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -28.1 | 56.31% | 1.08 | 0.7816 | 14.02% | 0.1781 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[FCEL]]
+| 48.61 | 64.53% | 1.08 | 0.7599 | 13.75% | -0.0347 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $279.31 sits 71% above current price $163.02 for BE (26 analysts)
-- **[medium] `price_sentiment_divergence`:** BE price up 6.6% with lower than average volume (10.10M vs 16.38M average, 0.6x), weak move that may not be sustainable
-- **[medium] `options_skew_extreme`:** BE 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `mentions_3std_deviation`:** BE Mentions is significantly above, 3.6 standard deviations above baseline (current: 76.00, baseline: 25.75)
+- **[medium] `mention_anomaly`:** BE experiencing significant mention volume spike: 76 mentions (2.9σ above its recent baseline)
+- **[high] `analyst_called_it`:** BE rose 35.1% over the 5 sessions to Nov 30. Manav Gupta at UBS raised its price target to $325 on Sep 7, 74 days before the move began. Of the 13 firms that published a price target on BE in the 90 days before the move, 9 had revised upward, 2 had revised downward and 2 left targets unchanged.
 <!-- STAGE5_END -->

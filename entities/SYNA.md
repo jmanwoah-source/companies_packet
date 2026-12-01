@@ -3,8 +3,8 @@ ticker: SYNA
 name: "Synaptics Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: WATCHLIST
-net_score: -78.57
-quant_composite_score: 10.71
+net_score: -78.07
+quant_composite_score: 10.96
 market_cap: 4658961195.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.01
-s5_sv_pct: 59.72
+s5_d30: -12.69
+s5_sv_pct: 68.1
 s5_dtc: 2.36
-s5_pc_vol: 0.283
-s5_em_5d_pct: 1.79
-s5_div: 0.0
+s5_pc_vol: 0.167
+s5_em_5d_pct: 1.93
+s5_div: 0.35
 s5_wc_mat: 0.814
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -31,7 +31,7 @@ tags:
 - tier/watchlist
 - gate/note_convexity
 - signal/filing_risk
-wiki_state_hash: bb61b0381417045819711e3bebe606975475b4c048bf6963bd0935957a96e722
+wiki_state_hash: a56a2ef6a0e3b5e93deebdc6d059a748e328573c5c1631cf445179e25f3c05d8
 ---
 
 # Synaptics Incorporated (SYNA)
@@ -42,12 +42,12 @@ wiki_state_hash: bb61b0381417045819711e3bebe606975475b4c048bf6963bd0935957a96e72
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -78.57 / 10.71 |
+| Net Score / Quant Composite | -78.07 / 10.96 |
 | Market Cap | $4.66B (Sweet Spot $2B-$80B: Yes) |
 | Price | 117.27 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.063 / 0.964 |
+| Bull / Bear Edge | 0.074 / 0.964 |
 
 ## 45-DTE Options Surface
 
@@ -67,13 +67,13 @@ wiki_state_hash: bb61b0381417045819711e3bebe606975475b4c048bf6963bd0935957a96e72
 - Constituent ETFs: XSD (4.08%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
+## Stage 5: Live Signal Telemetry (2026-12-01)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 59.72% | 2.36 | 0.2828 | 1.79% | 0.0 | 0.814 |
+| -12.69 | 68.1% | 2.36 | 0.1667 | 1.93% | 0.35 | 0.814 |
 
 ### PRO Anomalies
 - **[medium] `company_kpi_trend`:** SYNA: Mobile Revenue down 19.9% year over year, Q1 FY2026 to Q1 FY2027 (unfavorable)

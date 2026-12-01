@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "CAUTION_CROWDED"
-s5_d30: -8.03
-s5_sv_pct: 84.01
+s5_action: "MONITOR"
+s5_d30: -10.44
+s5_sv_pct: 56.34
 s5_dtc: 4.26
-s5_pc_vol: 0.233
-s5_em_5d_pct: 5.98
-s5_div: 0.148
+s5_pc_vol: 0.12
+s5_em_5d_pct: 5.64
+s5_div: 0.215
 s5_wc_mat: null
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -31,9 +31,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/golden
 - gate/note_low_liq
-- action/caution_crowded
-- signal/retail_crowded
-wiki_state_hash: e8cb1e9c565bb728df64f324c9cda0c397aa1aa42a4b7e00a24be7c57d201ea2
+wiki_state_hash: 9ec7786c531f817f9569cb0a95569e411334a4753ac52c302f1df9876af83aa5
 ---
 
 # Cirrus Logic, Inc. (CRUS)
@@ -56,12 +54,12 @@ wiki_state_hash: e8cb1e9c565bb728df64f324c9cda0c397aa1aa42a4b7e00a24be7c57d201ea
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3927 / 0.4416 / 0.889 |
-| Primary 0.45d Spread / OI / DTE | 37.74% / 18 / 46 |
-| 25d Skew Norm / 5d Delta | -0.0547 / N/A |
-| 25d Call Wing (Spread / OI) | 125.58% / 27.0 |
-| 25d Put Wing (Spread / OI) | 122.81% / 9.0 |
-| Risk Note |  | convexity_gate: spread 37.7%; OI 18 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3124 / 0.4606 / 0.678 |
+| Primary 0.45d Spread / OI / DTE | 58.82% / 18 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0442 / N/A |
+| 25d Call Wing (Spread / OI) | 194.37% / 28.0 |
+| 25d Put Wing (Spread / OI) | 74.51% / 9.0 |
+| Risk Note |  | convexity_gate: spread 58.8%; OI 18 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -79,13 +77,13 @@ wiki_state_hash: e8cb1e9c565bb728df64f324c9cda0c397aa1aa42a4b7e00a24be7c57d201ea
 | Tribunal Summary | Clean CALL setup. Fortress balance sheet (AltmanZ 11.24). No dilution, churn, or margin compression risks. Share buybacks support thesis. Low risk of thesis failure. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
-- **Action:** `CAUTION_CROWDED` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-01)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[SWKS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -8.03 | 84.01% | 4.26 | 0.2326 | 5.98% | 0.1479 | None |
+| -10.44 | 56.34% | 4.26 | 0.12 | 5.64% | 0.215 | None |
 
 ### PRO Anomalies
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on CRUS surged to 46% of volume, well above its 20-day avg of 20%

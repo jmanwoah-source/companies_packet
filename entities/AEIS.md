@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -1.23
-s5_sv_pct: 69.22
+s5_d30: -64.41
+s5_sv_pct: 49.55
 s5_dtc: 1.77
-s5_pc_vol: 0.222
-s5_em_5d_pct: 10.72
+s5_pc_vol: 0.14
+s5_em_5d_pct: 11.2
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: e084c45c0d0a20516559ebb964c017ecdff876302e871d4e06ca694cd0bb8912
+wiki_state_hash: eb1f4ef8da1f49ec0297886945ba24791dcb3a1779bf55683abd300321c3b349
 ---
 
 # Advanced Energy Industries, Inc. (AEIS)
@@ -54,12 +54,12 @@ wiki_state_hash: e084c45c0d0a20516559ebb964c017ecdff876302e871d4e06ca694cd0bb891
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6956 / 1.1397 / 0.610 |
-| Primary 0.45d Spread / OI / DTE | 19.02% / 63 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1425 / N/A |
-| 25d Call Wing (Spread / OI) | 43.24% / 23.0 |
-| 25d Put Wing (Spread / OI) | 35.90% / 38.0 |
-| Risk Note |  | convexity_gate: spread 19.0%; OI 63 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6434 / 1.1426 / 0.563 |
+| Primary 0.45d Spread / OI / DTE | 19.80% / 61 / 45 |
+| 25d Skew Norm / 5d Delta | 0.1321 / N/A |
+| 25d Call Wing (Spread / OI) | 43.61% / 67.0 |
+| 25d Put Wing (Spread / OI) | 25.29% / 25.0 |
+| Risk Note |  | convexity_gate: spread 19.8%; OI 61 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -78,16 +78,16 @@ wiki_state_hash: e084c45c0d0a20516559ebb964c017ecdff876302e871d4e06ca694cd0bb891
 | Tribunal Summary | The bear case relies on the opacity of the customer base, as the sliced 10-K contains no Item 8 notes on major customers or concentration, forcing a default assumption of low concentration that may mask hidden dependencies. While the engine signals show a robust financial fortress with an Altman Z of 4.88 and positive gross margin momentum (+38.83 bps QoQ), the lack of backlog or deferred revenue growth evidence (only +6.43% QoQ) in the text prevents confirming the S-curve ramp narrative. The 4.76% YoY share count growth is manageable and not flagged as a dilution kill, but without visible RPO |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
+## Stage 5: Live Signal Telemetry (2026-12-01)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MKSI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -1.23 | 69.22% | 1.77 | 0.2222 | 10.72% | None | 0.0 |
+| -64.41 | 49.55% | 1.77 | 0.1402 | 11.2% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $383.58 sits 85% above current price $207.01 for AEIS (12 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on AEIS surged to 45% of volume, well above its 20-day avg of 19%
-- **[medium] `price_sentiment_divergence`:** AEIS price up 5.1% with lower than average volume (455.65K vs 645.22K average, 0.7x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $383.58 sits 75% above current price $218.61 for AEIS (12 analysts)
+- **[medium] `sentiment_price_divergence`:** AEIS sentiment reads bearish (-0.60) while the share price rose 5.6% on Nov 30
+- **[medium] `options_skew_extreme`:** AEIS 25-delta skew steepened to the 96th percentile of its 1-year range: demand for downside protection is unusually strong.
 <!-- STAGE5_END -->

@@ -7,30 +7,32 @@ net_score: -44.05
 quant_composite_score: 27.98
 market_cap: 8957742549.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -3.8
-s5_sv_pct: 64.34
+s5_d30: -4.01
+s5_sv_pct: 68.02
 s5_dtc: 1.74
-s5_pc_vol: 9.079
-s5_em_5d_pct: 13.2
-s5_div: 0.317
+s5_pc_vol: 1.608
+s5_em_5d_pct: 14.16
+s5_div: 0.632
 s5_wc_mat: 0.256
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: c70e44e765079cd75755b67b3c16f57d2b615a4517a9e8d794ff0861b643c3fb
+- gate/approved
+- liquidity/thin_risk
+- signal/sympathy_lag
+wiki_state_hash: 491c50241dd72e17ab560aa32c701cf3740e29f7c8362ec52ad5a0d5830af40f
 ---
 
 # Quantinuum Inc. Class A Common Stock (QNT)
@@ -44,21 +46,20 @@ wiki_state_hash: c70e44e765079cd75755b67b3c16f57d2b615a4517a9e8d794ff0861b643c3f
 | Net Score / Quant Composite | -44.05 / 27.98 |
 | Market Cap | $8.96B (Sweet Spot $2B-$80B: Yes) |
 | Price | 34.02 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.403 / 0.805 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8520 / 1.4148 / 0.602 |
-| Primary 0.45d Spread / OI / DTE | 64.46% / 2 / 46 |
-| 25d Skew Norm / 5d Delta | -0.0481 / N/A |
-| 25d Call Wing (Spread / OI) | 64.62% / 392.0 |
-| 25d Put Wing (Spread / OI) | 68.29% / 12.0 |
-| Risk Note |  | convexity_gate: spread 64.5%; OI 2 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9119 / 1.3892 / 0.656 |
+| Primary 0.45d Spread / OI / DTE | 13.33% / 262 / 45 |
+| 25d Skew Norm / 5d Delta | -0.0081 / N/A |
+| 25d Call Wing (Spread / OI) | 36.36% / 414.0 |
+| 25d Put Wing (Spread / OI) | 63.64% / 20.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -66,16 +67,17 @@ wiki_state_hash: c70e44e765079cd75755b67b3c16f57d2b615a4517a9e8d794ff0861b643c3f
 - Constituent ETFs: QTUM (0.99%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-01)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[IONQ]], [[QBTS]], [[QUBT]], [[RGTI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -3.8 | 64.34% | 1.74 | 9.0786 | 13.2% | 0.3171 | 0.256 |
+| -4.01 | 68.02% | 1.74 | 1.6084 | 14.16% | 0.6318 | 0.256 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[RGTI]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $71.15 sits 109% above current price $34.02 for QNT (13 analysts)
-- **[medium] `price_sentiment_divergence`:** QNT price up 4.7% with lower than average volume (1.48M vs 2.79M average, 0.5x), weak move that may not be sustainable
-- **[medium] `analyst_called_it`:** QNT fell 20.7% over the 5 sessions to Nov 16. Jefferies cut its price target to $85 on Aug 12, 89 days before the move began. Of the 6 firms that published a price target on QNT in the 90 days before the move, 3 had revised downward, 0 had revised upward and 3 left targets unchanged.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $71.15 sits 92% above current price $36.95 for QNT (13 analysts)
+- **[medium] `sentiment_anomaly`:** QNT showing significant sentiment anomaly: -1.00 (3.1σ below its recent baseline)
+- **[high] `sentiment_3std_deviation`:** QNT Sentiment is significantly below, 4.0 standard deviations below baseline (current: -1.00, baseline: 0.32)
 <!-- STAGE5_END -->

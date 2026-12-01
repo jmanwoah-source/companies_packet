@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 53148ae495ea82032588c7bd2480fa2578e05294c56a4a7d8b90b4400db223c6
+wiki_state_hash: 257709d50c07649e4a7ab711b840964becb27cbe9ce3b2f3831d5c62e6bea3aa
 ---
 
 # Sociedad Química y Minera de Chile S.A. (SQM)
@@ -45,16 +45,16 @@ wiki_state_hash: 53148ae495ea82032588c7bd2480fa2578e05294c56a4a7d8b90b4400db223c
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.4776 / 0.4984 / 0.958 |
-| Primary 0.45d Spread / OI / DTE | 169.89% / 30 / 46 |
-| 25d Skew Norm / 5d Delta | -0.5676 / N/A |
-| 25d Call Wing (Spread / OI) | 187.50% / 27.0 |
-| 25d Put Wing (Spread / OI) | 26.67% / 9.0 |
-| Risk Note |  | convexity_gate: spread 169.9%; OI 30 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4593 / 0.4798 / 0.957 |
+| Primary 0.45d Spread / OI / DTE | 120.00% / 30 / 45 |
+| 25d Skew Norm / 5d Delta | -0.0379 / N/A |
+| 25d Call Wing (Spread / OI) | 112.20% / 64.0 |
+| 25d Put Wing (Spread / OI) | 157.89% / 10.0 |
+| Risk Note |  | convexity_gate: spread 120.0%; OI 30 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-17 (days: -13, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-17 (days: -14, tag: CLEAN_WINDOW)
 - Constituent ETFs: REMX (8.76%)
 
 <!-- STAGE5_START -->

@@ -3,8 +3,8 @@ ticker: SLAB
 name: "Silicon Laboratories Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -58.84
-quant_composite_score: 20.58
+net_score: -56.05
+quant_composite_score: 21.98
 market_cap: 7389269895.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -4.01
-s5_sv_pct: 53.2
+s5_action: "VETO_SQUEEZE"
+s5_d30: 4.01
+s5_sv_pct: 47.6
 s5_dtc: 4.42
-s5_pc_vol: 9.333
-s5_em_5d_pct: 1.52
-s5_div: -0.7
+s5_pc_vol: 1.167
+s5_em_5d_pct: 1.38
+s5_div: -0.428
 s5_wc_mat: 0.0
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,7 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 19e31ef93bb74310e45bb999437956adf7ad11e763180a054241fd72798e7d76
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: ddcd3f46f124bd99d87dbba5ca7464cbb62bbd3ad10f4cd0fc4cf09aa7297dea
 ---
 
 # Silicon Laboratories Inc. (SLAB)
@@ -41,12 +43,12 @@ wiki_state_hash: 19e31ef93bb74310e45bb999437956adf7ad11e763180a054241fd72798e7d7
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -58.84 / 20.58 |
+| Net Score / Quant Composite | -56.05 / 21.98 |
 | Market Cap | $7.39B (Sweet Spot $2B-$80B: Yes) |
 | Price | 221.34 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.201 / 0.775 |
+| Bull / Bear Edge | 0.236 / 0.775 |
 
 ## 45-DTE Options Surface
 
@@ -62,17 +64,17 @@ wiki_state_hash: 19e31ef93bb74310e45bb999437956adf7ad11e763180a054241fd72798e7d7
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-10 (days: -20, tag: CLEAN_WINDOW)
+- Earnings: None scheduled in window
 - Constituent ETFs: XSD (3.31%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-01)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[MCHP]], [[ON]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 53.2% | 4.42 | 9.3333 | 1.52% | -0.7 | 0.0 |
+| 4.01 | 47.6% | 4.42 | 1.1667 | 1.38% | -0.4278 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `short_interest_spike`:** Short interest in SLAB rose 30% to 2.22M shares (6.8% of float, ~4.4 days to cover)

@@ -3,26 +3,26 @@ ticker: MPWR
 name: "Monolithic Power Systems, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -6.77
-quant_composite_score: 46.62
+net_score: 3.53
+quant_composite_score: 51.77
 market_cap: 61692495360.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -29.37
-s5_sv_pct: 39.98
+s5_d30: -17.52
+s5_sv_pct: 49.34
 s5_dtc: 1.25
-s5_pc_vol: 1.528
-s5_em_5d_pct: 10.38
-s5_div: 0.094
+s5_pc_vol: 1.115
+s5_em_5d_pct: 10.17
+s5_div: 0.047
 s5_wc_mat: 0.0
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/semi_subsystems
 - etf/smh
@@ -30,10 +30,10 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
+- gate/approved
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 17f208c272b51a9d2e0ce3d28dc8d737e34c5a3b023db5f7e1767cdcf4c493de
+wiki_state_hash: 673e1576111b4c1a199213033716966d6ef0f5732521f149332bd4d998b46a50
 ---
 
 # Monolithic Power Systems, Inc. (MPWR)
@@ -44,24 +44,23 @@ wiki_state_hash: 17f208c272b51a9d2e0ce3d28dc8d737e34c5a3b023db5f7e1767cdcf4c493d
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -6.77 / 46.62 |
+| Net Score / Quant Composite | 3.53 / 51.77 |
 | Market Cap | $61.69B (Sweet Spot $2B-$80B: Yes) |
 | Price | 1265.02 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.497 / 0.554 |
+| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.584 / 0.554 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6620 / 1.1370 / 0.582 |
-| Primary 0.45d Spread / OI / DTE | 13.95% / 62 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0988 / N/A |
-| 25d Call Wing (Spread / OI) | 35.56% / 12.0 |
-| 25d Put Wing (Spread / OI) | 22.78% / 134.0 |
-| Risk Note |  | convexity_gate: OI 62 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6090 / 1.2411 / 0.491 |
+| Primary 0.45d Spread / OI / DTE | 6.51% / 576 / 45 |
+| 25d Skew Norm / 5d Delta | 0.1120 / N/A |
+| 25d Call Wing (Spread / OI) | 26.38% / 64.0 |
+| 25d Put Wing (Spread / OI) | 15.17% / 88.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -79,16 +78,16 @@ wiki_state_hash: 17f208c272b51a9d2e0ce3d28dc8d737e34c5a3b023db5f7e1767cdcf4c493d
 | Tribunal Summary | While the balance sheet is fortress-like with an Altman Z of 11.83 and minimal debt, the company has admitted to a material weakness in internal controls, necessitating a restatement of the prior year and three quarters of the current year. This restatement, driven by an error in accounting for foreign tax incentives, introduces significant legal, regulatory, and reputational risk that could depress valuation multiples. The risk factors highlight heavy dependence on Asia and China, exposing the company to geopolitical and supply chain shocks that are outside its control. Although margins are i |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
+## Stage 5: Live Signal Telemetry (2026-12-01)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ON]], [[POWI]], [[TXN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -29.37 | 39.98% | 1.25 | 1.5284 | 10.38% | 0.0943 | 0.0 |
+| -17.52 | 49.34% | 1.25 | 1.1152 | 10.17% | 0.0466 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $1831.36 sits 44% above current price $1265.02 for MPWR (14 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $1831.36 sits 39% above current price $1315.85 for MPWR (14 analysts)
+- **[medium] `sentiment_price_divergence`:** MPWR sentiment reads bearish (-0.14) while the share price rose 4.0% on Nov 30
 - **[medium] `options_skew_extreme`:** MPWR 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `price_sentiment_divergence`:** MPWR price up 5.9% with lower than average volume (585.54K vs 1.05M average, 0.6x), weak move that may not be sustainable
 <!-- STAGE5_END -->

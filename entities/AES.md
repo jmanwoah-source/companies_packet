@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 9.54
-s5_sv_pct: 13.62
+s5_d30: 0.0
+s5_sv_pct: 27.98
 s5_dtc: 3.45
-s5_pc_vol: 7.495
-s5_em_5d_pct: 13.61
-s5_div: 0.041
+s5_pc_vol: 1.165
+s5_em_5d_pct: 11.89
+s5_div: -0.018
 s5_wc_mat: 0.0
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -66,16 +66,16 @@ wiki_state_hash: 224a90ef163e39a41fe19adc47e8407090697265ffb3b986ee7b86f0f09c1c5
 - Constituent ETFs: GRID (0.05%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
+## Stage 5: Live Signal Telemetry (2026-12-01)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 9.54 | 13.62% | 3.45 | 7.4953 | 13.61% | 0.0407 | 0.0 |
+| 0.0 | 27.98% | 3.45 | 1.1646 | 11.89% | -0.0178 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `options_oi_wall_concentration`:** AES has a large put open-interest wall at the $15 strike for 2026-12-18: 18,343 contracts, 19% of all put open interest. Large walls often act as reference levels into expiry.
+- **[medium] `volume_drop_anomaly`:** AES shows unusual volume drop: 6.76M vs 17.06M average (0.4x normal), indicating decreased interest or consolidation phase
 - **[medium] `options_pc_ratio_extreme`:** AES put/call volume ratio reached the 98th percentile of its 1-year range (7.50): put activity is unusually heavy relative to this stock's own history.
-- **[medium] `options_oi_wall_concentration`:** AES has a large put open-interest wall at the $15 strike for 2026-12-18: 16,708 contracts, 18% of all put open interest. Large walls often act as reference levels into expiry.
-- **[high] `volume_drop_anomaly`:** AES shows unusual volume drop: 4.09M vs 17.01M average (0.2x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

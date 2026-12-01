@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -7.46
-s5_sv_pct: 30.97
+s5_d30: -1.67
+s5_sv_pct: 44.45
 s5_dtc: 1.44
-s5_pc_vol: 0.742
-s5_em_5d_pct: 10.38
-s5_div: 0.067
+s5_pc_vol: 0.883
+s5_em_5d_pct: 9.62
+s5_div: 0.054
 s5_wc_mat: 0.0
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/energy_materials
 - mcap/large
@@ -31,7 +31,7 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 31a3ac32c13d26d73401b701f815e76d1b0ce0c0fa931d5db6e835fb3f401a41
+wiki_state_hash: c9469be9f4a39ef1fc1b0cdb8d69bce6d638fa5b9542d761e936fa6488f49ef5
 ---
 
 # Vertiv Holdings Co (VRT)
@@ -54,11 +54,11 @@ wiki_state_hash: 31a3ac32c13d26d73401b701f815e76d1b0ce0c0fa931d5db6e835fb3f401a4
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6512 / 1.2713 / 0.512 |
-| Primary 0.45d Spread / OI / DTE | 5.56% / 1401 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1367 / N/A |
-| 25d Call Wing (Spread / OI) | 8.70% / 1458.0 |
-| 25d Put Wing (Spread / OI) | 7.23% / 1417.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6127 / 1.1499 / 0.533 |
+| Primary 0.45d Spread / OI / DTE | 4.43% / 1343 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0854 / N/A |
+| 25d Call Wing (Spread / OI) | 8.22% / 2352.0 |
+| 25d Put Wing (Spread / OI) | 7.12% / 8406.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -66,16 +66,16 @@ wiki_state_hash: 31a3ac32c13d26d73401b701f815e76d1b0ce0c0fa931d5db6e835fb3f401a4
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
+## Stage 5: Live Signal Telemetry (2026-12-01)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ETN]], [[FPS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -7.46 | 30.97% | 1.44 | 0.7424 | 10.38% | 0.0668 | 0.0 |
+| -1.67 | 44.45% | 1.44 | 0.8827 | 9.62% | 0.0537 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $326.89 sits 82% above current price $178.71 for VRT (30 analysts)
-- **[medium] `price_sentiment_divergence`:** VRT price up 3.1% with lower than average volume (3.61M vs 6.87M average, 0.5x), weak move that may not be sustainable
-- **[medium] `options_skew_extreme`:** VRT 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $326.89 sits 74% above current price $187.74 for VRT (30 analysts)
+- **[medium] `options_skew_extreme`:** VRT 25-delta skew steepened to the 95th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[high] `sentiment_3std_deviation`:** VRT Sentiment is significantly below, 4.6 standard deviations below baseline (current: -0.67, baseline: 0.31)
 <!-- STAGE5_END -->

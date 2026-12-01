@@ -10,19 +10,19 @@ execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.01
-s5_sv_pct: 32.64
+s5_d30: 8.03
+s5_sv_pct: 37.01
 s5_dtc: 6.23
-s5_pc_vol: 0.159
-s5_em_5d_pct: 11.96
-s5_div: 0.321
+s5_pc_vol: 0.45
+s5_em_5d_pct: 11.75
+s5_div: 0.441
 s5_wc_mat: 0.734
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/energy_materials
 - etf/ura
@@ -30,10 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/approved
-- liquidity/thin_risk
-- signal/retail_crowded
+- liquidity/tight
 - signal/filing_risk
-wiki_state_hash: 0f0d95150c0bdab652cce3454481d24148cc3c6923b87035cac179aace5e94b7
+wiki_state_hash: 43db76fa1f438affb79e62f50dc882c76974ee0c9331edc28cdb95f4c736146d
 ---
 
 # Uranium Energy Corp. (UEC)
@@ -48,7 +47,7 @@ wiki_state_hash: 0f0d95150c0bdab652cce3454481d24148cc3c6923b87035cac179aace5e94b
 | Market Cap | $2.96B (Sweet Spot $2B-$80B: Yes) |
 | Price | 5.98 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.761 / 0.453 |
 
 ## 45-DTE Options Surface
@@ -56,28 +55,28 @@ wiki_state_hash: 0f0d95150c0bdab652cce3454481d24148cc3c6923b87035cac179aace5e94b
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8183 / 0.9628 / 0.850 |
-| Primary 0.45d Spread / OI / DTE | 13.95% / 6049 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0749 / N/A |
-| 25d Call Wing (Spread / OI) | 28.57% / 2813.0 |
-| 25d Put Wing (Spread / OI) | 9.52% / 1526.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7717 / 0.9243 / 0.835 |
+| Primary 0.45d Spread / OI / DTE | 6.32% / 6198 / 45 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 23.26% / 3542.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-09 (days: 9, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2026-12-09 (days: 8, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: URA (4.09%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
+## Stage 5: Live Signal Telemetry (2026-12-01)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 32.64% | 6.23 | 0.159 | 11.96% | 0.3207 | 0.734 |
+| 8.03 | 37.01% | 6.23 | 0.4498 | 11.75% | 0.4412 | 0.734 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $15.66 sits 161% above current price $5.98 for UEC (11 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $15.66 sits 153% above current price $6.18 for UEC (11 analysts)
 - **[medium] `options_pc_ratio_extreme`:** UEC put/call volume ratio fell to the 4th percentile of its 1-year range (0.16): call activity is unusually dominant relative to this stock's own history.
 - **[medium] `price_sentiment_divergence`:** UEC price up 5.1% with lower than average volume (6.48M vs 9.70M average, 0.7x), weak move that may not be sustainable
 

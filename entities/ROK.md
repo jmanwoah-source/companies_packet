@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -10.44
-s5_sv_pct: 69.57
+s5_d30: -8.89
+s5_sv_pct: 69.5
 s5_dtc: 2.4
-s5_pc_vol: 3.976
-s5_em_5d_pct: 4.61
-s5_div: 0.159
+s5_pc_vol: 5.056
+s5_em_5d_pct: 4.4
+s5_div: -0.08
 s5_wc_mat: 0.294
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -31,7 +31,8 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 9308eba5c1d90310f5f60fcb877431613d476ebbe38123affbeede7360d40286
+- signal/sympathy_lag
+wiki_state_hash: 714446d1dded5328e7f005317b111ae595c4aaebfa04f242d59319c226d5398c
 ---
 
 # Rockwell Automation, Inc. (ROK)
@@ -54,12 +55,12 @@ wiki_state_hash: 9308eba5c1d90310f5f60fcb877431613d476ebbe38123affbeede7360d4028
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3276 / 0.6987 / 0.469 |
-| Primary 0.45d Spread / OI / DTE | 23.44% / 22 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0723 / N/A |
-| 25d Call Wing (Spread / OI) | 58.62% / 30.0 |
-| 25d Put Wing (Spread / OI) | 21.92% / 73.0 |
-| Risk Note |  | convexity_gate: spread 23.4%; OI 22 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3037 / 0.6875 / 0.442 |
+| Primary 0.45d Spread / OI / DTE | 19.76% / 23 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0863 / N/A |
+| 25d Call Wing (Spread / OI) | 29.51% / 72.0 |
+| 25d Put Wing (Spread / OI) | 22.56% / 350.0 |
+| Risk Note |  | convexity_gate: spread 19.8%; OI 23 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,13 +68,14 @@ wiki_state_hash: 9308eba5c1d90310f5f60fcb877431613d476ebbe38123affbeede7360d4028
 - Constituent ETFs: ROBO (1.82%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-01)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[EMR]], [[ETN]], [[HON]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -10.44 | 69.57% | 2.4 | 3.9756 | 4.61% | 0.1593 | 0.294 |
+| -8.89 | 69.5% | 2.4 | 5.0563 | 4.4% | -0.08 | 0.294 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[HON]]
 
 ### PRO Anomalies
 - **[medium] `price_sentiment_divergence`:** ROK price up 2.4% with lower than average volume (520.70K vs 1.04M average, 0.5x), weak move that may not be sustainable

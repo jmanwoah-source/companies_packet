@@ -3,8 +3,8 @@ ticker: SAIC
 name: "Science Applications International Corporation"
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 40.11
-quant_composite_score: 70.05
+net_score: 37.59
+quant_composite_score: 68.8
 market_cap: 6335760365.0
 execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_earnings
-wiki_state_hash: 572f3d66e7e2fe3a56e6897bce30d5f37c09fa8c9542437c49db053ccffd4039
+wiki_state_hash: fe687e878d6ff93df38443c5a14bdf144771b9e7fe2e45c7ebb851152621c1e5
 ---
 
 # Science Applications International Corporation (SAIC)
@@ -33,28 +33,28 @@ wiki_state_hash: 572f3d66e7e2fe3a56e6897bce30d5f37c09fa8c9542437c49db053ccffd403
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 40.11 / 70.05 |
+| Net Score / Quant Composite | 37.59 / 68.80 |
 | Market Cap | $6.34B (Sweet Spot $2B-$80B: Yes) |
 | Price | 151.22 |
 | Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.529 / 0.168 |
+| Bull / Bear Edge | 0.504 / 0.168 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4703 / 0.2269 / 2.072 |
-| Primary 0.45d Spread / OI / DTE | 48.18% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0147 / N/A |
-| 25d Call Wing (Spread / OI) | 101.75% / 8.0 |
-| 25d Put Wing (Spread / OI) | 79.07% / 0.0 |
-| Risk Note |  | convexity_gate: spread 48.2%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4526 / 0.2579 / 1.755 |
+| Primary 0.45d Spread / OI / DTE | 39.39% / 0 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0532 / N/A |
+| 25d Call Wing (Spread / OI) | 111.41% / 0.0 |
+| 25d Put Wing (Spread / OI) | 85.71% / 0.0 |
+| Risk Note |  | convexity_gate: spread 39.4%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: 3, tag: EARNINGS_BINARY_AVOID)
+- Earnings: 2026-12-03 (days: 2, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: JEDI (1.57%)
 
 ## Adversarial Red Team

@@ -15,22 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.01
-s5_sv_pct: 77.24
+s5_d30: -14.45
+s5_sv_pct: 73.34
 s5_dtc: 4.68
-s5_pc_vol: 0.488
-s5_em_5d_pct: 14.23
-s5_div: 0.286
+s5_pc_vol: 0.375
+s5_em_5d_pct: 12.85
+s5_div: 0.531
 s5_wc_mat: null
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/defense
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- signal/retail_crowded
-wiki_state_hash: 84e90fd44f7078aa07cc3b0ee3d75e3a2af5c063714a768aa609c18a49216254
+wiki_state_hash: ee45987ebb18a3759b7b6202a5191e53e616f928a7b8e3e1f50739f6ecf945c9
 ---
 
 # BETA Technologies, Inc. (BETA)
@@ -53,12 +52,12 @@ wiki_state_hash: 84e90fd44f7078aa07cc3b0ee3d75e3a2af5c063714a768aa609c18a4921625
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9280 / 1.0802 / 0.859 |
-| Primary 0.45d Spread / OI / DTE | 26.87% / 351 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0920 / N/A |
-| 25d Call Wing (Spread / OI) | 61.54% / 3.0 |
-| 25d Put Wing (Spread / OI) | 70.00% / 303.0 |
-| Risk Note |  | convexity_gate: spread 26.9% |
+| IV 45d / RV 20d / Vol Ratio | 0.9101 / 1.1302 / 0.805 |
+| Primary 0.45d Spread / OI / DTE | 55.74% / 4 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0685 / N/A |
+| 25d Call Wing (Spread / OI) | 66.67% / 3.0 |
+| 25d Put Wing (Spread / OI) | 32.56% / 16.0 |
+| Risk Note |  | convexity_gate: spread 55.7%; OI 4 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -66,16 +65,16 @@ wiki_state_hash: 84e90fd44f7078aa07cc3b0ee3d75e3a2af5c063714a768aa609c18a4921625
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
+## Stage 5: Live Signal Telemetry (2026-12-01)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ACHR]], [[JOBY]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 77.24% | 4.68 | 0.4885 | 14.23% | 0.286 | None |
+| -14.45 | 73.34% | 4.68 | 0.3747 | 12.85% | 0.5308 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $31.33 sits 82% above current price $17.16 for BETA (9 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $31.33 sits 73% above current price $18.08 for BETA (9 analysts)
 - **[medium] `price_sentiment_divergence`:** BETA price up 4.6% with significantly lower volume (880.08K vs 2.62M average, 0.3x), weak move that may not be sustainable
 - **[medium] `volume_drop_anomaly`:** BETA shows unusual volume drop: 880.08K vs 2.62M average (0.3x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

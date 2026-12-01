@@ -15,20 +15,20 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 8.03
-s5_sv_pct: 32.02
+s5_d30: -34.49
+s5_sv_pct: 38.31
 s5_dtc: 3.27
-s5_pc_vol: 0.245
-s5_em_5d_pct: 16.7
+s5_pc_vol: 0.018
+s5_em_5d_pct: 17.59
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/ai_infra
 - mcap/small
 - tier/watchlist
 - gate/note_low_liq
-wiki_state_hash: 7b939e71a8df17ef3178685dcacf978f5c53fa9e7a08d034dde59229a7b230c2
+wiki_state_hash: 652a6110085b458a60e333771b3870d5ed5c9e43744c894a757460fe13c58157
 ---
 
 # Quantum Corporation (QMCO)
@@ -51,12 +51,12 @@ wiki_state_hash: 7b939e71a8df17ef3178685dcacf978f5c53fa9e7a08d034dde59229a7b230c
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.2696 / 1.6013 / 0.793 |
-| Primary 0.45d Spread / OI / DTE | 155.56% / 1 / 46 |
-| 25d Skew Norm / 5d Delta | 0.3032 / N/A |
-| 25d Call Wing (Spread / OI) | 185.19% / 0.0 |
-| 25d Put Wing (Spread / OI) | 182.09% / 0.0 |
-| Risk Note |  | convexity_gate: spread 155.6%; OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 1.3469 / 1.5624 / 0.862 |
+| Primary 0.45d Spread / OI / DTE | 150.68% / 1 / 45 |
+| 25d Skew Norm / 5d Delta | 0.3055 / N/A |
+| 25d Call Wing (Spread / OI) | 184.00% / 0.0 |
+| 25d Put Wing (Spread / OI) | 171.83% / 0.0 |
+| Risk Note |  | convexity_gate: spread 150.7%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -64,16 +64,16 @@ wiki_state_hash: 7b939e71a8df17ef3178685dcacf978f5c53fa9e7a08d034dde59229a7b230c
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
+## Stage 5: Live Signal Telemetry (2026-12-01)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[NTAP]], [[P]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 8.03 | 32.02% | 3.27 | 0.2449 | 16.7% | None | None |
+| -34.49 | 38.31% | 3.27 | 0.0176 | 17.59% | None | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $29.33 sits 119% above current price $13.36 for QMCO (3 analysts)
+- **[medium] `analyst_called_it`:** QMCO rose 21.3% over the 5 sessions to Nov 30. Jacob Stephan at Lake Street raised its price target to $29 on Sep 14, 67 days before the move began. Of the 2 firms that published a price target on QMCO in the 90 days before the move, 1 had revised upward, 0 had revised downward and 1 left targets unchanged.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $29.33 sits 110% above current price $13.93 for QMCO (3 analysts)
 - **[medium] `price_sentiment_divergence`:** QMCO price up 10.5% with significantly lower volume (504.39K vs 1.46M average, 0.3x), weak move that may not be sustainable
-- **[medium] `volume_drop_anomaly`:** QMCO shows unusual volume drop: 504.39K vs 1.46M average (0.3x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

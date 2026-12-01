@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -22.65
-s5_sv_pct: 42.76
+s5_d30: 4.19
+s5_sv_pct: 68.42
 s5_dtc: 2.72
-s5_pc_vol: 0.388
-s5_em_5d_pct: 5.16
+s5_pc_vol: 0.809
+s5_em_5d_pct: 5.02
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/defense
 - etf/shld
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_low_liq
-wiki_state_hash: b60e5cd8221a5bba259c37e2f726934eb61a31c1ee32e9af1e3abadb8648f593
+wiki_state_hash: e4e1d2fd81e90bd0ecda166c42f9f115f3847279cde1777d5bd25c07fc35c4d8
 ---
 
 # Huntington Ingalls Industries, Inc. (HII)
@@ -53,12 +53,12 @@ wiki_state_hash: b60e5cd8221a5bba259c37e2f726934eb61a31c1ee32e9af1e3abadb8648f59
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3364 / 0.5913 / 0.569 |
-| Primary 0.45d Spread / OI / DTE | 26.51% / 4 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0083 / N/A |
-| 25d Call Wing (Spread / OI) | 47.79% / 3.0 |
-| 25d Put Wing (Spread / OI) | 54.95% / 3.0 |
-| Risk Note |  | convexity_gate: spread 26.5%; OI 4 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3387 / 0.3947 / 0.858 |
+| Primary 0.45d Spread / OI / DTE | 26.09% / 6 / 45 |
+| 25d Skew Norm / 5d Delta | -0.0478 / N/A |
+| 25d Call Wing (Spread / OI) | 62.63% / 3.0 |
+| 25d Put Wing (Spread / OI) | 57.14% / 3.0 |
+| Risk Note |  | convexity_gate: spread 26.1%; OI 6 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -77,13 +77,13 @@ wiki_state_hash: b60e5cd8221a5bba259c37e2f726934eb61a31c1ee32e9af1e3abadb8648f59
 | Tribunal Summary | Thesis holds. Defense prime with 100% gov revenue is standard. Key risk is political budget cuts, not operational. Q3 results beat, guidance raised, margins improving. AltmanZ 2.94 is safe. Thin short wing is a liquidity risk, not a fundamental kill. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
+## Stage 5: Live Signal Telemetry (2026-12-01)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[GD]], [[LMT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -22.65 | 42.76% | 2.72 | 0.3878 | 5.16% | None | 0.0 |
+| 4.19 | 68.42% | 2.72 | 0.8095 | 5.02% | None | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `volume_drop_anomaly`:** HII shows unusual volume drop: 165.33K vs 374.16K average (0.4x normal), indicating decreased interest or consolidation phase

@@ -3,14 +3,14 @@ ticker: VOYG
 name: "Voyager Technologies, Inc."
 pillar: DEFENSE
 tier: MIRAGE_SHORT
-net_score: -84.41
-quant_composite_score: 7.8
+net_score: -85.81
+quant_composite_score: 7.1
 market_cap: 1094119285.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -20,9 +20,8 @@ tags:
 - etf/shld
 - mcap/small
 - tier/mirage_short
-- gate/approved
-- liquidity/thin_risk
-wiki_state_hash: ce3469358c688e897cb59fd1b36172b6b67d3f03f95dc2124adc875ea5e5d0b2
+- gate/note_low_liq
+wiki_state_hash: 00ca719ec5b086e51bc17af19018089aa8d282e0e8d90a3d1603ea3eb4ebed92
 ---
 
 # Voyager Technologies, Inc. (VOYG)
@@ -33,23 +32,24 @@ wiki_state_hash: ce3469358c688e897cb59fd1b36172b6b67d3f03f95dc2124adc875ea5e5d0b
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -84.41 / 7.80 |
+| Net Score / Quant Composite | -85.81 / 7.10 |
 | Market Cap | $1.09B (Sweet Spot $2B-$80B: No) |
 | Price | 19.42 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.097 / 1.147 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.054 / 1.147 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9952 / 1.3498 / 0.737 |
-| Primary 0.45d Spread / OI / DTE | 17.82% / 145 / 46 |
-| 25d Skew Norm / 5d Delta | -0.0282 / N/A |
-| 25d Call Wing (Spread / OI) | 82.35% / 7.0 |
-| 25d Put Wing (Spread / OI) | 76.92% / 100.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9404 / 1.3314 / 0.706 |
+| Primary 0.45d Spread / OI / DTE | 48.65% / 94 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0649 / N/A |
+| 25d Call Wing (Spread / OI) | 70.97% / 7.0 |
+| 25d Put Wing (Spread / OI) | 28.57% / 1163.0 |
+| Risk Note |  | convexity_gate: spread 48.6%; OI 94 < 100 |
 
 ## Catalyst & Constituent ETFs
 

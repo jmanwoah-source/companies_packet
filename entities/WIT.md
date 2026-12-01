@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 46.33
+s5_action: "VETO_SQUEEZE"
+s5_d30: 17.23
+s5_sv_pct: 58.67
 s5_dtc: 11.04
-s5_pc_vol: 0.0
-s5_em_5d_pct: 10.1
-s5_div: -0.064
+s5_pc_vol: 0.25
+s5_em_5d_pct: 11.41
+s5_div: -0.08
 s5_wc_mat: null
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -30,7 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: ef6f34b25bc0f1b65af91f5ccc14b62965e029eb6ebe874f54949b27d15a9b5c
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: 6d388c93469249ae9349829ea3150bd870bce973120b7b98549a9339173db7dd
 ---
 
 # Wipro Limited (WIT)
@@ -62,20 +64,20 @@ wiki_state_hash: ef6f34b25bc0f1b65af91f5ccc14b62965e029eb6ebe874f54949b27d15a9b5
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-15 (days: 46, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-15 (days: 45, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.56%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-01)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 46.33% | 11.04 | 0.0 | 10.1% | -0.0639 | None |
+| 17.23 | 58.67% | 11.04 | 0.25 | 11.41% | -0.0798 | None |
 
 ### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** WIT sentiment reads bullish (0.67) while the share price fell 0.5% on Nov 30
 - **[medium] `sentiment_price_divergence`:** WIT sentiment reads bearish (-0.50) while the share price rose 1.8% on Nov 27
 - **[medium] `mention_anomaly`:** WIT experiencing significant mention volume spike: 33 mentions (2.1σ above its recent baseline)
-- **[high] `company_kpi_trend`:** WIT: Large Deal Bookings TCV (deals of $30M or more, USD) down 76.4% year over year, Q2 FY2026 to Q2 FY2027 (unfavorable)
 <!-- STAGE5_END -->

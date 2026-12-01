@@ -1,11 +1,11 @@
 ---
 tags:
 - hub/macro_regime
-asof: 2026-11-30
+asof: 2026-12-01
 ---
-# Macro Regime & Tape Filter (2026-11-30)
-- **Market Mood:** `34.5` (**Anxiety**) | **Fed:** `0.029` | **AI:** `0.136`
-- **Breadth:** Net `42.81` | Bullish Mentions `69.02%` | Dispersion `0.3518`
+# Macro Regime & Tape Filter (2026-12-01)
+- **Market Mood:** `42.7` (**Anxiety**) | **Fed:** `0.025` | **AI:** `0.164`
+- **Breadth:** Net `47.58` | Bullish Mentions `74.63%` | Dispersion `0.3702`
 
 ## Signal Hubs
 - [[HUB_SIGNAL_A_PLUS_LONG]] | [[HUB_SIGNAL_CLEAN_SHORT]] | [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
@@ -13,32 +13,35 @@ asof: 2026-11-30
 ## GICS Sector Tone vs. Market
 | Sector | Consensus vs Market |
 |---|---:|
-| Health Care | +0.21 |
-| Consumer Staples | +0.12 |
-| Consumer Discretionary | +0.10 |
-| Energy | +0.09 |
-| Real Estate | +0.09 |
-| Materials | +0.04 |
-| Industrials | +0.03 |
-| Financials | -0.01 |
-| Communication Services | -0.03 |
-| Information Technology | -0.12 |
-| Utilities | -0.17 |
+| Energy | +0.13 |
+| Health Care | +0.12 |
+| Consumer Staples | +0.08 |
+| Consumer Discretionary | +0.07 |
+| Materials | +0.06 |
+| Industrials | +0.00 |
+| Real Estate | +0.00 |
+| Financials | -0.05 |
+| Information Technology | -0.05 |
+| Communication Services | -0.08 |
+| Utilities | -0.09 |
 
 ## 7-Layer Macro Friction (2026-12-01)
-- **Regime:** `RETAIL_CAPITULATION_SNAPBACK` | **Friction Score:** `-23.79`
+- **Regime:** `CREDIT_STRESS_DENIAL` | **Friction Score:** `-18.67`
 - **30-60 DTE Directive:** `DEBIT_SPREAD_45D_ONLY (cap vega / event-vol guard)`
-- **Fast Referees:** `VIX/VIX3M=0.9474` | `HYG-IEF=0.52%` | `IWM-SPY=-0.507%` | `UUP=0.0335233%`
-- **Plumbing & Credit Tail:** `CCC OAS=14.09%` (20d `0.82`) | `SOFR-IORB=13.0 bps` | `NetLiq=$5829.76B` (4w `84.21B`) | `Real10Y=2.79%` | `DGS2=4.69%`
+- **Fast Referees:** `VIX/VIX3M=0.9259` | `HYG-IEF=0.9%` | `IWM-SPY=-0.114%` | `UUP=0.268%`
+- **Plumbing & Credit Tail:** `CCC OAS=13.71%` (20d `0.52`) | `SOFR-IORB=13.0 bps` | `NetLiq=$5829.44B` (4w `87.9B`) | `Real10Y=2.78%` | `DGS2=4.74%`
 
 ### Qwen 3.8 Contradiction Brief
-*   **Regime Contradiction:** The "Retail Capitulation Snapback" regime clashes with the Fast Market Referee’s VIX/VIX3M ratio of 0.9474, indicating backwardation and suppressed near-term vol, while the directive mandates a DEBIT_SPREAD_45D_ONLY structure to cap vega against the upcoming Nov 4 Nonfarm Payrolls events.
-*   **Credit Plumbing Stress:** CCC OAS at 14.09 (20d=0.82) and HY_OAS at 3.68 signal widening credit spreads, contradicting the calm retail sentiment (Mood=34.46) and suggesting hidden plumbing stress in the repo market despite the UUP_1d=0.0335233% stability.
-*   **Narrative Divergence:** Retail Sentiment (RetSent=0.0642) and Analyst Sentiment (AnaSent=0.103) are mildly positive, yet the Div=-0.0388 and IWM-SPY_1d=-0.507% show small-cap underperformance, creating a disconnect between the "Snapback" label and the actual market mechanics driven by the NetLiq=$5829.76B liquidity buffer.
+*   **Regime Contradiction:** The `CREDIT_STRESS_DENIAL` regime is structurally undermined by widening CCC OAS (13.71) and elevated HY OAS (3.6), signaling actual credit deterioration despite the `DEBIT_SPREAD_45D_ONLY` directive’s attempt to suppress volatility via capped vega.
+*   **Liquidity Mismatch:** While Fast Market Referees show benign contango (VIX/VIX3M=0.9259) and stable repo plumbing (SOFR-IORB=13.0bps), the slow FRED liquidity net ($5829.44B) masks the fragility in high-yield spreads, creating a false sense of security ahead of the 2026-12-04 NFP events.
+*   **Narrative Disconnect:** Retail sentiment (RetSent=0.1274) and low anxiety (Mood=42.74) contradict the underlying credit stress, as the `ANALYST_SENTIMENT` (AnaSent=0.0394) fails to price in the widening CCC spread (20d=0.52), leaving the desk exposed to a sudden repricing of credit risk.
 
 ### Per-Pillar Friction
 | Pillar | Covered | Avg d30 | Squeeze Vetoes | Crowded |
 |---|---:|---:|---:|---:|
-| AI_INFRA | 2 | 14.0 | 0 | 0 |
-| NEXTGEN_COMPUTE | 1 | 41.38 | 1 | 0 |
-| SEMI_SUBSYSTEMS | 2 | 12.73 | 1 | 0 |
+| AI_INFRA | 33 | 7.89 | 7 | 0 |
+| DEFENSE | 27 | 1.0 | 7 | 1 |
+| ENERGY_MATERIALS | 37 | 0.42 | 8 | 0 |
+| NEXTGEN_COMPUTE | 23 | 9.13 | 9 | 0 |
+| PHYSICAL_AI_ROBOTICS | 14 | -2.67 | 2 | 0 |
+| SEMI_SUBSYSTEMS | 53 | 0.52 | 7 | 2 |

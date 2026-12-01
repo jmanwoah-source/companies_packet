@@ -3,8 +3,8 @@ ticker: ICHR
 name: "Ichor Holdings, Ltd."
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 43.42
-quant_composite_score: 71.71
+net_score: 54.33
+quant_composite_score: 77.17
 market_cap: 981117193.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/emerging_edge
 - gate/note_low_liq
-wiki_state_hash: e2d5d122d6f0a303f16cfc0828e827041a038b95fb01dff7a543bbdb1a3ce7f3
+wiki_state_hash: 919415b52f5bc056297ab211b297a102644878a13cc3f3647970390aa8c2ae90
 ---
 
 # Ichor Holdings, Ltd. (ICHR)
@@ -31,24 +31,24 @@ wiki_state_hash: e2d5d122d6f0a303f16cfc0828e827041a038b95fb01dff7a543bbdb1a3ce7f
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 43.42 / 71.71 |
+| Net Score / Quant Composite | 54.33 / 77.17 |
 | Market Cap | $981.1M (Sweet Spot $2B-$80B: No) |
 | Price | 26.11 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.692 / 0.297 |
+| Bull / Bear Edge | 0.814 / 0.297 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9646 / 1.3602 / 0.709 |
-| Primary 0.45d Spread / OI / DTE | 61.54% / 2 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1032 / N/A |
-| 25d Call Wing (Spread / OI) | 152.94% / 7.0 |
-| 25d Put Wing (Spread / OI) | 80.60% / 41.0 |
-| Risk Note |  | convexity_gate: spread 61.5%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.9185 / 1.4248 / 0.645 |
+| Primary 0.45d Spread / OI / DTE | 34.04% / 1 / 45 |
+| 25d Skew Norm / 5d Delta | 0.1142 / N/A |
+| 25d Call Wing (Spread / OI) | 50.00% / 12.0 |
+| 25d Put Wing (Spread / OI) | 39.08% / 22.0 |
+| Risk Note |  | convexity_gate: spread 34.0%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 

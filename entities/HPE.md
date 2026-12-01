@@ -10,19 +10,19 @@ execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "TIGHT"
+liquidity_tier: "NORMAL"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -4.01
-s5_sv_pct: 33.1
+s5_action: "VETO_SQUEEZE"
+s5_d30: 51.77
+s5_sv_pct: 37.54
 s5_dtc: 2.93
-s5_pc_vol: 0.553
-s5_em_5d_pct: 10.03
-s5_div: 0.075
+s5_pc_vol: 0.332
+s5_em_5d_pct: 9.28
+s5_div: 0.048
 s5_wc_mat: 0.0
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/ai_infra
 - etf/dtcr
@@ -31,10 +31,11 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/approved
-- liquidity/tight
+- liquidity/normal
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 88de0a5078143b68714033385f4782cbe987cd0f33e08b5f37ed37a27fe124eb
+wiki_state_hash: c80c545c517897e8415e9c59cde145577118660a4551529ef9a5092ac1ab6b2d
 ---
 
 # Hewlett Packard Enterprise Company (HPE)
@@ -49,7 +50,7 @@ wiki_state_hash: 88de0a5078143b68714033385f4782cbe987cd0f33e08b5f37ed37a27fe124e
 | Market Cap | $56.27B (Sweet Spot $2B-$80B: Yes) |
 | Price | 42.76 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
+| Liquidity Tier / Short Wing | NORMAL / OK |
 | Bull / Bear Edge | 0.832 / 0.423 |
 
 ## 45-DTE Options Surface
@@ -57,29 +58,28 @@ wiki_state_hash: 88de0a5078143b68714033385f4782cbe987cd0f33e08b5f37ed37a27fe124e
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5964 / 0.9449 / 0.631 |
-| Primary 0.45d Spread / OI / DTE | 6.02% / 443 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1345 / N/A |
-| 25d Call Wing (Spread / OI) | 11.76% / 2746.0 |
-| 25d Put Wing (Spread / OI) | 11.41% / 2266.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.5736 / 1.1827 / 0.485 |
+| Primary 0.45d Spread / OI / DTE | 10.06% / 4003 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0975 / N/A |
+| 25d Call Wing (Spread / OI) | 7.79% / 4372.0 |
+| 25d Put Wing (Spread / OI) | 14.48% / 789.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -7, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-11-23 (days: -8, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: DTCR (2.13%), QTUM (1.35%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-01)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[ANET]], [[DELL]], [[SMCI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 33.1% | 2.93 | 0.5533 | 10.03% | 0.0749 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[DELL]]
+| 51.77 | 37.54% | 2.93 | 0.3324 | 9.28% | 0.0483 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $65.82 sits 53% above current price $42.76 for HPE (21 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $65.82 sits 47% above current price $44.65 for HPE (21 analysts)
+- **[medium] `analyst_rating_acceleration`:** 3 analyst rating actions on HPE in the last 7 days (reiterating only)
 - **[medium] `options_skew_extreme`:** HPE 25-delta skew steepened to the 96th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `price_sentiment_divergence`:** HPE price up 4.8% with lower than average volume (10.65M vs 19.23M average, 0.6x), weak move that may not be sustainable
 <!-- STAGE5_END -->

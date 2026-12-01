@@ -15,21 +15,22 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -3.8
-s5_sv_pct: 49.74
+s5_d30: 7.93
+s5_sv_pct: 47.2
 s5_dtc: 2.73
-s5_pc_vol: 0.556
-s5_em_5d_pct: 5.78
-s5_div: -0.042
-s5_wc_mat: 0.0
-s5_updated: "2026-11-29"
+s5_pc_vol: 0.467
+s5_em_5d_pct: 5.43
+s5_div: -0.067
+s5_wc_mat: null
+s5_updated: "2026-12-01"
 tags:
 - pillar/defense
 - mcap/mega_corridor
 - tier/golden
 - gate/approved
 - liquidity/thin_risk
-wiki_state_hash: 17484d15b9004f3230627e0da36273e8c9d5ce0e28624155a21a669f19288fbb
+- signal/sympathy_lag
+wiki_state_hash: b18d906ec36b1c3a5e2979c7dd79d1a1f787f5020de62a18d924f07b9478f8b1
 ---
 
 # Howmet Aerospace Inc. (HWM)
@@ -52,11 +53,11 @@ wiki_state_hash: 17484d15b9004f3230627e0da36273e8c9d5ce0e28624155a21a669f19288fb
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3643 / 0.5814 / 0.627 |
-| Primary 0.45d Spread / OI / DTE | 13.50% / 2176 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1403 / N/A |
-| 25d Call Wing (Spread / OI) | 25.00% / 609.0 |
-| 25d Put Wing (Spread / OI) | 66.67% / 280.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.3678 / 0.5553 / 0.662 |
+| Primary 0.45d Spread / OI / DTE | 13.07% / 2180 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0786 / N/A |
+| 25d Call Wing (Spread / OI) | 22.86% / 518.0 |
+| 25d Put Wing (Spread / OI) | 7.69% / 274.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -74,18 +75,19 @@ wiki_state_hash: 17484d15b9004f3230627e0da36273e8c9d5ce0e28624155a21a669f19288fb
 | Tribunal Summary | Labor disputes and environmental compliance are standard operational risks for industrial manufacturers, not thesis-breakers. Valuation is supported by accelerating growth and margin expansion. No dilution or customer concentration risks identified. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-01)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ARXS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -3.8 | 49.74% | 2.73 | 0.5558 | 5.78% | -0.0424 | 0.0 |
+| 7.93 | 47.2% | 2.73 | 0.4666 | 5.43% | -0.0672 | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ARXS]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $296.29 sits 36% above current price $217.41 for HWM (21 analysts)
-- **[medium] `price_sentiment_divergence`:** HWM price up 3.0% with significantly lower volume (863.66K vs 3.35M average, 0.3x), weak move that may not be sustainable
-- **[high] `volume_drop_anomaly`:** HWM shows unusual volume drop: 863.66K vs 3.35M average (0.3x normal), indicating decreased interest or consolidation phase
+- **[medium] `analyst_target_divergence`:** Analyst mean target $296.29 sits 33% above current price $221.29 for HWM (21 analysts)
+- **[medium] `sentiment_3std_deviation`:** HWM Sentiment is significantly below, 3.4 standard deviations below baseline (current: -0.50, baseline: 0.48)
+- **[medium] `sentiment_anomaly`:** HWM showing significant sentiment anomaly: -0.50 (2.2σ below its recent baseline)
 
 ### Active Narratives
 - Howmet Aerospace Exceeds Q2 2026 Earnings Expectations *(sent=0.5)*

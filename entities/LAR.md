@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/watchlist
 - gate/note_convexity
-wiki_state_hash: e43ba6090e953bb9e0466d8e48b5237b46bbe0050b4eebec83f489d17824dc7a
+wiki_state_hash: 74dd5f3bf5200afd6b47dae9e41c6acbdc5368db2445546f598d62df317ea238
 ---
 
 # Lithium Argentina AG (LAR)
@@ -53,7 +53,7 @@ wiki_state_hash: e43ba6090e953bb9e0466d8e48b5237b46bbe0050b4eebec83f489d17824dc7
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-10 (days: -20, tag: CLEAN_WINDOW)
+- Earnings: None scheduled in window
 - Constituent ETFs: REMX (1.57%)
 
 <!-- STAGE5_START -->

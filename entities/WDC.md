@@ -9,29 +9,29 @@ market_cap: 109343491530.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.01
-s5_sv_pct: 26.45
+s5_d30: 27.9
+s5_sv_pct: 39.97
 s5_dtc: 2.25
-s5_pc_vol: 0.746
-s5_em_5d_pct: 11.82
-s5_div: 0.126
+s5_pc_vol: 0.606
+s5_em_5d_pct: 10.72
+s5_div: 0.04
 s5_wc_mat: 0.0
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
 - tier/emerging_edge
 - gate/approved
-- liquidity/normal
+- liquidity/tight
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 7304361bb7f689eea4816942c6984e9bb4d750332e0f440ec537094bb7eee31d
+wiki_state_hash: 62a88a28980c6b2f2dfbb2bd3b4e91d2ee22c302b62efe6beac1bb57ec2bc665
 ---
 
 # Western Digital Corporation (WDC)
@@ -45,8 +45,8 @@ wiki_state_hash: 7304361bb7f689eea4816942c6984e9bb4d750332e0f440ec537094bb7eee31
 | Net Score / Quant Composite | 76.22 / 88.11 |
 | Market Cap | $109.34B (Sweet Spot $2B-$80B: No) |
 | Price | 292.11 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
+| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | TIGHT / OK |
 | Bull / Bear Edge | 0.972 / 0.121 |
 
 ## 45-DTE Options Surface
@@ -54,11 +54,11 @@ wiki_state_hash: 7304361bb7f689eea4816942c6984e9bb4d750332e0f440ec537094bb7eee31
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7328 / 1.2313 / 0.595 |
-| Primary 0.45d Spread / OI / DTE | 11.41% / 616 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1025 / N/A |
-| 25d Call Wing (Spread / OI) | 10.53% / 3755.0 |
-| 25d Put Wing (Spread / OI) | 4.40% / 974.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6965 / 1.2760 / 0.546 |
+| Primary 0.45d Spread / OI / DTE | 2.47% / 1167 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0728 / N/A |
+| 25d Call Wing (Spread / OI) | 9.30% / 1287.0 |
+| 25d Put Wing (Spread / OI) | 5.99% / 969.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -66,17 +66,17 @@ wiki_state_hash: 7304361bb7f689eea4816942c6984e9bb4d750332e0f440ec537094bb7eee31
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
+## Stage 5: Live Signal Telemetry (2026-12-01)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[SNDK]], [[STX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 26.45% | 2.25 | 0.7461 | 11.82% | 0.1256 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[SNDK]]
+| 27.9 | 39.97% | 2.25 | 0.6057 | 10.72% | 0.0399 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[STX]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $591.08 sits 102% above current price $292.11 for WDC (24 analysts)
-- **[medium] `options_skew_extreme`:** WDC 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `price_sentiment_divergence`:** WDC price up 7.2% with lower than average volume (4.75M vs 6.92M average, 0.7x), weak move that may not be sustainable
+- **[medium] `mention_anomaly`:** WDC experiencing significant mention volume spike: 55 mentions (2.3σ above its recent baseline)
+- **[medium] `analyst_called_it`:** WDC rose 23.2% over the 5 sessions to Nov 30. Wamsi Mohan at B of A Securities raised its price target to $800 on Oct 21, 30 days before the move began. Of the 14 firms that published a price target on WDC in the 90 days before the move, 9 had revised upward, 5 had revised downward and 0 left targets unchanged.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $577.33 sits 79% above current price $321.63 for WDC (24 analysts)
 <!-- STAGE5_END -->

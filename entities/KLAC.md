@@ -3,26 +3,26 @@ ticker: KLAC
 name: "KLA Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 55.75
-quant_composite_score: 77.87
+net_score: 65.58
+quant_composite_score: 82.79
 market_cap: 183535288594.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -0.43
-s5_sv_pct: 36.56
+s5_d30: -1.03
+s5_sv_pct: 36.7
 s5_dtc: 1.5
-s5_pc_vol: 0.226
-s5_em_5d_pct: 11.34
-s5_div: 0.18
+s5_pc_vol: 0.674
+s5_em_5d_pct: 9.49
+s5_div: 0.292
 s5_wc_mat: 0.826
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -30,10 +30,11 @@ tags:
 - mcap/mega_corridor
 - tier/emerging_edge
 - gate/approved
-- liquidity/thin_risk
+- liquidity/normal
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 2ee2518335c089c8af72bb98441fe3df09012265a35b72777a318d50422c5c0b
+- signal/sympathy_lag
+wiki_state_hash: 648d5f444421256ff64ead6f7bff5a7bd28cb467a8e7fd8f6634c8a2ae0a8091
 ---
 
 # KLA Corporation (KLAC)
@@ -44,23 +45,23 @@ wiki_state_hash: 2ee2518335c089c8af72bb98441fe3df09012265a35b72777a318d50422c5c0
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 55.75 / 77.87 |
+| Net Score / Quant Composite | 65.58 / 82.79 |
 | Market Cap | $183.54B (Sweet Spot $2B-$80B: No) |
 | Price | 140.86 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.752 / 0.218 |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.885 / 0.218 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6804 / 1.0488 / 0.649 |
-| Primary 0.45d Spread / OI / DTE | 13.65% / 1064 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1473 / N/A |
-| 25d Call Wing (Spread / OI) | 31.33% / 305.0 |
-| 25d Put Wing (Spread / OI) | 31.25% / 597.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6138 / 1.0677 / 0.575 |
+| Primary 0.45d Spread / OI / DTE | 9.71% / 489 / 45 |
+| 25d Skew Norm / 5d Delta | 0.1129 / N/A |
+| 25d Call Wing (Spread / OI) | 9.84% / 383.0 |
+| 25d Put Wing (Spread / OI) | 29.57% / 665.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -68,18 +69,19 @@ wiki_state_hash: 2ee2518335c089c8af72bb98441fe3df09012265a35b72777a318d50422c5c0
 - Constituent ETFs: SMH (4.50%), QTUM (0.95%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-01)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[AMAT]], [[FORM]], [[LRCX]], [[ONTO]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -0.43 | 36.56% | 1.5 | 0.2262 | 11.34% | 0.1799 | 0.826 |
+| -1.03 | 36.7% | 1.5 | 0.6736 | 9.49% | 0.2921 | 0.826 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[AMAT]], [[LRCX]], [[ONTO]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $218.27 sits 54% above current price $140.86 for KLAC (26 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $216.15 sits 48% above current price $145.97 for KLAC (26 analysts)
+- **[high] `company_kpi_trend`:** KLAC: Adjusted EPS (Non-GAAP) up 38.6% year over year, Q1 FY2026 to Q1 FY2027 (favorable)
 - **[high] `options_pc_ratio_extreme`:** KLAC put/call volume ratio fell to the 1st percentile of its 1-year range (0.23): call activity is unusually dominant relative to this stock's own history.
-- **[medium] `options_skew_extreme`:** KLAC 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
 
 ### SEC Item 1A Risk Diff (10-Q 2026-10-29, mat=0.826)
 - [MODIFIED] ITEM 1A. RISK FACTORS Other than the risk factor listed below, there have been no material changes in our risk factors since our Annual Report on Form 10-K for the fiscal year ended June 30, 2026. Ref

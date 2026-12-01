@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -10.77
-s5_sv_pct: 36.64
+s5_d30: 4.01
+s5_sv_pct: 53.1
 s5_dtc: 1.41
-s5_pc_vol: 0.15
-s5_em_5d_pct: 12.92
-s5_div: 0.253
+s5_pc_vol: 0.109
+s5_em_5d_pct: 12.03
+s5_div: 0.091
 s5_wc_mat: 0.651
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/ai_infra
 - mcap/mid
@@ -31,8 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 7faac698d6cc30f2a9c6e816c16e3545ab735944a6c65c8d24ce422158b75d62
+wiki_state_hash: 8cc96a064ead4cb5fe813623b7e68ad4c346adfac53fb4b14acde7983717ab2b
 ---
 
 # Viavi Solutions Inc. (VIAV)
@@ -55,12 +54,12 @@ wiki_state_hash: 7faac698d6cc30f2a9c6e816c16e3545ab735944a6c65c8d24ce422158b75d6
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7689 / 1.1156 / 0.689 |
-| Primary 0.45d Spread / OI / DTE | 23.16% / 12 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1226 / N/A |
-| 25d Call Wing (Spread / OI) | 40.00% / 55.0 |
-| 25d Put Wing (Spread / OI) | 37.29% / 27.0 |
-| Risk Note |  | convexity_gate: spread 23.2%; OI 12 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7496 / 1.1321 / 0.662 |
+| Primary 0.45d Spread / OI / DTE | 21.36% / 767 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0662 / N/A |
+| 25d Call Wing (Spread / OI) | 43.48% / 2562.0 |
+| 25d Put Wing (Spread / OI) | 16.47% / 257.0 |
+| Risk Note |  | convexity_gate: spread 21.4% |
 
 ## Catalyst & Constituent ETFs
 
@@ -68,17 +67,16 @@ wiki_state_hash: 7faac698d6cc30f2a9c6e816c16e3545ab735944a6c65c8d24ce422158b75d6
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-01)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[COHR]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -10.77 | 36.64% | 1.41 | 0.15 | 12.92% | 0.2525 | 0.651 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[COHR]]
+| 4.01 | 53.1% | 1.41 | 0.1093 | 12.03% | 0.0907 | 0.651 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $56.00 sits 98% above current price $28.15 for VIAV (7 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $56.00 sits 83% above current price $30.44 for VIAV (7 analysts)
 - **[medium] `options_skew_extreme`:** VIAV 25-delta skew steepened to the 95th percentile of its 1-year range: demand for downside protection is unusually strong.
 - **[medium] `price_sentiment_divergence`:** VIAV price up 3.4% with significantly lower volume (1.37M vs 5.59M average, 0.2x), weak move that may not be sustainable
 

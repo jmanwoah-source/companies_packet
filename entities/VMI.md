@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_low_liq
-wiki_state_hash: 44efc573b92e491e117dd867970362495b9d8007a8bf77fe5bfd643b08accf99
+wiki_state_hash: 75d240e2f9eae38afbca276f2ee699290d50da771ee1f296c27b3036bbe5626f
 ---
 
 # Valmont Industries, Inc. (VMI)
@@ -45,12 +45,12 @@ wiki_state_hash: 44efc573b92e491e117dd867970362495b9d8007a8bf77fe5bfd643b08accf9
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3264 / 0.4548 / 0.718 |
-| Primary 0.45d Spread / OI / DTE | 47.27% / 1 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1602 / N/A |
-| 25d Call Wing (Spread / OI) | 77.78% / 3.0 |
-| 25d Put Wing (Spread / OI) | 82.05% / 0.0 |
-| Risk Note |  | convexity_gate: spread 47.3%; OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.2906 / 0.4502 / 0.645 |
+| Primary 0.45d Spread / OI / DTE | 52.80% / 1 / 45 |
+| 25d Skew Norm / 5d Delta | 0.2075 / N/A |
+| 25d Call Wing (Spread / OI) | 83.69% / 0.0 |
+| 25d Put Wing (Spread / OI) | 53.66% / 1.0 |
+| Risk Note |  | convexity_gate: spread 52.8%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 

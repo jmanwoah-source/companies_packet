@@ -2,9 +2,9 @@
 ticker: FEIM
 name: "Frequency Electronics, Inc."
 pillar: DEFENSE
-tier: EMERGING_EDGE
-net_score: 36.53
-quant_composite_score: 68.26
+tier: NEUTRAL
+net_score: 32.8
+quant_composite_score: 66.4
 market_cap: 659825488.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -19,9 +19,9 @@ tags:
 - pillar/defense
 - etf/jedi
 - mcap/small
-- tier/emerging_edge
+- tier/neutral
 - gate/note_low_liq
-wiki_state_hash: f46c73b151703e5bdf62538a8088b11488691ce4cd869a42d0173f31439d42fd
+wiki_state_hash: e5c2d77dd3048ea5430ff54c0864f58cb09e86a9b2bb4d87c88e0404194b3a8a
 ---
 
 # Frequency Electronics, Inc. (FEIM)
@@ -31,29 +31,29 @@ wiki_state_hash: f46c73b151703e5bdf62538a8088b11488691ce4cd869a42d0173f31439d42f
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 36.53 / 68.26 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 32.80 / 66.40 |
 | Market Cap | $659.8M (Sweet Spot $2B-$80B: No) |
 | Price | 58.53 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.693 / 0.367 |
+| Bull / Bear Edge | 0.657 / 0.367 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.9777 / 0.9597 / 1.019 |
-| Primary 0.45d Spread / OI / DTE | 58.82% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | -0.0045 / N/A |
-| 25d Call Wing (Spread / OI) | 131.91% / 2.0 |
-| 25d Put Wing (Spread / OI) | 87.32% / 2.0 |
-| Risk Note |  | convexity_gate: spread 58.8%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.9519 / 1.0043 / 0.948 |
+| Primary 0.45d Spread / OI / DTE | 71.84% / 1 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0930 / N/A |
+| 25d Call Wing (Spread / OI) | 112.73% / 3.0 |
+| 25d Put Wing (Spread / OI) | 82.35% / 2.0 |
+| Risk Note |  | convexity_gate: spread 71.8%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: 10, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2026-12-10 (days: 9, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: JEDI (3.02%)
 
 <!-- STAGE5_START -->

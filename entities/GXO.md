@@ -23,7 +23,7 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/thin_risk
-wiki_state_hash: 0f49208df6b46d1a710728892d41e498d069badcc834fc3a154c143165f667ed
+wiki_state_hash: c867ee70973004a84a5537c2eefc6e09bd79cd9b9bf31f92e9faf41859f4432e
 ---
 
 # GXO Logistics, Inc. (GXO)
@@ -46,11 +46,11 @@ wiki_state_hash: 0f49208df6b46d1a710728892d41e498d069badcc834fc3a154c143165f667e
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3357 / 0.5012 / 0.670 |
-| Primary 0.45d Spread / OI / DTE | 14.81% / 4187 / 46 |
-| 25d Skew Norm / 5d Delta | -0.0107 / N/A |
-| 25d Call Wing (Spread / OI) | 79.07% / 138.0 |
-| 25d Put Wing (Spread / OI) | 51.43% / 127.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.3239 / 0.5034 / 0.643 |
+| Primary 0.45d Spread / OI / DTE | 12.84% / 4196 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0482 / N/A |
+| 25d Call Wing (Spread / OI) | 44.44% / 138.0 |
+| 25d Put Wing (Spread / OI) | 31.58% / 159.0 |
 
 ## Catalyst & Constituent ETFs
 

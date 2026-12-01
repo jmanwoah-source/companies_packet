@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/watchlist
 - gate/note_earnings
-wiki_state_hash: dbe4b98f6c6cf7201e872a51f3d11ec052c446502aef2b61ff2f2274d86b6796
+wiki_state_hash: b2bca98db792631580a2de01ce4db93ca5f0d4caa47acf31693681a65bdcc14e
 ---
 
 # C3.ai, Inc. (AI)
@@ -53,7 +53,7 @@ wiki_state_hash: dbe4b98f6c6cf7201e872a51f3d11ec052c446502aef2b61ff2f2274d86b679
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: 2, tag: EARNINGS_BINARY_AVOID)
+- Earnings: 2026-12-02 (days: 1, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: JEDI (3.77%)
 
 <!-- STAGE5_START -->

@@ -2,15 +2,15 @@
 ticker: AMTM
 name: "Amentum Holdings, Inc."
 pillar: DEFENSE
-tier: EMERGING_EDGE
-net_score: 78.42
-quant_composite_score: 89.21
+tier: GOLDEN
+net_score: 85.44
+quant_composite_score: 92.72
 market_cap: 6042274006.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
-conv_flag: "NEUTRAL"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -20,10 +20,9 @@ tags:
 - etf/shld
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/approved
-- liquidity/thin_risk
-wiki_state_hash: d365580722ab43fbf309eb35cc14209392a63467a246fd167fffdf067be886d6
+- tier/golden
+- gate/note_low_liq
+wiki_state_hash: d0ca23181ffd4f2a4edf120b921ce34d02145f2e5e961d27355ac9942024f31f
 ---
 
 # Amentum Holdings, Inc. (AMTM)
@@ -33,28 +32,29 @@ wiki_state_hash: d365580722ab43fbf309eb35cc14209392a63467a246fd167fffdf067be886d
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 78.42 / 89.21 |
+| Tier | GOLDEN |
+| Net Score / Quant Composite | 85.44 / 92.72 |
 | Market Cap | $6.04B (Sweet Spot $2B-$80B: Yes) |
 | Price | 24.71 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.977 / 0.079 |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.172 / 0.091 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3914 / 0.3582 / 1.093 |
-| Primary 0.45d Spread / OI / DTE | 16.22% / 1719 / 46 |
-| 25d Skew Norm / 5d Delta | -0.1505 / N/A |
-| 25d Call Wing (Spread / OI) | 35.29% / 1517.0 |
-| 25d Put Wing (Spread / OI) | 40.00% / 393.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.3694 / 0.7534 / 0.490 |
+| Primary 0.45d Spread / OI / DTE | 28.57% / 1842 / 45 |
+| 25d Skew Norm / 5d Delta | -0.1132 / N/A |
+| 25d Call Wing (Spread / OI) | 50.00% / 1578.0 |
+| 25d Put Wing (Spread / OI) | 50.00% / 381.0 |
+| Risk Note |  | convexity_gate: spread 28.6% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -7, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-11-23 (days: -8, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: SHLD (0.82%)
 
 ## Adversarial Red Team

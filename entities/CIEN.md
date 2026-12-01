@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -13.56
-s5_sv_pct: 37.34
+s5_d30: -0.04
+s5_sv_pct: 42.0
 s5_dtc: 1.28
-s5_pc_vol: 0.846
-s5_em_5d_pct: 15.33
-s5_div: 0.329
+s5_pc_vol: 1.016
+s5_em_5d_pct: 13.47
+s5_div: 0.193
 s5_wc_mat: 0.0
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/ai_infra
 - mcap/large
@@ -30,7 +30,8 @@ tags:
 - tier/emerging_edge
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: c6bf5a302ba90955dd63935c66c411f0a330af5a371731816897d36b6a52afee
+- signal/sympathy_lag
+wiki_state_hash: e1ffec34b7b2065617478dec2df34652d250fdb62eda4017fec4cf884e194bda
 ---
 
 # Ciena Corporation (CIEN)
@@ -53,29 +54,30 @@ wiki_state_hash: c6bf5a302ba90955dd63935c66c411f0a330af5a371731816897d36b6a52afe
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9057 / 1.2779 / 0.709 |
-| Primary 0.45d Spread / OI / DTE | 33.83% / 352 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0972 / N/A |
-| 25d Call Wing (Spread / OI) | 24.53% / 96.0 |
-| 25d Put Wing (Spread / OI) | 8.24% / 264.0 |
-| Risk Note |  | convexity_gate: spread 33.8% |
+| IV 45d / RV 20d / Vol Ratio | 0.9151 / 1.3214 / 0.693 |
+| Primary 0.45d Spread / OI / DTE | 25.22% / 209 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0727 / N/A |
+| 25d Call Wing (Spread / OI) | 51.12% / 100.0 |
+| 25d Put Wing (Spread / OI) | 43.31% / 291.0 |
+| Risk Note |  | convexity_gate: spread 25.2% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: 10, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2026-12-10 (days: 9, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-01)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ANET]], [[NOK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -13.56 | 37.34% | 1.28 | 0.8458 | 15.33% | 0.329 | 0.0 |
+| -0.04 | 42.0% | 1.28 | 1.0157 | 13.47% | 0.1931 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ANET]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $489.74 sits 90% above current price $256.58 for CIEN (20 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $489.74 sits 77% above current price $276.41 for CIEN (20 analysts)
+- **[medium] `options_skew_extreme`:** CIEN 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
 - **[medium] `sentiment_price_divergence`:** CIEN sentiment reads bearish (-0.50) while the share price rose 5.7% on Nov 27
-- **[high] `options_iv_rank_spike`:** CIEN implied volatility is at an IV rank of 99 out of 100 for the past year (ATM IV 109%): the options market is pricing unusually large moves versus this stock's own history.
 <!-- STAGE5_END -->

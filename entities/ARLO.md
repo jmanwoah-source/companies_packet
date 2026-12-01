@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/emerging_edge
 - gate/note_low_liq
-wiki_state_hash: 603b65e8a1ba57ad871e00f575711106701899bc57c86ee7155d43e104042d0f
+wiki_state_hash: 106f30ca9158539886ec135b3858e18c39d88695ab0a8410e93d41711c161147
 ---
 
 # Arlo Technologies, Inc. (ARLO)
@@ -43,12 +43,12 @@ wiki_state_hash: 603b65e8a1ba57ad871e00f575711106701899bc57c86ee7155d43e104042d0
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5298 / 0.9566 / 0.554 |
-| Primary 0.45d Spread / OI / DTE | 169.23% / 187 / 46 |
+| IV 45d / RV 20d / Vol Ratio | 0.5079 / 0.8891 / 0.571 |
+| Primary 0.45d Spread / OI / DTE | 103.45% / 187 / 45 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 176.47% / 92.0 |
-| Risk Note |  | convexity_gate: spread 169.2% |
+| 25d Put Wing (Spread / OI) | 145.45% / 9.0 |
+| Risk Note |  | convexity_gate: spread 103.4% |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,8 +3,8 @@ ticker: ATRO
 name: "Astronics Corporation"
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 64.81
-quant_composite_score: 82.4
+net_score: 69.98
+quant_composite_score: 84.99
 market_cap: 2663680080.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_low_liq
-wiki_state_hash: dd623423a045fafa41a32f69b449f51beb857098973208499947f329de9b5d7f
+wiki_state_hash: d1a28da1c29e7a7aac8bdb7edb43a6b4fdcba83856f773d8ecebfc825e7bba6b
 ---
 
 # Astronics Corporation (ATRO)
@@ -32,28 +32,28 @@ wiki_state_hash: dd623423a045fafa41a32f69b449f51beb857098973208499947f329de9b5d7
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 64.81 / 82.40 |
+| Net Score / Quant Composite | 69.98 / 84.99 |
 | Market Cap | $2.66B (Sweet Spot $2B-$80B: Yes) |
 | Price | 60.00 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.886 / 0.229 |
+| Bull / Bear Edge | 0.918 / 0.181 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5623 / 0.7282 / 0.772 |
-| Primary 0.45d Spread / OI / DTE | 97.93% / 5 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1757 / N/A |
-| 25d Call Wing (Spread / OI) | 147.06% / 3.0 |
-| 25d Put Wing (Spread / OI) | 182.22% / 0.0 |
-| Risk Note |  | convexity_gate: spread 97.9%; OI 5 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5545 / 0.7244 / 0.765 |
+| Primary 0.45d Spread / OI / DTE | 74.75% / 5 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0738 / N/A |
+| 25d Call Wing (Spread / OI) | 156.92% / 0.0 |
+| 25d Put Wing (Spread / OI) | 100.85% / 0.0 |
+| Risk Note |  | convexity_gate: spread 74.7%; OI 5 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-10 (days: -20, tag: CLEAN_WINDOW)
+- Earnings: None scheduled in window
 - Constituent ETFs: None
 
 ## Adversarial Red Team

@@ -3,14 +3,14 @@ ticker: CRSR
 name: "Corsair Gaming, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -45.83
-quant_composite_score: 27.09
+net_score: -49.75
+quant_composite_score: 25.13
 market_cap: 1341067748.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -19,8 +19,9 @@ tags:
 - pillar/ai_infra
 - mcap/small
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: 7f482c9a9d57ff5cf65f98abb0e88747e40c21cbee6b0cd8b93d4ecc8373f17f
+- gate/note_convexity
+- liquidity/tight
+wiki_state_hash: 0daa585eae2eae66fdd21f73a85576f28aaf083b1c7f58438273266b1eabfc5e
 ---
 
 # Corsair Gaming, Inc. (CRSR)
@@ -31,24 +32,24 @@ wiki_state_hash: 7f482c9a9d57ff5cf65f98abb0e88747e40c21cbee6b0cd8b93d4ecc8373f17
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -45.83 / 27.09 |
+| Net Score / Quant Composite | -49.75 / 25.13 |
 | Market Cap | $1.34B (Sweet Spot $2B-$80B: No) |
 | Price | 12.28 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.394 / 0.815 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.351 / 0.815 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6336 / 0.8304 / 0.763 |
-| Primary 0.45d Spread / OI / DTE | 63.41% / 15 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0139 / N/A |
-| 25d Call Wing (Spread / OI) | 40.00% / 36.0 |
-| 25d Put Wing (Spread / OI) | 146.67% / 0.0 |
-| Risk Note |  | convexity_gate: spread 63.4%; OI 15 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5523 / 0.7902 / 0.699 |
+| Primary 0.45d Spread / OI / DTE | 8.00% / 16 / 45 |
+| 25d Skew Norm / 5d Delta | 0.1175 / N/A |
+| 25d Call Wing (Spread / OI) | 25.00% / 40.0 |
+| 25d Put Wing (Spread / OI) | 66.67% / 1.0 |
+| Risk Note |  | convexity_gate: OI 16 < 100 |
 
 ## Catalyst & Constituent ETFs
 

@@ -2,36 +2,37 @@
 ticker: DLR
 name: "Digital Realty Trust, Inc."
 pillar: AI_INFRA
-tier: NEUTRAL
-net_score: -51.5
-quant_composite_score: 24.25
+tier: WATCHLIST
+net_score: -72.11
+quant_composite_score: 13.94
 market_cap: 63240954769.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "RICH_VOL"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -22.65
-s5_sv_pct: 36.8
+s5_d30: 8.21
+s5_sv_pct: 53.97
 s5_dtc: 2.35
-s5_pc_vol: 0.316
-s5_em_5d_pct: 5.23
-s5_div: 0.048
+s5_pc_vol: 0.198
+s5_em_5d_pct: 5.36
+s5_div: 0.106
 s5_wc_mat: 0.0
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/ai_infra
 - etf/dtcr
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/neutral
-- gate/note_low_liq
+- tier/watchlist
+- gate/approved
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 3d5bf98ded05c3b087ea904eb93ab7e0498f85ed8f97b069c59f1af1583e3389
+wiki_state_hash: fdff2968959ed61b083a938bfbb06f6f89029dec0e4d5bfbf053a40a8b22382c
 ---
 
 # Digital Realty Trust, Inc. (DLR)
@@ -41,25 +42,24 @@ wiki_state_hash: 3d5bf98ded05c3b087ea904eb93ab7e0498f85ed8f97b069c59f1af1583e338
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -51.50 / 24.25 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -72.11 / 13.94 |
 | Market Cap | $63.24B (Sweet Spot $2B-$80B: Yes) |
 | Price | 167.16 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.167 / 0.651 |
+| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.211 / 0.984 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.3589 / 0.2979 / 1.205 |
-| Primary 0.45d Spread / OI / DTE | 47.46% / 58 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0407 / N/A |
-| 25d Call Wing (Spread / OI) | 54.55% / 604.0 |
-| 25d Put Wing (Spread / OI) | 16.47% / 401.0 |
-| Risk Note |  | convexity_gate: spread 47.5%; OI 58 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.2984 / 0.4205 / 0.710 |
+| Primary 0.45d Spread / OI / DTE | 12.00% / 304 / 45 |
+| 25d Skew Norm / 5d Delta | 0.3097 / N/A |
+| 25d Call Wing (Spread / OI) | 14.93% / 604.0 |
+| 25d Put Wing (Spread / OI) | 35.66% / 401.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,16 +67,16 @@ wiki_state_hash: 3d5bf98ded05c3b087ea904eb93ab7e0498f85ed8f97b069c59f1af1583e338
 - Constituent ETFs: DTCR (14.01%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
+## Stage 5: Live Signal Telemetry (2026-12-01)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[EQIX]], [[GDS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -22.65 | 36.8% | 2.35 | 0.3156 | 5.23% | 0.0475 | 0.0 |
+| 8.21 | 53.97% | 2.35 | 0.1975 | 5.36% | 0.1059 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $224.00 sits 34% above current price $167.16 for DLR (33 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $223.70 sits 36% above current price $164.08 for DLR (33 analysts)
+- **[high] `volume_spike_anomaly`:** DLR shows unusual volume spike: 9.56M vs 2.83M average (3.4x normal), indicating increased interest or potential news catalyst
 - **[medium] `options_skew_extreme`:** DLR 25-delta skew steepened to the 95th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `volume_drop_anomaly`:** DLR shows unusual volume drop: 954.26K vs 2.32M average (0.4x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

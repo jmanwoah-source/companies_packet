@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -1.23
-s5_sv_pct: 68.18
+s5_action: "VETO_SQUEEZE"
+s5_d30: 18.46
+s5_sv_pct: 63.96
 s5_dtc: 3.36
-s5_pc_vol: 1.105
-s5_em_5d_pct: 6.81
-s5_div: null
-s5_wc_mat: 0.945
-s5_updated: "2026-11-29"
+s5_pc_vol: 0.656
+s5_em_5d_pct: 6.67
+s5_div: 0.618
+s5_wc_mat: null
+s5_updated: "2026-12-01"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,8 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/golden
 - gate/note_low_liq
-- signal/filing_risk
-wiki_state_hash: 017622c8d60b02df9d74ff46dd20b1dca2a354ece0a8a7d0179bb70d0fd3115d
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: 49394a8d70ea65f54ed8a5c85d6db7f6dc8fdaa5b6796fa15ccb6adae2fce319
 ---
 
 # EnerSys (ENS)
@@ -54,16 +55,16 @@ wiki_state_hash: 017622c8d60b02df9d74ff46dd20b1dca2a354ece0a8a7d0179bb70d0fd3115
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4620 / 0.6515 / 0.709 |
-| Primary 0.45d Spread / OI / DTE | 45.38% / 1 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0931 / N/A |
-| 25d Call Wing (Spread / OI) | 82.76% / 0.0 |
-| 25d Put Wing (Spread / OI) | 72.22% / 0.0 |
-| Risk Note |  | convexity_gate: spread 45.4%; OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4372 / 0.6349 / 0.689 |
+| Primary 0.45d Spread / OI / DTE | 21.90% / 1 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0929 / N/A |
+| 25d Call Wing (Spread / OI) | 96.91% / 0.0 |
+| 25d Put Wing (Spread / OI) | 43.04% / 4.0 |
+| Risk Note |  | convexity_gate: spread 21.9%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-11 (days: -19, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-11 (days: -20, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.02%)
 
 ## Adversarial Red Team
@@ -77,16 +78,16 @@ wiki_state_hash: 017622c8d60b02df9d74ff46dd20b1dca2a354ece0a8a7d0179bb70d0fd3115
 | Tribunal Summary | CALL thesis supported by fortress balance sheet and strong fundamentals. Primary risks are external (weather/climate) rather than internal operational failures. No dilution or customer concentration red flags. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-01)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -1.23 | 68.18% | 3.36 | 1.1053 | 6.81% | None | 0.945 |
+| 18.46 | 63.96% | 3.36 | 0.6563 | 6.67% | 0.6183 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $231.98 sits 75% above current price $132.40 for ENS (4 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $231.98 sits 74% above current price $132.75 for ENS (4 analysts)
 - **[medium] `price_sentiment_divergence`:** ENS price up 3.6% with significantly lower volume (272.66K vs 771.42K average, 0.4x), weak move that may not be sustainable
 - **[medium] `volume_drop_anomaly`:** ENS shows unusual volume drop: 272.66K vs 771.42K average (0.4x normal), indicating decreased interest or consolidation phase
 

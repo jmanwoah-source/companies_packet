@@ -14,23 +14,26 @@ liquidity_tier: "NORMAL"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -14.45
-s5_sv_pct: 48.94
+s5_action: "VETO_SQUEEZE"
+s5_d30: 15.84
+s5_sv_pct: 48.96
 s5_dtc: 1.47
-s5_pc_vol: 0.67
-s5_em_5d_pct: 8.94
-s5_div: 0.084
+s5_pc_vol: 0.618
+s5_em_5d_pct: 7.91
+s5_div: 0.224
 s5_wc_mat: 0.112
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
 - tier/emerging_edge
 - gate/approved
 - liquidity/normal
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 04a4ddfcdc3efee9f75ea2fb0257c1cee36657f4ce29521e95c16def05a404b9
+- signal/sympathy_lag
+wiki_state_hash: 8016bc576da74efe924f8849d9d566a52c02bd36512a31e5529a1646ed17f386
 ---
 
 # Arista Networks, Inc. (ANET)
@@ -53,11 +56,11 @@ wiki_state_hash: 04a4ddfcdc3efee9f75ea2fb0257c1cee36657f4ce29521e95c16def05a404b
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5527 / 0.9773 / 0.566 |
-| Primary 0.45d Spread / OI / DTE | 10.88% / 767 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1290 / N/A |
-| 25d Call Wing (Spread / OI) | 13.90% / 2083.0 |
-| 25d Put Wing (Spread / OI) | 11.93% / 2315.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.5337 / 0.9772 / 0.546 |
+| Primary 0.45d Spread / OI / DTE | 11.85% / 2883 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0920 / N/A |
+| 25d Call Wing (Spread / OI) | 15.58% / 1339.0 |
+| 25d Put Wing (Spread / OI) | 12.45% / 631.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -65,16 +68,17 @@ wiki_state_hash: 04a4ddfcdc3efee9f75ea2fb0257c1cee36657f4ce29521e95c16def05a404b
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-01)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[CIEN]], [[HPE]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -14.45 | 48.94% | 1.47 | 0.6704 | 8.94% | 0.0844 | 0.112 |
+| 15.84 | 48.96% | 1.47 | 0.6183 | 7.91% | 0.2244 | 0.112 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[HPE]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $248.61 sits 42% above current price $174.73 for ANET (29 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $248.61 sits 36% above current price $182.13 for ANET (29 analysts)
 - **[medium] `short_interest_spike`:** Short interest in ANET rose 37% to 16.48M shares (1.6% of float, ~1.5 days to cover)
-- **[medium] `price_sentiment_divergence`:** ANET price up 6.5% with lower than average volume (4.41M vs 8.44M average, 0.5x), weak move that may not be sustainable
+- **[medium] `options_skew_extreme`:** ANET 25-delta skew steepened to the 95th percentile of its 1-year range: demand for downside protection is unusually strong.
 <!-- STAGE5_END -->

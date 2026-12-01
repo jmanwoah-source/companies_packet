@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -6.75
-s5_sv_pct: 38.96
+s5_d30: 4.01
+s5_sv_pct: 63.02
 s5_dtc: 10.64
-s5_pc_vol: 2.0
-s5_em_5d_pct: 5.64
-s5_div: null
+s5_pc_vol: 0.2
+s5_em_5d_pct: 5.57
+s5_div: 0.297
 s5_wc_mat: 0.0
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/defense
 - etf/shld
@@ -30,7 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_low_liq
-wiki_state_hash: 36ac14ba29215c1cc77c52f137cb3059daad9dc8c398aa15fd3bd7f676c0e29b
+- signal/skew_extreme
+wiki_state_hash: 1ece78b55de62d639433ebdb25de7376c57666b36577f93daee11af3d1d16750
 ---
 
 # OSI Systems, Inc. (OSIS)
@@ -53,29 +54,29 @@ wiki_state_hash: 36ac14ba29215c1cc77c52f137cb3059daad9dc8c398aa15fd3bd7f676c0e29
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3617 / 0.4510 / 0.802 |
-| Primary 0.45d Spread / OI / DTE | 57.14% / 7 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0979 / N/A |
-| 25d Call Wing (Spread / OI) | 96.30% / 2.0 |
-| 25d Put Wing (Spread / OI) | 98.85% / 49.0 |
-| Risk Note |  | convexity_gate: spread 57.1%; OI 7 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3534 / 0.4382 / 0.806 |
+| Primary 0.45d Spread / OI / DTE | 64.71% / 7 / 45 |
+| 25d Skew Norm / 5d Delta | 0.1287 / N/A |
+| 25d Call Wing (Spread / OI) | 117.81% / 4.0 |
+| 25d Put Wing (Spread / OI) | 98.14% / 49.0 |
+| Risk Note |  | convexity_gate: spread 64.7%; OI 7 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-28 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (0.50%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
+## Stage 5: Live Signal Telemetry (2026-12-01)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -6.75 | 38.96% | 10.64 | 2.0 | 5.64% | None | 0.0 |
+| 4.01 | 63.02% | 10.64 | 0.2 | 5.57% | 0.297 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $271.14 sits 34% above current price $200.92 for OSIS (7 analysts)
-- **[medium] `sentiment_price_divergence`:** OSIS sentiment reads bearish (-0.11) while the share price rose 3.5% on Nov 25
-- **[medium] `price_sentiment_divergence`:** OSIS price up 2.9% with lower than average volume (139.81K vs 185.46K average, 0.8x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $271.14 sits 34% above current price $200.96 for OSIS (7 analysts)
+- **[medium] `options_skew_extreme`:** OSIS 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `sentiment_price_divergence`:** OSIS sentiment reads bearish (-0.33) while the share price rose 2.9% on Nov 27
 <!-- STAGE5_END -->

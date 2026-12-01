@@ -3,15 +3,15 @@ ticker: KOPN
 name: "Kopin Corp."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -34.54
-quant_composite_score: 32.73
+net_score: -28.69
+quant_composite_score: 35.66
 market_cap: 523605803.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
-structure_hint: "DEBIT_SPREAD_45D"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -20,8 +20,8 @@ tags:
 - etf/xsd
 - mcap/small
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: c6096e36918e4d06ab06cc9da91cca0a8ed8c576eb20561b5242a0740c93cb6b
+- gate/note_convexity
+wiki_state_hash: 0516ff243aa09d6879a17b0d7f634069d28734dc30032599551667b97c5bd7c9
 ---
 
 # Kopin Corp. (KOPN)
@@ -32,28 +32,28 @@ wiki_state_hash: c6096e36918e4d06ab06cc9da91cca0a8ed8c576eb20561b5242a0740c93cb6
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -34.54 / 32.73 |
+| Net Score / Quant Composite | -28.69 / 35.66 |
 | Market Cap | $523.6M (Sweet Spot $2B-$80B: No) |
 | Price | 2.81 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.314 / 0.620 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.369 / 0.620 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 1.3017 / 1.3518 / 0.963 |
-| Primary 0.45d Spread / OI / DTE | 175.00% / 409 / 46 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 142.86% / 1737.0 |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 175.0% |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-10 (days: -20, tag: CLEAN_WINDOW)
+- Earnings: None scheduled in window
 - Constituent ETFs: XSD (0.61%)
 
 <!-- STAGE5_START -->

@@ -3,37 +3,35 @@ ticker: JCI
 name: "Johnson Controls International plc"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -55.01
-quant_composite_score: 22.49
+net_score: -48.05
+quant_composite_score: 25.98
 market_cap: 82323432000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "A_PLUS_LONG"
-s5_d30: 17.35
-s5_sv_pct: 39.59
+s5_action: "MONITOR"
+s5_d30: -13.63
+s5_sv_pct: 28.56
 s5_dtc: 1.45
-s5_pc_vol: 0.551
-s5_em_5d_pct: 5.5
-s5_div: -0.168
+s5_pc_vol: 0.21
+s5_em_5d_pct: 5.16
+s5_div: null
 s5_wc_mat: 0.713
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
-- action/a_plus_long
-- signal/early_inst_bull
+- liquidity/normal
 - signal/filing_risk
-wiki_state_hash: 4178e1c98430088835d0bfacd684edd880b3d10883c58d1bb6a6b139ab841cc3
+wiki_state_hash: 998fac5da0231559c0185a9bd0cac7048ea01786e7b7a9855256605a385b657a
 ---
 
 # Johnson Controls International plc (JCI)
@@ -44,23 +42,23 @@ wiki_state_hash: 4178e1c98430088835d0bfacd684edd880b3d10883c58d1bb6a6b139ab841cc
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -55.01 / 22.49 |
+| Net Score / Quant Composite | -48.05 / 25.98 |
 | Market Cap | $82.32B (Sweet Spot $2B-$80B: No) |
 | Price | 137.16 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.328 / 0.853 |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.360 / 0.805 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3338 / 0.5925 / 0.563 |
-| Primary 0.45d Spread / OI / DTE | 16.54% / 580 / 46 |
-| 25d Skew Norm / 5d Delta | 0.2139 / N/A |
-| 25d Call Wing (Spread / OI) | 19.18% / 574.0 |
-| 25d Put Wing (Spread / OI) | 49.65% / 356.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.3372 / 0.5172 / 0.652 |
+| Primary 0.45d Spread / OI / DTE | 11.38% / 629 / 45 |
+| 25d Skew Norm / 5d Delta | 0.1165 / N/A |
+| 25d Call Wing (Spread / OI) | 31.78% / 574.0 |
+| 25d Put Wing (Spread / OI) | 13.70% / 954.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -79,16 +77,16 @@ wiki_state_hash: 4178e1c98430088835d0bfacd684edd880b3d10883c58d1bb6a6b139ab841cc
 | Tribunal Summary | The corpus provides no evidence of customer concentration, WIP inventory stalls, or dilution spirals. The engine signals confirm negative share count growth and improving gross margins, which de-risk the thesis against typical structural failure modes. While the Altman Z-score (3.765) is below the 4.5 waiver threshold, the absence of negative FCF or backlog deterioration in the provided slice prevents a fortress erosion argument. The long thesis survives on reported facts of margin expansion and share count contraction. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
-- **Action:** `A_PLUS_LONG` | **Signal Hubs:** [[HUB_SIGNAL_A_PLUS_LONG]] | [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-01)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 17.35 | 39.59% | 1.45 | 0.5508 | 5.5% | -0.1677 | 0.713 |
+| -13.63 | 28.56% | 1.45 | 0.21 | 5.16% | None | 0.713 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $174.90 sits 27% above current price $137.16 for JCI (21 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $174.90 sits 25% above current price $139.77 for JCI (21 analysts)
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on JCI surged to 18% of volume, well above its 20-day avg of 10%
 - **[high] `company_kpi_trend`:** JCI: EPS (Diluted) down 40.1% year over year, Q4 FY2025 to Q4 FY2026 (unfavorable)
 

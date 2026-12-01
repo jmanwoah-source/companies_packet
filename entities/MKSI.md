@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 2.48
-s5_sv_pct: 31.15
+s5_d30: -24.46
+s5_sv_pct: 42.25
 s5_dtc: 2.74
-s5_pc_vol: 0.005
-s5_em_5d_pct: 10.52
-s5_div: -0.026
+s5_pc_vol: 0.128
+s5_em_5d_pct: 10.31
+s5_div: -0.027
 s5_wc_mat: null
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: fe6fe6cc5bc1c39223f06336d93085d6686f874c008e092231deb08556ca92dc
+wiki_state_hash: 116dc7ecd5129acf9ecad76fe0fb5de52b471652f912dc6281bbca6c87ebb058
 ---
 
 # MKS Inc. (MKSI)
@@ -53,12 +53,12 @@ wiki_state_hash: fe6fe6cc5bc1c39223f06336d93085d6686f874c008e092231deb08556ca92d
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6702 / 0.9552 / 0.702 |
-| Primary 0.45d Spread / OI / DTE | 20.69% / 226 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1198 / N/A |
-| 25d Call Wing (Spread / OI) | 71.30% / 179.0 |
-| 25d Put Wing (Spread / OI) | 35.16% / 51.0 |
-| Risk Note |  | convexity_gate: spread 20.7% |
+| IV 45d / RV 20d / Vol Ratio | 0.6186 / 0.9728 / 0.636 |
+| Primary 0.45d Spread / OI / DTE | 19.93% / 133 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0972 / N/A |
+| 25d Call Wing (Spread / OI) | 35.90% / 122.0 |
+| 25d Put Wing (Spread / OI) | 37.50% / 38.0 |
+| Risk Note |  | convexity_gate: spread 19.9% |
 
 ## Catalyst & Constituent ETFs
 
@@ -66,16 +66,16 @@ wiki_state_hash: fe6fe6cc5bc1c39223f06336d93085d6686f874c008e092231deb08556ca92d
 - Constituent ETFs: QTUM (0.88%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
+## Stage 5: Live Signal Telemetry (2026-12-01)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[AEIS]], [[ENTG]], [[Q]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 2.48 | 31.15% | 2.74 | 0.0052 | 10.52% | -0.0261 | None |
+| -24.46 | 42.25% | 2.74 | 0.1283 | 10.31% | -0.0268 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $332.71 sits 75% above current price $189.55 for MKSI (14 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $332.71 sits 67% above current price $198.45 for MKSI (14 analysts)
 - **[medium] `price_sentiment_divergence`:** MKSI price up 3.1% with significantly lower volume (653.29K vs 1.62M average, 0.4x), weak move that may not be sustainable
 - **[medium] `volume_drop_anomaly`:** MKSI shows unusual volume drop: 653.29K vs 1.62M average (0.4x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

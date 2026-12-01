@@ -11,18 +11,18 @@ options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "NORMAL"
-short_wing_warning: "OK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 1.09
-s5_sv_pct: 28.47
+s5_d30: -9.12
+s5_sv_pct: 35.09
 s5_dtc: 1.0
-s5_pc_vol: 0.555
-s5_em_5d_pct: 13.54
-s5_div: 0.111
+s5_pc_vol: 0.67
+s5_em_5d_pct: 12.1
+s5_div: 0.075
 s5_wc_mat: 0.735
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/ai_infra
 - mcap/large
@@ -32,8 +32,7 @@ tags:
 - liquidity/normal
 - signal/filing_risk
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 17fdb1a868e0a61d9c5fea65d4c3efb4031103225799be8b3825a9cc15a3eb2d
+wiki_state_hash: 7a7fccd176c3c4404de7cb93362a4546868e62d95afb03a9015c6bc5bd2e53a2
 ---
 
 # Lumentum Holdings Inc. (LITE)
@@ -48,7 +47,7 @@ wiki_state_hash: 17fdb1a868e0a61d9c5fea65d4c3efb4031103225799be8b3825a9cc15a3eb2
 | Market Cap | $46.67B (Sweet Spot $2B-$80B: Yes) |
 | Price | 514.63 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.756 / 0.362 |
 
 ## 45-DTE Options Surface
@@ -56,11 +55,11 @@ wiki_state_hash: 17fdb1a868e0a61d9c5fea65d4c3efb4031103225799be8b3825a9cc15a3eb2
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8123 / 1.5719 / 0.517 |
-| Primary 0.45d Spread / OI / DTE | 8.46% / 315 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0998 / N/A |
-| 25d Call Wing (Spread / OI) | 12.90% / 512.0 |
-| 25d Put Wing (Spread / OI) | 8.42% / 809.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7900 / 1.6001 / 0.494 |
+| Primary 0.45d Spread / OI / DTE | 8.45% / 380 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0842 / N/A |
+| 25d Call Wing (Spread / OI) | 69.57% / 760.0 |
+| 25d Put Wing (Spread / OI) | 33.74% / 890.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -78,19 +77,18 @@ wiki_state_hash: 17fdb1a868e0a61d9c5fea65d4c3efb4031103225799be8b3825a9cc15a3eb2
 | Tribunal Summary | Lumentum faces a significant capital structure risk with $1.55B in convertible notes and $2.35B in purchase obligations, creating a heavy fixed-cost burden if revenue growth stalls. However, the 31.58% YoY share count increase is not a dilution spiral; it is flagged as accretive funding for hyper-growth (PSFV 0.82), suggesting the equity issuance is supporting a capex ramp rather than masking insolvency. With an Altman Z-score of 5.43 and a 99-quarter runway, the balance sheet is fortress-grade, negating the typical 'dilution + debt' kill vector. The absence of specific customer concentration  |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-01)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[AAOI]], [[COHR]], [[MRVL]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 1.09 | 28.47% | 1.0 | 0.5548 | 13.54% | 0.1106 | 0.735 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[COHR]]
+| -9.12 | 35.09% | 1.0 | 0.67 | 12.1% | 0.0752 | 0.735 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $1022.38 sits 98% above current price $514.63 for LITE (26 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $1022.38 sits 85% above current price $550.74 for LITE (26 analysts)
+- **[medium] `options_skew_extreme`:** LITE 25-delta skew steepened to the 96th percentile of its 1-year range: demand for downside protection is unusually strong.
 - **[medium] `options_skew_extreme`:** LITE 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `price_sentiment_divergence`:** LITE price up 8.0% with lower than average volume (2.58M vs 4.80M average, 0.5x), weak move that may not be sustainable
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-03, mat=0.735)
 - [MODIFIED] Our business, financial condition and results of operations are subject to a number of trends, risks and uncertainties. We review and, where applicable, update our risk factors each quarter. There hav

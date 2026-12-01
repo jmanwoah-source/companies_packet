@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -18.64
-s5_sv_pct: 50.59
+s5_action: "VETO_SQUEEZE"
+s5_d30: 19.08
+s5_sv_pct: 48.08
 s5_dtc: 9.09
-s5_pc_vol: 0.479
-s5_em_5d_pct: 11.2
-s5_div: -0.233
+s5_pc_vol: 0.554
+s5_em_5d_pct: 10.45
+s5_div: 0.21
 s5_wc_mat: null
-s5_updated: "2026-11-29"
+s5_updated: "2026-12-01"
 tags:
 - pillar/ai_infra
 - etf/robo
@@ -30,7 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_earnings
-wiki_state_hash: bbe0c83b1bb78d886d20e7bd1accbf9c2a6ae60efdffc8711177a3491cbd8078
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: 1a2675e7165876cd38be9814436b1c0cad2114d9de004a052cae0206ad20e54d
 ---
 
 # Samsara Inc. (IOT)
@@ -53,29 +55,29 @@ wiki_state_hash: bbe0c83b1bb78d886d20e7bd1accbf9c2a6ae60efdffc8711177a3491cbd807
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.6537 / 0.3949 / 1.655 |
-| Primary 0.45d Spread / OI / DTE | 57.14% / 1001 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0624 / N/A |
-| 25d Call Wing (Spread / OI) | 124.14% / 1002.0 |
-| 25d Put Wing (Spread / OI) | 44.78% / 492.0 |
-| Risk Note |  | convexity_gate: spread 57.1% |
+| IV 45d / RV 20d / Vol Ratio | 0.7012 / 0.4053 / 1.730 |
+| Primary 0.45d Spread / OI / DTE | 31.41% / 1098 / 45 |
+| 25d Skew Norm / 5d Delta | 0.0800 / N/A |
+| 25d Call Wing (Spread / OI) | 88.00% / 755.0 |
+| 25d Put Wing (Spread / OI) | 28.57% / 492.0 |
+| Risk Note |  | convexity_gate: spread 31.4% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: 3, tag: EARNINGS_BINARY_AVOID)
+- Earnings: 2026-12-03 (days: 2, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: ROBO (1.56%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-11-29)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-01)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -18.64 | 50.59% | 9.09 | 0.4789 | 11.2% | -0.2333 | None |
+| 19.08 | 48.08% | 9.09 | 0.5536 | 10.45% | 0.2098 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $51.78 sits 29% above current price $40.12 for IOT (24 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $51.98 sits 28% above current price $40.48 for IOT (24 analysts)
+- **[medium] `analyst_rating_acceleration`:** 3 analyst rating actions on IOT in the last 7 days (reiterating only)
 - **[medium] `sentiment_price_divergence`:** IOT sentiment reads bearish (-0.29) while the share price rose 3.2% on Nov 27
-- **[medium] `earnings_upcoming`:** Samsara Inc. (IOT) reports earnings on 2026-12-03 (after close). Estimated EPS: $0.19 (Q3 2027)
 <!-- STAGE5_END -->

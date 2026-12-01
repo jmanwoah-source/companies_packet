@@ -3,15 +3,15 @@ ticker: BBAI
 name: "BigBear.ai Holdings, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -7.49
-quant_composite_score: 46.26
+net_score: -8.8
+quant_composite_score: 45.6
 market_cap: 818364627.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
-short_wing_warning: "THIN_SHORT_WING"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: null
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -20,9 +20,8 @@ tags:
 - etf/shld
 - mcap/small
 - tier/neutral
-- gate/approved
-- liquidity/tight
-wiki_state_hash: 9767d531bc97d99fb4bf078329d14d132d56df56e4e6457d6705f863263cde28
+- gate/note_convexity
+wiki_state_hash: 025be191e4987eb6b49feb49926af6308d2ad769f257147bb6eac8f518074e88
 ---
 
 # BigBear.ai Holdings, Inc. (BBAI)
@@ -33,23 +32,24 @@ wiki_state_hash: 9767d531bc97d99fb4bf078329d14d132d56df56e4e6457d6705f863263cde2
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -7.49 / 46.26 |
+| Net Score / Quant Composite | -8.80 / 45.60 |
 | Market Cap | $818.4M (Sweet Spot $2B-$80B: No) |
 | Price | 1.70 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.540 / 0.604 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.450 / 0.525 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8461 / 1.0409 / 0.813 |
-| Primary 0.45d Spread / OI / DTE | 5.13% / 12980 / 46 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 28.57% / 10837.0 |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
