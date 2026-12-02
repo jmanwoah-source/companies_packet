@@ -3,35 +3,35 @@ ticker: ITRI
 name: "Itron, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -48.44
-quant_composite_score: 25.78
+net_score: -47.65
+quant_composite_score: 26.18
 market_cap: 4521130032.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -8.87
-s5_sv_pct: 68.6
+s5_d30: 0.19
+s5_sv_pct: 59.77
 s5_dtc: 9.13
-s5_pc_vol: 1.339
-s5_em_5d_pct: 5.36
+s5_pc_vol: 1.1
+s5_em_5d_pct: 4.68
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 47a7d67e71a60a0ef54018d9fb60a97b63ed1dbb7247c9cc0ceed38b39ccb4e5
+wiki_state_hash: 2984bcf1b2f00a4693c4eac68a9373bcf681f2aef2a838f2f0a85069196023d7
 ---
 
 # Itron, Inc. (ITRI)
@@ -42,24 +42,24 @@ wiki_state_hash: 47a7d67e71a60a0ef54018d9fb60a97b63ed1dbb7247c9cc0ceed38b39ccb4e
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -48.44 / 25.78 |
+| Net Score / Quant Composite | -47.65 / 26.18 |
 | Market Cap | $4.52B (Sweet Spot $2B-$80B: Yes) |
 | Price | 103.08 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.381 / 0.830 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.281 / 0.722 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.2795 / 0.3385 / 0.826 |
-| Primary 0.45d Spread / OI / DTE | 89.47% / 6 / 45 |
-| 25d Skew Norm / 5d Delta | -0.0104 / N/A |
-| 25d Call Wing (Spread / OI) | 177.14% / 1.0 |
-| 25d Put Wing (Spread / OI) | 175.00% / 62.0 |
-| Risk Note |  | convexity_gate: spread 89.5%; OI 6 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,13 +67,13 @@ wiki_state_hash: 47a7d67e71a60a0ef54018d9fb60a97b63ed1dbb7247c9cc0ceed38b39ccb4e
 - Constituent ETFs: GRID (0.50%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
+## Stage 5: Live Signal Telemetry (2026-12-02)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -8.87 | 68.6% | 9.13 | 1.3393 | 5.36% | None | 0.0 |
+| 0.19 | 59.77% | 9.13 | 1.1 | 4.68% | None | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $128.56 sits 26% above current price $101.39 for ITRI (9 analysts)

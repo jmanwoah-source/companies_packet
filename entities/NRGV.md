@@ -3,15 +3,15 @@ ticker: NRGV
 name: "Energy Vault Holdings, Inc."
 pillar: ENERGY_MATERIALS
 tier: MIRAGE_SHORT
-net_score: -84.9
-quant_composite_score: 7.55
+net_score: -79.76
+quant_composite_score: 10.12
 market_cap: 586489159.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -20,8 +20,8 @@ tags:
 - etf/grid
 - mcap/small
 - tier/mirage_short
-- gate/note_low_liq
-wiki_state_hash: e014d3a350067aef597f932adf6e806d708e2a8f50d15044d09cc05520d06836
+- gate/note_convexity
+wiki_state_hash: c162a25db7184dfa191e210a4f0a48dabeba267860f692fe7ebf243d81920645
 ---
 
 # Energy Vault Holdings, Inc. (NRGV)
@@ -32,24 +32,24 @@ wiki_state_hash: e014d3a350067aef597f932adf6e806d708e2a8f50d15044d09cc05520d0683
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -84.90 / 7.55 |
+| Net Score / Quant Composite | -79.76 / 10.12 |
 | Market Cap | $586.5M (Sweet Spot $2B-$80B: No) |
 | Price | 3.18 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.068 / 1.132 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.056 / 0.984 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.0908 / 1.2946 / 0.843 |
-| Primary 0.45d Spread / OI / DTE | 40.00% / 5 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0717 / N/A |
-| 25d Call Wing (Spread / OI) | 40.00% / 40.0 |
-| 25d Put Wing (Spread / OI) | 85.71% / 309.0 |
-| Risk Note |  | convexity_gate: spread 40.0%; OI 5 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 

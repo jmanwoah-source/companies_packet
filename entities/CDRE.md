@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 68ab93413131b6e2d0a0cb6509d64da3e48824f6df9eae1bf90cf7861e510547
+wiki_state_hash: 2cb5462594134ead0cf7ea2a2e2943dde718ab3e419ba6b5d511da79d3bba8c9
 ---
 
 # Cadre Holdings, Inc. (CDRE)
@@ -48,7 +48,7 @@ wiki_state_hash: 68ab93413131b6e2d0a0cb6509d64da3e48824f6df9eae1bf90cf7861e51054
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 

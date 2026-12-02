@@ -3,15 +3,15 @@ ticker: ATRO
 name: "Astronics Corporation"
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 69.98
-quant_composite_score: 84.99
+net_score: 61.36
+quant_composite_score: 80.68
 market_cap: 2663680080.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -20,8 +20,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
-- gate/note_low_liq
-wiki_state_hash: d1a28da1c29e7a7aac8bdb7edb43a6b4fdcba83856f773d8ecebfc825e7bba6b
+- gate/note_convexity
+wiki_state_hash: ed0c23f0d32c2fd0adf6573b6942bf0b2f3b0095e93e8200a9c28f095d22d056
 ---
 
 # Astronics Corporation (ATRO)
@@ -32,24 +32,24 @@ wiki_state_hash: d1a28da1c29e7a7aac8bdb7edb43a6b4fdcba83856f773d8ecebfc825e7bba6
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 69.98 / 84.99 |
+| Net Score / Quant Composite | 61.36 / 80.68 |
 | Market Cap | $2.66B (Sweet Spot $2B-$80B: Yes) |
 | Price | 60.00 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.918 / 0.181 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.765 / 0.158 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5545 / 0.7244 / 0.765 |
-| Primary 0.45d Spread / OI / DTE | 74.75% / 5 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0738 / N/A |
-| 25d Call Wing (Spread / OI) | 156.92% / 0.0 |
-| 25d Put Wing (Spread / OI) | 100.85% / 0.0 |
-| Risk Note |  | convexity_gate: spread 74.7%; OI 5 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 

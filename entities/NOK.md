@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -6.41
-s5_sv_pct: 53.65
+s5_action: "VETO_SQUEEZE"
+s5_d30: 18.48
+s5_sv_pct: 54.47
 s5_dtc: 1.4
-s5_pc_vol: 0.469
-s5_em_5d_pct: 6.53
-s5_div: -0.022
+s5_pc_vol: 0.788
+s5_em_5d_pct: 7.08
+s5_div: 0.051
 s5_wc_mat: null
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -30,7 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 456ddc4e677620abf601b282ac8fd58b9c6a4d8cc3c7ba82e6fddc6841b24bef
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: 3717824d8694388152c2eb9574b124cdeec4d784ab92cb517a0106ef06710f5b
 ---
 
 # Nokia Oyj (NOK)
@@ -58,24 +60,24 @@ wiki_state_hash: 456ddc4e677620abf601b282ac8fd58b9c6a4d8cc3c7ba82e6fddc6841b24be
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 58, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-28 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (0.82%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-02)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[CIEN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -6.41 | 53.65% | 1.4 | 0.4691 | 6.53% | -0.0217 | None |
+| 18.48 | 54.47% | 1.4 | 0.7876 | 7.08% | 0.0509 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $14.09 sits 78% above current price $7.91 for NOK (12 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $14.09 sits 73% above current price $8.14 for NOK (12 analysts)
 - **[medium] `sentiment_anomaly`:** NOK showing significant sentiment anomaly: 1.00 (2.3σ above its recent baseline)
 - **[medium] `price_sentiment_divergence`:** NOK price up 3.8% with significantly lower volume (30.42M vs 62.22M average, 0.5x), weak move that may not be sustainable
 <!-- STAGE5_END -->

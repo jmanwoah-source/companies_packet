@@ -3,39 +3,36 @@ ticker: CRWV
 name: "CoreWeave, Inc. Class A Common Stock"
 pillar: NEXTGEN_COMPUTE
 tier: MIRAGE_SHORT
-net_score: -86.39
-quant_composite_score: 6.81
+net_score: -81.43
+quant_composite_score: 9.29
 market_cap: 24552949876.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
-short_wing_warning: "OK"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: null
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 45.03
-s5_sv_pct: 54.29
+s5_action: "CLEAN_SHORT"
+s5_d30: -6.59
+s5_sv_pct: 63.21
 s5_dtc: 1.15
-s5_pc_vol: 0.779
-s5_em_5d_pct: 14.23
-s5_div: -0.078
+s5_pc_vol: 0.604
+s5_em_5d_pct: 13.61
+s5_div: -0.085
 s5_wc_mat: null
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/mirage_short
-- gate/approved
-- liquidity/tight
-- action/veto_squeeze
-- signal/squeeze_veto
+- gate/note_convexity
+- action/clean_short
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: f18a3ddfc0b0091b2be47b2078189e688cf6798439bd0662e21afe57ac544db2
+wiki_state_hash: 3c815d8fde2e852ceccdc7f9a91f5eb94c0251617ff11c3719dcda4c9a4e8264
 ---
 
 # CoreWeave, Inc. Class A Common Stock (CRWV)
@@ -46,23 +43,24 @@ wiki_state_hash: f18a3ddfc0b0091b2be47b2078189e688cf6798439bd0662e21afe57ac544db
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -86.39 / 6.81 |
+| Net Score / Quant Composite | -81.43 / 9.29 |
 | Market Cap | $24.55B (Sweet Spot $2B-$80B: Yes) |
 | Price | 44.15 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.045 / 1.157 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.037 / 1.006 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9376 / 1.5804 / 0.593 |
-| Primary 0.45d Spread / OI / DTE | 4.55% / 3096 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0868 / N/A |
-| 25d Call Wing (Spread / OI) | 4.78% / 2989.0 |
-| 25d Put Wing (Spread / OI) | 3.61% / 7192.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
@@ -80,19 +78,18 @@ wiki_state_hash: f18a3ddfc0b0091b2be47b2078189e688cf6798439bd0662e21afe57ac544db
 | Tribunal Summary | Despite AltmanZ 0.03 indicating distress, the company has $133B backlog, 168% YoY revenue growth, and is sold out through 2027. The PUT thesis is invalidated by overwhelming demand and pricing power, creating a severe bear-trap risk for short sellers. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-02)
+- **Action:** `CLEAN_SHORT` | **Signal Hubs:** [[HUB_SIGNAL_CLEAN_SHORT]]
 - **Sympathy Peers:** [[NBIS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 45.03 | 54.29% | 1.15 | 0.7795 | 14.23% | -0.0779 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[NBIS]]
+| -6.59 | 63.21% | 1.15 | 0.6039 | 13.61% | -0.0846 | None |
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $112.67 sits 120% above current price $51.03 for CRWV (39 analysts)
+- **[medium] `price_sentiment_divergence`:** CRWV price up 6.4% with lower than average volume (50.40M vs 77.15M average, 0.7x), weak move that may not be sustainable
 - **[medium] `analyst_called_it`:** CRWV rose 21.4% over the 5 sessions to Nov 30. Arvind Ramnani at Truist Securities raised its price target to $165 on Aug 24, 88 days before the move began. Of the 17 firms that published a price target on CRWV in the 90 days before the move, 3 had revised upward, 12 had revised downward and 2 left targets unchanged.
-- **[medium] `analyst_target_divergence`:** Analyst mean target $114.45 sits 138% above current price $47.96 for CRWV (38 analysts)
-- **[medium] `sentiment_price_divergence`:** CRWV sentiment reads bearish (-0.10) while the share price rose 3.7% on Nov 27
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-12, mat=0.704)
 - [MODIFIED] A description of the risks and uncertainties associated with our business is set forth below. You should carefully consider the risks and uncertainties described below, together with the other informa

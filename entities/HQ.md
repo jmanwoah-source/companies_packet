@@ -3,13 +3,13 @@ ticker: HQ
 name: "Horizon Quantum Holdings Ltd. Class A Ordinary Shares"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -56.19
-quant_composite_score: 21.91
+net_score: -51.25
+quant_composite_score: 24.38
 market_cap: 511523706.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
@@ -20,8 +20,8 @@ tags:
 - etf/qtum
 - mcap/small
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: d517d140ded6136ba2e5d104cc2ec8201c28af3727a450b8b81254f76c047a29
+- gate/note_convexity
+wiki_state_hash: 7108426b73f60721eb0a32175da1167d793bb5f2cc235052b94deb7a16e517d6
 ---
 
 # Horizon Quantum Holdings Ltd. Class A Ordinary Shares (HQ)
@@ -32,24 +32,24 @@ wiki_state_hash: d517d140ded6136ba2e5d104cc2ec8201c28af3727a450b8b81254f76c047a2
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -56.19 / 21.91 |
+| Net Score / Quant Composite | -51.25 / 24.38 |
 | Market Cap | $511.5M (Sweet Spot $2B-$80B: No) |
 | Price | 9.30 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.315 / 0.855 |
+| Bull / Bear Edge | 0.263 / 0.744 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.2296 / 1.4167 / 0.868 |
-| Primary 0.45d Spread / OI / DTE | 131.71% / 2 / 45 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 131.7%; OI 2 < 100 |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 

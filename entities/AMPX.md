@@ -3,15 +3,15 @@ ticker: AMPX
 name: "Amprius Technologies, Inc."
 pillar: ENERGY_MATERIALS
 tier: WATCHLIST
-net_score: -77.53
-quant_composite_score: 11.24
+net_score: -73.91
+quant_composite_score: 13.04
 market_cap: 903324656.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -19,8 +19,8 @@ tags:
 - pillar/energy_materials
 - mcap/small
 - tier/watchlist
-- gate/note_low_liq
-wiki_state_hash: 950bf1043e155f338fdd69fcacb38a0656af9e4910e21ec4566531cfd584e81a
+- gate/note_convexity
+wiki_state_hash: 3a10e586d7eb5d55c30c4ee6edcf745dbf64499a38721d9523dc5b706fb23486
 ---
 
 # Amprius Technologies, Inc. (AMPX)
@@ -31,24 +31,24 @@ wiki_state_hash: 950bf1043e155f338fdd69fcacb38a0656af9e4910e21ec4566531cfd584e81
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -77.53 / 11.24 |
+| Net Score / Quant Composite | -73.91 / 13.04 |
 | Market Cap | $903.3M (Sweet Spot $2B-$80B: No) |
 | Price | 6.16 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.178 / 1.057 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.113 / 0.919 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8057 / 1.2475 / 0.646 |
-| Primary 0.45d Spread / OI / DTE | 18.18% / 532 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0046 / N/A |
-| 25d Call Wing (Spread / OI) | 33.33% / 3445.0 |
-| 25d Put Wing (Spread / OI) | 20.00% / 1151.0 |
-| Risk Note |  | convexity_gate: spread 18.2% |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,35 +3,35 @@ ticker: VIAV
 name: "Viavi Solutions Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -54.64
-quant_composite_score: 22.68
+net_score: -49.83
+quant_composite_score: 25.08
 market_cap: 6922707734.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.01
-s5_sv_pct: 53.1
+s5_d30: -4.01
+s5_sv_pct: 43.87
 s5_dtc: 1.41
-s5_pc_vol: 0.109
-s5_em_5d_pct: 12.03
-s5_div: 0.091
+s5_pc_vol: 0.28
+s5_em_5d_pct: 11.82
+s5_div: 0.151
 s5_wc_mat: 0.651
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/ai_infra
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/note_convexity
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 8cc96a064ead4cb5fe813623b7e68ad4c346adfac53fb4b14acde7983717ab2b
+wiki_state_hash: f56d09def6e89f7c52e12497908394bc34538939774663d088c559e1562fec97
 ---
 
 # Viavi Solutions Inc. (VIAV)
@@ -42,24 +42,24 @@ wiki_state_hash: 8cc96a064ead4cb5fe813623b7e68ad4c346adfac53fb4b14acde7983717ab2
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -54.64 / 22.68 |
+| Net Score / Quant Composite | -49.83 / 25.08 |
 | Market Cap | $6.92B (Sweet Spot $2B-$80B: Yes) |
 | Price | 28.15 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.324 / 0.845 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.270 / 0.735 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7496 / 1.1321 / 0.662 |
-| Primary 0.45d Spread / OI / DTE | 21.36% / 767 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0662 / N/A |
-| 25d Call Wing (Spread / OI) | 43.48% / 2562.0 |
-| 25d Put Wing (Spread / OI) | 16.47% / 257.0 |
-| Risk Note |  | convexity_gate: spread 21.4% |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,18 +67,18 @@ wiki_state_hash: 8cc96a064ead4cb5fe813623b7e68ad4c346adfac53fb4b14acde7983717ab2
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
+## Stage 5: Live Signal Telemetry (2026-12-02)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[COHR]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 53.1% | 1.41 | 0.1093 | 12.03% | 0.0907 | 0.651 |
+| -4.01 | 43.87% | 1.41 | 0.2796 | 11.82% | 0.151 | 0.651 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $56.00 sits 83% above current price $30.44 for VIAV (7 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $56.00 sits 71% above current price $32.71 for VIAV (7 analysts)
+- **[medium] `options_skew_extreme`:** VIAV 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
 - **[medium] `options_skew_extreme`:** VIAV 25-delta skew steepened to the 95th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `price_sentiment_divergence`:** VIAV price up 3.4% with significantly lower volume (1.37M vs 5.59M average, 0.2x), weak move that may not be sustainable
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-05, mat=0.651)
 - [MODIFIED] •Uncertainty around timing, investment level and demand for our products used in connection with AI, data centers and related network infrastructure; •Uncertainty around the timing of our customers’ p

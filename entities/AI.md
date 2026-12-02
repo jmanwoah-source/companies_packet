@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/watchlist
 - gate/note_earnings
-wiki_state_hash: b2bca98db792631580a2de01ce4db93ca5f0d4caa47acf31693681a65bdcc14e
+wiki_state_hash: 4f91520e90d813dd80702d3bc354f9a4dba302485d915e5c0a6de5c83201c121
 ---
 
 # C3.ai, Inc. (AI)
@@ -49,11 +49,11 @@ wiki_state_hash: b2bca98db792631580a2de01ce4db93ca5f0d4caa47acf31693681a65bdcc14
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: 1, tag: EARNINGS_BINARY_AVOID)
+- Earnings: 2026-12-02 (days: 0, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: JEDI (3.77%)
 
 <!-- STAGE5_START -->

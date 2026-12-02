@@ -3,8 +3,8 @@ ticker: SLAB
 name: "Silicon Laboratories Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -56.05
-quant_composite_score: 21.98
+net_score: -58.84
+quant_composite_score: 20.58
 market_cap: 7389269895.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 4.01
-s5_sv_pct: 47.6
+s5_d30: 6.79
+s5_sv_pct: 34.65
 s5_dtc: 4.42
-s5_pc_vol: 1.167
-s5_em_5d_pct: 1.38
+s5_pc_vol: 0.621
+s5_em_5d_pct: 1.65
 s5_div: -0.428
 s5_wc_mat: 0.0
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: ddcd3f46f124bd99d87dbba5ca7464cbb62bbd3ad10f4cd0fc4cf09aa7297dea
+wiki_state_hash: 7740b1e9680bbbcf2170dfd440b391daf93881dfd1d52526fa8ffdec4327dbe0
 ---
 
 # Silicon Laboratories Inc. (SLAB)
@@ -43,12 +43,12 @@ wiki_state_hash: ddcd3f46f124bd99d87dbba5ca7464cbb62bbd3ad10f4cd0fc4cf09aa7297de
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -56.05 / 21.98 |
+| Net Score / Quant Composite | -58.84 / 20.58 |
 | Market Cap | $7.39B (Sweet Spot $2B-$80B: Yes) |
 | Price | 221.34 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.236 / 0.775 |
+| Bull / Bear Edge | 0.201 / 0.775 |
 
 ## 45-DTE Options Surface
 
@@ -60,7 +60,7 @@ wiki_state_hash: ddcd3f46f124bd99d87dbba5ca7464cbb62bbd3ad10f4cd0fc4cf09aa7297de
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
@@ -68,13 +68,13 @@ wiki_state_hash: ddcd3f46f124bd99d87dbba5ca7464cbb62bbd3ad10f4cd0fc4cf09aa7297de
 - Constituent ETFs: XSD (3.31%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
+## Stage 5: Live Signal Telemetry (2026-12-02)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[MCHP]], [[ON]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 47.6% | 4.42 | 1.1667 | 1.38% | -0.4278 | 0.0 |
+| 6.79 | 34.65% | 4.42 | 0.6212 | 1.65% | -0.4278 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `short_interest_spike`:** Short interest in SLAB rose 30% to 2.22M shares (6.8% of float, ~4.4 days to cover)

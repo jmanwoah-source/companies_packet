@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 16d208104d7f7958bedc7205e8e6e52f1c3b23dbdb796a06f10d9954fc9cbab0
+wiki_state_hash: 99c39ad5e1a134987f762e2ad1ec53555b682dd53f36d94b9a2b63e58f2220d3
 ---
 
 # Harmonic Inc. (HLIT)
@@ -48,7 +48,7 @@ wiki_state_hash: 16d208104d7f7958bedc7205e8e6e52f1c3b23dbdb796a06f10d9954fc9cbab
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 

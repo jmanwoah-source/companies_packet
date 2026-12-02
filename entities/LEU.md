@@ -3,34 +3,34 @@ ticker: LEU
 name: "Centrus Energy Corp."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -59.91
-quant_composite_score: 20.04
+net_score: -54.7
+quant_composite_score: 22.65
 market_cap: 1699988656.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 11.11
-s5_sv_pct: 41.52
+s5_d30: -8.03
+s5_sv_pct: 38.5
 s5_dtc: 6.13
-s5_pc_vol: 1.151
-s5_em_5d_pct: 12.37
-s5_div: 0.046
+s5_pc_vol: 0.25
+s5_em_5d_pct: 11.75
+s5_div: 0.031
 s5_wc_mat: 0.0
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/energy_materials
 - etf/ura
 - mcap/small
 - tier/neutral
-- gate/note_low_liq
+- gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: c460d856d3abdb8a2ef27fc408daef33a98ccec9f884c3c8a81706803e8cec21
+wiki_state_hash: 2ee7c5ed7c3911755b178b5cd7227987b9c0ef1d19764704a680b4816ed1daa9
 ---
 
 # Centrus Energy Corp. (LEU)
@@ -41,24 +41,24 @@ wiki_state_hash: c460d856d3abdb8a2ef27fc408daef33a98ccec9f884c3c8a81706803e8cec2
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -59.91 / 20.04 |
+| Net Score / Quant Composite | -54.70 / 22.65 |
 | Market Cap | $1.70B (Sweet Spot $2B-$80B: No) |
 | Price | 85.43 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.292 / 0.880 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.244 / 0.766 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8144 / 1.0410 / 0.782 |
-| Primary 0.45d Spread / OI / DTE | 21.62% / 251 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0855 / N/A |
-| 25d Call Wing (Spread / OI) | 47.15% / 423.0 |
-| 25d Put Wing (Spread / OI) | 18.18% / 178.0 |
-| Risk Note |  | convexity_gate: spread 21.6% |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
@@ -66,16 +66,16 @@ wiki_state_hash: c460d856d3abdb8a2ef27fc408daef33a98ccec9f884c3c8a81706803e8cec2
 - Constituent ETFs: URA (2.33%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
+## Stage 5: Live Signal Telemetry (2026-12-02)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 11.11 | 41.52% | 6.13 | 1.1506 | 12.37% | 0.0456 | 0.0 |
+| -8.03 | 38.5% | 6.13 | 0.2504 | 11.75% | 0.0313 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $177.90 sits 101% above current price $88.33 for LEU (20 analysts)
-- **[medium] `options_skew_extreme`:** LEU 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `price_sentiment_divergence`:** LEU price up 2.7% with significantly lower volume (319.42K vs 681.81K average, 0.5x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $177.90 sits 93% above current price $91.72 for LEU (20 analysts)
+- **[medium] `sentiment_price_divergence`:** LEU sentiment reads bearish (-0.25) while the share price rose 3.8% on Dec 1
+- **[medium] `options_pc_ratio_extreme`:** LEU put/call volume ratio fell to the 4th percentile of its 1-year range (0.25): call activity is unusually dominant relative to this stock's own history.
 <!-- STAGE5_END -->

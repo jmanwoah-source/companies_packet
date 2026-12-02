@@ -3,35 +3,35 @@ ticker: JBTM
 name: "JBT Marel Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: EMERGING_EDGE
-net_score: 76.37
-quant_composite_score: 88.18
+net_score: 65.79
+quant_composite_score: 82.89
 market_cap: 6343875180.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 6.25
-s5_sv_pct: 75.97
+s5_d30: -5.95
+s5_sv_pct: 80.91
 s5_dtc: 6.02
-s5_pc_vol: null
-s5_em_5d_pct: 3.58
+s5_pc_vol: 2.0
+s5_em_5d_pct: 3.65
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
-- gate/note_low_liq
+- gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 4f9c829012db880eef80fdb99fcfff444f6c3b3af8ee2f5b723875ceae67bbea
+wiki_state_hash: f1a40a304f86700daadbd77aef5ccfa7b5f8a1f3ecf46beefc312a315f570f51
 ---
 
 # JBT Marel Corporation (JBTM)
@@ -42,24 +42,24 @@ wiki_state_hash: 4f9c829012db880eef80fdb99fcfff444f6c3b3af8ee2f5b723875ceae67bbe
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 76.37 / 88.18 |
+| Net Score / Quant Composite | 65.79 / 82.89 |
 | Market Cap | $6.34B (Sweet Spot $2B-$80B: Yes) |
 | Price | 124.20 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.996 / 0.142 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.794 / 0.123 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3161 / 0.3708 / 0.852 |
-| Primary 0.45d Spread / OI / DTE | 97.30% / 2 / 45 |
-| 25d Skew Norm / 5d Delta | -0.0025 / N/A |
-| 25d Call Wing (Spread / OI) | 140.74% / 202.0 |
-| 25d Put Wing (Spread / OI) | 190.00% / 5.0 |
-| Risk Note |  | convexity_gate: spread 97.3%; OI 2 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
@@ -77,17 +77,17 @@ wiki_state_hash: 4f9c829012db880eef80fdb99fcfff444f6c3b3af8ee2f5b723875ceae67bbe
 | Tribunal Summary | Thesis relies on 2028 margin target, but near-term CPG weakness and tariff-driven supply chain distractions create execution risk. Low liquidity and thin short wing amplify downside if guidance slips. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
+## Stage 5: Live Signal Telemetry (2026-12-02)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 6.25 | 75.97% | 6.02 | None | 3.58% | None | 0.0 |
+| -5.95 | 80.91% | 6.02 | 2.0 | 3.65% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $160.13 sits 28% above current price $124.87 for JBTM (8 analysts)
-- **[medium] `options_skew_extreme`:** JBTM 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $160.13 sits 28% above current price $125.07 for JBTM (8 analysts)
+- **[medium] `options_skew_extreme`:** JBTM 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
 - **[medium] `volume_drop_anomaly`:** JBTM shows unusual volume drop: 163.89K vs 395.66K average (0.4x normal), indicating decreased interest or consolidation phase
 
 ### Active Narratives

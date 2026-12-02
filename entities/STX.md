@@ -3,34 +3,34 @@ ticker: STX
 name: "Seagate Technology Holdings plc"
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 81.31
-quant_composite_score: 90.65
+net_score: 73.71
+quant_composite_score: 86.86
 market_cap: 116998059260.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "OK"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: null
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 43.47
-s5_sv_pct: 44.23
+s5_d30: 9.46
+s5_sv_pct: 50.52
 s5_dtc: 1.44
-s5_pc_vol: 0.948
-s5_em_5d_pct: 11.07
-s5_div: -0.03
-s5_wc_mat: null
-s5_updated: "2026-12-01"
+s5_pc_vol: 0.806
+s5_em_5d_pct: 10.65
+s5_div: -0.031
+s5_wc_mat: 0.492
+s5_updated: "2026-12-02"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
 - tier/emerging_edge
-- gate/approved
-- liquidity/thin_risk
+- gate/note_convexity
+- signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: e70df228e4236941c1e115350b425167c08031f91fc3c66308e9368643d531cf
+wiki_state_hash: 62354ca1833f5270a9b074fca5ab9edd09377ff0d6a80021a51e67ccc7a95ed3
 ---
 
 # Seagate Technology Holdings plc (STX)
@@ -41,27 +41,28 @@ wiki_state_hash: e70df228e4236941c1e115350b425167c08031f91fc3c66308e9368643d531c
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 81.31 / 90.65 |
+| Net Score / Quant Composite | 73.71 / 86.86 |
 | Market Cap | $117.00B (Sweet Spot $2B-$80B: No) |
 | Price | 509.66 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 1.026 / 0.060 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.855 / 0.052 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7315 / 1.2840 / 0.570 |
-| Primary 0.45d Spread / OI / DTE | 13.92% / 293 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0689 / N/A |
-| 25d Call Wing (Spread / OI) | 13.23% / 1893.0 |
-| 25d Put Wing (Spread / OI) | 16.49% / 275.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 57, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -75,17 +76,17 @@ wiki_state_hash: e70df228e4236941c1e115350b425167c08031f91fc3c66308e9368643d531c
 | Tribunal Summary | CALL thesis is robust. Key risks are macro/geopolitical (noted in 10-K) but currently outweighed by 60% revenue growth and record margins. No dilution or concentration risks found. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-02)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[SNDK]], [[WDC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 43.47 | 44.23% | 1.44 | 0.9484 | 11.07% | -0.0301 | None |
+| 9.46 | 50.52% | 1.44 | 0.8056 | 10.65% | -0.0308 | 0.492 |
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $987.33 sits 66% above current price $593.65 for STX (24 analysts)
 - **[medium] `analyst_called_it`:** STX rose 23.3% over the 5 sessions to Nov 30. B of A Securities raised its price target to $1200 on Oct 21, 30 days before the move began. Of the 8 firms that published a price target on STX in the 90 days before the move, 4 had revised upward, 4 had revised downward and 0 left targets unchanged.
-- **[medium] `analyst_target_divergence`:** Analyst mean target $987.33 sits 75% above current price $563.59 for STX (24 analysts)
 - **[medium] `options_skew_extreme`:** STX 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
 
 ### SEC Item 1A Risk Diff (10-Q 2026-10-29, mat=0.492)

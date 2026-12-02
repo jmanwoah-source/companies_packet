@@ -3,36 +3,37 @@ ticker: NBIS
 name: "Nebius Group N.V."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -2.42
-quant_composite_score: 48.79
+net_score: -8.8
+quant_composite_score: 45.6
 market_cap: 21470400000.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
-short_wing_warning: "OK"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: null
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 82.22
-s5_sv_pct: 44.41
+s5_action: "VETO_SQUEEZE"
+s5_d30: 8.18
+s5_sv_pct: 52.65
 s5_dtc: 1.72
-s5_pc_vol: 0.545
-s5_em_5d_pct: 15.33
-s5_div: 0.223
+s5_pc_vol: 0.508
+s5_em_5d_pct: 14.36
+s5_div: 0.062
 s5_wc_mat: null
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/tight
+- gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 2c9d82c8e215ca498ceb99a7de1c33141616bb5fab4266d16660bebb13ae675a
+wiki_state_hash: ebc2af08308a3ae915fa1d75c7a90ea9301837dee5ca0eb3ae8a5b3dd4a13b38
 ---
 
 # Nebius Group N.V. (NBIS)
@@ -43,40 +44,41 @@ wiki_state_hash: 2c9d82c8e215ca498ceb99a7de1c33141616bb5fab4266d16660bebb13ae675
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -2.42 / 48.79 |
+| Net Score / Quant Composite | -8.80 / 45.60 |
 | Market Cap | $21.47B (Sweet Spot $2B-$80B: Yes) |
 | Price | 89.46 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.583 / 0.604 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.450 / 0.525 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.0256 / 1.6878 / 0.608 |
-| Primary 0.45d Spread / OI / DTE | 2.80% / 1557 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0430 / N/A |
-| 25d Call Wing (Spread / OI) | 3.08% / 2477.0 |
-| 25d Put Wing (Spread / OI) | 4.69% / 9145.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-12 (days: -19, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-12 (days: -20, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (0.61%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-02)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[CRWV]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 82.22 | 44.41% | 1.72 | 0.5454 | 15.33% | 0.2227 | None |
+| 8.18 | 52.65% | 1.72 | 0.5083 | 14.36% | 0.0624 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $231.60 sits 142% above current price $95.33 for NBIS (20 analysts)
-- **[medium] `price_sentiment_divergence`:** NBIS price up 6.6% with lower than average volume (29.43M vs 37.74M average, 0.8x), weak move that may not be sustainable
-- **[medium] `options_skew_extreme`:** NBIS 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $231.60 sits 123% above current price $103.64 for NBIS (20 analysts)
+- **[medium] `options_pc_ratio_extreme`:** NBIS put/call volume ratio fell to the 5th percentile of its 1-year range (0.51): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `price_sentiment_divergence`:** NBIS price up 8.7% with lower than average volume (29.17M vs 38.37M average, 0.8x), weak move that may not be sustainable
 <!-- STAGE5_END -->

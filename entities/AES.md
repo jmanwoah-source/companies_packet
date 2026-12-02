@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 27.98
+s5_d30: -24.51
+s5_sv_pct: 21.86
 s5_dtc: 3.45
-s5_pc_vol: 1.165
-s5_em_5d_pct: 11.89
-s5_div: -0.018
+s5_pc_vol: 0.488
+s5_em_5d_pct: 18.07
+s5_div: 0.015
 s5_wc_mat: 0.0
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/watchlist
 - gate/note_convexity
-wiki_state_hash: 224a90ef163e39a41fe19adc47e8407090697265ffb3b986ee7b86f0f09c1c52
+wiki_state_hash: 65de6fb88c09fcc6ac6919a0172aeda3b0ae7c5b2d70c4dac3cccd28b74456f6
 ---
 
 # The AES Corporation (AES)
@@ -58,7 +58,7 @@ wiki_state_hash: 224a90ef163e39a41fe19adc47e8407090697265ffb3b986ee7b86f0f09c1c5
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
@@ -66,16 +66,16 @@ wiki_state_hash: 224a90ef163e39a41fe19adc47e8407090697265ffb3b986ee7b86f0f09c1c5
 - Constituent ETFs: GRID (0.05%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
+## Stage 5: Live Signal Telemetry (2026-12-02)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 27.98% | 3.45 | 1.1646 | 11.89% | -0.0178 | 0.0 |
+| -24.51 | 21.86% | 3.45 | 0.488 | 18.07% | 0.0148 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `options_oi_wall_concentration`:** AES has a large put open-interest wall at the $15 strike for 2026-12-18: 18,343 contracts, 19% of all put open interest. Large walls often act as reference levels into expiry.
-- **[medium] `volume_drop_anomaly`:** AES shows unusual volume drop: 6.76M vs 17.06M average (0.4x normal), indicating decreased interest or consolidation phase
-- **[medium] `options_pc_ratio_extreme`:** AES put/call volume ratio reached the 98th percentile of its 1-year range (7.50): put activity is unusually heavy relative to this stock's own history.
+- **[high] `options_iv_rank_spike`:** AES implied volatility is at an IV rank of 100 out of 100 for the past year (ATM IV 128%): the options market is pricing unusually large moves versus this stock's own history.
+- **[medium] `options_oi_wall_concentration`:** AES has a large put open-interest wall at the $10 strike for 2027-01-15: 17,740 contracts, 19% of all put open interest. Large walls often act as reference levels into expiry.
+- **[medium] `options_oi_wall_concentration`:** AES has a large call open-interest wall at the $15 strike for 2027-01-15: 13,792 contracts, 19% of all call open interest. Large walls often act as reference levels into expiry.
 <!-- STAGE5_END -->

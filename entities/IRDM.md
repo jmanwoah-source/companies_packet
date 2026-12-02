@@ -16,13 +16,13 @@ pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: -14.45
-s5_sv_pct: 49.07
+s5_sv_pct: 42.71
 s5_dtc: 3.86
-s5_pc_vol: 0.043
-s5_em_5d_pct: 0.21
-s5_div: 0.3
+s5_pc_vol: 1.027
+s5_em_5d_pct: 7.7
+s5_div: 0.294
 s5_wc_mat: null
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/defense
 - etf/jedi
@@ -31,7 +31,7 @@ tags:
 - tier/emerging_edge
 - gate/note_convexity
 - signal/sympathy_lag
-wiki_state_hash: 799c74ce495000de8d33198ee599d1f528569f5059c61b531b15f59655cd0378
+wiki_state_hash: 5e69d6ae6af09803aa9621de2a021ee7b141b02c9e39366e8bc79fc661bc1dbc
 ---
 
 # Iridium Communications Inc. (IRDM)
@@ -59,7 +59,7 @@ wiki_state_hash: 799c74ce495000de8d33198ee599d1f528569f5059c61b531b15f59655cd037
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,17 +67,17 @@ wiki_state_hash: 799c74ce495000de8d33198ee599d1f528569f5059c61b531b15f59655cd037
 - Constituent ETFs: JEDI (2.10%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
+## Stage 5: Live Signal Telemetry (2026-12-02)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ASTS]], [[VSAT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -14.45 | 49.07% | 3.86 | 0.0435 | 0.21% | 0.2996 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[ASTS]], [[VSAT]]
+| -14.45 | 42.71% | 3.86 | 1.027 | 7.7% | 0.2941 | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ASTS]]
 
 ### PRO Anomalies
+- **[medium] `volume_spike_anomaly`:** IRDM shows unusual volume spike: 1.61M vs 801.20K average (2.0x normal), indicating increased interest or potential news catalyst
 - **[medium] `sentiment_anomaly`:** IRDM showing significant sentiment anomaly: -1.00 (2.5σ below its recent baseline)
 - **[medium] `price_sentiment_divergence`:** IRDM price up 2.7% with lower than average volume (511.93K vs 774.36K average, 0.7x), weak move that may not be sustainable
-- **[high] `company_kpi_trend`:** IRDM: Operating Income (GAAP) down 54.9% year over year, Q3 2025 to Q3 2026 (unfavorable)
 <!-- STAGE5_END -->

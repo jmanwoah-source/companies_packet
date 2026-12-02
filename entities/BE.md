@@ -3,37 +3,34 @@ ticker: BE
 name: "Bloom Energy Corporation"
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 53.18
-quant_composite_score: 76.59
+net_score: 41.16
+quant_composite_score: 70.58
 market_cap: 48197953441.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
-short_wing_warning: "OK"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: null
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 48.61
-s5_sv_pct: 64.53
+s5_action: "MONITOR"
+s5_d30: -42.55
+s5_sv_pct: 63.49
 s5_dtc: 1.08
-s5_pc_vol: 0.76
-s5_em_5d_pct: 13.75
-s5_div: -0.035
+s5_pc_vol: 0.617
+s5_em_5d_pct: 12.51
+s5_div: 0.033
 s5_wc_mat: 0.0
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/energy_materials
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
-- gate/approved
-- liquidity/tight
-- action/veto_squeeze
-- signal/squeeze_veto
+- gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 349b29c7300b4518c1db2de51c19b3eb122697d88a736fc201d8e4b0bf30d09f
+wiki_state_hash: f72930b8e99c173a2294af5db2f64f9fc9004548a3989d687fbdd72ac5e48dba
 ---
 
 # Bloom Energy Corporation (BE)
@@ -44,23 +41,24 @@ wiki_state_hash: 349b29c7300b4518c1db2de51c19b3eb122697d88a736fc201d8e4b0bf30d09
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 53.18 / 76.59 |
+| Net Score / Quant Composite | 41.16 / 70.58 |
 | Market Cap | $48.20B (Sweet Spot $2B-$80B: Yes) |
 | Price | 163.02 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.831 / 0.327 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.656 / 0.284 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8634 / 1.6791 / 0.514 |
-| Primary 0.45d Spread / OI / DTE | 0.52% / 3945 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0290 / N/A |
-| 25d Call Wing (Spread / OI) | 7.83% / 3023.0 |
-| 25d Put Wing (Spread / OI) | 2.33% / 1347.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
@@ -68,16 +66,16 @@ wiki_state_hash: 349b29c7300b4518c1db2de51c19b3eb122697d88a736fc201d8e4b0bf30d09
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-02)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ENPH]], [[FCEL]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 48.61 | 64.53% | 1.08 | 0.7599 | 13.75% | -0.0347 | 0.0 |
+| -42.55 | 63.49% | 1.08 | 0.6174 | 12.51% | 0.0328 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `mentions_3std_deviation`:** BE Mentions is significantly above, 3.6 standard deviations above baseline (current: 76.00, baseline: 25.75)
-- **[medium] `mention_anomaly`:** BE experiencing significant mention volume spike: 76 mentions (2.9σ above its recent baseline)
-- **[high] `analyst_called_it`:** BE rose 35.1% over the 5 sessions to Nov 30. Manav Gupta at UBS raised its price target to $325 on Sep 7, 74 days before the move began. Of the 13 firms that published a price target on BE in the 90 days before the move, 9 had revised upward, 2 had revised downward and 2 left targets unchanged.
+- **[high] `mentions_3std_deviation`:** BE Mentions is significantly above, 8.5 standard deviations above baseline (current: 174.00, baseline: 27.69)
+- **[high] `mention_anomaly`:** BE experiencing extreme mention volume spike: 174 mentions (4.5σ above its recent baseline)
+- **[high] `youtube_mention_spike`:** YouTube mentions of BE jumped to 8 in the last day, about 10.4x their recent average of 0.8 per day.
 <!-- STAGE5_END -->

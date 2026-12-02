@@ -3,15 +3,15 @@ ticker: SAIC
 name: "Science Applications International Corporation"
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 37.59
-quant_composite_score: 68.8
+net_score: 53.7
+quant_composite_score: 76.85
 market_cap: 6335760365.0
 execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
-conv_flag: "RICH_VOL"
-structure_hint: "DEBIT_SPREAD_45D"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_earnings
-wiki_state_hash: fe687e878d6ff93df38443c5a14bdf144771b9e7fe2e45c7ebb851152621c1e5
+wiki_state_hash: fb23b928dfc872f707601cc2d4e2cbcbaadc24d51cc591253d5b3b76a8fcacaa
 ---
 
 # Science Applications International Corporation (SAIC)
@@ -33,28 +33,28 @@ wiki_state_hash: fe687e878d6ff93df38443c5a14bdf144771b9e7fe2e45c7ebb851152621c1e
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 37.59 / 68.80 |
+| Net Score / Quant Composite | 53.70 / 76.85 |
 | Market Cap | $6.34B (Sweet Spot $2B-$80B: Yes) |
 | Price | 151.22 |
-| Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.504 / 0.168 |
+| Options Gate / Structure | NOTE_EARNINGS / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.720 / 0.210 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4526 / 0.2579 / 1.755 |
-| Primary 0.45d Spread / OI / DTE | 39.39% / 0 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0532 / N/A |
-| 25d Call Wing (Spread / OI) | 111.41% / 0.0 |
-| 25d Put Wing (Spread / OI) | 85.71% / 0.0 |
-| Risk Note |  | convexity_gate: spread 39.4%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: 2, tag: EARNINGS_BINARY_AVOID)
+- Earnings: 2026-12-03 (days: 1, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: JEDI (1.57%)
 
 ## Adversarial Red Team

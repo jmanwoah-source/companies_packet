@@ -7,7 +7,7 @@ entity_count: 24
 tags:
   - hub/pillar
   - pillar/nextgen_compute
-wiki_state_hash: ed866fe0e72d7b23587171e1ab361619623b76c9b6b8338fefda6eeb24cdca1f
+wiki_state_hash: fad26e87ff22c8af65d8b3e4b92d01b86b010ac227734b3add908af43509af0a
 ---
 
 # Next-Gen Compute & Quantum (HUB_NEXTGEN_COMPUTE)
@@ -16,44 +16,44 @@ wiki_state_hash: ed866fe0e72d7b23587171e1ab361619623b76c9b6b8338fefda6eeb24cdca1
 
 | Benchmark | Price | 20d RS (%) | 20d RV | Verdict | Regime Mult | US10Y |
 |---|---|---|---|---|---|---|
-| QTUM | 127.45 | -2.47 | 0.6771 | NEUTRAL | 0.90 | 4.93 |
+| QTUM | 127.35 | -3.65 | 0.6754 | NEUTRAL | 0.90 | 5.06 |
 
 ## GOLDEN Setups
 
 | Ticker | Net Score | Gate | Liquidity | Sweet Spot |
 |---|---|---|---|---|
-| [[CRUS]] | 86.71 | NOTE_LOW_LIQ | N/A | Yes |
-| [[QUBT]] | 82.05 | NOTE_LOW_LIQ | N/A | No |
+| [[CRUS]] | 78.52 | NOTE_CONVEXITY | N/A | Yes |
+| [[MDB]] | 75.94 | NOTE_CONVEXITY | N/A | Yes |
 
 ## MIRAGE_SHORT Setups
 
 | Ticker | Net Score | Gate | Liquidity | Sweet Spot |
 |---|---|---|---|---|
-| [[CRWV]] | -86.39 | APPROVED | TIGHT | Yes |
+| [[CRWV]] | -81.43 | NOTE_CONVEXITY | N/A | Yes |
 
 ## All Entities (24)
 
-- [[BABA]] — EMERGING_EDGE (net 57.07, APPROVED)
-- [[BIDU]] — EMERGING_EDGE (net 71.59, NOTE_CONVEXITY)
-- [[CRUS]] — GOLDEN (net 86.71, NOTE_LOW_LIQ)
-- [[CRWV]] — MIRAGE_SHORT (net -86.39, APPROVED)
-- [[HQ]] — NEUTRAL (net -56.19, NOTE_LOW_LIQ)
-- [[INFQ]] — NEUTRAL (net 25.56, NOTE_LOW_LIQ)
-- [[IONQ]] — WATCHLIST (net -81.63, APPROVED)
-- [[LMT]] — EMERGING_EDGE (net 49.03, APPROVED)
-- [[LSCC]] — WATCHLIST (net -63.38, NOTE_LOW_LIQ)
-- [[MDB]] — EMERGING_EDGE (net 70.02, NOTE_EARNINGS)
-- [[MKSI]] — NEUTRAL (net 14.81, NOTE_LOW_LIQ)
-- [[NBIS]] — NEUTRAL (net -2.42, APPROVED)
-- [[NET]] — WATCHLIST (net -72.64, APPROVED)
-- [[NOC]] — NEUTRAL (net 32.44, NOTE_LOW_LIQ)
+- [[BABA]] — EMERGING_EDGE (net 45.05, NOTE_CONVEXITY)
+- [[BIDU]] — EMERGING_EDGE (net 64.81, NOTE_CONVEXITY)
+- [[CRUS]] — GOLDEN (net 78.52, NOTE_CONVEXITY)
+- [[CRWV]] — MIRAGE_SHORT (net -81.43, NOTE_CONVEXITY)
+- [[HQ]] — NEUTRAL (net -51.25, NOTE_CONVEXITY)
+- [[INFQ]] — NEUTRAL (net 19.60, NOTE_CONVEXITY)
+- [[IONQ]] — WATCHLIST (net -77.95, NOTE_CONVEXITY)
+- [[LMT]] — EMERGING_EDGE (net 37.10, NOTE_CONVEXITY)
+- [[LSCC]] — NEUTRAL (net -57.95, NOTE_CONVEXITY)
+- [[MDB]] — GOLDEN (net 75.94, NOTE_CONVEXITY)
+- [[MKSI]] — NEUTRAL (net 10.25, NOTE_CONVEXITY)
+- [[NBIS]] — NEUTRAL (net -8.80, NOTE_CONVEXITY)
+- [[NET]] — WATCHLIST (net -69.26, NOTE_CONVEXITY)
+- [[NOC]] — NEUTRAL (net 28.60, NOTE_CONVEXITY)
 - [[NOK]] — NEUTRAL (net -18.19, NOTE_CONVEXITY)
-- [[ONTO]] — NEUTRAL (net -46.71, NOTE_CONVEXITY)
-- [[QNT]] — NEUTRAL (net -44.05, APPROVED)
-- [[QUBT]] — GOLDEN (net 82.05, NOTE_LOW_LIQ)
-- [[RDNT]] — WATCHLIST (net -79.47, NOTE_LOW_LIQ)
-- [[RGTI]] — NEUTRAL (net 3.72, APPROVED)
-- [[RTX]] — NEUTRAL (net -24.34, APPROVED)
-- [[SNOW]] — NEUTRAL (net -57.98, NOTE_EARNINGS)
-- [[TSEM]] — EMERGING_EDGE (net 67.61, NOTE_LOW_LIQ)
+- [[ONTO]] — NEUTRAL (net -35.84, NOTE_CONVEXITY)
+- [[QNT]] — NEUTRAL (net -43.87, NOTE_CONVEXITY)
+- [[QUBT]] — EMERGING_EDGE (net 74.57, NOTE_CONVEXITY)
+- [[RDNT]] — WATCHLIST (net -73.91, NOTE_CONVEXITY)
+- [[RGTI]] — NEUTRAL (net 0.74, NOTE_CONVEXITY)
+- [[RTX]] — NEUTRAL (net -27.23, NOTE_CONVEXITY)
+- [[SNOW]] — WATCHLIST (net -63.96, NOTE_EARNINGS)
+- [[TSEM]] — EMERGING_EDGE (net 58.92, NOTE_CONVEXITY)
 - [[WIT]] — EMERGING_EDGE (net 52.34, NOTE_CONVEXITY)

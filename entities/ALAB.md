@@ -2,27 +2,27 @@
 ticker: ALAB
 name: "Astera Labs, Inc. Common Stock"
 pillar: SEMI_SUBSYSTEMS
-tier: EMERGING_EDGE
-net_score: 44.87
-quant_composite_score: 72.44
+tier: NEUTRAL
+net_score: 23.06
+quant_composite_score: 61.53
 market_cap: 36151923359.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
-short_wing_warning: "OK"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: null
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 17.8
-s5_sv_pct: 40.49
+s5_d30: -51.98
+s5_sv_pct: 36.42
 s5_dtc: 1.5
-s5_pc_vol: 1.11
-s5_em_5d_pct: 13.33
-s5_div: 0.023
+s5_pc_vol: 0.626
+s5_em_5d_pct: 12.58
+s5_div: 0.052
 s5_wc_mat: null
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -30,11 +30,10 @@ tags:
 - etf/xsd
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/approved
-- liquidity/tight
+- tier/neutral
+- gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: b1a414deb307c28b444bc59696f631a5d70c88d8520163517c2f4cf195d6276e
+wiki_state_hash: c660a91e96d7532350198ec34fabd8c365c4a772f2859f65b45715a378b3ee21
 ---
 
 # Astera Labs, Inc. Common Stock (ALAB)
@@ -44,24 +43,25 @@ wiki_state_hash: b1a414deb307c28b444bc59696f631a5d70c88d8520163517c2f4cf195d6276
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 44.87 / 72.44 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 23.06 / 61.53 |
 | Market Cap | $36.15B (Sweet Spot $2B-$80B: Yes) |
 | Price | 206.84 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.787 / 0.376 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.527 / 0.327 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8904 / 1.6328 / 0.545 |
-| Primary 0.45d Spread / OI / DTE | 6.42% / 1456 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0487 / N/A |
-| 25d Call Wing (Spread / OI) | 17.57% / 1370.0 |
-| 25d Put Wing (Spread / OI) | 13.20% / 521.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
@@ -81,16 +81,16 @@ wiki_state_hash: b1a414deb307c28b444bc59696f631a5d70c88d8520163517c2f4cf195d6276
 | Tribunal Summary | A=65 B=58 C=55 fin=78 mc=33085343421 kill=25% MODERATE_BULL |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
+## Stage 5: Live Signal Telemetry (2026-12-02)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CRDO]], [[MRVL]], [[RMBS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 17.8 | 40.49% | 1.5 | 1.1101 | 13.33% | 0.0234 | None |
+| -51.98 | 36.42% | 1.5 | 0.6265 | 12.58% | 0.0519 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $338.87 sits 54% above current price $219.25 for ALAB (21 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $338.87 sits 49% above current price $226.33 for ALAB (21 analysts)
 - **[medium] `options_pc_ratio_extreme`:** ALAB put/call volume ratio reached the 97th percentile of its 1-year range (1.11): put activity is unusually heavy relative to this stock's own history.
 - **[medium] `sentiment_3std_deviation`:** ALAB Sentiment is significantly above, 3.4 standard deviations above baseline (current: 1.00, baseline: 0.11)
 <!-- STAGE5_END -->

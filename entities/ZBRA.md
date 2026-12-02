@@ -3,36 +3,37 @@ ticker: ZBRA
 name: "Zebra Technologies Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -30.26
-quant_composite_score: 34.87
+net_score: -28.27
+quant_composite_score: 35.87
 market_cap: 15609506250.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 14.79
-s5_sv_pct: 65.66
+s5_d30: 28.15
+s5_sv_pct: 52.89
 s5_dtc: 1.22
-s5_pc_vol: 0.545
-s5_em_5d_pct: 5.91
+s5_pc_vol: 4.667
+s5_em_5d_pct: 6.12
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 013b2124b497a4981a8249f25ac3d739c0984aaa6cd647985117a088ce948309
+- signal/retail_crowded
+wiki_state_hash: bfac794f1931e17cdcdf387603f6d23f56383006ac1bc7c8e7c1da700f5e3bb4
 ---
 
 # Zebra Technologies Corporation (ZBRA)
@@ -43,24 +44,24 @@ wiki_state_hash: 013b2124b497a4981a8249f25ac3d739c0984aaa6cd647985117a088ce94830
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -30.26 / 34.87 |
+| Net Score / Quant Composite | -28.27 / 35.87 |
 | Market Cap | $15.61B (Sweet Spot $2B-$80B: Yes) |
 | Price | 331.50 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.445 / 0.710 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.371 / 0.618 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4189 / 0.5152 / 0.813 |
-| Primary 0.45d Spread / OI / DTE | 29.63% / 30 / 45 |
-| 25d Skew Norm / 5d Delta | 0.1069 / N/A |
-| 25d Call Wing (Spread / OI) | 54.26% / 9.0 |
-| 25d Put Wing (Spread / OI) | 45.33% / 5.0 |
-| Risk Note |  | convexity_gate: spread 29.6%; OI 30 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
@@ -68,13 +69,13 @@ wiki_state_hash: 013b2124b497a4981a8249f25ac3d739c0984aaa6cd647985117a088ce94830
 - Constituent ETFs: ROBO (1.26%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
+## Stage 5: Live Signal Telemetry (2026-12-02)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[CGNX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 14.79 | 65.66% | 1.22 | 0.5455 | 5.91% | None | 0.0 |
+| 28.15 | 52.89% | 1.22 | 4.6667 | 6.12% | None | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `sentiment_price_divergence`:** ZBRA sentiment reads bullish (1.00) while the share price fell 0.6% on Nov 30

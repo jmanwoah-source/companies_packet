@@ -3,15 +3,15 @@ ticker: OLED
 name: "Universal Display Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -23.19
-quant_composite_score: 38.41
+net_score: -21.67
+quant_composite_score: 39.17
 market_cap: 3896360517.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -21,8 +21,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: 7912d8046ae1813e68730d7a2b6cd60088b72933247f63a9f463efd3fbfcf405
+- gate/note_convexity
+wiki_state_hash: 3ada4d89f96ba16e062af2e40902eaa9275bda84c3e8e6bdd56e191fbdd7ab90
 ---
 
 # Universal Display Corporation (OLED)
@@ -33,24 +33,24 @@ wiki_state_hash: 7912d8046ae1813e68730d7a2b6cd60088b72933247f63a9f463efd3fbfcf40
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -23.19 / 38.41 |
+| Net Score / Quant Composite | -21.67 / 39.17 |
 | Market Cap | $3.90B (Sweet Spot $2B-$80B: Yes) |
 | Price | 86.54 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.481 / 0.682 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.364 / 0.551 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3585 / 0.5331 / 0.672 |
-| Primary 0.45d Spread / OI / DTE | 71.43% / 26 / 45 |
-| 25d Skew Norm / 5d Delta | 0.4432 / N/A |
-| 25d Call Wing (Spread / OI) | 36.62% / 25.0 |
-| 25d Put Wing (Spread / OI) | 161.90% / 1.0 |
-| Risk Note |  | convexity_gate: spread 71.4%; OI 26 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 

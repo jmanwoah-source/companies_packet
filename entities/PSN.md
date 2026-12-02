@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.01
-s5_sv_pct: 74.68
+s5_d30: 8.03
+s5_sv_pct: 79.58
 s5_dtc: 4.71
-s5_pc_vol: 0.011
-s5_em_5d_pct: 5.29
-s5_div: 0.126
+s5_pc_vol: 0.092
+s5_em_5d_pct: 6.67
+s5_div: 0.002
 s5_wc_mat: null
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/defense
 - etf/jedi
@@ -31,7 +31,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: fd4a80560c11252e30fb47486e437f9f73180c205dc6e4a0dc5f9ae54828f095
+wiki_state_hash: 7ed75bd7ea895d600fd1eafa39258d988dca022764ac5c9537db24e1af1fce5c
 ---
 
 # Parsons Corporation (PSN)
@@ -59,7 +59,7 @@ wiki_state_hash: fd4a80560c11252e30fb47486e437f9f73180c205dc6e4a0dc5f9ae54828f09
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,13 +67,13 @@ wiki_state_hash: fd4a80560c11252e30fb47486e437f9f73180c205dc6e4a0dc5f9ae54828f09
 - Constituent ETFs: JEDI (1.75%), SHLD (0.93%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
+## Stage 5: Live Signal Telemetry (2026-12-02)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[LDOS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 74.68% | 4.71 | 0.0112 | 5.29% | 0.1258 | None |
+| 8.03 | 79.58% | 4.71 | 0.0918 | 6.67% | 0.0021 | None |
 
 ### PRO Anomalies
 - **[medium] `volume_drop_anomaly`:** PSN shows unusual volume drop: 357.52K vs 842.40K average (0.4x normal), indicating decreased interest or consolidation phase

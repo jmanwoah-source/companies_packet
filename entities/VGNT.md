@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 5c27f8a24c1c9150426e56ed2440ed6d9cedb5b22d890189095b7eac44b38c83
+wiki_state_hash: 02062f6aa7962b0d3633923fb7e18a5fdf992943ecfa2ebf102e56acac9edf15
 ---
 
 # Versigent PLC (VGNT)
@@ -49,7 +49,7 @@ wiki_state_hash: 5c27f8a24c1c9150426e56ed2440ed6d9cedb5b22d890189095b7eac44b38c8
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 

@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 17.23
-s5_sv_pct: 58.67
+s5_action: "MONITOR"
+s5_d30: -15.69
+s5_sv_pct: 47.66
 s5_dtc: 11.04
-s5_pc_vol: 0.25
-s5_em_5d_pct: 11.41
-s5_div: -0.08
+s5_pc_vol: 0.0
+s5_em_5d_pct: 10.65
+s5_div: -0.118
 s5_wc_mat: null
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -30,9 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
-wiki_state_hash: 6d388c93469249ae9349829ea3150bd870bce973120b7b98549a9339173db7dd
+wiki_state_hash: e231b94e35633ff9c2b2f6f86de2d9ebd1f17b16d4a7dc07fc514d3e5668f854
 ---
 
 # Wipro Limited (WIT)
@@ -60,24 +58,24 @@ wiki_state_hash: 6d388c93469249ae9349829ea3150bd870bce973120b7b98549a9339173db7d
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-15 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-15 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.56%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-02)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 17.23 | 58.67% | 11.04 | 0.25 | 11.41% | -0.0798 | None |
+| -15.69 | 47.66% | 11.04 | 0.0 | 10.65% | -0.1185 | None |
 
 ### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** WIT sentiment reads bullish (0.80) while the share price fell 0.5% on Nov 30
 - **[medium] `sentiment_price_divergence`:** WIT sentiment reads bullish (0.67) while the share price fell 0.5% on Nov 30
 - **[medium] `sentiment_price_divergence`:** WIT sentiment reads bearish (-0.50) while the share price rose 1.8% on Nov 27
-- **[medium] `mention_anomaly`:** WIT experiencing significant mention volume spike: 33 mentions (2.1σ above its recent baseline)
 <!-- STAGE5_END -->

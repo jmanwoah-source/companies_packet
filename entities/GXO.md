@@ -3,15 +3,15 @@ ticker: GXO
 name: "GXO Logistics, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 5.49
-quant_composite_score: 52.74
+net_score: -2.08
+quant_composite_score: 48.96
 market_cap: 6323982229.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: null
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -21,9 +21,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/thin_risk
-wiki_state_hash: c867ee70973004a84a5537c2eefc6e09bd79cd9b9bf31f92e9faf41859f4432e
+- gate/note_convexity
+wiki_state_hash: 32c09d20f06e99078b24a75529d0c62c9b5b2519974d3adc492ddca6aa25ea5e
 ---
 
 # GXO Logistics, Inc. (GXO)
@@ -34,23 +33,24 @@ wiki_state_hash: c867ee70973004a84a5537c2eefc6e09bd79cd9b9bf31f92e9faf41859f4432
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 5.49 / 52.74 |
+| Net Score / Quant Composite | -2.08 / 48.96 |
 | Market Cap | $6.32B (Sweet Spot $2B-$80B: Yes) |
 | Price | 55.95 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.615 / 0.568 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.476 / 0.494 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3239 / 0.5034 / 0.643 |
-| Primary 0.45d Spread / OI / DTE | 12.84% / 4196 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0482 / N/A |
-| 25d Call Wing (Spread / OI) | 44.44% / 138.0 |
-| 25d Put Wing (Spread / OI) | 31.58% / 159.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 

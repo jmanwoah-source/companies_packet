@@ -7,7 +7,7 @@ entity_count: 40
 tags:
   - hub/pillar
   - pillar/defense
-wiki_state_hash: 4e1ee4e3446846e80bad7920dfd63c94ffa1d93604b2fc0e591176ee44ed9671
+wiki_state_hash: 2c26668b5fd0d4c66ee7cc7dc5d238b1ac9e3de102cbb4cc7650c957e720ccd2
 ---
 
 # Defense & Aerospace (HUB_DEFENSE)
@@ -16,62 +16,62 @@ wiki_state_hash: 4e1ee4e3446846e80bad7920dfd63c94ffa1d93604b2fc0e591176ee44ed967
 
 | Benchmark | Price | 20d RS (%) | 20d RV | Verdict | Regime Mult | US10Y |
 |---|---|---|---|---|---|---|
-| SHLD | 60.91 | -4.17 | 0.3692 | NEUTRAL | 0.90 | 4.93 |
+| SHLD | 61.85 | -2.41 | 0.3744 | NEUTRAL | 0.90 | 5.06 |
 
 ## GOLDEN Setups
 
 | Ticker | Net Score | Gate | Liquidity | Sweet Spot |
 |---|---|---|---|---|
-| [[AMTM]] | 85.44 | NOTE_LOW_LIQ | N/A | Yes |
-| [[HWM]] | 85.40 | APPROVED | THIN_RISK | No |
+| [[HWM]] | 78.52 | NOTE_CONVEXITY | N/A | No |
+| [[AMTM]] | 76.73 | NOTE_CONVEXITY | N/A | Yes |
+| [[LDOS]] | 76.22 | NOTE_CONVEXITY | N/A | Yes |
 
 ## MIRAGE_SHORT Setups
 
 | Ticker | Net Score | Gate | Liquidity | Sweet Spot |
 |---|---|---|---|---|
-| [[FTAI]] | -87.48 | NOTE_LOW_LIQ | N/A | Yes |
-| [[VOYG]] | -85.81 | NOTE_LOW_LIQ | N/A | No |
-| [[LUNR]] | -83.93 | APPROVED | THIN_RISK | Yes |
+| [[FTAI]] | -82.68 | NOTE_CONVEXITY | N/A | Yes |
+| [[VOYG]] | -80.78 | NOTE_CONVEXITY | N/A | No |
 
 ## All Entities (40)
 
-- [[AADX]] — WATCHLIST (net -63.38, NOTE_EARNINGS)
-- [[ACHR]] — EMERGING_EDGE (net 37.65, APPROVED)
-- [[AMTM]] — GOLDEN (net 85.44, NOTE_LOW_LIQ)
-- [[ARXS]] — NEUTRAL (net -41.34, NOTE_LOW_LIQ)
-- [[ASTS]] — NEUTRAL (net -40.35, APPROVED)
-- [[ATRO]] — EMERGING_EDGE (net 69.98, NOTE_LOW_LIQ)
-- [[AVAV]] — WATCHLIST (net -69.85, APPROVED)
-- [[AVEX]] — NEUTRAL (net -59.19, NOTE_LOW_LIQ)
-- [[AXON]] — NEUTRAL (net -22.22, APPROVED)
-- [[BA]] — WATCHLIST (net -68.25, APPROVED)
+- [[AADX]] — NEUTRAL (net -57.95, NOTE_EARNINGS)
+- [[ACHR]] — NEUTRAL (net 30.34, NOTE_CONVEXITY)
+- [[AMTM]] — GOLDEN (net 76.73, NOTE_CONVEXITY)
+- [[ARXS]] — NEUTRAL (net -49.83, NOTE_CONVEXITY)
+- [[ASTS]] — NEUTRAL (net -40.73, NOTE_CONVEXITY)
+- [[ATRO]] — EMERGING_EDGE (net 61.36, NOTE_CONVEXITY)
+- [[AVAV]] — WATCHLIST (net -66.76, NOTE_CONVEXITY)
+- [[AVEX]] — NEUTRAL (net -54.02, NOTE_CONVEXITY)
+- [[AXON]] — NEUTRAL (net -25.46, NOTE_CONVEXITY)
+- [[BA]] — WATCHLIST (net -68.25, NOTE_CONVEXITY)
 - [[BBAI]] — NEUTRAL (net -8.80, NOTE_CONVEXITY)
-- [[BETA]] — NEUTRAL (net -49.75, NOTE_LOW_LIQ)
-- [[BKSY]] — WATCHLIST (net -79.47, NOTE_LOW_LIQ)
-- [[BWXT]] — NEUTRAL (net 19.17, APPROVED)
-- [[CACI]] — EMERGING_EDGE (net 49.50, NOTE_LOW_LIQ)
+- [[BETA]] — NEUTRAL (net -45.40, NOTE_CONVEXITY)
+- [[BKSY]] — WATCHLIST (net -73.91, NOTE_CONVEXITY)
+- [[BWXT]] — NEUTRAL (net 14.02, NOTE_CONVEXITY)
+- [[CACI]] — EMERGING_EDGE (net 49.50, NOTE_CONVEXITY)
 - [[CDRE]] — NEUTRAL (net -20.02, NOTE_CONVEXITY)
-- [[ESLT]] — NEUTRAL (net 10.99, NOTE_LOW_LIQ)
-- [[FEIM]] — NEUTRAL (net 32.80, NOTE_LOW_LIQ)
-- [[FTAI]] — MIRAGE_SHORT (net -87.48, NOTE_LOW_LIQ)
-- [[GD]] — EMERGING_EDGE (net 77.83, NOTE_LOW_LIQ)
-- [[HAWK]] — NEUTRAL (net -46.71, NOTE_LOW_LIQ)
-- [[HII]] — EMERGING_EDGE (net 78.27, NOTE_LOW_LIQ)
-- [[HONA]] — EMERGING_EDGE (net 66.38, NOTE_LOW_LIQ)
-- [[HWM]] — GOLDEN (net 85.40, APPROVED)
+- [[ESLT]] — NEUTRAL (net 2.65, NOTE_CONVEXITY)
+- [[FEIM]] — NEUTRAL (net 32.80, NOTE_CONVEXITY)
+- [[FTAI]] — MIRAGE_SHORT (net -82.68, NOTE_CONVEXITY)
+- [[GD]] — EMERGING_EDGE (net 73.71, NOTE_CONVEXITY)
+- [[HAWK]] — NEUTRAL (net -35.84, NOTE_CONVEXITY)
+- [[HII]] — EMERGING_EDGE (net 68.02, NOTE_CONVEXITY)
+- [[HONA]] — EMERGING_EDGE (net 57.66, NOTE_CONVEXITY)
+- [[HWM]] — GOLDEN (net 78.52, NOTE_CONVEXITY)
 - [[IRDM]] — EMERGING_EDGE (net 40.36, NOTE_CONVEXITY)
-- [[KRMN]] — NEUTRAL (net -14.13, NOTE_LOW_LIQ)
-- [[KTOS]] — NEUTRAL (net -10.23, NOTE_LOW_LIQ)
-- [[LDOS]] — EMERGING_EDGE (net 77.94, NOTE_LOW_LIQ)
-- [[LHX]] — EMERGING_EDGE (net 73.25, NOTE_LOW_LIQ)
-- [[LUNR]] — MIRAGE_SHORT (net -83.93, APPROVED)
-- [[MRCY]] — EMERGING_EDGE (net 35.25, NOTE_LOW_LIQ)
-- [[OSIS]] — EMERGING_EDGE (net 53.55, NOTE_LOW_LIQ)
-- [[PL]] — NEUTRAL (net -58.01, NOTE_LOW_LIQ)
+- [[KRMN]] — NEUTRAL (net -14.46, NOTE_CONVEXITY)
+- [[KTOS]] — NEUTRAL (net -3.09, NOTE_CONVEXITY)
+- [[LDOS]] — GOLDEN (net 76.22, NOTE_CONVEXITY)
+- [[LHX]] — EMERGING_EDGE (net 64.81, NOTE_CONVEXITY)
+- [[LUNR]] — WATCHLIST (net -78.69, NOTE_CONVEXITY)
+- [[MRCY]] — EMERGING_EDGE (net 35.45, NOTE_CONVEXITY)
+- [[OSIS]] — EMERGING_EDGE (net 45.05, NOTE_CONVEXITY)
+- [[PL]] — NEUTRAL (net -56.11, NOTE_CONVEXITY)
 - [[PSN]] — NEUTRAL (net 8.36, NOTE_CONVEXITY)
-- [[RDW]] — WATCHLIST (net -68.13, APPROVED)
-- [[RKLB]] — NEUTRAL (net 30.25, APPROVED)
-- [[SAIC]] — EMERGING_EDGE (net 37.59, NOTE_EARNINGS)
-- [[TLS]] — NEUTRAL (net -33.11, NOTE_LOW_LIQ)
-- [[VOYG]] — MIRAGE_SHORT (net -85.81, NOTE_LOW_LIQ)
-- [[YSS]] — WATCHLIST (net -81.82, NOTE_LOW_LIQ)
+- [[RDW]] — WATCHLIST (net -65.07, NOTE_CONVEXITY)
+- [[RKLB]] — NEUTRAL (net 19.60, NOTE_CONVEXITY)
+- [[SAIC]] — EMERGING_EDGE (net 53.70, NOTE_EARNINGS)
+- [[TLS]] — NEUTRAL (net -30.74, NOTE_CONVEXITY)
+- [[VOYG]] — MIRAGE_SHORT (net -80.78, NOTE_CONVEXITY)
+- [[YSS]] — WATCHLIST (net -76.41, NOTE_CONVEXITY)

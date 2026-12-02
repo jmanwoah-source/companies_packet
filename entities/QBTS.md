@@ -3,37 +3,37 @@ ticker: QBTS
 name: "D-Wave Quantum Inc."
 pillar: AI_INFRA
 tier: GOLDEN
-net_score: 84.94
-quant_composite_score: 92.47
+net_score: 76.22
+quant_composite_score: 88.11
 market_cap: 2856802679.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
-short_wing_warning: "THIN_SHORT_WING"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: null
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -5.5
-s5_sv_pct: 47.22
+s5_action: "VETO_SQUEEZE"
+s5_d30: 27.22
+s5_sv_pct: 51.58
 s5_dtc: 5.24
-s5_pc_vol: 0.206
-s5_em_5d_pct: 11.96
-s5_div: 0.085
+s5_pc_vol: 0.241
+s5_em_5d_pct: 13.2
+s5_div: 0.061
 s5_wc_mat: null
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/ai_infra
 - etf/qtum
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/golden
-- gate/approved
-- liquidity/normal
+- gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 23c454dbb2448e03f0097ec9373bb8189b7aeb2c83b8478bf9539c7047fd596f
+wiki_state_hash: bf3f73fe2961945c8a2e67697d5ee358f44b138c512810be8520e38d02c5927a
 ---
 
 # D-Wave Quantum Inc. (QBTS)
@@ -44,23 +44,24 @@ wiki_state_hash: 23c454dbb2448e03f0097ec9373bb8189b7aeb2c83b8478bf9539c7047fd596
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | GOLDEN |
-| Net Score / Quant Composite | 84.94 / 92.47 |
+| Net Score / Quant Composite | 76.22 / 88.11 |
 | Market Cap | $2.86B (Sweet Spot $2B-$80B: Yes) |
 | Price | 7.58 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.096 / 0.030 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.877 / 0.026 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9506 / 1.3242 / 0.718 |
-| Primary 0.45d Spread / OI / DTE | 10.81% / 2015 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0298 / N/A |
-| 25d Call Wing (Spread / OI) | 22.86% / 9142.0 |
-| 25d Put Wing (Spread / OI) | 15.38% / 1361.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
@@ -78,19 +79,18 @@ wiki_state_hash: 23c454dbb2448e03f0097ec9373bb8189b7aeb2c83b8478bf9539c7047fd596
 | Tribunal Summary | High growth bookings mask underlying profitability issues (Piotroski 1/9). Thin short wing creates gamma risk. Reliance on large enterprise deals (Fortune 100) introduces execution risk. No immediate dilution, but fundamental health is fragile. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-02)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[INFQ]], [[IONQ]], [[QNT]], [[QUBT]], [[RGTI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -5.5 | 47.22% | 5.24 | 0.206 | 11.96% | 0.0849 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[INFQ]], [[RGTI]]
+| 27.22 | 51.58% | 5.24 | 0.2412 | 13.2% | 0.0609 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $23.72 sits 192% above current price $8.12 for QBTS (17 analysts)
-- **[medium] `options_pc_ratio_extreme`:** QBTS put/call volume ratio fell to the 1st percentile of its 1-year range (0.21): call activity is unusually dominant relative to this stock's own history.
-- **[medium] `sentiment_anomaly`:** QBTS showing significant sentiment anomaly: -1.00 (2.6σ below its recent baseline)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $23.72 sits 169% above current price $8.80 for QBTS (17 analysts)
+- **[medium] `sentiment_price_divergence`:** QBTS sentiment reads bearish (-0.22) while the share price rose 8.4% on Dec 1
+- **[medium] `options_pc_ratio_extreme`:** QBTS put/call volume ratio fell to the 4th percentile of its 1-year range (0.24): call activity is unusually dominant relative to this stock's own history.
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-16, mat=0.886)
 - [MODIFIED] Item 1A. Risk Factors Except as set forth below, there have been no material changes from the risk factors set forth in our Annual Report on Form 10-K for the year ended December 31, 2025, as filed wi

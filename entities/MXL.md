@@ -3,36 +3,37 @@ ticker: MXL
 name: "MaxLinear, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 12.3
-quant_composite_score: 56.15
+net_score: -1.01
+quant_composite_score: 49.5
 market_cap: 4079530000.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
-short_wing_warning: "THIN_SHORT_WING"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: null
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 6.78
-s5_sv_pct: 43.61
+s5_action: "VETO_SQUEEZE"
+s5_d30: 9.54
+s5_sv_pct: 49.82
 s5_dtc: 1.46
-s5_pc_vol: 0.21
-s5_em_5d_pct: 14.98
-s5_div: 0.244
+s5_pc_vol: 0.476
+s5_em_5d_pct: 14.5
+s5_div: 0.253
 s5_wc_mat: 0.0
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/normal
+- gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: fe25a7f426b8afdbdaaaa7c1b654a8ccf1da940365fbb979463a1b2d3a803729
+wiki_state_hash: 093542056ac0babf65ce9bbded69eeb11cf04bff8c0fb10016de00fa9a7a9482
 ---
 
 # MaxLinear, Inc. (MXL)
@@ -43,23 +44,24 @@ wiki_state_hash: fe25a7f426b8afdbdaaaa7c1b654a8ccf1da940365fbb979463a1b2d3a80372
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 12.30 / 56.15 |
+| Net Score / Quant Composite | -1.01 / 49.50 |
 | Market Cap | $4.08B (Sweet Spot $2B-$80B: Yes) |
 | Price | 44.83 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.620 / 0.515 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.439 / 0.448 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9339 / 1.7580 / 0.531 |
-| Primary 0.45d Spread / OI / DTE | 11.24% / 104 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0967 / N/A |
-| 25d Call Wing (Spread / OI) | 37.97% / 696.0 |
-| 25d Put Wing (Spread / OI) | 37.50% / 74.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,16 +69,16 @@ wiki_state_hash: fe25a7f426b8afdbdaaaa7c1b654a8ccf1da940365fbb979463a1b2d3a80372
 - Constituent ETFs: XSD (1.93%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-02)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[CRDO]], [[MTSI]], [[SMTC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 6.78 | 43.61% | 1.46 | 0.2098 | 14.98% | 0.2442 | 0.0 |
+| 9.54 | 49.82% | 1.46 | 0.4757 | 14.5% | 0.2532 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $90.91 sits 92% above current price $47.17 for MXL (11 analysts)
-- **[medium] `options_skew_extreme`:** MXL 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `price_sentiment_divergence`:** MXL price up 6.6% with significantly lower volume (959.33K vs 2.40M average, 0.4x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $90.91 sits 83% above current price $49.49 for MXL (11 analysts)
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on MXL surged to 23% of volume, well above its 20-day avg of 14%
+- **[medium] `price_sentiment_divergence`:** MXL price up 4.9% with lower than average volume (1.84M vs 2.37M average, 0.8x), weak move that may not be sustainable
 <!-- STAGE5_END -->

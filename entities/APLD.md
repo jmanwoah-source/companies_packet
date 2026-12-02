@@ -2,37 +2,36 @@
 ticker: APLD
 name: "Applied Digital Corp."
 pillar: AI_INFRA
-tier: MIRAGE_SHORT
-net_score: -83.93
-quant_composite_score: 8.04
+tier: WATCHLIST
+net_score: -75.24
+quant_composite_score: 12.38
 market_cap: 3928008949.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
-short_wing_warning: "OK"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: null
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 25.36
-s5_sv_pct: 40.62
+s5_d30: -16.06
+s5_sv_pct: 54.96
 s5_dtc: 2.33
-s5_pc_vol: 0.463
-s5_em_5d_pct: 12.99
-s5_div: 0.031
-s5_wc_mat: 0.0
-s5_updated: "2026-12-01"
+s5_pc_vol: 0.212
+s5_em_5d_pct: 13.95
+s5_div: -0.096
+s5_wc_mat: null
+s5_updated: "2026-12-02"
 tags:
 - pillar/ai_infra
 - etf/dtcr
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/mirage_short
-- gate/approved
-- liquidity/normal
+- tier/watchlist
+- gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: c12ed46e1cce283d6ff39368f56dfcbe0590cfa62aa6cea223b3898ca7f781ea
+wiki_state_hash: 0253b3ebd91c2b656740e2745be95bf290d85d600de905025b21339e9e990708
 ---
 
 # Applied Digital Corp. (APLD)
@@ -42,28 +41,29 @@ wiki_state_hash: c12ed46e1cce283d6ff39368f56dfcbe0590cfa62aa6cea223b3898ca7f781e
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -83.93 / 8.04 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -75.24 / 12.38 |
 | Market Cap | $3.93B (Sweet Spot $2B-$80B: Yes) |
 | Price | 12.99 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.081 / 1.117 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.140 / 0.971 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.0079 / 1.5284 / 0.659 |
-| Primary 0.45d Spread / OI / DTE | 10.44% / 606 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0597 / N/A |
-| 25d Call Wing (Spread / OI) | 8.70% / 25777.0 |
-| 25d Put Wing (Spread / OI) | 11.66% / 797.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-06 (days: 36, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-06 (days: 35, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: DTCR (2.35%)
 
 ## Adversarial Red Team
@@ -77,18 +77,18 @@ wiki_state_hash: c12ed46e1cce283d6ff39368f56dfcbe0590cfa62aa6cea223b3898ca7f781e
 | Tribunal Summary | Low AltmanZ (0.46) confirms distress thesis. However, CEO explicitly notes bond market challenges and reliance on refinancing, introducing liquidity risk that could support stock if debt is restructured favorably. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
+## Stage 5: Live Signal Telemetry (2026-12-02)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 25.36 | 40.62% | 2.33 | 0.4634 | 12.99% | 0.0309 | 0.0 |
+| -16.06 | 54.96% | 2.33 | 0.2121 | 13.95% | -0.0956 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_called_it`:** APLD rose 20.8% over the 5 sessions to Nov 30. Eric Luebchow at Wells Fargo raised its price target to $55 on Oct 8, 43 days before the move began. Of the 6 firms that published a price target on APLD in the 90 days before the move, 2 had revised upward, 2 had revised downward and 2 left targets unchanged.
-- **[medium] `analyst_target_divergence`:** Analyst mean target $54.31 sits 291% above current price $13.88 for APLD (16 analysts)
-- **[medium] `options_pc_ratio_extreme`:** APLD put/call volume ratio fell to the 3rd percentile of its 1-year range (0.20): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $54.31 sits 255% above current price $15.29 for APLD (16 analysts)
+- **[medium] `options_pc_ratio_extreme`:** APLD put/call volume ratio fell to the 4th percentile of its 1-year range (0.21): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `insider_cluster_buy`:** APLD: 3 insiders, including 2 officers, reported $7,908,736 in purchases from 2026-10-16 to 2026-11-30.
 
 ### Active Narratives
 - Applied Digital Signs $5.4 Billion, 18-Year AI Data Center Lease With Investment-Grade Hyperscaler; Shares Close Up 20% *(sent=1.0)*

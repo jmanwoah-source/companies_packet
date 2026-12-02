@@ -2,7 +2,7 @@
 ticker: UNIT
 name: "Uniti Group Inc."
 pillar: AI_INFRA
-tier: WATCHLIST
+tier: MIRAGE_SHORT
 net_score: -82.68
 quant_composite_score: 8.66
 market_cap: 976163804.0
@@ -19,9 +19,9 @@ tags:
 - pillar/ai_infra
 - etf/dtcr
 - mcap/small
-- tier/watchlist
+- tier/mirage_short
 - gate/note_convexity
-wiki_state_hash: 14c151bc25a4af2a77938f41667351d94a77c317e6ca5ade1444fc094d423de1
+wiki_state_hash: f76b26daf0cb01a3946e0703c0f88ce2c31931c4afda79526dd23c508c19b6dd
 ---
 
 # Uniti Group Inc. (UNIT)
@@ -31,7 +31,7 @@ wiki_state_hash: 14c151bc25a4af2a77938f41667351d94a77c317e6ca5ade1444fc094d423de
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | WATCHLIST |
+| Tier | MIRAGE_SHORT |
 | Net Score / Quant Composite | -82.68 / 8.66 |
 | Market Cap | $976.2M (Sweet Spot $2B-$80B: No) |
 | Price | 4.02 |
@@ -49,7 +49,7 @@ wiki_state_hash: 14c151bc25a4af2a77938f41667351d94a77c317e6ca5ade1444fc094d423de
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 

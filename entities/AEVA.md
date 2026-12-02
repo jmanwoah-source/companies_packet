@@ -3,15 +3,15 @@ ticker: AEVA
 name: "Aeva Technologies, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: MIRAGE_SHORT
-net_score: -84.47
-quant_composite_score: 7.76
+net_score: -81.11
+quant_composite_score: 9.44
 market_cap: 627668541.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -19,8 +19,8 @@ tags:
 - pillar/semi_subsystems
 - mcap/small
 - tier/mirage_short
-- gate/note_low_liq
-wiki_state_hash: 8f0d3f87402ce963ffd67e1c72e5af6ef3fded83efab7ed26eb5020ee513bb30
+- gate/note_convexity
+wiki_state_hash: e47234f2db1f84483721bf527c3b4ff56ab0abc529b250fe4c2866dd8fd2bdc8
 ---
 
 # Aeva Technologies, Inc. (AEVA)
@@ -31,24 +31,24 @@ wiki_state_hash: 8f0d3f87402ce963ffd67e1c72e5af6ef3fded83efab7ed26eb5020ee513bb3
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -84.47 / 7.76 |
+| Net Score / Quant Composite | -81.11 / 9.44 |
 | Market Cap | $627.7M (Sweet Spot $2B-$80B: No) |
 | Price | 8.98 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.096 / 1.148 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.038 / 0.998 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.0285 / 1.4870 / 0.692 |
-| Primary 0.45d Spread / OI / DTE | 80.00% / 758 / 45 |
-| 25d Skew Norm / 5d Delta | -0.0882 / N/A |
-| 25d Call Wing (Spread / OI) | 142.86% / 1046.0 |
-| 25d Put Wing (Spread / OI) | 133.33% / 44.0 |
-| Risk Note |  | convexity_gate: spread 80.0% |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,15 +3,15 @@ ticker: ESLT
 name: "Elbit Systems Ltd."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 10.99
-quant_composite_score: 55.5
+net_score: 2.65
+quant_composite_score: 51.32
 market_cap: 32132194905.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -21,8 +21,8 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: cf8f5a850c079aa71c58112f00d5bd7780e25eb978a1834685c01d75e55f65cc
+- gate/note_convexity
+wiki_state_hash: 19d0b1b98f09e3237c6401af8ac866c13a999e7c23b807f4a920849b477ee84b
 ---
 
 # Elbit Systems Ltd. (ESLT)
@@ -33,28 +33,28 @@ wiki_state_hash: cf8f5a850c079aa71c58112f00d5bd7780e25eb978a1834685c01d75e55f65c
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 10.99 / 55.50 |
+| Net Score / Quant Composite | 2.65 / 51.32 |
 | Market Cap | $32.13B (Sweet Spot $2B-$80B: Yes) |
 | Price | 685.40 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.637 / 0.543 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.495 / 0.472 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3495 / 0.6346 / 0.551 |
-| Primary 0.45d Spread / OI / DTE | 27.35% / 0 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0126 / N/A |
-| 25d Call Wing (Spread / OI) | 58.46% / 4.0 |
-| 25d Put Wing (Spread / OI) | 36.16% / 1.0 |
-| Risk Note |  | convexity_gate: spread 27.4%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-17 (days: -14, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-17 (days: -15, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (0.72%)
 
 <!-- STAGE5_START -->

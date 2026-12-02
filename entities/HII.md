@@ -3,34 +3,34 @@ ticker: HII
 name: "Huntington Ingalls Industries, Inc."
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 78.27
-quant_composite_score: 89.13
+net_score: 68.02
+quant_composite_score: 84.01
 market_cap: 11998357149.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.19
-s5_sv_pct: 68.42
+s5_d30: -40.41
+s5_sv_pct: 66.46
 s5_dtc: 2.72
-s5_pc_vol: 0.809
-s5_em_5d_pct: 5.02
-s5_div: null
+s5_pc_vol: 0.509
+s5_em_5d_pct: 4.95
+s5_div: 0.613
 s5_wc_mat: 0.0
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/defense
 - etf/shld
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
-- gate/note_low_liq
-wiki_state_hash: e4e1d2fd81e90bd0ecda166c42f9f115f3847279cde1777d5bd25c07fc35c4d8
+- gate/note_convexity
+wiki_state_hash: cc33c0a7df18653cdd69fabd056216d634d8598e75670813ead5d3d140fd71ad
 ---
 
 # Huntington Ingalls Industries, Inc. (HII)
@@ -41,24 +41,24 @@ wiki_state_hash: e4e1d2fd81e90bd0ecda166c42f9f115f3847279cde1777d5bd25c07fc35c4d
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 78.27 / 89.13 |
+| Net Score / Quant Composite | 68.02 / 84.01 |
 | Market Cap | $12.00B (Sweet Spot $2B-$80B: Yes) |
 | Price | 304.48 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.015 / 0.121 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.810 / 0.105 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3387 / 0.3947 / 0.858 |
-| Primary 0.45d Spread / OI / DTE | 26.09% / 6 / 45 |
-| 25d Skew Norm / 5d Delta | -0.0478 / N/A |
-| 25d Call Wing (Spread / OI) | 62.63% / 3.0 |
-| 25d Put Wing (Spread / OI) | 57.14% / 3.0 |
-| Risk Note |  | convexity_gate: spread 26.1%; OI 6 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
@@ -77,13 +77,13 @@ wiki_state_hash: e4e1d2fd81e90bd0ecda166c42f9f115f3847279cde1777d5bd25c07fc35c4d
 | Tribunal Summary | Thesis holds. Defense prime with 100% gov revenue is standard. Key risk is political budget cuts, not operational. Q3 results beat, guidance raised, margins improving. AltmanZ 2.94 is safe. Thin short wing is a liquidity risk, not a fundamental kill. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
+## Stage 5: Live Signal Telemetry (2026-12-02)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[GD]], [[LMT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.19 | 68.42% | 2.72 | 0.8095 | 5.02% | None | 0.0 |
+| -40.41 | 66.46% | 2.72 | 0.5091 | 4.95% | 0.6125 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `volume_drop_anomaly`:** HII shows unusual volume drop: 165.33K vs 374.16K average (0.4x normal), indicating decreased interest or consolidation phase

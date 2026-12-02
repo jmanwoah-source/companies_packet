@@ -3,36 +3,32 @@ ticker: FCEL
 name: "FuelCell Energy, Inc."
 pillar: ENERGY_MATERIALS
 tier: WATCHLIST
-net_score: -81.97
-quant_composite_score: 9.02
+net_score: -78.37
+quant_composite_score: 10.81
 market_cap: 639633568.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
-short_wing_warning: "THIN_SHORT_WING"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: null
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 27.14
-s5_sv_pct: 38.57
+s5_action: "MONITOR"
+s5_d30: 6.39
+s5_sv_pct: 48.42
 s5_dtc: 4.4
-s5_pc_vol: 0.141
-s5_em_5d_pct: 21.17
-s5_div: -0.03
+s5_pc_vol: 0.133
+s5_em_5d_pct: 16.15
+s5_div: -0.023
 s5_wc_mat: null
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/energy_materials
 - mcap/small
 - tier/watchlist
-- gate/approved
-- liquidity/tight
-- action/veto_squeeze
-- signal/squeeze_veto
-- signal/sympathy_lag
-wiki_state_hash: 99074e7c318d1ae8de60aee34c7225a3d0ad2c9deafac8d6421428c5ff669472
+- gate/note_convexity
+wiki_state_hash: 76c3adbf973d81127bdef3bd14979b5dcc9b954921ca2f6ddbc0c88529e793ec
 ---
 
 # FuelCell Energy, Inc. (FCEL)
@@ -43,41 +39,41 @@ wiki_state_hash: 99074e7c318d1ae8de60aee34c7225a3d0ad2c9deafac8d6421428c5ff66947
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -81.97 / 9.02 |
+| Net Score / Quant Composite | -78.37 / 10.81 |
 | Market Cap | $639.6M (Sweet Spot $2B-$80B: No) |
 | Price | 8.00 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.175 / 1.157 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.110 / 1.006 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.2359 / 1.4088 / 0.877 |
-| Primary 0.45d Spread / OI / DTE | 6.45% / 708 / 45 |
-| 25d Skew Norm / 5d Delta | -0.0485 / N/A |
-| 25d Call Wing (Spread / OI) | 60.87% / 4382.0 |
-| 25d Put Wing (Spread / OI) | 21.05% / 323.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-17 (days: 16, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2026-12-17 (days: 15, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-02)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[BE]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 27.14 | 38.57% | 4.4 | 0.1411 | 21.17% | -0.0304 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[BE]]
+| 6.39 | 48.42% | 4.4 | 0.1332 | 16.15% | -0.023 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $21.10 sits 152% above current price $8.36 for FCEL (10 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $21.10 sits 103% above current price $10.37 for FCEL (10 analysts)
+- **[medium] `volume_spike_anomaly`:** FCEL shows unusual volume spike: 12.66M vs 5.42M average (2.3x normal), indicating increased interest or potential news catalyst
 - **[medium] `price_sentiment_divergence`:** FCEL price up 7.5% with lower than average volume (3.23M vs 4.72M average, 0.7x), weak move that may not be sustainable
-- **[medium] `analyst_called_it`:** FCEL fell 29.1% over the 5 sessions to Nov 18. Jefferies cut its price target to $20 on Sep 8, 64 days before the move began. Of the 4 firms that published a price target on FCEL in the 90 days before the move, 2 had revised downward, 0 had revised upward and 2 left targets unchanged.
 <!-- STAGE5_END -->

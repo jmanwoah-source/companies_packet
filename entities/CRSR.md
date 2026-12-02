@@ -3,15 +3,15 @@ ticker: CRSR
 name: "Corsair Gaming, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -49.75
-quant_composite_score: 25.13
+net_score: -45.4
+quant_composite_score: 27.3
 market_cap: 1341067748.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "TIGHT"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: null
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -20,8 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-- liquidity/tight
-wiki_state_hash: 0daa585eae2eae66fdd21f73a85576f28aaf083b1c7f58438273266b1eabfc5e
+wiki_state_hash: 637f1fb820567a357e10a2e2c8f235d3c51f50b18d818185df4721901205b75d
 ---
 
 # Corsair Gaming, Inc. (CRSR)
@@ -32,24 +31,24 @@ wiki_state_hash: 0daa585eae2eae66fdd21f73a85576f28aaf083b1c7f58438273266b1eabfc5
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -49.75 / 25.13 |
+| Net Score / Quant Composite | -45.40 / 27.30 |
 | Market Cap | $1.34B (Sweet Spot $2B-$80B: No) |
 | Price | 12.28 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.351 / 0.815 |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.292 / 0.709 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5523 / 0.7902 / 0.699 |
-| Primary 0.45d Spread / OI / DTE | 8.00% / 16 / 45 |
-| 25d Skew Norm / 5d Delta | 0.1175 / N/A |
-| 25d Call Wing (Spread / OI) | 25.00% / 40.0 |
-| 25d Put Wing (Spread / OI) | 66.67% / 1.0 |
-| Risk Note |  | convexity_gate: OI 16 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 

@@ -2,16 +2,16 @@
 ticker: OCTV
 name: "Octave Intelligence plc"
 pillar: PHYSICAL_AI_ROBOTICS
-tier: EMERGING_EDGE
-net_score: 80.09
-quant_composite_score: 90.05
+tier: GOLDEN
+net_score: 78.52
+quant_composite_score: 89.26
 market_cap: 5935159426.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
-conv_flag: "NEUTRAL"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: null
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -20,10 +20,9 @@ tags:
 - etf/robo
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
+- tier/golden
 - gate/note_convexity
-- liquidity/thin_risk
-wiki_state_hash: cca37c81b0fef04129bb415ca517bc9c63143590743e061f1107428ddc44603e
+wiki_state_hash: cf152e8f8662bc52ef92bf7d8879d76b4980aa46ccb858907dd53c385ae010a5
 ---
 
 # Octave Intelligence plc (OCTV)
@@ -33,29 +32,29 @@ wiki_state_hash: cca37c81b0fef04129bb415ca517bc9c63143590743e061f1107428ddc44603
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 80.09 / 90.05 |
+| Tier | GOLDEN |
+| Net Score / Quant Composite | 78.52 / 89.26 |
 | Market Cap | $5.94B (Sweet Spot $2B-$80B: Yes) |
 | Price | 22.11 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.936 / 0.000 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.900 / 0.000 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.4065 / 0.4034 / 1.008 |
-| Primary 0.45d Spread / OI / DTE | 16.00% / 6 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0381 / N/A |
-| 25d Call Wing (Spread / OI) | 35.29% / 24.0 |
-| 25d Put Wing (Spread / OI) | 40.00% / 60.0 |
-| Risk Note |  | convexity_gate: OI 6 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-11 (days: -20, tag: CLEAN_WINDOW)
+- Earnings: None scheduled in window
 - Constituent ETFs: ROBO (1.52%)
 
 ## Adversarial Red Team

@@ -3,15 +3,15 @@ ticker: AVEX
 name: "Aevex Corp."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -59.19
-quant_composite_score: 20.41
+net_score: -54.02
+quant_composite_score: 22.99
 market_cap: 790584662.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -19,8 +19,8 @@ tags:
 - pillar/defense
 - mcap/small
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: feb1780f0736b12efa723eddbd3744d91c6e77b35a08696c66f3f0540e8fe017
+- gate/note_convexity
+wiki_state_hash: af3f6ddc897f3bb4c3b590efb8d83abb620513c26c33debd1e3b3bf17c3beeaf
 ---
 
 # Aevex Corp. (AVEX)
@@ -31,28 +31,28 @@ wiki_state_hash: feb1780f0736b12efa723eddbd3744d91c6e77b35a08696c66f3f0540e8fe01
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -59.19 / 20.41 |
+| Net Score / Quant Composite | -54.02 / 22.99 |
 | Market Cap | $790.6M (Sweet Spot $2B-$80B: No) |
 | Price | 14.00 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.297 / 0.875 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.247 / 0.761 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8258 / 1.4154 / 0.584 |
-| Primary 0.45d Spread / OI / DTE | 25.81% / 20 / 45 |
-| 25d Skew Norm / 5d Delta | 0.1046 / N/A |
-| 25d Call Wing (Spread / OI) | 80.00% / 1589.0 |
-| 25d Put Wing (Spread / OI) | 46.15% / 610.0 |
-| Risk Note |  | convexity_gate: spread 25.8%; OI 20 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-11 (days: -20, tag: CLEAN_WINDOW)
+- Earnings: None scheduled in window
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

@@ -2,25 +2,25 @@
 ticker: AADX
 name: "Applied Aerospace & Defense, Inc."
 pillar: DEFENSE
-tier: WATCHLIST
-net_score: -63.38
-quant_composite_score: 18.31
+tier: NEUTRAL
+net_score: -57.95
+quant_composite_score: 21.02
 market_cap: 1289503515.0
 execution_sweet_spot: false
 options_gate: "NOTE_EARNINGS"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
+conv_flag: "NO_DATA"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "UNCOVERED"
 tags:
 - pillar/defense
 - mcap/small
-- tier/watchlist
+- tier/neutral
 - gate/note_earnings
-wiki_state_hash: 19d6ba42b5bb07adecbfeefa55d4404762e93492d3a106a50f534f3cacb09fde
+wiki_state_hash: 679f8a905317dc486ff17047b1b4c832fadd95348e69bbf5c47a96941cc4428d
 ---
 
 # Applied Aerospace & Defense, Inc. (AADX)
@@ -30,29 +30,29 @@ wiki_state_hash: 19d6ba42b5bb07adecbfeefa55d4404762e93492d3a106a50f534f3cacb09fd
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -63.38 / 18.31 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -57.95 / 21.02 |
 | Market Cap | $1.29B (Sweet Spot $2B-$80B: No) |
 | Price | 7.48 |
-| Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.270 / 0.906 |
+| Options Gate / Structure | NOTE_EARNINGS / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.225 / 0.787 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8296 / 1.4396 / 0.576 |
-| Primary 0.45d Spread / OI / DTE | 24.00% / 64 / 45 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 72.73% / 1.0 |
-| Risk Note |  | convexity_gate: spread 24.0%; OI 64 < 100 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: 1, tag: EARNINGS_BINARY_AVOID)
+- Earnings: 2026-12-02 (days: 0, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

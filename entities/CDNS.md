@@ -3,26 +3,26 @@ ticker: CDNS
 name: "Cadence Design Systems, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -18.32
-quant_composite_score: 40.84
+net_score: -24.98
+quant_composite_score: 37.51
 market_cap: 83386521890.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: null
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -15.36
-s5_sv_pct: 49.01
+s5_d30: 9.19
+s5_sv_pct: 42.04
 s5_dtc: 3.33
-s5_pc_vol: 0.317
-s5_em_5d_pct: 6.81
-s5_div: 0.005
+s5_pc_vol: 1.788
+s5_em_5d_pct: 6.32
+s5_div: -0.102
 s5_wc_mat: 0.842
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -30,12 +30,10 @@ tags:
 - etf/smh
 - mcap/mega_corridor
 - tier/neutral
-- gate/approved
-- liquidity/thin_risk
+- gate/note_convexity
 - signal/filing_risk
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 74c8c239451a8309659e92e1efc752c830fea33aea16755a0bc456057728850a
+wiki_state_hash: e556a4f369d57f0600d94707066185a6ebe8cae5a8b5f324dedbe9ca5564aba4
 ---
 
 # Cadence Design Systems, Inc. (CDNS)
@@ -46,23 +44,24 @@ wiki_state_hash: 74c8c239451a8309659e92e1efc752c830fea33aea16755a0bc456057728850
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -18.32 / 40.84 |
+| Net Score / Quant Composite | -24.98 / 37.51 |
 | Market Cap | $83.39B (Sweet Spot $2B-$80B: No) |
 | Price | 303.91 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.496 / 0.653 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.351 / 0.568 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4273 / 0.5648 / 0.757 |
-| Primary 0.45d Spread / OI / DTE | 17.43% / 218 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0866 / N/A |
-| 25d Call Wing (Spread / OI) | 42.42% / 1849.0 |
-| 25d Put Wing (Spread / OI) | 45.78% / 12.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
@@ -70,19 +69,18 @@ wiki_state_hash: 74c8c239451a8309659e92e1efc752c830fea33aea16755a0bc456057728850
 - Constituent ETFs: SMH (2.47%), ROBO (1.54%), QTUM (1.16%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-02)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[SNPS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -15.36 | 49.01% | 3.33 | 0.3168 | 6.81% | 0.0047 | 0.842 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[SNPS]]
+| 9.19 | 42.04% | 3.33 | 1.7878 | 6.32% | -0.1017 | 0.842 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $411.89 sits 34% above current price $306.92 for CDNS (25 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $411.89 sits 31% above current price $312.13 for CDNS (25 analysts)
 - **[medium] `short_interest_spike`:** Short interest in CDNS rose 22% to 6.69M shares (2.5% of float, ~3.3 days to cover)
-- **[medium] `options_skew_extreme`:** CDNS 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `options_oi_wall_concentration`:** CDNS has a large put open-interest wall at the $300 strike for 2027-01-15: 16,040 contracts, 39% of all put open interest. Large walls often act as reference levels into expiry.
 
 ### SEC Item 1A Risk Diff (10-Q 2026-10-28, mat=0.842)
 - [MODIFIED] Our operations and financial results are subject to various risks and uncertainties, including those described in the “Risk Factors” sections in our Annual Report and this Quarterly Report, that could

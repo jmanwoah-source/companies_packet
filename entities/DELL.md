@@ -3,37 +3,34 @@ ticker: DELL
 name: "Dell Technologies Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -5.7
-quant_composite_score: 47.15
+net_score: -7.57
+quant_composite_score: 46.21
 market_cap: 201527197512.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "NORMAL"
-short_wing_warning: "OK"
+liquidity_tier: null
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "A_PLUS_LONG"
-s5_d30: 16.04
-s5_sv_pct: 44.44
+s5_action: "MONITOR"
+s5_d30: -19.45
+s5_sv_pct: 50.19
 s5_dtc: 1.19
-s5_pc_vol: 0.598
-s5_em_5d_pct: 10.45
-s5_div: -0.106
+s5_pc_vol: 0.728
+s5_em_5d_pct: 9.69
+s5_div: -0.141
 s5_wc_mat: 0.0
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
 - tier/neutral
-- gate/approved
-- liquidity/normal
-- action/a_plus_long
-- signal/early_inst_bull
+- gate/note_convexity
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 5fe6e8a347903de66e7cfc95824da51c0efdba9282c0fa5a4837ab38c2552e21
+wiki_state_hash: b9dabb0706d7521aac88fb257343657c7446febf7c998a6da880e500ea4372e7
 ---
 
 # Dell Technologies Inc. (DELL)
@@ -44,41 +41,42 @@ wiki_state_hash: 5fe6e8a347903de66e7cfc95824da51c0efdba9282c0fa5a4837ab38c2552e2
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -5.70 / 47.15 |
+| Net Score / Quant Composite | -7.57 / 46.21 |
 | Market Cap | $201.53B (Sweet Spot $2B-$80B: No) |
 | Price | 316.96 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.616 / 0.664 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.513 / 0.578 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6714 / 1.3506 / 0.497 |
-| Primary 0.45d Spread / OI / DTE | 9.36% / 706 / 45 |
-| 25d Skew Norm / 5d Delta | 0.0828 / N/A |
-| 25d Call Wing (Spread / OI) | 8.21% / 829.0 |
-| 25d Put Wing (Spread / OI) | 5.64% / 662.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-24 (days: -7, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-11-24 (days: -8, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
-- **Action:** `A_PLUS_LONG` | **Signal Hubs:** [[HUB_SIGNAL_A_PLUS_LONG]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-02)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[HPE]], [[NTAP]], [[SMCI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 16.04 | 44.44% | 1.19 | 0.5981 | 10.45% | -0.1062 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[HPE]], [[SMCI]]
+| -19.45 | 50.19% | 1.19 | 0.7279 | 9.69% | -0.1408 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[HPE]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $476.16 sits 44% above current price $328.40 for DELL (25 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $476.16 sits 34% above current price $353.01 for DELL (25 analysts)
 - **[high] `analyst_rating_acceleration`:** 6 analyst rating actions on DELL in the last 7 days (reiterating only)
 - **[medium] `options_skew_extreme`:** DELL 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
 <!-- STAGE5_END -->

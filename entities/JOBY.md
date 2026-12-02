@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -8.12
-s5_sv_pct: 49.75
+s5_d30: 8.03
+s5_sv_pct: 49.61
 s5_dtc: 5.81
-s5_pc_vol: 0.234
-s5_em_5d_pct: 11.2
-s5_div: 0.175
+s5_pc_vol: 0.308
+s5_em_5d_pct: 10.93
+s5_div: 0.017
 s5_wc_mat: 0.769
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/physical_ai_robotics
 - etf/jedi
@@ -33,7 +33,7 @@ tags:
 - gate/note_convexity
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 08f971f2a59da81681b45b263985b7f191ae1d53008720e00a4aca0996151e09
+wiki_state_hash: 1e538ff27a4bf9c83de95bf8d22fcfe180c7f9455f45184c0a0fa492fc36a46b
 ---
 
 # Joby Aviation, Inc. (JOBY)
@@ -61,7 +61,7 @@ wiki_state_hash: 08f971f2a59da81681b45b263985b7f191ae1d53008720e00a4aca0996151e0
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
@@ -69,18 +69,18 @@ wiki_state_hash: 08f971f2a59da81681b45b263985b7f191ae1d53008720e00a4aca0996151e0
 - Constituent ETFs: JEDI (3.24%), ROBO (0.95%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
+## Stage 5: Live Signal Telemetry (2026-12-02)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ACHR]], [[BETA]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -8.12 | 49.75% | 5.81 | 0.2344 | 11.2% | 0.1748 | 0.769 |
+| 8.03 | 49.61% | 5.81 | 0.3081 | 10.93% | 0.0172 | 0.769 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $8.84 sits 119% above current price $4.02 for JOBY (9 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $8.84 sits 116% above current price $4.09 for JOBY (9 analysts)
+- **[medium] `sentiment_price_divergence`:** JOBY sentiment reads bearish (-0.33) while the share price rose 1.7% on Dec 1
 - **[medium] `options_skew_extreme`:** JOBY 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `price_sentiment_divergence`:** JOBY price up 3.8% with lower than average volume (14.58M vs 23.11M average, 0.6x), weak move that may not be sustainable
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-05, mat=0.769)
 - [MODIFIED] Item 1A. Risk Factors. Our business, prospects, financial condition, operating results and the price of our common stock may be affected by a number of factors, whether currently known or unknown, inc

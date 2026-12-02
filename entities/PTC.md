@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 50.29
-s5_sv_pct: 37.57
+s5_d30: -24.09
+s5_sv_pct: 23.75
 s5_dtc: 2.03
-s5_pc_vol: 0.509
-s5_em_5d_pct: 1.79
-s5_div: -0.22
+s5_pc_vol: 0.086
+s5_em_5d_pct: 0.55
+s5_div: -0.272
 s5_wc_mat: 0.741
-s5_updated: "2026-12-01"
+s5_updated: "2026-12-02"
 tags:
 - pillar/ai_infra
 - etf/robo
@@ -30,9 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-- signal/early_inst_bull
 - signal/filing_risk
-wiki_state_hash: 0aec6c8045820dce651950418f6a52185bcc1015f66c9e3575c2be26389020e4
+wiki_state_hash: deae997839c958d889c7a103621b2122ba3c5fc0842c44ab8569d9803c2e39e6
 ---
 
 # PTC Inc. (PTC)
@@ -60,7 +59,7 @@ wiki_state_hash: 0aec6c8045820dce651950418f6a52185bcc1015f66c9e3575c2be26389020e
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
@@ -68,18 +67,18 @@ wiki_state_hash: 0aec6c8045820dce651950418f6a52185bcc1015f66c9e3575c2be26389020e
 - Constituent ETFs: ROBO (2.14%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-01)
+## Stage 5: Live Signal Telemetry (2026-12-02)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ADSK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 50.29 | 37.57% | 2.03 | 0.5091 | 1.79% | -0.2203 | 0.741 |
+| -24.09 | 23.75% | 2.03 | 0.0865 | 0.55% | -0.2717 | 0.741 |
 
 ### PRO Anomalies
+- **[medium] `sentisense_score_3std_deviation`:** PTC SentiSense Score is significantly above, 3.2 standard deviations above baseline (current: 48.08, baseline: 3.01)
 - **[medium] `volume_drop_anomaly`:** PTC shows unusual volume drop: 726.50K vs 1.58M average (0.5x normal), indicating decreased interest or consolidation phase
 - **[high] `sec_filing_risk_change`:** PTC heavily rewrote the Risk Factors section in its new 10-K (filed 2026-11-20) vs the prior 10-K; change score 0.74 on a 0 to 1 scale
-- **[high] `company_kpi_trend`:** PTC: EPS (Diluted) down 50.0% year over year, Q4 FY2025 to Q4 FY2026 (unfavorable)
 
 ### SEC Item 1A Risk Diff (10-K 2026-11-20, mat=0.741)
 - [MODIFIED] I. Risks Related to Our Products, Technology, and Competitive Position
