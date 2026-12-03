@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -60.46
-s5_sv_pct: 47.19
+s5_d30: -0.02
+s5_sv_pct: 47.85
 s5_dtc: 2.16
-s5_pc_vol: 0.382
-s5_em_5d_pct: 10.58
-s5_div: -0.337
+s5_pc_vol: 0.121
+s5_em_5d_pct: 10.03
+s5_div: -0.256
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -79,16 +79,16 @@ wiki_state_hash: cb502ab48f6926068443989c1db54b2cb15a6d5f3ca1ca6658f891aba7558ae
 | Tribunal Summary | A=65 B=58 C=55 fin=60 mc=14915990600 kill=20% MODERATE_BULL |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MCHP]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -60.46 | 47.19% | 2.16 | 0.3817 | 10.58% | -0.3374 | None |
+| -0.02 | 47.85% | 2.16 | 0.1209 | 10.03% | -0.2564 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $156.19 sits 28% above current price $121.81 for LSCC (13 analysts)
-- **[medium] `price_sentiment_divergence`:** LSCC price up 5.5% with significantly lower volume (858.97K vs 2.39M average, 0.4x), weak move that may not be sustainable
-- **[medium] `volume_drop_anomaly`:** LSCC shows unusual volume drop: 858.97K vs 2.39M average (0.4x normal), indicating decreased interest or consolidation phase
+- **[medium] `volume_spike_anomaly`:** LSCC shows unusual volume spike: 6.60M vs 2.73M average (2.4x normal), indicating increased interest or potential news catalyst
+- **[medium] `analyst_called_it`:** LSCC rose 21.5% over the 5 sessions to Dec 2. Sajal Dogra at Rosenblatt Securities raised its price target to $200 on Nov 3, 21 days before the move began. Of the 4 firms that published a price target on LSCC in the 90 days before the move, 3 had revised upward, 0 had revised downward and 1 left targets unchanged.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $156.19 sat 28% above LSCC's price of $121.92 when this signal was computed (13 analysts)
 <!-- STAGE5_END -->

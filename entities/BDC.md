@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 5.53
-s5_sv_pct: 56.85
+s5_action: "VETO_SQUEEZE"
+s5_d30: 22.23
+s5_sv_pct: 76.01
 s5_dtc: 7.77
-s5_pc_vol: 0.467
-s5_em_5d_pct: 7.42
+s5_pc_vol: 0.053
+s5_em_5d_pct: 7.08
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,6 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 wiki_state_hash: 2ee84b3e2e0a72d8469ae34d4de617750628706f16bf423666167f6fd180e542
 ---
 
@@ -66,16 +68,16 @@ wiki_state_hash: 2ee84b3e2e0a72d8469ae34d4de617750628706f16bf423666167f6fd180e54
 - Constituent ETFs: GRID (0.01%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.53 | 56.85% | 7.77 | 0.4667 | 7.42% | None | 0.0 |
+| 22.23 | 76.01% | 7.77 | 0.0526 | 7.08% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $145.00 sits 36% above current price $106.36 for BDC (6 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $145.00 sat 34% above BDC's price of $107.95 when this signal was computed (6 analysts)
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on BDC surged to 32% of volume, well above its 20-day avg of 21%
 - **[medium] `price_sentiment_divergence`:** BDC price up 4.0% with significantly lower volume (133.72K vs 374.66K average, 0.4x), weak move that may not be sustainable
-- **[medium] `volume_drop_anomaly`:** BDC shows unusual volume drop: 133.72K vs 374.66K average (0.4x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

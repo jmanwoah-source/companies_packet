@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -25.17
-s5_sv_pct: 36.07
+s5_d30: 18.67
+s5_sv_pct: 33.89
 s5_dtc: 2.36
-s5_pc_vol: 0.235
+s5_pc_vol: 0.329
 s5_em_5d_pct: 12.78
-s5_div: 0.467
+s5_div: 0.455
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/ai_infra
 - etf/xsd
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 65e3668be32e2ab5c533f04dc8db66d098b7e5220408dcc6c482c48ea25f1853
+wiki_state_hash: 97b8cd99007ceef8f8c67198a7bc5713c198452504c5f6ac94ad9c89420c8163
 ---
 
 # Penguin Solutions, Inc. (PENG)
@@ -62,20 +62,20 @@ wiki_state_hash: 65e3668be32e2ab5c533f04dc8db66d098b7e5220408dcc6c482c48ea25f185
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-05 (days: 34, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-05 (days: 33, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: XSD (2.18%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[SMCI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -25.17 | 36.07% | 2.36 | 0.2355 | 12.78% | 0.4667 | None |
+| 18.67 | 33.89% | 2.36 | 0.3289 | 12.78% | 0.4546 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $85.63 sits 90% above current price $44.96 for PENG (8 analysts)
+- **[medium] `analyst_called_it`:** PENG rose 20.3% over the 5 sessions to Dec 2. Kevin Cassidy at Rosenblatt Securities raised its price target to $100 on Oct 7, 48 days before the move began. Of the 6 firms that published a price target on PENG in the 90 days before the move, 5 had revised upward, 0 had revised downward and 1 left targets unchanged.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $85.63 sat 89% above PENG's price of $45.21 when this signal was computed (8 analysts)
 - **[medium] `sentiment_price_divergence`:** PENG sentiment reads bearish (-0.25) while the share price rose 6.6% on Nov 30
-- **[medium] `price_sentiment_divergence`:** PENG price up 6.3% with lower than average volume (1.20M vs 2.03M average, 0.6x), weak move that may not be sustainable
 <!-- STAGE5_END -->

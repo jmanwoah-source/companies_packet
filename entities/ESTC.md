@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -2.8
-s5_sv_pct: 66.66
+s5_d30: 9.91
+s5_sv_pct: 61.83
 s5_dtc: 2.63
-s5_pc_vol: 1.202
-s5_em_5d_pct: 7.36
-s5_div: -0.059
+s5_pc_vol: 0.599
+s5_em_5d_pct: 7.01
+s5_div: -0.134
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/ai_infra
 - etf/qtum
@@ -31,7 +31,8 @@ tags:
 - tier/emerging_edge
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: dfb391eb99e706a072b93f62499c98e916a5c0ada69dfa6800394feef8825b5f
+- signal/sympathy_lag
+wiki_state_hash: 42a63cd9342eefe95cc442e9e05572f5cf530ef71bdedf75f2baba151443c398
 ---
 
 # Elastic N.V. (ESTC)
@@ -63,20 +64,21 @@ wiki_state_hash: dfb391eb99e706a072b93f62499c98e916a5c0ada69dfa6800394feef8825b5
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-19 (days: -13, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-11-19 (days: -14, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: QTUM (2.06%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[MDB]], [[SNOW]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -2.8 | 66.66% | 2.63 | 1.202 | 7.36% | -0.0585 | 0.0 |
+| 9.91 | 61.83% | 2.63 | 0.5985 | 7.01% | -0.1343 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[SNOW]]
 
 ### PRO Anomalies
-- **[medium] `trending_stock_bearish`:** ESTC is trending bearish with a -3.8% price move and negative sentiment shift
-- **[medium] `sentiment_price_divergence`:** ESTC sentiment reads bullish (0.46) while the share price fell 2.0% on Dec 1
-- **[medium] `price_sentiment_divergence`:** ESTC price down 2.0% with lower than average volume (1.68M vs 2.54M average, 0.7x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $101.96 sat 26% above ESTC's price of $80.47 when this signal was computed (26 analysts)
+- **[medium] `trending_stock_bearish`:** ESTC is trending bearish with a -3.3% price move and negative sentiment shift
+- **[medium] `price_sentiment_divergence`:** ESTC price down 3.3% with lower than average volume (1.69M vs 2.58M average, 0.7x), weak move that may not be sustainable
 <!-- STAGE5_END -->

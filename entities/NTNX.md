@@ -2,7 +2,7 @@
 ticker: NTNX
 name: "Nutanix, Inc."
 pillar: AI_INFRA
-tier: GOLDEN
+tier: EMERGING_EDGE
 net_score: 76.73
 quant_composite_score: 88.37
 market_cap: 12682038000.0
@@ -15,24 +15,24 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 4.01
-s5_sv_pct: 43.66
+s5_d30: 0.0
+s5_sv_pct: 44.13
 s5_dtc: 4.81
-s5_pc_vol: 0.272
-s5_em_5d_pct: 6.53
-s5_div: 0.369
+s5_pc_vol: 0.835
+s5_em_5d_pct: 6.6
+s5_div: 0.21
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/ai_infra
 - etf/qtum
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/golden
+- tier/emerging_edge
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: fe54d89f40cece75a7590c1edfb7c5d1e543af3501b3f91f0df6915e36deeb03
+wiki_state_hash: f603073dd573b0ed35a304604563cfd91fb453a9b2a67031181ce06299176095
 ---
 
 # Nutanix, Inc. (NTNX)
@@ -42,7 +42,7 @@ wiki_state_hash: fe54d89f40cece75a7590c1edfb7c5d1e543af3501b3f91f0df6915e36deeb0
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | GOLDEN |
+| Tier | EMERGING_EDGE |
 | Net Score / Quant Composite | 76.73 / 88.37 |
 | Market Cap | $12.68B (Sweet Spot $2B-$80B: Yes) |
 | Price | 46.50 |
@@ -64,7 +64,7 @@ wiki_state_hash: fe54d89f40cece75a7590c1edfb7c5d1e543af3501b3f91f0df6915e36deeb0
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-24 (days: -8, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-11-24 (days: -9, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: QTUM (1.41%)
 
 ## Adversarial Red Team
@@ -78,18 +78,18 @@ wiki_state_hash: fe54d89f40cece75a7590c1edfb7c5d1e543af3501b3f91f0df6915e36deeb0
 | Tribunal Summary | CEO departure is a major governance red flag coinciding with borderline AltmanZ (1.83). While MFI14 is oversold, the leadership transition introduces significant execution uncertainty for a short-dated call. Thin liquidity exacerbates slippage risk. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[NTAP]], [[P]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 43.66% | 4.81 | 0.2719 | 6.53% | 0.3692 | None |
+| 0.0 | 44.13% | 4.81 | 0.8352 | 6.6% | 0.2096 | None |
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $70.27 sat 49% above NTNX's price of $46.91 when this signal was computed (15 analysts)
 - **[high] `company_kpi_trend`:** NTNX: Diluted EPS (GAAP, net income per share attributable to Class A common stockholders) up 133.3% year over year, Q1 FY2026 to Q1 FY2027 (favorable)
 - **[high] `company_kpi_trend`:** NTNX: Non-GAAP Income from Operations (as printed) up 88.2% year over year, Q1 FY2026 to Q1 FY2027 (favorable)
-- **[high] `company_kpi_trend`:** NTNX: Income from Operations (GAAP) up 189.0% year over year, Q1 FY2026 to Q1 FY2027 (favorable)
 
 ### Active Narratives
 - Nutanix Shares Fall 15% as CEO Rajiv Ramaswami Plans Exit Alongside Fiscal Q1 Beat *(sent=-0.3333333333333333)*

@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -15.05
-s5_sv_pct: 56.75
+s5_d30: 1.52
+s5_sv_pct: 59.29
 s5_dtc: 4.36
-s5_pc_vol: 0.125
-s5_em_5d_pct: 5.64
+s5_pc_vol: 0.127
+s5_em_5d_pct: 5.43
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/defense
 - etf/jedi
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: a30ded283ebd8405e1a8718d7577bf299230b8c2ea7b3927d13c369e586f992b
+wiki_state_hash: c11b94a008d1eaf8ac8d1d4a527b31ecf33399ad887c253a730b6cb048c018f2
 ---
 
 # CACI International Inc (CACI)
@@ -62,7 +62,7 @@ wiki_state_hash: a30ded283ebd8405e1a8718d7577bf299230b8c2ea7b3927d13c369e586f992
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-20 (days: 49, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-20 (days: 48, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (1.32%)
 
 ## Adversarial Red Team
@@ -77,16 +77,16 @@ wiki_state_hash: a30ded283ebd8405e1a8718d7577bf299230b8c2ea7b3927d13c369e586f992
 | Tribunal Summary | CACI is not a diversified tech firm but a leveraged bet on the U.S. federal defense budget, with 95.6% of revenue derived from the government and over half tied to the Department of War. The 10-K explicitly flags that changes in budgetary priorities, continuing resolutions, or debarment would materially and adversely affect the business, creating a single-point-of-failure risk that no amount of backlog can mitigate if the sovereign customer shifts spending. While the GFY27 PBR proposes increased defense spending, the reliance on annual appropriations and reconciliation bills introduces signifi |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[LDOS]], [[TLS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -15.05 | 56.75% | 4.36 | 0.125 | 5.64% | None | None |
+| 1.52 | 59.29% | 4.36 | 0.1269 | 5.43% | None | None |
 
 ### PRO Anomalies
+- **[medium] `mentions_3std_deviation`:** CACI Mentions is significantly above, 3.0 standard deviations above baseline (current: 13.00, baseline: 3.28)
+- **[medium] `mention_anomaly`:** CACI experiencing significant mention volume spike: 13 mentions (2.6σ above its recent baseline)
 - **[medium] `volume_drop_anomaly`:** CACI shows unusual volume drop: 68.37K vs 169.29K average (0.4x normal), indicating decreased interest or consolidation phase
-- **[medium] `sentiment_price_divergence`:** CACI sentiment reads bearish (-0.25) while the share price rose 2.7% on Nov 25
-- **[medium] `sentiment_anomaly`:** CACI showing significant sentiment anomaly: -1.00 (2.6σ below its recent baseline)
 <!-- STAGE5_END -->

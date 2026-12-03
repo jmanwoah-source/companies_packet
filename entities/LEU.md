@@ -14,21 +14,23 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -8.03
-s5_sv_pct: 38.5
+s5_action: "VETO_SQUEEZE"
+s5_d30: 13.9
+s5_sv_pct: 55.31
 s5_dtc: 6.13
-s5_pc_vol: 0.25
-s5_em_5d_pct: 11.75
-s5_div: 0.031
+s5_pc_vol: 0.693
+s5_em_5d_pct: 12.78
+s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/ura
 - mcap/small
 - tier/neutral
 - gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
 wiki_state_hash: 2ee7c5ed7c3911755b178b5cd7227987b9c0ef1d19764704a680b4816ed1daa9
 ---
@@ -66,16 +68,16 @@ wiki_state_hash: 2ee7c5ed7c3911755b178b5cd7227987b9c0ef1d19764704a680b4816ed1daa
 - Constituent ETFs: URA (2.33%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -8.03 | 38.5% | 6.13 | 0.2504 | 11.75% | 0.0313 | 0.0 |
+| 13.9 | 55.31% | 6.13 | 0.6925 | 12.78% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $177.90 sits 93% above current price $91.72 for LEU (20 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $177.90 sat 101% above LEU's price of $88.30 when this signal was computed (20 analysts)
+- **[medium] `sentiment_price_divergence`:** LEU sentiment reads bearish (-0.40) while the share price rose 3.8% on Dec 1
 - **[medium] `sentiment_price_divergence`:** LEU sentiment reads bearish (-0.25) while the share price rose 3.8% on Dec 1
-- **[medium] `options_pc_ratio_extreme`:** LEU put/call volume ratio fell to the 4th percentile of its 1-year range (0.25): call activity is unusually dominant relative to this stock's own history.
 <!-- STAGE5_END -->

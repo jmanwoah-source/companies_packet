@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -13.56
-s5_sv_pct: 58.92
+s5_d30: 0.0
+s5_sv_pct: 55.45
 s5_dtc: 4.14
-s5_pc_vol: 4.571
-s5_em_5d_pct: 5.23
-s5_div: null
+s5_pc_vol: 0.244
+s5_em_5d_pct: 4.95
+s5_div: 0.013
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,6 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
+- signal/sympathy_lag
 wiki_state_hash: 8587949a3dea86c003725dcb60842bd0282bbe71ae8e92d96f3131eb21a15501
 ---
 
@@ -67,13 +68,14 @@ wiki_state_hash: 8587949a3dea86c003725dcb60842bd0282bbe71ae8e92d96f3131eb21a1550
 - Constituent ETFs: GRID (2.78%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ETN]], [[FPS]], [[NVT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -13.56 | 58.92% | 4.14 | 4.5714 | 5.23% | None | 0.0 |
+| 0.0 | 55.45% | 4.14 | 0.2439 | 4.95% | 0.0129 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[NVT]]
 
 ### PRO Anomalies
 - **[medium] `options_skew_extreme`:** HUBB 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.

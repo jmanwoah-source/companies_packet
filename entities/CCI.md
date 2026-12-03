@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.01
-s5_sv_pct: 55.47
+s5_d30: 3.31
+s5_sv_pct: 61.85
 s5_dtc: 2.19
-s5_pc_vol: 0.98
-s5_em_5d_pct: 4.95
-s5_div: 0.294
+s5_pc_vol: 0.909
+s5_em_5d_pct: 4.54
+s5_div: 0.36
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/ai_infra
 - etf/dtcr
@@ -67,16 +67,16 @@ wiki_state_hash: 482a860e5e01e5bab0defb9370eab1a25b83916f497c83fff69b5e88f06ea93
 - Constituent ETFs: DTCR (11.71%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[AMT]], [[SBAC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 55.47% | 2.19 | 0.9801 | 4.95% | 0.2943 | 0.0 |
+| 3.31 | 61.85% | 2.19 | 0.9091 | 4.54% | 0.3603 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `options_oi_wall_concentration`:** CCI has a large call open-interest wall at the $85 strike for 2027-01-15: 15,525 contracts, 34% of all call open interest. Large walls often act as reference levels into expiry.
+- **[medium] `options_oi_wall_concentration`:** CCI has a large call open-interest wall at the $85 strike for 2027-01-15: 15,515 contracts, 34% of all call open interest. Large walls often act as reference levels into expiry.
 - **[medium] `options_skew_extreme`:** CCI 25-delta skew steepened to the 95th percentile of its 1-year range: demand for downside protection is unusually strong.
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on CCI surged to 29% of volume, well above its 20-day avg of 19%
 <!-- STAGE5_END -->

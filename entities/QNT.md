@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 18.58
-s5_sv_pct: 52.25
+s5_action: "MONITOR"
+s5_d30: -2.71
+s5_sv_pct: 49.46
 s5_dtc: 1.74
-s5_pc_vol: 1.112
-s5_em_5d_pct: 14.64
-s5_div: 0.488
+s5_pc_vol: 0.867
+s5_em_5d_pct: 14.5
+s5_div: -0.028
 s5_wc_mat: 0.256
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -30,8 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
+- signal/sympathy_lag
 wiki_state_hash: c02cf6cc6951aa441a85716c6f08c409cda2e8dc4056435f35113f475660fa6a
 ---
 
@@ -68,16 +67,17 @@ wiki_state_hash: c02cf6cc6951aa441a85716c6f08c409cda2e8dc4056435f35113f475660fa6
 - Constituent ETFs: QTUM (0.99%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[IONQ]], [[QBTS]], [[QUBT]], [[RGTI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 18.58 | 52.25% | 1.74 | 1.1124 | 14.64% | 0.4879 | 0.256 |
+| -2.71 | 49.46% | 1.74 | 0.8671 | 14.5% | -0.0275 | 0.256 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[IONQ]], [[QBTS]], [[RGTI]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $71.15 sits 81% above current price $39.21 for QNT (13 analysts)
-- **[medium] `sentiment_anomaly`:** QNT showing significant sentiment anomaly: -1.00 (3.1σ below its recent baseline)
-- **[high] `sentiment_3std_deviation`:** QNT Sentiment is significantly below, 4.0 standard deviations below baseline (current: -1.00, baseline: 0.32)
+- **[medium] `volume_spike_anomaly`:** QNT shows unusual volume spike: 6.78M vs 3.17M average (2.1x normal), indicating increased interest or potential news catalyst
+- **[medium] `analyst_target_divergence`:** Analyst mean target $71.15 sat 61% above QNT's price of $43.99 when this signal was computed (13 analysts)
+- **[medium] `sentisense_score_3std_deviation`:** QNT SentiSense Score is significantly above, 3.4 standard deviations above baseline (current: 39.73, baseline: 4.07)
 <!-- STAGE5_END -->

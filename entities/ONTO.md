@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 26.56
+s5_d30: 5.53
+s5_sv_pct: 45.05
 s5_dtc: 2.09
-s5_pc_vol: 0.177
-s5_em_5d_pct: 12.03
-s5_div: 0.016
+s5_pc_vol: 0.122
+s5_em_5d_pct: 11.82
+s5_div: 0.041
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -77,16 +77,16 @@ wiki_state_hash: 4cf685032a531bad21676937025a38e66263b9a6e9e3845de4f3487f488941b
 | Tribunal Summary | Onto Innovation is experiencing a clear margin compression event, with gross margins falling from 52.2% to 49.7% due to excess inventory write-downs and restructuring costs, signaling operational inefficiency or demand softness in key segments. While revenue grew slightly (2%), the quality of earnings is deteriorating, with net income dropping significantly from $201M to $136M. The company faces structural headwinds from U.S. export controls reducing China sales, a key market for semiconductor equipment. Although dilution is minimal (1% YoY), the combination of margin erosion, China exposure,  |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[KLAC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 26.56% | 2.09 | 0.177 | 12.03% | 0.0162 | None |
+| 5.53 | 45.05% | 2.09 | 0.1224 | 11.82% | 0.0412 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $329.00 sits 66% above current price $197.77 for ONTO (12 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $329.00 sat 68% above ONTO's price of $194.71 when this signal was computed (12 analysts)
+- **[medium] `sentiment_price_divergence`:** ONTO sentiment reads bullish (0.50) while the share price fell 1.5% on Dec 2
 - **[medium] `price_sentiment_divergence`:** ONTO price up 3.6% with significantly lower volume (313.13K vs 1.15M average, 0.3x), weak move that may not be sustainable
-- **[high] `volume_drop_anomaly`:** ONTO shows unusual volume drop: 313.13K vs 1.15M average (0.3x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 26.58
+s5_d30: -12.69
+s5_sv_pct: 42.95
 s5_dtc: 4.76
-s5_pc_vol: 1.554
-s5_em_5d_pct: 7.08
+s5_pc_vol: 0.222
+s5_em_5d_pct: 7.01
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,7 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: eb02695cf72a7c1a93b98dedfc25eea383a59871ba15ab76952d3120b3a9bc03
+- signal/sympathy_lag
+wiki_state_hash: 9e86bc5c3b0458141bbf9d51889d7d965a3510bf42c423ac75d731ca8a963f70
 ---
 
 # Littelfuse, Inc. (LFUS)
@@ -62,20 +63,21 @@ wiki_state_hash: eb02695cf72a7c1a93b98dedfc25eea383a59871ba15ab76952d3120b3a9bc0
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 56, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 55, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.05%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[DIOD]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 26.58% | 4.76 | 1.5536 | 7.08% | None | None |
+| -12.69 | 42.95% | 4.76 | 0.2222 | 7.01% | None | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[DIOD]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $477.00 sits 25% above current price $379.65 for LFUS (6 analysts)
-- **[medium] `sentiment_price_divergence`:** LFUS sentiment reads bearish (-1.00) while the share price rose 4.1% on Nov 27
-- **[medium] `sentiment_anomaly`:** LFUS showing significant sentiment anomaly: -1.00 (2.1σ below its recent baseline)
+- **[high] `company_kpi_trend`:** LFUS: Adjusted EBITDA up 68.2% year over year, Q3 FY2025 to Q3 FY2026 (favorable)
+- **[high] `company_kpi_trend`:** LFUS: Adjusted Diluted EPS up 96.3% year over year, Q3 FY2025 to Q3 FY2026 (favorable)
+- **[high] `company_kpi_trend`:** LFUS: Adjusted Operating Income up 90.2% year over year, Q3 FY2025 to Q3 FY2026 (favorable)
 <!-- STAGE5_END -->

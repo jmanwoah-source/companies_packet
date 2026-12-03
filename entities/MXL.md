@@ -3,8 +3,8 @@ ticker: MXL
 name: "MaxLinear, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -1.01
-quant_composite_score: 49.5
+net_score: 8.09
+quant_composite_score: 54.04
 market_cap: 4079530000.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 9.54
-s5_sv_pct: 49.82
+s5_action: "MONITOR"
+s5_d30: -10.09
+s5_sv_pct: 48.5
 s5_dtc: 1.46
-s5_pc_vol: 0.476
+s5_pc_vol: 0.195
 s5_em_5d_pct: 14.5
-s5_div: 0.253
+s5_div: 0.234
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,10 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 093542056ac0babf65ce9bbded69eeb11cf04bff8c0fb10016de00fa9a7a9482
+- signal/sympathy_lag
+wiki_state_hash: 86b0cfcd1d4c55ccbe637cd4a79d885469590967d2b90357738ffd80ee54d7f6
 ---
 
 # MaxLinear, Inc. (MXL)
@@ -44,12 +43,12 @@ wiki_state_hash: 093542056ac0babf65ce9bbded69eeb11cf04bff8c0fb10016de00fa9a7a948
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -1.01 / 49.50 |
+| Net Score / Quant Composite | 8.09 / 54.04 |
 | Market Cap | $4.08B (Sweet Spot $2B-$80B: Yes) |
 | Price | 44.83 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.439 / 0.448 |
+| Bull / Bear Edge | 0.516 / 0.448 |
 
 ## 45-DTE Options Surface
 
@@ -69,16 +68,17 @@ wiki_state_hash: 093542056ac0babf65ce9bbded69eeb11cf04bff8c0fb10016de00fa9a7a948
 - Constituent ETFs: XSD (1.93%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[CRDO]], [[MTSI]], [[SMTC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 9.54 | 49.82% | 1.46 | 0.4757 | 14.5% | 0.2532 | 0.0 |
+| -10.09 | 48.5% | 1.46 | 0.1945 | 14.5% | 0.2343 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[SMTC]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $90.91 sits 83% above current price $49.49 for MXL (11 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $90.91 sat 87% above MXL's price of $48.54 when this signal was computed (11 analysts)
+- **[medium] `sentiment_price_divergence`:** MXL sentiment reads bullish (0.33) while the share price fell 1.9% on Dec 2
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on MXL surged to 23% of volume, well above its 20-day avg of 14%
-- **[medium] `price_sentiment_divergence`:** MXL price up 4.9% with lower than average volume (1.84M vs 2.37M average, 0.8x), weak move that may not be sustainable
 <!-- STAGE5_END -->

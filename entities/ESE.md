@@ -16,13 +16,13 @@ pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: -4.01
-s5_sv_pct: 58.27
+s5_sv_pct: 65.83
 s5_dtc: 2.56
-s5_pc_vol: 0.333
-s5_em_5d_pct: 4.54
-s5_div: -0.029
+s5_pc_vol: 0.028
+s5_em_5d_pct: 4.74
+s5_div: -0.026
 s5_wc_mat: 0.337
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,7 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: ec8fdc3f468f37266a7089cebae09e6350d3b563f8726a96e565bb21d6558fb5
+- signal/skew_extreme
+wiki_state_hash: c2ee6558cc1a78a7a60463511d07dac5f9a35330df6918846505f164f6e27f10
 ---
 
 # ESCO Technologies Inc. (ESE)
@@ -62,20 +63,20 @@ wiki_state_hash: ec8fdc3f468f37266a7089cebae09e6350d3b563f8726a96e565bb21d6558fb
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-19 (days: -13, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-11-19 (days: -14, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: GRID (0.03%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 58.27% | 2.56 | 0.3333 | 4.54% | -0.0292 | 0.337 |
+| -4.01 | 65.83% | 2.56 | 0.0275 | 4.74% | -0.0259 | 0.337 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $341.50 sits 48% above current price $229.40 for ESE (4 analysts)
-- **[medium] `mention_anomaly`:** ESE experiencing significant mention volume spike: 45 mentions (2.9σ above its recent baseline)
-- **[medium] `mentions_3std_deviation`:** ESE Mentions is significantly above, 3.6 standard deviations above baseline (current: 45.00, baseline: 8.36)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $329.00 sat 43% above ESE's price of $228.49 when this signal was computed (4 analysts)
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on ESE surged to 25% of volume, well above its 20-day avg of 16%
+- **[medium] `options_skew_extreme`:** ESE 25-delta skew flattened to the 0th percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
 <!-- STAGE5_END -->

@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.01
-s5_sv_pct: 43.87
+s5_d30: -26.93
+s5_sv_pct: 29.96
 s5_dtc: 1.41
-s5_pc_vol: 0.28
-s5_em_5d_pct: 11.82
-s5_div: 0.151
+s5_pc_vol: 3.623
+s5_em_5d_pct: 11.34
+s5_div: 0.111
 s5_wc_mat: 0.651
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/ai_infra
 - mcap/mid
@@ -67,18 +67,18 @@ wiki_state_hash: f56d09def6e89f7c52e12497908394bc34538939774663d088c559e1562fec9
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[COHR]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 43.87% | 1.41 | 0.2796 | 11.82% | 0.151 | 0.651 |
+| -26.93 | 29.96% | 1.41 | 3.6231 | 11.34% | 0.1108 | 0.651 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $56.00 sits 71% above current price $32.71 for VIAV (7 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $56.00 sat 74% above VIAV's price of $32.04 when this signal was computed (7 analysts)
+- **[high] `options_pc_ratio_extreme`:** VIAV put/call volume ratio reached the 100th percentile of its 1-year range (3.62): put activity is unusually heavy relative to this stock's own history.
 - **[medium] `options_skew_extreme`:** VIAV 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `options_skew_extreme`:** VIAV 25-delta skew steepened to the 95th percentile of its 1-year range: demand for downside protection is unusually strong.
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-05, mat=0.651)
 - [MODIFIED] •Uncertainty around timing, investment level and demand for our products used in connection with AI, data centers and related network infrastructure; •Uncertainty around the timing of our customers’ p

@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 13.92
-s5_sv_pct: 51.92
+s5_d30: 16.28
+s5_sv_pct: 42.25
 s5_dtc: 2.8
-s5_pc_vol: 0.191
-s5_em_5d_pct: 5.98
-s5_div: -0.037
+s5_pc_vol: 0.041
+s5_em_5d_pct: 5.78
+s5_div: -0.017
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/defense
 - etf/qtum
@@ -69,16 +69,16 @@ wiki_state_hash: c97c5b987631db6dd9e192d33a5d481ecddd0f4be2a49c6cd9561374e87338c
 - Constituent ETFs: QTUM (0.58%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 13.92 | 51.92% | 2.8 | 0.1907 | 5.98% | -0.0369 | 0.0 |
+| 16.28 | 42.25% | 2.8 | 0.0414 | 5.78% | -0.0174 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `options_skew_extreme`:** HONA 25-delta skew steepened to the 96th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `options_skew_extreme`:** HONA 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `options_oi_wall_concentration`:** HONA has a large call open-interest wall at the $210 strike for 2026-12-18: 19,861 contracts, 20% of all call open interest. Large walls often act as reference levels into expiry.
+- **[medium] `sentiment_price_divergence`:** HONA sentiment reads bullish (0.50) while the share price fell 2.3% on Dec 2
+- **[medium] `options_pc_ratio_extreme`:** HONA put/call volume ratio fell to the 4th percentile of its 1-year range (0.04): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `options_oi_wall_concentration`:** HONA has a large call open-interest wall at the $210 strike for 2026-12-18: 19,891 contracts, 19% of all call open interest. Large walls often act as reference levels into expiry.
 <!-- STAGE5_END -->

@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -15.22
-s5_sv_pct: 60.48
+s5_d30: -4.89
+s5_sv_pct: 47.7
 s5_dtc: 2.91
-s5_pc_vol: 1.0
-s5_em_5d_pct: 4.54
-s5_div: -0.163
+s5_pc_vol: 0.235
+s5_em_5d_pct: 4.74
+s5_div: -0.134
 s5_wc_mat: 0.471
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/ai_infra
 - etf/dtcr
@@ -31,6 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/filing_risk
+- signal/skew_extreme
 wiki_state_hash: bf898cfe19d9658f14dd47ffc5dcdaf6050ce5fbe4b90424ef66288abc150780
 ---
 
@@ -67,18 +68,18 @@ wiki_state_hash: bf898cfe19d9658f14dd47ffc5dcdaf6050ce5fbe4b90424ef66288abc15078
 - Constituent ETFs: DTCR (5.19%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[AMT]], [[CCI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -15.22 | 60.48% | 2.91 | 1.0 | 4.54% | -0.1633 | 0.471 |
+| -4.89 | 47.7% | 2.91 | 0.2353 | 4.74% | -0.1342 | 0.471 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $222.19 sits 26% above current price $176.30 for SBAC (21 analysts)
-- **[medium] `volume_drop_anomaly`:** SBAC shows unusual volume drop: 345.44K vs 828.13K average (0.4x normal), indicating decreased interest or consolidation phase
-- **[high] `company_kpi_trend`:** SBAC: Site Development Revenues down 36.0% year over year, Q3 2025 to Q3 2026 (unfavorable)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $222.19 sat 25% above SBAC's price of $177.29 when this signal was computed (21 analysts)
+- **[medium] `sentiment_price_divergence`:** SBAC sentiment reads bearish (-0.67) while the share price rose 0.6% on Dec 2
+- **[medium] `options_skew_extreme`:** SBAC 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
 
 ### SEC Item 1A Risk Diff (10-K 2026-02-27, mat=0.471)
 - [MODIFIED] Recently, the U.S. wireless service provider market has reduced to three nationwide wireless service providers, AT&T Wireless, T-Mobile, and Verizon Wireless, and our dependence on these three wireles

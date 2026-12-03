@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -10.11
-s5_sv_pct: 37.3
+s5_d30: 5.77
+s5_sv_pct: 42.98
 s5_dtc: 2.61
-s5_pc_vol: 0.029
-s5_em_5d_pct: 10.65
+s5_pc_vol: 0.031
+s5_em_5d_pct: 10.17
 s5_div: null
 s5_wc_mat: 0.28
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,8 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-- signal/retail_crowded
 - signal/skew_extreme
+- signal/sympathy_lag
 wiki_state_hash: 4c49f57b4fff7bd599cdf3d9e7e92212ab5210bae2c75af55805c77acf27730b
 ---
 
@@ -78,18 +78,19 @@ wiki_state_hash: 4c49f57b4fff7bd599cdf3d9e7e92212ab5210bae2c75af55805c77acf27730
 | Tribunal Summary | Thesis relies on 2027 realization of deferred 2026 revenue. Regulatory headwinds in renewables create execution risk. Thin options liquidity exacerbates volatility risk. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[MTZ]], [[MYRG]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -10.11 | 37.3% | 2.61 | 0.0291 | 10.65% | None | 0.28 |
+| 5.77 | 42.98% | 2.61 | 0.031 | 10.17% | None | 0.28 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[MTZ]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $97.67 sits 46% above current price $66.51 for PRIM (15 analysts)
-- **[medium] `options_skew_extreme`:** PRIM 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `options_pc_ratio_extreme`:** PRIM put/call volume ratio fell to the 4th percentile of its 1-year range (0.03): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `analyst_called_it`:** PRIM rose 27.7% over the 5 sessions to Dec 2. Piper Sandler raised its price target to $90 on Sep 9, 76 days before the move began. Of the 4 firms that published a price target on PRIM in the 90 days before the move, 1 had revised upward, 3 had revised downward and 0 left targets unchanged.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $97.67 sat 38% above PRIM's price of $70.66 when this signal was computed (15 analysts)
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on PRIM surged to 19% of volume, well above its 20-day avg of 12%
 
 ### Active Narratives
 - Primoris Services Corporation Investigated for Securities Fraud *(sent=-1.0)*

@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 10.27
-s5_sv_pct: 69.83
+s5_d30: 24.6
+s5_sv_pct: 65.13
 s5_dtc: 2.31
-s5_pc_vol: 0.15
-s5_em_5d_pct: 9.49
-s5_div: 0.316
+s5_pc_vol: 0.38
+s5_em_5d_pct: 9.42
+s5_div: 0.228
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -68,16 +68,16 @@ wiki_state_hash: 92d2a797b83c8eea0fe7472baa13ba82c8aa5bc030cf48810ab33817b0d4bf4
 - Constituent ETFs: GRID (0.05%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[MYRG]], [[PRIM]], [[PWR]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 10.27 | 69.83% | 2.31 | 0.1496 | 9.49% | 0.3163 | None |
+| 24.6 | 65.13% | 2.31 | 0.38 | 9.42% | 0.2275 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $298.27 sits 63% above current price $181.93 for MTZ (22 analysts)
+- **[medium] `analyst_called_it`:** MTZ rose 24.9% over the 5 sessions to Dec 2. Piper Sandler raised its price target to $321 on Sep 8, 77 days before the move began. Of the 12 firms that published a price target on MTZ in the 90 days before the move, 3 had revised upward, 8 had revised downward and 1 left targets unchanged.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $298.86 sat 56% above MTZ's price of $190.38 when this signal was computed (22 analysts)
 - **[medium] `price_sentiment_divergence`:** MTZ price up 2.3% with significantly lower volume (484.42K vs 1.53M average, 0.3x), weak move that may not be sustainable
-- **[high] `volume_drop_anomaly`:** MTZ shows unusual volume drop: 484.42K vs 1.53M average (0.3x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

@@ -3,34 +3,35 @@ ticker: FPS
 name: "Forgent Power Solutions, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -31.61
-quant_composite_score: 34.2
+net_score: -23.65
+quant_composite_score: 38.17
 market_cap: 5397202786.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.01
-s5_sv_pct: 35.04
+s5_d30: 1.01
+s5_sv_pct: 37.83
 s5_dtc: 1.38
-s5_pc_vol: 1.012
+s5_pc_vol: 0.342
 s5_em_5d_pct: 12.3
-s5_div: 0.479
+s5_div: 0.374
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-wiki_state_hash: cda3d8071ffd0f13ada15e5298c935086736f59fe49ede21550124007d17bd26
+- gate/note_low_liq
+- signal/sympathy_lag
+wiki_state_hash: f949d299e3866630d90aa1b035e2828d5ef803b6b2b6e7465eb9518afd814447
 ---
 
 # Forgent Power Solutions, Inc. (FPS)
@@ -41,28 +42,28 @@ wiki_state_hash: cda3d8071ffd0f13ada15e5298c935086736f59fe49ede21550124007d17bd2
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -31.61 / 34.20 |
+| Net Score / Quant Composite | -23.65 / 38.17 |
 | Market Cap | $5.40B (Sweet Spot $2B-$80B: Yes) |
 | Price | 19.66 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.356 / 0.634 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.525 / 0.730 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8861 / 1.6551 / 0.535 |
+| Primary 0.45d Spread / OI / DTE | 185.54% / 0 / 50 |
+| 25d Skew Norm / 5d Delta | 0.0500 / -0.0449 |
+| 25d Call Wing (Spread / OI) | 161.90% / 0.0 |
+| 25d Put Wing (Spread / OI) | 102.22% / 0.0 |
+| Risk Note |  | convexity_gate: spread 185.5%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-12 (days: -20, tag: CLEAN_WINDOW)
+- Earnings: None scheduled in window
 - Constituent ETFs: GRID (0.53%)
 
 ## Adversarial Red Team
@@ -76,16 +77,17 @@ wiki_state_hash: cda3d8071ffd0f13ada15e5298c935086736f59fe49ede21550124007d17bd2
 | Tribunal Summary | The long thesis relies on a narrative of AI-driven demand, but the financial signals reveal a company in distress. A 31.88% year-over-year increase in share count is a massive dilution event that erodes equity value, while the -100% quarter-over-quarter change in deferred revenue suggests a complete collapse in future revenue visibility or a significant accounting restatement. Although backlog grew 256%, the lack of evidence for inventory management combined with the extreme dilution and revenue recognition red flags creates a high probability of structural failure. The 'fortress' financial me |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[HUBB]], [[NVT]], [[VRT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 35.04% | 1.38 | 1.0115 | 12.3% | 0.4793 | None |
+| 1.01 | 37.83% | 1.38 | 0.342 | 12.3% | 0.3744 | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[NVT]], [[VRT]]
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $40.00 sat 75% above FPS's price of $22.83 when this signal was computed (13 analysts)
+- **[medium] `short_interest_spike`:** Short interest in FPS rose 27% to 17.52M shares (9.2% of float, ~1.4 days to cover)
 - **[high] `company_kpi_trend`:** FPS: Custom Products Revenue up 72.5% year over year, Q1 FY2026 to Q1 FY2027 (favorable)
-- **[high] `company_kpi_trend`:** FPS: Operating Income up 154.1% year over year, Q1 FY2026 to Q1 FY2027 (favorable)
-- **[high] `company_kpi_trend`:** FPS: Services Revenue up 114.4% year over year, Q1 FY2026 to Q1 FY2027 (favorable)
 <!-- STAGE5_END -->

@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 7cf4900771a4c1d7147e2847afeae57836580aec33d352672454f99fb419baab
+wiki_state_hash: 261a038b93442685fdc73ce370b5f89c3d51477fecb87ede29081c5dea8162f2
 ---
 
 # HawkEye 360, Inc. (HAWK)
@@ -52,7 +52,7 @@ wiki_state_hash: 7cf4900771a4c1d7147e2847afeae57836580aec33d352672454f99fb419baa
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-12 (days: -20, tag: CLEAN_WINDOW)
+- Earnings: None scheduled in window
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

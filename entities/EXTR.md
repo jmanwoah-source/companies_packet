@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -5.37
-s5_sv_pct: 46.03
+s5_d30: -5.53
+s5_sv_pct: 39.97
 s5_dtc: 1.82
-s5_pc_vol: 0.139
-s5_em_5d_pct: 9.55
-s5_div: 0.37
+s5_pc_vol: 0.377
+s5_em_5d_pct: 8.87
+s5_div: 0.311
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/ai_infra
 - mcap/mid
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: f8d068b94e56ccd06cfec25acd040dd1c933fb3ebb6ec9f3829004b11fc38e66
+wiki_state_hash: 318b812f0f19e69aa32714a1e8d05df299e9c6dc559bf7c4dff4b3f438371ea7
 ---
 
 # Extreme Networks, Inc. (EXTR)
@@ -62,20 +62,20 @@ wiki_state_hash: f8d068b94e56ccd06cfec25acd040dd1c933fb3ebb6ec9f3829004b11fc38e6
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 56, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 55, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -5.37 | 46.03% | 1.82 | 0.1392 | 9.55% | 0.37 | 0.0 |
+| -5.53 | 39.97% | 1.82 | 0.3766 | 8.87% | 0.3108 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `options_skew_extreme`:** EXTR 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
 - **[medium] `price_sentiment_divergence`:** EXTR price up 4.5% with lower than average volume (1.12M vs 1.43M average, 0.8x), weak move that may not be sustainable
 - **[medium] `analyst_target_divergence`:** Analyst mean target $33.63 sits 27% above current price $26.42 for EXTR (8 analysts)
-- **[medium] `options_pc_ratio_extreme`:** EXTR put/call volume ratio fell to the 2nd percentile of its 1-year range (0.00): call activity is unusually dominant relative to this stock's own history.
 <!-- STAGE5_END -->

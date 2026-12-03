@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -14.45
-s5_sv_pct: 62.6
+s5_d30: -4.01
+s5_sv_pct: 55.58
 s5_dtc: 5.35
-s5_pc_vol: 0.355
-s5_em_5d_pct: 8.11
+s5_pc_vol: 0.028
+s5_em_5d_pct: 7.56
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/defense
 - etf/jedi
@@ -68,16 +68,16 @@ wiki_state_hash: 6a8a318c9993bc206637f774a30f4b75ecc13a2cc1d28dce74fe42149f37106
 - Constituent ETFs: JEDI (1.60%), SHLD (0.71%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[KRMN]], [[KTOS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -14.45 | 62.6% | 5.35 | 0.3553 | 8.11% | None | 0.0 |
+| -4.01 | 55.58% | 5.35 | 0.0277 | 7.56% | None | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `options_skew_extreme`:** MRCY 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `sentiment_price_divergence`:** MRCY sentiment reads bearish (-0.25) while the share price rose 6.4% on Dec 1
 - **[medium] `analyst_target_divergence`:** Analyst mean target $105.92 sits 29% above current price $81.95 for MRCY (12 analysts)
-- **[medium] `sentiment_price_divergence`:** MRCY sentiment reads bearish (-0.29) while the share price rose 6.4% on Dec 1
-- **[medium] `options_pc_ratio_extreme`:** MRCY put/call volume ratio fell to the 1st percentile of its 1-year range (0.00): call activity is unusually dominant relative to this stock's own history.
 <!-- STAGE5_END -->

@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -18.46
-s5_sv_pct: 76.28
+s5_d30: 11.31
+s5_sv_pct: 70.3
 s5_dtc: 4.26
-s5_pc_vol: 5.75
-s5_em_5d_pct: 5.23
-s5_div: 0.215
+s5_pc_vol: 0.304
+s5_em_5d_pct: 5.43
+s5_div: 0.186
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -31,6 +31,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/golden
 - gate/note_convexity
+- signal/sympathy_lag
 wiki_state_hash: 7763055dacb3f221324c1f61f2d33fec327b2c1625928b3dad77f1b9977aff04
 ---
 
@@ -77,13 +78,14 @@ wiki_state_hash: 7763055dacb3f221324c1f61f2d33fec327b2c1625928b3dad77f1b9977aff0
 | Tribunal Summary | Clean CALL setup. Fortress balance sheet (AltmanZ 11.24). No dilution, churn, or margin compression risks. Share buybacks support thesis. Low risk of thesis failure. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[SWKS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -18.46 | 76.28% | 4.26 | 5.75 | 5.23% | 0.215 | None |
+| 11.31 | 70.3% | 4.26 | 0.3043 | 5.43% | 0.1864 | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[SWKS]]
 
 ### PRO Anomalies
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on CRUS surged to 46% of volume, well above its 20-day avg of 20%

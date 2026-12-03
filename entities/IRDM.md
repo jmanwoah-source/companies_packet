@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -14.45
-s5_sv_pct: 42.71
+s5_action: "VETO_SQUEEZE"
+s5_d30: 5.53
+s5_sv_pct: 37.92
 s5_dtc: 3.86
-s5_pc_vol: 1.027
-s5_em_5d_pct: 7.7
-s5_div: 0.294
+s5_pc_vol: 1.267
+s5_em_5d_pct: 7.29
+s5_div: 0.702
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/defense
 - etf/jedi
@@ -30,6 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/sympathy_lag
 wiki_state_hash: 5e69d6ae6af09803aa9621de2a021ee7b141b02c9e39366e8bc79fc661bc1dbc
 ---
@@ -67,17 +69,17 @@ wiki_state_hash: 5e69d6ae6af09803aa9621de2a021ee7b141b02c9e39366e8bc79fc661bc1db
 - Constituent ETFs: JEDI (2.10%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ASTS]], [[VSAT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -14.45 | 42.71% | 3.86 | 1.027 | 7.7% | 0.2941 | None |
+| 5.53 | 37.92% | 3.86 | 1.2667 | 7.29% | 0.7018 | None |
 - **Sympathy Lag Alert:** Trailing surging peer(s): [[ASTS]]
 
 ### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** IRDM sentiment reads bearish (-0.20) while the share price rose 2.1% on Dec 1
 - **[medium] `volume_spike_anomaly`:** IRDM shows unusual volume spike: 1.61M vs 801.20K average (2.0x normal), indicating increased interest or potential news catalyst
 - **[medium] `sentiment_anomaly`:** IRDM showing significant sentiment anomaly: -1.00 (2.5σ below its recent baseline)
-- **[medium] `price_sentiment_divergence`:** IRDM price up 2.7% with lower than average volume (511.93K vs 774.36K average, 0.7x), weak move that may not be sustainable
 <!-- STAGE5_END -->

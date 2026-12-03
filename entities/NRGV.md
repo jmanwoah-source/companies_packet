@@ -2,7 +2,7 @@
 ticker: NRGV
 name: "Energy Vault Holdings, Inc."
 pillar: ENERGY_MATERIALS
-tier: MIRAGE_SHORT
+tier: WATCHLIST
 net_score: -79.76
 quant_composite_score: 10.12
 market_cap: 586489159.0
@@ -19,9 +19,9 @@ tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/small
-- tier/mirage_short
+- tier/watchlist
 - gate/note_convexity
-wiki_state_hash: c162a25db7184dfa191e210a4f0a48dabeba267860f692fe7ebf243d81920645
+wiki_state_hash: 5d0ffd2e6e1aea4b1a4611a115798ff7fd3149a0974be34d13cad18665b81db7
 ---
 
 # Energy Vault Holdings, Inc. (NRGV)
@@ -31,7 +31,7 @@ wiki_state_hash: c162a25db7184dfa191e210a4f0a48dabeba267860f692fe7ebf243d8192064
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | MIRAGE_SHORT |
+| Tier | WATCHLIST |
 | Net Score / Quant Composite | -79.76 / 10.12 |
 | Market Cap | $586.5M (Sweet Spot $2B-$80B: No) |
 | Price | 3.18 |

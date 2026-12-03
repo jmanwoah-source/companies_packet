@@ -1,11 +1,11 @@
 ---
 tags:
 - hub/macro_regime
-asof: 2026-12-02
+asof: 2026-12-03
 ---
-# Macro Regime & Tape Filter (2026-12-02)
-- **Market Mood:** `44.9` (**Anxiety**) | **Fed:** `-0.215` | **AI:** `0.168`
-- **Breadth:** Net `44.66` | Bullish Mentions `67.29%` | Dispersion `0.3641`
+# Macro Regime & Tape Filter (2026-12-03)
+- **Market Mood:** `48.5` (**Neutral**) | **Fed:** `-0.259` | **AI:** `0.192`
+- **Breadth:** Net `50.19` | Bullish Mentions `70.15%` | Dispersion `0.3206`
 
 ## Signal Hubs
 - [[HUB_SIGNAL_A_PLUS_LONG]] | [[HUB_SIGNAL_CLEAN_SHORT]] | [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
@@ -13,35 +13,35 @@ asof: 2026-12-02
 ## GICS Sector Tone vs. Market
 | Sector | Consensus vs Market |
 |---|---:|
-| Energy | +0.16 |
-| Materials | +0.11 |
-| Health Care | +0.07 |
-| Consumer Discretionary | +0.03 |
+| Energy | +0.17 |
+| Materials | +0.12 |
+| Health Care | +0.09 |
+| Consumer Discretionary | +0.01 |
 | Information Technology | +0.01 |
-| Industrials | +0.00 |
-| Consumer Staples | -0.01 |
-| Financials | -0.08 |
-| Real Estate | -0.11 |
-| Communication Services | -0.12 |
-| Utilities | -0.16 |
+| Industrials | +0.01 |
+| Consumer Staples | -0.02 |
+| Financials | -0.07 |
+| Real Estate | -0.09 |
+| Communication Services | -0.11 |
+| Utilities | -0.14 |
 
-## 7-Layer Macro Friction (2026-12-02)
-- **Regime:** `CREDIT_STRESS_DENIAL` | **Friction Score:** `-27.67`
+## 7-Layer Macro Friction (2026-12-03)
+- **Regime:** `CREDIT_STRESS_DENIAL` | **Friction Score:** `-27.8`
 - **30-60 DTE Directive:** `DEBIT_SPREAD_45D_ONLY (cap vega / event-vol guard)`
-- **Fast Referees:** `VIX/VIX3M=0.9086` | `HYG-IEF=0.24%` | `IWM-SPY=0.547%` | `UUP=0.167%`
-- **Plumbing & Credit Tail:** `CCC OAS=13.53%` (20d `0.37`) | `SOFR-IORB=12.0 bps` | `NetLiq=$5829.13B` (4w `88.31B`) | `Real10Y=2.88%` | `DGS2=4.84%`
+- **Fast Referees:** `VIX/VIX3M=0.908` | `HYG-IEF=0.022%` | `IWM-SPY=-0.122%` | `UUP=0.267%`
+- **Plumbing & Credit Tail:** `CCC OAS=13.46%` (20d `0.49`) | `SOFR-IORB=9.0 bps` | `NetLiq=$5829.07B` (4w `83.58B`) | `Real10Y=2.91%` | `DGS2=4.86%`
 
 ### Qwen 3.8 Contradiction Brief
-*   **Regime Contradiction:** The locked `CREDIT_STRESS_DENIAL` regime clashes with `CCC_OAS` at 13.53 and `HY_OAS` at 3.51, signaling hidden credit fragility despite the `DEBIT_SPREAD_45D_ONLY` directive’s attempt to suppress volatility via capped vega.
-*   **Plumbing Stress:** `SOFR-IORB` spread of 12.0bps and `NetLiq` decline of $88.31B over 4 weeks reveal tightening repo plumbing, directly contradicting the `VIX/VIX3M=0.9086` contango that suggests calm derivatives markets.
-*   **Narrative Disconnect:** Retail `Mood` of 44.91 (Anxiety) and low `RetSent` (0.1308) diverge from the `HYG-IEF_1d=0.24%` spread compression, creating a false sense of security ahead of the `2026-12-04` NFP events.
+*   **Regime Contradiction:** The CREDIT_STRESS_DENIAL regime clashes with CCC_OAS at 13.46 (20d=0.49), signaling hidden liquidity strain despite the Fast Market Referee’s calm VIX/VIX3M=0.908 contango and HYG-IEF_1d=0.022% spread.
+*   **Plumbing vs. Narrative:** SOFR-IORB=9.0bps and NetLiq=$5829.07B (4w=83.58B) reveal ample reserves, yet the 13.46 CCC OAS suggests plumbing stress, contradicting the neutral Social Mood=48.54 and low RetSent=0.1508.
+*   **Directive Alignment:** DEBIT_SPREAD_45D_ONLY is enforced by capping vega via the calm options surface, while the 48h NFP events and Real10Y=2.91 demand tight risk management against the 13.46 CCC OAS spike.
 
 ### Per-Pillar Friction
 | Pillar | Covered | Avg d30 | Squeeze Vetoes | Crowded |
 |---|---:|---:|---:|---:|
-| AI_INFRA | 33 | -12.01 | 4 | 2 |
-| DEFENSE | 27 | -7.46 | 4 | 1 |
-| ENERGY_MATERIALS | 37 | -5.19 | 6 | 1 |
-| NEXTGEN_COMPUTE | 23 | -3.62 | 8 | 1 |
-| PHYSICAL_AI_ROBOTICS | 14 | -3.94 | 2 | 1 |
-| SEMI_SUBSYSTEMS | 53 | -5.06 | 5 | 1 |
+| AI_INFRA | 33 | -0.35 | 7 | 1 |
+| DEFENSE | 27 | 3.06 | 11 | 0 |
+| ENERGY_MATERIALS | 36 | 2.38 | 11 | 2 |
+| NEXTGEN_COMPUTE | 23 | 10.64 | 6 | 1 |
+| PHYSICAL_AI_ROBOTICS | 14 | -4.57 | 2 | 1 |
+| SEMI_SUBSYSTEMS | 53 | -3.97 | 9 | 3 |

@@ -3,8 +3,8 @@ ticker: KOPN
 name: "Kopin Corp."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -34.54
-quant_composite_score: 32.73
+net_score: -28.69
+quant_composite_score: 35.66
 market_cap: 523605803.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 28cde19e6a04ac0dbc44d6419c9fac860d5889b40c177cf81e155663908bb93c
+wiki_state_hash: 0516ff243aa09d6879a17b0d7f634069d28734dc30032599551667b97c5bd7c9
 ---
 
 # Kopin Corp. (KOPN)
@@ -32,12 +32,12 @@ wiki_state_hash: 28cde19e6a04ac0dbc44d6419c9fac860d5889b40c177cf81e155663908bb93
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -34.54 / 32.73 |
+| Net Score / Quant Composite | -28.69 / 35.66 |
 | Market Cap | $523.6M (Sweet Spot $2B-$80B: No) |
 | Price | 2.81 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.314 / 0.620 |
+| Bull / Bear Edge | 0.369 / 0.620 |
 
 ## 45-DTE Options Surface
 
@@ -49,7 +49,7 @@ wiki_state_hash: 28cde19e6a04ac0dbc44d6419c9fac860d5889b40c177cf81e155663908bb93
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,8 +3,8 @@ ticker: HIMX
 name: "Himax Technologies, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 61.99
-quant_composite_score: 81.0
+net_score: 70.17
+quant_composite_score: 85.09
 market_cap: 1391918794.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -15,20 +15,20 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.01
-s5_sv_pct: 45.36
+s5_d30: 0.0
+s5_sv_pct: 71.53
 s5_dtc: 1.92
-s5_pc_vol: 0.454
-s5_em_5d_pct: 9.69
+s5_pc_vol: 1.245
+s5_em_5d_pct: 6.6
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/semi_subsystems
 - mcap/small
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 764aa2ab593414168ab22ca7019e64201aa09e8fb1ab3bb18ad0f3cc93cd1c65
+wiki_state_hash: 2fdc9052bb086d5208e5a8ac49f80250a09b6eb2e69d84ce4e4a6a7a3aa4125e
 ---
 
 # Himax Technologies, Inc. (HIMX)
@@ -39,12 +39,12 @@ wiki_state_hash: 764aa2ab593414168ab22ca7019e64201aa09e8fb1ab3bb18ad0f3cc93cd1c6
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 61.99 / 81.00 |
+| Net Score / Quant Composite | 70.17 / 85.09 |
 | Market Cap | $1.39B (Sweet Spot $2B-$80B: No) |
 | Price | 7.98 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.702 / 0.086 |
+| Bull / Bear Edge | 0.826 / 0.086 |
 
 ## 45-DTE Options Surface
 
@@ -64,16 +64,16 @@ wiki_state_hash: 764aa2ab593414168ab22ca7019e64201aa09e8fb1ab3bb18ad0f3cc93cd1c6
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 45.36% | 1.92 | 0.4535 | 9.69% | None | None |
+| 0.0 | 71.53% | 1.92 | 1.2448 | 6.6% | None | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $19.60 sits 133% above current price $8.38 for HIMX (2 analysts)
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on HIMX surged to 23% of volume, well above its 20-day avg of 15%
-- **[medium] `price_sentiment_divergence`:** HIMX price up 7.8% with lower than average volume (1.03M vs 1.32M average, 0.8x), weak move that may not be sustainable
+- **[high] `company_kpi_trend`:** HIMX: Diluted Earnings per ADS up 1683.3% year over year, Q3 2025 to Q3 2026 (favorable)
+- **[high] `company_kpi_trend`:** HIMX: Non-Driver Product Revenue up 30.1% year over year, Q3 2025 to Q3 2026 (favorable)
+- **[medium] `company_kpi_trend`:** HIMX: Operating Margin up 9.5 points year over year, Q3 2025 to Q3 2026 (favorable)
 <!-- STAGE5_END -->

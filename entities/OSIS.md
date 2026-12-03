@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.01
-s5_sv_pct: 51.86
+s5_d30: -14.63
+s5_sv_pct: 41.31
 s5_dtc: 10.64
-s5_pc_vol: 0.0
-s5_em_5d_pct: 4.95
+s5_pc_vol: 31.0
+s5_em_5d_pct: 5.71
 s5_div: 0.233
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/defense
 - etf/shld
@@ -31,7 +31,7 @@ tags:
 - tier/emerging_edge
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 34a33c59c94ce92ccfe3a0330c8696c214f00ae373519038eb956a49c223526f
+wiki_state_hash: 5df4b17996e405e31f20ae4753a308fb9015b6bda46655f2f7e74b0bb19e6e9f
 ---
 
 # OSI Systems, Inc. (OSIS)
@@ -63,20 +63,20 @@ wiki_state_hash: 34a33c59c94ce92ccfe3a0330c8696c214f00ae373519038eb956a49c223526
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 57, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-28 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (0.50%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 51.86% | 10.64 | 0.0 | 4.95% | 0.2333 | 0.0 |
+| -14.63 | 41.31% | 10.64 | 31.0 | 5.71% | 0.2333 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $271.14 sits 34% above current price $201.17 for OSIS (7 analysts)
-- **[medium] `options_skew_extreme`:** OSIS 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `sentiment_price_divergence`:** OSIS sentiment reads bearish (-0.33) while the share price rose 2.9% on Nov 27
+- **[medium] `analyst_target_divergence`:** Analyst mean target $271.14 sat 34% above OSIS's price of $201.72 when this signal was computed (7 analysts)
+- **[medium] `options_pc_ratio_extreme`:** OSIS put/call volume ratio reached the 98th percentile of its 1-year range (31.00): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `options_skew_extreme`:** OSIS 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
 <!-- STAGE5_END -->

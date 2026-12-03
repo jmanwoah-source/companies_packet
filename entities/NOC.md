@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -23.91
-s5_sv_pct: 34.04
+s5_d30: 22.54
+s5_sv_pct: 40.68
 s5_dtc: 2.42
-s5_pc_vol: 2.065
-s5_em_5d_pct: 3.37
-s5_div: 0.258
+s5_pc_vol: 0.496
+s5_em_5d_pct: 3.51
+s5_div: 0.271
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -32,7 +32,8 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 236e320b6a126e2346241ca2010088efdbdaa09b04ad9228e03cdc41436bac17
+- signal/sympathy_lag
+wiki_state_hash: 40f1fae051579e9ef7f38031f7ac4ddda079f40f53dfa579d10d6abea8589520
 ---
 
 # Northrop Grumman Corporation (NOC)
@@ -64,20 +65,21 @@ wiki_state_hash: 236e320b6a126e2346241ca2010088efdbdaa09b04ad9228e03cdc41436bac1
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-26 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (8.94%), QTUM (1.55%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[GD]], [[LHX]], [[LMT]], [[RTX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -23.91 | 34.04% | 2.42 | 2.0652 | 3.37% | 0.2576 | 0.0 |
+| 22.54 | 40.68% | 2.42 | 0.4958 | 3.51% | 0.2705 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[LMT]]
 
 ### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** NOC sentiment reads bullish (0.56) while the share price fell 0.7% on Dec 1
 - **[medium] `sentiment_price_divergence`:** NOC sentiment reads bullish (0.60) while the share price fell 0.7% on Dec 1
 - **[medium] `sentiment_anomaly`:** NOC showing significant sentiment anomaly: 0.86 (2.9σ above its recent baseline)
-- **[medium] `sentiment_3std_deviation`:** NOC Sentiment is significantly above, 3.5 standard deviations above baseline (current: 0.86, baseline: 0.25)
 <!-- STAGE5_END -->

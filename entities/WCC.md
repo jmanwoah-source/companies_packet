@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -14.45
-s5_sv_pct: 34.53
+s5_d30: 1.41
+s5_sv_pct: 28.25
 s5_dtc: 1.4
-s5_pc_vol: 0.049
-s5_em_5d_pct: 7.15
-s5_div: 0.05
+s5_pc_vol: 0.237
+s5_em_5d_pct: 7.29
+s5_div: 0.0
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -66,16 +66,16 @@ wiki_state_hash: cdca598b14ed6204a462480f9c4a52e1630524a805ea65a758c6c424332fd23
 - Constituent ETFs: GRID (0.07%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -14.45 | 34.53% | 1.4 | 0.0486 | 7.15% | 0.05 | None |
+| 1.41 | 28.25% | 1.4 | 0.2371 | 7.29% | 0.0 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $419.36 sits 28% above current price $327.64 for WCC (11 analysts)
-- **[medium] `price_sentiment_divergence`:** WCC price up 3.5% with significantly lower volume (233.35K vs 631.35K average, 0.4x), weak move that may not be sustainable
-- **[medium] `volume_drop_anomaly`:** WCC shows unusual volume drop: 233.35K vs 631.35K average (0.4x normal), indicating decreased interest or consolidation phase
+- **[high] `company_kpi_trend`:** WCC: Adjusted EBITDA up 32.7% year over year, Q3 2025 to Q3 2026 (favorable)
+- **[high] `company_kpi_trend`:** WCC: Adjusted Earnings per Diluted Share up 47.2% year over year, Q3 2025 to Q3 2026 (favorable)
+- **[high] `company_kpi_trend`:** WCC: Diluted Earnings per Common Share up 43.3% year over year, Q3 2025 to Q3 2026 (favorable)
 <!-- STAGE5_END -->

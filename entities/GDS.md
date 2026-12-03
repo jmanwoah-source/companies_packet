@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "CLEAN_SHORT"
-s5_d30: 0.0
-s5_sv_pct: 72.41
+s5_d30: -4.01
+s5_sv_pct: 58.89
 s5_dtc: 4.97
-s5_pc_vol: 0.472
-s5_em_5d_pct: 12.58
-s5_div: -0.008
+s5_pc_vol: 0.089
+s5_em_5d_pct: 13.4
+s5_div: 0.206
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/ai_infra
 - etf/dtcr
@@ -31,7 +31,7 @@ tags:
 - tier/mirage_short
 - gate/note_convexity
 - action/clean_short
-wiki_state_hash: 98075e80daba545bb97223be8859b2d70fc4b1072f82396e4cb2e794c6a07cb7
+wiki_state_hash: 38e2c104cc93f5c9df289acbcb50b61cff509079fe908d3e49e245d6932c0bbb
 ---
 
 # GDS Holdings Limited (GDS)
@@ -63,7 +63,7 @@ wiki_state_hash: 98075e80daba545bb97223be8859b2d70fc4b1072f82396e4cb2e794c6a07cb
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-25 (days: -7, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-25 (days: -8, tag: CLEAN_WINDOW)
 - Constituent ETFs: DTCR (2.30%)
 
 ## Adversarial Red Team
@@ -78,16 +78,16 @@ wiki_state_hash: 98075e80daba545bb97223be8859b2d70fc4b1072f82396e4cb2e794c6a07cb
 | Tribunal Summary | PUT thesis faces bear-trap risk from fortress-like operational metrics: 80%+ revenue from top 3 customers, 100% committed capacity, and historic utilization rates. Low AltmanZ reflects leverage, not operational fragility. Short squeeze risk elevated by 34% short volume and analyst divergence. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `CLEAN_SHORT` | **Signal Hubs:** [[HUB_SIGNAL_CLEAN_SHORT]]
 - **Sympathy Peers:** [[DLR]], [[EQIX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 72.41% | 4.97 | 0.4719 | 12.58% | -0.0083 | None |
+| -4.01 | 58.89% | 4.97 | 0.0893 | 13.4% | 0.2059 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $38.95 sits 185% above current price $13.62 for GDS (16 analysts)
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on GDS surged to 34% of volume, well above its 20-day avg of 20%
-- **[medium] `sentiment_price_divergence`:** GDS sentiment reads bearish (-0.67) while the share price rose 0.4% on Nov 30
+- **[high] `company_kpi_trend`:** GDS: Total Area Committed and Pre-committed (sqm) up 25.5% year over year, Q3 2025 to Q3 2026 (favorable)
+- **[medium] `company_kpi_trend`:** GDS: Area Utilized (sqm) up 15.3% year over year, Q3 2025 to Q3 2026 (favorable)
+- **[medium] `company_kpi_trend`:** GDS: Utilization Rate for Area in Service up 6.8 points year over year, Q3 2025 to Q3 2026 (favorable)
 <!-- STAGE5_END -->

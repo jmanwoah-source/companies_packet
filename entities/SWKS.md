@@ -3,8 +3,8 @@ ticker: SWKS
 name: "Skyworks Solutions, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -37.59
-quant_composite_score: 31.21
+net_score: -32.1
+quant_composite_score: 33.95
 market_cap: 20352501369.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 3.48
-s5_sv_pct: 77.04
+s5_action: "VETO_SQUEEZE"
+s5_d30: 33.06
+s5_sv_pct: 77.89
 s5_dtc: 4.54
-s5_pc_vol: 1.272
-s5_em_5d_pct: 7.56
-s5_div: 0.008
+s5_pc_vol: 0.599
+s5_em_5d_pct: 7.77
+s5_div: 0.012
 s5_wc_mat: 0.714
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,9 +30,11 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 8c027752a6d42203552b41634ea3f286e6084e2eaa94c6041a0014b2950b5f34
+wiki_state_hash: a95208eb64b42a1653db18d39d1b2dc2c7b41e3122c4d217edc09b7661f9c497
 ---
 
 # Skyworks Solutions, Inc. (SWKS)
@@ -43,12 +45,12 @@ wiki_state_hash: 8c027752a6d42203552b41634ea3f286e6084e2eaa94c6041a0014b2950b5f3
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -37.59 / 31.21 |
+| Net Score / Quant Composite | -32.10 / 33.95 |
 | Market Cap | $20.35B (Sweet Spot $2B-$80B: Yes) |
 | Price | 86.66 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.301 / 0.637 |
+| Bull / Bear Edge | 0.354 / 0.637 |
 
 ## 45-DTE Options Surface
 
@@ -68,13 +70,13 @@ wiki_state_hash: 8c027752a6d42203552b41634ea3f286e6084e2eaa94c6041a0014b2950b5f3
 - Constituent ETFs: XSD (3.52%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[CRUS]], [[MTSI]], [[QCOM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 3.48 | 77.04% | 4.54 | 1.2724 | 7.56% | 0.0084 | 0.714 |
+| 33.06 | 77.89% | 4.54 | 0.5985 | 7.77% | 0.0121 | 0.714 |
 
 ### PRO Anomalies
 - **[medium] `options_skew_extreme`:** SWKS 25-delta skew steepened to the 95th percentile of its 1-year range: demand for downside protection is unusually strong.

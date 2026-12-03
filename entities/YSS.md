@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/watchlist
 - gate/note_convexity
-wiki_state_hash: b2be87a7be3fdb84b916600f3f4edadfb91856dade1497767f63eaccf86615d2
+wiki_state_hash: 6556511a5a2cdbbe11890108427ca0f783fdab4f28228962f743877ab9dca54a
 ---
 
 # York Space Systems, Inc. (YSS)
@@ -53,7 +53,7 @@ wiki_state_hash: b2be87a7be3fdb84b916600f3f4edadfb91856dade1497767f63eaccf86615d
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-12 (days: -20, tag: CLEAN_WINDOW)
+- Earnings: None scheduled in window
 - Constituent ETFs: SHLD (0.06%)
 
 <!-- STAGE5_START -->

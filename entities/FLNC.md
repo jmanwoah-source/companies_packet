@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 37.68
-s5_sv_pct: 50.68
+s5_d30: 17.37
+s5_sv_pct: 57.43
 s5_dtc: 4.97
-s5_pc_vol: 0.171
-s5_em_5d_pct: 15.19
-s5_div: 0.238
+s5_pc_vol: 0.465
+s5_em_5d_pct: 13.47
+s5_div: 0.253
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,7 +31,7 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 297dc9f45afe2d6bb99954b670a72f75a0306fa2a09b292b3a011c24b744f618
+wiki_state_hash: c88803090f5d5b056d5c39e90f4d5008bc4795fb8e7ed43818fd054515be319b
 ---
 
 # Fluence Energy, Inc. (FLNC)
@@ -63,7 +63,7 @@ wiki_state_hash: 297dc9f45afe2d6bb99954b670a72f75a0306fa2a09b292b3a011c24b744f61
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -9, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-23 (days: -10, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.06%)
 
 ## Adversarial Red Team
@@ -77,16 +77,16 @@ wiki_state_hash: 297dc9f45afe2d6bb99954b670a72f75a0306fa2a09b292b3a011c24b744f61
 | Tribunal Summary | Interim leadership and zero Piotroski score indicate severe operational fragility. No evidence of turnaround or cash fortress. High distress supports PUT thesis. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 37.68 | 50.68% | 4.97 | 0.1713 | 15.19% | 0.238 | None |
+| 17.37 | 57.43% | 4.97 | 0.465 | 13.47% | 0.2533 | None |
 
 ### PRO Anomalies
+- **[high] `sentisense_score_3std_deviation`:** FLNC SentiSense Score is significantly above, 4.3 standard deviations above baseline (current: 30.54, baseline: -18.93)
 - **[high] `company_kpi_trend`:** FLNC: Gross Profit Margin down 18.7 points year over year, Q4 FY2025 to Q4 FY2026 (unfavorable)
 - **[high] `company_kpi_trend`:** FLNC: Contracted Backlog up 67.9% year over year, Q4 FY2025 to Q4 FY2026 (favorable)
-- **[high] `company_kpi_trend`:** FLNC: Energy Storage Pipeline up 38.9% year over year, Q4 FY2025 to Q4 FY2026 (favorable)
 <!-- STAGE5_END -->

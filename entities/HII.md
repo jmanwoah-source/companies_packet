@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -40.41
-s5_sv_pct: 66.46
+s5_d30: -7.36
+s5_sv_pct: 56.72
 s5_dtc: 2.72
-s5_pc_vol: 0.509
-s5_em_5d_pct: 4.95
-s5_div: 0.613
+s5_pc_vol: 2.211
+s5_em_5d_pct: 4.68
+s5_div: 0.592
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/defense
 - etf/shld
@@ -30,6 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
+- signal/sympathy_lag
 wiki_state_hash: cc33c0a7df18653cdd69fabd056216d634d8598e75670813ead5d3d140fd71ad
 ---
 
@@ -77,13 +78,14 @@ wiki_state_hash: cc33c0a7df18653cdd69fabd056216d634d8598e75670813ead5d3d140fd71a
 | Tribunal Summary | Thesis holds. Defense prime with 100% gov revenue is standard. Key risk is political budget cuts, not operational. Q3 results beat, guidance raised, margins improving. AltmanZ 2.94 is safe. Thin short wing is a liquidity risk, not a fundamental kill. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[GD]], [[LMT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -40.41 | 66.46% | 2.72 | 0.5091 | 4.95% | 0.6125 | 0.0 |
+| -7.36 | 56.72% | 2.72 | 2.2105 | 4.68% | 0.5923 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[LMT]]
 
 ### PRO Anomalies
 - **[medium] `volume_drop_anomaly`:** HII shows unusual volume drop: 165.33K vs 374.16K average (0.4x normal), indicating decreased interest or consolidation phase

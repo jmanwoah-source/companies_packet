@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -11.52
-s5_sv_pct: 53.46
+s5_d30: -1.75
+s5_sv_pct: 36.34
 s5_dtc: 1.76
-s5_pc_vol: 0.614
-s5_em_5d_pct: 7.42
-s5_div: -0.015
+s5_pc_vol: 0.757
+s5_em_5d_pct: 7.36
+s5_div: -0.068
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,6 +30,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
+- signal/sympathy_lag
 wiki_state_hash: 75cfb74bb7fced2a332e73f57ee92a359de8faf1cb5eb7404d66eeb057c306ee
 ---
 
@@ -66,13 +67,14 @@ wiki_state_hash: 75cfb74bb7fced2a332e73f57ee92a359de8faf1cb5eb7404d66eeb057c306e
 - Constituent ETFs: GRID (8.86%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ETN]], [[MYRG]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -11.52 | 53.46% | 1.76 | 0.6139 | 7.42% | -0.0152 | 0.0 |
+| -1.75 | 36.34% | 1.76 | 0.7568 | 7.36% | -0.0677 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[MTZ]]
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $769.78 sits 29% above current price $596.25 for PWR (30 analysts)

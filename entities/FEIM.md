@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 191a8c575d01811804d60d607cc7a9daa3059007c829f98742e516c5e2df292a
+wiki_state_hash: 566811f93991eb1c4ecf5f1debc13550544dbc90440e5bbf08cc6f8e67dadd68
 ---
 
 # Frequency Electronics, Inc. (FEIM)
@@ -53,7 +53,7 @@ wiki_state_hash: 191a8c575d01811804d60d607cc7a9daa3059007c829f98742e516c5e2df292
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: 8, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2026-12-10 (days: 7, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: JEDI (3.02%)
 
 <!-- STAGE5_START -->

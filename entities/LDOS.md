@@ -2,7 +2,7 @@
 ticker: LDOS
 name: "Leidos Holdings, Inc."
 pillar: DEFENSE
-tier: GOLDEN
+tier: EMERGING_EDGE
 net_score: 76.22
 quant_composite_score: 88.11
 market_cap: 16076501100.0
@@ -15,23 +15,23 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.73
-s5_sv_pct: 53.84
+s5_d30: -10.35
+s5_sv_pct: 49.14
 s5_dtc: 2.64
-s5_pc_vol: 0.327
-s5_em_5d_pct: 5.43
-s5_div: -0.143
-s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_pc_vol: 0.079
+s5_em_5d_pct: 5.57
+s5_div: -0.111
+s5_wc_mat: null
+s5_updated: "2026-12-03"
 tags:
 - pillar/defense
 - etf/jedi
 - etf/shld
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/golden
+- tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 4d976c2fc394e72bd6a24ad92b1a80ed272aeb7687c7d5e5e5e76b2e676a300b
+wiki_state_hash: 9c550652fa4a8d904c8ec0867696f20e999df1b27bcf71039dd1cf9182779be9
 ---
 
 # Leidos Holdings, Inc. (LDOS)
@@ -41,7 +41,7 @@ wiki_state_hash: 4d976c2fc394e72bd6a24ad92b1a80ed272aeb7687c7d5e5e5e76b2e676a300
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | GOLDEN |
+| Tier | EMERGING_EDGE |
 | Net Score / Quant Composite | 76.22 / 88.11 |
 | Market Cap | $16.08B (Sweet Spot $2B-$80B: Yes) |
 | Price | 131.78 |
@@ -77,16 +77,20 @@ wiki_state_hash: 4d976c2fc394e72bd6a24ad92b1a80ed272aeb7687c7d5e5e5e76b2e676a300
 | Tribunal Summary | Strong book-to-bill (1.2x) and fortress balance sheet (AltmanZ 3.15) support the call thesis. However, the 30% FCF decline and pending VA contract RFP introduce margin and binary execution risks that temper the bullish conviction for a 30-60 DTE horizon. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CACI]], [[LHX]], [[PSN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.73 | 53.84% | 2.64 | 0.3269 | 5.43% | -0.1433 | 0.0 |
+| -10.35 | 49.14% | 2.64 | 0.0793 | 5.57% | -0.1109 | None |
 
 ### PRO Anomalies
+- **[medium] `options_pc_ratio_extreme`:** LDOS put/call volume ratio fell to the 5th percentile of its 1-year range (0.08): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `sentiment_price_divergence`:** LDOS sentiment reads bullish (0.90) while the share price fell 0.8% on Dec 1
 - **[medium] `sentiment_price_divergence`:** LDOS sentiment reads bullish (0.88) while the share price fell 0.8% on Dec 1
-- **[medium] `volume_drop_anomaly`:** LDOS shows unusual volume drop: 399.72K vs 901.91K average (0.4x normal), indicating decreased interest or consolidation phase
-- **[high] `company_kpi_trend`:** LDOS: Free Cash Flow down 30.0% year over year, Q3 2025 to Q3 2026 (unfavorable)
+
+### Active Narratives
+- BofA Downgrades Leidos Holdings Amidst Healthcare Challenges *(sent=-0.7142857142857143)*
+- Chip Stocks Rally Premarket, Cathie Wood Trims AMD Holding *(sent=0.5714285714285714)*
 <!-- STAGE5_END -->

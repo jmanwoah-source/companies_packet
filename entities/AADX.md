@@ -3,11 +3,11 @@ ticker: AADX
 name: "Applied Aerospace & Defense, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -57.95
-quant_composite_score: 21.02
+net_score: -48.9
+quant_composite_score: 25.55
 market_cap: 1289503515.0
 execution_sweet_spot: false
-options_gate: "NOTE_EARNINGS"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -19,8 +19,8 @@ tags:
 - pillar/defense
 - mcap/small
 - tier/neutral
-- gate/note_earnings
-wiki_state_hash: 679f8a905317dc486ff17047b1b4c832fadd95348e69bbf5c47a96941cc4428d
+- gate/note_convexity
+wiki_state_hash: 6b6c9962e9ef4a0d4d35415bce76820384a7e1ccce401731cc22ecbc3fea7af7
 ---
 
 # Applied Aerospace & Defense, Inc. (AADX)
@@ -31,12 +31,12 @@ wiki_state_hash: 679f8a905317dc486ff17047b1b4c832fadd95348e69bbf5c47a96941cc4428
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -57.95 / 21.02 |
+| Net Score / Quant Composite | -48.90 / 25.55 |
 | Market Cap | $1.29B (Sweet Spot $2B-$80B: No) |
 | Price | 7.48 |
-| Options Gate / Structure | NOTE_EARNINGS / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.225 / 0.787 |
+| Bull / Bear Edge | 0.333 / 0.787 |
 
 ## 45-DTE Options Surface
 
@@ -52,7 +52,7 @@ wiki_state_hash: 679f8a905317dc486ff17047b1b4c832fadd95348e69bbf5c47a96941cc4428
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: 0, tag: EARNINGS_BINARY_AVOID)
+- Earnings: 2026-12-02 (days: -1, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

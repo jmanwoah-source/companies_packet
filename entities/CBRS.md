@@ -3,37 +3,37 @@ ticker: CBRS
 name: "Cerebras Systems Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: MIRAGE_SHORT
-net_score: -83.37
-quant_composite_score: 8.31
+net_score: -85.16
+quant_composite_score: 7.42
 market_cap: 21348429114.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 56.03
-s5_sv_pct: 49.78
+s5_d30: 29.68
+s5_sv_pct: 51.72
 s5_dtc: 1.79
-s5_pc_vol: 0.498
-s5_em_5d_pct: 12.78
-s5_div: -0.153
+s5_pc_vol: 0.494
+s5_em_5d_pct: 13.06
+s5_div: -0.24
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/mirage_short
-- gate/note_convexity
+- gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: ec835a2d61ea4e3f36eb45c04f3ef5fb7071727202e266b2914aec3a0da7e92c
+wiki_state_hash: f0641b945cb25907ba7bd2fc61d058f7e81c8c8b7236b672e3c61b5f2a0af39f
 ---
 
 # Cerebras Systems Inc. (CBRS)
@@ -44,28 +44,28 @@ wiki_state_hash: ec835a2d61ea4e3f36eb45c04f3ef5fb7071727202e266b2914aec3a0da7e92
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -83.37 / 8.31 |
+| Net Score / Quant Composite | -85.16 / 7.42 |
 | Market Cap | $21.35B (Sweet Spot $2B-$80B: Yes) |
 | Price | 94.24 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.013 / 1.033 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.115 / 1.188 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9006 / 1.4041 / 0.641 |
+| Primary 0.45d Spread / OI / DTE | 44.44% / 0 / 50 |
+| 25d Skew Norm / 5d Delta | -0.0141 / -0.1760 |
+| 25d Call Wing (Spread / OI) | 108.52% / 0.0 |
+| 25d Put Wing (Spread / OI) | 46.86% / 0.0 |
+| Risk Note |  | convexity_gate: spread 44.4%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-12 (days: -20, tag: CLEAN_WINDOW)
+- Earnings: None scheduled in window
 - Constituent ETFs: XSD (1.50%)
 
 ## Adversarial Red Team
@@ -79,18 +79,18 @@ wiki_state_hash: ec835a2d61ea4e3f36eb45c04f3ef5fb7071727202e266b2914aec3a0da7e92
 | Tribunal Summary | Strong balance sheet (Z=5.04) and lack of explicit guidance cuts in transcript limit bearish conviction. Risk of squeeze if AI demand narrative holds. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[MRVL]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 56.03 | 49.78% | 1.79 | 0.4977 | 12.78% | -0.1533 | None |
+| 29.68 | 51.72% | 1.79 | 0.4938 | 13.06% | -0.2404 | None |
 
 ### PRO Anomalies
-- **[medium] `trending_stock_bullish`:** CBRS is trending bullish with a 3.3% price move and positive sentiment shift
-- **[medium] `analyst_target_divergence`:** Analyst mean target $210.18 sits 80% above current price $116.77 for CBRS (11 analysts)
-- **[high] `mentions_3std_deviation`:** CBRS Mentions is significantly above, 5.0 standard deviations above baseline (current: 188.00, baseline: 28.45)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $210.18 sat 71% above CBRS's price of $122.29 when this signal was computed (11 analysts)
+- **[medium] `youtube_mention_spike`:** YouTube mentions of CBRS jumped to 3 in the last day, about 3.4x their recent average of 0.9 per day.
+- **[medium] `trending_stock_bullish`:** CBRS is trending bullish with a 4.7% price move and positive sentiment shift
 
 ### Active Narratives
 - Nvidia and Cerebras Strike Multiyear Inference Pact; Nemotron 4 Open Models Due Early 2027 *(sent=0.8113207547169812)*

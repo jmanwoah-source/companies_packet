@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 8.03
-s5_sv_pct: 49.61
+s5_d30: -15.02
+s5_sv_pct: 54.4
 s5_dtc: 5.81
-s5_pc_vol: 0.308
-s5_em_5d_pct: 10.93
-s5_div: 0.017
+s5_pc_vol: 0.226
+s5_em_5d_pct: 8.66
+s5_div: 0.065
 s5_wc_mat: 0.769
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/physical_ai_robotics
 - etf/jedi
@@ -33,7 +33,8 @@ tags:
 - gate/note_convexity
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 1e538ff27a4bf9c83de95bf8d22fcfe180c7f9455f45184c0a0fa492fc36a46b
+- signal/sympathy_lag
+wiki_state_hash: 08f971f2a59da81681b45b263985b7f191ae1d53008720e00a4aca0996151e09
 ---
 
 # Joby Aviation, Inc. (JOBY)
@@ -61,7 +62,7 @@ wiki_state_hash: 1e538ff27a4bf9c83de95bf8d22fcfe180c7f9455f45184c0a0fa492fc36a46
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
@@ -69,16 +70,17 @@ wiki_state_hash: 1e538ff27a4bf9c83de95bf8d22fcfe180c7f9455f45184c0a0fa492fc36a46
 - Constituent ETFs: JEDI (3.24%), ROBO (0.95%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ACHR]], [[BETA]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 8.03 | 49.61% | 5.81 | 0.3081 | 10.93% | 0.0172 | 0.769 |
+| -15.02 | 54.4% | 5.81 | 0.2263 | 8.66% | 0.0645 | 0.769 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ACHR]], [[BETA]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $8.84 sits 116% above current price $4.09 for JOBY (9 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $8.84 sat 127% above JOBY's price of $3.88 when this signal was computed (9 analysts)
 - **[medium] `sentiment_price_divergence`:** JOBY sentiment reads bearish (-0.33) while the share price rose 1.7% on Dec 1
 - **[medium] `options_skew_extreme`:** JOBY 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
 

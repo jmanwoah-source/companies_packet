@@ -14,20 +14,22 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -14.35
-s5_sv_pct: 43.08
+s5_action: "VETO_SQUEEZE"
+s5_d30: 1.2
+s5_sv_pct: 29.65
 s5_dtc: 3.27
-s5_pc_vol: 0.636
-s5_em_5d_pct: 18.76
+s5_pc_vol: 1.057
+s5_em_5d_pct: 19.24
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/ai_infra
 - mcap/small
 - tier/watchlist
 - gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 wiki_state_hash: b343aaf4952cad5aa099a7784ca65f6b84050badd94ed1907378e36962fba1bb
 ---
 
@@ -64,16 +66,16 @@ wiki_state_hash: b343aaf4952cad5aa099a7784ca65f6b84050badd94ed1907378e36962fba1b
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[NTAP]], [[P]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -14.35 | 43.08% | 3.27 | 0.6364 | 18.76% | None | None |
+| 1.2 | 29.65% | 3.27 | 1.0571 | 19.24% | None | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $29.33 sits 112% above current price $13.79 for QMCO (3 analysts)
-- **[medium] `sentiment_price_divergence`:** QMCO sentiment reads bullish (0.50) while the share price fell 1.0% on Dec 1
-- **[medium] `analyst_called_it`:** QMCO rose 21.3% over the 5 sessions to Nov 30. Jacob Stephan at Lake Street raised its price target to $29 on Sep 14, 67 days before the move began. Of the 2 firms that published a price target on QMCO in the 90 days before the move, 1 had revised upward, 0 had revised downward and 1 left targets unchanged.
+- **[high] `company_kpi_trend`:** QMCO: Adjusted EBITDA up 2152.0% year over year, Q2 FY2026 to Q2 FY2027 (favorable)
+- **[high] `company_kpi_trend`:** QMCO: Product Revenue up 77.0% year over year, Q2 FY2026 to Q2 FY2027 (favorable)
+- **[high] `company_kpi_trend`:** QMCO: Secondary Storage Systems Revenue up 126.2% year over year, Q2 FY2026 to Q2 FY2027 (favorable)
 <!-- STAGE5_END -->

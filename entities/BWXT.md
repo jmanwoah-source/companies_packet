@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -40.54
-s5_sv_pct: 70.63
+s5_d30: -6.7
+s5_sv_pct: 54.74
 s5_dtc: 2.35
-s5_pc_vol: 0.617
-s5_em_5d_pct: 6.74
-s5_div: 0.563
+s5_pc_vol: 1.263
+s5_em_5d_pct: 7.15
+s5_div: 0.164
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/defense
 - etf/shld
@@ -77,16 +77,16 @@ wiki_state_hash: 708b7eb5bcfdbc0b59b903b502952747ad2cfae309a3880dbc1ac743ec4afbc
 | Tribunal Summary | BWXT's long thesis is structurally tethered to the U.S. federal budget, with 68% of revenue derived from government contracts that are subject to annual appropriation and termination for convenience. While the company reports a strong Altman Z-score (6.74) and positive gross margin momentum (+139 bps QoQ), the lack of a PSFV carveout (0.0976) indicates that the current growth is not sufficiently decoupled from share count growth to justify a 'fortress' rating against dilution risks. The 0.18% YoY share count increase is minimal, but the absence of a documented backlog-to-revenue ratio in the p |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -40.54 | 70.63% | 2.35 | 0.617 | 6.74% | 0.5628 | None |
+| -6.7 | 54.74% | 2.35 | 1.2632 | 7.15% | 0.1642 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $199.19 sits 61% above current price $123.09 for BWXT (16 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $196.69 sat 55% above BWXT's price of $126.69 when this signal was computed (16 analysts)
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on BWXT surged to 28% of volume, well above its 20-day avg of 14%
 - **[medium] `price_sentiment_divergence`:** BWXT price up 2.7% with significantly lower volume (396.34K vs 1.20M average, 0.3x), weak move that may not be sustainable
 <!-- STAGE5_END -->

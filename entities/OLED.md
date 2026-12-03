@@ -3,8 +3,8 @@ ticker: OLED
 name: "Universal Display Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -21.67
-quant_composite_score: 39.17
+net_score: -14.37
+quant_composite_score: 42.82
 market_cap: 3896360517.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 3ada4d89f96ba16e062af2e40902eaa9275bda84c3e8e6bdd56e191fbdd7ab90
+wiki_state_hash: 888cebb673b1f890db2cdc3d0e895c641832eba9aa2d2ea0044c38c035b7cfee
 ---
 
 # Universal Display Corporation (OLED)
@@ -33,12 +33,12 @@ wiki_state_hash: 3ada4d89f96ba16e062af2e40902eaa9275bda84c3e8e6bdd56e191fbdd7ab9
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -21.67 / 39.17 |
+| Net Score / Quant Composite | -14.37 / 42.82 |
 | Market Cap | $3.90B (Sweet Spot $2B-$80B: Yes) |
 | Price | 86.54 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.364 / 0.551 |
+| Bull / Bear Edge | 0.428 / 0.551 |
 
 ## 45-DTE Options Surface
 

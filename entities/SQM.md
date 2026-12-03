@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 3e56764ad51fc2702f135a2107f7ab140d99f383e00cfd9523e8498667dcdc15
+wiki_state_hash: 3743b5cdb46c4af37c4ba60e7aa0751b8b637929c6480ef5debff9025df939aa
 ---
 
 # Sociedad Química y Minera de Chile S.A. (SQM)
@@ -54,7 +54,7 @@ wiki_state_hash: 3e56764ad51fc2702f135a2107f7ab140d99f383e00cfd9523e8498667dcdc1
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-17 (days: -15, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-17 (days: -16, tag: CLEAN_WINDOW)
 - Constituent ETFs: REMX (8.76%)
 
 <!-- STAGE5_START -->

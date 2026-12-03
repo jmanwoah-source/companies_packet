@@ -2,7 +2,7 @@
 ticker: ENS
 name: "EnerSys"
 pillar: ENERGY_MATERIALS
-tier: GOLDEN
+tier: EMERGING_EDGE
 net_score: 78.52
 quant_composite_score: 89.26
 market_cap: 4711682920.0
@@ -15,24 +15,24 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 14.63
-s5_sv_pct: 63.78
+s5_d30: 0.0
+s5_sv_pct: 66.18
 s5_dtc: 3.36
-s5_pc_vol: 0.341
+s5_pc_vol: 0.333
 s5_em_5d_pct: 6.46
-s5_div: 0.63
+s5_div: 0.391
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/golden
+- tier/emerging_edge
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 0a098cdd0fe8466f0ce17a31fdf230e25fde4e98af5169e55e6c5d7220afe1dd
+wiki_state_hash: 07a32cf65389dc0b3fc7378f18df2fe05f34f6d1e0f4473ce30ae0ffd2377ccd
 ---
 
 # EnerSys (ENS)
@@ -42,7 +42,7 @@ wiki_state_hash: 0a098cdd0fe8466f0ce17a31fdf230e25fde4e98af5169e55e6c5d7220afe1d
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | GOLDEN |
+| Tier | EMERGING_EDGE |
 | Net Score / Quant Composite | 78.52 / 89.26 |
 | Market Cap | $4.71B (Sweet Spot $2B-$80B: Yes) |
 | Price | 132.40 |
@@ -78,16 +78,16 @@ wiki_state_hash: 0a098cdd0fe8466f0ce17a31fdf230e25fde4e98af5169e55e6c5d7220afe1d
 | Tribunal Summary | CALL thesis supported by fortress balance sheet and strong fundamentals. Primary risks are external (weather/climate) rather than internal operational failures. No dilution or customer concentration red flags. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 14.63 | 63.78% | 3.36 | 0.3407 | 6.46% | 0.63 | None |
+| 0.0 | 66.18% | 3.36 | 0.3333 | 6.46% | 0.3913 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $231.98 sits 70% above current price $136.02 for ENS (4 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $231.98 sat 70% above ENS's price of $136.10 when this signal was computed (4 analysts)
 - **[medium] `price_sentiment_divergence`:** ENS price up 3.6% with significantly lower volume (272.66K vs 771.42K average, 0.4x), weak move that may not be sustainable
 - **[medium] `volume_drop_anomaly`:** ENS shows unusual volume drop: 272.66K vs 771.42K average (0.4x normal), indicating decreased interest or consolidation phase
 

@@ -3,8 +3,8 @@ ticker: PLAB
 name: "Photronics, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 64.22
-quant_composite_score: 82.11
+net_score: 72.48
+quant_composite_score: 86.24
 market_cap: 1578174217.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -15,21 +15,22 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -25.35
-s5_sv_pct: 82.27
+s5_d30: -9.54
+s5_sv_pct: 69.18
 s5_dtc: 4.4
-s5_pc_vol: 0.829
-s5_em_5d_pct: 13.2
-s5_div: 0.053
+s5_pc_vol: 2.151
+s5_em_5d_pct: 13.33
+s5_div: 0.009
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/semi_subsystems
 - mcap/small
 - tier/emerging_edge
 - gate/note_convexity
+- signal/retail_crowded
 - signal/skew_extreme
-wiki_state_hash: 38a52a6d6060b50040526a25c26e6bb41dab55f1a41d040cc9d1a7d8105b727d
+wiki_state_hash: a0abe36221ec7f455cb75fa9cb60191b0b72e61ea4227b822c3e954b9c215f3d
 ---
 
 # Photronics, Inc. (PLAB)
@@ -40,12 +41,12 @@ wiki_state_hash: 38a52a6d6060b50040526a25c26e6bb41dab55f1a41d040cc9d1a7d8105b727
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 64.22 / 82.11 |
+| Net Score / Quant Composite | 72.48 / 86.24 |
 | Market Cap | $1.58B (Sweet Spot $2B-$80B: No) |
 | Price | 26.75 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.751 / 0.103 |
+| Bull / Bear Edge | 0.883 / 0.103 |
 
 ## 45-DTE Options Surface
 
@@ -61,20 +62,20 @@ wiki_state_hash: 38a52a6d6060b50040526a25c26e6bb41dab55f1a41d040cc9d1a7d8105b727
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-09 (days: 7, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2026-12-09 (days: 6, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -25.35 | 82.27% | 4.4 | 0.8287 | 13.2% | 0.053 | 0.0 |
+| -9.54 | 69.18% | 4.4 | 2.1514 | 13.33% | 0.009 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $41.33 sat 53% above PLAB's price of $26.98 when this signal was computed (3 analysts)
+- **[medium] `options_pc_ratio_extreme`:** PLAB put/call volume ratio reached the 96th percentile of its 1-year range (2.15): put activity is unusually heavy relative to this stock's own history.
 - **[medium] `earnings_upcoming`:** Photronics (PLAB) reports earnings on 2026-12-09 (before open). Estimated EPS: $0.48 (Q4 2026)
-- **[medium] `analyst_target_divergence`:** Analyst mean target $41.33 sits 47% above current price $28.01 for PLAB (3 analysts)
-- **[medium] `options_skew_extreme`:** PLAB 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
 <!-- STAGE5_END -->

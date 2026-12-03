@@ -3,37 +3,36 @@ ticker: RDW
 name: "Redwire Corp"
 pillar: DEFENSE
 tier: WATCHLIST
-net_score: -65.07
-quant_composite_score: 17.47
+net_score: -70.76
+quant_composite_score: 14.62
 market_cap: 1608908170.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 0.0
-s5_sv_pct: 39.46
+s5_d30: 34.04
+s5_sv_pct: 45.64
 s5_dtc: 3.0
-s5_pc_vol: 0.211
-s5_em_5d_pct: 11.2
-s5_div: -0.022
+s5_pc_vol: 1.61
+s5_em_5d_pct: 11.62
+s5_div: 0.037
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/defense
 - etf/jedi
 - mcap/small
 - tier/watchlist
-- gate/note_convexity
+- gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 51efdd70c104328b6d31269232bda4d0b74a2d91f5dc59b113618a7af88104bc
+wiki_state_hash: a3614df43570363dafaf1a5461fc4756da6fdf119484a7909c1403a1726e0c3e
 ---
 
 # Redwire Corp (RDW)
@@ -44,24 +43,24 @@ wiki_state_hash: 51efdd70c104328b6d31269232bda4d0b74a2d91f5dc59b113618a7af88104b
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -65.07 / 17.47 |
+| Net Score / Quant Composite | -70.76 / 14.62 |
 | Market Cap | $1.61B (Sweet Spot $2B-$80B: No) |
 | Price | 6.43 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.180 / 0.840 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.216 / 0.966 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8246 / 1.4612 / 0.564 |
+| Primary 0.45d Spread / OI / DTE | 46.15% / 0 / 50 |
+| 25d Skew Norm / 5d Delta | 0.0634 / N/A |
+| 25d Call Wing (Spread / OI) | 120.00% / 0.0 |
+| 25d Put Wing (Spread / OI) | 52.63% / 0.0 |
+| Risk Note |  | convexity_gate: spread 46.2%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -69,17 +68,16 @@ wiki_state_hash: 51efdd70c104328b6d31269232bda4d0b74a2d91f5dc59b113618a7af88104b
 - Constituent ETFs: JEDI (6.88%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[AVAV]], [[KTOS]], [[RKLB]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 39.46% | 3.0 | 0.2108 | 11.2% | -0.0222 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[RKLB]]
+| 34.04 | 45.64% | 3.0 | 1.6097 | 11.62% | 0.0367 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $11.60 sits 64% above current price $7.06 for RDW (10 analysts)
-- **[medium] `options_skew_extreme`:** RDW 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `options_oi_wall_concentration`:** RDW has a large put open-interest wall at the $6.50 strike for 2026-12-11: 17,747 contracts, 15% of all put open interest. Large walls often act as reference levels into expiry.
+- **[medium] `analyst_called_it`:** RDW rose 20.3% over the 5 sessions to Dec 2. Mike Crawford at B.Riley Financial raised its price target to $15 on Nov 2, 22 days before the move began. Of the 3 firms that published a price target on RDW in the 90 days before the move, 1 had revised upward, 1 had revised downward and 1 left targets unchanged.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $11.60 sat 63% above RDW's price of $7.10 when this signal was computed (10 analysts)
+- **[medium] `options_skew_extreme`:** RDW 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
 <!-- STAGE5_END -->

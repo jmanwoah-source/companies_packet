@@ -3,8 +3,8 @@ ticker: SITM
 name: "SiTime Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: WATCHLIST
-net_score: -74.22
-quant_composite_score: 12.89
+net_score: -73.27
+quant_composite_score: 13.36
 market_cap: 12485971107.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -3.32
-s5_sv_pct: 57.68
+s5_d30: -47.76
+s5_sv_pct: 56.01
 s5_dtc: 1.38
-s5_pc_vol: 2.471
-s5_em_5d_pct: 11.89
-s5_div: 0.204
+s5_pc_vol: 0.627
+s5_em_5d_pct: 11.68
+s5_div: 0.281
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -31,7 +31,7 @@ tags:
 - tier/watchlist
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 55c84652072945d2e288f09aa71de6d11566f29366cfdbc516f3a506ba2cf541
+wiki_state_hash: c05e7c866da2b0871da18c68b0595391adfe025a9ff851daa616a7fa5c5b238e
 ---
 
 # SiTime Corporation (SITM)
@@ -42,12 +42,12 @@ wiki_state_hash: 55c84652072945d2e288f09aa71de6d11566f29366cfdbc516f3a506ba2cf54
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -74.22 / 12.89 |
+| Net Score / Quant Composite | -73.27 / 13.36 |
 | Market Cap | $12.49B (Sweet Spot $2B-$80B: Yes) |
 | Price | 413.31 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.100 / 0.912 |
+| Bull / Bear Edge | 0.118 / 0.912 |
 
 ## 45-DTE Options Surface
 
@@ -67,16 +67,16 @@ wiki_state_hash: 55c84652072945d2e288f09aa71de6d11566f29366cfdbc516f3a506ba2cf54
 - Constituent ETFs: XSD (2.15%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MCHP]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -3.32 | 57.68% | 1.38 | 2.4712 | 11.89% | 0.2042 | 0.0 |
+| -47.76 | 56.01% | 1.38 | 0.6271 | 11.68% | 0.2809 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $699.17 sits 50% above current price $463.50 for SITM (12 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $699.17 sat 54% above SITM's price of $452.80 when this signal was computed (12 analysts)
+- **[medium] `price_sentiment_divergence`:** SITM price down 2.3% with lower than average volume (363.50K vs 624.56K average, 0.6x), weak move that may not be sustainable
 - **[medium] `sentiment_anomaly`:** SITM showing significant sentiment anomaly: -1.00 (2.4σ below its recent baseline)
-- **[medium] `options_skew_extreme`:** SITM 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
 <!-- STAGE5_END -->

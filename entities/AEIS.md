@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -7.32
-s5_sv_pct: 47.73
+s5_d30: -17.67
+s5_sv_pct: 42.89
 s5_dtc: 1.77
-s5_pc_vol: 1.302
-s5_em_5d_pct: 10.31
+s5_pc_vol: 1.225
+s5_em_5d_pct: 10.58
 s5_div: -0.132
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,6 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
+- signal/retail_crowded
 - signal/skew_extreme
 wiki_state_hash: ed46e7fc85699ff98ab8966366455508753834eff4d2528d128a36c05c36655f
 ---
@@ -78,16 +79,16 @@ wiki_state_hash: ed46e7fc85699ff98ab8966366455508753834eff4d2528d128a36c05c36655
 | Tribunal Summary | The bear case relies on the opacity of the customer base, as the sliced 10-K contains no Item 8 notes on major customers or concentration, forcing a default assumption of low concentration that may mask hidden dependencies. While the engine signals show a robust financial fortress with an Altman Z of 4.88 and positive gross margin momentum (+38.83 bps QoQ), the lack of backlog or deferred revenue growth evidence (only +6.43% QoQ) in the text prevents confirming the S-curve ramp narrative. The 4.76% YoY share count growth is manageable and not flagged as a dilution kill, but without visible RPO |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MKSI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -7.32 | 47.73% | 1.77 | 1.3016 | 10.31% | -0.1319 | 0.0 |
+| -17.67 | 42.89% | 1.77 | 1.225 | 10.58% | -0.1319 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $383.58 sits 64% above current price $233.03 for AEIS (12 analysts)
-- **[medium] `options_skew_extreme`:** AEIS 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `sentiment_price_divergence`:** AEIS sentiment reads bearish (-0.33) while the share price rose 5.6% on Nov 30
+- **[medium] `analyst_target_divergence`:** Analyst mean target $383.58 sat 68% above AEIS's price of $227.36 when this signal was computed (12 analysts)
+- **[medium] `sentiment_price_divergence`:** AEIS sentiment reads bullish (0.22) while the share price fell 2.4% on Dec 2
+- **[medium] `price_sentiment_divergence`:** AEIS price down 2.4% with lower than average volume (313.48K vs 594.86K average, 0.5x), weak move that may not be sustainable
 <!-- STAGE5_END -->

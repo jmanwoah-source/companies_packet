@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 5.53
-s5_sv_pct: 60.44
+s5_d30: 4.01
+s5_sv_pct: 63.65
 s5_dtc: 3.29
-s5_pc_vol: 0.6
-s5_em_5d_pct: 5.98
+s5_pc_vol: 0.118
+s5_em_5d_pct: 5.36
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,7 +31,7 @@ tags:
 - tier/emerging_edge
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 5b4ae5da2d89fc1fc16a344141e9d355ef51a41fd223b442c50ee2ed654f3667
+wiki_state_hash: 38ca8dfbbd06dc7c2d884a2f85e0abd4fc0b9bc287bd9dfe978b8ffdb9f692c1
 ---
 
 # AZZ Inc. (AZZ)
@@ -63,20 +63,20 @@ wiki_state_hash: 5b4ae5da2d89fc1fc16a344141e9d355ef51a41fd223b442c50ee2ed654f366
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-06 (days: 35, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-06 (days: 34, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: GRID (0.02%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.53 | 60.44% | 3.29 | 0.6 | 5.98% | None | 0.0 |
+| 4.01 | 63.65% | 3.29 | 0.1176 | 5.36% | None | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** AZZ sentiment reads bearish (-0.50) while the share price rose 1.0% on Dec 2
 - **[medium] `analyst_target_divergence`:** Analyst mean target $162.30 sits 27% above current price $127.74 for AZZ (10 analysts)
 - **[medium] `options_skew_extreme`:** AZZ 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `volume_drop_anomaly`:** AZZ shows unusual volume drop: 93.50K vs 208.88K average (0.4x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

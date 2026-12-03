@@ -16,20 +16,20 @@ pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: -4.01
-s5_sv_pct: 33.18
+s5_sv_pct: 51.0
 s5_dtc: 8.02
-s5_pc_vol: 0.776
-s5_em_5d_pct: 7.29
-s5_div: 0.031
+s5_pc_vol: 0.076
+s5_em_5d_pct: 8.11
+s5_div: 0.016
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/defense
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 1ff0c6dd0f870d7a11410587d05233d48e1cad2fa0c7f26339246c04d1008f64
+wiki_state_hash: 5e21d0c6a7c2eaeabcdd732331beeded9f454c8fa3c5a71272771ade26da78cb
 ---
 
 # Arxis, Inc. Class A Common Stock (ARXS)
@@ -61,20 +61,20 @@ wiki_state_hash: 1ff0c6dd0f870d7a11410587d05233d48e1cad2fa0c7f26339246c04d1008f6
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 56, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 55, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[HWM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 33.18% | 8.02 | 0.7758 | 7.29% | 0.0314 | None |
+| -4.01 | 51.0% | 8.02 | 0.0764 | 8.11% | 0.0159 | None |
 
 ### PRO Anomalies
-- **[medium] `volume_spike_anomaly`:** ARXS shows unusual volume spike: 1.45M vs 714.37K average (2.0x normal), indicating increased interest or potential news catalyst
-- **[medium] `analyst_target_divergence`:** Analyst mean target $66.50 sits 25% above current price $52.80 for ARXS (10 analysts)
-- **[medium] `price_sentiment_divergence`:** ARXS price up 3.6% with significantly lower volume (282.68K vs 662.75K average, 0.4x), weak move that may not be sustainable
+- **[high] `company_kpi_trend`:** ARXS: Adjusted EBITDA up 66.8% year over year, Q3 2025 to Q3 2026 (favorable)
+- **[high] `company_kpi_trend`:** ARXS: Electronic Components Adjusted EBITDA up 70.5% year over year, Q3 2025 to Q3 2026 (favorable)
+- **[high] `company_kpi_trend`:** ARXS: Mechanical Components Adjusted EBITDA up 69.4% year over year, Q3 2025 to Q3 2026 (favorable)
 <!-- STAGE5_END -->

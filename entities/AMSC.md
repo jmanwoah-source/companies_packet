@@ -15,20 +15,21 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 63.9
+s5_d30: -8.03
+s5_sv_pct: 46.39
 s5_dtc: 4.6
-s5_pc_vol: 0.145
-s5_em_5d_pct: 10.65
+s5_pc_vol: 0.127
+s5_em_5d_pct: 9.49
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/small
 - tier/watchlist
 - gate/note_convexity
+- signal/retail_crowded
 wiki_state_hash: 0ff251c0890fee8e61579c2b826bbfcac715383bf3b56eafc416a74a0f67fc23
 ---
 
@@ -75,16 +76,16 @@ wiki_state_hash: 0ff251c0890fee8e61579c2b826bbfcac715383bf3b56eafc416a74a0f67fc2
 | Tribunal Summary | Weak fundamentals (Piotroski 3/9) support PUT, but recent acquisitions and government contract exposure create potential support levels. Backlog is not guaranteed revenue. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[HUBB]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 63.9% | 4.6 | 0.1449 | 10.65% | None | None |
+| -8.03 | 46.39% | 4.6 | 0.1269 | 9.49% | None | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $50.75 sits 100% above current price $25.34 for AMSC (4 analysts)
+- **[medium] `sentiment_price_divergence`:** AMSC sentiment reads bearish (-0.33) while the share price rose 2.6% on Dec 2
+- **[medium] `analyst_target_divergence`:** Analyst mean target $50.75 sat 95% above AMSC's price of $26.00 when this signal was computed (4 analysts)
 - **[medium] `sentiment_price_divergence`:** AMSC sentiment reads bearish (-0.50) while the share price rose 8.2% on Nov 27
-- **[medium] `sentiment_price_divergence`:** AMSC sentiment reads bearish (-1.00) while the share price rose 8.2% on Nov 27
 <!-- STAGE5_END -->

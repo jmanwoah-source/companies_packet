@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -24.1
-s5_sv_pct: 50.92
+s5_d30: -2.05
+s5_sv_pct: 40.47
 s5_dtc: 2.4
-s5_pc_vol: 1.586
-s5_em_5d_pct: 4.33
-s5_div: -0.01
+s5_pc_vol: 0.457
+s5_em_5d_pct: 4.47
+s5_div: -0.011
 s5_wc_mat: 0.294
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -67,13 +67,13 @@ wiki_state_hash: 87f0604f2ce8390acb5d3003a1c06dc629b3022b1ffff7e798d2bad88da17c5
 - Constituent ETFs: ROBO (1.82%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[EMR]], [[ETN]], [[HON]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -24.1 | 50.92% | 2.4 | 1.5857 | 4.33% | -0.0104 | 0.294 |
+| -2.05 | 40.47% | 2.4 | 0.457 | 4.47% | -0.011 | 0.294 |
 
 ### PRO Anomalies
 - **[medium] `price_sentiment_divergence`:** ROK price up 2.4% with lower than average volume (520.70K vs 1.04M average, 0.5x), weak move that may not be sustainable

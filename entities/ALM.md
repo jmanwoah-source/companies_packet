@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 4.01
-s5_sv_pct: 47.86
+s5_d30: 0.0
+s5_sv_pct: 48.59
 s5_dtc: 4.62
-s5_pc_vol: 0.115
-s5_em_5d_pct: 12.16
-s5_div: 0.583
+s5_pc_vol: 0.072
+s5_em_5d_pct: 11.2
+s5_div: 0.7
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/remx
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 9d69bb3b270144e8c63fc251719929401234a375068be0d84a0b2f16bd49b523
+wiki_state_hash: f9dd21b93d5ef062ace6df970459ac39954b82c2d46bb598ce8e188ccce4f4fd
 ---
 
 # Almonty Industries Inc. (ALM)
@@ -64,20 +64,20 @@ wiki_state_hash: 9d69bb3b270144e8c63fc251719929401234a375068be0d84a0b2f16bd49b52
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-12 (days: -20, tag: CLEAN_WINDOW)
+- Earnings: None scheduled in window
 - Constituent ETFs: REMX (3.19%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 47.86% | 4.62 | 0.1145 | 12.16% | 0.5833 | None |
+| 0.0 | 48.59% | 4.62 | 0.0724 | 11.2% | 0.7 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $20.58 sits 151% above current price $8.18 for ALM (13 analysts)
-- **[medium] `sentiment_anomaly`:** ALM showing significant sentiment anomaly: -1.00 (2.2σ below its recent baseline)
-- **[medium] `price_sentiment_divergence`:** ALM price up 8.3% with significantly lower volume (2.52M vs 6.36M average, 0.4x), weak move that may not be sustainable
+- **[high] `company_kpi_trend`:** ALM: Income from Mining Operations up 1972.1% year over year, Q3 2025 to Q3 2026 (favorable)
+- **[high] `company_kpi_trend`:** ALM: Panasqueira Mine Income from Mining Operations up 1604.7% year over year, Q3 2025 to Q3 2026 (favorable)
+- **[high] `company_kpi_trend`:** ALM: Sangdong Mine Revenue up 1120.0% year over year, Q3 2025 to Q3 2026 (favorable)
 <!-- STAGE5_END -->

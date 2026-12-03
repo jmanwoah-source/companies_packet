@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 3e8f19511bcdf1375bf4615a9fc65a927ea31d179b7706ab35c8c5e7c3f1e9d6
+wiki_state_hash: bf3fc9d8f8022e1abe2a214660d081bdaafce4f5993c64a79dd7672dd7bbcf68
 ---
 
 # VNET Group, Inc. (VNET)
@@ -53,7 +53,7 @@ wiki_state_hash: 3e8f19511bcdf1375bf4615a9fc65a927ea31d179b7706ab35c8c5e7c3f1e9d
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -9, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-23 (days: -10, tag: CLEAN_WINDOW)
 - Constituent ETFs: DTCR (1.06%)
 
 <!-- STAGE5_START -->

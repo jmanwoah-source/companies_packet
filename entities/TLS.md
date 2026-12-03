@@ -16,13 +16,13 @@ pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: 5.53
-s5_sv_pct: 47.24
+s5_sv_pct: 45.09
 s5_dtc: 1.14
-s5_pc_vol: 0.158
-s5_em_5d_pct: 14.71
+s5_pc_vol: 0.571
+s5_em_5d_pct: 11.07
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/defense
 - etf/jedi
@@ -65,13 +65,13 @@ wiki_state_hash: 775353d5ae707bdb14c7cb16c5127abe20dbf1ffb68f602ac3db30f2482a846
 - Constituent ETFs: JEDI (1.53%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CACI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.53 | 47.24% | 1.14 | 0.1584 | 14.71% | None | None |
+| 5.53 | 45.09% | 1.14 | 0.5714 | 11.07% | None | None |
 
 ### PRO Anomalies
 - **[medium] `price_sentiment_divergence`:** TLS price up 8.3% with significantly lower volume (702.18K vs 1.61M average, 0.4x), weak move that may not be sustainable

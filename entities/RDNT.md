@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -16.86
-s5_sv_pct: 64.52
+s5_action: "VETO_SQUEEZE"
+s5_d30: 10.96
+s5_sv_pct: 41.06
 s5_dtc: 8.92
-s5_pc_vol: 2.199
-s5_em_5d_pct: 6.94
-s5_div: 0.321
+s5_pc_vol: 1.125
+s5_em_5d_pct: 5.29
+s5_div: 0.324
 s5_wc_mat: 0.986
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -30,7 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/watchlist
 - gate/note_convexity
-- signal/retail_crowded
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
 wiki_state_hash: bd76f7cdaaea0c5d43db01731b2687acba5ede21fef34600613b1695d6ef9a2c
@@ -69,16 +70,16 @@ wiki_state_hash: bd76f7cdaaea0c5d43db01731b2687acba5ede21fef34600613b1695d6ef9a2
 - Constituent ETFs: QTUM (1.88%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -16.86 | 64.52% | 8.92 | 2.199 | 6.94% | 0.3208 | 0.986 |
+| 10.96 | 41.06% | 8.92 | 1.1247 | 5.29% | 0.3241 | 0.986 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $97.00 sits 43% above current price $67.37 for RDNT (8 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $97.00 sat 43% above RDNT's price of $67.73 when this signal was computed (8 analysts)
 - **[medium] `volume_spike_anomaly`:** RDNT shows unusual volume spike: 1.30M vs 616.49K average (2.1x normal), indicating increased interest or potential news catalyst
 - **[medium] `options_skew_extreme`:** RDNT 25-delta skew flattened to the 3rd percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
 

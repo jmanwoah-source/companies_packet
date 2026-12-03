@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -5.95
-s5_sv_pct: 80.91
+s5_d30: 2.19
+s5_sv_pct: 84.84
 s5_dtc: 6.02
-s5_pc_vol: 2.0
-s5_em_5d_pct: 3.65
+s5_pc_vol: 0.0
+s5_em_5d_pct: 3.44
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -77,18 +77,18 @@ wiki_state_hash: f1a40a304f86700daadbd77aef5ccfa7b5f8a1f3ecf46beefc312a315f570f5
 | Tribunal Summary | Thesis relies on 2028 margin target, but near-term CPG weakness and tariff-driven supply chain distractions create execution risk. Low liquidity and thin short wing amplify downside if guidance slips. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -5.95 | 80.91% | 6.02 | 2.0 | 3.65% | None | 0.0 |
+| 2.19 | 84.84% | 6.02 | 0.0 | 3.44% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $160.13 sits 28% above current price $125.07 for JBTM (8 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $160.13 sat 28% above JBTM's price of $124.43 when this signal was computed (8 analysts)
+- **[medium] `sentiment_price_divergence`:** JBTM sentiment reads bullish (0.50) while the share price fell 0.5% on Dec 2
 - **[medium] `options_skew_extreme`:** JBTM 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `volume_drop_anomaly`:** JBTM shows unusual volume drop: 163.89K vs 395.66K average (0.4x normal), indicating decreased interest or consolidation phase
 
 ### Active Narratives
 - Several Companies Experience Changes in Benchmark Index Membership *(sent=-0.01818181818181818)*

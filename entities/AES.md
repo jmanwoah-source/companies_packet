@@ -14,15 +14,7 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -24.51
-s5_sv_pct: 21.86
-s5_dtc: 3.45
-s5_pc_vol: 0.488
-s5_em_5d_pct: 18.07
-s5_div: 0.015
-s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_action: "UNCOVERED"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -66,16 +58,6 @@ wiki_state_hash: 65de6fb88c09fcc6ac6919a0172aeda3b0ae7c5b2d70c4dac3cccd28b74456f
 - Constituent ETFs: GRID (0.05%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** None
-- **Sympathy Peers:** None
-
-| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
-|---:|---:|---:|---:|---:|---:|---:|
-| -24.51 | 21.86% | 3.45 | 0.488 | 18.07% | 0.0148 | 0.0 |
-
-### PRO Anomalies
-- **[high] `options_iv_rank_spike`:** AES implied volatility is at an IV rank of 100 out of 100 for the past year (ATM IV 128%): the options market is pricing unusually large moves versus this stock's own history.
-- **[medium] `options_oi_wall_concentration`:** AES has a large put open-interest wall at the $10 strike for 2027-01-15: 17,740 contracts, 19% of all put open interest. Large walls often act as reference levels into expiry.
-- **[medium] `options_oi_wall_concentration`:** AES has a large call open-interest wall at the $15 strike for 2027-01-15: 13,792 contracts, 19% of all call open interest. Large walls often act as reference levels into expiry.
+## Stage 5: Live Signal Telemetry
+- Status: Uncovered in SentiSense PRO.
 <!-- STAGE5_END -->

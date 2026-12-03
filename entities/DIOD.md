@@ -3,8 +3,8 @@ ticker: DIOD
 name: "Diodes Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 5.99
-quant_composite_score: 53.0
+net_score: 15.51
+quant_composite_score: 57.75
 market_cap: 3673544508.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 5.53
-s5_sv_pct: 49.38
+s5_action: "VETO_SQUEEZE"
+s5_d30: 33.99
+s5_sv_pct: 39.44
 s5_dtc: 3.3
-s5_pc_vol: 0.02
-s5_em_5d_pct: 9.9
-s5_div: -0.18
+s5_pc_vol: 0.714
+s5_em_5d_pct: 10.45
+s5_div: 0.225
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,8 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 5fda96f40a1a8947ad3ef7f16aef0010344123a3a7143698dd01ae1e5dfac0f8
+wiki_state_hash: 54f01038a45440f21bbbd23b88e729cd1d9eeb9af23cdfe66bf1e3ca59f733d9
 ---
 
 # Diodes Incorporated (DIOD)
@@ -42,12 +44,12 @@ wiki_state_hash: 5fda96f40a1a8947ad3ef7f16aef0010344123a3a7143698dd01ae1e5dfac0f
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 5.99 / 53.00 |
+| Net Score / Quant Composite | 15.51 / 57.75 |
 | Market Cap | $3.67B (Sweet Spot $2B-$80B: Yes) |
 | Price | 79.77 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.464 / 0.413 |
+| Bull / Bear Edge | 0.546 / 0.413 |
 
 ## 45-DTE Options Surface
 
@@ -67,16 +69,16 @@ wiki_state_hash: 5fda96f40a1a8947ad3ef7f16aef0010344123a3a7143698dd01ae1e5dfac0f
 - Constituent ETFs: XSD (2.76%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[ALGM]], [[LFUS]], [[ON]], [[POWI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.53 | 49.38% | 3.3 | 0.0196 | 9.9% | -0.1803 | 0.0 |
+| 33.99 | 39.44% | 3.3 | 0.7143 | 10.45% | 0.225 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $121.40 sits 34% above current price $90.35 for DIOD (5 analysts)
-- **[medium] `options_skew_extreme`:** DIOD 25-delta skew steepened to the 96th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `price_sentiment_divergence`:** DIOD price up 5.4% with significantly lower volume (219.72K vs 498.40K average, 0.4x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $121.40 sat 44% above DIOD's price of $84.15 when this signal was computed (5 analysts)
+- **[medium] `sentiment_price_divergence`:** DIOD sentiment reads bullish (0.71) while the share price fell 6.9% on Dec 2
+- **[medium] `mention_anomaly`:** DIOD experiencing significant mention volume spike: 17 mentions (2.2σ above its recent baseline)
 <!-- STAGE5_END -->

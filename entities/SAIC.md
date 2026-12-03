@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_earnings
-wiki_state_hash: fb23b928dfc872f707601cc2d4e2cbcbaadc24d51cc591253d5b3b76a8fcacaa
+wiki_state_hash: 8fe3b1b4664c2d9782a3b418a422937374c4beabcfb12c078e7a92eaefc4b77b
 ---
 
 # Science Applications International Corporation (SAIC)
@@ -54,7 +54,7 @@ wiki_state_hash: fb23b928dfc872f707601cc2d4e2cbcbaadc24d51cc591253d5b3b76a8fcaca
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: 1, tag: EARNINGS_BINARY_AVOID)
+- Earnings: 2026-12-03 (days: 0, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: JEDI (1.57%)
 
 ## Adversarial Red Team

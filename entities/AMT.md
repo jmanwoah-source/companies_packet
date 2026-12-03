@@ -15,21 +15,20 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -3.09
-s5_sv_pct: 36.75
+s5_d30: -5.58
+s5_sv_pct: 35.96
 s5_dtc: 2.49
-s5_pc_vol: 0.247
-s5_em_5d_pct: 3.71
-s5_div: -0.079
+s5_pc_vol: 0.474
+s5_em_5d_pct: 3.65
+s5_div: 0.028
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/ai_infra
 - etf/dtcr
 - mcap/mega_corridor
 - tier/neutral
 - gate/note_convexity
-- signal/retail_crowded
 wiki_state_hash: c278f3182e2721e0f77bb60b4cae51224c3e8526d64e26da4d9786cce44b45f4
 ---
 
@@ -66,13 +65,13 @@ wiki_state_hash: c278f3182e2721e0f77bb60b4cae51224c3e8526d64e26da4d9786cce44b45f
 - Constituent ETFs: DTCR (16.23%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CCI]], [[SBAC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -3.09 | 36.75% | 2.49 | 0.2475 | 3.71% | -0.0793 | 0.0 |
+| -5.58 | 35.96% | 2.49 | 0.474 | 3.65% | 0.0279 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `options_pc_ratio_extreme`:** AMT put/call volume ratio fell to the 3rd percentile of its 1-year range (0.10): call activity is unusually dominant relative to this stock's own history.

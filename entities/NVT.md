@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -10.44
-s5_sv_pct: 57.98
+s5_action: "VETO_SQUEEZE"
+s5_d30: 14.96
+s5_sv_pct: 46.33
 s5_dtc: 1.78
-s5_pc_vol: 0.72
-s5_em_5d_pct: 9.07
-s5_div: 0.175
+s5_pc_vol: 1.192
+s5_em_5d_pct: 8.32
+s5_div: 0.219
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,6 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 wiki_state_hash: a08f86448e635d2154cf3c47a2e03676164efbaabc03ec50ca03279aef8ca911
 ---
 
@@ -66,16 +68,16 @@ wiki_state_hash: a08f86448e635d2154cf3c47a2e03676164efbaabc03ec50ca03279aef8ca91
 - Constituent ETFs: GRID (2.25%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[FPS]], [[HUBB]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -10.44 | 57.98% | 1.78 | 0.7195 | 9.07% | 0.175 | None |
+| 14.96 | 46.33% | 1.78 | 1.1916 | 8.32% | 0.2187 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $193.00 sits 62% above current price $118.61 for NVT (18 analysts)
-- **[medium] `price_sentiment_divergence`:** NVT price up 5.2% with lower than average volume (1.93M vs 2.83M average, 0.7x), weak move that may not be sustainable
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on NVT surged to 25% of volume, well above its 20-day avg of 17%
+- **[high] `company_kpi_trend`:** NVT: Adjusted EPS from Continuing Operations up 67.0% year over year, Q3 2025 to Q3 2026 (favorable)
+- **[high] `company_kpi_trend`:** NVT: Diluted EPS from Continuing Operations up 68.5% year over year, Q3 2025 to Q3 2026 (favorable)
+- **[high] `company_kpi_trend`:** NVT: Operating Income from Continuing Operations up 69.8% year over year, Q3 2025 to Q3 2026 (favorable)
 <!-- STAGE5_END -->

@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 5.53
-s5_sv_pct: 66.66
+s5_d30: -14.45
+s5_sv_pct: 64.15
 s5_dtc: 2.03
-s5_pc_vol: 0.32
-s5_em_5d_pct: 7.91
+s5_pc_vol: 0.417
+s5_em_5d_pct: 7.7
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,6 +31,7 @@ tags:
 - tier/emerging_edge
 - gate/note_convexity
 - signal/skew_extreme
+- signal/sympathy_lag
 wiki_state_hash: bfc06f260606015619e496216eff4776eafb6d81ecce07bcce6b7dbcfd438556
 ---
 
@@ -67,16 +68,17 @@ wiki_state_hash: bfc06f260606015619e496216eff4776eafb6d81ecce07bcce6b7dbcfd43855
 - Constituent ETFs: GRID (0.49%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[MTZ]], [[PRIM]], [[PWR]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.53 | 66.66% | 2.03 | 0.32 | 7.91% | None | 0.0 |
+| -14.45 | 64.15% | 2.03 | 0.4167 | 7.7% | None | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[MTZ]]
 
 ### PRO Anomalies
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on MYRG surged to 31% of volume, well above its 20-day avg of 19%
 - **[medium] `sentiment_price_divergence`:** MYRG sentiment reads bearish (-1.00) while the share price rose 3.0% on Nov 30
 - **[medium] `analyst_target_divergence`:** Analyst mean target $357.00 sits 27% above current price $279.53 for MYRG (6 analysts)
-- **[medium] `options_skew_extreme`:** MYRG 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
 <!-- STAGE5_END -->

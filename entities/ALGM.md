@@ -3,8 +3,8 @@ ticker: ALGM
 name: "Allegro MicroSystems, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 41.78
-quant_composite_score: 70.89
+net_score: 51.53
+quant_composite_score: 75.77
 market_cap: 5305441350.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 0.0
-s5_sv_pct: 45.98
+s5_d30: 4.01
+s5_sv_pct: 43.74
 s5_dtc: 3.66
-s5_pc_vol: 0.045
-s5_em_5d_pct: 10.24
-s5_div: 0.415
+s5_pc_vol: 0.037
+s5_em_5d_pct: 9.55
+s5_div: 0.341
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -32,7 +32,8 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 34f75cce464b66d34d422a53a7046755f290ca9834ee8ae56028d407880edd4a
+- signal/sympathy_lag
+wiki_state_hash: 9ea6827a9115845d218658dcdb7e0b04be4c6dd839603a7db11f2c4f992c83e8
 ---
 
 # Allegro MicroSystems, Inc. (ALGM)
@@ -43,12 +44,12 @@ wiki_state_hash: 34f75cce464b66d34d422a53a7046755f290ca9834ee8ae56028d407880edd4
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 41.78 / 70.89 |
+| Net Score / Quant Composite | 51.53 / 75.77 |
 | Market Cap | $5.31B (Sweet Spot $2B-$80B: Yes) |
 | Price | 28.45 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.602 / 0.224 |
+| Bull / Bear Edge | 0.708 / 0.224 |
 
 ## 45-DTE Options Surface
 
@@ -80,16 +81,17 @@ wiki_state_hash: 34f75cce464b66d34d422a53a7046755f290ca9834ee8ae56028d407880edd4
 | Tribunal Summary | A=65 B=52 C=85 fin=67 mc=5253226110 kill=5% MODERATE_BULL |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[DIOD]], [[MCHP]], [[ON]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 45.98% | 3.66 | 0.0451 | 10.24% | 0.4155 | None |
+| 4.01 | 43.74% | 3.66 | 0.0368 | 9.55% | 0.3406 | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[DIOD]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $47.64 sits 51% above current price $31.42 for ALGM (14 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $47.64 sat 51% above ALGM's price of $31.55 when this signal was computed (14 analysts)
 - **[medium] `volume_spike_anomaly`:** ALGM shows unusual volume spike: 5.39M vs 2.42M average (2.2x normal), indicating increased interest or potential news catalyst
 - **[medium] `sentiment_price_divergence`:** ALGM sentiment reads bearish (-1.00) while the share price rose 2.5% on Nov 30
 <!-- STAGE5_END -->

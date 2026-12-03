@@ -3,8 +3,8 @@ ticker: ACLS
 name: "Axcelis Technologies, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -54.07
-quant_composite_score: 22.96
+net_score: -50.67
+quant_composite_score: 24.66
 market_cap: 3181021100.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -14,22 +14,24 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 4.01
-s5_sv_pct: 71.12
+s5_action: "VETO_SQUEEZE"
+s5_d30: 14.63
+s5_sv_pct: 63.96
 s5_dtc: 2.59
-s5_pc_vol: 0.284
-s5_em_5d_pct: 9.97
+s5_pc_vol: 0.833
+s5_em_5d_pct: 9.69
 s5_div: 0.058
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 1ccaa4036c9484bc3a9dc9ff8fa9d6de7989569d2b8196281ce40b593e335917
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: 3ab0cfd022a80b460b151adb846de64130793958abbf4e563e322d95be4b661f
 ---
 
 # Axcelis Technologies, Inc. (ACLS)
@@ -40,12 +42,12 @@ wiki_state_hash: 1ccaa4036c9484bc3a9dc9ff8fa9d6de7989569d2b8196281ce40b593e33591
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -54.07 / 22.96 |
+| Net Score / Quant Composite | -50.67 / 24.66 |
 | Market Cap | $3.18B (Sweet Spot $2B-$80B: Yes) |
 | Price | 103.00 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.226 / 0.740 |
+| Bull / Bear Edge | 0.266 / 0.740 |
 
 ## 45-DTE Options Surface
 
@@ -65,16 +67,16 @@ wiki_state_hash: 1ccaa4036c9484bc3a9dc9ff8fa9d6de7989569d2b8196281ce40b593e33591
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[ACMR]], [[AEHR]], [[AMAT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 71.12% | 2.59 | 0.2842 | 9.97% | 0.0577 | 0.0 |
+| 14.63 | 63.96% | 2.59 | 0.8333 | 9.69% | 0.0577 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `volume_spike_anomaly`:** ACLS shows unusual volume spike: 1.10M vs 394.84K average (2.8x normal), indicating increased interest or potential news catalyst
-- **[medium] `sentiment_price_divergence`:** ACLS sentiment reads bearish (-1.00) while the share price rose 3.6% on Nov 30
-- **[medium] `analyst_target_divergence`:** Analyst mean target $132.00 sits 28% above current price $103.00 for ACLS (3 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $132.00 sat 25% above ACLS's price of $105.13 when this signal was computed (3 analysts)
+- **[medium] `sentiment_price_divergence`:** ACLS sentiment reads bullish (0.57) while the share price fell 4.7% on Dec 2
+- **[medium] `price_sentiment_divergence`:** ACLS price down 4.7% with lower than average volume (293.95K vs 389.44K average, 0.8x), weak move that may not be sustainable
 <!-- STAGE5_END -->

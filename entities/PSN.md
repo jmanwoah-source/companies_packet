@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 8.03
-s5_sv_pct: 79.58
+s5_d30: 2.78
+s5_sv_pct: 45.05
 s5_dtc: 4.71
-s5_pc_vol: 0.092
-s5_em_5d_pct: 6.67
-s5_div: 0.002
+s5_pc_vol: 0.265
+s5_em_5d_pct: 6.19
+s5_div: 0.036
 s5_wc_mat: null
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/defense
 - etf/jedi
@@ -67,13 +67,13 @@ wiki_state_hash: 7ed75bd7ea895d600fd1eafa39258d988dca022764ac5c9537db24e1af1fce5
 - Constituent ETFs: JEDI (1.75%), SHLD (0.93%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
+## Stage 5: Live Signal Telemetry (2026-12-03)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[LDOS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 8.03 | 79.58% | 4.71 | 0.0918 | 6.67% | 0.0021 | None |
+| 2.78 | 45.05% | 4.71 | 0.2647 | 6.19% | 0.036 | None |
 
 ### PRO Anomalies
 - **[medium] `volume_drop_anomaly`:** PSN shows unusual volume drop: 357.52K vs 842.40K average (0.4x normal), indicating decreased interest or consolidation phase

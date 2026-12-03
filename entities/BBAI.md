@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: a350a770ea5d7982f92a0d1e4ce0758ec9da9e63d65fb80447495b39590288cc
+wiki_state_hash: 025be191e4987eb6b49feb49926af6308d2ad769f257147bb6eac8f518074e88
 ---
 
 # BigBear.ai Holdings, Inc. (BBAI)
@@ -49,7 +49,7 @@ wiki_state_hash: a350a770ea5d7982f92a0d1e4ce0758ec9da9e63d65fb80447495b39590288c
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 

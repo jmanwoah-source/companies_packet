@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 0.19
-s5_sv_pct: 59.77
+s5_action: "VETO_SQUEEZE"
+s5_d30: 26.33
+s5_sv_pct: 69.03
 s5_dtc: 9.13
-s5_pc_vol: 1.1
-s5_em_5d_pct: 4.68
+s5_pc_vol: 0.917
+s5_em_5d_pct: 4.74
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-02"
+s5_updated: "2026-12-03"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,6 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
 wiki_state_hash: 2984bcf1b2f00a4693c4eac68a9373bcf681f2aef2a838f2f0a85069196023d7
 ---
@@ -67,13 +69,13 @@ wiki_state_hash: 2984bcf1b2f00a4693c4eac68a9373bcf681f2aef2a838f2f0a85069196023d
 - Constituent ETFs: GRID (0.50%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-02)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-03)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.19 | 59.77% | 9.13 | 1.1 | 4.68% | None | 0.0 |
+| 26.33 | 69.03% | 9.13 | 0.9175 | 4.74% | None | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $128.56 sits 26% above current price $101.39 for ITRI (9 analysts)

@@ -1,6 +1,6 @@
 ---
 list_type: mirage_short
-generated: "2026-12-02 16:40 EST"
+generated: "2026-12-03 16:41 EST"
 count: 12
 tags:
   - hub/tier_list
@@ -9,19 +9,19 @@ tags:
 
 # Mirage Short List — Top Put Breakdowns
 
-**Generated:** 2026-12-02 16:40 EST · **Tickers:** 12
+**Generated:** 2026-12-03 16:41 EST · **Tickers:** 12
 
 | # | Ticker | Pillar | Net Score | Quant | Gate | Structure | Liquidity | Short Wing | Sweet Spot | Mcap |
 |---:|---|---|---:|---:|---|---|---|---|---|---|
-| 1 | [[CBRS]] | [[HUB_SEMI_SUBSYSTEMS]] | -83.37 | 8.31 | NOTE_CONVEXITY | SINGLE_LEG_45D | N/A | UNKNOWN | Yes | $21.35B |
-| 2 | [[FLNC]] | [[HUB_ENERGY_MATERIALS]] | -82.98 | 8.51 | NOTE_CONVEXITY | SINGLE_LEG_45D | N/A | UNKNOWN | No | $1.04B |
-| 3 | [[FTAI]] | [[HUB_DEFENSE]] | -82.68 | 8.66 | NOTE_CONVEXITY | SINGLE_LEG_45D | N/A | UNKNOWN | Yes | $16.93B |
-| 4 | [[UNIT]] | [[HUB_AI_INFRA]] | -82.68 | 8.66 | NOTE_CONVEXITY | SINGLE_LEG_45D | N/A | UNKNOWN | No | $976.2M |
-| 5 | [[WOLF]] | [[HUB_SEMI_SUBSYSTEMS]] | -82.27 | 8.86 | NOTE_CONVEXITY | SINGLE_LEG_45D | N/A | UNKNOWN | No | $998.2M |
-| 6 | [[CRWV]] | [[HUB_NEXTGEN_COMPUTE]] | -81.43 | 9.29 | NOTE_CONVEXITY | SINGLE_LEG_45D | N/A | UNKNOWN | Yes | $24.55B |
-| 7 | [[AEVA]] | [[HUB_SEMI_SUBSYSTEMS]] | -81.11 | 9.44 | NOTE_CONVEXITY | SINGLE_LEG_45D | N/A | UNKNOWN | No | $627.7M |
-| 8 | [[GDS]] | [[HUB_AI_INFRA]] | -80.78 | 9.61 | NOTE_CONVEXITY | SINGLE_LEG_45D | N/A | UNKNOWN | Yes | $2.42B |
-| 9 | [[VOYG]] | [[HUB_DEFENSE]] | -80.78 | 9.61 | NOTE_CONVEXITY | SINGLE_LEG_45D | N/A | UNKNOWN | No | $1.09B |
-| 10 | [[XPEV]] | [[HUB_PHYSICAL_AI_ROBOTICS]] | -80.06 | 9.97 | NOTE_CONVEXITY | SINGLE_LEG_45D | N/A | UNKNOWN | Yes | $8.82B |
-| 11 | [[VECO]] | [[HUB_SEMI_SUBSYSTEMS]] | -79.88 | 10.06 | NOTE_CONVEXITY | SINGLE_LEG_45D | N/A | UNKNOWN | Yes | $2.34B |
-| 12 | [[NRGV]] | [[HUB_ENERGY_MATERIALS]] | -79.76 | 10.12 | NOTE_CONVEXITY | SINGLE_LEG_45D | N/A | UNKNOWN | No | $586.5M |
+| 1 | [[CRWV]] | [[HUB_NEXTGEN_COMPUTE]] | -86.39 | 6.81 | NOTE_LOW_LIQ | DEBIT_SPREAD_45D | N/A | THIN_SHORT_WING | Yes | $24.55B |
+| 2 | [[CBRS]] | [[HUB_SEMI_SUBSYSTEMS]] | -85.16 | 7.42 | NOTE_LOW_LIQ | DEBIT_SPREAD_45D | N/A | THIN_SHORT_WING | Yes | $21.35B |
+| 3 | [[FTAI]] | [[HUB_DEFENSE]] | -84.52 | 7.74 | NOTE_LOW_LIQ | SINGLE_LEG_45D | N/A | THIN_SHORT_WING | Yes | $16.93B |
+| 4 | [[WOLF]] | [[HUB_SEMI_SUBSYSTEMS]] | -83.91 | 8.05 | NOTE_LOW_LIQ | DEBIT_SPREAD_45D | N/A | THIN_SHORT_WING | No | $998.2M |
+| 5 | [[IONQ]] | [[HUB_NEXTGEN_COMPUTE]] | -83.26 | 8.37 | NOTE_LOW_LIQ | DEBIT_SPREAD_45D | N/A | THIN_SHORT_WING | Yes | $10.80B |
+| 6 | [[FLNC]] | [[HUB_ENERGY_MATERIALS]] | -82.98 | 8.51 | NOTE_CONVEXITY | SINGLE_LEG_45D | N/A | UNKNOWN | No | $1.04B |
+| 7 | [[UNIT]] | [[HUB_AI_INFRA]] | -82.68 | 8.66 | NOTE_CONVEXITY | SINGLE_LEG_45D | N/A | UNKNOWN | No | $976.2M |
+| 8 | [[SEDG]] | [[HUB_ENERGY_MATERIALS]] | -81.63 | 9.19 | NOTE_LOW_LIQ | DEBIT_SPREAD_45D | N/A | THIN_SHORT_WING | No | $1.30B |
+| 9 | [[AEVA]] | [[HUB_SEMI_SUBSYSTEMS]] | -80.84 | 9.58 | NOTE_CONVEXITY | SINGLE_LEG_45D | N/A | UNKNOWN | No | $627.7M |
+| 10 | [[GDS]] | [[HUB_AI_INFRA]] | -80.78 | 9.61 | NOTE_CONVEXITY | SINGLE_LEG_45D | N/A | UNKNOWN | Yes | $2.42B |
+| 11 | [[VOYG]] | [[HUB_DEFENSE]] | -80.78 | 9.61 | NOTE_CONVEXITY | SINGLE_LEG_45D | N/A | UNKNOWN | No | $1.09B |
+| 12 | [[APLD]] | [[HUB_AI_INFRA]] | -80.66 | 9.67 | NOTE_LOW_LIQ | DEBIT_SPREAD_45D | N/A | THIN_SHORT_WING | Yes | $3.93B |
