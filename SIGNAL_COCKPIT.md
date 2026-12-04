@@ -1,46 +1,46 @@
 ---
 tags:
 - hub/signal_cockpit
-asof: 2026-12-03
+asof: 2026-12-04
 ---
-# Hermes Trading Signal Cockpit (2026-12-03)
+# Hermes Trading Signal Cockpit (2026-12-04)
 Open interactive filterable table: [[SIGNAL_COCKPIT.base]]
 
 ## Quick Navigation Hubs
 - [[HUB_MACRO_REGIME]] — Market Mood, Breadth, Fed/AI & Sector Heat
 - [[HUB_SIGNAL_A_PLUS_LONG]] (2) — Early Institutional Longs (`#action/a_plus_long`)
-- [[HUB_SIGNAL_CLEAN_SHORT]] (2) — Uncrowded Rollover Shorts (`#action/clean_short`)
-- [[HUB_SIGNAL_SQUEEZE_VETO]] (56) — Put Squeeze Traps (`#signal/squeeze_veto`)
-- [[HUB_SIGNAL_FILING_RISK]] (25) — SEC Item 1A Risk Rewrites (`#signal/filing_risk`)
-- [[HUB_SIGNAL_SYMPATHY_RADAR]] (50 peers) — Lagging Sympathy Plays (`#signal/sympathy_lag`)
+- [[HUB_SIGNAL_CLEAN_SHORT]] (3) — Uncrowded Rollover Shorts (`#action/clean_short`)
+- [[HUB_SIGNAL_SQUEEZE_VETO]] (61) — Put Squeeze Traps (`#signal/squeeze_veto`)
+- [[HUB_SIGNAL_FILING_RISK]] (23) — SEC Item 1A Risk Rewrites (`#signal/filing_risk`)
+- [[HUB_SIGNAL_SYMPATHY_RADAR]] (62 peers) — Lagging Sympathy Plays (`#signal/sympathy_lag`)
 
 ## Top-24 Active Board (GOLDEN & MIRAGE_SHORT)
 | Ticker | Action | Tier | Net | Conv | d30 | SV% | DTC | P/C Vol | 5d EM | Div |
 |---|---|---|---:|---|---:|---:|---:|---:|---:|---:|
-| [[HWM]] | `MONITOR` | GOLDEN | 88.2 | CHEAP_CONVEXITY | -6.26 | 38.76% | 2.73 | 0.4701 | 5.02% | -0.2773 |
-| [[MDB]] | `MONITOR` | GOLDEN | 86.5 | CHEAP_CONVEXITY | -14.42 | 55.71% | 2.29 | 0.8642 | 8.04% | 0.0485 |
-| [[SNDK]] | `VETO_SQUEEZE` | GOLDEN | 85.4 | CHEAP_CONVEXITY | 29.24 | 45.2% | 1.0 | 0.4108 | 13.2% | 0.1298 |
-| [[TER]] | `MONITOR` | GOLDEN | 84.7 | CHEAP_CONVEXITY | -11.26 | 41.88% | 1.63 | 1.8964 | 10.58% | -0.0544 |
-| [[AEHR]] | `VETO_SQUEEZE` | GOLDEN | 84.2 | CHEAP_CONVEXITY | 1.06 | 58.47% | 1.39 | 0.6452 | 14.98% | 0.2196 |
-| [[QBTS]] | `VETO_SQUEEZE` | GOLDEN | 83.5 | CHEAP_CONVEXITY | 35.55 | 46.92% | 5.24 | 0.2975 | 12.23% | 0.0152 |
-| [[LRCX]] | `MONITOR` | GOLDEN | 83.4 | CHEAP_CONVEXITY | 6.24 | 28.66% | 2.08 | 0.7429 | 8.94% | -0.0826 |
-| [[STX]] | `MONITOR` | GOLDEN | 81.3 | CHEAP_CONVEXITY | -37.93 | 46.58% | 1.44 | 1.0371 | 10.72% | 0.0011 |
-| [[WDC]] | `MONITOR` | GOLDEN | 78.8 | CHEAP_CONVEXITY | 17.56 | 40.92% | 2.25 | 1.0733 | 10.17% | -0.0247 |
-| [[CRUS]] | `MONITOR` | GOLDEN | 78.5 | NO_DATA | 11.31 | 70.3% | 4.26 | 0.3043 | 5.43% | 0.1864 |
-| [[OCTV]] | `UNCOVERED` | GOLDEN | 78.5 | NO_DATA | -- | -- | -- | -- | -- | -- |
-| [[RMBS]] | `MONITOR` | GOLDEN | 78.5 | NO_DATA | -4.01 | 56.13% | 2.52 | 0.5894 | 10.45% | 0.3724 |
-| [[APLD]] | `VETO_SQUEEZE` | MIRAGE_SHORT | -80.7 | CHEAP_CONVEXITY | 13.94 | 46.2% | 2.33 | 0.5178 | 12.78% | 0.0308 |
-| [[GDS]] | `CLEAN_SHORT` | MIRAGE_SHORT | -80.8 | NO_DATA | -4.01 | 58.89% | 4.97 | 0.0893 | 13.4% | 0.2059 |
-| [[VOYG]] | `UNCOVERED` | MIRAGE_SHORT | -80.8 | NO_DATA | -- | -- | -- | -- | -- | -- |
-| [[AEVA]] | `UNCOVERED` | MIRAGE_SHORT | -80.8 | NO_DATA | -- | -- | -- | -- | -- | -- |
-| [[SEDG]] | `MONITOR` | MIRAGE_SHORT | -81.6 | CHEAP_CONVEXITY | 11.13 | 57.62% | 3.52 | 0.618 | 11.13% | 0.1556 |
-| [[UNIT]] | `UNCOVERED` | MIRAGE_SHORT | -82.7 | NO_DATA | -- | -- | -- | -- | -- | -- |
-| [[FLNC]] | `VETO_SQUEEZE` | MIRAGE_SHORT | -83.0 | NO_DATA | 17.37 | 57.43% | 4.97 | 0.465 | 13.47% | 0.2533 |
-| [[IONQ]] | `VETO_SQUEEZE` | MIRAGE_SHORT | -83.3 | CHEAP_CONVEXITY | 20.64 | 48.13% | 2.15 | 0.3647 | 11.96% | -0.2572 |
-| [[WOLF]] | `VETO_SQUEEZE` | MIRAGE_SHORT | -83.9 | CHEAP_CONVEXITY | 16.33 | 43.07% | 9.72 | 0.5556 | 13.81% | 0.2687 |
-| [[FTAI]] | `CLEAN_SHORT` | MIRAGE_SHORT | -84.5 | CHEAP_CONVEXITY | -23.11 | 42.74% | 3.29 | 0.2074 | 8.94% | 0.0514 |
-| [[CBRS]] | `VETO_SQUEEZE` | MIRAGE_SHORT | -85.2 | CHEAP_CONVEXITY | 29.68 | 51.72% | 1.79 | 0.4938 | 13.06% | -0.2404 |
-| [[CRWV]] | `VETO_SQUEEZE` | MIRAGE_SHORT | -86.4 | CHEAP_CONVEXITY | 64.29 | 53.48% | 1.15 | 1.168 | 13.47% | -0.0132 |
+| [[AEHR]] | `MONITOR` | GOLDEN | 93.8 | CHEAP_CONVEXITY | 5.53 | 41.56% | 1.39 | 0.2904 | 14.91% | 0.2852 |
+| [[SNDK]] | `VETO_SQUEEZE` | GOLDEN | 93.6 | CHEAP_CONVEXITY | 70.1 | 45.27% | 1.0 | 0.5187 | 13.75% | 0.1686 |
+| [[QBTS]] | `VETO_SQUEEZE` | GOLDEN | 93.5 | CHEAP_CONVEXITY | 16.42 | 62.42% | 5.24 | 0.1488 | 15.39% | -0.0059 |
+| [[TER]] | `MONITOR` | GOLDEN | 93.2 | CHEAP_CONVEXITY | 1.03 | 44.89% | 1.63 | 0.9352 | 10.72% | -0.1202 |
+| [[NNE]] | `UNCOVERED` | GOLDEN | 92.0 | NEUTRAL | -- | -- | -- | -- | -- | -- |
+| [[MDB]] | `MONITOR` | GOLDEN | 91.8 | CHEAP_CONVEXITY | -15.48 | 34.86% | 2.29 | 0.6728 | 8.39% | 0.0893 |
+| [[LRCX]] | `MONITOR` | GOLDEN | 91.6 | CHEAP_CONVEXITY | 13.08 | 26.03% | 2.08 | 0.8651 | 9.35% | 0.0727 |
+| [[HWM]] | `VETO_SQUEEZE` | GOLDEN | 91.6 | CHEAP_CONVEXITY | 21.28 | 41.95% | 2.73 | 0.2058 | 4.88% | -0.3422 |
+| [[STX]] | `MONITOR` | GOLDEN | 91.6 | CHEAP_CONVEXITY | 8.14 | 38.03% | 1.44 | 0.4275 | 11.0% | 0.1267 |
+| [[WDC]] | `MONITOR` | GOLDEN | 88.9 | CHEAP_CONVEXITY | 22.88 | 44.5% | 2.25 | 0.9088 | 10.24% | 0.016 |
+| [[OKLO]] | `MONITOR` | GOLDEN | 88.8 | CHEAP_CONVEXITY | 8.76 | 44.73% | 3.05 | 0.2048 | 11.82% | 0.217 |
+| [[RMBS]] | `VETO_SQUEEZE` | GOLDEN | 87.5 | NO_DATA | 0.17 | 40.44% | 2.52 | 0.2401 | 9.35% | 0.3521 |
+| [[SEDG]] | `VETO_SQUEEZE` | MIRAGE_SHORT | -73.8 | CHEAP_CONVEXITY | 30.05 | 49.99% | 3.52 | 0.5922 | 11.62% | 0.1219 |
+| [[GDS]] | `MONITOR` | MIRAGE_SHORT | -74.7 | NO_DATA | 4.01 | 34.09% | 4.97 | 0.1852 | 13.06% | 0.28 |
+| [[VOYG]] | `UNCOVERED` | MIRAGE_SHORT | -74.7 | NO_DATA | -- | -- | -- | -- | -- | -- |
+| [[AEVA]] | `UNCOVERED` | MIRAGE_SHORT | -74.8 | NO_DATA | -- | -- | -- | -- | -- | -- |
+| [[WOLF]] | `CLEAN_SHORT` | MIRAGE_SHORT | -76.6 | CHEAP_CONVEXITY | -22.4 | 38.23% | 9.72 | 0.2217 | 13.88% | 0.2687 |
+| [[UNIT]] | `UNCOVERED` | MIRAGE_SHORT | -77.3 | NO_DATA | -- | -- | -- | -- | -- | -- |
+| [[FLNC]] | `VETO_SQUEEZE` | MIRAGE_SHORT | -77.7 | NO_DATA | 30.78 | 52.71% | 4.97 | 0.0522 | 14.78% | 0.378 |
+| [[CBRS]] | `VETO_SQUEEZE` | MIRAGE_SHORT | -78.5 | CHEAP_CONVEXITY | 22.4 | 47.62% | 1.79 | 0.3386 | 13.06% | -0.234 |
+| [[APLD]] | `MONITOR` | MIRAGE_SHORT | -78.8 | CHEAP_CONVEXITY | 52.64 | 43.18% | 2.33 | 0.708 | 13.54% | 0.076 |
+| [[IONQ]] | `CLEAN_SHORT` | MIRAGE_SHORT | -80.4 | CHEAP_CONVEXITY | -8.86 | 53.86% | 2.15 | 0.3178 | 13.88% | -0.3116 |
+| [[FTAI]] | `CLEAN_SHORT` | MIRAGE_SHORT | -84.6 | CHEAP_CONVEXITY | -12.75 | 64.34% | 3.29 | 2.073 | 8.45% | -0.1077 |
+| [[CRWV]] | `VETO_SQUEEZE` | MIRAGE_SHORT | -86.0 | CHEAP_CONVEXITY | 27.55 | 46.34% | 1.15 | 0.6851 | 13.13% | -0.0532 |
 
 ## Obsidian Graph View Copy-Paste Filters
 - **Active Setups Only:** `tag:#action/a_plus_long OR tag:#action/clean_short OR tag:#action/veto_squeeze`

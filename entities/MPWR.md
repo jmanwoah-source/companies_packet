@@ -3,8 +3,8 @@ ticker: MPWR
 name: "Monolithic Power Systems, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 0.58
-quant_composite_score: 50.29
+net_score: 22.83
+quant_composite_score: 61.42
 market_cap: 61692495360.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -34.56
-s5_sv_pct: 25.99
+s5_d30: 31.01
+s5_sv_pct: 34.38
 s5_dtc: 1.25
-s5_pc_vol: 0.911
-s5_em_5d_pct: 9.69
-s5_div: 0.21
+s5_pc_vol: 1.555
+s5_em_5d_pct: 8.87
+s5_div: 0.385
 s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/semi_subsystems
 - etf/smh
@@ -32,7 +32,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 00fbe8ed25ebad4a6b2e880b582b1980ceca5c692a8603a3e0c6fbfd13baed29
+wiki_state_hash: 45317dbd218e32a98a32a3c30cb196af40824778090deaa69bcc07f374e34604
 ---
 
 # Monolithic Power Systems, Inc. (MPWR)
@@ -43,12 +43,12 @@ wiki_state_hash: 00fbe8ed25ebad4a6b2e880b582b1980ceca5c692a8603a3e0c6fbfd13baed2
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 0.58 / 50.29 |
+| Net Score / Quant Composite | 22.83 / 61.42 |
 | Market Cap | $61.69B (Sweet Spot $2B-$80B: Yes) |
 | Price | 1265.02 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.487 / 0.482 |
+| Bull / Bear Edge | 0.622 / 0.425 |
 
 ## 45-DTE Options Surface
 
@@ -78,16 +78,16 @@ wiki_state_hash: 00fbe8ed25ebad4a6b2e880b582b1980ceca5c692a8603a3e0c6fbfd13baed2
 | Tribunal Summary | While the balance sheet is fortress-like with an Altman Z of 11.83 and minimal debt, the company has admitted to a material weakness in internal controls, necessitating a restatement of the prior year and three quarters of the current year. This restatement, driven by an error in accounting for foreign tax incentives, introduces significant legal, regulatory, and reputational risk that could depress valuation multiples. The risk factors highlight heavy dependence on Asia and China, exposing the company to geopolitical and supply chain shocks that are outside its control. Although margins are i |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ON]], [[POWI]], [[TXN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -34.56 | 25.99% | 1.25 | 0.9108 | 9.69% | 0.21 | 0.0 |
+| 31.01 | 34.38% | 1.25 | 1.5548 | 8.87% | 0.385 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $1831.36 sat 33% above MPWR's price of $1371.60 when this signal was computed (14 analysts)
-- **[medium] `sentiment_price_divergence`:** MPWR sentiment reads bullish (0.50) while the share price fell 3.8% on Dec 2
-- **[medium] `price_sentiment_divergence`:** MPWR price down 3.8% with lower than average volume (526.02K vs 933.59K average, 0.6x), weak move that may not be sustainable
+- **[medium] `analyst_called_it`:** MPWR rose 22.1% over the 5 sessions to Dec 3. Hans Mosesmann at Rosenblatt Securities raised its price target to $1700 on Oct 30, 26 days before the move began. Of the 4 firms that published a price target on MPWR in the 90 days before the move, 1 had revised upward, 2 had revised downward and 1 left targets unchanged.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $1831.36 was 25% above MPWR's $1458.09 price on Dec 4 (14 analysts)
+- **[medium] `sentiment_price_divergence`:** MPWR sentiment reads bearish (-0.29) while the share price rose 6.3% on Dec 3
 <!-- STAGE5_END -->

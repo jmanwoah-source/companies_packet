@@ -3,8 +3,8 @@ ticker: TDC
 name: "Teradata Corporation"
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 57.66
-quant_composite_score: 78.83
+net_score: 72.86
+quant_composite_score: 86.43
 market_cap: 3440296000.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 829cf045d825851c3b38321853c80fd59dfc840c7f511b334f51557abb537eff
+wiki_state_hash: 325acdd5f3351a4ce5da5e5584a4c45a81e649dce04eb4f33cfa75e65df4b0de
 ---
 
 # Teradata Corporation (TDC)
@@ -33,12 +33,12 @@ wiki_state_hash: 829cf045d825851c3b38321853c80fd59dfc840c7f511b334f51557abb537ef
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 57.66 / 78.83 |
+| Net Score / Quant Composite | 72.86 / 86.43 |
 | Market Cap | $3.44B (Sweet Spot $2B-$80B: Yes) |
 | Price | 37.64 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.743 / 0.184 |
+| Bull / Bear Edge | 0.949 / 0.162 |
 
 ## 45-DTE Options Surface
 

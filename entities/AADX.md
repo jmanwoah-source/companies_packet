@@ -3,8 +3,8 @@ ticker: AADX
 name: "Applied Aerospace & Defense, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -48.9
-quant_composite_score: 25.55
+net_score: -30.55
+quant_composite_score: 34.72
 market_cap: 1289503515.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 6b6c9962e9ef4a0d4d35415bce76820384a7e1ccce401731cc22ecbc3fea7af7
+wiki_state_hash: 4dc39bf915c0f7dfc8df6c71dfad6c08c19dd8075c177b53af8b471bb64eb20d
 ---
 
 # Applied Aerospace & Defense, Inc. (AADX)
@@ -31,12 +31,12 @@ wiki_state_hash: 6b6c9962e9ef4a0d4d35415bce76820384a7e1ccce401731cc22ecbc3fea7af
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -48.90 / 25.55 |
+| Net Score / Quant Composite | -30.55 / 34.72 |
 | Market Cap | $1.29B (Sweet Spot $2B-$80B: No) |
 | Price | 7.48 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.333 / 0.787 |
+| Bull / Bear Edge | 0.425 / 0.694 |
 
 ## 45-DTE Options Surface
 
@@ -52,7 +52,7 @@ wiki_state_hash: 6b6c9962e9ef4a0d4d35415bce76820384a7e1ccce401731cc22ecbc3fea7af
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: -1, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-02 (days: -2, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

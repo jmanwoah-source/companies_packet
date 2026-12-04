@@ -3,26 +3,26 @@ ticker: LHX
 name: "L3Harris Technologies, Inc."
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 73.25
-quant_composite_score: 86.63
+net_score: 82.41
+quant_composite_score: 91.21
 market_cap: 49546224090.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -22.73
-s5_sv_pct: 38.61
+s5_d30: 6.79
+s5_sv_pct: 42.96
 s5_dtc: 2.39
-s5_pc_vol: 1.232
-s5_em_5d_pct: 3.85
-s5_div: 0.239
+s5_pc_vol: 0.339
+s5_em_5d_pct: 3.71
+s5_div: 0.236
 s5_wc_mat: 0.981
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/defense
 - etf/jedi
@@ -33,8 +33,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 908dac2b65cb2d8df9605937066fae146b5880e6c5200e90bb1e751d21370d05
+wiki_state_hash: 61c41b6aa3d9b17a4744fc860d01b1ae59ebbc36d8fd008761614901ae148deb
 ---
 
 # L3Harris Technologies, Inc. (LHX)
@@ -45,39 +44,38 @@ wiki_state_hash: 908dac2b65cb2d8df9605937066fae146b5880e6c5200e90bb1e751d21370d0
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 73.25 / 86.63 |
+| Net Score / Quant Composite | 82.41 / 91.21 |
 | Market Cap | $49.55B (Sweet Spot $2B-$80B: Yes) |
 | Price | 266.09 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.945 / 0.151 |
+| Bull / Bear Edge | 1.110 / 0.116 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.2527 / 0.3743 / 0.675 |
-| Primary 0.45d Spread / OI / DTE | 49.38% / 0 / 50 |
-| 25d Skew Norm / 5d Delta | 0.1001 / -0.0061 |
-| 25d Call Wing (Spread / OI) | 118.84% / 0.0 |
-| 25d Put Wing (Spread / OI) | 89.73% / 0.0 |
-| Risk Note |  | convexity_gate: spread 49.4%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.2882 / 0.2865 / 1.006 |
+| Primary 0.45d Spread / OI / DTE | 30.37% / 1 / 49 |
+| 25d Skew Norm / 5d Delta | -0.0253 / -0.1315 |
+| 25d Call Wing (Spread / OI) | 55.42% / 0.0 |
+| 25d Put Wing (Spread / OI) | 102.44% / 0.0 |
+| Risk Note |  | convexity_gate: spread 30.4%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 56, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-28 (days: 55, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (4.20%), JEDI (1.13%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-04)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[GD]], [[LDOS]], [[LMT]], [[NOC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -22.73 | 38.61% | 2.39 | 1.2322 | 3.85% | 0.2387 | 0.981 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[NOC]]
+| 6.79 | 42.96% | 2.39 | 0.3387 | 3.71% | 0.2363 | 0.981 |
 
 ### PRO Anomalies
 - **[medium] `mention_anomaly`:** LHX experiencing significant mention volume spike: 65 mentions (2.1σ above its recent baseline)

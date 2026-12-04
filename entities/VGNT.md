@@ -3,8 +3,8 @@ ticker: VGNT
 name: "Versigent PLC"
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 67.49
-quant_composite_score: 83.75
+net_score: 80.0
+quant_composite_score: 90.0
 market_cap: 3153295728.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 02062f6aa7962b0d3633923fb7e18a5fdf992943ecfa2ebf102e56acac9edf15
+wiki_state_hash: bfeffb05be79e88d59733fdb5f77888c4bb2705f40718100611420fa4d57a6e1
 ---
 
 # Versigent PLC (VGNT)
@@ -32,12 +32,12 @@ wiki_state_hash: 02062f6aa7962b0d3633923fb7e18a5fdf992943ecfa2ebf102e56acac9edf1
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 67.49 / 83.75 |
+| Net Score / Quant Composite | 80.00 / 90.00 |
 | Market Cap | $3.15B (Sweet Spot $2B-$80B: Yes) |
 | Price | 44.51 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.806 / 0.109 |
+| Bull / Bear Edge | 1.030 / 0.096 |
 
 ## 45-DTE Options Surface
 

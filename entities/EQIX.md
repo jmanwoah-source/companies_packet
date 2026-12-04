@@ -3,8 +3,8 @@ ticker: EQIX
 name: "Equinix, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -54.02
-quant_composite_score: 22.99
+net_score: -39.43
+quant_composite_score: 30.28
 market_cap: 97490607021.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -16.43
-s5_sv_pct: 41.12
+s5_d30: -41.79
+s5_sv_pct: 40.3
 s5_dtc: 2.13
-s5_pc_vol: 2.339
-s5_em_5d_pct: 4.26
-s5_div: 0.079
+s5_pc_vol: 1.103
+s5_em_5d_pct: 3.99
+s5_div: 0.309
 s5_wc_mat: 0.136
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/ai_infra
 - etf/dtcr
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: edbf46e34c8ece2fee5b367cb9c93042e38f0618ec8574ae1291afa09c296bc1
+wiki_state_hash: 22e85c3bb83089d62d45aa4c7eb9d801c6a972a342cb481a3d0c650e2d33da5e
 ---
 
 # Equinix, Inc. (EQIX)
@@ -41,12 +41,12 @@ wiki_state_hash: edbf46e34c8ece2fee5b367cb9c93042e38f0618ec8574ae1291afa09c296bc
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -54.02 / 22.99 |
+| Net Score / Quant Composite | -39.43 / 30.28 |
 | Market Cap | $97.49B (Sweet Spot $2B-$80B: No) |
 | Price | 984.87 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.247 / 0.761 |
+| Bull / Bear Edge | 0.316 / 0.671 |
 
 ## 45-DTE Options Surface
 
@@ -66,13 +66,13 @@ wiki_state_hash: edbf46e34c8ece2fee5b367cb9c93042e38f0618ec8574ae1291afa09c296bc
 - Constituent ETFs: DTCR (14.18%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[DLR]], [[GDS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -16.43 | 41.12% | 2.13 | 2.3389 | 4.26% | 0.0794 | 0.136 |
+| -41.79 | 40.3% | 2.13 | 1.1029 | 3.99% | 0.3091 | 0.136 |
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $1234.88 sits 25% above current price $983.30 for EQIX (32 analysts)

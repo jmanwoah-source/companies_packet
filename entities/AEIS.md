@@ -3,8 +3,8 @@ ticker: AEIS
 name: "Advanced Energy Industries, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -4.05
-quant_composite_score: 47.98
+net_score: 18.11
+quant_composite_score: 59.06
 market_cap: 8379974547.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -17.67
-s5_sv_pct: 42.89
+s5_d30: 6.77
+s5_sv_pct: 49.28
 s5_dtc: 1.77
-s5_pc_vol: 1.225
-s5_em_5d_pct: 10.58
-s5_div: -0.132
+s5_pc_vol: 0.61
+s5_em_5d_pct: 9.21
+s5_div: -0.072
 s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,9 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-- signal/retail_crowded
 - signal/skew_extreme
-wiki_state_hash: ed46e7fc85699ff98ab8966366455508753834eff4d2528d128a36c05c36655f
+wiki_state_hash: cc45dbbdc1f40324ef8903d8c70337a83a12db6c000c78e4383904461774adf8
 ---
 
 # Advanced Energy Industries, Inc. (AEIS)
@@ -43,12 +42,12 @@ wiki_state_hash: ed46e7fc85699ff98ab8966366455508753834eff4d2528d128a36c05c36655
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -4.05 / 47.98 |
+| Net Score / Quant Composite | 18.11 / 59.06 |
 | Market Cap | $8.38B (Sweet Spot $2B-$80B: Yes) |
 | Price | 207.00 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.469 / 0.503 |
+| Bull / Bear Edge | 0.599 / 0.443 |
 
 ## 45-DTE Options Surface
 
@@ -79,16 +78,16 @@ wiki_state_hash: ed46e7fc85699ff98ab8966366455508753834eff4d2528d128a36c05c36655
 | Tribunal Summary | The bear case relies on the opacity of the customer base, as the sliced 10-K contains no Item 8 notes on major customers or concentration, forcing a default assumption of low concentration that may mask hidden dependencies. While the engine signals show a robust financial fortress with an Altman Z of 4.88 and positive gross margin momentum (+38.83 bps QoQ), the lack of backlog or deferred revenue growth evidence (only +6.43% QoQ) in the text prevents confirming the S-curve ramp narrative. The 4.76% YoY share count growth is manageable and not flagged as a dilution kill, but without visible RPO |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MKSI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -17.67 | 42.89% | 1.77 | 1.225 | 10.58% | -0.1319 | 0.0 |
+| 6.77 | 49.28% | 1.77 | 0.6103 | 9.21% | -0.0723 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $383.58 sat 68% above AEIS's price of $227.36 when this signal was computed (12 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $383.58 was 62% above AEIS's $236.24 price on Dec 4 (12 analysts)
+- **[medium] `sentiment_price_divergence`:** AEIS sentiment reads bullish (0.17) while the share price fell 2.4% on Dec 2
 - **[medium] `sentiment_price_divergence`:** AEIS sentiment reads bullish (0.22) while the share price fell 2.4% on Dec 2
-- **[medium] `price_sentiment_divergence`:** AEIS price down 2.4% with lower than average volume (313.48K vs 594.86K average, 0.5x), weak move that may not be sustainable
 <!-- STAGE5_END -->

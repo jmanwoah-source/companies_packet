@@ -3,8 +3,8 @@ ticker: RMBS
 name: "Rambus Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: GOLDEN
-net_score: 78.52
-quant_composite_score: 89.26
+net_score: 87.47
+quant_composite_score: 93.74
 market_cap: 7861917360.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -4.01
-s5_sv_pct: 56.13
+s5_action: "VETO_SQUEEZE"
+s5_d30: 0.17
+s5_sv_pct: 40.44
 s5_dtc: 2.52
-s5_pc_vol: 0.589
-s5_em_5d_pct: 10.45
-s5_div: 0.372
-s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_pc_vol: 0.24
+s5_em_5d_pct: 9.35
+s5_div: 0.352
+s5_wc_mat: null
+s5_updated: "2026-12-04"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,9 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/golden
 - gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: ea402ecbc2349c01ca2ad87a6ef0a0aadf1171452101010f186fb16a9caf078f
+wiki_state_hash: 69c80712b9433ee4591e37a8217c194e6059d195ed1708d36ca3bc6190cd78e2
 ---
 
 # Rambus Inc. (RMBS)
@@ -43,12 +44,12 @@ wiki_state_hash: ea402ecbc2349c01ca2ad87a6ef0a0aadf1171452101010f186fb16a9caf078
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | GOLDEN |
-| Net Score / Quant Composite | 78.52 / 89.26 |
+| Net Score / Quant Composite | 87.47 / 93.74 |
 | Market Cap | $7.86B (Sweet Spot $2B-$80B: Yes) |
 | Price | 73.41 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.900 / 0.000 |
+| Bull / Bear Edge | 1.150 / 0.000 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +65,7 @@ wiki_state_hash: ea402ecbc2349c01ca2ad87a6ef0a0aadf1171452101010f186fb16a9caf078
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-01 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-01 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.58%)
 
 ## Adversarial Red Team
@@ -78,19 +79,18 @@ wiki_state_hash: ea402ecbc2349c01ca2ad87a6ef0a0aadf1171452101010f186fb16a9caf078
 | Tribunal Summary | Thesis holds. Record Q3 execution, fortress balance sheet, and AI tailwinds support CALL. Thin short wing limits upside liquidity but fundamental momentum is strong. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-04)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[ALAB]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 56.13% | 2.52 | 0.5894 | 10.45% | 0.3724 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[ALAB]]
+| 0.17 | 40.44% | 2.52 | 0.2401 | 9.35% | 0.3521 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $140.57 sat 79% above RMBS's price of $78.31 when this signal was computed (7 analysts)
-- **[medium] `options_pc_ratio_extreme`:** RMBS put/call volume ratio reached the 96th percentile of its 1-year range (2.03): put activity is unusually heavy relative to this stock's own history.
-- **[medium] `options_skew_extreme`:** RMBS 25-delta skew steepened to the 95th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `analyst_called_it`:** RMBS rose 22.1% over the 5 sessions to Dec 3. Mehdi Hosseini at Susquehanna raised its price target to $103 on Oct 27, 29 days before the move began. Of the 3 firms that published a price target on RMBS in the 90 days before the move, 1 had revised upward, 1 had revised downward and 1 left targets unchanged.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $140.57 was 67% above RMBS's $84.07 price on Dec 4 (7 analysts)
+- **[medium] `volume_spike_anomaly`:** RMBS shows unusual volume spike: 3.52M vs 1.46M average (2.4x normal), indicating increased interest or potential news catalyst
 
 ### Active Narratives
 - Tesla and Lumentum Shares Surge Amid Analyst Upgrades and Buy Ratings *(sent=0.5454545454545454)*

@@ -3,8 +3,8 @@ ticker: QNT
 name: "Quantinuum Inc. Class A Common Stock"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -43.87
-quant_composite_score: 28.06
+net_score: -26.79
+quant_composite_score: 36.61
 market_cap: 8957742549.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -2.71
-s5_sv_pct: 49.46
+s5_d30: -19.09
+s5_sv_pct: 57.0
 s5_dtc: 1.74
-s5_pc_vol: 0.867
-s5_em_5d_pct: 14.5
-s5_div: -0.028
+s5_pc_vol: 0.46
+s5_em_5d_pct: 15.88
+s5_div: -0.003
 s5_wc_mat: 0.256
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/sympathy_lag
-wiki_state_hash: c02cf6cc6951aa441a85716c6f08c409cda2e8dc4056435f35113f475660fa6a
+wiki_state_hash: ca226177e3bdf9ab1696882a93762f26ee46099046c56f0eedbcdbb06413d24d
 ---
 
 # Quantinuum Inc. Class A Common Stock (QNT)
@@ -42,12 +42,12 @@ wiki_state_hash: c02cf6cc6951aa441a85716c6f08c409cda2e8dc4056435f35113f475660fa6
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -43.87 / 28.06 |
+| Net Score / Quant Composite | -26.79 / 36.61 |
 | Market Cap | $8.96B (Sweet Spot $2B-$80B: Yes) |
 | Price | 34.02 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.300 / 0.700 |
+| Bull / Bear Edge | 0.383 / 0.617 |
 
 ## 45-DTE Options Surface
 
@@ -67,17 +67,17 @@ wiki_state_hash: c02cf6cc6951aa441a85716c6f08c409cda2e8dc4056435f35113f475660fa6
 - Constituent ETFs: QTUM (0.99%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[IONQ]], [[QBTS]], [[QUBT]], [[RGTI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -2.71 | 49.46% | 1.74 | 0.8671 | 14.5% | -0.0275 | 0.256 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[IONQ]], [[QBTS]], [[RGTI]]
+| -19.09 | 57.0% | 1.74 | 0.4597 | 15.88% | -0.0033 | 0.256 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[QBTS]], [[QUBT]]
 
 ### PRO Anomalies
-- **[medium] `volume_spike_anomaly`:** QNT shows unusual volume spike: 6.78M vs 3.17M average (2.1x normal), indicating increased interest or potential news catalyst
-- **[medium] `analyst_target_divergence`:** Analyst mean target $71.15 sat 61% above QNT's price of $43.99 when this signal was computed (13 analysts)
-- **[medium] `sentisense_score_3std_deviation`:** QNT SentiSense Score is significantly above, 3.4 standard deviations above baseline (current: 39.73, baseline: 4.07)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $71.15 was 26% above QNT's $56.15 price on Dec 4 (13 analysts)
+- **[medium] `mentions_3std_deviation`:** QNT Mentions is significantly above, 3.2 standard deviations above baseline (current: 25.00, baseline: 7.93)
+- **[medium] `mention_anomaly`:** QNT experiencing significant mention volume spike: 25 mentions (2.7σ above its recent baseline)
 <!-- STAGE5_END -->

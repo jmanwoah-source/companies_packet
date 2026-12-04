@@ -3,8 +3,8 @@ ticker: YSS
 name: "York Space Systems, Inc."
 pillar: DEFENSE
 tier: WATCHLIST
-net_score: -76.41
-quant_composite_score: 11.8
+net_score: -68.8
+quant_composite_score: 15.6
 market_cap: 582948420.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/watchlist
 - gate/note_convexity
-wiki_state_hash: 6556511a5a2cdbbe11890108427ca0f783fdab4f28228962f743877ab9dca54a
+wiki_state_hash: 01f4c8b4fe68a142630aeec86bd3580636d31eccd64354a1ef3d97c9801f1737
 ---
 
 # York Space Systems, Inc. (YSS)
@@ -32,12 +32,12 @@ wiki_state_hash: 6556511a5a2cdbbe11890108427ca0f783fdab4f28228962f743877ab9dca54
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -76.41 / 11.80 |
+| Net Score / Quant Composite | -68.80 / 15.60 |
 | Market Cap | $582.9M (Sweet Spot $2B-$80B: No) |
 | Price | 4.30 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.090 / 0.945 |
+| Bull / Bear Edge | 0.115 / 0.833 |
 
 ## 45-DTE Options Surface
 

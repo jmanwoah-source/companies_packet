@@ -3,26 +3,26 @@ ticker: RTX
 name: "RTX Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -18.27
-quant_composite_score: 40.86
+net_score: 5.07
+quant_composite_score: 52.54
 market_cap: 267836851200.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 1.41
-s5_sv_pct: 49.88
+s5_d30: 3.54
+s5_sv_pct: 45.87
 s5_dtc: 3.21
-s5_pc_vol: 1.119
-s5_em_5d_pct: 3.37
-s5_div: 0.304
+s5_pc_vol: 0.43
+s5_em_5d_pct: 3.51
+s5_div: 0.008
 s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/nextgen_compute
 - etf/jedi
@@ -35,7 +35,7 @@ tags:
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 418a5b3f8041902ce26f3308cac66d921c825f70fce4f1bc9f48066a3e200f3d
+wiki_state_hash: 09074191df4e85fa20c2172a8d965d6ebf4404ac067696d48f6896b672199f97
 ---
 
 # RTX Corporation (RTX)
@@ -46,39 +46,39 @@ wiki_state_hash: 418a5b3f8041902ce26f3308cac66d921c825f70fce4f1bc9f48066a3e200f3
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -18.27 / 40.86 |
+| Net Score / Quant Composite | 5.07 / 52.54 |
 | Market Cap | $267.84B (Sweet Spot $2B-$80B: No) |
 | Price | 198.48 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.547 / 0.704 |
+| Bull / Bear Edge | 0.583 / 0.540 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.2477 / 0.2850 / 0.869 |
-| Primary 0.45d Spread / OI / DTE | 66.09% / 0 / 50 |
-| 25d Skew Norm / 5d Delta | -0.0460 / -0.1474 |
-| 25d Call Wing (Spread / OI) | 74.32% / 0.0 |
-| 25d Put Wing (Spread / OI) | 125.88% / 0.0 |
-| Risk Note |  | convexity_gate: spread 66.1%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.2695 / 0.2677 / 1.007 |
+| Primary 0.45d Spread / OI / DTE | 35.21% / 0 / 49 |
+| 25d Skew Norm / 5d Delta | 0.0119 / -0.0895 |
+| 25d Call Wing (Spread / OI) | 32.21% / 3.0 |
+| 25d Put Wing (Spread / OI) | 50.46% / 0.0 |
+| Risk Note |  | convexity_gate: spread 35.2%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-26 (days: 53, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (9.89%), QTUM (1.67%), JEDI (0.74%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[BA]], [[LMT]], [[NOC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 1.41 | 49.88% | 3.21 | 1.1189 | 3.37% | 0.3042 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[LMT]], [[NOC]]
+| 3.54 | 45.87% | 3.21 | 0.4297 | 3.51% | 0.0083 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[LMT]]
 
 ### PRO Anomalies
 - **[medium] `options_skew_extreme`:** RTX 25-delta skew flattened to the 3rd percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.

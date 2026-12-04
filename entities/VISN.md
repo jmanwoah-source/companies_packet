@@ -3,8 +3,8 @@ ticker: VISN
 name: "Vistance Networks, Inc."
 pillar: AI_INFRA
 tier: WATCHLIST
-net_score: -76.41
-quant_composite_score: 11.8
+net_score: -68.8
+quant_composite_score: 15.6
 market_cap: 830624931.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 2.14
-s5_sv_pct: 62.46
+s5_d30: 25.2
+s5_sv_pct: 52.54
 s5_dtc: 4.36
-s5_pc_vol: 1.038
-s5_em_5d_pct: 11.82
-s5_div: 0.665
+s5_pc_vol: 0.118
+s5_em_5d_pct: 5.02
+s5_div: 0.7
 s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/ai_infra
 - mcap/small
@@ -30,7 +30,7 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 5dcff39f0f025eb9e708cea7d2802796c4747659ddd960090dbc49e3107f2ffd
+wiki_state_hash: 82c1de3595666ad78dd5ff6e5bf42b3b714698c1753f1208e282d4d726f9e30f
 ---
 
 # Vistance Networks, Inc. (VISN)
@@ -41,12 +41,12 @@ wiki_state_hash: 5dcff39f0f025eb9e708cea7d2802796c4747659ddd960090dbc49e3107f2ff
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -76.41 / 11.80 |
+| Net Score / Quant Composite | -68.80 / 15.60 |
 | Market Cap | $830.6M (Sweet Spot $2B-$80B: No) |
 | Price | 4.08 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.090 / 0.945 |
+| Bull / Bear Edge | 0.115 / 0.833 |
 
 ## 45-DTE Options Surface
 
@@ -66,16 +66,16 @@ wiki_state_hash: 5dcff39f0f025eb9e708cea7d2802796c4747659ddd960090dbc49e3107f2ff
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 2.14 | 62.46% | 4.36 | 1.0377 | 11.82% | 0.665 | 0.0 |
+| 25.2 | 52.54% | 4.36 | 0.1176 | 5.02% | 0.7 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $5.67 sat 33% above VISN's price of $4.25 when this signal was computed (3 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $5.67 was 30% above VISN's $4.35 price on Dec 4 (3 analysts)
+- **[medium] `price_sentiment_divergence`:** VISN price up 2.4% with lower than average volume (5.20M vs 7.33M average, 0.7x), weak move that may not be sustainable
 - **[high] `options_iv_rank_spike`:** VISN implied volatility is at an IV rank of 100 out of 100 for the past year (ATM IV 108%): the options market is pricing unusually large moves versus this stock's own history.
-- **[medium] `price_sentiment_divergence`:** VISN price up 4.6% with significantly lower volume (3.95M vs 8.62M average, 0.5x), weak move that may not be sustainable
 <!-- STAGE5_END -->

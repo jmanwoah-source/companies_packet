@@ -3,8 +3,8 @@ ticker: FLNC
 name: "Fluence Energy, Inc."
 pillar: ENERGY_MATERIALS
 tier: MIRAGE_SHORT
-net_score: -82.98
-quant_composite_score: 8.51
+net_score: -77.69
+quant_composite_score: 11.16
 market_cap: 1042989334.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 17.37
-s5_sv_pct: 57.43
+s5_d30: 30.78
+s5_sv_pct: 52.71
 s5_dtc: 4.97
-s5_pc_vol: 0.465
-s5_em_5d_pct: 13.47
-s5_div: 0.253
+s5_pc_vol: 0.052
+s5_em_5d_pct: 14.78
+s5_div: 0.378
 s5_wc_mat: null
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,7 +31,7 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: c88803090f5d5b056d5c39e90f4d5008bc4795fb8e7ed43818fd054515be319b
+wiki_state_hash: 9bc2eef7e91ea1c55931b0356a25bca8d714de0bd7ab62170399fa2fd9830e8e
 ---
 
 # Fluence Energy, Inc. (FLNC)
@@ -42,12 +42,12 @@ wiki_state_hash: c88803090f5d5b056d5c39e90f4d5008bc4795fb8e7ed43818fd054515be319
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -82.98 / 8.51 |
+| Net Score / Quant Composite | -77.69 / 11.16 |
 | Market Cap | $1.04B (Sweet Spot $2B-$80B: No) |
 | Price | 5.19 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.019 / 1.028 |
+| Bull / Bear Edge | 0.024 / 0.906 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: c88803090f5d5b056d5c39e90f4d5008bc4795fb8e7ed43818fd054515be319
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -10, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-23 (days: -11, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.06%)
 
 ## Adversarial Red Team
@@ -77,16 +77,16 @@ wiki_state_hash: c88803090f5d5b056d5c39e90f4d5008bc4795fb8e7ed43818fd054515be319
 | Tribunal Summary | Interim leadership and zero Piotroski score indicate severe operational fragility. No evidence of turnaround or cash fortress. High distress supports PUT thesis. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 17.37 | 57.43% | 4.97 | 0.465 | 13.47% | 0.2533 | None |
+| 30.78 | 52.71% | 4.97 | 0.0522 | 14.78% | 0.378 | None |
 
 ### PRO Anomalies
+- **[medium] `price_sentiment_divergence`:** FLNC price down 5.1% with lower than average volume (8.02M vs 11.74M average, 0.7x), weak move that may not be sustainable
 - **[high] `sentisense_score_3std_deviation`:** FLNC SentiSense Score is significantly above, 4.3 standard deviations above baseline (current: 30.54, baseline: -18.93)
 - **[high] `company_kpi_trend`:** FLNC: Gross Profit Margin down 18.7 points year over year, Q4 FY2025 to Q4 FY2026 (unfavorable)
-- **[high] `company_kpi_trend`:** FLNC: Contracted Backlog up 67.9% year over year, Q4 FY2025 to Q4 FY2026 (favorable)
 <!-- STAGE5_END -->

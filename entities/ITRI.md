@@ -3,8 +3,8 @@ ticker: ITRI
 name: "Itron, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -47.65
-quant_composite_score: 26.18
+net_score: -31.44
+quant_composite_score: 34.28
 market_cap: 4521130032.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 26.33
-s5_sv_pct: 69.03
+s5_action: "MONITOR"
+s5_d30: 9.1
+s5_sv_pct: 62.96
 s5_dtc: 9.13
-s5_pc_vol: 0.917
-s5_em_5d_pct: 4.74
+s5_pc_vol: 0.32
+s5_em_5d_pct: 4.26
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,10 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 2984bcf1b2f00a4693c4eac68a9373bcf681f2aef2a838f2f0a85069196023d7
+wiki_state_hash: 9b4694121b263fd5290bd5268e48bac59bc47db4965e33a8d7823ba56fed775d
 ---
 
 # Itron, Inc. (ITRI)
@@ -44,12 +42,12 @@ wiki_state_hash: 2984bcf1b2f00a4693c4eac68a9373bcf681f2aef2a838f2f0a85069196023d
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -47.65 / 26.18 |
+| Net Score / Quant Composite | -31.44 / 34.28 |
 | Market Cap | $4.52B (Sweet Spot $2B-$80B: Yes) |
 | Price | 103.08 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.281 / 0.722 |
+| Bull / Bear Edge | 0.359 / 0.636 |
 
 ## 45-DTE Options Surface
 
@@ -69,13 +67,13 @@ wiki_state_hash: 2984bcf1b2f00a4693c4eac68a9373bcf681f2aef2a838f2f0a85069196023d
 - Constituent ETFs: GRID (0.50%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-04)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 26.33 | 69.03% | 9.13 | 0.9175 | 4.74% | None | 0.0 |
+| 9.1 | 62.96% | 9.13 | 0.32 | 4.26% | None | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $128.56 sits 26% above current price $101.39 for ITRI (9 analysts)

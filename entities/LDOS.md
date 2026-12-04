@@ -3,8 +3,8 @@ ticker: LDOS
 name: "Leidos Holdings, Inc."
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 76.22
-quant_composite_score: 88.11
+net_score: 85.96
+quant_composite_score: 92.98
 market_cap: 16076501100.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -10.35
-s5_sv_pct: 49.14
+s5_d30: -4.92
+s5_sv_pct: 46.74
 s5_dtc: 2.64
-s5_pc_vol: 0.079
-s5_em_5d_pct: 5.57
-s5_div: -0.111
-s5_wc_mat: null
-s5_updated: "2026-12-03"
+s5_pc_vol: 0.179
+s5_em_5d_pct: 5.09
+s5_div: -0.068
+s5_wc_mat: 0.0
+s5_updated: "2026-12-04"
 tags:
 - pillar/defense
 - etf/jedi
@@ -31,7 +31,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 9c550652fa4a8d904c8ec0867696f20e999df1b27bcf71039dd1cf9182779be9
+- signal/retail_crowded
+wiki_state_hash: 1214f994b3ecc1c8903ad9fd3e659e964616fe69032f4446f0469cfed03f95e7
 ---
 
 # Leidos Holdings, Inc. (LDOS)
@@ -42,12 +43,12 @@ wiki_state_hash: 9c550652fa4a8d904c8ec0867696f20e999df1b27bcf71039dd1cf9182779be
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 76.22 / 88.11 |
+| Net Score / Quant Composite | 85.96 / 92.98 |
 | Market Cap | $16.08B (Sweet Spot $2B-$80B: Yes) |
 | Price | 131.78 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.877 / 0.026 |
+| Bull / Bear Edge | 1.121 / 0.023 |
 
 ## 45-DTE Options Surface
 
@@ -77,13 +78,13 @@ wiki_state_hash: 9c550652fa4a8d904c8ec0867696f20e999df1b27bcf71039dd1cf9182779be
 | Tribunal Summary | Strong book-to-bill (1.2x) and fortress balance sheet (AltmanZ 3.15) support the call thesis. However, the 30% FCF decline and pending VA contract RFP introduce margin and binary execution risks that temper the bullish conviction for a 30-60 DTE horizon. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CACI]], [[LHX]], [[PSN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -10.35 | 49.14% | 2.64 | 0.0793 | 5.57% | -0.1109 | None |
+| -4.92 | 46.74% | 2.64 | 0.1791 | 5.09% | -0.0676 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `options_pc_ratio_extreme`:** LDOS put/call volume ratio fell to the 5th percentile of its 1-year range (0.08): call activity is unusually dominant relative to this stock's own history.

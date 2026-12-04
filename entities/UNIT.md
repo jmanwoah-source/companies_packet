@@ -3,8 +3,8 @@ ticker: UNIT
 name: "Uniti Group Inc."
 pillar: AI_INFRA
 tier: MIRAGE_SHORT
-net_score: -82.68
-quant_composite_score: 8.66
+net_score: -77.28
+quant_composite_score: 11.36
 market_cap: 976163804.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/mirage_short
 - gate/note_convexity
-wiki_state_hash: f76b26daf0cb01a3946e0703c0f88ce2c31931c4afda79526dd23c508c19b6dd
+wiki_state_hash: 7e19fef5fe3fe37fc6bac62fbe893b9da6f295294898f9af31dc709225be7d99
 ---
 
 # Uniti Group Inc. (UNIT)
@@ -32,12 +32,12 @@ wiki_state_hash: f76b26daf0cb01a3946e0703c0f88ce2c31931c4afda79526dd23c508c19b6d
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -82.68 / 8.66 |
+| Net Score / Quant Composite | -77.28 / 11.36 |
 | Market Cap | $976.2M (Sweet Spot $2B-$80B: No) |
 | Price | 4.02 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.022 / 1.024 |
+| Bull / Bear Edge | 0.029 / 0.902 |
 
 ## 45-DTE Options Surface
 

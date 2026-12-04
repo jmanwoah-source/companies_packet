@@ -3,8 +3,8 @@ ticker: CRSR
 name: "Corsair Gaming, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -45.4
-quant_composite_score: 27.3
+net_score: -28.66
+quant_composite_score: 35.67
 market_cap: 1341067748.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 637f1fb820567a357e10a2e2c8f235d3c51f50b18d818185df4721901205b75d
+wiki_state_hash: 2048ae9b8f42a288404d16591889b269f891ecc62a8ce236e78b8f910a6b66fc
 ---
 
 # Corsair Gaming, Inc. (CRSR)
@@ -31,12 +31,12 @@ wiki_state_hash: 637f1fb820567a357e10a2e2c8f235d3c51f50b18d818185df4721901205b75
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -45.40 / 27.30 |
+| Net Score / Quant Composite | -28.66 / 35.67 |
 | Market Cap | $1.34B (Sweet Spot $2B-$80B: No) |
 | Price | 12.28 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.292 / 0.709 |
+| Bull / Bear Edge | 0.374 / 0.624 |
 
 ## 45-DTE Options Surface
 

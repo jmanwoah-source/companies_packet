@@ -2,9 +2,9 @@
 ticker: DIOD
 name: "Diodes Incorporated"
 pillar: SEMI_SUBSYSTEMS
-tier: NEUTRAL
-net_score: 15.51
-quant_composite_score: 57.75
+tier: EMERGING_EDGE
+net_score: 37.36
+quant_composite_score: 68.68
 market_cap: 3673544508.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -14,26 +14,25 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 33.99
-s5_sv_pct: 39.44
+s5_action: "MONITOR"
+s5_d30: -2.8
+s5_sv_pct: 33.65
 s5_dtc: 3.3
-s5_pc_vol: 0.714
-s5_em_5d_pct: 10.45
-s5_div: 0.225
+s5_pc_vol: 0.318
+s5_em_5d_pct: 9.35
+s5_div: 0.033
 s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/neutral
+- tier/emerging_edge
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 54f01038a45440f21bbbd23b88e729cd1d9eeb9af23cdfe66bf1e3ca59f733d9
+- signal/sympathy_lag
+wiki_state_hash: 1d6e30bee52d190cf3a32836cc8c9f36ee17f88045c65778a8c1b3aa132ff24b
 ---
 
 # Diodes Incorporated (DIOD)
@@ -43,13 +42,13 @@ wiki_state_hash: 54f01038a45440f21bbbd23b88e729cd1d9eeb9af23cdfe66bf1e3ca59f733d
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 15.51 / 57.75 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 37.36 / 68.68 |
 | Market Cap | $3.67B (Sweet Spot $2B-$80B: Yes) |
 | Price | 79.77 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.546 / 0.413 |
+| Bull / Bear Edge | 0.698 / 0.364 |
 
 ## 45-DTE Options Surface
 
@@ -69,16 +68,17 @@ wiki_state_hash: 54f01038a45440f21bbbd23b88e729cd1d9eeb9af23cdfe66bf1e3ca59f733d
 - Constituent ETFs: XSD (2.76%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-04)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ALGM]], [[LFUS]], [[ON]], [[POWI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 33.99 | 39.44% | 3.3 | 0.7143 | 10.45% | 0.225 | 0.0 |
+| -2.8 | 33.65% | 3.3 | 0.3182 | 9.35% | 0.033 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[POWI]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $121.40 sat 44% above DIOD's price of $84.15 when this signal was computed (5 analysts)
-- **[medium] `sentiment_price_divergence`:** DIOD sentiment reads bullish (0.71) while the share price fell 6.9% on Dec 2
-- **[medium] `mention_anomaly`:** DIOD experiencing significant mention volume spike: 17 mentions (2.2σ above its recent baseline)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $121.40 was 37% above DIOD's $88.57 price on Dec 4 (5 analysts)
+- **[medium] `mentions_3std_deviation`:** DIOD Mentions is significantly above, 3.1 standard deviations above baseline (current: 20.00, baseline: 5.85)
+- **[medium] `mention_anomaly`:** DIOD experiencing significant mention volume spike: 20 mentions (2.6σ above its recent baseline)
 <!-- STAGE5_END -->

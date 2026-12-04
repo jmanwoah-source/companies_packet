@@ -3,8 +3,8 @@ ticker: SLAB
 name: "Silicon Laboratories Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -56.05
-quant_composite_score: 21.98
+net_score: -42.02
+quant_composite_score: 28.99
 market_cap: 7389269895.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -16,13 +16,13 @@ pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: -9.54
-s5_sv_pct: 56.65
+s5_sv_pct: 36.73
 s5_dtc: 4.42
-s5_pc_vol: 0.444
-s5_em_5d_pct: 1.52
-s5_div: null
+s5_pc_vol: 0.3
+s5_em_5d_pct: 1.38
+s5_div: -0.0
 s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 46ade1b9172839ad074688daccd3e11b4f88ddd5290c9f9e5d5564c93920d85c
+wiki_state_hash: 57ec492dd47dadd5d40e8c425b17215591752de7c82beedfa1f1f0776873789a
 ---
 
 # Silicon Laboratories Inc. (SLAB)
@@ -41,12 +41,12 @@ wiki_state_hash: 46ade1b9172839ad074688daccd3e11b4f88ddd5290c9f9e5d5564c93920d85
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -56.05 / 21.98 |
+| Net Score / Quant Composite | -42.02 / 28.99 |
 | Market Cap | $7.39B (Sweet Spot $2B-$80B: Yes) |
 | Price | 221.34 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.236 / 0.775 |
+| Bull / Bear Edge | 0.302 / 0.682 |
 
 ## 45-DTE Options Surface
 
@@ -66,13 +66,13 @@ wiki_state_hash: 46ade1b9172839ad074688daccd3e11b4f88ddd5290c9f9e5d5564c93920d85
 - Constituent ETFs: XSD (3.31%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MCHP]], [[ON]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -9.54 | 56.65% | 4.42 | 0.4444 | 1.52% | None | 0.0 |
+| -9.54 | 36.73% | 4.42 | 0.3 | 1.38% | -0.0004 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `short_interest_spike`:** Short interest in SLAB rose 30% to 2.22M shares (6.8% of float, ~4.4 days to cover)

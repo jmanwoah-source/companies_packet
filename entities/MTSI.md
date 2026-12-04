@@ -3,8 +3,8 @@ ticker: MTSI
 name: "MACOM Technology Solutions Holdings, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 48.72
-quant_composite_score: 74.36
+net_score: 65.99
+quant_composite_score: 83.0
 market_cap: 16090833617.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -6.07
-s5_sv_pct: 31.15
+s5_d30: 9.14
+s5_sv_pct: 30.83
 s5_dtc: 1.19
-s5_pc_vol: 1.406
-s5_em_5d_pct: 11.27
-s5_div: 0.058
+s5_pc_vol: 1.579
+s5_em_5d_pct: 9.9
+s5_div: 0.0
 s5_wc_mat: null
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,9 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-- signal/retail_crowded
 - signal/sympathy_lag
-wiki_state_hash: e63693748fb16e8da2ef7ba7f6b251760ea99c0e803ec8e08c12f31aef1fda25
+wiki_state_hash: a52a0d7b82f7a027474a39a1d470c0de0fbb63b2f95a1d1811ced8a2e6850754
 ---
 
 # MACOM Technology Solutions Holdings, Inc. (MTSI)
@@ -43,12 +42,12 @@ wiki_state_hash: e63693748fb16e8da2ef7ba7f6b251760ea99c0e803ec8e08c12f31aef1fda2
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 48.72 / 74.36 |
+| Net Score / Quant Composite | 65.99 / 83.00 |
 | Market Cap | $16.09B (Sweet Spot $2B-$80B: Yes) |
 | Price | 209.55 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.694 / 0.241 |
+| Bull / Bear Edge | 0.886 / 0.212 |
 
 ## 45-DTE Options Surface
 
@@ -80,17 +79,17 @@ wiki_state_hash: e63693748fb16e8da2ef7ba7f6b251760ea99c0e803ec8e08c12f31aef1fda2
 | Tribunal Summary | A=73 B=58 C=95 fin=78 mc=16112732482 kill=0% MODERATE_BULL |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[CRDO]], [[MXL]], [[SMTC]], [[SWKS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -6.07 | 31.15% | 1.19 | 1.4063 | 11.27% | 0.0583 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[SMTC]], [[SWKS]]
+| 9.14 | 30.83% | 1.19 | 1.5792 | 9.9% | 0.0 | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[SWKS]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $322.63 sat 37% above MTSI's price of $234.42 when this signal was computed (16 analysts)
+- **[medium] `analyst_called_it`:** MTSI rose 24.0% over the 5 sessions to Dec 3. Quinn Bolton at Needham raised its price target to $300 on Nov 5, 20 days before the move began. Of the 4 firms that published a price target on MTSI in the 90 days before the move, 1 had revised upward, 2 had revised downward and 1 left targets unchanged.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $322.63 was 30% above MTSI's $247.85 price on Dec 4 (16 analysts)
 - **[medium] `price_sentiment_divergence`:** MTSI price up 6.8% with lower than average volume (1.19M vs 1.53M average, 0.8x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** MTSI price up 4.8% with lower than average volume (851.86K vs 1.70M average, 0.5x), weak move that may not be sustainable
 <!-- STAGE5_END -->

@@ -1,66 +1,71 @@
 ---
 tags:
 - hub/squeeze_veto
-asof: 2026-12-03
+asof: 2026-12-04
 ---
-# Short-Squeeze Veto Radar (2026-12-03)
+# Short-Squeeze Veto Radar (2026-12-04)
 Back to [[SIGNAL_COCKPIT]] | [[HUB_MACRO_REGIME]]
 
 | Ticker | Tier | Net | Conv | d30 | SV% | DTC | P/C Vol | 5d EM | Div | SEC Mat |
 |---|---|---:|---|---:|---:|---:|---:|---:|---:|---:|
-| [[CRWV]] | MIRAGE_SHORT | -86.4 | CHEAP_CONVEXITY | 64.29 | 53.48% | 1.15 | 1.168 | 13.47% | -0.0132 | None |
-| [[SNDK]] | GOLDEN | 85.4 | CHEAP_CONVEXITY | 29.24 | 45.2% | 1.0 | 0.4108 | 13.2% | 0.1298 | None |
-| [[CBRS]] | MIRAGE_SHORT | -85.2 | CHEAP_CONVEXITY | 29.68 | 51.72% | 1.79 | 0.4938 | 13.06% | -0.2404 | None |
-| [[AEHR]] | GOLDEN | 84.2 | CHEAP_CONVEXITY | 1.06 | 58.47% | 1.39 | 0.6452 | 14.98% | 0.2196 | 0.0 |
-| [[WOLF]] | MIRAGE_SHORT | -83.9 | CHEAP_CONVEXITY | 16.33 | 43.07% | 9.72 | 0.5556 | 13.81% | 0.2687 | None |
-| [[QBTS]] | GOLDEN | 83.5 | CHEAP_CONVEXITY | 35.55 | 46.92% | 5.24 | 0.2975 | 12.23% | 0.0152 | None |
-| [[IONQ]] | MIRAGE_SHORT | -83.3 | CHEAP_CONVEXITY | 20.64 | 48.13% | 2.15 | 0.3647 | 11.96% | -0.2572 | 0.0 |
-| [[FLNC]] | MIRAGE_SHORT | -83.0 | NO_DATA | 17.37 | 57.43% | 4.97 | 0.465 | 13.47% | 0.2533 | None |
-| [[APLD]] | MIRAGE_SHORT | -80.7 | CHEAP_CONVEXITY | 13.94 | 46.2% | 2.33 | 0.5178 | 12.78% | 0.0308 | 0.0 |
-| [[FCEL]] | WATCHLIST | -79.8 | CHEAP_CONVEXITY | 42.21 | 56.04% | 4.4 | 0.1395 | 16.01% | 0.1183 | None |
-| [[VECO]] | WATCHLIST | -79.5 | NO_DATA | 20.02 | 74.38% | 4.6 | 0.0 | 11.55% | -0.1167 | None |
-| [[MP]] | WATCHLIST | -79.4 | CHEAP_CONVEXITY | 22.53 | 48.26% | 4.79 | 0.2419 | 9.07% | 0.0608 | None |
-| [[LUNR]] | WATCHLIST | -78.7 | NEUTRAL | 15.04 | 37.97% | 3.09 | 0.5916 | 12.99% | 0.3187 | 0.0 |
-| [[ENS]] | EMERGING_EDGE | 78.5 | NO_DATA | 0.0 | 66.18% | 3.36 | 0.3333 | 6.46% | 0.3913 | None |
-| [[AVAV]] | WATCHLIST | -76.9 | CHEAP_CONVEXITY | 20.13 | 51.75% | 3.93 | 0.0548 | 11.62% | -0.2764 | 0.0 |
-| [[NTNX]] | EMERGING_EDGE | 76.7 | NO_DATA | 0.0 | 44.13% | 4.81 | 0.8352 | 6.6% | 0.2096 | None |
-| [[VISN]] | WATCHLIST | -76.4 | NO_DATA | 2.14 | 62.46% | 4.36 | 1.0377 | 11.82% | 0.665 | 0.0 |
-| [[QUBT]] | EMERGING_EDGE | 75.8 | CHEAP_CONVEXITY | 4.12 | 56.13% | 7.8 | 0.1424 | 19.65% | 0.2342 | None |
-| [[NET]] | WATCHLIST | -75.0 | CHEAP_CONVEXITY | 24.48 | 55.51% | 1.72 | 0.9579 | 9.07% | -0.2217 | 0.216 |
-| [[RDNT]] | WATCHLIST | -73.9 | NO_DATA | 10.96 | 41.06% | 8.92 | 1.1247 | 5.29% | 0.3241 | 0.986 |
-| [[QMCO]] | WATCHLIST | -71.2 | NO_DATA | 1.2 | 29.65% | 3.27 | 1.0571 | 19.24% | None | None |
-| [[RDW]] | WATCHLIST | -70.8 | CHEAP_CONVEXITY | 34.04 | 45.64% | 3.0 | 1.6097 | 11.62% | 0.0367 | None |
-| [[NOVT]] | WATCHLIST | -68.1 | NO_DATA | 0.0 | 53.61% | 7.94 | 1.3333 | 7.91% | None | 0.0 |
-| [[SNOW]] | WATCHLIST | -63.3 | CHEAP_CONVEXITY | 27.23 | 59.8% | 3.66 | 0.8744 | 10.24% | -0.1309 | 0.154 |
-| [[SIMO]] | EMERGING_EDGE | 59.3 | NO_DATA | 13.56 | 45.96% | 1.22 | 2.2275 | 11.82% | -0.0556 | None |
-| [[HONA]] | EMERGING_EDGE | 57.7 | NO_DATA | 16.28 | 42.25% | 2.8 | 0.0414 | 5.78% | -0.0174 | 0.0 |
-| [[ARM]] | EMERGING_EDGE | 55.7 | CHEAP_CONVEXITY | 1.17 | 47.48% | 2.58 | 1.0628 | 10.1% | 0.1143 | None |
-| [[LEU]] | NEUTRAL | -54.7 | NO_DATA | 13.9 | 55.31% | 6.13 | 0.6925 | 12.78% | None | 0.0 |
-| [[IOT]] | EMERGING_EDGE | 53.1 | RICH_VOL | 22.8 | 56.2% | 9.09 | 0.6634 | 10.45% | 0.2531 | None |
-| [[KLIC]] | NEUTRAL | -52.4 | NO_DATA | 32.11 | 47.33% | 2.86 | 1.5 | 10.45% | 0.0778 | 0.721 |
-| [[ALGM]] | EMERGING_EDGE | 51.5 | NO_DATA | 4.01 | 43.74% | 3.66 | 0.0368 | 9.55% | 0.3406 | None |
-| [[DE]] | NEUTRAL | -51.2 | CHEAP_CONVEXITY | 78.9 | 46.41% | 4.29 | 1.1091 | 4.33% | -0.1803 | 0.0 |
-| [[ACLS]] | NEUTRAL | -50.7 | NO_DATA | 14.63 | 63.96% | 2.59 | 0.8333 | 9.69% | 0.0577 | 0.0 |
-| [[VRT]] | EMERGING_EDGE | 50.0 | CHEAP_CONVEXITY | 20.58 | 46.06% | 1.44 | 1.1806 | 8.94% | -0.0746 | 0.0 |
-| [[ITRI]] | NEUTRAL | -47.6 | NO_DATA | 26.33 | 69.03% | 9.13 | 0.9175 | 4.74% | None | 0.0 |
-| [[BETA]] | NEUTRAL | -45.4 | NO_DATA | 13.18 | 54.88% | 4.68 | 4.0826 | 10.24% | 0.5833 | None |
-| [[NVT]] | EMERGING_EDGE | 45.0 | NO_DATA | 14.96 | 46.33% | 1.78 | 1.1916 | 8.32% | 0.2187 | None |
-| [[HPE]] | EMERGING_EDGE | 42.2 | CHEAP_CONVEXITY | 54.09 | 42.49% | 2.93 | 0.4291 | 8.32% | 0.2524 | 0.0 |
-| [[ACHR]] | EMERGING_EDGE | 41.9 | CHEAP_CONVEXITY | 14.45 | 50.35% | 4.19 | 0.1386 | 12.03% | -0.4652 | 0.0 |
-| [[IRDM]] | EMERGING_EDGE | 40.4 | NO_DATA | 5.53 | 37.92% | 3.86 | 1.2667 | 7.29% | 0.7018 | None |
-| [[BDC]] | NEUTRAL | -35.8 | NO_DATA | 22.23 | 76.01% | 7.77 | 0.0526 | 7.08% | None | 0.0 |
-| [[ASTS]] | NEUTRAL | -34.9 | CHEAP_CONVEXITY | 47.98 | 63.24% | 3.56 | 0.7907 | 13.95% | 0.0808 | None |
-| [[SWKS]] | NEUTRAL | -32.1 | NO_DATA | 33.06 | 77.89% | 4.54 | 0.5985 | 7.77% | 0.0121 | 0.714 |
-| [[RKLB]] | NEUTRAL | 31.4 | CHEAP_CONVEXITY | 13.14 | 46.33% | 2.09 | 0.7366 | 10.52% | 0.2217 | 0.83 |
-| [[AXON]] | NEUTRAL | -27.0 | CHEAP_CONVEXITY | 22.31 | 59.2% | 2.36 | 1.6527 | 8.25% | 0.0654 | 0.0 |
-| [[INFQ]] | NEUTRAL | 25.6 | CHEAP_CONVEXITY | 4.91 | 37.42% | 4.58 | 0.163 | 14.02% | 0.3341 | 0.0 |
-| [[MTZ]] | NEUTRAL | 24.1 | NO_DATA | 24.6 | 65.13% | 2.31 | 0.38 | 9.42% | 0.2275 | None |
-| [[ALM]] | NEUTRAL | -22.8 | NO_DATA | 0.0 | 48.59% | 4.62 | 0.0724 | 11.2% | 0.7 | None |
-| [[COHU]] | NEUTRAL | -21.6 | NO_DATA | 6.15 | 48.2% | 5.71 | 5.3962 | 12.3% | 0.4958 | None |
-| [[RTX]] | NEUTRAL | -18.3 | CHEAP_CONVEXITY | 1.41 | 49.88% | 3.21 | 1.1189 | 3.37% | 0.3042 | 0.0 |
-| [[DIOD]] | NEUTRAL | 15.5 | NO_DATA | 33.99 | 39.44% | 3.3 | 0.7143 | 10.45% | 0.225 | 0.0 |
-| [[GEV]] | NEUTRAL | -13.0 | CHEAP_CONVEXITY | 31.09 | 48.96% | 1.99 | 1.0596 | 7.15% | -0.052 | 0.0 |
-| [[KTOS]] | NEUTRAL | 10.6 | CHEAP_CONVEXITY | 6.34 | 50.12% | 1.69 | 0.6021 | 9.07% | 0.4045 | 0.0 |
-| [[IBM]] | NEUTRAL | -8.8 | NEUTRAL | 14.59 | 48.36% | 4.71 | 0.2997 | 4.47% | -0.0482 | 0.0 |
-| [[DELL]] | NEUTRAL | -5.7 | CHEAP_CONVEXITY | 48.22 | 54.7% | 1.19 | 0.6449 | 9.76% | -0.097 | 0.0 |
-| [[RGTI]] | NEUTRAL | 3.7 | CHEAP_CONVEXITY | 26.25 | 62.46% | 3.53 | 0.2199 | 12.03% | 0.0703 | 0.752 |
+| [[SNDK]] | GOLDEN | 93.6 | CHEAP_CONVEXITY | 70.1 | 45.27% | 1.0 | 0.5187 | 13.75% | 0.1686 | None |
+| [[QBTS]] | GOLDEN | 93.5 | CHEAP_CONVEXITY | 16.42 | 62.42% | 5.24 | 0.1488 | 15.39% | -0.0059 | None |
+| [[HWM]] | GOLDEN | 91.6 | CHEAP_CONVEXITY | 21.28 | 41.95% | 2.73 | 0.2058 | 4.88% | -0.3422 | None |
+| [[CRUS]] | EMERGING_EDGE | 87.5 | NO_DATA | 13.81 | 59.05% | 4.26 | 1.1959 | 5.36% | 0.0885 | None |
+| [[ENS]] | EMERGING_EDGE | 87.5 | NO_DATA | 7.71 | 59.38% | 3.36 | 0.7368 | 5.98% | 0.4625 | 0.945 |
+| [[RMBS]] | GOLDEN | 87.5 | NO_DATA | 0.17 | 40.44% | 2.52 | 0.2401 | 9.35% | 0.3521 | None |
+| [[QUBT]] | EMERGING_EDGE | 87.2 | CHEAP_CONVEXITY | 15.86 | 53.11% | 7.8 | 0.1174 | 13.26% | 0.2378 | None |
+| [[NTNX]] | EMERGING_EDGE | 87.0 | NO_DATA | 13.56 | 61.74% | 4.81 | 0.2144 | 5.57% | 0.3769 | None |
+| [[NDSN]] | EMERGING_EDGE | 86.6 | NO_DATA | 22.65 | 72.9% | 4.4 | 0.0 | 3.99% | -0.0364 | 0.0 |
+| [[CRWV]] | MIRAGE_SHORT | -86.0 | CHEAP_CONVEXITY | 27.55 | 46.34% | 1.15 | 0.6851 | 13.13% | -0.0532 | None |
+| [[PRIM]] | EMERGING_EDGE | 83.4 | NO_DATA | 25.27 | 41.39% | 2.61 | 0.35 | 9.55% | None | 0.28 |
+| [[POWI]] | EMERGING_EDGE | 83.1 | NO_DATA | 13.68 | 72.34% | 5.12 | 0.375 | 9.35% | 0.0583 | 0.0 |
+| [[HIMX]] | EMERGING_EDGE | 81.9 | NO_DATA | 23.62 | 59.74% | 1.92 | 0.471 | 13.54% | None | None |
+| [[PLAB]] | EMERGING_EDGE | 80.5 | NO_DATA | 26.25 | 55.89% | 4.4 | 0.4784 | 9.76% | 0.2603 | 0.0 |
+| [[CBRS]] | MIRAGE_SHORT | -78.5 | CHEAP_CONVEXITY | 22.4 | 47.62% | 1.79 | 0.3386 | 13.06% | -0.234 | None |
+| [[FLNC]] | MIRAGE_SHORT | -77.7 | NO_DATA | 30.78 | 52.71% | 4.97 | 0.0522 | 14.78% | 0.378 | None |
+| [[ARM]] | EMERGING_EDGE | 76.8 | CHEAP_CONVEXITY | 21.27 | 58.74% | 2.58 | 2.319 | 10.45% | -0.1028 | None |
+| [[SEDG]] | MIRAGE_SHORT | -73.8 | CHEAP_CONVEXITY | 30.05 | 49.99% | 3.52 | 0.5922 | 11.62% | 0.1219 | None |
+| [[XPEV]] | WATCHLIST | -73.3 | CHEAP_CONVEXITY | 8.09 | 46.09% | 5.11 | 0.2199 | 7.91% | 0.0027 | None |
+| [[BE]] | EMERGING_EDGE | 72.9 | CHEAP_CONVEXITY | 1.33 | 56.52% | 1.08 | 0.6168 | 11.96% | 0.0405 | 0.0 |
+| [[HONA]] | EMERGING_EDGE | 72.9 | NO_DATA | 17.43 | 57.71% | 2.8 | 0.1888 | 5.23% | -0.017 | 0.0 |
+| [[HPE]] | EMERGING_EDGE | 71.3 | CHEAP_CONVEXITY | 33.5 | 63.48% | 2.93 | 0.3255 | 8.39% | 0.0375 | 0.0 |
+| [[LUNR]] | WATCHLIST | -71.1 | CHEAP_CONVEXITY | 16.23 | 41.95% | 3.09 | 0.3213 | 12.92% | 0.3878 | 0.0 |
+| [[HON]] | EMERGING_EDGE | 70.2 | CHEAP_CONVEXITY | 14.88 | 49.34% | 2.98 | 0.6133 | 3.78% | -0.0493 | 0.0 |
+| [[FCEL]] | WATCHLIST | -69.4 | CHEAP_CONVEXITY | 33.59 | 48.42% | 4.4 | 0.2172 | 16.84% | 0.0781 | None |
+| [[VISN]] | WATCHLIST | -68.8 | NO_DATA | 25.2 | 52.54% | 4.36 | 0.1176 | 5.02% | 0.7 | 0.0 |
+| [[ALGM]] | EMERGING_EDGE | 68.2 | NO_DATA | 9.1 | 43.66% | 3.66 | 0.0145 | 9.69% | 0.2728 | None |
+| [[VSAT]] | WATCHLIST | -65.5 | NO_DATA | 20.33 | 50.26% | 4.73 | 0.0193 | 11.75% | 0.1 | 0.0 |
+| [[QCOM]] | WATCHLIST | -65.0 | CHEAP_CONVEXITY | 49.98 | 47.21% | 2.22 | 1.5687 | 6.81% | 0.0549 | 0.706 |
+| [[BABA]] | EMERGING_EDGE | 63.1 | NEUTRAL | 15.94 | 45.04% | 3.14 | 2.918 | 6.05% | 0.0524 | None |
+| [[IOT]] | EMERGING_EDGE | 62.1 | RICH_VOL | 23.83 | 45.21% | 9.09 | 1.2519 | 11.75% | 0.0283 | None |
+| [[ESTC]] | EMERGING_EDGE | 61.8 | NO_DATA | 16.84 | 50.0% | 2.63 | 0.0425 | 6.6% | -0.1643 | 0.0 |
+| [[LMT]] | EMERGING_EDGE | 61.0 | NEUTRAL | 41.03 | 60.6% | 2.04 | 0.3623 | 3.92% | -0.1071 | 0.0 |
+| [[RKLB]] | EMERGING_EDGE | 59.9 | CHEAP_CONVEXITY | 5.72 | 50.12% | 2.09 | 0.8397 | 10.65% | 0.1173 | 0.83 |
+| [[MRCY]] | EMERGING_EDGE | 55.1 | NO_DATA | 36.05 | 57.14% | 5.35 | 0.1793 | 7.15% | None | 0.0 |
+| [[RDW]] | NEUTRAL | -54.5 | CHEAP_CONVEXITY | 17.58 | 44.73% | 3.0 | 0.6083 | 11.41% | 0.0304 | None |
+| [[PI]] | NEUTRAL | -54.3 | NO_DATA | 32.73 | 56.83% | 7.08 | 0.2304 | 8.25% | 0.2683 | 0.027 |
+| [[KLIC]] | NEUTRAL | -48.4 | NO_DATA | 32.11 | 41.36% | 2.86 | 0.8143 | 8.59% | 0.1 | 0.721 |
+| [[MTZ]] | EMERGING_EDGE | 45.3 | NO_DATA | 0.73 | 67.68% | 2.31 | 0.5907 | 8.52% | 0.2229 | None |
+| [[LSCC]] | NEUTRAL | -44.5 | NO_DATA | 29.72 | 45.57% | 2.16 | 0.4332 | 9.97% | -0.1024 | None |
+| [[TXN]] | EMERGING_EDGE | 40.7 | CHEAP_CONVEXITY | 15.86 | 44.51% | 2.65 | 0.3108 | 6.19% | -0.0184 | 0.0 |
+| [[INFQ]] | EMERGING_EDGE | 36.6 | CHEAP_CONVEXITY | 34.18 | 54.48% | 4.58 | 0.0782 | 14.91% | 0.3018 | 0.0 |
+| [[VIAV]] | NEUTRAL | -34.2 | NO_DATA | 22.5 | 45.2% | 1.41 | 0.6241 | 10.1% | 0.0922 | 0.651 |
+| [[ON]] | NEUTRAL | 32.6 | CHEAP_CONVEXITY | 5.53 | 45.23% | 2.36 | 0.8744 | 8.87% | 0.3226 | 0.582 |
+| [[SMR]] | NEUTRAL | 32.0 | CHEAP_CONVEXITY | 28.13 | 39.49% | 2.88 | 0.247 | 14.09% | -0.1689 | 0.0 |
+| [[DE]] | NEUTRAL | -31.4 | CHEAP_CONVEXITY | 50.3 | 68.03% | 4.29 | 0.9291 | 4.26% | -0.006 | 0.0 |
+| [[DELL]] | NEUTRAL | 30.8 | CHEAP_CONVEXITY | 44.23 | 48.57% | 1.19 | 0.6157 | 9.76% | -0.0026 | 0.0 |
+| [[PL]] | NEUTRAL | -29.9 | NEUTRAL | 20.5 | 54.25% | 4.55 | 0.2811 | 14.85% | -0.0506 | 0.182 |
+| [[RGTI]] | NEUTRAL | 23.0 | NEUTRAL | 1.53 | 66.1% | 3.53 | 0.324 | 14.3% | 0.1614 | 0.752 |
+| [[NBIS]] | NEUTRAL | 18.4 | CHEAP_CONVEXITY | 39.81 | 50.0% | 1.72 | 0.6922 | 14.64% | 0.1352 | None |
+| [[BDC]] | NEUTRAL | -17.1 | NO_DATA | 23.99 | 54.13% | 7.77 | 0.2304 | 6.67% | -0.1944 | 0.0 |
+| [[TRMB]] | NEUTRAL | -17.1 | NO_DATA | 19.9 | 37.71% | 2.69 | 0.0088 | 3.58% | -0.14 | 0.0 |
+| [[ASTS]] | NEUTRAL | -16.3 | CHEAP_CONVEXITY | 16.4 | 61.44% | 3.56 | 1.2848 | 14.36% | 0.0374 | None |
+| [[GNRC]] | NEUTRAL | -15.1 | CHEAP_CONVEXITY | 15.06 | 48.53% | 2.56 | 0.4863 | 7.77% | -0.0162 | 0.0 |
+| [[SWKS]] | NEUTRAL | -12.7 | NO_DATA | 24.34 | 76.58% | 4.54 | 0.3199 | 6.94% | -0.1339 | 0.714 |
+| [[NOK]] | NEUTRAL | -9.5 | CHEAP_CONVEXITY | 3.78 | 56.5% | 1.4 | 0.3421 | 7.36% | -0.0021 | None |
+| [[RTX]] | NEUTRAL | 5.1 | NEUTRAL | 3.54 | 45.87% | 3.21 | 0.4297 | 3.51% | 0.0083 | 0.0 |
+| [[FPS]] | NEUTRAL | -3.2 | CHEAP_CONVEXITY | 10.95 | 46.01% | 1.38 | 1.2379 | 11.55% | 0.2377 | None |
+| [[AXON]] | NEUTRAL | -3.0 | CHEAP_CONVEXITY | 36.01 | 51.22% | 2.36 | 0.9686 | 8.66% | -0.1311 | 0.0 |
+| [[ALM]] | NEUTRAL | -2.0 | NO_DATA | 0.0 | 35.74% | 4.62 | 0.2098 | 11.89% | 0.4958 | None |
+| [[COHU]] | NEUTRAL | -0.8 | NO_DATA | 11.68 | 54.38% | 5.71 | 0.6316 | 11.2% | 0.49 | None |

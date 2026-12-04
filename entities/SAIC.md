@@ -3,11 +3,11 @@ ticker: SAIC
 name: "Science Applications International Corporation"
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 53.7
-quant_composite_score: 76.85
+net_score: 77.27
+quant_composite_score: 88.64
 market_cap: 6335760365.0
 execution_sweet_spot: true
-options_gate: "NOTE_EARNINGS"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
@@ -21,8 +21,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
-- gate/note_earnings
-wiki_state_hash: 8fe3b1b4664c2d9782a3b418a422937374c4beabcfb12c078e7a92eaefc4b77b
+- gate/note_convexity
+wiki_state_hash: 0dbebb041c2064eb626924ea9f9d872ebac81db6400ce28ab6ab271cc24c4d2e
 ---
 
 # Science Applications International Corporation (SAIC)
@@ -33,12 +33,12 @@ wiki_state_hash: 8fe3b1b4664c2d9782a3b418a422937374c4beabcfb12c078e7a92eaefc4b77
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 53.70 / 76.85 |
+| Net Score / Quant Composite | 77.27 / 88.64 |
 | Market Cap | $6.34B (Sweet Spot $2B-$80B: Yes) |
 | Price | 151.22 |
-| Options Gate / Structure | NOTE_EARNINGS / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.720 / 0.210 |
+| Bull / Bear Edge | 1.058 / 0.185 |
 
 ## 45-DTE Options Surface
 
@@ -54,7 +54,7 @@ wiki_state_hash: 8fe3b1b4664c2d9782a3b418a422937374c4beabcfb12c078e7a92eaefc4b77
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: 0, tag: EARNINGS_BINARY_AVOID)
+- Earnings: 2026-12-03 (days: -1, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: JEDI (1.57%)
 
 ## Adversarial Red Team

@@ -3,8 +3,8 @@ ticker: BKSY
 name: "BlackSky Technology Inc."
 pillar: DEFENSE
 tier: WATCHLIST
-net_score: -73.91
-quant_composite_score: 13.04
+net_score: -65.45
+quant_composite_score: 17.28
 market_cap: 715169719.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
 - mcap/small
 - tier/watchlist
 - gate/note_convexity
-wiki_state_hash: 85a8cef5e35fe35806828132f50db5cc4f06e124dd3f500bb7b5c78b2d6d5aa3
+wiki_state_hash: 3960e4d23082c95cc71e6481743fe9689f60ec8fbc0d2546c356a0cfe1bd776c
 ---
 
 # BlackSky Technology Inc. (BKSY)
@@ -33,12 +33,12 @@ wiki_state_hash: 85a8cef5e35fe35806828132f50db5cc4f06e124dd3f500bb7b5c78b2d6d5aa
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -73.91 / 13.04 |
+| Net Score / Quant Composite | -65.45 / 17.28 |
 | Market Cap | $715.2M (Sweet Spot $2B-$80B: No) |
 | Price | 17.40 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.113 / 0.919 |
+| Bull / Bear Edge | 0.144 / 0.809 |
 
 ## 45-DTE Options Surface
 

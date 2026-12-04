@@ -2,9 +2,9 @@
 ticker: AOSL
 name: "Alpha and Omega Semiconductor Limited"
 pillar: SEMI_SUBSYSTEMS
-tier: WATCHLIST
-net_score: -67.6
-quant_composite_score: 16.2
+tier: NEUTRAL
+net_score: -57.04
+quant_composite_score: 21.48
 market_cap: 756647424.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -19,9 +19,9 @@ tags:
 - pillar/semi_subsystems
 - etf/xsd
 - mcap/small
-- tier/watchlist
+- tier/neutral
 - gate/note_convexity
-wiki_state_hash: bc16449519b24316df1117cff23953f73167d2b99f6b5b8cdb00057eea0e8862
+wiki_state_hash: 0f3b7d524cfb10c19e4d59a4ed3a942c3a9cb71c9c7e8e9b9ab730a0c450ac69
 ---
 
 # Alpha and Omega Semiconductor Limited (AOSL)
@@ -31,13 +31,13 @@ wiki_state_hash: bc16449519b24316df1117cff23953f73167d2b99f6b5b8cdb00057eea0e886
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -67.60 / 16.20 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -57.04 / 21.48 |
 | Market Cap | $756.6M (Sweet Spot $2B-$80B: No) |
 | Price | 24.96 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.162 / 0.861 |
+| Bull / Bear Edge | 0.207 / 0.758 |
 
 ## 45-DTE Options Surface
 

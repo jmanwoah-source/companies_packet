@@ -3,8 +3,8 @@ ticker: AIP
 name: "Arteris, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: WATCHLIST
-net_score: -71.48
-quant_composite_score: 14.26
+net_score: -62.19
+quant_composite_score: 18.9
 market_cap: 890355263.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/watchlist
 - gate/note_convexity
-wiki_state_hash: 39c854a0abd0dfff774297734e24b42b3ebd657c8827653c525c9a343c60b594
+wiki_state_hash: ed4dec711814fbd852910bf9741fde92eadb156e377e96e79dceab1adbbc8251
 ---
 
 # Arteris, Inc. (AIP)
@@ -31,12 +31,12 @@ wiki_state_hash: 39c854a0abd0dfff774297734e24b42b3ebd657c8827653c525c9a343c60b59
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -71.48 / 14.26 |
+| Net Score / Quant Composite | -62.19 / 18.90 |
 | Market Cap | $890.4M (Sweet Spot $2B-$80B: No) |
 | Price | 17.93 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.133 / 0.895 |
+| Bull / Bear Edge | 0.170 / 0.789 |
 
 ## 45-DTE Options Surface
 

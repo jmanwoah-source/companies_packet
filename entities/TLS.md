@@ -3,8 +3,8 @@ ticker: TLS
 name: "Telos Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -30.74
-quant_composite_score: 34.63
+net_score: -11.13
+quant_composite_score: 44.43
 market_cap: 631648470.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -16,20 +16,20 @@ pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: 5.53
-s5_sv_pct: 45.09
+s5_sv_pct: 29.05
 s5_dtc: 1.14
-s5_pc_vol: 0.571
-s5_em_5d_pct: 11.07
+s5_pc_vol: 0.048
+s5_em_5d_pct: 11.2
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/defense
 - etf/jedi
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 775353d5ae707bdb14c7cb16c5127abe20dbf1ffb68f602ac3db30f2482a8466
+wiki_state_hash: d1861b2f91621539ebabcb69178aafe62a19df51e041bb9ae35820e2ffa3c934
 ---
 
 # Telos Corporation (TLS)
@@ -40,12 +40,12 @@ wiki_state_hash: 775353d5ae707bdb14c7cb16c5127abe20dbf1ffb68f602ac3db30f2482a846
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -30.74 / 34.63 |
+| Net Score / Quant Composite | -11.13 / 44.43 |
 | Market Cap | $631.6M (Sweet Spot $2B-$80B: No) |
 | Price | 8.59 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.360 / 0.630 |
+| Bull / Bear Edge | 0.460 / 0.555 |
 
 ## 45-DTE Options Surface
 
@@ -65,13 +65,13 @@ wiki_state_hash: 775353d5ae707bdb14c7cb16c5127abe20dbf1ffb68f602ac3db30f2482a846
 - Constituent ETFs: JEDI (1.53%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CACI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.53 | 45.09% | 1.14 | 0.5714 | 11.07% | None | None |
+| 5.53 | 29.05% | 1.14 | 0.0483 | 11.2% | None | None |
 
 ### PRO Anomalies
 - **[medium] `price_sentiment_divergence`:** TLS price up 8.3% with significantly lower volume (702.18K vs 1.61M average, 0.4x), weak move that may not be sustainable

@@ -2,9 +2,9 @@
 ticker: OCTV
 name: "Octave Intelligence plc"
 pillar: PHYSICAL_AI_ROBOTICS
-tier: GOLDEN
-net_score: 78.52
-quant_composite_score: 89.26
+tier: EMERGING_EDGE
+net_score: 87.47
+quant_composite_score: 93.74
 market_cap: 5935159426.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -20,9 +20,9 @@ tags:
 - etf/robo
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/golden
+- tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: cf152e8f8662bc52ef92bf7d8879d76b4980aa46ccb858907dd53c385ae010a5
+wiki_state_hash: 76718dc02331de554537a97065aebf582b1af6a1da829a5f7a6dfc19217e3009
 ---
 
 # Octave Intelligence plc (OCTV)
@@ -32,13 +32,13 @@ wiki_state_hash: cf152e8f8662bc52ef92bf7d8879d76b4980aa46ccb858907dd53c385ae010a
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
-| Tier | GOLDEN |
-| Net Score / Quant Composite | 78.52 / 89.26 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 87.47 / 93.74 |
 | Market Cap | $5.94B (Sweet Spot $2B-$80B: Yes) |
 | Price | 22.11 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.900 / 0.000 |
+| Bull / Bear Edge | 1.150 / 0.000 |
 
 ## 45-DTE Options Surface
 

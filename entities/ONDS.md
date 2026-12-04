@@ -3,8 +3,8 @@ ticker: ONDS
 name: "Ondas Holdings Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -3.97
-quant_composite_score: 48.01
+net_score: 10.12
+quant_composite_score: 55.06
 market_cap: 2424912200.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -11.28
-s5_sv_pct: 43.39
+s5_d30: -6.82
+s5_sv_pct: 41.95
 s5_dtc: 5.04
-s5_pc_vol: 0.398
-s5_em_5d_pct: 10.38
-s5_div: 0.091
+s5_pc_vol: 0.197
+s5_em_5d_pct: 12.1
+s5_div: 0.013
 s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/physical_ai_robotics
 - etf/jedi
@@ -31,8 +31,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- signal/sympathy_lag
-wiki_state_hash: e29ff194aaa307bd4d9b1df96e72a7fec64c1864f17e91b1765057d17a97326f
+wiki_state_hash: f68ab2998b43c5352933f2be1f94e71fc21b81f1125a7b0d302f09976f8d5bcf
 ---
 
 # Ondas Holdings Inc. (ONDS)
@@ -43,24 +42,24 @@ wiki_state_hash: e29ff194aaa307bd4d9b1df96e72a7fec64c1864f17e91b1765057d17a97326
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -3.97 / 48.01 |
+| Net Score / Quant Composite | 10.12 / 55.06 |
 | Market Cap | $2.42B (Sweet Spot $2B-$80B: Yes) |
 | Price | 4.10 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.605 / 0.639 |
+| Bull / Bear Edge | 0.649 / 0.563 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7441 / 1.2680 / 0.587 |
-| Primary 0.45d Spread / OI / DTE | 73.33% / 0 / 50 |
-| 25d Skew Norm / 5d Delta | -0.0097 / -0.0878 |
-| 25d Call Wing (Spread / OI) | 165.71% / 0.0 |
-| 25d Put Wing (Spread / OI) | 136.00% / 0.0 |
-| Risk Note |  | convexity_gate: spread 73.3%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7631 / 1.2413 / 0.615 |
+| Primary 0.45d Spread / OI / DTE | 46.51% / 2 / 49 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 171.43% / 0.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 46.5%; OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -78,17 +77,16 @@ wiki_state_hash: e29ff194aaa307bd4d9b1df96e72a7fec64c1864f17e91b1765057d17a97326
 | Tribunal Summary | Ondas is a classic dilution trap where the equity base has exploded by over 230% YoY to fund a business that remains deeply unprofitable with a $368M accumulated deficit. While revenue grew 605% due to acquisitions, the quality of this growth is poor: gross margins are declining quarter-over-quarter, and G&A expenses have surged 159% to $44.5M, indicating severe operational inefficiency and integration costs. The company is burning cash (negative FCF yield) and relying on continuous equity issuance to survive, which guarantees permanent shareholder dilution. With no evidence of a path to posit |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-04)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[AVAV]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -11.28 | 43.39% | 5.04 | 0.398 | 10.38% | 0.0906 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[AVAV]]
+| -6.82 | 41.95% | 5.04 | 0.1971 | 12.1% | 0.0129 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $16.68 sat 282% above ONDS's price of $4.36 when this signal was computed (10 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $16.68 was 274% above ONDS's $4.45 price on Dec 4 (10 analysts)
+- **[medium] `price_sentiment_divergence`:** ONDS price up 2.1% with lower than average volume (29.59M vs 40.51M average, 0.7x), weak move that may not be sustainable
 - **[medium] `price_sentiment_divergence`:** ONDS price up 5.1% with significantly lower volume (16.57M vs 45.03M average, 0.4x), weak move that may not be sustainable
-- **[medium] `volume_drop_anomaly`:** ONDS shows unusual volume drop: 16.57M vs 45.03M average (0.4x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

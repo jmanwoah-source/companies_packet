@@ -3,8 +3,8 @@ ticker: ACHR
 name: "Archer Aviation Inc."
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 41.92
-quant_composite_score: 70.96
+net_score: 63.76
+quant_composite_score: 81.88
 market_cap: 2519833540.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 14.45
-s5_sv_pct: 50.35
+s5_action: "MONITOR"
+s5_d30: -43.09
+s5_sv_pct: 53.29
 s5_dtc: 4.19
-s5_pc_vol: 0.139
-s5_em_5d_pct: 12.03
-s5_div: -0.465
+s5_pc_vol: 0.062
+s5_em_5d_pct: 11.2
+s5_div: -0.258
 s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/defense
 - etf/jedi
@@ -30,10 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: b1e1cd5d5d29d764601af0084b9d81583a76ddfeed5376c837b35643c3f2fd12
+wiki_state_hash: dfff10439d33684be40652a1efb55cbd234da3c18301aad63040119bffad3a0c
 ---
 
 # Archer Aviation Inc. (ACHR)
@@ -44,24 +42,24 @@ wiki_state_hash: b1e1cd5d5d29d764601af0084b9d81583a76ddfeed5376c837b35643c3f2fd1
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 41.92 / 70.96 |
+| Net Score / Quant Composite | 63.76 / 81.88 |
 | Market Cap | $2.52B (Sweet Spot $2B-$80B: Yes) |
 | Price | 3.22 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.772 / 0.392 |
+| Bull / Bear Edge | 0.987 / 0.346 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8479 / 1.0962 / 0.773 |
-| Primary 0.45d Spread / OI / DTE | 89.66% / 0 / 50 |
-| 25d Skew Norm / 5d Delta | -0.3049 / N/A |
-| 25d Call Wing (Spread / OI) | 142.86% / 0.0 |
-| 25d Put Wing (Spread / OI) | 50.00% / 0.0 |
-| Risk Note |  | convexity_gate: spread 89.7%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.8381 / 1.0999 / 0.762 |
+| Primary 0.45d Spread / OI / DTE | 45.33% / 0 / 49 |
+| 25d Skew Norm / 5d Delta | -0.0165 / N/A |
+| 25d Call Wing (Spread / OI) | 115.79% / 0.0 |
+| 25d Put Wing (Spread / OI) | 48.65% / 0.0 |
+| Risk Note |  | convexity_gate: spread 45.3%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -69,16 +67,16 @@ wiki_state_hash: b1e1cd5d5d29d764601af0084b9d81583a76ddfeed5376c837b35643c3f2fd1
 - Constituent ETFs: JEDI (2.88%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-04)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[BETA]], [[JOBY]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 14.45 | 50.35% | 4.19 | 0.1386 | 12.03% | -0.4652 | 0.0 |
+| -43.09 | 53.29% | 4.19 | 0.0621 | 11.2% | -0.2579 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $9.98 sat 184% above ACHR's price of $3.51 when this signal was computed (9 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $9.98 was 181% above ACHR's $3.55 price on Dec 4 (9 analysts)
+- **[high] `options_pc_ratio_extreme`:** ACHR put/call volume ratio fell to the 1st percentile of its 1-year range (0.06): call activity is unusually dominant relative to this stock's own history.
 - **[medium] `sentiment_anomaly`:** ACHR showing significant sentiment anomaly: 1.00 (2.5σ above its recent baseline)
-- **[medium] `price_sentiment_divergence`:** ACHR price up 5.9% with significantly lower volume (12.22M vs 30.46M average, 0.4x), weak move that may not be sustainable
 <!-- STAGE5_END -->

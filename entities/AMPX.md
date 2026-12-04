@@ -3,8 +3,8 @@ ticker: AMPX
 name: "Amprius Technologies, Inc."
 pillar: ENERGY_MATERIALS
 tier: WATCHLIST
-net_score: -74.86
-quant_composite_score: 12.57
+net_score: -63.27
+quant_composite_score: 18.36
 market_cap: 903324656.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/watchlist
 - gate/note_low_liq
-wiki_state_hash: 9afb31efc4687392676caddab3009684192813a0cf4621128c6059dc1b32125a
+wiki_state_hash: d49fe7b12e833d76f756ac0be2e60d5a8fd792678847089f275001d5ff6dc596
 ---
 
 # Amprius Technologies, Inc. (AMPX)
@@ -31,24 +31,24 @@ wiki_state_hash: 9afb31efc4687392676caddab3009684192813a0cf4621128c6059dc1b32125
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -74.86 / 12.57 |
+| Net Score / Quant Composite | -63.27 / 18.36 |
 | Market Cap | $903.3M (Sweet Spot $2B-$80B: No) |
 | Price | 6.16 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.232 / 1.057 |
+| Bull / Bear Edge | 0.297 / 0.931 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8436 / 1.2987 / 0.650 |
-| Primary 0.45d Spread / OI / DTE | 56.00% / 0 / 50 |
-| 25d Skew Norm / 5d Delta | -0.1047 / -0.1251 |
-| 25d Call Wing (Spread / OI) | 138.46% / 0.0 |
-| 25d Put Wing (Spread / OI) | 93.33% / 0.0 |
-| Risk Note |  | convexity_gate: spread 56.0%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.8824 / 1.2974 / 0.680 |
+| Primary 0.45d Spread / OI / DTE | 28.57% / 0 / 49 |
+| 25d Skew Norm / 5d Delta | -0.1767 / -0.1971 |
+| 25d Call Wing (Spread / OI) | 54.55% / 0.0 |
+| 25d Put Wing (Spread / OI) | 125.00% / 0.0 |
+| Risk Note |  | convexity_gate: spread 28.6%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

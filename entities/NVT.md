@@ -3,8 +3,8 @@ ticker: NVT
 name: "nVent Electric plc"
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 45.05
-quant_composite_score: 72.52
+net_score: 63.07
+quant_composite_score: 81.54
 market_cap: 17366943508.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 14.96
-s5_sv_pct: 46.33
+s5_action: "MONITOR"
+s5_d30: 8.03
+s5_sv_pct: 53.85
 s5_dtc: 1.78
-s5_pc_vol: 1.192
-s5_em_5d_pct: 8.32
-s5_div: 0.219
+s5_pc_vol: 1.39
+s5_em_5d_pct: 8.59
+s5_div: -0.067
 s5_wc_mat: null
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,9 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
-wiki_state_hash: a08f86448e635d2154cf3c47a2e03676164efbaabc03ec50ca03279aef8ca911
+wiki_state_hash: ede4d43d3a1d288fbb753d4751b9625d30352634a842ad9c9592df16eb165977
 ---
 
 # nVent Electric plc (NVT)
@@ -43,12 +41,12 @@ wiki_state_hash: a08f86448e635d2154cf3c47a2e03676164efbaabc03ec50ca03279aef8ca91
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 45.05 / 72.52 |
+| Net Score / Quant Composite | 63.07 / 81.54 |
 | Market Cap | $17.37B (Sweet Spot $2B-$80B: Yes) |
 | Price | 107.47 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.675 / 0.263 |
+| Bull / Bear Edge | 0.863 / 0.231 |
 
 ## 45-DTE Options Surface
 
@@ -68,16 +66,16 @@ wiki_state_hash: a08f86448e635d2154cf3c47a2e03676164efbaabc03ec50ca03279aef8ca91
 - Constituent ETFs: GRID (2.25%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-04)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[FPS]], [[HUBB]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 14.96 | 46.33% | 1.78 | 1.1916 | 8.32% | 0.2187 | None |
+| 8.03 | 53.85% | 1.78 | 1.3901 | 8.59% | -0.0667 | None |
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $191.61 was 62% above NVT's $118.15 price on Dec 4 (18 analysts)
+- **[medium] `sentiment_price_divergence`:** NVT sentiment reads bullish (0.33) while the share price fell 1.7% on Dec 2
 - **[high] `company_kpi_trend`:** NVT: Adjusted EPS from Continuing Operations up 67.0% year over year, Q3 2025 to Q3 2026 (favorable)
-- **[high] `company_kpi_trend`:** NVT: Diluted EPS from Continuing Operations up 68.5% year over year, Q3 2025 to Q3 2026 (favorable)
-- **[high] `company_kpi_trend`:** NVT: Operating Income from Continuing Operations up 69.8% year over year, Q3 2025 to Q3 2026 (favorable)
 <!-- STAGE5_END -->

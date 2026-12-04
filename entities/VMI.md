@@ -3,8 +3,8 @@ ticker: VMI
 name: "Valmont Industries, Inc."
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 55.71
-quant_composite_score: 77.86
+net_score: 71.4
+quant_composite_score: 85.7
 market_cap: 8015416116.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 8f9942c96cf2235bc330350be7c56af8a29521d8007a9c9755d9a3b8ed8d52a7
+wiki_state_hash: 7ed58416bfed6faf04fb6cd39ca346a3224b571c20c1e80b0118e4caa02e8654
 ---
 
 # Valmont Industries, Inc. (VMI)
@@ -33,12 +33,12 @@ wiki_state_hash: 8f9942c96cf2235bc330350be7c56af8a29521d8007a9c9755d9a3b8ed8d52a
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 55.71 / 77.86 |
+| Net Score / Quant Composite | 71.40 / 85.70 |
 | Market Cap | $8.02B (Sweet Spot $2B-$80B: Yes) |
 | Price | 418.78 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.731 / 0.197 |
+| Bull / Bear Edge | 0.934 / 0.173 |
 
 ## 45-DTE Options Surface
 

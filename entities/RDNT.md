@@ -3,8 +3,8 @@ ticker: RDNT
 name: "RadNet, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: WATCHLIST
-net_score: -73.91
-quant_composite_score: 13.04
+net_score: -65.45
+quant_composite_score: 17.28
 market_cap: 5748991618.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 10.96
-s5_sv_pct: 41.06
+s5_action: "MONITOR"
+s5_d30: -21.34
+s5_sv_pct: 50.81
 s5_dtc: 8.92
-s5_pc_vol: 1.125
-s5_em_5d_pct: 5.29
+s5_pc_vol: 0.341
+s5_em_5d_pct: 6.67
 s5_div: 0.324
 s5_wc_mat: 0.986
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -30,11 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/watchlist
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: bd76f7cdaaea0c5d43db01731b2687acba5ede21fef34600613b1695d6ef9a2c
+wiki_state_hash: 150b26d85dd37d3034c35fd352864fec5e02e3050cd6585b9f68e3b60aecabb5
 ---
 
 # RadNet, Inc. (RDNT)
@@ -45,12 +43,12 @@ wiki_state_hash: bd76f7cdaaea0c5d43db01731b2687acba5ede21fef34600613b1695d6ef9a2
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -73.91 / 13.04 |
+| Net Score / Quant Composite | -65.45 / 17.28 |
 | Market Cap | $5.75B (Sweet Spot $2B-$80B: Yes) |
 | Price | 72.98 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.113 / 0.919 |
+| Bull / Bear Edge | 0.144 / 0.809 |
 
 ## 45-DTE Options Surface
 
@@ -70,16 +68,16 @@ wiki_state_hash: bd76f7cdaaea0c5d43db01731b2687acba5ede21fef34600613b1695d6ef9a2
 - Constituent ETFs: QTUM (1.88%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-04)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 10.96 | 41.06% | 8.92 | 1.1247 | 5.29% | 0.3241 | 0.986 |
+| -21.34 | 50.81% | 8.92 | 0.3405 | 6.67% | 0.3241 | 0.986 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $97.00 sat 43% above RDNT's price of $67.73 when this signal was computed (8 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $97.00 was 38% above RDNT's $70.20 price on Dec 4 (8 analysts)
 - **[medium] `volume_spike_anomaly`:** RDNT shows unusual volume spike: 1.30M vs 616.49K average (2.1x normal), indicating increased interest or potential news catalyst
 - **[medium] `options_skew_extreme`:** RDNT 25-delta skew flattened to the 3rd percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
 

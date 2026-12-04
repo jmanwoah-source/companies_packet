@@ -3,8 +3,8 @@ ticker: CGNX
 name: "Cognex Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: EMERGING_EDGE
-net_score: 57.43
-quant_composite_score: 78.71
+net_score: 72.69
+quant_composite_score: 86.34
 market_cap: 8151178980.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -26.93
-s5_sv_pct: 48.76
+s5_d30: -26.48
+s5_sv_pct: 48.65
 s5_dtc: 2.26
-s5_pc_vol: 0.509
-s5_em_5d_pct: 7.15
-s5_div: 0.367
+s5_pc_vol: 0.298
+s5_em_5d_pct: 6.53
+s5_div: 0.403
 s5_wc_mat: null
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 3988b4864c64f4912a09c178d11816924b02b3f212140e1c2df9a39d4e27de56
+wiki_state_hash: 247e0f9d9807e29d28fd249c4a68836750780a69f08376065714c5de5bedcc1c
 ---
 
 # Cognex Corporation (CGNX)
@@ -41,12 +41,12 @@ wiki_state_hash: 3988b4864c64f4912a09c178d11816924b02b3f212140e1c2df9a39d4e27de5
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 57.43 / 78.71 |
+| Net Score / Quant Composite | 72.69 / 86.34 |
 | Market Cap | $8.15B (Sweet Spot $2B-$80B: Yes) |
 | Price | 48.41 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.741 / 0.185 |
+| Bull / Bear Edge | 0.947 / 0.163 |
 
 ## 45-DTE Options Surface
 
@@ -76,16 +76,16 @@ wiki_state_hash: 3988b4864c64f4912a09c178d11816924b02b3f212140e1c2df9a39d4e27de5
 | Tribunal Summary | Clean CALL setup. Fortress balance sheet (AltmanZ 10.5) and strong fundamentals (Piotroski 7/9) support thesis. No customer concentration, inventory stall, or dilution risks identified in the 10-K excerpt. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ZBRA]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -26.93 | 48.76% | 2.26 | 0.5093 | 7.15% | 0.3667 | None |
+| -26.48 | 48.65% | 2.26 | 0.2982 | 6.53% | 0.4031 | None |
 
 ### PRO Anomalies
-- **[medium] `mention_anomaly`:** CGNX experiencing significant mention volume spike: 20 mentions (2.1σ above its recent baseline)
-- **[medium] `analyst_target_divergence`:** Analyst mean target $69.80 sat 36% above CGNX's price of $51.04 when this signal was computed (20 analysts)
-- **[medium] `sentiment_price_divergence`:** CGNX sentiment reads bullish (0.80) while the share price fell 2.4% on Dec 2
+- **[medium] `analyst_target_divergence`:** Analyst mean target $69.80 was 35% above CGNX's $51.63 price on Dec 4 (20 analysts)
+- **[medium] `sentiment_price_divergence`:** CGNX sentiment reads bullish (0.76) while the share price fell 2.4% on Dec 2
+- **[medium] `mention_anomaly`:** CGNX experiencing significant mention volume spike: 21 mentions (2.2σ above its recent baseline)
 <!-- STAGE5_END -->

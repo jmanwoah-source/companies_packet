@@ -3,8 +3,8 @@ ticker: MXL
 name: "MaxLinear, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 8.09
-quant_composite_score: 54.04
+net_score: 30.27
+quant_composite_score: 65.14
 market_cap: 4079530000.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -10.09
-s5_sv_pct: 48.5
+s5_d30: -8.91
+s5_sv_pct: 46.38
 s5_dtc: 1.46
-s5_pc_vol: 0.195
-s5_em_5d_pct: 14.5
-s5_div: 0.234
+s5_pc_vol: 0.117
+s5_em_5d_pct: 13.33
+s5_div: 0.181
 s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -31,8 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 86b0cfcd1d4c55ccbe637cd4a79d885469590967d2b90357738ffd80ee54d7f6
+wiki_state_hash: 6339eb631c2f7c39c51b18ba1e3086a4b0673d2114b993430c379c27a5b57e44
 ---
 
 # MaxLinear, Inc. (MXL)
@@ -43,12 +42,12 @@ wiki_state_hash: 86b0cfcd1d4c55ccbe637cd4a79d885469590967d2b90357738ffd80ee54d7f
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 8.09 / 54.04 |
+| Net Score / Quant Composite | 30.27 / 65.14 |
 | Market Cap | $4.08B (Sweet Spot $2B-$80B: Yes) |
 | Price | 44.83 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.516 / 0.448 |
+| Bull / Bear Edge | 0.660 / 0.394 |
 
 ## 45-DTE Options Surface
 
@@ -68,17 +67,16 @@ wiki_state_hash: 86b0cfcd1d4c55ccbe637cd4a79d885469590967d2b90357738ffd80ee54d7f
 - Constituent ETFs: XSD (1.93%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-04)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CRDO]], [[MTSI]], [[SMTC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -10.09 | 48.5% | 1.46 | 0.1945 | 14.5% | 0.2343 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[SMTC]]
+| -8.91 | 46.38% | 1.46 | 0.1173 | 13.33% | 0.1815 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $90.91 sat 87% above MXL's price of $48.54 when this signal was computed (11 analysts)
+- **[medium] `analyst_called_it`:** MXL rose 21.9% over the 5 sessions to Dec 3. Wells Fargo raised its price target to $78 on Oct 20, 36 days before the move began. Of the 4 firms that published a price target on MXL in the 90 days before the move, 1 had revised upward, 1 had revised downward and 2 left targets unchanged.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $90.91 was 77% above MXL's $51.27 price on Dec 4 (11 analysts)
 - **[medium] `sentiment_price_divergence`:** MXL sentiment reads bullish (0.33) while the share price fell 1.9% on Dec 2
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on MXL surged to 23% of volume, well above its 20-day avg of 14%
 <!-- STAGE5_END -->

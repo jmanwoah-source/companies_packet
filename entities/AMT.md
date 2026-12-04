@@ -3,8 +3,8 @@ ticker: AMT
 name: "American Tower Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -25.46
-quant_composite_score: 37.27
+net_score: -5.07
+quant_composite_score: 47.47
 market_cap: 85763876520.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -15,21 +15,21 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -5.58
-s5_sv_pct: 35.96
+s5_d30: -7.46
+s5_sv_pct: 35.6
 s5_dtc: 2.49
-s5_pc_vol: 0.474
-s5_em_5d_pct: 3.65
-s5_div: 0.028
+s5_pc_vol: 0.287
+s5_em_5d_pct: 3.37
+s5_div: 0.386
 s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/ai_infra
 - etf/dtcr
 - mcap/mega_corridor
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: c278f3182e2721e0f77bb60b4cae51224c3e8526d64e26da4d9786cce44b45f4
+wiki_state_hash: 0f2623870ee9e4d879471ec8c66928fe6a1bb3ea21bd87f03d350889d4bfdcb0
 ---
 
 # American Tower Corporation (AMT)
@@ -40,12 +40,12 @@ wiki_state_hash: c278f3182e2721e0f77bb60b4cae51224c3e8526d64e26da4d9786cce44b45f
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -25.46 / 37.27 |
+| Net Score / Quant Composite | -5.07 / 47.47 |
 | Market Cap | $85.76B (Sweet Spot $2B-$80B: No) |
 | Price | 184.93 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.383 / 0.604 |
+| Bull / Bear Edge | 0.489 / 0.532 |
 
 ## 45-DTE Options Surface
 
@@ -65,13 +65,13 @@ wiki_state_hash: c278f3182e2721e0f77bb60b4cae51224c3e8526d64e26da4d9786cce44b45f
 - Constituent ETFs: DTCR (16.23%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CCI]], [[SBAC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -5.58 | 35.96% | 2.49 | 0.474 | 3.65% | 0.0279 | 0.0 |
+| -7.46 | 35.6% | 2.49 | 0.2874 | 3.37% | 0.3863 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `options_pc_ratio_extreme`:** AMT put/call volume ratio fell to the 3rd percentile of its 1-year range (0.10): call activity is unusually dominant relative to this stock's own history.

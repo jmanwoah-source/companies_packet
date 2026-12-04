@@ -3,8 +3,8 @@ ticker: IONQ
 name: "IonQ, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: MIRAGE_SHORT
-net_score: -83.26
-quant_composite_score: 8.37
+net_score: -80.43
+quant_composite_score: 9.78
 market_cap: 10798601110.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 20.64
-s5_sv_pct: 48.13
+s5_action: "CLEAN_SHORT"
+s5_d30: -8.86
+s5_sv_pct: 53.86
 s5_dtc: 2.15
-s5_pc_vol: 0.365
-s5_em_5d_pct: 11.96
-s5_div: -0.257
-s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_pc_vol: 0.318
+s5_em_5d_pct: 13.88
+s5_div: -0.312
+s5_wc_mat: null
+s5_updated: "2026-12-04"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -31,10 +31,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/mirage_short
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
+- action/clean_short
 - signal/sympathy_lag
-wiki_state_hash: 10365218f76bb04bc44e7bc9c90fc819f5f4f08a3fe9ce28944b743d71679fca
+wiki_state_hash: fcd05b053bf6d946ad25737a0161ee49a46d7d8694646466a64ea822cbfb87e0
 ---
 
 # IonQ, Inc. (IONQ)
@@ -45,24 +44,24 @@ wiki_state_hash: 10365218f76bb04bc44e7bc9c90fc819f5f4f08a3fe9ce28944b743d71679fc
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -83.26 / 8.37 |
+| Net Score / Quant Composite | -80.43 / 9.78 |
 | Market Cap | $10.80B (Sweet Spot $2B-$80B: Yes) |
 | Price | 24.97 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.090 / 1.107 |
+| Bull / Bear Edge | 0.074 / 1.018 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8913 / 1.3179 / 0.676 |
-| Primary 0.45d Spread / OI / DTE | 31.93% / 0 / 50 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 110.64% / 0.0 |
-| Risk Note |  | convexity_gate: spread 31.9%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 1.1847 / 1.4588 / 0.812 |
+| Primary 0.45d Spread / OI / DTE | 76.24% / 14 / 49 |
+| 25d Skew Norm / 5d Delta | 0.2674 / N/A |
+| 25d Call Wing (Spread / OI) | 66.67% / 0.0 |
+| 25d Put Wing (Spread / OI) | 106.86% / 3.0 |
+| Risk Note |  | convexity_gate: spread 76.2%; OI 14 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -80,19 +79,19 @@ wiki_state_hash: 10365218f76bb04bc44e7bc9c90fc819f5f4f08a3fe9ce28944b743d71679fc
 | Tribunal Summary | PUT thesis relies on distress, but IONQ shows fortress liquidity (Z=3.54) and hyper-growth (336% rev growth). High cash burn is strategic for scale, not distress. Risk of squeeze on momentum. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-04)
+- **Action:** `CLEAN_SHORT` | **Signal Hubs:** [[HUB_SIGNAL_CLEAN_SHORT]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[INFQ]], [[QBTS]], [[QNT]], [[QUBT]], [[RGTI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 20.64 | 48.13% | 2.15 | 0.3647 | 11.96% | -0.2572 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[QBTS]]
+| -8.86 | 53.86% | 2.15 | 0.3178 | 13.88% | -0.3116 | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[INFQ]], [[QBTS]], [[QUBT]]
 
 ### PRO Anomalies
-- **[medium] `analyst_called_it`:** IONQ rose 28.5% over the 5 sessions to Dec 2. Jefferies raised its price target to $80 on Sep 9, 76 days before the move began. Of the 6 firms that published a price target on IONQ in the 90 days before the move, 2 had revised upward, 2 had revised downward and 2 left targets unchanged.
-- **[medium] `analyst_target_divergence`:** Analyst mean target $54.28 sat 88% above IONQ's price of $28.79 when this signal was computed (14 analysts)
-- **[medium] `options_pc_ratio_extreme`:** IONQ put/call volume ratio fell to the 2nd percentile of its 1-year range (0.32): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $54.28 was 56% above IONQ's $34.64 price on Dec 4 (14 analysts)
+- **[medium] `mentions_3std_deviation`:** IONQ Mentions is significantly above, 3.9 standard deviations above baseline (current: 90.00, baseline: 27.38)
+- **[medium] `mention_anomaly`:** IONQ experiencing significant mention volume spike: 90 mentions (3.1σ above its recent baseline)
 
 ### Active Narratives
 - IonQ Reports 336% Revenue Growth and Raises Full-Year Guidance *(sent=0.2916666666666667)*

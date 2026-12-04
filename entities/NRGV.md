@@ -3,8 +3,8 @@ ticker: NRGV
 name: "Energy Vault Holdings, Inc."
 pillar: ENERGY_MATERIALS
 tier: WATCHLIST
-net_score: -79.76
-quant_composite_score: 10.12
+net_score: -73.32
+quant_composite_score: 13.34
 market_cap: 586489159.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/watchlist
 - gate/note_convexity
-wiki_state_hash: 5d0ffd2e6e1aea4b1a4611a115798ff7fd3149a0974be34d13cad18665b81db7
+wiki_state_hash: 729ee381078486770ce9fdcaf78b21542869f73884bf355d5f8c284f7c222f97
 ---
 
 # Energy Vault Holdings, Inc. (NRGV)
@@ -32,12 +32,12 @@ wiki_state_hash: 5d0ffd2e6e1aea4b1a4611a115798ff7fd3149a0974be34d13cad18665b81db
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -79.76 / 10.12 |
+| Net Score / Quant Composite | -73.32 / 13.34 |
 | Market Cap | $586.5M (Sweet Spot $2B-$80B: No) |
 | Price | 3.18 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.056 / 0.984 |
+| Bull / Bear Edge | 0.072 / 0.867 |
 
 ## 45-DTE Options Surface
 

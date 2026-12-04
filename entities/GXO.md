@@ -3,8 +3,8 @@ ticker: GXO
 name: "GXO Logistics, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -2.08
-quant_composite_score: 48.96
+net_score: 20.13
+quant_composite_score: 60.07
 market_cap: 6323982229.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 32c09d20f06e99078b24a75529d0c62c9b5b2519974d3adc492ddca6aa25ea5e
+wiki_state_hash: 37787bb8d924e3b4da5a94b334bc745da0ff85cb78571d5c703f627e3cc05b43
 ---
 
 # GXO Logistics, Inc. (GXO)
@@ -33,12 +33,12 @@ wiki_state_hash: 32c09d20f06e99078b24a75529d0c62c9b5b2519974d3adc492ddca6aa25ea5
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -2.08 / 48.96 |
+| Net Score / Quant Composite | 20.13 / 60.07 |
 | Market Cap | $6.32B (Sweet Spot $2B-$80B: Yes) |
 | Price | 55.95 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.476 / 0.494 |
+| Bull / Bear Edge | 0.609 / 0.435 |
 
 ## 45-DTE Options Surface
 

@@ -3,8 +3,8 @@ ticker: TRMB
 name: "Trimble Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -35.84
-quant_composite_score: 32.08
+net_score: -17.11
+quant_composite_score: 41.45
 market_cap: 12787174596.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 9.33
-s5_sv_pct: 29.8
+s5_action: "VETO_SQUEEZE"
+s5_d30: 19.9
+s5_sv_pct: 37.71
 s5_dtc: 2.69
-s5_pc_vol: 0.809
-s5_em_5d_pct: 4.74
-s5_div: 0.0
+s5_pc_vol: 0.009
+s5_em_5d_pct: 3.58
+s5_div: -0.14
 s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/ai_infra
 - etf/grid
@@ -31,8 +31,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: c52a8a5b6ccb67d6c5b1bfcbbce544817974a2effeebdc89a60c701e9316aa39
+wiki_state_hash: 84136bd227801f4675eb39687188ca9b6901b5fc9837516c252eb96e66471a0f
 ---
 
 # Trimble Inc. (TRMB)
@@ -43,12 +45,12 @@ wiki_state_hash: c52a8a5b6ccb67d6c5b1bfcbbce544817974a2effeebdc89a60c701e9316aa3
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -35.84 / 32.08 |
+| Net Score / Quant Composite | -17.11 / 41.45 |
 | Market Cap | $12.79B (Sweet Spot $2B-$80B: Yes) |
 | Price | 55.78 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.338 / 0.656 |
+| Bull / Bear Edge | 0.431 / 0.578 |
 
 ## 45-DTE Options Surface
 
@@ -68,16 +70,16 @@ wiki_state_hash: c52a8a5b6ccb67d6c5b1bfcbbce544817974a2effeebdc89a60c701e9316aa3
 - Constituent ETFs: ROBO (1.40%), GRID (0.06%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-04)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[ADSK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 9.33 | 29.8% | 2.69 | 0.8095 | 4.74% | 0.0 | 0.0 |
+| 19.9 | 37.71% | 2.69 | 0.0088 | 3.58% | -0.14 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $74.18 sat 34% above TRMB's price of $55.31 when this signal was computed (11 analysts)
-- **[medium] `options_skew_extreme`:** TRMB 25-delta skew steepened to the 96th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `sentiment_price_divergence`:** TRMB sentiment reads bullish (0.29) while the share price fell 1.6% on Nov 30
+- **[medium] `analyst_target_divergence`:** Analyst mean target $74.18 was 36% above TRMB's $54.49 price on Dec 4 (11 analysts)
+- **[medium] `sentiment_price_divergence`:** TRMB sentiment reads bullish (0.45) while the share price fell 1.5% on Dec 3
+- **[medium] `options_pc_ratio_extreme`:** TRMB put/call volume ratio fell to the 3rd percentile of its 1-year range (0.01): call activity is unusually dominant relative to this stock's own history.
 <!-- STAGE5_END -->

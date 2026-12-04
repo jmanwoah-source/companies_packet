@@ -2,9 +2,9 @@
 ticker: SNOW
 name: "Snowflake Inc."
 pillar: NEXTGEN_COMPUTE
-tier: WATCHLIST
-net_score: -63.26
-quant_composite_score: 18.37
+tier: NEUTRAL
+net_score: -46.72
+quant_composite_score: 26.64
 market_cap: 97475112000.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -14,25 +14,24 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 27.23
-s5_sv_pct: 59.8
+s5_action: "MONITOR"
+s5_d30: -3.05
+s5_sv_pct: 51.3
 s5_dtc: 3.66
-s5_pc_vol: 0.874
-s5_em_5d_pct: 10.24
-s5_div: -0.131
+s5_pc_vol: 0.589
+s5_em_5d_pct: 7.77
+s5_div: -0.165
 s5_wc_mat: 0.154
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
 - mcap/mega_corridor
-- tier/watchlist
+- tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: b5906a9827987cf05d3fbe02e72a2f3dbb58e9dc4666e05c1d7de8209bda618b
+- signal/sympathy_lag
+wiki_state_hash: 3565f232ba99c918590febf22166cc03e10c50c2f33f0502a9b1ba9e3624abc2
 ---
 
 # Snowflake Inc. (SNOW)
@@ -42,42 +41,43 @@ wiki_state_hash: b5906a9827987cf05d3fbe02e72a2f3dbb58e9dc4666e05c1d7de8209bda618
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -63.26 / 18.37 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -46.72 / 26.64 |
 | Market Cap | $97.48B (Sweet Spot $2B-$80B: No) |
 | Price | 276.29 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.322 / 0.956 |
+| Bull / Bear Edge | 0.412 / 0.842 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5323 / 0.6354 / 0.838 |
-| Primary 0.45d Spread / OI / DTE | 34.02% / 0 / 50 |
-| 25d Skew Norm / 5d Delta | -0.0284 / -0.1612 |
-| 25d Call Wing (Spread / OI) | 70.00% / 0.0 |
-| 25d Put Wing (Spread / OI) | 86.69% / 0.0 |
-| Risk Note |  | convexity_gate: spread 34.0%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5237 / 0.6164 / 0.850 |
+| Primary 0.45d Spread / OI / DTE | 20.09% / 32 / 49 |
+| 25d Skew Norm / 5d Delta | -0.0277 / -0.1605 |
+| 25d Call Wing (Spread / OI) | 41.74% / 30.0 |
+| 25d Put Wing (Spread / OI) | 38.25% / 0.0 |
+| Risk Note |  | convexity_gate: spread 20.1%; OI 32 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: -1, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-02 (days: -2, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.68%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-04)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ESTC]], [[MDB]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 27.23 | 59.8% | 3.66 | 0.8744 | 10.24% | -0.1309 | 0.154 |
+| -3.05 | 51.3% | 3.66 | 0.5888 | 7.77% | -0.1654 | 0.154 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ESTC]]
 
 ### PRO Anomalies
-- **[high] `company_kpi_trend`:** SNOW: Non-GAAP Operating Income up 119.5% year over year, Q3 FY2026 to Q3 FY2027 (favorable)
-- **[high] `company_kpi_trend`:** SNOW: Free Cash Flow up 45.9% year over year, Q3 FY2026 to Q3 FY2027 (favorable)
-- **[high] `company_kpi_trend`:** SNOW: Product Revenue up 45.2% year over year, Q3 FY2026 to Q3 FY2027 (favorable)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $429.52 was 51% above SNOW's $283.61 price on Dec 4 (46 analysts)
+- **[high] `mentions_3std_deviation`:** SNOW Mentions is significantly above, 4.2 standard deviations above baseline (current: 60.00, baseline: 13.21)
+- **[medium] `sentisense_score_3std_deviation`:** SNOW SentiSense Score is significantly above, 3.0 standard deviations above baseline (current: 43.31, baseline: 7.77)
 <!-- STAGE5_END -->

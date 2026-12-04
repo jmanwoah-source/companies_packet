@@ -3,8 +3,8 @@ ticker: ZBRA
 name: "Zebra Technologies Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -28.27
-quant_composite_score: 35.87
+net_score: -8.28
+quant_composite_score: 45.86
 market_cap: 15609506250.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -11.35
-s5_sv_pct: 48.65
+s5_d30: -33.09
+s5_sv_pct: 45.42
 s5_dtc: 1.22
-s5_pc_vol: 0.486
-s5_em_5d_pct: 5.91
+s5_pc_vol: 3.122
+s5_em_5d_pct: 5.36
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: bfac794f1931e17cdcdf387603f6d23f56383006ac1bc7c8e7c1da700f5e3bb4
+wiki_state_hash: 33915a2bf6f0e7470cc86ef6d2e84b916308d88ea38a383542c8300e7b8a1534
 ---
 
 # Zebra Technologies Corporation (ZBRA)
@@ -41,12 +41,12 @@ wiki_state_hash: bfac794f1931e17cdcdf387603f6d23f56383006ac1bc7c8e7c1da700f5e3bb
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -28.27 / 35.87 |
+| Net Score / Quant Composite | -8.28 / 45.86 |
 | Market Cap | $15.61B (Sweet Spot $2B-$80B: Yes) |
 | Price | 331.50 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.371 / 0.618 |
+| Bull / Bear Edge | 0.474 / 0.544 |
 
 ## 45-DTE Options Surface
 
@@ -66,16 +66,16 @@ wiki_state_hash: bfac794f1931e17cdcdf387603f6d23f56383006ac1bc7c8e7c1da700f5e3bb
 - Constituent ETFs: ROBO (1.26%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CGNX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -11.35 | 48.65% | 1.22 | 0.4865 | 5.91% | None | 0.0 |
+| -33.09 | 45.42% | 1.22 | 3.122 | 5.36% | None | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $411.49 was 25% above ZBRA's $328.89 price on Dec 4 (16 analysts)
 - **[medium] `sentiment_price_divergence`:** ZBRA sentiment reads bullish (1.00) while the share price fell 0.6% on Nov 30
 - **[medium] `price_sentiment_divergence`:** ZBRA price up 4.1% with lower than average volume (313.47K vs 607.77K average, 0.5x), weak move that may not be sustainable
-- **[medium] `analyst_target_divergence`:** Analyst mean target $411.49 sits 29% above current price $318.37 for ZBRA (16 analysts)
 <!-- STAGE5_END -->

@@ -2,9 +2,9 @@
 ticker: PL
 name: "Planet Labs PBC"
 pillar: DEFENSE
-tier: WATCHLIST
-net_score: -65.12
-quant_composite_score: 17.44
+tier: NEUTRAL
+net_score: -29.95
+quant_composite_score: 35.02
 market_cap: 3811964800.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -14,25 +14,27 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -9.54
-s5_sv_pct: 61.91
+s5_action: "VETO_SQUEEZE"
+s5_d30: 20.5
+s5_sv_pct: 54.25
 s5_dtc: 4.55
-s5_pc_vol: 0.329
-s5_em_5d_pct: 14.5
-s5_div: -0.033
+s5_pc_vol: 0.281
+s5_em_5d_pct: 14.85
+s5_div: -0.051
 s5_wc_mat: 0.182
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/defense
 - etf/jedi
 - etf/shld
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/watchlist
+- tier/neutral
 - gate/note_low_liq
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: cf8cc28b763a3206cbc65b2721a6c86b29258d9cc5633cbbdbf3160daafe9a4a
+wiki_state_hash: a7b44c19b9e5db2d3e3c487b01e77130beaaace2ed81baa77f6f1844c7873af8
 ---
 
 # Planet Labs PBC (PL)
@@ -42,42 +44,42 @@ wiki_state_hash: cf8cc28b763a3206cbc65b2721a6c86b29258d9cc5633cbbdbf3160daafe9a4
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -65.12 / 17.44 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -29.95 / 35.02 |
 | Market Cap | $3.81B (Sweet Spot $2B-$80B: Yes) |
 | Price | 11.20 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.247 / 0.908 |
+| Bull / Bear Edge | 0.454 / 0.717 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 1.1398 / 1.0057 / 1.133 |
-| Primary 0.45d Spread / OI / DTE | 145.10% / 0 / 50 |
-| 25d Skew Norm / 5d Delta | 0.4494 / 0.3139 |
-| 25d Call Wing (Spread / OI) | 171.43% / 0.0 |
-| 25d Put Wing (Spread / OI) | 192.73% / 0.0 |
-| Risk Note |  | convexity_gate: spread 145.1%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 1.0196 / 0.9835 / 1.037 |
+| Primary 0.45d Spread / OI / DTE | 80.00% / 0 / 49 |
+| 25d Skew Norm / 5d Delta | -0.3036 / -0.4391 |
+| 25d Call Wing (Spread / OI) | 184.00% / 0.0 |
+| 25d Put Wing (Spread / OI) | 153.85% / 0.0 |
+| Risk Note |  | convexity_gate: spread 80.0%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: 7, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2026-12-10 (days: 6, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: JEDI (3.01%), SHLD (0.48%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-04)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -9.54 | 61.91% | 4.55 | 0.3287 | 14.5% | -0.0329 | 0.182 |
+| 20.5 | 54.25% | 4.55 | 0.2811 | 14.85% | -0.0506 | 0.182 |
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $29.23 was 139% above PL's $12.19 price on Dec 4 (12 analysts)
+- **[medium] `mention_anomaly`:** PL experiencing significant mention volume spike: 42 mentions (2.2σ above its recent baseline)
 - **[medium] `earnings_upcoming`:** Planet Labs PBC (PL) reports earnings on 2026-12-10 (after close). Estimated EPS: $-0.03 (Q3 2027)
-- **[medium] `analyst_target_divergence`:** Analyst mean target $29.23 sat 142% above PL's price of $12.04 when this signal was computed (12 analysts)
-- **[high] `options_iv_rank_spike`:** PL implied volatility is at an IV rank of 100 out of 100 for the past year (ATM IV 151%): the options market is pricing unusually large moves versus this stock's own history.
 <!-- STAGE5_END -->

@@ -3,8 +3,8 @@ ticker: PTC
 name: "PTC Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 2.65
-quant_composite_score: 51.32
+net_score: 24.91
+quant_composite_score: 62.45
 market_cap: 21384406050.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -11.22
-s5_sv_pct: 32.04
+s5_d30: -7.37
+s5_sv_pct: 36.85
 s5_dtc: 2.03
-s5_pc_vol: 3.714
-s5_em_5d_pct: 2.0
-s5_div: -0.281
+s5_pc_vol: null
+s5_em_5d_pct: 0.9
+s5_div: -0.354
 s5_wc_mat: 0.741
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/ai_infra
 - etf/robo
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/filing_risk
-wiki_state_hash: deae997839c958d889c7a103621b2122ba3c5fc0842c44ab8569d9803c2e39e6
+wiki_state_hash: 544c068eec7abffa4c26b5d99e07e4665ef8543a6b93a77374832c363b1edf05
 ---
 
 # PTC Inc. (PTC)
@@ -42,12 +42,12 @@ wiki_state_hash: deae997839c958d889c7a103621b2122ba3c5fc0842c44ab8569d9803c2e39e
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 2.65 / 51.32 |
+| Net Score / Quant Composite | 24.91 / 62.45 |
 | Market Cap | $21.38B (Sweet Spot $2B-$80B: Yes) |
 | Price | 196.85 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.495 / 0.472 |
+| Bull / Bear Edge | 0.632 / 0.416 |
 
 ## 45-DTE Options Surface
 
@@ -67,13 +67,13 @@ wiki_state_hash: deae997839c958d889c7a103621b2122ba3c5fc0842c44ab8569d9803c2e39e
 - Constituent ETFs: ROBO (2.14%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ADSK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -11.22 | 32.04% | 2.03 | 3.7143 | 2.0% | -0.2814 | 0.741 |
+| -7.37 | 36.85% | 2.03 | None | 0.9% | -0.3545 | 0.741 |
 
 ### PRO Anomalies
 - **[medium] `sentisense_score_3std_deviation`:** PTC SentiSense Score is significantly above, 3.2 standard deviations above baseline (current: 48.08, baseline: 3.05)

@@ -3,8 +3,8 @@ ticker: CACI
 name: "CACI International Inc"
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 49.5
-quant_composite_score: 74.75
+net_score: 66.61
+quant_composite_score: 83.3
 market_cap: 14022753576.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 1.52
-s5_sv_pct: 59.29
+s5_d30: -11.32
+s5_sv_pct: 37.64
 s5_dtc: 4.36
-s5_pc_vol: 0.127
+s5_pc_vol: 4.441
 s5_em_5d_pct: 5.43
-s5_div: null
+s5_div: -0.013
 s5_wc_mat: null
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/defense
 - etf/jedi
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: c11b94a008d1eaf8ac8d1d4a527b31ecf33399ad887c253a730b6cb048c018f2
+wiki_state_hash: 4a564c92e66e6acf1ab0ca906da4d87147140c6c58817a6d9c8c903924405f72
 ---
 
 # CACI International Inc (CACI)
@@ -41,12 +41,12 @@ wiki_state_hash: c11b94a008d1eaf8ac8d1d4a527b31ecf33399ad887c253a730b6cb048c018f
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 49.50 / 74.75 |
+| Net Score / Quant Composite | 66.61 / 83.30 |
 | Market Cap | $14.02B (Sweet Spot $2B-$80B: Yes) |
 | Price | 631.32 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.698 / 0.236 |
+| Bull / Bear Edge | 0.891 / 0.208 |
 
 ## 45-DTE Options Surface
 
@@ -62,7 +62,7 @@ wiki_state_hash: c11b94a008d1eaf8ac8d1d4a527b31ecf33399ad887c253a730b6cb048c018f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-20 (days: 48, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-20 (days: 47, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (1.32%)
 
 ## Adversarial Red Team
@@ -77,16 +77,16 @@ wiki_state_hash: c11b94a008d1eaf8ac8d1d4a527b31ecf33399ad887c253a730b6cb048c018f
 | Tribunal Summary | CACI is not a diversified tech firm but a leveraged bet on the U.S. federal defense budget, with 95.6% of revenue derived from the government and over half tied to the Department of War. The 10-K explicitly flags that changes in budgetary priorities, continuing resolutions, or debarment would materially and adversely affect the business, creating a single-point-of-failure risk that no amount of backlog can mitigate if the sovereign customer shifts spending. While the GFY27 PBR proposes increased defense spending, the reliance on annual appropriations and reconciliation bills introduces signifi |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[LDOS]], [[TLS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 1.52 | 59.29% | 4.36 | 0.1269 | 5.43% | None | None |
+| -11.32 | 37.64% | 4.36 | 4.4412 | 5.43% | -0.0132 | None |
 
 ### PRO Anomalies
+- **[medium] `volume_spike_anomaly`:** CACI shows unusual volume spike: 424.18K vs 178.23K average (2.4x normal), indicating increased interest or potential news catalyst
 - **[medium] `mentions_3std_deviation`:** CACI Mentions is significantly above, 3.0 standard deviations above baseline (current: 13.00, baseline: 3.28)
 - **[medium] `mention_anomaly`:** CACI experiencing significant mention volume spike: 13 mentions (2.6σ above its recent baseline)
-- **[medium] `volume_drop_anomaly`:** CACI shows unusual volume drop: 68.37K vs 169.29K average (0.4x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

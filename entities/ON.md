@@ -3,8 +3,8 @@ ticker: ON
 name: "ON Semiconductor Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -17.3
-quant_composite_score: 41.35
+net_score: 32.56
+quant_composite_score: 66.28
 market_cap: 25786204551.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -28.3
-s5_sv_pct: 47.15
+s5_action: "VETO_SQUEEZE"
+s5_d30: 5.53
+s5_sv_pct: 45.23
 s5_dtc: 2.36
-s5_pc_vol: 2.759
-s5_em_5d_pct: 8.04
-s5_div: 0.438
+s5_pc_vol: 0.874
+s5_em_5d_pct: 8.87
+s5_div: 0.323
 s5_wc_mat: 0.582
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -32,10 +32,12 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 519b24558869aa90cc7df0e06511909b442e710584a6064487e70cbed750d2d5
+wiki_state_hash: 0ee1e97b95e051666b3eda923e2d0e3059e2f149a045f21524ab24eb231586a7
 ---
 
 # ON Semiconductor Corporation (ON)
@@ -46,24 +48,24 @@ wiki_state_hash: 519b24558869aa90cc7df0e06511909b442e710584a6064487e70cbed750d2d
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -17.30 / 41.35 |
+| Net Score / Quant Composite | 32.56 / 66.28 |
 | Market Cap | $25.79B (Sweet Spot $2B-$80B: Yes) |
 | Price | 66.24 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.534 / 0.683 |
+| Bull / Bear Edge | 0.793 / 0.506 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5572 / 0.9044 / 0.616 |
-| Primary 0.45d Spread / OI / DTE | 60.87% / 0 / 50 |
-| 25d Skew Norm / 5d Delta | 0.3403 / 0.1790 |
-| 25d Call Wing (Spread / OI) | 128.29% / 0.0 |
-| 25d Put Wing (Spread / OI) | 85.71% / 0.0 |
-| Risk Note |  | convexity_gate: spread 60.9%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6179 / 0.9074 / 0.681 |
+| Primary 0.45d Spread / OI / DTE | 44.32% / 2 / 49 |
+| 25d Skew Norm / 5d Delta | 0.0759 / -0.0854 |
+| 25d Call Wing (Spread / OI) | 63.44% / 0.0 |
+| 25d Put Wing (Spread / OI) | 47.19% / 0.0 |
+| Risk Note |  | convexity_gate: spread 44.3%; OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -83,19 +85,19 @@ wiki_state_hash: 519b24558869aa90cc7df0e06511909b442e710584a6064487e70cbed750d2d
 | Tribunal Summary | A=65 B=52 C=95 fin=50 mc=24645600999 kill=50% HIGH_RISK |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-04)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ALGM]], [[MCHP]], [[MPWR]], [[SLAB]], [[TXN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -28.3 | 47.15% | 2.36 | 2.7593 | 8.04% | 0.438 | 0.582 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[ADI]], [[DIOD]], [[WOLF]]
+| 5.53 | 45.23% | 2.36 | 0.8744 | 8.87% | 0.3226 | 0.582 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[MPWR]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $94.76 sat 35% above ON's price of $69.76 when this signal was computed (25 analysts)
-- **[medium] `options_pc_ratio_extreme`:** ON put/call volume ratio reached the 96th percentile of its 1-year range (2.76): put activity is unusually heavy relative to this stock's own history.
-- **[medium] `price_sentiment_divergence`:** ON price down 3.7% with lower than average volume (6.10M vs 9.39M average, 0.6x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $94.76 was 32% above ON's $71.55 price on Dec 4 (25 analysts)
+- **[medium] `sentiment_price_divergence`:** ON sentiment reads bearish (-0.60) while the share price rose 2.6% on Dec 3
+- **[medium] `mention_anomaly`:** ON experiencing significant mention volume spike: 10 mentions (2.2σ above its recent baseline)
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-02, mat=0.582)
 - [MODIFIED] On October 1, 2026, we entered into the Amended Merger Agreement with Synaptics, pursuant to which Synaptics will become a wholly owned subsidiary of onsemi. Completion of the Merger is subject to cus

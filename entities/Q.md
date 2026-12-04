@@ -3,8 +3,8 @@ ticker: Q
 name: "Qnity Electronics, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -25.2
-quant_composite_score: 37.4
+net_score: -4.78
+quant_composite_score: 47.61
 market_cap: 23203812405.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -37.13
-s5_sv_pct: 39.08
+s5_d30: 0.66
+s5_sv_pct: 36.97
 s5_dtc: 1.7
-s5_pc_vol: 1.122
-s5_em_5d_pct: 7.56
-s5_div: -0.113
+s5_pc_vol: 0.627
+s5_em_5d_pct: 7.08
+s5_div: -0.2
 s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/semi_subsystems
 - mcap/large
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: ab6ad22de3dda6625ce973887c25b23387598c15db3df4693ed66fc5d202fec0
+wiki_state_hash: a0ad298ee07f6fb45371dd3e44bcecb03a9b211ac6623c8b2cf17dda501474bc
 ---
 
 # Qnity Electronics, Inc. (Q)
@@ -41,12 +41,12 @@ wiki_state_hash: ab6ad22de3dda6625ce973887c25b23387598c15db3df4693ed66fc5d202fec
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -25.20 / 37.40 |
+| Net Score / Quant Composite | -4.78 / 47.61 |
 | Market Cap | $23.20B (Sweet Spot $2B-$80B: Yes) |
 | Price | 111.00 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.384 / 0.603 |
+| Bull / Bear Edge | 0.490 / 0.531 |
 
 ## 45-DTE Options Surface
 
@@ -66,16 +66,16 @@ wiki_state_hash: ab6ad22de3dda6625ce973887c25b23387598c15db3df4693ed66fc5d202fec
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ENTG]], [[MKSI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -37.13 | 39.08% | 1.7 | 1.1222 | 7.56% | -0.1125 | 0.0 |
+| 0.66 | 36.97% | 1.7 | 0.6271 | 7.08% | -0.2 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $173.30 sat 47% above Q's price of $117.15 when this signal was computed (10 analysts)
-- **[medium] `sentiment_price_divergence`:** Q sentiment reads bullish (0.50) while the share price fell 2.2% on Dec 2
-- **[medium] `options_skew_extreme`:** Q 25-delta skew steepened to the 96th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $173.30 was 42% above Q's $121.69 price on Dec 4 (10 analysts)
+- **[medium] `sentiment_price_divergence`:** Q sentiment reads bearish (-0.50) while the share price rose 3.9% on Dec 3
+- **[medium] `price_sentiment_divergence`:** Q price up 3.9% with lower than average volume (1.63M vs 2.16M average, 0.8x), weak move that may not be sustainable
 <!-- STAGE5_END -->

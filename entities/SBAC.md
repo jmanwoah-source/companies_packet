@@ -2,9 +2,9 @@
 ticker: SBAC
 name: "SBA Communications Corporation"
 pillar: AI_INFRA
-tier: NEUTRAL
-net_score: 19.6
-quant_composite_score: 59.8
+tier: EMERGING_EDGE
+net_score: 41.16
+quant_composite_score: 70.58
 market_cap: 18549545640.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,24 +15,24 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.89
-s5_sv_pct: 47.7
+s5_d30: -15.17
+s5_sv_pct: 39.35
 s5_dtc: 2.91
-s5_pc_vol: 0.235
-s5_em_5d_pct: 4.74
-s5_div: -0.134
+s5_pc_vol: 0.474
+s5_em_5d_pct: 4.4
+s5_div: null
 s5_wc_mat: 0.471
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/ai_infra
 - etf/dtcr
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/neutral
+- tier/emerging_edge
 - gate/note_convexity
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: bf898cfe19d9658f14dd47ffc5dcdaf6050ce5fbe4b90424ef66288abc150780
+wiki_state_hash: a8f1cd06efde1b3d8a7fc8271ffc76123ee3b6b1c6927234d3eca595f0118b73
 ---
 
 # SBA Communications Corporation (SBAC)
@@ -42,13 +42,13 @@ wiki_state_hash: bf898cfe19d9658f14dd47ffc5dcdaf6050ce5fbe4b90424ef66288abc15078
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 19.60 / 59.80 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 41.16 / 70.58 |
 | Market Cap | $18.55B (Sweet Spot $2B-$80B: Yes) |
 | Price | 177.63 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.562 / 0.394 |
+| Bull / Bear Edge | 0.719 / 0.347 |
 
 ## 45-DTE Options Surface
 
@@ -68,16 +68,16 @@ wiki_state_hash: bf898cfe19d9658f14dd47ffc5dcdaf6050ce5fbe4b90424ef66288abc15078
 - Constituent ETFs: DTCR (5.19%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[AMT]], [[CCI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.89 | 47.7% | 2.91 | 0.2353 | 4.74% | -0.1342 | 0.471 |
+| -15.17 | 39.35% | 2.91 | 0.4737 | 4.4% | None | 0.471 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $222.19 sat 25% above SBAC's price of $177.29 when this signal was computed (21 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $222.19 was 27% above SBAC's $173.75 price on Dec 4 (21 analysts)
 - **[medium] `sentiment_price_divergence`:** SBAC sentiment reads bearish (-0.67) while the share price rose 0.6% on Dec 2
 - **[medium] `options_skew_extreme`:** SBAC 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
 

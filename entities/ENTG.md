@@ -3,8 +3,8 @@ ticker: ENTG
 name: "Entegris, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -38.66
-quant_composite_score: 30.67
+net_score: -20.48
+quant_composite_score: 39.76
 market_cap: 20779272000.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,21 +15,21 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 5.43
-s5_sv_pct: 59.73
+s5_d30: -3.38
+s5_sv_pct: 41.54
 s5_dtc: 2.06
-s5_pc_vol: 0.303
-s5_em_5d_pct: 9.69
-s5_div: 0.004
+s5_pc_vol: 0.067
+s5_em_5d_pct: 9.76
+s5_div: -0.108
 s5_wc_mat: null
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/semi_subsystems
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 701768132e1946017e7389656f5c60a09439401e7ed06bd8394b3958a63071ca
+wiki_state_hash: b8750b4eff5337df04f3ceaf2c4f898afe0a929180d266099c4cd9033d892a01
 ---
 
 # Entegris, Inc. (ENTG)
@@ -40,12 +40,12 @@ wiki_state_hash: 701768132e1946017e7389656f5c60a09439401e7ed06bd8394b3958a63071c
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -38.66 / 30.67 |
+| Net Score / Quant Composite | -20.48 / 39.76 |
 | Market Cap | $20.78B (Sweet Spot $2B-$80B: Yes) |
 | Price | 135.99 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.325 / 0.671 |
+| Bull / Bear Edge | 0.415 / 0.591 |
 
 ## 45-DTE Options Surface
 
@@ -65,13 +65,13 @@ wiki_state_hash: 701768132e1946017e7389656f5c60a09439401e7ed06bd8394b3958a63071c
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MKSI]], [[Q]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.43 | 59.73% | 2.06 | 0.3029 | 9.69% | 0.0039 | None |
+| -3.38 | 41.54% | 2.06 | 0.0672 | 9.76% | -0.1076 | None |
 
 ### PRO Anomalies
 - **[medium] `analyst_called_it`:** ENTG rose 20.2% over the 5 sessions to Dec 2. Stifel Nicolaus raised its price target to $200 on Oct 7, 48 days before the move began. Of the 5 firms that published a price target on ENTG in the 90 days before the move, 3 had revised upward, 0 had revised downward and 2 left targets unchanged.

@@ -3,8 +3,8 @@ ticker: HUBB
 name: "Hubbell Incorporated"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 10.25
-quant_composite_score: 55.13
+net_score: 32.36
+quant_composite_score: 66.18
 market_cap: 22930918350.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 55.45
+s5_d30: -9.54
+s5_sv_pct: 53.29
 s5_dtc: 4.14
-s5_pc_vol: 0.244
-s5_em_5d_pct: 4.95
-s5_div: 0.013
+s5_pc_vol: 0.089
+s5_em_5d_pct: 4.68
+s5_div: 0.015
 s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,8 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 8587949a3dea86c003725dcb60842bd0282bbe71ae8e92d96f3131eb21a15501
+wiki_state_hash: 1cdaa2b7a6642b11d16bf42423de2190d0a292182f7de6881e5777a57adf59a4
 ---
 
 # Hubbell Incorporated (HUBB)
@@ -43,12 +42,12 @@ wiki_state_hash: 8587949a3dea86c003725dcb60842bd0282bbe71ae8e92d96f3131eb21a1550
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 10.25 / 55.13 |
+| Net Score / Quant Composite | 32.36 / 66.18 |
 | Market Cap | $22.93B (Sweet Spot $2B-$80B: Yes) |
 | Price | 434.01 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.525 / 0.438 |
+| Bull / Bear Edge | 0.671 / 0.385 |
 
 ## 45-DTE Options Surface
 
@@ -64,18 +63,17 @@ wiki_state_hash: 8587949a3dea86c003725dcb60842bd0282bbe71ae8e92d96f3131eb21a1550
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-02 (days: 60, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (2.78%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-04)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ETN]], [[FPS]], [[NVT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 55.45% | 4.14 | 0.2439 | 4.95% | 0.0129 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[NVT]]
+| -9.54 | 53.29% | 4.14 | 0.0889 | 4.68% | 0.0151 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `options_skew_extreme`:** HUBB 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.

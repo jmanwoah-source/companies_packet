@@ -3,8 +3,8 @@ ticker: KOPN
 name: "Kopin Corp."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -28.69
-quant_composite_score: 35.66
+net_score: -8.76
+quant_composite_score: 45.62
 market_cap: 523605803.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 0516ff243aa09d6879a17b0d7f634069d28734dc30032599551667b97c5bd7c9
+wiki_state_hash: 4acf4b386e0d7780176b097a7563f707fa48a2e104fe70c11777b6ed590f564d
 ---
 
 # Kopin Corp. (KOPN)
@@ -32,12 +32,12 @@ wiki_state_hash: 0516ff243aa09d6879a17b0d7f634069d28734dc30032599551667b97c5bd7c
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -28.69 / 35.66 |
+| Net Score / Quant Composite | -8.76 / 45.62 |
 | Market Cap | $523.6M (Sweet Spot $2B-$80B: No) |
 | Price | 2.81 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.369 / 0.620 |
+| Bull / Bear Edge | 0.471 / 0.546 |
 
 ## 45-DTE Options Surface
 

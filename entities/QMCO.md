@@ -3,8 +3,8 @@ ticker: QMCO
 name: "Quantum Corporation"
 pillar: AI_INFRA
 tier: WATCHLIST
-net_score: -71.2
-quant_composite_score: 14.4
+net_score: -61.82
+quant_composite_score: 19.09
 market_cap: 528486770.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -14,23 +14,21 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 1.2
-s5_sv_pct: 29.65
+s5_action: "MONITOR"
+s5_d30: -1.27
+s5_sv_pct: 26.7
 s5_dtc: 3.27
-s5_pc_vol: 1.057
-s5_em_5d_pct: 19.24
+s5_pc_vol: 0.976
+s5_em_5d_pct: 15.33
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/ai_infra
 - mcap/small
 - tier/watchlist
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
-wiki_state_hash: b343aaf4952cad5aa099a7784ca65f6b84050badd94ed1907378e36962fba1bb
+wiki_state_hash: d9c0438d7bb6cca2cda9fa03e2b7700604c1b5176fcda4582c1603d7d0fbf615
 ---
 
 # Quantum Corporation (QMCO)
@@ -41,12 +39,12 @@ wiki_state_hash: b343aaf4952cad5aa099a7784ca65f6b84050badd94ed1907378e36962fba1b
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -71.20 / 14.40 |
+| Net Score / Quant Composite | -61.82 / 19.09 |
 | Market Cap | $528.5M (Sweet Spot $2B-$80B: No) |
 | Price | 13.36 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.135 / 0.892 |
+| Bull / Bear Edge | 0.172 / 0.786 |
 
 ## 45-DTE Options Surface
 
@@ -66,16 +64,16 @@ wiki_state_hash: b343aaf4952cad5aa099a7784ca65f6b84050badd94ed1907378e36962fba1b
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-04)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[NTAP]], [[P]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 1.2 | 29.65% | 3.27 | 1.0571 | 19.24% | None | None |
+| -1.27 | 26.7% | 3.27 | 0.9758 | 15.33% | None | None |
 
 ### PRO Anomalies
-- **[high] `company_kpi_trend`:** QMCO: Adjusted EBITDA up 2152.0% year over year, Q2 FY2026 to Q2 FY2027 (favorable)
-- **[high] `company_kpi_trend`:** QMCO: Product Revenue up 77.0% year over year, Q2 FY2026 to Q2 FY2027 (favorable)
-- **[high] `company_kpi_trend`:** QMCO: Secondary Storage Systems Revenue up 126.2% year over year, Q2 FY2026 to Q2 FY2027 (favorable)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $29.33 was 110% above QMCO's $13.96 price on Dec 4 (3 analysts)
+- **[high] `mentions_3std_deviation`:** QMCO Mentions is significantly above, 9.2 standard deviations above baseline (current: 92.00, baseline: 13.52)
+- **[high] `mention_anomaly`:** QMCO experiencing extreme mention volume spike: 92 mentions (4.6σ above its recent baseline)
 <!-- STAGE5_END -->

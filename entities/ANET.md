@@ -3,35 +3,34 @@ ticker: ANET
 name: "Arista Networks, Inc."
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 65.24
-quant_composite_score: 82.62
+net_score: 70.54
+quant_composite_score: 85.27
 market_cap: 220753882000.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -57.08
-s5_sv_pct: 52.17
+s5_d30: -13.72
+s5_sv_pct: 33.23
 s5_dtc: 1.47
-s5_pc_vol: 0.923
-s5_em_5d_pct: 7.49
-s5_div: 0.118
+s5_pc_vol: 0.309
+s5_em_5d_pct: 7.56
+s5_div: 0.175
 s5_wc_mat: 0.112
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
 - tier/emerging_edge
-- gate/note_convexity
-- liquidity/thin_risk
+- gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: edbf1fed4dd0a078b8fdde8fe18e9b619fa0c584f616bef0a835431447386437
+wiki_state_hash: 1f355004202220f69739986a64fa6c31374874aefa2af7354421928904058d93
 ---
 
 # Arista Networks, Inc. (ANET)
@@ -42,24 +41,24 @@ wiki_state_hash: edbf1fed4dd0a078b8fdde8fe18e9b619fa0c584f616bef0a83543144738643
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 65.24 / 82.62 |
+| Net Score / Quant Composite | 70.54 / 85.27 |
 | Market Cap | $220.75B (Sweet Spot $2B-$80B: No) |
 | Price | 174.73 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.934 / 0.272 |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.028 / 0.282 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5190 / 0.9910 / 0.524 |
-| Primary 0.45d Spread / OI / DTE | 12.40% / 0 / 50 |
-| 25d Skew Norm / 5d Delta | 0.0499 / -0.1225 |
-| 25d Call Wing (Spread / OI) | 50.51% / 0.0 |
-| 25d Put Wing (Spread / OI) | 41.86% / 0.0 |
-| Risk Note |  | convexity_gate: OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5285 / 0.9796 / 0.539 |
+| Primary 0.45d Spread / OI / DTE | 22.51% / 4 / 49 |
+| 25d Skew Norm / 5d Delta | 0.1542 / -0.0182 |
+| 25d Call Wing (Spread / OI) | 30.43% / 0.0 |
+| 25d Put Wing (Spread / OI) | 23.73% / 0.0 |
+| Risk Note |  | convexity_gate: spread 22.5%; OI 4 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,17 +66,17 @@ wiki_state_hash: edbf1fed4dd0a078b8fdde8fe18e9b619fa0c584f616bef0a83543144738643
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[CIEN]], [[HPE]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -57.08 | 52.17% | 1.47 | 0.9228 | 7.49% | 0.118 | 0.112 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[HPE]]
+| -13.72 | 33.23% | 1.47 | 0.309 | 7.56% | 0.1749 | 0.112 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[CIEN]], [[HPE]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $248.61 sat 25% above ANET's price of $198.88 when this signal was computed (29 analysts)
+- **[medium] `analyst_called_it`:** ANET rose 22.7% over the 5 sessions to Dec 3. Ben Reitzes at Melius Research raised its price target to $305 on Nov 4, 21 days before the move began. Of the 9 firms that published a price target on ANET in the 90 days before the move, 5 had revised upward, 1 had revised downward and 3 left targets unchanged.
 - **[medium] `short_interest_spike`:** Short interest in ANET rose 37% to 16.48M shares (1.6% of float, ~1.5 days to cover)
-- **[medium] `options_skew_extreme`:** ANET 25-delta skew steepened to the 95th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `options_pc_ratio_extreme`:** ANET put/call volume ratio fell to the 4th percentile of its 1-year range (0.31): call activity is unusually dominant relative to this stock's own history.
 <!-- STAGE5_END -->

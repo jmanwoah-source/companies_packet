@@ -2,9 +2,9 @@
 ticker: CRUS
 name: "Cirrus Logic, Inc."
 pillar: NEXTGEN_COMPUTE
-tier: GOLDEN
-net_score: 78.52
-quant_composite_score: 89.26
+tier: EMERGING_EDGE
+net_score: 87.47
+quant_composite_score: 93.74
 market_cap: 6052012388.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -14,25 +14,27 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 11.31
-s5_sv_pct: 70.3
+s5_action: "VETO_SQUEEZE"
+s5_d30: 13.81
+s5_sv_pct: 59.05
 s5_dtc: 4.26
-s5_pc_vol: 0.304
-s5_em_5d_pct: 5.43
-s5_div: 0.186
+s5_pc_vol: 1.196
+s5_em_5d_pct: 5.36
+s5_div: 0.088
 s5_wc_mat: null
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
 - etf/xsd
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/golden
+- tier/emerging_edge
 - gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/sympathy_lag
-wiki_state_hash: 7763055dacb3f221324c1f61f2d33fec327b2c1625928b3dad77f1b9977aff04
+wiki_state_hash: 20c42e35b318a9615f8b88735a4813b9a7d3b88f1e60b8a6c8fea57cc4d3cac0
 ---
 
 # Cirrus Logic, Inc. (CRUS)
@@ -42,13 +44,13 @@ wiki_state_hash: 7763055dacb3f221324c1f61f2d33fec327b2c1625928b3dad77f1b9977aff0
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | GOLDEN |
-| Net Score / Quant Composite | 78.52 / 89.26 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 87.47 / 93.74 |
 | Market Cap | $6.05B (Sweet Spot $2B-$80B: Yes) |
 | Price | 121.38 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.900 / 0.000 |
+| Bull / Bear Edge | 1.150 / 0.000 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +66,7 @@ wiki_state_hash: 7763055dacb3f221324c1f61f2d33fec327b2c1625928b3dad77f1b9977aff0
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-02 (days: 60, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (3.50%), QTUM (1.13%)
 
 ## Adversarial Red Team
@@ -78,13 +80,13 @@ wiki_state_hash: 7763055dacb3f221324c1f61f2d33fec327b2c1625928b3dad77f1b9977aff0
 | Tribunal Summary | Clean CALL setup. Fortress balance sheet (AltmanZ 11.24). No dilution, churn, or margin compression risks. Share buybacks support thesis. Low risk of thesis failure. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-04)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[SWKS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 11.31 | 70.3% | 4.26 | 0.3043 | 5.43% | 0.1864 | None |
+| 13.81 | 59.05% | 4.26 | 1.1959 | 5.36% | 0.0885 | None |
 - **Sympathy Lag Alert:** Trailing surging peer(s): [[SWKS]]
 
 ### PRO Anomalies

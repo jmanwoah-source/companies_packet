@@ -3,8 +3,8 @@ ticker: BDC
 name: "Belden Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -35.84
-quant_composite_score: 32.08
+net_score: -17.11
+quant_composite_score: 41.45
 market_cap: 4033556000.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 22.23
-s5_sv_pct: 76.01
+s5_d30: 23.99
+s5_sv_pct: 54.13
 s5_dtc: 7.77
-s5_pc_vol: 0.053
-s5_em_5d_pct: 7.08
-s5_div: null
+s5_pc_vol: 0.23
+s5_em_5d_pct: 6.67
+s5_div: -0.194
 s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 2ee84b3e2e0a72d8469ae34d4de617750628706f16bf423666167f6fd180e542
+wiki_state_hash: 72387e6f870d1d2815b15195ccb60cd1d778f6dc9f5603538e7589ff3ec19f5c
 ---
 
 # Belden Inc. (BDC)
@@ -43,12 +43,12 @@ wiki_state_hash: 2ee84b3e2e0a72d8469ae34d4de617750628706f16bf423666167f6fd180e54
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -35.84 / 32.08 |
+| Net Score / Quant Composite | -17.11 / 41.45 |
 | Market Cap | $4.03B (Sweet Spot $2B-$80B: Yes) |
 | Price | 103.16 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.338 / 0.656 |
+| Bull / Bear Edge | 0.431 / 0.578 |
 
 ## 45-DTE Options Surface
 
@@ -68,16 +68,16 @@ wiki_state_hash: 2ee84b3e2e0a72d8469ae34d4de617750628706f16bf423666167f6fd180e54
 - Constituent ETFs: GRID (0.01%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
+## Stage 5: Live Signal Telemetry (2026-12-04)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 22.23 | 76.01% | 7.77 | 0.0526 | 7.08% | None | 0.0 |
+| 23.99 | 54.13% | 7.77 | 0.2304 | 6.67% | -0.1944 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $145.00 sat 34% above BDC's price of $107.95 when this signal was computed (6 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $145.00 was 27% above BDC's $113.62 price on Dec 4 (6 analysts)
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on BDC surged to 32% of volume, well above its 20-day avg of 21%
 - **[medium] `price_sentiment_divergence`:** BDC price up 4.0% with significantly lower volume (133.72K vs 374.66K average, 0.4x), weak move that may not be sustainable
 <!-- STAGE5_END -->

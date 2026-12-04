@@ -3,8 +3,8 @@ ticker: SMR
 name: "NuScale Power Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -23.64
-quant_composite_score: 38.18
+net_score: 32.04
+quant_composite_score: 66.02
 market_cap: 1037659224.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -14,22 +14,24 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 9.72
-s5_sv_pct: 45.36
+s5_action: "VETO_SQUEEZE"
+s5_d30: 28.13
+s5_sv_pct: 39.49
 s5_dtc: 2.88
-s5_pc_vol: 0.343
-s5_em_5d_pct: 12.37
-s5_div: -0.088
+s5_pc_vol: 0.247
+s5_em_5d_pct: 14.09
+s5_div: -0.169
 s5_wc_mat: 0.0
-s5_updated: "2026-12-03"
+s5_updated: "2026-12-04"
 tags:
 - pillar/energy_materials
 - etf/ura
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 92a6fd3db8c350554b1dec31f33bde4d26f66123d4558c2c1823d474cbd73b67
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: 1ae5b7a3606f3645ce45b36614f30c93a156c30b271f1d6a6e78d20ee195b115
 ---
 
 # NuScale Power Corporation (SMR)
@@ -40,24 +42,24 @@ wiki_state_hash: 92a6fd3db8c350554b1dec31f33bde4d26f66123d4558c2c1823d474cbd73b6
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -23.64 / 38.18 |
+| Net Score / Quant Composite | 32.04 / 66.02 |
 | Market Cap | $1.04B (Sweet Spot $2B-$80B: No) |
 | Price | 3.48 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.508 / 0.712 |
+| Bull / Bear Edge | 0.814 / 0.532 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9345 / 1.1772 / 0.794 |
-| Primary 0.45d Spread / OI / DTE | 37.62% / 0 / 50 |
-| 25d Skew Norm / 5d Delta | 0.3749 / 0.3720 |
-| 25d Call Wing (Spread / OI) | 118.37% / 0.0 |
-| 25d Put Wing (Spread / OI) | 196.23% / 0.0 |
-| Risk Note |  | convexity_gate: spread 37.6%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 1.0191 / 1.1839 / 0.861 |
+| Primary 0.45d Spread / OI / DTE | 45.33% / 0 / 49 |
+| 25d Skew Norm / 5d Delta | -0.3433 / -0.3462 |
+| 25d Call Wing (Spread / OI) | 137.78% / 0.0 |
+| 25d Put Wing (Spread / OI) | 80.85% / 0.0 |
+| Risk Note |  | convexity_gate: spread 45.3%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -65,16 +67,16 @@ wiki_state_hash: 92a6fd3db8c350554b1dec31f33bde4d26f66123d4558c2c1823d474cbd73b6
 - Constituent ETFs: URA (1.68%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-03)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-04)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[OKLO]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 9.72 | 45.36% | 2.88 | 0.3434 | 12.37% | -0.0876 | 0.0 |
+| 28.13 | 39.49% | 2.88 | 0.247 | 14.09% | -0.1689 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $8.09 sat 110% above SMR's price of $3.84 when this signal was computed (16 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $8.09 was 107% above SMR's $3.91 price on Dec 4 (16 analysts)
 - **[medium] `options_oi_wall_concentration`:** SMR has a large put open-interest wall at the $2.50 strike for 2026-12-11: 22,409 contracts, 18% of all put open interest. Large walls often act as reference levels into expiry.
 - **[medium] `sentiment_price_divergence`:** SMR sentiment reads bearish (-0.22) while the share price rose 7.1% on Nov 27
 <!-- STAGE5_END -->
