@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: GOLDEN
 net_score: 88.76
 quant_composite_score: 94.38
-market_cap: 4071788014.0
+market_cap: 3858922358.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 2d9c83e27ca7e9a3ca3c9c8089ffa219170abd158d7ebdedb209d3e16058a9b5
+wiki_state_hash: 80545e3c9ebdafeb9bcdda2656dcdaa4ece148885e8190b08b8c336e9cd71fba
 ---
 
 # Oklo Inc. (OKLO)
@@ -45,8 +45,8 @@ wiki_state_hash: 2d9c83e27ca7e9a3ca3c9c8089ffa219170abd158d7ebdedb209d3e16058a9b
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | GOLDEN |
 | Net Score / Quant Composite | 88.76 / 94.38 |
-| Market Cap | $4.07B (Sweet Spot $2B-$80B: Yes) |
-| Price | 20.85 |
+| Market Cap | $3.86B (Sweet Spot $2B-$80B: Yes) |
+| Price | 19.76 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 1.332 / 0.133 |
@@ -66,17 +66,17 @@ wiki_state_hash: 2d9c83e27ca7e9a3ca3c9c8089ffa219170abd158d7ebdedb209d3e16058a9b
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: URA (4.39%)
+- Constituent ETFs: URA (4.49%)
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-12-04 / CALL |
-| Triage / Kill Risk / Score Adj | PASS / 65% / -5.0 |
+| As-Of / Direction | 2026-12-05 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 35% / -2.0 |
 | 10-K Corpus / Degraded | 14552 chars / No |
-| Primary Risk | Pre-revenue stage with zero customer concentration (null) and no backlog. Thesis relies entirely on regulatory milestones and future capex execution. High binary risk of delay or cost overrun without binding contracts. |
-| Tribunal Summary | Strong balance sheet (AltmanZ 20.92) masks lack of commercial traction. No revenue, no customers, no backlog. Call thesis depends on successful execution of Aurora-Idaho build and regulatory approvals, which are binary and unproven at scale. Thin short wing exacerbates gamma risk. |
+| Primary Risk | Pre-revenue stage with no customer concentration or WIP stall. Risk stems from binary regulatory execution and high IV premium (0.877) rather than fundamental dilution or churn. |
+| Tribunal Summary | Strong balance sheet (AltmanZ 20.76) and clear path to commercialization (Groves-1 op, fuel control). However, zero revenue history and extreme options skew (99th percentile) suggest high volatility risk for a 30-60 DTE call. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

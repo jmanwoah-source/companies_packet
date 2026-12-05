@@ -3,9 +3,9 @@ ticker: IPGP
 name: "IPG Photonics Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: EMERGING_EDGE
-net_score: 65.19
-quant_composite_score: 82.59
-market_cap: 2707343437.0
+net_score: 56.15
+quant_composite_score: 78.07
+market_cap: 2883539677.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 563a8b0f1abd85a18e55b57914b8927d5989a2c750e1dddf356a662d37fb1347
+wiki_state_hash: 82972926b29cc5a896cab7c2efec24b37669f86f0fbf3c23788c57ebb1d8e9bb
 ---
 
 # IPG Photonics Corporation (IPGP)
@@ -33,12 +33,12 @@ wiki_state_hash: 563a8b0f1abd85a18e55b57914b8927d5989a2c750e1dddf356a662d37fb134
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 65.19 / 82.59 |
-| Market Cap | $2.71B (Sweet Spot $2B-$80B: Yes) |
-| Price | 63.69 |
+| Net Score / Quant Composite | 56.15 / 78.07 |
+| Market Cap | $2.88B (Sweet Spot $2B-$80B: Yes) |
+| Price | 67.83 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.879 / 0.218 |
+| Bull / Bear Edge | 0.812 / 0.272 |
 
 ## 45-DTE Options Surface
 
@@ -55,7 +55,7 @@ wiki_state_hash: 563a8b0f1abd85a18e55b57914b8927d5989a2c750e1dddf356a662d37fb134
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: ROBO (1.52%)
+- Constituent ETFs: ROBO (1.67%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

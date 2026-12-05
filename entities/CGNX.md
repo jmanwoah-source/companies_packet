@@ -5,7 +5,7 @@ pillar: PHYSICAL_AI_ROBOTICS
 tier: EMERGING_EDGE
 net_score: 72.69
 quant_composite_score: 86.34
-market_cap: 8151178980.0
+market_cap: 8417216220.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 247e0f9d9807e29d28fd249c4a68836750780a69f08376065714c5de5bedcc1c
+wiki_state_hash: 5b931458ea5d7d94edc1ed7226496d8ec3bd6ba5df1e38e0026075f0b7ed7a33
 ---
 
 # Cognex Corporation (CGNX)
@@ -42,8 +42,8 @@ wiki_state_hash: 247e0f9d9807e29d28fd249c4a68836750780a69f08376065714c5de5bedcc1
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | EMERGING_EDGE |
 | Net Score / Quant Composite | 72.69 / 86.34 |
-| Market Cap | $8.15B (Sweet Spot $2B-$80B: Yes) |
-| Price | 48.41 |
+| Market Cap | $8.42B (Sweet Spot $2B-$80B: Yes) |
+| Price | 49.99 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.947 / 0.163 |
@@ -63,7 +63,7 @@ wiki_state_hash: 247e0f9d9807e29d28fd249c4a68836750780a69f08376065714c5de5bedcc1
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: ROBO (1.14%)
+- Constituent ETFs: ROBO (1.15%)
 
 ## Adversarial Red Team
 

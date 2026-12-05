@@ -8,14 +8,14 @@ tags:
   - pillar/semi_subsystems
   - etf/qtum
   - etf/smh
-wiki_state_hash: c0fc0a68ece6ecbe9ce9a1d0ee2dc1e1bf52386d7a85053dc3090b6f9daaae0c
+wiki_state_hash: 7cb939a868c7f79b8a1e8650bc11881b766fc0918fa597e10591f81a5aec75b2
 ---
 
 # Mega-Cap Catalyst Hub: Asml Holding Nv (ASML)
 
 - Role: Upstream / sector catalyst bellwether (not scored in $500M-$300B entity set)
 - Primary Pillar Hub: [[HUB_SEMI_SUBSYSTEMS]]
-- ETF Benchmark Weights: SMH (4.63%), QTUM (1.13%)
+- ETF Benchmark Weights: SMH (4.38%), QTUM (1.03%)
 
 ## Linked Corridor Entities
 

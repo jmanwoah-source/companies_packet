@@ -3,9 +3,9 @@ ticker: ALGM
 name: "Allegro MicroSystems, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 68.19
-quant_composite_score: 84.1
-market_cap: 5305441350.0
+net_score: 63.67
+quant_composite_score: 81.84
+market_cap: 5717568780.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 4d5b2ee97617f2c38bfe593be03e0d86016a256ced70e6b945ff53bf483609e3
+wiki_state_hash: 72d3a8dd511e47dc1d92345c68568f16b71ad29184186371145d0a3d9a468b4c
 ---
 
 # Allegro MicroSystems, Inc. (ALGM)
@@ -43,12 +43,12 @@ wiki_state_hash: 4d5b2ee97617f2c38bfe593be03e0d86016a256ced70e6b945ff53bf483609e
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 68.19 / 84.10 |
-| Market Cap | $5.31B (Sweet Spot $2B-$80B: Yes) |
-| Price | 28.45 |
+| Net Score / Quant Composite | 63.67 / 81.84 |
+| Market Cap | $5.72B (Sweet Spot $2B-$80B: Yes) |
+| Price | 30.66 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.905 / 0.197 |
+| Bull / Bear Edge | 0.867 / 0.228 |
 
 ## 45-DTE Options Surface
 
@@ -65,7 +65,7 @@ wiki_state_hash: 4d5b2ee97617f2c38bfe593be03e0d86016a256ced70e6b945ff53bf483609e
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (2.49%)
+- Constituent ETFs: XSD (2.65%)
 
 ## Adversarial Red Team
 

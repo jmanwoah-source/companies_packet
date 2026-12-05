@@ -3,9 +3,9 @@ ticker: AXTI
 name: "AXT, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 65.26
-quant_composite_score: 82.63
-market_cap: 2390321906.0
+net_score: 38.24
+quant_composite_score: 69.12
+market_cap: 2412010282.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - tier/emerging_edge
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 54d8cd03863225db1492724c5f3b33880cd4e0f321a88c8b804f1078525c0cb9
+wiki_state_hash: e5aa6b0d1b48ffcd4db54177525657c3ee1a943986c3da1e44cb4923578abff8
 ---
 
 # AXT, Inc. (AXTI)
@@ -41,12 +41,12 @@ wiki_state_hash: 54d8cd03863225db1492724c5f3b33880cd4e0f321a88c8b804f1078525c0cb
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 65.26 / 82.63 |
-| Market Cap | $2.39B (Sweet Spot $2B-$80B: Yes) |
-| Price | 36.37 |
+| Net Score / Quant Composite | 38.24 / 69.12 |
+| Market Cap | $2.41B (Sweet Spot $2B-$80B: Yes) |
+| Price | 36.70 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.029 / 0.366 |
+| Bull / Bear Edge | 0.848 / 0.506 |
 
 ## 45-DTE Options Surface
 

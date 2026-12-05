@@ -3,9 +3,9 @@ ticker: ESE
 name: "ESCO Technologies Inc."
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 76.44
-quant_composite_score: 88.22
-market_cap: 5563650013.0
+net_score: 76.03
+quant_composite_score: 88.02
+market_cap: 5731531047.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -31,7 +31,7 @@ tags:
 - tier/emerging_edge
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 18a5428cab6637666e60736bcc7200cbaf05c7a6a90d219278c5c468d0257a3d
+wiki_state_hash: 48f289808a3a890c7c6dad29d226b960e9eb15c2060d32f182b53ea81e040c25
 ---
 
 # ESCO Technologies Inc. (ESE)
@@ -42,12 +42,12 @@ wiki_state_hash: 18a5428cab6637666e60736bcc7200cbaf05c7a6a90d219278c5c468d0257a3
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 76.44 / 88.22 |
-| Market Cap | $5.56B (Sweet Spot $2B-$80B: Yes) |
-| Price | 214.75 |
+| Net Score / Quant Composite | 76.03 / 88.02 |
+| Market Cap | $5.73B (Sweet Spot $2B-$80B: Yes) |
+| Price | 221.23 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 1.048 / 0.193 |
+| Bull / Bear Edge | 0.982 / 0.135 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: 18a5428cab6637666e60736bcc7200cbaf05c7a6a90d219278c5c468d0257a3
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-19 (days: -15, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-11-19 (days: -16, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.03%)
 
 <!-- STAGE5_START -->

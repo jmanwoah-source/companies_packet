@@ -3,9 +3,9 @@ ticker: ESTC
 name: "Elastic N.V."
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 61.81
-quant_composite_score: 80.9
-market_cap: 8908337594.0
+net_score: 66.61
+quant_composite_score: 83.3
+market_cap: 8462286118.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 118ab8f8d754114c4a3b3ba34dca1cc20e70ee10ef67b1afc11bc96d0aec0bc7
+wiki_state_hash: c65a93bc0ba1070d12049333f8b68de7d1e9b07b2abd1e863cd8d04c38d2b962
 ---
 
 # Elastic N.V. (ESTC)
@@ -44,12 +44,12 @@ wiki_state_hash: 118ab8f8d754114c4a3b3ba34dca1cc20e70ee10ef67b1afc11bc96d0aec0bc
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 61.81 / 80.90 |
-| Market Cap | $8.91B (Sweet Spot $2B-$80B: Yes) |
-| Price | 84.28 |
+| Net Score / Quant Composite | 66.61 / 83.30 |
+| Market Cap | $8.46B (Sweet Spot $2B-$80B: Yes) |
+| Price | 80.06 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.914 / 0.301 |
+| Bull / Bear Edge | 0.891 / 0.208 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +65,8 @@ wiki_state_hash: 118ab8f8d754114c4a3b3ba34dca1cc20e70ee10ef67b1afc11bc96d0aec0bc
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-19 (days: -15, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: QTUM (2.06%)
+- Earnings: 2026-11-19 (days: -16, tag: CLEAN_WINDOW)
+- Constituent ETFs: QTUM (1.75%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

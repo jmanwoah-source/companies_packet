@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: EMERGING_EDGE
 net_score: 75.6
 quant_composite_score: 87.8
-market_cap: 1386077104.0
+market_cap: 1517265161.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 17ceedb3a6ff64ed810afdf75a6058c988abc5bd460fced397ae3139905ba71c
+wiki_state_hash: 9cbbc15e44f082cdb1e2fb366dedb5a69bcae882182526dbbc4dbc0a2993284c
 ---
 
 # Arlo Technologies, Inc. (ARLO)
@@ -32,8 +32,8 @@ wiki_state_hash: 17ceedb3a6ff64ed810afdf75a6058c988abc5bd460fced397ae3139905ba71
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
 | Net Score / Quant Composite | 75.60 / 87.80 |
-| Market Cap | $1.39B (Sweet Spot $2B-$80B: No) |
-| Price | 12.89 |
+| Market Cap | $1.52B (Sweet Spot $2B-$80B: No) |
+| Price | 14.11 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.978 / 0.139 |

@@ -3,9 +3,9 @@ ticker: STX
 name: "Seagate Technology Holdings plc"
 pillar: AI_INFRA
 tier: GOLDEN
-net_score: 91.56
-quant_composite_score: 95.78
-market_cap: 116998059260.0
+net_score: 92.65
+quant_composite_score: 96.32
+market_cap: 124679170320.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 5548032322a97132a065b9038895a2f0eee10682f91185db13166945f0aeaba1
+wiki_state_hash: 7b33df407c0270325b929cc66c38b8f4a927b387270b15e236f7528f16f0a26c
 ---
 
 # Seagate Technology Holdings plc (STX)
@@ -41,12 +41,12 @@ wiki_state_hash: 5548032322a97132a065b9038895a2f0eee10682f91185db13166945f0aeaba
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | GOLDEN |
-| Net Score / Quant Composite | 91.56 / 95.78 |
-| Market Cap | $117.00B (Sweet Spot $2B-$80B: No) |
-| Price | 509.66 |
+| Net Score / Quant Composite | 92.65 / 96.32 |
+| Market Cap | $124.68B (Sweet Spot $2B-$80B: No) |
+| Price | 543.12 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.380 / 0.053 |
+| Bull / Bear Edge | 1.415 / 0.027 |
 
 ## 45-DTE Options Surface
 
@@ -62,18 +62,18 @@ wiki_state_hash: 5548032322a97132a065b9038895a2f0eee10682f91185db13166945f0aeaba
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 53, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-11-28 / CALL |
-| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
-| 10-K Corpus / Degraded | 8246 chars / No |
-| Primary Risk | No bull traps detected. Strong earnings momentum, fortress balance sheet, and clear AI data center tailwinds. |
-| Tribunal Summary | CALL thesis is robust. Key risks are macro/geopolitical (noted in 10-K) but currently outweighed by 60% revenue growth and record margins. No dilution or concentration risks found. |
+| As-Of / Direction | 2026-12-05 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 35% / -2.0 |
+| 10-K Corpus / Degraded | 10296 chars / No |
+| Primary Risk | 10-K explicitly warns that limited key customers account for significant revenue; loss/delay could adversely affect results. |
+| Tribunal Summary | Strong momentum (+60% rev growth, record margins) and fortress balance sheet (AltmanZ 14.19) support CALL thesis. However, explicit 10-K warning regarding high customer concentration creates a binary risk if top cloud providers cut capex or shift suppliers, potentially invalidating the growth trajectory within the 30-60 DTE window. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

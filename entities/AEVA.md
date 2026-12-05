@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: MIRAGE_SHORT
 net_score: -74.79
 quant_composite_score: 12.61
-market_cap: 627668541.0
+market_cap: 756277685.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/mirage_short
 - gate/note_convexity
-wiki_state_hash: 4baf4f89643cd1dbd27597b2ff3b7b350896d4c38e6322ce9e18ddbab8fddf83
+wiki_state_hash: d91d568d65ea4f900689920e1d5ecb26af805d0504574ac2e523904f85bc68c6
 ---
 
 # Aeva Technologies, Inc. (AEVA)
@@ -32,8 +32,8 @@ wiki_state_hash: 4baf4f89643cd1dbd27597b2ff3b7b350896d4c38e6322ce9e18ddbab8fddf8
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | MIRAGE_SHORT |
 | Net Score / Quant Composite | -74.79 / 12.61 |
-| Market Cap | $627.7M (Sweet Spot $2B-$80B: No) |
-| Price | 8.98 |
+| Market Cap | $756.3M (Sweet Spot $2B-$80B: No) |
+| Price | 10.82 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.057 / 0.879 |
@@ -59,11 +59,11 @@ wiki_state_hash: 4baf4f89643cd1dbd27597b2ff3b7b350896d4c38e6322ce9e18ddbab8fddf8
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-11-28 / PUT |
-| Triage / Kill Risk / Score Adj | PASS / 65% / -8.0 |
-| 10-K Corpus / Degraded | 13900 chars / No |
-| Primary Risk | Record revenue growth, 50% seq increase, and hyperscaler ramp timeline (mid-2027) provide strong fundamental floor. High AltmanZ not present, but growth contradicts distress thesis. |
-| Tribunal Summary | Despite AltmanZ of -3.18, the company reports record Q3 revenue with 50% sequential growth and has generated first sales in optical connectivity. A JDA partner is on track for hyperscaler qualification by mid-2027, indicating strong commercial traction and reducing near-term bankruptcy risk significantly. |
+| As-Of / Direction | 2026-12-05 / PUT |
+| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
+| 10-K Corpus / Degraded | 14011 chars / No |
+| Primary Risk | No bear traps. High distress (Z=-2.70) and cash burn risk outweigh short-term revenue growth. No fortress cash or major buyout floor. |
+| Tribunal Summary | Thesis supported by severe financial distress (AltmanZ -2.70). While Q3 showed 50% revenue growth and first optical sales, the company is pre-profit with high burn. The JDA hyperscaler ramp is >12 months away, leaving significant execution risk and cash runway concerns for the 30-60 DTE window. No immediate squeeze catalysts. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

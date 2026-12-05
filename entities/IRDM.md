@@ -3,9 +3,9 @@ ticker: IRDM
 name: "Iridium Communications Inc."
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 59.26
-quant_composite_score: 79.63
-market_cap: 4675906074.0
+net_score: 50.77
+quant_composite_score: 75.38
+market_cap: 4845476557.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -31,7 +31,7 @@ tags:
 - tier/emerging_edge
 - gate/note_convexity
 - signal/sympathy_lag
-wiki_state_hash: b4d68e76fd575bd19137e3a53681116ca4c45f93a298979d0d056901dcbe3200
+wiki_state_hash: 2ed0da39546bcd19292616c0a21ba17b5bf586144ce23f915bf63ccdcb7151c6
 ---
 
 # Iridium Communications Inc. (IRDM)
@@ -42,12 +42,12 @@ wiki_state_hash: b4d68e76fd575bd19137e3a53681116ca4c45f93a298979d0d056901dcbe320
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 59.26 / 79.63 |
-| Market Cap | $4.68B (Sweet Spot $2B-$80B: Yes) |
-| Price | 44.12 |
+| Net Score / Quant Composite | 50.77 / 75.38 |
+| Market Cap | $4.85B (Sweet Spot $2B-$80B: Yes) |
+| Price | 45.72 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.834 / 0.254 |
+| Bull / Bear Edge | 0.776 / 0.301 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,7 @@ wiki_state_hash: b4d68e76fd575bd19137e3a53681116ca4c45f93a298979d0d056901dcbe320
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (2.10%)
+- Constituent ETFs: JEDI (1.97%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

@@ -3,9 +3,9 @@ ticker: ALAB
 name: "Astera Labs, Inc. Common Stock"
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 70.34
-quant_composite_score: 85.17
-market_cap: 36151923359.0
+net_score: 72.65
+quant_composite_score: 86.32
+market_cap: 35206352360.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - tier/emerging_edge
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 899ec8e4a3e3d9f42df1640aaa41a329087c17bbc3186a767b927d21db5478ce
+wiki_state_hash: 79d3ae4db8fef4f69026f3c45ee141e5535aa8ec88aaa16abe4ab901e18703d4
 ---
 
 # Astera Labs, Inc. Common Stock (ALAB)
@@ -44,12 +44,12 @@ wiki_state_hash: 899ec8e4a3e3d9f42df1640aaa41a329087c17bbc3186a767b927d21db5478c
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 70.34 / 85.17 |
-| Market Cap | $36.15B (Sweet Spot $2B-$80B: Yes) |
-| Price | 206.84 |
+| Net Score / Quant Composite | 72.65 / 86.32 |
+| Market Cap | $35.21B (Sweet Spot $2B-$80B: Yes) |
+| Price | 201.43 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.074 / 0.331 |
+| Bull / Bear Edge | 1.097 / 0.314 |
 
 ## 45-DTE Options Surface
 
@@ -66,7 +66,7 @@ wiki_state_hash: 899ec8e4a3e3d9f42df1640aaa41a329087c17bbc3186a767b927d21db5478c
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (2.08%), QTUM (0.87%), SMH (0.87%)
+- Constituent ETFs: XSD (2.05%), SMH (0.89%), QTUM (0.86%)
 
 ## Adversarial Red Team
 

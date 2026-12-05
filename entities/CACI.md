@@ -3,9 +3,9 @@ ticker: CACI
 name: "CACI International Inc"
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 66.61
-quant_composite_score: 83.3
-market_cap: 14022753576.0
+net_score: 55.15
+quant_composite_score: 77.58
+market_cap: 15849674126.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 4a564c92e66e6acf1ab0ca906da4d87147140c6c58817a6d9c8c903924405f72
+wiki_state_hash: e4a3798505528ab4beb3bd577b6f44574df80e3150fad11f70e0549d035ce4e7
 ---
 
 # CACI International Inc (CACI)
@@ -41,12 +41,12 @@ wiki_state_hash: 4a564c92e66e6acf1ab0ca906da4d87147140c6c58817a6d9c8c903924405f7
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 66.61 / 83.30 |
-| Market Cap | $14.02B (Sweet Spot $2B-$80B: Yes) |
-| Price | 631.32 |
+| Net Score / Quant Composite | 55.15 / 77.58 |
+| Market Cap | $15.85B (Sweet Spot $2B-$80B: Yes) |
+| Price | 713.57 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.891 / 0.208 |
+| Bull / Bear Edge | 0.805 / 0.278 |
 
 ## 45-DTE Options Surface
 
@@ -62,8 +62,8 @@ wiki_state_hash: 4a564c92e66e6acf1ab0ca906da4d87147140c6c58817a6d9c8c903924405f7
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-20 (days: 47, tag: CLEAN_WINDOW)
-- Constituent ETFs: JEDI (1.32%)
+- Earnings: 2027-01-20 (days: 46, tag: CLEAN_WINDOW)
+- Constituent ETFs: JEDI (1.30%)
 
 ## Adversarial Red Team
 

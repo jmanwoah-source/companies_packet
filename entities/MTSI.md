@@ -3,9 +3,9 @@ ticker: MTSI
 name: "MACOM Technology Solutions Holdings, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 65.99
-quant_composite_score: 83.0
-market_cap: 16090833617.0
+net_score: 58.67
+quant_composite_score: 79.33
+market_cap: 17380864659.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -31,7 +31,7 @@ tags:
 - tier/emerging_edge
 - gate/note_convexity
 - signal/sympathy_lag
-wiki_state_hash: a52a0d7b82f7a027474a39a1d470c0de0fbb63b2f95a1d1811ced8a2e6850754
+wiki_state_hash: c9061a2362e78c0a2d1a83330c47659b8a7843ea5bcf431148f985179577b328
 ---
 
 # MACOM Technology Solutions Holdings, Inc. (MTSI)
@@ -42,12 +42,12 @@ wiki_state_hash: a52a0d7b82f7a027474a39a1d470c0de0fbb63b2f95a1d1811ced8a2e685075
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 65.99 / 83.00 |
-| Market Cap | $16.09B (Sweet Spot $2B-$80B: Yes) |
-| Price | 209.55 |
+| Net Score / Quant Composite | 58.67 / 79.33 |
+| Market Cap | $17.38B (Sweet Spot $2B-$80B: Yes) |
+| Price | 226.35 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.886 / 0.212 |
+| Bull / Bear Edge | 0.830 / 0.258 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,7 @@ wiki_state_hash: a52a0d7b82f7a027474a39a1d470c0de0fbb63b2f95a1d1811ced8a2e685075
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (2.30%)
+- Constituent ETFs: XSD (2.45%)
 
 ## Adversarial Red Team
 

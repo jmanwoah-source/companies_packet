@@ -3,9 +3,9 @@ ticker: ASX
 name: "ASE Technology Holding Co., Ltd."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -16.64
-quant_composite_score: 41.68
-market_cap: 69185360228.0
+net_score: -8.76
+quant_composite_score: 45.62
+market_cap: 75432792885.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -29,7 +29,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 3f0d7694567bbd33700f69a87ab8c7d758b5948c40e6913b6432c162c95ee38b
+wiki_state_hash: e966b8817e325f82ec7b2e7ac3d4193bc45216f95c7463ad0ed23bdc715269e0
 ---
 
 # ASE Technology Holding Co., Ltd. (ASX)
@@ -40,12 +40,12 @@ wiki_state_hash: 3f0d7694567bbd33700f69a87ab8c7d758b5948c40e6913b6432c162c95ee38
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -16.64 / 41.68 |
-| Market Cap | $69.19B (Sweet Spot $2B-$80B: Yes) |
-| Price | 31.34 |
+| Net Score / Quant Composite | -8.76 / 45.62 |
+| Market Cap | $75.43B (Sweet Spot $2B-$80B: Yes) |
+| Price | 34.17 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.433 / 0.576 |
+| Bull / Bear Edge | 0.471 / 0.546 |
 
 ## 45-DTE Options Surface
 

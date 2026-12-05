@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: MIRAGE_SHORT
 net_score: -77.69
 quant_composite_score: 11.16
-market_cap: 1042989334.0
+market_cap: 1043951793.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -31,7 +31,7 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 9bc2eef7e91ea1c55931b0356a25bca8d714de0bd7ab62170399fa2fd9830e8e
+wiki_state_hash: 699b48b5f15e88ff5cc41194486b2aa818836f80256aec213d1deda2ba0b2c8a
 ---
 
 # Fluence Energy, Inc. (FLNC)
@@ -63,8 +63,8 @@ wiki_state_hash: 9bc2eef7e91ea1c55931b0356a25bca8d714de0bd7ab62170399fa2fd9830e8
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -11, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (0.06%)
+- Earnings: 2026-11-23 (days: -12, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (0.07%)
 
 ## Adversarial Red Team
 

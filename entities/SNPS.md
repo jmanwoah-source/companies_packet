@@ -3,10 +3,10 @@ ticker: SNPS
 name: "Synopsys, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -27.86
-quant_composite_score: 36.07
-market_cap: 80500805885.0
-execution_sweet_spot: false
+net_score: -24.12
+quant_composite_score: 37.94
+market_cap: 77890714767.0
+execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
@@ -27,11 +27,12 @@ tags:
 - pillar/semi_subsystems
 - etf/qtum
 - etf/smh
-- mcap/mega_corridor
+- mcap/large
+- mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_earnings
 - signal/skew_extreme
-wiki_state_hash: dfe40f04dcf2fe7db0a2c22b6ed9044656badf1855aed461bc61e603966d10be
+wiki_state_hash: 02d7b6785ff6569e7438f51a308bb7ee3db640b5d47dce9eb507d939a572b953
 ---
 
 # Synopsys, Inc. (SNPS)
@@ -42,12 +43,12 @@ wiki_state_hash: dfe40f04dcf2fe7db0a2c22b6ed9044656badf1855aed461bc61e603966d10b
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -27.86 / 36.07 |
-| Market Cap | $80.50B (Sweet Spot $2B-$80B: No) |
-| Price | 420.07 |
+| Net Score / Quant Composite | -24.12 / 37.94 |
+| Market Cap | $77.89B (Sweet Spot $2B-$80B: Yes) |
+| Price | 406.45 |
 | Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.424 / 0.667 |
+| Bull / Bear Edge | 0.443 / 0.652 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +64,8 @@ wiki_state_hash: dfe40f04dcf2fe7db0a2c22b6ed9044656badf1855aed461bc61e603966d10b
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-08 (days: 4, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: SMH (2.39%), QTUM (1.33%)
+- Earnings: 2026-12-08 (days: 3, tag: EARNINGS_BINARY_AVOID)
+- Constituent ETFs: SMH (2.26%), QTUM (1.21%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

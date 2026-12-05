@@ -2,10 +2,10 @@
 ticker: GD
 name: "General Dynamics Corporation"
 pillar: DEFENSE
-tier: EMERGING_EDGE
-net_score: 87.47
-quant_composite_score: 93.73
-market_cap: 98188592640.0
+tier: GOLDEN
+net_score: 88.83
+quant_composite_score: 94.41
+market_cap: 101904172640.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -28,10 +28,10 @@ tags:
 - etf/jedi
 - etf/shld
 - mcap/mega_corridor
-- tier/emerging_edge
+- tier/golden
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: e45beb7c54910fbdaec066379db1bed06312160a03bedf2881ab5b7ca382a4c1
+wiki_state_hash: 0fdb5344fc118fdfc9017e2ba7db1c4a5e051951d5d5972f7663c467ca641165
 ---
 
 # General Dynamics Corporation (GD)
@@ -41,13 +41,13 @@ wiki_state_hash: e45beb7c54910fbdaec066379db1bed06312160a03bedf2881ab5b7ca382a4c
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 87.47 / 93.73 |
-| Market Cap | $98.19B (Sweet Spot $2B-$80B: No) |
-| Price | 363.36 |
+| Tier | GOLDEN |
+| Net Score / Quant Composite | 88.83 / 94.41 |
+| Market Cap | $101.90B (Sweet Spot $2B-$80B: No) |
+| Price | 377.11 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.196 / 0.046 |
+| Bull / Bear Edge | 1.225 / 0.023 |
 
 ## 45-DTE Options Surface
 
@@ -63,18 +63,18 @@ wiki_state_hash: e45beb7c54910fbdaec066379db1bed06312160a03bedf2881ab5b7ca382a4c
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 54, tag: CLEAN_WINDOW)
-- Constituent ETFs: SHLD (9.37%), JEDI (0.76%)
+- Earnings: 2027-01-27 (days: 53, tag: CLEAN_WINDOW)
+- Constituent ETFs: SHLD (7.73%), JEDI (0.68%)
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-11-28 / CALL |
+| As-Of / Direction | 2026-12-05 / CALL |
 | Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
-| 10-K Corpus / Degraded | 13146 chars / No |
-| Primary Risk | No dilution, strong balance sheet, record backlog. Only risk is minor IT segment headwind from gov shutdown/CR, not thesis-breaking. |
-| Tribunal Summary | CALL thesis is robust. Q3 '26 results beat, margins expanding. Fortress balance sheet (AltmanZ 4.29). Risks are manageable (govt shutdown impact limited to IT). No dilution or churn. Strong momentum. |
+| 10-K Corpus / Degraded | 14264 chars / No |
+| Primary Risk | No bull traps found. Strong fundamentals, fortress balance sheet, and accelerating backlog conversion support CALL thesis. Thin short wing poses gamma risk but not fundamental risk. |
+| Tribunal Summary | CALL thesis is robust. Q3 beat, margin expansion, and strong defense demand (Marine/Aerospace) drive upside. Risks are limited to short squeeze volatility and potential FY27 budget delays, but current data supports bullish continuation. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

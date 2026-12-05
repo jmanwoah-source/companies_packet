@@ -3,9 +3,9 @@ ticker: FORM
 name: "FormFactor, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 79.05
-quant_composite_score: 89.52
-market_cap: 5832406609.0
+net_score: 74.11
+quant_composite_score: 87.05
+market_cap: 6258919473.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -30,7 +30,7 @@ tags:
 - tier/emerging_edge
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 260b93b18804d0352417f97baf57846a4610b6225d72dfeb9cf55206b20450d5
+wiki_state_hash: 8c493d77e3ebccac5133de402dd8c9307d0254870f3750a809ff90a46ff6d23b
 ---
 
 # FormFactor, Inc. (FORM)
@@ -41,12 +41,12 @@ wiki_state_hash: 260b93b18804d0352417f97baf57846a4610b6225d72dfeb9cf55206b20450d
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 79.05 / 89.52 |
-| Market Cap | $5.83B (Sweet Spot $2B-$80B: Yes) |
-| Price | 74.39 |
+| Net Score / Quant Composite | 74.11 / 87.05 |
+| Market Cap | $6.26B (Sweet Spot $2B-$80B: Yes) |
+| Price | 79.83 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 1.018 / 0.106 |
+| Bull / Bear Edge | 0.962 / 0.152 |
 
 ## 45-DTE Options Surface
 
@@ -62,7 +62,7 @@ wiki_state_hash: 260b93b18804d0352417f97baf57846a4610b6225d72dfeb9cf55206b20450d
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-03 (days: 60, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

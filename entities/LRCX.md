@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: GOLDEN
 net_score: 91.59
 quant_composite_score: 95.8
-market_cap: 240702759990.0
+market_cap: 245462101500.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - liquidity/normal
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 5ae2163811a092e7e93357b54a75a0db77dace9b5342c80d14ebddad192535e6
+wiki_state_hash: 4cc700db223903698a2f01971b623a824ca887b83c0573e39221a5c2e6c2d0ba
 ---
 
 # Lam Research Corporation (LRCX)
@@ -45,8 +45,8 @@ wiki_state_hash: 5ae2163811a092e7e93357b54a75a0db77dace9b5342c80d14ebddad192535e
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | GOLDEN |
 | Net Score / Quant Composite | 91.59 / 95.80 |
-| Market Cap | $240.70B (Sweet Spot $2B-$80B: No) |
-| Price | 192.69 |
+| Market Cap | $245.46B (Sweet Spot $2B-$80B: No) |
+| Price | 196.50 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
 | Bull / Bear Edge | 1.381 / 0.052 |
@@ -65,8 +65,8 @@ wiki_state_hash: 5ae2163811a092e7e93357b54a75a0db77dace9b5342c80d14ebddad192535e
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 54, tag: CLEAN_WINDOW)
-- Constituent ETFs: SMH (3.59%), QTUM (0.87%)
+- Earnings: 2027-01-27 (days: 53, tag: CLEAN_WINDOW)
+- Constituent ETFs: SMH (3.69%), QTUM (0.86%)
 
 ## Adversarial Red Team
 

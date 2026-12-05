@@ -3,9 +3,9 @@ ticker: EQIX
 name: "Equinix, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -39.43
-quant_composite_score: 30.28
-market_cap: 97490607021.0
+net_score: -44.46
+quant_composite_score: 27.77
+market_cap: 100425610116.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 22e85c3bb83089d62d45aa4c7eb9d801c6a972a342cb481a3d0c650e2d33da5e
+wiki_state_hash: 62c813d0852570a5c8e7c5a9d9a568bc8ca687a6a3c84ef41457bee29b251aa8
 ---
 
 # Equinix, Inc. (EQIX)
@@ -41,12 +41,12 @@ wiki_state_hash: 22e85c3bb83089d62d45aa4c7eb9d801c6a972a342cb481a3d0c650e2d33da5
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -39.43 / 30.28 |
-| Market Cap | $97.49B (Sweet Spot $2B-$80B: No) |
-| Price | 984.87 |
+| Net Score / Quant Composite | -44.46 / 27.77 |
+| Market Cap | $100.43B (Sweet Spot $2B-$80B: No) |
+| Price | 1014.52 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.316 / 0.671 |
+| Bull / Bear Edge | 0.287 / 0.694 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: 22e85c3bb83089d62d45aa4c7eb9d801c6a972a342cb481a3d0c650e2d33da5
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: DTCR (14.18%)
+- Constituent ETFs: DTCR (14.04%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

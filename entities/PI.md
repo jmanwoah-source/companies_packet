@@ -2,10 +2,10 @@
 ticker: PI
 name: "Impinj, Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: NEUTRAL
-net_score: -54.28
-quant_composite_score: 22.86
-market_cap: 5013138933.0
+tier: WATCHLIST
+net_score: -64.59
+quant_composite_score: 17.71
+market_cap: 5685569203.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -28,12 +28,12 @@ tags:
 - etf/xsd
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/neutral
+- tier/watchlist
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 314dcb6228a0884ccbc750e6675694c6900a857ae0892c01c32e019c45892ada
+wiki_state_hash: 1b9388a12174e65681308244c8e1e847b697b5af7079c40f147b5b8878989a8e
 ---
 
 # Impinj, Inc. (PI)
@@ -43,13 +43,13 @@ wiki_state_hash: 314dcb6228a0884ccbc750e6675694c6900a857ae0892c01c32e019c45892ad
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -54.28 / 22.86 |
-| Market Cap | $5.01B (Sweet Spot $2B-$80B: Yes) |
-| Price | 162.45 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -64.59 / 17.71 |
+| Market Cap | $5.69B (Sweet Spot $2B-$80B: Yes) |
+| Price | 184.24 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.226 / 0.743 |
+| Bull / Bear Edge | 0.151 / 0.804 |
 
 ## 45-DTE Options Surface
 
@@ -66,7 +66,7 @@ wiki_state_hash: 314dcb6228a0884ccbc750e6675694c6900a857ae0892c01c32e019c45892ad
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (3.09%)
+- Constituent ETFs: XSD (3.36%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

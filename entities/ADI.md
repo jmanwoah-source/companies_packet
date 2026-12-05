@@ -3,9 +3,9 @@ ticker: ADI
 name: "Analog Devices, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 61.77
-quant_composite_score: 80.89
-market_cap: 167006038898.0
+net_score: 67.27
+quant_composite_score: 83.63
+market_cap: 168980185427.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
@@ -36,7 +36,7 @@ tags:
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 4a73cce765f19400e430139e14fbbc0aac59715b4238ff144298823fc8edb43d
+wiki_state_hash: d64ee2e69e59897813f70b6e2f127f4a02164c4033a4dbaacc8b97b6a416cbdb
 ---
 
 # Analog Devices, Inc. (ADI)
@@ -47,12 +47,12 @@ wiki_state_hash: 4a73cce765f19400e430139e14fbbc0aac59715b4238ff144298823fc8edb43
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 61.77 / 80.89 |
-| Market Cap | $167.01B (Sweet Spot $2B-$80B: No) |
-| Price | 346.00 |
+| Net Score / Quant Composite | 67.27 / 83.63 |
+| Market Cap | $168.98B (Sweet Spot $2B-$80B: No) |
+| Price | 350.09 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.049 / 0.436 |
+| Bull / Bear Edge | 1.094 / 0.401 |
 
 ## 45-DTE Options Surface
 
@@ -68,8 +68,8 @@ wiki_state_hash: 4a73cce765f19400e430139e14fbbc0aac59715b4238ff144298823fc8edb43
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-24 (days: -10, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: SMH (4.90%), XSD (3.00%), QTUM (1.28%), GRID (0.81%)
+- Earnings: 2026-11-24 (days: -11, tag: POST_EARNINGS_DRIFT)
+- Constituent ETFs: SMH (4.85%), XSD (2.84%), QTUM (1.22%), GRID (0.81%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

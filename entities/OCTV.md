@@ -5,7 +5,7 @@ pillar: PHYSICAL_AI_ROBOTICS
 tier: EMERGING_EDGE
 net_score: 87.47
 quant_composite_score: 93.74
-market_cap: 5935159426.0
+market_cap: 6066693941.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 76718dc02331de554537a97065aebf582b1af6a1da829a5f7a6dfc19217e3009
+wiki_state_hash: b7f07a4f3f348f8c6d5932edd48a575948070119d78f5cf33e3a5f152079ea75
 ---
 
 # Octave Intelligence plc (OCTV)
@@ -34,8 +34,8 @@ wiki_state_hash: 76718dc02331de554537a97065aebf582b1af6a1da829a5f7a6dfc19217e300
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | EMERGING_EDGE |
 | Net Score / Quant Composite | 87.47 / 93.74 |
-| Market Cap | $5.94B (Sweet Spot $2B-$80B: Yes) |
-| Price | 22.11 |
+| Market Cap | $6.07B (Sweet Spot $2B-$80B: Yes) |
+| Price | 22.60 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 1.150 / 0.000 |
@@ -55,7 +55,7 @@ wiki_state_hash: 76718dc02331de554537a97065aebf582b1af6a1da829a5f7a6dfc19217e300
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: ROBO (1.52%)
+- Constituent ETFs: ROBO (1.39%)
 
 ## Adversarial Red Team
 

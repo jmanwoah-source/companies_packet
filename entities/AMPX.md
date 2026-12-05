@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: WATCHLIST
 net_score: -63.27
 quant_composite_score: 18.36
-market_cap: 903324656.0
+market_cap: 1074897683.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/watchlist
 - gate/note_low_liq
-wiki_state_hash: d49fe7b12e833d76f756ac0be2e60d5a8fd792678847089f275001d5ff6dc596
+wiki_state_hash: d3e9b096275ecc7bcd17898f324e87609ec64f17bf864822c11e000eee84d50c
 ---
 
 # Amprius Technologies, Inc. (AMPX)
@@ -32,8 +32,8 @@ wiki_state_hash: d49fe7b12e833d76f756ac0be2e60d5a8fd792678847089f275001d5ff6dc59
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
 | Net Score / Quant Composite | -63.27 / 18.36 |
-| Market Cap | $903.3M (Sweet Spot $2B-$80B: No) |
-| Price | 6.16 |
+| Market Cap | $1.07B (Sweet Spot $2B-$80B: No) |
+| Price | 7.33 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.297 / 0.931 |

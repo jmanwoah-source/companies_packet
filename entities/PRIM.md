@@ -3,9 +3,9 @@ ticker: PRIM
 name: "Primoris Services Corporation"
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 83.38
-quant_composite_score: 91.69
-market_cap: 3047715290.0
+net_score: 81.76
+quant_composite_score: 90.88
+market_cap: 3535181645.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 6ceef618245bc1f6147404c780146a654f9c6df358ede5a6e683f7995b9de5a9
+wiki_state_hash: 343d1c1c971b8ba3e8e8ae9e63ca9f295196ae1b9d9046d2c0f66075308cb9f0
 ---
 
 # Primoris Services Corporation (PRIM)
@@ -44,12 +44,12 @@ wiki_state_hash: 6ceef618245bc1f6147404c780146a654f9c6df358ede5a6e683f7995b9de5a
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 83.38 / 91.69 |
-| Market Cap | $3.05B (Sweet Spot $2B-$80B: Yes) |
-| Price | 58.02 |
+| Net Score / Quant Composite | 81.76 / 90.88 |
+| Market Cap | $3.54B (Sweet Spot $2B-$80B: Yes) |
+| Price | 67.30 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 1.078 / 0.058 |
+| Bull / Bear Edge | 1.054 / 0.077 |
 
 ## 45-DTE Options Surface
 
@@ -66,7 +66,7 @@ wiki_state_hash: 6ceef618245bc1f6147404c780146a654f9c6df358ede5a6e683f7995b9de5a
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: GRID (0.01%)
+- Constituent ETFs: GRID (0.02%)
 
 ## Adversarial Red Team
 

@@ -3,9 +3,9 @@ ticker: VRT
 name: "Vertiv Holdings Co"
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 69.94
-quant_composite_score: 84.97
-market_cap: 68814072600.0
+net_score: 66.75
+quant_composite_score: 83.38
+market_cap: 73754392400.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - tier/emerging_edge
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 08a694e36b5d8b514a1d0a1301359a89df080c8ed25d062300417b90fe734c88
+wiki_state_hash: ba4e5e32e5ced3404c65fee05088ef7147e623d4297313c425802821034ded88
 ---
 
 # Vertiv Holdings Co (VRT)
@@ -41,12 +41,12 @@ wiki_state_hash: 08a694e36b5d8b514a1d0a1301359a89df080c8ed25d062300417b90fe734c8
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 69.94 / 84.97 |
-| Market Cap | $68.81B (Sweet Spot $2B-$80B: Yes) |
-| Price | 178.71 |
+| Net Score / Quant Composite | 66.75 / 83.38 |
+| Market Cap | $73.75B (Sweet Spot $2B-$80B: Yes) |
+| Price | 191.54 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.046 / 0.310 |
+| Bull / Bear Edge | 1.018 / 0.332 |
 
 ## 45-DTE Options Surface
 

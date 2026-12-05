@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: WATCHLIST
 net_score: -68.25
 quant_composite_score: 15.87
-market_cap: 1601688340.0
+market_cap: 1614069596.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/watchlist
 - gate/note_convexity
-wiki_state_hash: dd050d88106268708ba136548c56aec724978fd2856879c345ddf0471878c580
+wiki_state_hash: 4be2d522de738495a9475e1b97c941b3223a594508960b201ac7f0b349c087b1
 ---
 
 # Hammond Power Solutions Inc. (HMDPF)
@@ -33,8 +33,8 @@ wiki_state_hash: dd050d88106268708ba136548c56aec724978fd2856879c345ddf0471878c58
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
 | Net Score / Quant Composite | -68.25 / 15.87 |
-| Market Cap | $1.60B (Sweet Spot $2B-$80B: No) |
-| Price | 134.54 |
+| Market Cap | $1.61B (Sweet Spot $2B-$80B: No) |
+| Price | 135.58 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.120 / 0.829 |

@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
 net_score: 80.5
 quant_composite_score: 90.25
-market_cap: 1578174217.0
+market_cap: 1553395407.0
 execution_sweet_spot: false
 options_gate: "NOTE_EARNINGS"
 conv_flag: "NO_DATA"
@@ -31,7 +31,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 834ca56651e175a1e937048ecb4de1e43171e14f96dee9a5c5b58fdae9e2726c
+wiki_state_hash: cd90b243a4fb1f797bcb494d14ec74e5e2eb4fa4c166e6f12e57f06ee67453c3
 ---
 
 # Photronics, Inc. (PLAB)
@@ -43,8 +43,8 @@ wiki_state_hash: 834ca56651e175a1e937048ecb4de1e43171e14f96dee9a5c5b58fdae9e2726
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
 | Net Score / Quant Composite | 80.50 / 90.25 |
-| Market Cap | $1.58B (Sweet Spot $2B-$80B: No) |
-| Price | 26.75 |
+| Market Cap | $1.55B (Sweet Spot $2B-$80B: No) |
+| Price | 26.33 |
 | Options Gate / Structure | NOTE_EARNINGS / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 1.037 / 0.091 |
@@ -63,7 +63,7 @@ wiki_state_hash: 834ca56651e175a1e937048ecb4de1e43171e14f96dee9a5c5b58fdae9e2726
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-09 (days: 5, tag: EARNINGS_BINARY_AVOID)
+- Earnings: 2026-12-09 (days: 4, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

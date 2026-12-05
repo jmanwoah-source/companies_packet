@@ -5,7 +5,7 @@ pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
 net_score: -40.44
 quant_composite_score: 29.78
-market_cap: 44077380536.0
+market_cap: 48117002837.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 1e23f364fafb182a84571effdc41baf8d0af015d7c3616ae8a25c7dfb59c7a05
+wiki_state_hash: 9ecce96b548d28d5d1919264790348ddcf33a294c5626f3da72bbf2dc6361737
 ---
 
 # Coherent, Inc. (COHR)
@@ -45,8 +45,8 @@ wiki_state_hash: 1e23f364fafb182a84571effdc41baf8d0af015d7c3616ae8a25c7dfb59c7a0
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -40.44 / 29.78 |
-| Market Cap | $44.08B (Sweet Spot $2B-$80B: Yes) |
-| Price | 223.79 |
+| Market Cap | $48.12B (Sweet Spot $2B-$80B: Yes) |
+| Price | 244.30 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.449 / 0.813 |
@@ -65,8 +65,8 @@ wiki_state_hash: 1e23f364fafb182a84571effdc41baf8d0af015d7c3616ae8a25c7dfb59c7a0
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
-- Constituent ETFs: ROBO (1.05%), QTUM (0.83%)
+- Earnings: 2027-02-03 (days: 60, tag: CLEAN_WINDOW)
+- Constituent ETFs: ROBO (1.32%), QTUM (1.00%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

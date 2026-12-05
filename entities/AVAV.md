@@ -2,10 +2,10 @@
 ticker: AVAV
 name: "AeroVironment, Inc."
 pillar: DEFENSE
-tier: NEUTRAL
-net_score: -58.77
-quant_composite_score: 20.62
-market_cap: 4867606646.0
+tier: WATCHLIST
+net_score: -63.27
+quant_composite_score: 18.36
+market_cap: 5288402042.0
 execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
 conv_flag: "CHEAP_CONVEXITY"
@@ -29,11 +29,11 @@ tags:
 - etf/shld
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/neutral
+- tier/watchlist
 - gate/note_earnings
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 4722280071411349c3cfffaccb5cef1bbf1895c7dc5d215cd94bea9b7a9de2b9
+wiki_state_hash: 4acba14b38ff295a50dc1753d2734aadac208fdd035793b58753147f136c640c
 ---
 
 # AeroVironment, Inc. (AVAV)
@@ -43,13 +43,13 @@ wiki_state_hash: 4722280071411349c3cfffaccb5cef1bbf1895c7dc5d215cd94bea9b7a9de2b
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -58.77 / 20.62 |
-| Market Cap | $4.87B (Sweet Spot $2B-$80B: Yes) |
-| Price | 95.78 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -63.27 / 18.36 |
+| Market Cap | $5.29B (Sweet Spot $2B-$80B: Yes) |
+| Price | 104.06 |
 | Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.331 / 0.904 |
+| Bull / Bear Edge | 0.297 / 0.931 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +65,8 @@ wiki_state_hash: 4722280071411349c3cfffaccb5cef1bbf1895c7dc5d215cd94bea9b7a9de2b
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-08 (days: 4, tag: EARNINGS_BINARY_AVOID)
-- Constituent ETFs: JEDI (2.63%), SHLD (0.57%)
+- Earnings: 2026-12-08 (days: 3, tag: EARNINGS_BINARY_AVOID)
+- Constituent ETFs: JEDI (2.70%), SHLD (0.70%)
 
 ## Adversarial Red Team
 

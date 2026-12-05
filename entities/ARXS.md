@@ -3,9 +3,9 @@ ticker: ARXS
 name: "Arxis, Inc. Class A Common Stock"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -34.16
-quant_composite_score: 32.92
-market_cap: 22609730312.0
+net_score: -22.97
+quant_composite_score: 38.52
+market_cap: 23956931071.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/sympathy_lag
-wiki_state_hash: b1b7c04e127430e771485ac1623b1d17f4e6254a9e51d8f32908638070cfe373
+wiki_state_hash: 6dc51bb91a947fbf7096404c32f08c9ac89fc77676e1b9ed2e5a750378bf6393
 ---
 
 # Arxis, Inc. Class A Common Stock (ARXS)
@@ -41,12 +41,12 @@ wiki_state_hash: b1b7c04e127430e771485ac1623b1d17f4e6254a9e51d8f32908638070cfe37
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -34.16 / 32.92 |
-| Market Cap | $22.61B (Sweet Spot $2B-$80B: Yes) |
-| Price | 52.53 |
+| Net Score / Quant Composite | -22.97 / 38.52 |
+| Market Cap | $23.96B (Sweet Spot $2B-$80B: Yes) |
+| Price | 55.66 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.345 / 0.647 |
+| Bull / Bear Edge | 0.403 / 0.601 |
 
 ## 45-DTE Options Surface
 
@@ -62,7 +62,7 @@ wiki_state_hash: b1b7c04e127430e771485ac1623b1d17f4e6254a9e51d8f32908638070cfe37
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 53, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

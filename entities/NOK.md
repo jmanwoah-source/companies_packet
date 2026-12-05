@@ -3,9 +3,9 @@ ticker: NOK
 name: "Nokia Oyj"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -9.49
-quant_composite_score: 45.25
-market_cap: 42894731992.0
+net_score: -21.16
+quant_composite_score: 39.42
+market_cap: 44818770102.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/sympathy_lag
-wiki_state_hash: 57dbecfb366f2753e6f5de5c5a83cdaa29d41c0c447e7486541eb160c6ec2355
+wiki_state_hash: 5a24343fc09bb4a8314a6d6ee873f4956541c83588be60c2588a95cef2dc56c0
 ---
 
 # Nokia Oyj (NOK)
@@ -44,12 +44,12 @@ wiki_state_hash: 57dbecfb366f2753e6f5de5c5a83cdaa29d41c0c447e7486541eb160c6ec235
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -9.49 / 45.25 |
-| Market Cap | $42.89B (Sweet Spot $2B-$80B: Yes) |
-| Price | 7.58 |
+| Net Score / Quant Composite | -21.16 / 39.42 |
+| Market Cap | $44.82B (Sweet Spot $2B-$80B: Yes) |
+| Price | 7.92 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.591 / 0.672 |
+| Bull / Bear Edge | 0.534 / 0.716 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +65,8 @@ wiki_state_hash: 57dbecfb366f2753e6f5de5c5a83cdaa29d41c0c447e7486541eb160c6ec235
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 55, tag: CLEAN_WINDOW)
-- Constituent ETFs: QTUM (0.82%)
+- Earnings: 2027-01-28 (days: 54, tag: CLEAN_WINDOW)
+- Constituent ETFs: QTUM (0.81%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

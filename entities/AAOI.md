@@ -3,9 +3,9 @@ ticker: AAOI
 name: "Applied Optoelectronics, Inc."
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 55.09
-quant_composite_score: 77.54
-market_cap: 3712521630.0
+net_score: 59.9
+quant_composite_score: 79.95
+market_cap: 3562749975.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - tier/emerging_edge
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: d6d82a0eb0f815a6dd05892b7003bd3b093d90d4613b6e9a17521d0b2c045a95
+wiki_state_hash: 4d5d950c2eddfc7d92718b09f200b57f37f4d9dd6dac53c9eb3a9caf18bcad6f
 ---
 
 # Applied Optoelectronics, Inc. (AAOI)
@@ -41,12 +41,12 @@ wiki_state_hash: d6d82a0eb0f815a6dd05892b7003bd3b093d90d4613b6e9a17521d0b2c045a9
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 55.09 / 77.54 |
-| Market Cap | $3.71B (Sweet Spot $2B-$80B: Yes) |
-| Price | 40.90 |
+| Net Score / Quant Composite | 59.90 / 79.95 |
+| Market Cap | $3.56B (Sweet Spot $2B-$80B: Yes) |
+| Price | 39.25 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.952 / 0.425 |
+| Bull / Bear Edge | 0.987 / 0.399 |
 
 ## 45-DTE Options Surface
 

@@ -3,9 +3,9 @@ ticker: UCTT
 name: "Ultra Clean Holdings, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 55.98
-quant_composite_score: 77.99
-market_cap: 1740474170.0
+net_score: 65.99
+quant_composite_score: 83.0
+market_cap: 1772127875.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -29,7 +29,7 @@ tags:
 - tier/emerging_edge
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 16b6c1fd353bd5f661df387dec515b539f4841336728c61cffa1eaf6e3c6e5a0
+wiki_state_hash: 9c02a20926f8a259cc4c161fe569a555db653348798c20983ce1b8a82f9895ca
 ---
 
 # Ultra Clean Holdings, Inc. (UCTT)
@@ -40,12 +40,12 @@ wiki_state_hash: 16b6c1fd353bd5f661df387dec515b539f4841336728c61cffa1eaf6e3c6e5a
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 55.98 / 77.99 |
-| Market Cap | $1.74B (Sweet Spot $2B-$80B: No) |
-| Price | 36.29 |
+| Net Score / Quant Composite | 65.99 / 83.00 |
+| Market Cap | $1.77B (Sweet Spot $2B-$80B: No) |
+| Price | 36.95 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.811 / 0.273 |
+| Bull / Bear Edge | 0.886 / 0.212 |
 
 ## 45-DTE Options Surface
 

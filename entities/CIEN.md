@@ -3,11 +3,11 @@ ticker: CIEN
 name: "Ciena Corporation"
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 74.55
-quant_composite_score: 87.28
-market_cap: 36385231345.0
+net_score: 68.2
+quant_composite_score: 84.1
+market_cap: 39424188035.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_EARNINGS"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -28,9 +28,9 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
-- gate/note_low_liq
+- gate/note_earnings
 - signal/skew_extreme
-wiki_state_hash: 7171caf9ee1cf14f2ce2eb97e0ef5e95f129f1410582ebf75348a3f45d3eb39d
+wiki_state_hash: 1e949779270504021fd5a50b07f2564a3cd1c0b9736bdac5011446a7bd189905
 ---
 
 # Ciena Corporation (CIEN)
@@ -41,12 +41,12 @@ wiki_state_hash: 7171caf9ee1cf14f2ce2eb97e0ef5e95f129f1410582ebf75348a3f45d3eb39
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 74.55 / 87.28 |
-| Market Cap | $36.39B (Sweet Spot $2B-$80B: Yes) |
-| Price | 256.58 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Net Score / Quant Composite | 68.20 / 84.10 |
+| Market Cap | $39.42B (Sweet Spot $2B-$80B: Yes) |
+| Price | 278.01 |
+| Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.111 / 0.292 |
+| Bull / Bear Edge | 1.000 / 0.292 |
 
 ## 45-DTE Options Surface
 
@@ -62,7 +62,7 @@ wiki_state_hash: 7171caf9ee1cf14f2ce2eb97e0ef5e95f129f1410582ebf75348a3f45d3eb39
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: 6, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2026-12-10 (days: 5, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

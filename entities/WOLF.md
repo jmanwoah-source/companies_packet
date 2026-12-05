@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: MIRAGE_SHORT
 net_score: -76.62
 quant_composite_score: 11.69
-market_cap: 998230387.0
+market_cap: 1098428499.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - tier/mirage_short
 - gate/note_low_liq
 - action/clean_short
-wiki_state_hash: 1cb2af0314dc5b579f9c9f37e6f074729fd74a0e86c81ef159e813ea490bdbff
+wiki_state_hash: d574a510a01c5db1ec2061413ac5d95e6e4af1026c52e56c2f471efa0fd558b3
 ---
 
 # Wolfspeed Inc. (WOLF)
@@ -42,8 +42,8 @@ wiki_state_hash: 1cb2af0314dc5b579f9c9f37e6f074729fd74a0e86c81ef159e813ea490bdbf
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | MIRAGE_SHORT |
 | Net Score / Quant Composite | -76.62 / 11.69 |
-| Market Cap | $998.2M (Sweet Spot $2B-$80B: No) |
-| Price | 18.63 |
+| Market Cap | $1.10B (Sweet Spot $2B-$80B: No) |
+| Price | 20.50 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.170 / 1.029 |
@@ -62,18 +62,18 @@ wiki_state_hash: 1cb2af0314dc5b579f9c9f37e6f074729fd74a0e86c81ef159e813ea490bdbf
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
-- Constituent ETFs: XSD (0.75%)
+- Earnings: 2027-02-03 (days: 60, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (0.80%)
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-11-28 / PUT |
-| Triage / Kill Risk / Score Adj | PASS / 35% / -3.0 |
-| 10-K Corpus / Degraded | 13894 chars / No |
-| Primary Risk | Moderate bear-trap risk: Post-bankruptcy 'fresh start' balance sheet and $1.5B DoD backstop provide a structural floor, mitigating pure distress risk despite low AltmanZ. |
-| Tribunal Summary | Wolfspeed is a distressed asset that has already undergone Chapter 11 restructuring. The thesis relies on operational execution post-restructuring. The $1.5B DoD loan and emerging from bankruptcy provide a significant 'floor' against total insolvency, reducing the probability of a catastrophic free-fall compared to a standard distressed equity. However, the stock remains highly speculative with mi |
+| As-Of / Direction | 2026-12-05 / PUT |
+| Triage / Kill Risk / Score Adj | PASS / 35% / -5.0 |
+| 10-K Corpus / Degraded | 14859 chars / No |
+| Primary Risk | Post-bankruptcy restructuring provides a 'clean slate' balance sheet floor. $1.5B DoD backstop and emerging from Chapter 11 significantly reduce immediate insolvency risk, acting as a structural put floor despite low AltmanZ. |
+| Tribunal Summary | PUT thesis supported by AltmanZ 0.36 and margin pressure, but thesis_kill_prob rises due to post-Ch11 restructuring floor and $1.5B government loan commitment which mitigates bankruptcy risk. Stock is a 'zombie' with state backing, not a free-fall. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

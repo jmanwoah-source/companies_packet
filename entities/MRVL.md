@@ -3,9 +3,9 @@ ticker: MRVL
 name: "Marvell Technology, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 87.02
-quant_composite_score: 93.51
-market_cap: 123080213088.0
+net_score: 76.33
+quant_composite_score: 88.16
+market_cap: 133037677318.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -35,7 +35,7 @@ tags:
 - action/a_plus_long
 - signal/early_inst_bull
 - signal/skew_extreme
-wiki_state_hash: 0c5f9f0e7f11de6216be0dbaf46a59dfb5b48e53158fd5695b7405eab4cf531a
+wiki_state_hash: 33220468ef1deb9d97ad807c79411f4485a911093245910c03d3054e001acb54
 ---
 
 # Marvell Technology, Inc. (MRVL)
@@ -46,12 +46,12 @@ wiki_state_hash: 0c5f9f0e7f11de6216be0dbaf46a59dfb5b48e53158fd5695b7405eab4cf531
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 87.02 / 93.51 |
-| Market Cap | $123.08B (Sweet Spot $2B-$80B: No) |
-| Price | 140.54 |
+| Net Score / Quant Composite | 76.33 / 88.16 |
+| Market Cap | $133.04B (Sweet Spot $2B-$80B: No) |
+| Price | 151.91 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.343 / 0.209 |
+| Bull / Bear Edge | 1.185 / 0.331 |
 
 ## 45-DTE Options Surface
 
@@ -67,8 +67,8 @@ wiki_state_hash: 0c5f9f0e7f11de6216be0dbaf46a59dfb5b48e53158fd5695b7405eab4cf531
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: -3, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: SMH (3.19%), XSD (1.83%), DTCR (1.57%), QTUM (0.78%)
+- Earnings: 2026-12-01 (days: -4, tag: POST_EARNINGS_DRIFT)
+- Constituent ETFs: SMH (3.54%), XSD (1.95%), DTCR (1.85%), QTUM (0.84%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

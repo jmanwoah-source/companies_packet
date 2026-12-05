@@ -2,10 +2,10 @@
 ticker: TSEM
 name: "Tower Semiconductor Ltd."
 pillar: NEXTGEN_COMPUTE
-tier: EMERGING_EDGE
-net_score: 85.92
-quant_composite_score: 92.96
-market_cap: 14744809637.0
+tier: GOLDEN
+net_score: 88.76
+quant_composite_score: 94.38
+market_cap: 15114877228.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -28,10 +28,10 @@ tags:
 - etf/qtum
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
+- tier/golden
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: 17dbcf76a3c60fb8e1daf436b677764e0f05712b17162a0b76daf919e6444c90
+wiki_state_hash: a3d01d78199e7e3e9087019febff66419da8f337ec13f1f17a088fadf078067e
 ---
 
 # Tower Semiconductor Ltd. (TSEM)
@@ -41,13 +41,13 @@ wiki_state_hash: 17dbcf76a3c60fb8e1daf436b677764e0f05712b17162a0b76daf919e6444c9
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 85.92 / 92.96 |
-| Market Cap | $14.74B (Sweet Spot $2B-$80B: Yes) |
-| Price | 129.89 |
+| Tier | GOLDEN |
+| Net Score / Quant Composite | 88.76 / 94.38 |
+| Market Cap | $15.11B (Sweet Spot $2B-$80B: Yes) |
+| Price | 133.15 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.274 / 0.177 |
+| Bull / Bear Edge | 1.332 / 0.133 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,17 @@ wiki_state_hash: 17dbcf76a3c60fb8e1daf436b677764e0f05712b17162a0b76daf919e6444c9
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.79%)
+- Constituent ETFs: QTUM (0.82%)
+
+## Adversarial Red Team
+
+| Field | Value |
+|---|---|
+| As-Of / Direction | 2026-12-05 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 35% / -2.0 |
+| 10-K Corpus / Degraded | 10700 chars / No |
+| Primary Risk | Thin short wing in debit spread structure creates gamma risk; short interest spike (33%) indicates near-term volatility headwind. |
+| Tribunal Summary | Bullish fundamentals (record rev, AI photonics) clash with structural options risk (thin short wing) and rising short interest (6.28M shares). Thin liquidity amplifies downside if short squeeze reverses. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

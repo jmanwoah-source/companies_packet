@@ -3,9 +3,9 @@ ticker: TDC
 name: "Teradata Corporation"
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 72.86
-quant_composite_score: 86.43
-market_cap: 3440296000.0
+net_score: 80.36
+quant_composite_score: 90.18
+market_cap: 3293142000.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 325acdd5f3351a4ce5da5e5584a4c45a81e649dce04eb4f33cfa75e65df4b0de
+wiki_state_hash: 49a4f6d09745b15107e2b0bf0caa2642ff2b8832fc78ee1b3bd71beaa662076e
 ---
 
 # Teradata Corporation (TDC)
@@ -33,12 +33,12 @@ wiki_state_hash: 325acdd5f3351a4ce5da5e5584a4c45a81e649dce04eb4f33cfa75e65df4b0d
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 72.86 / 86.43 |
-| Market Cap | $3.44B (Sweet Spot $2B-$80B: Yes) |
-| Price | 37.64 |
+| Net Score / Quant Composite | 80.36 / 90.18 |
+| Market Cap | $3.29B (Sweet Spot $2B-$80B: Yes) |
+| Price | 36.03 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.949 / 0.162 |
+| Bull / Bear Edge | 1.035 / 0.092 |
 
 ## 45-DTE Options Surface
 
@@ -55,7 +55,7 @@ wiki_state_hash: 325acdd5f3351a4ce5da5e5584a4c45a81e649dce04eb4f33cfa75e65df4b0d
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (1.71%)
+- Constituent ETFs: QTUM (1.43%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

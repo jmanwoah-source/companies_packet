@@ -3,9 +3,9 @@ ticker: WIT
 name: "Wipro Limited"
 pillar: NEXTGEN_COMPUTE
 tier: EMERGING_EDGE
-net_score: 68.82
-quant_composite_score: 84.41
-market_cap: 21865807427.0
+net_score: 56.55
+quant_composite_score: 78.27
+market_cap: 21767135324.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 670fb3f4a6c445cfca544d5c8d6cfe3399804bdb80e3119740f52e898aa22c75
+wiki_state_hash: 3c50f6c80712cf2612fc8133c8b3eefaab73c04a0d3bc399bee1ac25e6572a39
 ---
 
 # Wipro Limited (WIT)
@@ -41,12 +41,12 @@ wiki_state_hash: 670fb3f4a6c445cfca544d5c8d6cfe3399804bdb80e3119740f52e898aa22c7
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 68.82 / 84.41 |
-| Market Cap | $21.87B (Sweet Spot $2B-$80B: Yes) |
-| Price | 2.21 |
+| Net Score / Quant Composite | 56.55 / 78.27 |
+| Market Cap | $21.77B (Sweet Spot $2B-$80B: Yes) |
+| Price | 2.20 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.910 / 0.193 |
+| Bull / Bear Edge | 0.815 / 0.270 |
 
 ## 45-DTE Options Surface
 
@@ -62,8 +62,8 @@ wiki_state_hash: 670fb3f4a6c445cfca544d5c8d6cfe3399804bdb80e3119740f52e898aa22c7
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-15 (days: 42, tag: CLEAN_WINDOW)
-- Constituent ETFs: QTUM (1.56%)
+- Earnings: 2027-01-15 (days: 41, tag: CLEAN_WINDOW)
+- Constituent ETFs: QTUM (1.36%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

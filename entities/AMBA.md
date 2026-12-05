@@ -3,9 +3,9 @@ ticker: AMBA
 name: "Ambarella, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: EMERGING_EDGE
-net_score: 52.68
-quant_composite_score: 76.34
-market_cap: 1555527818.0
+net_score: 39.41
+quant_composite_score: 69.71
+market_cap: 1565680241.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/emerging_edge
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: c002f96a0fd174dd5c8b17f9a34da30a4391e083dba4332cc4abe06997d9db4b
+wiki_state_hash: 3043f116575332e1f563a041aa97ecf8bce36e6fab32d39954a334ff3c06983f
 ---
 
 # Ambarella, Inc. (AMBA)
@@ -42,12 +42,12 @@ wiki_state_hash: c002f96a0fd174dd5c8b17f9a34da30a4391e083dba4332cc4abe06997d9db4
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 52.68 / 76.34 |
-| Market Cap | $1.56B (Sweet Spot $2B-$80B: No) |
-| Price | 35.24 |
+| Net Score / Quant Composite | 39.41 / 69.71 |
+| Market Cap | $1.57B (Sweet Spot $2B-$80B: No) |
+| Price | 35.47 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.936 / 0.438 |
+| Bull / Bear Edge | 0.855 / 0.501 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: c002f96a0fd174dd5c8b17f9a34da30a4391e083dba4332cc4abe06997d9db4
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-24 (days: -10, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (1.70%), ROBO (1.02%)
+- Earnings: 2026-11-24 (days: -11, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (1.57%), ROBO (1.00%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

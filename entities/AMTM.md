@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: EMERGING_EDGE
 net_score: 86.98
 quant_composite_score: 93.49
-market_cap: 6042274006.0
+market_cap: 6284356210.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 398d66ee456927c4021fb88f58512f6a693dd14b558ebde770f1eff88aaab665
+wiki_state_hash: 2853c75139a002f33b8eacc3a5774c57b7b75434c9ecfc69fb0c51f2f7c18c8d
 ---
 
 # Amentum Holdings, Inc. (AMTM)
@@ -34,8 +34,8 @@ wiki_state_hash: 398d66ee456927c4021fb88f58512f6a693dd14b558ebde770f1eff88aaab66
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
 | Net Score / Quant Composite | 86.98 / 93.49 |
-| Market Cap | $6.04B (Sweet Spot $2B-$80B: Yes) |
-| Price | 24.71 |
+| Market Cap | $6.28B (Sweet Spot $2B-$80B: Yes) |
+| Price | 25.70 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 1.202 / 0.069 |
@@ -54,8 +54,8 @@ wiki_state_hash: 398d66ee456927c4021fb88f58512f6a693dd14b558ebde770f1eff88aaab66
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -11, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: SHLD (0.82%)
+- Earnings: 2026-11-23 (days: -12, tag: POST_EARNINGS_DRIFT)
+- Constituent ETFs: SHLD (0.84%)
 
 ## Adversarial Red Team
 

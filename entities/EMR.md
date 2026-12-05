@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
 net_score: 67.04
 quant_composite_score: 83.52
-market_cap: 89032294000.0
+market_cap: 91605228000.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: beded6ceb5e3491559c877688f23301118f71f3ffa45072525f424dc8a077d6d
+wiki_state_hash: 202e4e10e1742d32174aab21345e48bf7c5f0d9472c9a2a62a1ba4624a76c8bb
 ---
 
 # Emerson Electric Co. (EMR)
@@ -44,8 +44,8 @@ wiki_state_hash: beded6ceb5e3491559c877688f23301118f71f3ffa45072525f424dc8a077d6
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
 | Net Score / Quant Composite | 67.04 / 83.52 |
-| Market Cap | $89.03B (Sweet Spot $2B-$80B: No) |
-| Price | 162.29 |
+| Market Cap | $91.61B (Sweet Spot $2B-$80B: No) |
+| Price | 166.98 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 1.044 / 0.354 |
@@ -64,8 +64,8 @@ wiki_state_hash: beded6ceb5e3491559c877688f23301118f71f3ffa45072525f424dc8a077d6
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 60, tag: CLEAN_WINDOW)
-- Constituent ETFs: ROBO (1.84%), GRID (0.47%)
+- Earnings: 2027-02-02 (days: 59, tag: CLEAN_WINDOW)
+- Constituent ETFs: ROBO (1.81%), GRID (0.46%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

@@ -3,9 +3,9 @@ ticker: NXPI
 name: "NXP Semiconductors N.V."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -31.66
-quant_composite_score: 34.17
-market_cap: 63817299070.0
+net_score: -48.38
+quant_composite_score: 25.81
+market_cap: 67701435800.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -35,7 +35,7 @@ tags:
 - gate/note_convexity
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 67fdb3bd08c86b8d7f6cf88ce83a5e4b40c0bd573955eb6392e4658fc5d9b572
+wiki_state_hash: d987743da5b0eb1f5b2a6700044d29d7dd5d3d06ec45246a53e5371a1a1c6add
 ---
 
 # NXP Semiconductors N.V. (NXPI)
@@ -46,12 +46,12 @@ wiki_state_hash: 67fdb3bd08c86b8d7f6cf88ce83a5e4b40c0bd573955eb6392e4658fc5d9b57
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -31.66 / 34.17 |
-| Market Cap | $63.82B (Sweet Spot $2B-$80B: Yes) |
-| Price | 253.19 |
+| Net Score / Quant Composite | -48.38 / 25.81 |
+| Market Cap | $67.70B (Sweet Spot $2B-$80B: Yes) |
+| Price | 268.60 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.358 / 0.637 |
+| Bull / Bear Edge | 0.264 / 0.713 |
 
 ## 45-DTE Options Surface
 
@@ -67,8 +67,8 @@ wiki_state_hash: 67fdb3bd08c86b8d7f6cf88ce83a5e4b40c0bd573955eb6392e4658fc5d9b57
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-01 (days: 59, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (3.58%), SMH (1.49%), QTUM (1.28%), GRID (0.30%)
+- Earnings: 2027-02-01 (days: 58, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (3.64%), SMH (1.59%), QTUM (1.32%), GRID (0.32%)
 
 ## Adversarial Red Team
 

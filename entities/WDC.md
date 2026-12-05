@@ -2,10 +2,10 @@
 ticker: WDC
 name: "Western Digital Corporation"
 pillar: AI_INFRA
-tier: GOLDEN
-net_score: 88.9
-quant_composite_score: 94.45
-market_cap: 109343491530.0
+tier: EMERGING_EDGE
+net_score: 87.29
+quant_composite_score: 93.65
+market_cap: 118151311720.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -26,11 +26,11 @@ s5_updated: "2026-12-04"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
-- tier/golden
+- tier/emerging_edge
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 62d64494cd9dd0ed4257a896547981f407c4c564a3958f988281122cbc6c6019
+wiki_state_hash: c09796b64d0a3a2ac2fa1e09c62b0975dd9f55f542543543d985a50b7ba78688
 ---
 
 # Western Digital Corporation (WDC)
@@ -40,13 +40,13 @@ wiki_state_hash: 62d64494cd9dd0ed4257a896547981f407c4c564a3958f988281122cbc6c601
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | GOLDEN |
-| Net Score / Quant Composite | 88.90 / 94.45 |
-| Market Cap | $109.34B (Sweet Spot $2B-$80B: No) |
-| Price | 292.11 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 87.29 / 93.65 |
+| Market Cap | $118.15B (Sweet Spot $2B-$80B: No) |
+| Price | 315.64 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.311 / 0.106 |
+| Bull / Bear Edge | 1.276 / 0.133 |
 
 ## 45-DTE Options Surface
 

@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: 7.12
 quant_composite_score: 53.56
-market_cap: 4096616667.0
+market_cap: 4160232843.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/sympathy_lag
-wiki_state_hash: ff679893e8a1aa1d9ffe6bf17b9f3ceec3d87fb23cd67b9614801d3454196029
+wiki_state_hash: a1838d3bd90a61a695df8992a9d9cf8ca95535df1fba6be1b416a5ae51eb1906
 ---
 
 # Karman Holdings Inc. (KRMN)
@@ -43,8 +43,8 @@ wiki_state_hash: ff679893e8a1aa1d9ffe6bf17b9f3ceec3d87fb23cd67b9614801d345419602
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 7.12 / 53.56 |
-| Market Cap | $4.10B (Sweet Spot $2B-$80B: Yes) |
-| Price | 30.91 |
+| Market Cap | $4.16B (Sweet Spot $2B-$80B: Yes) |
+| Price | 31.39 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.546 / 0.486 |
@@ -64,7 +64,7 @@ wiki_state_hash: ff679893e8a1aa1d9ffe6bf17b9f3ceec3d87fb23cd67b9614801d345419602
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SHLD (0.45%)
+- Constituent ETFs: SHLD (0.68%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

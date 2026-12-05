@@ -3,9 +3,9 @@ ticker: LITE
 name: "Lumentum Holdings Inc."
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 64.17
-quant_composite_score: 82.08
-market_cap: 46669177292.0
+net_score: 59.74
+quant_composite_score: 79.87
+market_cap: 52404091253.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: fb6b091afa026a87eead5e752eaf1c5a4dbf93e504698ce1d43b7408cbb4082e
+wiki_state_hash: a81b427f35c25064cb5e570d131c66f4b820fdb156a5f20576792137776e4cbd
 ---
 
 # Lumentum Holdings Inc. (LITE)
@@ -43,12 +43,12 @@ wiki_state_hash: fb6b091afa026a87eead5e752eaf1c5a4dbf93e504698ce1d43b7408cbb4082
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 64.17 / 82.08 |
-| Market Cap | $46.67B (Sweet Spot $2B-$80B: Yes) |
-| Price | 514.63 |
+| Net Score / Quant Composite | 59.74 / 79.87 |
+| Market Cap | $52.40B (Sweet Spot $2B-$80B: Yes) |
+| Price | 577.87 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.966 / 0.319 |
+| Bull / Bear Edge | 0.931 / 0.346 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,7 @@ wiki_state_hash: fb6b091afa026a87eead5e752eaf1c5a4dbf93e504698ce1d43b7408cbb4082
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

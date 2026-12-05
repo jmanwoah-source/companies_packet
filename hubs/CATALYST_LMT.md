@@ -8,14 +8,14 @@ tags:
   - pillar/nextgen_compute
   - etf/qtum
   - etf/shld
-wiki_state_hash: 6f428c7aabea0d857fb8b8e3c97148c31c94353cbcf18124c1769d099c96160e
+wiki_state_hash: 5c16c9154ec310cb94a5d5789ed0df491fd7c7a0fec5527a8463fabf4fb6b66f
 ---
 
 # Mega-Cap Catalyst Hub: Lockheed Martin Corp (LMT)
 
 - Role: Canonical catalyst bellwether (tradable entity dossier: [[LMT]])
 - Primary Pillar Hub: [[HUB_NEXTGEN_COMPUTE]]
-- ETF Benchmark Weights: SHLD (10.05%), QTUM (1.72%)
+- ETF Benchmark Weights: SHLD (7.77%), QTUM (1.54%)
 
 ## Linked Corridor Entities
 

@@ -3,9 +3,9 @@ ticker: ESLT
 name: "Elbit Systems Ltd."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 24.91
-quant_composite_score: 62.45
-market_cap: 32132194905.0
+net_score: 30.54
+quant_composite_score: 65.27
+market_cap: 34400728413.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: b7382daab5b65afe3aea0dfb6d05c1faac4ef70ebf210fa8c9455fab0df4242d
+wiki_state_hash: b66a1ea0c38e97b41a1f6bce6e9481214c80010caa45b7f806e8d344a32c5a28
 ---
 
 # Elbit Systems Ltd. (ESLT)
@@ -33,12 +33,12 @@ wiki_state_hash: b7382daab5b65afe3aea0dfb6d05c1faac4ef70ebf210fa8c9455fab0df4242
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 24.91 / 62.45 |
-| Market Cap | $32.13B (Sweet Spot $2B-$80B: Yes) |
-| Price | 685.40 |
+| Net Score / Quant Composite | 30.54 / 65.27 |
+| Market Cap | $34.40B (Sweet Spot $2B-$80B: Yes) |
+| Price | 733.77 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.632 / 0.416 |
+| Bull / Bear Edge | 0.661 / 0.393 |
 
 ## 45-DTE Options Surface
 
@@ -54,8 +54,8 @@ wiki_state_hash: b7382daab5b65afe3aea0dfb6d05c1faac4ef70ebf210fa8c9455fab0df4242
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-17 (days: -17, tag: CLEAN_WINDOW)
-- Constituent ETFs: JEDI (0.72%)
+- Earnings: 2026-11-17 (days: -18, tag: CLEAN_WINDOW)
+- Constituent ETFs: JEDI (0.68%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

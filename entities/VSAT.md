@@ -3,9 +3,9 @@ ticker: VSAT
 name: "Viasat, Inc."
 pillar: AI_INFRA
 tier: WATCHLIST
-net_score: -65.45
-quant_composite_score: 17.28
-market_cap: 8991646803.0
+net_score: -61.82
+quant_composite_score: 19.09
+market_cap: 9936744045.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -32,7 +32,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: a3147ad99118b6bb3489eb60532454aa7c939639397b1482899fa376417ef792
+wiki_state_hash: e8981fed86b5d6e3e2cad1c72d181df8f1f14e662cc70b8e218c4a328a2d61d6
 ---
 
 # Viasat, Inc. (VSAT)
@@ -43,12 +43,12 @@ wiki_state_hash: a3147ad99118b6bb3489eb60532454aa7c939639397b1482899fa376417ef79
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -65.45 / 17.28 |
-| Market Cap | $8.99B (Sweet Spot $2B-$80B: Yes) |
-| Price | 64.60 |
+| Net Score / Quant Composite | -61.82 / 19.09 |
+| Market Cap | $9.94B (Sweet Spot $2B-$80B: Yes) |
+| Price | 71.39 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.144 / 0.809 |
+| Bull / Bear Edge | 0.172 / 0.786 |
 
 ## 45-DTE Options Surface
 

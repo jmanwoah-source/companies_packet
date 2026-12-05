@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
 net_score: 87.3
 quant_composite_score: 93.65
-market_cap: 2143014880.0
+market_cap: 2323540590.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - tier/emerging_edge
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: a0efaae5816155c62d72a75a80ecf08bad1447aadb732e496d3e2b38aa9ee9a7
+wiki_state_hash: d1044020f6a947043ea1f06327dafe24f6907e6dc5c07740379eedbface9ab6e
 ---
 
 # nLIGHT, Inc. (LASR)
@@ -42,8 +42,8 @@ wiki_state_hash: a0efaae5816155c62d72a75a80ecf08bad1447aadb732e496d3e2b38aa9ee9a
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
 | Net Score / Quant Composite | 87.30 / 93.65 |
-| Market Cap | $2.14B (Sweet Spot $2B-$80B: Yes) |
-| Price | 36.80 |
+| Market Cap | $2.32B (Sweet Spot $2B-$80B: Yes) |
+| Price | 39.90 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 1.301 / 0.157 |

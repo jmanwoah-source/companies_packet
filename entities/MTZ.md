@@ -2,10 +2,10 @@
 ticker: MTZ
 name: "MasTec, Inc."
 pillar: ENERGY_MATERIALS
-tier: EMERGING_EDGE
-net_score: 45.28
-quant_composite_score: 72.64
-market_cap: 12660075052.0
+tier: NEUTRAL
+net_score: 8.14
+quant_composite_score: 54.07
+market_cap: 14540013885.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -28,12 +28,12 @@ tags:
 - etf/grid
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
+- tier/neutral
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/sympathy_lag
-wiki_state_hash: d9c73660ff23bd2bfeae64e2e626cc675b211289e2f2f85319112f0b4c89385a
+wiki_state_hash: b365ff3b4635af0209c524082315937774441120ae086a4502a7bf351ab86c40
 ---
 
 # MasTec, Inc. (MTZ)
@@ -43,13 +43,13 @@ wiki_state_hash: d9c73660ff23bd2bfeae64e2e626cc675b211289e2f2f85319112f0b4c89385
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 45.28 / 72.64 |
-| Market Cap | $12.66B (Sweet Spot $2B-$80B: Yes) |
-| Price | 157.65 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 8.14 / 54.07 |
+| Market Cap | $14.54B (Sweet Spot $2B-$80B: Yes) |
+| Price | 181.06 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.743 / 0.328 |
+| Bull / Bear Edge | 0.551 / 0.482 |
 
 ## 45-DTE Options Surface
 
@@ -66,7 +66,7 @@ wiki_state_hash: d9c73660ff23bd2bfeae64e2e626cc675b211289e2f2f85319112f0b4c89385
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: GRID (0.05%)
+- Constituent ETFs: GRID (0.06%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

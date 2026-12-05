@@ -2,10 +2,10 @@
 ticker: SQM
 name: "Sociedad Química y Minera de Chile S.A."
 pillar: ENERGY_MATERIALS
-tier: NEUTRAL
-net_score: 27.75
-quant_composite_score: 63.87
-market_cap: 13910561931.0
+tier: EMERGING_EDGE
+net_score: 36.85
+quant_composite_score: 68.43
+market_cap: 13924843871.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -20,9 +20,9 @@ tags:
 - etf/remx
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/neutral
+- tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 74656547ce55fb80f23961e23945649ea75bfed7cc1d021877195e63f115335f
+wiki_state_hash: 94a8dc0e64ed275055d439955bc4781a80f176c69faf0e6b71ccc9088739b218
 ---
 
 # Sociedad Química y Minera de Chile S.A. (SQM)
@@ -32,13 +32,13 @@ wiki_state_hash: 74656547ce55fb80f23961e23945649ea75bfed7cc1d021877195e63f115335
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 27.75 / 63.87 |
-| Market Cap | $13.91B (Sweet Spot $2B-$80B: Yes) |
-| Price | 48.70 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 36.85 / 68.43 |
+| Market Cap | $13.92B (Sweet Spot $2B-$80B: Yes) |
+| Price | 48.75 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.647 / 0.405 |
+| Bull / Bear Edge | 0.695 / 0.366 |
 
 ## 45-DTE Options Surface
 
@@ -54,8 +54,8 @@ wiki_state_hash: 74656547ce55fb80f23961e23945649ea75bfed7cc1d021877195e63f115335
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-17 (days: -17, tag: CLEAN_WINDOW)
-- Constituent ETFs: REMX (8.76%)
+- Earnings: 2026-11-17 (days: -18, tag: CLEAN_WINDOW)
+- Constituent ETFs: REMX (7.84%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

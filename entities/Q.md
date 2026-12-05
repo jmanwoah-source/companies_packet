@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: -4.78
 quant_composite_score: 47.61
-market_cap: 23203812405.0
+market_cap: 24138236202.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: a0ad298ee07f6fb45371dd3e44bcecb03a9b211ac6623c8b2cf17dda501474bc
+wiki_state_hash: 75aefeeaa1c184651679a2600e46c0c8909d78c70aef598d9f9d191e3625af05
 ---
 
 # Qnity Electronics, Inc. (Q)
@@ -42,8 +42,8 @@ wiki_state_hash: a0ad298ee07f6fb45371dd3e44bcecb03a9b211ac6623c8b2cf17dda501474b
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -4.78 / 47.61 |
-| Market Cap | $23.20B (Sweet Spot $2B-$80B: Yes) |
-| Price | 111.00 |
+| Market Cap | $24.14B (Sweet Spot $2B-$80B: Yes) |
+| Price | 115.47 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.490 / 0.531 |

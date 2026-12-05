@@ -5,7 +5,7 @@ pillar: NEXTGEN_COMPUTE
 tier: MIRAGE_SHORT
 net_score: -80.43
 quant_composite_score: 9.78
-market_cap: 10798601110.0
+market_cap: 13402028370.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - gate/note_low_liq
 - action/clean_short
 - signal/sympathy_lag
-wiki_state_hash: fcd05b053bf6d946ad25737a0161ee49a46d7d8694646466a64ea822cbfb87e0
+wiki_state_hash: 6f271abdafc48575785db95e1221a7bff225f6461732bae92eb814328973637b
 ---
 
 # IonQ, Inc. (IONQ)
@@ -45,8 +45,8 @@ wiki_state_hash: fcd05b053bf6d946ad25737a0161ee49a46d7d8694646466a64ea822cbfb87e
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | MIRAGE_SHORT |
 | Net Score / Quant Composite | -80.43 / 9.78 |
-| Market Cap | $10.80B (Sweet Spot $2B-$80B: Yes) |
-| Price | 24.97 |
+| Market Cap | $13.40B (Sweet Spot $2B-$80B: Yes) |
+| Price | 30.99 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.074 / 1.018 |
@@ -66,17 +66,17 @@ wiki_state_hash: fcd05b053bf6d946ad25737a0161ee49a46d7d8694646466a64ea822cbfb87e
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (2.03%), QTUM (0.63%)
+- Constituent ETFs: XSD (2.57%), QTUM (0.80%)
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-11-30 / PUT |
-| Triage / Kill Risk / Score Adj | CAUTION / 65% / -8.0 |
-| 10-K Corpus / Degraded | 8981 chars / No |
-| Primary Risk | High AltmanZ (3.54) and explosive revenue growth (336% YoY) create severe bear-trap risk. Fortress balance sheet supports continued burn for growth, contradicting distress thesis. |
-| Tribunal Summary | PUT thesis relies on distress, but IONQ shows fortress liquidity (Z=3.54) and hyper-growth (336% rev growth). High cash burn is strategic for scale, not distress. Risk of squeeze on momentum. |
+| As-Of / Direction | 2026-12-05 / PUT |
+| Triage / Kill Risk / Score Adj | CAUTION / 45% / -5.0 |
+| 10-K Corpus / Degraded | 10078 chars / No |
+| Primary Risk | Fortress balance sheet (AltmanZ 4.09) and recent $2B capital raise provide liquidity cushion, mitigating immediate bankruptcy risk despite weak fundamentals (PiotroskiF 2). |
+| Tribunal Summary | High AltmanZ (4.09) and recent $2B raise create a 'Fortress' scenario, reducing immediate downside risk. Weak PiotroskiF (2) and accumulated deficit ($1.19B) confirm fragility, but liquidity is strong. Bear trap risk is moderate due to cash runway. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

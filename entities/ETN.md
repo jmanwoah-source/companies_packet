@@ -3,9 +3,9 @@ ticker: ETN
 name: "Eaton Corporation plc"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -32.0
-quant_composite_score: 34.0
-market_cap: 126619920000.0
+net_score: -37.29
+quant_composite_score: 31.36
+market_cap: 133170030000.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 5183f32527105d560c9070395b59b8f934170e5be0e0471485460978aa0c9a66
+wiki_state_hash: 7667a160eefd36ce233bc2ecd09c56ece9f6279747aed9f7a87a4fef206718ff
 ---
 
 # Eaton Corporation plc (ETN)
@@ -42,12 +42,12 @@ wiki_state_hash: 5183f32527105d560c9070395b59b8f934170e5be0e0471485460978aa0c9a6
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -32.00 / 34.00 |
-| Market Cap | $126.62B (Sweet Spot $2B-$80B: No) |
-| Price | 325.92 |
+| Net Score / Quant Composite | -37.29 / 31.36 |
+| Market Cap | $133.17B (Sweet Spot $2B-$80B: No) |
+| Price | 342.78 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.471 / 0.753 |
+| Bull / Bear Edge | 0.443 / 0.776 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: 5183f32527105d560c9070395b59b8f934170e5be0e0471485460978aa0c9a6
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 60, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (7.52%)
+- Earnings: 2027-02-02 (days: 59, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (7.63%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

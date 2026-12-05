@@ -3,9 +3,9 @@ ticker: ACHR
 name: "Archer Aviation Inc."
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 63.76
-quant_composite_score: 81.88
-market_cap: 2519833540.0
+net_score: 71.52
+quant_composite_score: 85.76
+market_cap: 2645042660.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/emerging_edge
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: dfff10439d33684be40652a1efb55cbd234da3c18301aad63040119bffad3a0c
+wiki_state_hash: 6d1447176898fa445f166070cb886070b3b68f2f3d5a4a4a29288d08c47804e2
 ---
 
 # Archer Aviation Inc. (ACHR)
@@ -42,12 +42,12 @@ wiki_state_hash: dfff10439d33684be40652a1efb55cbd234da3c18301aad63040119bffad3a0
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 63.76 / 81.88 |
-| Market Cap | $2.52B (Sweet Spot $2B-$80B: Yes) |
-| Price | 3.22 |
+| Net Score / Quant Composite | 71.52 / 85.76 |
+| Market Cap | $2.65B (Sweet Spot $2B-$80B: Yes) |
+| Price | 3.38 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.987 / 0.346 |
+| Bull / Bear Edge | 1.056 / 0.292 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,7 @@ wiki_state_hash: dfff10439d33684be40652a1efb55cbd234da3c18301aad63040119bffad3a0
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (2.88%)
+- Constituent ETFs: JEDI (2.91%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

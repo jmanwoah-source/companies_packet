@@ -3,9 +3,9 @@ ticker: GXO
 name: "GXO Logistics, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 20.13
-quant_composite_score: 60.07
-market_cap: 6323982229.0
+net_score: -8.28
+quant_composite_score: 45.86
+market_cap: 6747841628.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 37787bb8d924e3b4da5a94b334bc745da0ff85cb78571d5c703f627e3cc05b43
+wiki_state_hash: 91f8f76442b979499ee8d4d1c161c32be7a0d9878989038825f020dfb9fa56f3
 ---
 
 # GXO Logistics, Inc. (GXO)
@@ -33,12 +33,12 @@ wiki_state_hash: 37787bb8d924e3b4da5a94b334bc745da0ff85cb78571d5c703f627e3cc05b4
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 20.13 / 60.07 |
-| Market Cap | $6.32B (Sweet Spot $2B-$80B: Yes) |
-| Price | 55.95 |
+| Net Score / Quant Composite | -8.28 / 45.86 |
+| Market Cap | $6.75B (Sweet Spot $2B-$80B: Yes) |
+| Price | 59.70 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.609 / 0.435 |
+| Bull / Bear Edge | 0.474 / 0.544 |
 
 ## 45-DTE Options Surface
 

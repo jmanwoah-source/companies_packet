@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: WATCHLIST
 net_score: -69.4
 quant_composite_score: 15.3
-market_cap: 639633568.0
+market_cap: 822728677.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 5269daaff37c7e6f7460c3699c77882ff7fd38b991173e3804adca43abf2c712
+wiki_state_hash: 6bac3eb4dd58ce9d5818c5777cf035faaf7431a8c3ca330959de7ad38e5e6b54
 ---
 
 # FuelCell Energy, Inc. (FCEL)
@@ -42,8 +42,8 @@ wiki_state_hash: 5269daaff37c7e6f7460c3699c77882ff7fd38b991173e3804adca43abf2c71
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
 | Net Score / Quant Composite | -69.40 / 15.30 |
-| Market Cap | $639.6M (Sweet Spot $2B-$80B: No) |
-| Price | 8.00 |
+| Market Cap | $822.7M (Sweet Spot $2B-$80B: No) |
+| Price | 10.29 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.292 / 1.019 |
@@ -62,7 +62,7 @@ wiki_state_hash: 5269daaff37c7e6f7460c3699c77882ff7fd38b991173e3804adca43abf2c71
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-17 (days: 13, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2026-12-17 (days: 12, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

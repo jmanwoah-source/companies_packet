@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: WATCHLIST
 net_score: -69.0
 quant_composite_score: 15.5
-market_cap: 33524170310.0
+market_cap: 34521913474.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -30,7 +30,7 @@ tags:
 - tier/watchlist
 - gate/note_convexity
 - signal/sympathy_lag
-wiki_state_hash: bd1cd2717e7d265c9b7b876c91f471ef72f040302e365ab3444529b1589491fb
+wiki_state_hash: f3b4da06a564e1fc291284ca9dc8056618b3066420121740888eacbcfc4b819c
 ---
 
 # United Microelectronics Corporation (UMC)
@@ -42,8 +42,8 @@ wiki_state_hash: bd1cd2717e7d265c9b7b876c91f471ef72f040302e365ab3444529b1589491f
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | WATCHLIST |
 | Net Score / Quant Composite | -69.00 / 15.50 |
-| Market Cap | $33.52B (Sweet Spot $2B-$80B: Yes) |
-| Price | 13.44 |
+| Market Cap | $34.52B (Sweet Spot $2B-$80B: Yes) |
+| Price | 13.84 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.113 / 0.834 |
@@ -62,7 +62,7 @@ wiki_state_hash: bd1cd2717e7d265c9b7b876c91f471ef72f040302e365ab3444529b1589491f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 53, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

@@ -2,9 +2,9 @@
 ticker: INTC
 name: "Intel Corp."
 pillar: SEMI_SUBSYSTEMS
-tier: WATCHLIST
-net_score: -60.38
-quant_composite_score: 19.81
+tier: NEUTRAL
+net_score: -26.8
+quant_composite_score: 36.6
 market_cap: 289508050000.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -30,11 +30,11 @@ tags:
 - etf/smh
 - etf/xsd
 - mcap/mega_corridor
-- tier/watchlist
+- tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 5dcd8e5b90f1de1a65da3580eca2e67ad6cd82b572ccfb6cd848a8900d371e8f
+wiki_state_hash: c64b0169750224fb31ede43da477b813c0e756dccc38559c2337ade3ec3dd249
 ---
 
 # Intel Corp. (INTC)
@@ -44,13 +44,13 @@ wiki_state_hash: 5dcd8e5b90f1de1a65da3580eca2e67ad6cd82b572ccfb6cd848a8900d371e8
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -60.38 / 19.81 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -26.80 / 36.60 |
 | Market Cap | $289.51B (Sweet Spot $2B-$80B: No) |
 | Price | 54.47 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.295 / 0.889 |
+| Bull / Bear Edge | 0.499 / 0.732 |
 
 ## 45-DTE Options Surface
 
@@ -66,8 +66,8 @@ wiki_state_hash: 5dcd8e5b90f1de1a65da3580eca2e67ad6cd82b572ccfb6cd848a8900d371e8
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 55, tag: CLEAN_WINDOW)
-- Constituent ETFs: SMH (3.15%), XSD (1.68%), DTCR (1.31%), QTUM (0.77%)
+- Earnings: 2027-01-28 (days: 54, tag: CLEAN_WINDOW)
+- Constituent ETFs: SMH (3.28%), XSD (1.68%), DTCR (1.44%), QTUM (0.77%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

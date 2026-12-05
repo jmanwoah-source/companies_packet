@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
 net_score: 74.29
 quant_composite_score: 87.14
-market_cap: 9129520123.0
+market_cap: 9880624560.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/emerging_edge
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: bdeedac8a8d990c3d628d72fb6e7886051f4296278a7c2c746fe2edf2d73efef
+wiki_state_hash: c8ede2985ee6bc87cbcdc4e6b6c223ebd192133c36011ef66b4a3e3b9818b842
 ---
 
 # Semtech Corporation (SMTC)
@@ -43,8 +43,8 @@ wiki_state_hash: bdeedac8a8d990c3d628d72fb6e7886051f4296278a7c2c746fe2edf2d73efe
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
 | Net Score / Quant Composite | 74.29 / 87.14 |
-| Market Cap | $9.13B (Sweet Spot $2B-$80B: Yes) |
-| Price | 97.36 |
+| Market Cap | $9.88B (Sweet Spot $2B-$80B: Yes) |
+| Price | 105.37 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 1.162 / 0.349 |
@@ -63,8 +63,8 @@ wiki_state_hash: bdeedac8a8d990c3d628d72fb6e7886051f4296278a7c2c746fe2edf2d73efe
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -11, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: XSD (1.86%)
+- Earnings: 2026-11-23 (days: -12, tag: POST_EARNINGS_DRIFT)
+- Constituent ETFs: XSD (1.96%)
 
 ## Adversarial Red Team
 

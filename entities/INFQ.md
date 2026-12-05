@@ -3,10 +3,10 @@ ticker: INFQ
 name: "Infleqtion Inc"
 pillar: NEXTGEN_COMPUTE
 tier: EMERGING_EDGE
-net_score: 36.62
-quant_composite_score: 68.31
-market_cap: 1595040962.0
-execution_sweet_spot: false
+net_score: 63.12
+quant_composite_score: 81.56
+market_cap: 2079209425.0
+execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
@@ -26,12 +26,13 @@ s5_updated: "2026-12-04"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
-- mcap/small
+- mcap/mid
+- mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: f51eff747652018f3bee31529183aae90f7ac7677e4bc358abc35536fe641746
+wiki_state_hash: e4b7c288c4fff3cc1a41ee1ad8fd431a2dca8a4eb4c8d0a547d1f9c4cad4ffc3
 ---
 
 # Infleqtion Inc (INFQ)
@@ -42,12 +43,12 @@ wiki_state_hash: f51eff747652018f3bee31529183aae90f7ac7677e4bc358abc35536fe64174
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 36.62 / 68.31 |
-| Market Cap | $1.60B (Sweet Spot $2B-$80B: No) |
-| Price | 7.05 |
+| Net Score / Quant Composite | 63.12 / 81.56 |
+| Market Cap | $2.08B (Sweet Spot $2B-$80B: Yes) |
+| Price | 9.19 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.821 / 0.495 |
+| Bull / Bear Edge | 0.994 / 0.362 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +64,8 @@ wiki_state_hash: f51eff747652018f3bee31529183aae90f7ac7677e4bc358abc35536fe64174
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-16 (days: -18, tag: CLEAN_WINDOW)
-- Constituent ETFs: QTUM (0.72%)
+- Earnings: 2026-11-16 (days: -19, tag: CLEAN_WINDOW)
+- Constituent ETFs: QTUM (0.98%)
 
 ## Adversarial Red Team
 

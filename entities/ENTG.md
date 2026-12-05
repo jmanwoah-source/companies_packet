@@ -3,9 +3,9 @@ ticker: ENTG
 name: "Entegris, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -20.48
-quant_composite_score: 39.76
-market_cap: 20779272000.0
+net_score: -57.04
+quant_composite_score: 21.48
+market_cap: 24348680000.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -29,7 +29,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: b8750b4eff5337df04f3ceaf2c4f898afe0a929180d266099c4cd9033d892a01
+wiki_state_hash: a9b07b2a9bd50989b2f5834db1d4ab2c0cbb964f27cc6115bbc9eb9e4a8da28a
 ---
 
 # Entegris, Inc. (ENTG)
@@ -40,12 +40,12 @@ wiki_state_hash: b8750b4eff5337df04f3ceaf2c4f898afe0a929180d266099c4cd9033d892a0
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -20.48 / 39.76 |
-| Market Cap | $20.78B (Sweet Spot $2B-$80B: Yes) |
-| Price | 135.99 |
+| Net Score / Quant Composite | -57.04 / 21.48 |
+| Market Cap | $24.35B (Sweet Spot $2B-$80B: Yes) |
+| Price | 159.35 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.415 / 0.591 |
+| Bull / Bear Edge | 0.207 / 0.758 |
 
 ## 45-DTE Options Surface
 

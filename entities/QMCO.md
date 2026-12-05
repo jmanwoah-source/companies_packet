@@ -2,10 +2,10 @@
 ticker: QMCO
 name: "Quantum Corporation"
 pillar: AI_INFRA
-tier: WATCHLIST
-net_score: -61.82
-quant_composite_score: 19.09
-market_cap: 528486770.0
+tier: MIRAGE_SHORT
+net_score: -74.7
+quant_composite_score: 12.65
+market_cap: 545892023.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -14,7 +14,7 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "MONITOR"
+s5_action: "CLEAN_SHORT"
 s5_d30: -1.27
 s5_sv_pct: 26.7
 s5_dtc: 3.27
@@ -26,9 +26,10 @@ s5_updated: "2026-12-04"
 tags:
 - pillar/ai_infra
 - mcap/small
-- tier/watchlist
+- tier/mirage_short
 - gate/note_convexity
-wiki_state_hash: d9c0438d7bb6cca2cda9fa03e2b7700604c1b5176fcda4582c1603d7d0fbf615
+- action/clean_short
+wiki_state_hash: 71a819d314a19852db24d7c57f5402c2431071533439f2ad76ac63845d480fb7
 ---
 
 # Quantum Corporation (QMCO)
@@ -38,13 +39,13 @@ wiki_state_hash: d9c0438d7bb6cca2cda9fa03e2b7700604c1b5176fcda4582c1603d7d0fbf61
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -61.82 / 19.09 |
-| Market Cap | $528.5M (Sweet Spot $2B-$80B: No) |
-| Price | 13.36 |
+| Tier | MIRAGE_SHORT |
+| Net Score / Quant Composite | -74.70 / 12.65 |
+| Market Cap | $545.9M (Sweet Spot $2B-$80B: No) |
+| Price | 13.80 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.172 / 0.786 |
+| Bull / Bear Edge | 0.058 / 0.879 |
 
 ## 45-DTE Options Surface
 
@@ -63,9 +64,19 @@ wiki_state_hash: d9c0438d7bb6cca2cda9fa03e2b7700604c1b5176fcda4582c1603d7d0fbf61
 - Earnings: None scheduled in window
 - Constituent ETFs: None
 
+## Adversarial Red Team
+
+| Field | Value |
+|---|---|
+| As-Of / Direction | 2026-12-05 / PUT |
+| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
+| 10-K Corpus / Degraded | 8347 chars / No |
+| Primary Risk | No bear traps. Deep distress (Z=-9.19) and mixed fundamentals support PUT. No hidden liquidity or turnaround catalysts in 10-K. |
+| Tribunal Summary | High mention anomaly (92 mentions) and analyst target divergence ($29.33 vs $13.96) suggest potential short squeeze or retail frenzy. However, fundamental distress (Z=-9.19) outweighs sentiment for 30-60 DTE. |
+
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Action:** `CLEAN_SHORT` | **Signal Hubs:** [[HUB_SIGNAL_CLEAN_SHORT]]
 - **Sympathy Peers:** [[NTAP]], [[P]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |

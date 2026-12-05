@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
 net_score: 83.14
 quant_composite_score: 91.57
-market_cap: 2415778860.0
+market_cap: 2400690720.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -34,7 +34,7 @@ tags:
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 355586b47590eb06d02f14a235deb9b5ca3ff3c94e0b1cbeeaca8877fac55271
+wiki_state_hash: f7b82fb8e0eb50208faa9bfe2670cb894957874d8fa8e172b10a1a70a1c46b8e
 ---
 
 # Power Integrations, Inc. (POWI)
@@ -46,8 +46,8 @@ wiki_state_hash: 355586b47590eb06d02f14a235deb9b5ca3ff3c94e0b1cbeeaca8877fac5527
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
 | Net Score / Quant Composite | 83.14 / 91.57 |
-| Market Cap | $2.42B (Sweet Spot $2B-$80B: Yes) |
-| Price | 43.23 |
+| Market Cap | $2.40B (Sweet Spot $2B-$80B: Yes) |
+| Price | 42.96 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 1.075 / 0.061 |
@@ -67,7 +67,7 @@ wiki_state_hash: 355586b47590eb06d02f14a235deb9b5ca3ff3c94e0b1cbeeaca8877fac5527
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (2.74%)
+- Constituent ETFs: XSD (2.55%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

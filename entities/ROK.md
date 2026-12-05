@@ -5,7 +5,7 @@ pillar: PHYSICAL_AI_ROBOTICS
 tier: EMERGING_EDGE
 net_score: 45.54
 quant_composite_score: 72.77
-market_cap: 43272485750.0
+market_cap: 44191168580.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: d8cabf3efca33dd386b866811e2533a0aa34dba8972b91ef4b83e7ff829bfe60
+wiki_state_hash: 71b8c0bf6e0bd4e93a68166f37bbc1328418821653fe631592a8c48a4cb00e2b
 ---
 
 # Rockwell Automation, Inc. (ROK)
@@ -44,8 +44,8 @@ wiki_state_hash: d8cabf3efca33dd386b866811e2533a0aa34dba8972b91ef4b83e7ff829bfe6
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | EMERGING_EDGE |
 | Net Score / Quant Composite | 45.54 / 72.77 |
-| Market Cap | $43.27B (Sweet Spot $2B-$80B: Yes) |
-| Price | 394.25 |
+| Market Cap | $44.19B (Sweet Spot $2B-$80B: Yes) |
+| Price | 402.62 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.744 / 0.326 |
@@ -65,7 +65,7 @@ wiki_state_hash: d8cabf3efca33dd386b866811e2533a0aa34dba8972b91ef4b83e7ff829bfe6
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: ROBO (1.82%)
+- Constituent ETFs: ROBO (1.76%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

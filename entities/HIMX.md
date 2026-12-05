@@ -3,9 +3,9 @@ ticker: HIMX
 name: "Himax Technologies, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 81.87
-quant_composite_score: 90.93
-market_cap: 1391918794.0
+net_score: 77.51
+quant_composite_score: 88.75
+market_cap: 1370987684.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -30,7 +30,7 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: ca1b099a5902b092a356555a84a89e26a4cb4e141421cfa4b2b7c37de6835cde
+wiki_state_hash: c9e7f12e5f24ca2c8b9004ed825a046e4537fba6e6cccc1b048f4bbb58a79419
 ---
 
 # Himax Technologies, Inc. (HIMX)
@@ -41,12 +41,12 @@ wiki_state_hash: ca1b099a5902b092a356555a84a89e26a4cb4e141421cfa4b2b7c37de6835cd
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 81.87 / 90.93 |
-| Market Cap | $1.39B (Sweet Spot $2B-$80B: No) |
-| Price | 7.98 |
+| Net Score / Quant Composite | 77.51 / 88.75 |
+| Market Cap | $1.37B (Sweet Spot $2B-$80B: No) |
+| Price | 7.86 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 1.056 / 0.076 |
+| Bull / Bear Edge | 0.999 / 0.121 |
 
 ## 45-DTE Options Surface
 

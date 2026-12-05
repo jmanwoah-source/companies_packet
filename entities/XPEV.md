@@ -2,10 +2,10 @@
 ticker: XPEV
 name: "XPeng Inc."
 pillar: PHYSICAL_AI_ROBOTICS
-tier: WATCHLIST
+tier: MIRAGE_SHORT
 net_score: -73.35
 quant_composite_score: 13.32
-market_cap: 8816068561.0
+market_cap: 7666559621.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -28,11 +28,11 @@ tags:
 - etf/robo
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/watchlist
+- tier/mirage_short
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 75b825b2dc0487fd7b289981e9072d694aabaa6886109fa92b5e9817c7e99023
+wiki_state_hash: 3ade3e4bb4767aa60f6a57465273b949e42d8b539afa0f43a39430b40b56100d
 ---
 
 # XPeng Inc. (XPEV)
@@ -42,10 +42,10 @@ wiki_state_hash: 75b825b2dc0487fd7b289981e9072d694aabaa6886109fa92b5e9817c7e9902
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
-| Tier | WATCHLIST |
+| Tier | MIRAGE_SHORT |
 | Net Score / Quant Composite | -73.35 / 13.32 |
-| Market Cap | $8.82B (Sweet Spot $2B-$80B: Yes) |
-| Price | 9.28 |
+| Market Cap | $7.67B (Sweet Spot $2B-$80B: Yes) |
+| Price | 8.07 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.205 / 1.001 |
@@ -64,18 +64,18 @@ wiki_state_hash: 75b825b2dc0487fd7b289981e9072d694aabaa6886109fa92b5e9817c7e9902
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-16 (days: -18, tag: CLEAN_WINDOW)
-- Constituent ETFs: ROBO (1.52%)
+- Earnings: 2026-11-16 (days: -19, tag: CLEAN_WINDOW)
+- Constituent ETFs: ROBO (1.27%)
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-11-28 / PUT |
-| Triage / Kill Risk / Score Adj | PASS / 35% / -3.0 |
-| 10-K Corpus / Degraded | 9289 chars / No |
-| Primary Risk | Margin expansion to 13% and positive OCF provide liquidity cushion. VW partnership and tech licensing create potential revenue floor, mitigating pure distress risk. |
-| Tribunal Summary | While AltmanZ/Piotroski signal distress, the PUT thesis is weakened by improving unit economics (13% margin) and positive operating cash flow. The VW partnership and tech licensing strategy offer a fundamental turnaround narrative that could support the stock price despite the 'challenging environment'. |
+| As-Of / Direction | 2026-12-05 / PUT |
+| Triage / Kill Risk / Score Adj | PASS / 45% / +5.0 |
+| 10-K Corpus / Degraded | 10243 chars / No |
+| Primary Risk | Improving operational metrics (FCF > 2B RMB, margin expansion) and strategic VW partnership provide a fundamental floor, countering pure distress thesis. |
+| Tribunal Summary | While AltmanZ is low, the company is generating positive operating cash flow and expanding margins. The VW partnership and AI tech licensing create a strategic floor, reducing the probability of a catastrophic collapse over 30-60 days. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

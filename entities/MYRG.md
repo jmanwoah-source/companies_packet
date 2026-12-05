@@ -3,9 +3,9 @@ ticker: MYRG
 name: "MYR Group Inc."
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 73.8
-quant_composite_score: 86.9
-market_cap: 4225853700.0
+net_score: 66.03
+quant_composite_score: 83.02
+market_cap: 4579448400.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: c74286d91af0fcd5080b28bb9860d3ff1841f8e4a498f0200942cd12363c27c6
+wiki_state_hash: 939a6659dd8496c122a5e74bb88c05e7ebb454225b2a6a0a5cd5ff292c9b6cfb
 ---
 
 # MYR Group Inc. (MYRG)
@@ -43,12 +43,12 @@ wiki_state_hash: c74286d91af0fcd5080b28bb9860d3ff1841f8e4a498f0200942cd12363c27c
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 73.80 / 86.90 |
-| Market Cap | $4.23B (Sweet Spot $2B-$80B: Yes) |
-| Price | 271.41 |
+| Net Score / Quant Composite | 66.03 / 83.02 |
+| Market Cap | $4.58B (Sweet Spot $2B-$80B: Yes) |
+| Price | 294.12 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.958 / 0.154 |
+| Bull / Bear Edge | 0.886 / 0.212 |
 
 ## 45-DTE Options Surface
 
@@ -65,7 +65,7 @@ wiki_state_hash: c74286d91af0fcd5080b28bb9860d3ff1841f8e4a498f0200942cd12363c27c
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: GRID (0.49%)
+- Constituent ETFs: GRID (0.52%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

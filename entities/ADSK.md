@@ -3,9 +3,9 @@ ticker: ADSK
 name: "Autodesk, Inc."
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 44.42
-quant_composite_score: 72.21
-market_cap: 52391040756.0
+net_score: 53.67
+quant_composite_score: 76.84
+market_cap: 50304800000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 5c9935aa5864b6d6562d9910cfb6dfeef0b6d831b6413d42b95af9b7fc94c1f8
+wiki_state_hash: f2befff0145fa0ff528a6772f92fb920c3bdab767119bd4e9b5be0741221c9c7
 ---
 
 # Autodesk, Inc. (ADSK)
@@ -43,12 +43,12 @@ wiki_state_hash: 5c9935aa5864b6d6562d9910cfb6dfeef0b6d831b6413d42b95af9b7fc94c1f
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 44.42 / 72.21 |
-| Market Cap | $52.39B (Sweet Spot $2B-$80B: Yes) |
-| Price | 251.88 |
+| Net Score / Quant Composite | 53.67 / 76.84 |
+| Market Cap | $50.30B (Sweet Spot $2B-$80B: Yes) |
+| Price | 241.85 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.845 / 0.439 |
+| Bull / Bear Edge | 0.903 / 0.393 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: 5c9935aa5864b6d6562d9910cfb6dfeef0b6d831b6413d42b95af9b7fc94c1f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-24 (days: -10, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: ROBO (1.44%)
+- Earnings: 2026-11-24 (days: -11, tag: POST_EARNINGS_DRIFT)
+- Constituent ETFs: ROBO (1.26%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

@@ -2,10 +2,10 @@
 ticker: AMAT
 name: "Applied Materials, Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: EMERGING_EDGE
-net_score: 86.87
-quant_composite_score: 93.44
-market_cap: 255570120544.0
+tier: GOLDEN
+net_score: 89.94
+quant_composite_score: 94.97
+market_cap: 255220937669.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -28,12 +28,12 @@ tags:
 - etf/qtum
 - etf/smh
 - mcap/mega_corridor
-- tier/emerging_edge
+- tier/golden
 - gate/note_low_liq
 - action/a_plus_long
 - signal/early_inst_bull
 - signal/skew_extreme
-wiki_state_hash: 137b10715afc67869b70f8412a03b114cbaf398d1727e8d8e8418d378a3fa47b
+wiki_state_hash: d5c80a5887ab6694053aa46914b5fb88698e36470128ec3b9ff0127a422be11f
 ---
 
 # Applied Materials, Inc. (AMAT)
@@ -43,13 +43,13 @@ wiki_state_hash: 137b10715afc67869b70f8412a03b114cbaf398d1727e8d8e8418d378a3fa47
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 86.87 / 93.44 |
-| Market Cap | $255.57B (Sweet Spot $2B-$80B: No) |
-| Price | 322.04 |
+| Tier | GOLDEN |
+| Net Score / Quant Composite | 89.94 / 94.97 |
+| Market Cap | $255.22B (Sweet Spot $2B-$80B: No) |
+| Price | 321.60 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.268 / 0.140 |
+| Bull / Bear Edge | 1.336 / 0.087 |
 
 ## 45-DTE Options Surface
 
@@ -66,7 +66,17 @@ wiki_state_hash: 137b10715afc67869b70f8412a03b114cbaf398d1727e8d8e8418d378a3fa47
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SMH (4.07%), QTUM (0.95%)
+- Constituent ETFs: SMH (4.06%), QTUM (0.91%)
+
+## Adversarial Red Team
+
+| Field | Value |
+|---|---|
+| As-Of / Direction | 2026-12-05 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
+| 10-K Corpus / Degraded | 15500 chars / No |
+| Primary Risk | Fortress balance sheet (AltmanZ 9.97), strong AI-driven backlog growth, no customer concentration or inventory stall risks identified in transcript. |
+| Tribunal Summary | Thin short wing and low liquidity (IV 63%) pose execution risk, but fundamentals are pristine. Bearish sentiment anomaly (-5.7% move) contradicts strong guidance. No bull traps found. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

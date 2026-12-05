@@ -2,10 +2,10 @@
 ticker: DELL
 name: "Dell Technologies Inc."
 pillar: AI_INFRA
-tier: NEUTRAL
-net_score: 30.8
-quant_composite_score: 65.4
-market_cap: 201527197512.0
+tier: EMERGING_EDGE
+net_score: 37.15
+quant_composite_score: 68.57
+market_cap: 225198513672.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
@@ -26,13 +26,13 @@ s5_updated: "2026-12-04"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
-- tier/neutral
+- tier/emerging_edge
 - gate/note_convexity
 - liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 932d122818228e104ae0fd1e9d6c6d5c86012dbb71d89cc2d533301dc8a4d9cf
+wiki_state_hash: e4be8603efa716b6cec1bb1f07df268adb31bc86065cfba5158df9d812fd2922
 ---
 
 # Dell Technologies Inc. (DELL)
@@ -42,13 +42,13 @@ wiki_state_hash: 932d122818228e104ae0fd1e9d6c6d5c86012dbb71d89cc2d533301dc8a4d9c
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 30.80 / 65.40 |
-| Market Cap | $201.53B (Sweet Spot $2B-$80B: No) |
-| Price | 316.96 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 37.15 / 68.57 |
+| Market Cap | $225.20B (Sweet Spot $2B-$80B: No) |
+| Price | 354.19 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.856 / 0.585 |
+| Bull / Bear Edge | 0.890 / 0.558 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,7 @@ wiki_state_hash: 932d122818228e104ae0fd1e9d6c6d5c86012dbb71d89cc2d533301dc8a4d9c
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-24 (days: -10, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-11-24 (days: -11, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

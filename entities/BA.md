@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: -43.6
 quant_composite_score: 28.2
-market_cap: 132529327966.0
+market_cap: 134312340331.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -28,7 +28,7 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: a2bae6aca94f8221c9bbe9a6ba5d75266562faae1319ecfd96d3e1e5403fa6b3
+wiki_state_hash: db6b7ca94594760929279f29a2aaaf7be3350dd1f8071233ba2d3d6820382437
 ---
 
 # The Boeing Company (BA)
@@ -40,8 +40,8 @@ wiki_state_hash: a2bae6aca94f8221c9bbe9a6ba5d75266562faae1319ecfd96d3e1e5403fa6b
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -43.60 / 28.20 |
-| Market Cap | $132.53B (Sweet Spot $2B-$80B: No) |
-| Price | 167.24 |
+| Market Cap | $134.31B (Sweet Spot $2B-$80B: No) |
+| Price | 169.49 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.213 / 0.611 |
@@ -60,7 +60,7 @@ wiki_state_hash: a2bae6aca94f8221c9bbe9a6ba5d75266562faae1319ecfd96d3e1e5403fa6b
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 53, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-26 (days: 52, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: GOLDEN
 net_score: 93.82
 quant_composite_score: 96.91
-market_cap: 1429852888.0
+market_cap: 1686636101.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 0e3bb911d3f936e0866fddbabda6cd3ba4d4f8a1e131873d1e53676c72dac19a
+wiki_state_hash: 6fa9d72b16f1e9b5d194c1f1c40fb2d6ee700dd7a8cc5b3846276381f5340545
 ---
 
 # Aehr Test Systems (AEHR)
@@ -42,8 +42,8 @@ wiki_state_hash: 0e3bb911d3f936e0866fddbabda6cd3ba4d4f8a1e131873d1e53676c72dac19
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | GOLDEN |
 | Net Score / Quant Composite | 93.82 / 96.91 |
-| Market Cap | $1.43B (Sweet Spot $2B-$80B: No) |
-| Price | 43.60 |
+| Market Cap | $1.69B (Sweet Spot $2B-$80B: No) |
+| Price | 51.43 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 1.482 / 0.017 |
@@ -69,12 +69,11 @@ wiki_state_hash: 0e3bb911d3f936e0866fddbabda6cd3ba4d4f8a1e131873d1e53676c72dac19
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-11-28 / CALL |
-| Triage / Kill Risk / Score Adj | PASS / 65% / -8.0 |
-| 10-K Corpus / Degraded | 12000 chars / No |
-| Customer Concentration | 93.0% |
-| Primary Risk | Extreme customer concentration (93% FY24) and reliance on small number of high-value transactions with significant cancellation risk creates high bull trap potential. |
-| Tribunal Summary | While AltmanZ is fortress-level (24.31), the business model is structurally fragile. Revenue is highly concentrated among a few customers (93% in FY24) and subject to cancellation. This creates a binary risk profile where losing one major client could devastate the thesis, making the LONG CALL setup risky despite strong balance sheet metrics. |
+| As-Of / Direction | 2026-12-05 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
+| 10-K Corpus / Degraded | 15116 chars / No |
+| Primary Risk | No bull traps. Fortress balance sheet, explosive growth, strong backlog. Thin short wing is structural risk, not fundamental failure. |
+| Tribunal Summary | Thesis holds. Record revenue, B2B 1.4, AltmanZ 28.51. Risks: Thin short wing (liquidity), insider selling (EVP), sector cyclicality. No dilution/churn/inventory issues found. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

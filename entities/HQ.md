@@ -3,9 +3,9 @@ ticker: HQ
 name: "Horizon Quantum Holdings Ltd. Class A Ordinary Shares"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -35.94
-quant_composite_score: 32.03
-market_cap: 511523706.0
+net_score: -44.46
+quant_composite_score: 27.77
+market_cap: 567626306.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 53fed2d2df70e71392f1f99953d80c24bc4ba221f31b74979bbdf0c1e37cff11
+wiki_state_hash: 67c761f35a281e890010bb763ec2cc6a982d753e48f6075d523997639662d267
 ---
 
 # Horizon Quantum Holdings Ltd. Class A Ordinary Shares (HQ)
@@ -32,12 +32,12 @@ wiki_state_hash: 53fed2d2df70e71392f1f99953d80c24bc4ba221f31b74979bbdf0c1e37cff1
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -35.94 / 32.03 |
-| Market Cap | $511.5M (Sweet Spot $2B-$80B: No) |
-| Price | 9.30 |
+| Net Score / Quant Composite | -44.46 / 27.77 |
+| Market Cap | $567.6M (Sweet Spot $2B-$80B: No) |
+| Price | 10.32 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.336 / 0.655 |
+| Bull / Bear Edge | 0.287 / 0.694 |
 
 ## 45-DTE Options Surface
 
@@ -54,7 +54,7 @@ wiki_state_hash: 53fed2d2df70e71392f1f99953d80c24bc4ba221f31b74979bbdf0c1e37cff1
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (1.30%)
+- Constituent ETFs: QTUM (1.57%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

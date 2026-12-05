@@ -3,9 +3,9 @@ ticker: LSCC
 name: "Lattice Semiconductor Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -44.46
-quant_composite_score: 27.77
-market_cap: 14737426101.0
+net_score: -26.79
+quant_composite_score: 36.61
+market_cap: 20484766275.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -34,7 +34,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/retail_crowded
-wiki_state_hash: 47fabd34cc9a7a18962b2d5ecceacbf91ae08749eeab5a2d6bc564b3976613ec
+wiki_state_hash: 0dfd79008657f30c51f5d4420f05a14f8c9f980636ff3d9ad6ac57a25a14a29b
 ---
 
 # Lattice Semiconductor Corporation (LSCC)
@@ -45,12 +45,12 @@ wiki_state_hash: 47fabd34cc9a7a18962b2d5ecceacbf91ae08749eeab5a2d6bc564b3976613e
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -44.46 / 27.77 |
-| Market Cap | $14.74B (Sweet Spot $2B-$80B: Yes) |
-| Price | 103.62 |
+| Net Score / Quant Composite | -26.79 / 36.61 |
+| Market Cap | $20.48B (Sweet Spot $2B-$80B: Yes) |
+| Price | 144.03 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.287 / 0.694 |
+| Bull / Bear Edge | 0.383 / 0.617 |
 
 ## 45-DTE Options Surface
 
@@ -67,7 +67,7 @@ wiki_state_hash: 47fabd34cc9a7a18962b2d5ecceacbf91ae08749eeab5a2d6bc564b3976613e
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (2.80%), QTUM (1.12%)
+- Constituent ETFs: XSD (3.53%), QTUM (1.43%)
 
 ## Adversarial Red Team
 

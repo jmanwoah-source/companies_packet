@@ -2,10 +2,10 @@
 ticker: HUBB
 name: "Hubbell Incorporated"
 pillar: ENERGY_MATERIALS
-tier: NEUTRAL
-net_score: 32.36
-quant_composite_score: 66.18
-market_cap: 22930918350.0
+tier: EMERGING_EDGE
+net_score: 41.16
+quant_composite_score: 70.58
+market_cap: 23397979750.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -28,10 +28,10 @@ tags:
 - etf/grid
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/neutral
+- tier/emerging_edge
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 1cdaa2b7a6642b11d16bf42423de2190d0a292182f7de6881e5777a57adf59a4
+wiki_state_hash: 45028291b163d23806350c958dda04224d61bcc4690eab7df9870bbb7e1bb35e
 ---
 
 # Hubbell Incorporated (HUBB)
@@ -41,13 +41,13 @@ wiki_state_hash: 1cdaa2b7a6642b11d16bf42423de2190d0a292182f7de6881e5777a57adf59a
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 32.36 / 66.18 |
-| Market Cap | $22.93B (Sweet Spot $2B-$80B: Yes) |
-| Price | 434.01 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 41.16 / 70.58 |
+| Market Cap | $23.40B (Sweet Spot $2B-$80B: Yes) |
+| Price | 442.85 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.671 / 0.385 |
+| Bull / Bear Edge | 0.719 / 0.347 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: 1cdaa2b7a6642b11d16bf42423de2190d0a292182f7de6881e5777a57adf59a
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 60, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (2.78%)
+- Earnings: 2027-02-02 (days: 59, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (2.67%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

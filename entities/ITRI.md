@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: -31.44
 quant_composite_score: 34.28
-market_cap: 4521130032.0
+market_cap: 4577709948.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 9b4694121b263fd5290bd5268e48bac59bc47db4965e33a8d7823ba56fed775d
+wiki_state_hash: 120d34bc26c55ff7041a0a617296fce6faf80b891d4cf2ee21e8b852418bfba1
 ---
 
 # Itron, Inc. (ITRI)
@@ -43,8 +43,8 @@ wiki_state_hash: 9b4694121b263fd5290bd5268e48bac59bc47db4965e33a8d7823ba56fed775
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -31.44 / 34.28 |
-| Market Cap | $4.52B (Sweet Spot $2B-$80B: Yes) |
-| Price | 103.08 |
+| Market Cap | $4.58B (Sweet Spot $2B-$80B: Yes) |
+| Price | 104.37 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.359 / 0.636 |
@@ -64,7 +64,7 @@ wiki_state_hash: 9b4694121b263fd5290bd5268e48bac59bc47db4965e33a8d7823ba56fed775
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: GRID (0.50%)
+- Constituent ETFs: GRID (0.48%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

@@ -3,9 +3,9 @@ ticker: SYM
 name: "Symbotic Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: EMERGING_EDGE
-net_score: 67.04
-quant_composite_score: 83.52
-market_cap: 23592958247.0
+net_score: 75.33
+quant_composite_score: 87.66
+market_cap: 23958740545.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/emerging_edge
 - gate/note_low_liq
 - signal/retail_crowded
-wiki_state_hash: 1a067c3d80d99a2c515b885689b8a7c4a3d97272fb8e03800fb73ee2340f1e01
+wiki_state_hash: 60ba712f62ab04f2f28f563e4324c367a424bae3aaf6542d5ac13d6f721f1da0
 ---
 
 # Symbotic Inc. (SYM)
@@ -42,12 +42,12 @@ wiki_state_hash: 1a067c3d80d99a2c515b885689b8a7c4a3d97272fb8e03800fb73ee2340f1e0
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 67.04 / 83.52 |
-| Market Cap | $23.59B (Sweet Spot $2B-$80B: Yes) |
-| Price | 38.70 |
+| Net Score / Quant Composite | 75.33 / 87.66 |
+| Market Cap | $23.96B (Sweet Spot $2B-$80B: Yes) |
+| Price | 39.30 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.098 / 0.409 |
+| Bull / Bear Edge | 1.179 / 0.346 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: 1a067c3d80d99a2c515b885689b8a7c4a3d97272fb8e03800fb73ee2340f1e0
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -11, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: ROBO (1.60%)
+- Earnings: 2026-11-23 (days: -12, tag: POST_EARNINGS_DRIFT)
+- Constituent ETFs: ROBO (1.56%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: 18.39
 quant_composite_score: 59.2
-market_cap: 818364627.0
+market_cap: 909828909.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: d857881b625ce0048261fcec3665e9ef5ada04025c24181c6f06a93e23a09fca
+wiki_state_hash: e517e2aba2e8b6cc70d704a79427a08003465a93aa02b24cd19fd9349886327d
 ---
 
 # BigBear.ai Holdings, Inc. (BBAI)
@@ -33,8 +33,8 @@ wiki_state_hash: d857881b625ce0048261fcec3665e9ef5ada04025c24181c6f06a93e23a09fc
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 18.39 / 59.20 |
-| Market Cap | $818.4M (Sweet Spot $2B-$80B: No) |
-| Price | 1.70 |
+| Market Cap | $909.8M (Sweet Spot $2B-$80B: No) |
+| Price | 1.89 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.690 / 0.532 |
@@ -54,7 +54,7 @@ wiki_state_hash: d857881b625ce0048261fcec3665e9ef5ada04025c24181c6f06a93e23a09fc
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SHLD (0.12%)
+- Constituent ETFs: SHLD (0.16%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

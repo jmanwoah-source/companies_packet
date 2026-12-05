@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: NEUTRAL
 net_score: -5.07
 quant_composite_score: 47.47
-market_cap: 85763876520.0
+market_cap: 87085603920.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -29,7 +29,7 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 0f2623870ee9e4d879471ec8c66928fe6a1bb3ea21bd87f03d350889d4bfdcb0
+wiki_state_hash: 4f94b3df6796bcd9ef5c5b3d3ac0ac00824b3e76922447437092537ea53b2aaf
 ---
 
 # American Tower Corporation (AMT)
@@ -41,8 +41,8 @@ wiki_state_hash: 0f2623870ee9e4d879471ec8c66928fe6a1bb3ea21bd87f03d350889d4bfdcb
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -5.07 / 47.47 |
-| Market Cap | $85.76B (Sweet Spot $2B-$80B: No) |
-| Price | 184.93 |
+| Market Cap | $87.09B (Sweet Spot $2B-$80B: No) |
+| Price | 187.78 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.489 / 0.532 |
@@ -62,7 +62,7 @@ wiki_state_hash: 0f2623870ee9e4d879471ec8c66928fe6a1bb3ea21bd87f03d350889d4bfdcb
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: DTCR (16.23%)
+- Constituent ETFs: DTCR (15.23%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

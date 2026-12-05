@@ -3,9 +3,9 @@ ticker: HII
 name: "Huntington Ingalls Industries, Inc."
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 80.36
-quant_composite_score: 90.18
-market_cap: 11998357149.0
+net_score: 75.6
+quant_composite_score: 87.8
+market_cap: 12417637627.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -31,7 +31,7 @@ tags:
 - tier/emerging_edge
 - gate/note_convexity
 - signal/sympathy_lag
-wiki_state_hash: 23525ab2bacc6312b114fa598ec989645479a98bafa70d028fae860c7c8443dd
+wiki_state_hash: 68d82bf8c243f8ba99a51e1faf230f7035bf3a8a6f2babeb3a5c0bfd063b0312
 ---
 
 # Huntington Ingalls Industries, Inc. (HII)
@@ -42,12 +42,12 @@ wiki_state_hash: 23525ab2bacc6312b114fa598ec989645479a98bafa70d028fae860c7c8443d
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 80.36 / 90.18 |
-| Market Cap | $12.00B (Sweet Spot $2B-$80B: Yes) |
-| Price | 304.48 |
+| Net Score / Quant Composite | 75.60 / 87.80 |
+| Market Cap | $12.42B (Sweet Spot $2B-$80B: Yes) |
+| Price | 315.12 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 1.035 / 0.092 |
+| Bull / Bear Edge | 0.978 / 0.139 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,7 @@ wiki_state_hash: 23525ab2bacc6312b114fa598ec989645479a98bafa70d028fae860c7c8443d
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SHLD (1.92%)
+- Constituent ETFs: SHLD (2.05%)
 
 ## Adversarial Red Team
 

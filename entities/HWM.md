@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: GOLDEN
 net_score: 91.56
 quant_composite_score: 95.78
-market_cap: 86455367131.0
+market_cap: 90921094434.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: e972b6f0a05c269b751e81b9c010c2fd90146274937fea221e87c5f633a4952b
+wiki_state_hash: f3c4dcf17f468c44178565a2387055b23f5d3358d067422f855f7ec9749aade2
 ---
 
 # Howmet Aerospace Inc. (HWM)
@@ -42,8 +42,8 @@ wiki_state_hash: e972b6f0a05c269b751e81b9c010c2fd90146274937fea221e87c5f633a4952
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | GOLDEN |
 | Net Score / Quant Composite | 91.56 / 95.78 |
-| Market Cap | $86.46B (Sweet Spot $2B-$80B: No) |
-| Price | 217.41 |
+| Market Cap | $90.92B (Sweet Spot $2B-$80B: No) |
+| Price | 228.64 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 1.380 / 0.053 |
@@ -69,11 +69,11 @@ wiki_state_hash: e972b6f0a05c269b751e81b9c010c2fd90146274937fea221e87c5f633a4952
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-11-28 / CALL |
+| As-Of / Direction | 2026-12-05 / CALL |
 | Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
-| 10-K Corpus / Degraded | 13140 chars / No |
-| Primary Risk | No bull traps found. Strong fundamentals, fortress balance sheet, accelerating growth, and clear margin expansion. Defense tailwinds intact. |
-| Tribunal Summary | Labor disputes and environmental compliance are standard operational risks for industrial manufacturers, not thesis-breakers. Valuation is supported by accelerating growth and margin expansion. No dilution or customer concentration risks identified. |
+| 10-K Corpus / Degraded | 14193 chars / No |
+| Primary Risk | No bull traps. Fortress balance sheet (AltmanZ 9.42), accelerating organic growth, strong FCF, no dilution. Sentiment dip is noise vs fundamental strength. |
+| Tribunal Summary | Risk: Labor disputes, environmental compliance, climate regulation costs. Sentiment anomaly (-0.50) and short vol positioning (41.95%) suggest short-term volatility, but fundamentals (29% rev growth, 32.5% margin) and fortress balance sheet support the long call thesis. No dilution or churn. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

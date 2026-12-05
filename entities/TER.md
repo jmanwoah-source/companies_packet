@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: GOLDEN
 net_score: 93.23
 quant_composite_score: 96.61
-market_cap: 34809630000.0
+market_cap: 36783050000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: cabbf2d47f1aa0cf095fe0d3f0f898059a66fda24517908497b8a4846bd1e004
+wiki_state_hash: d93dd404a7814fc6f40c41714de4dbaa91ce6990ed5c39b738db08431784b982
 ---
 
 # Teradyne, Inc. (TER)
@@ -46,8 +46,8 @@ wiki_state_hash: cabbf2d47f1aa0cf095fe0d3f0f898059a66fda24517908497b8a4846bd1e00
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | GOLDEN |
 | Net Score / Quant Composite | 93.23 / 96.61 |
-| Market Cap | $34.81B (Sweet Spot $2B-$80B: Yes) |
-| Price | 222.96 |
+| Market Cap | $36.78B (Sweet Spot $2B-$80B: Yes) |
+| Price | 235.60 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 1.459 / 0.035 |
@@ -66,18 +66,18 @@ wiki_state_hash: cabbf2d47f1aa0cf095fe0d3f0f898059a66fda24517908497b8a4846bd1e00
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 54, tag: CLEAN_WINDOW)
-- Constituent ETFs: ROBO (1.13%), SMH (0.96%), QTUM (0.92%)
+- Earnings: 2027-01-27 (days: 53, tag: CLEAN_WINDOW)
+- Constituent ETFs: ROBO (1.24%), SMH (1.04%), QTUM (0.96%)
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-12-01 / CALL |
-| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
-| 10-K Corpus / Degraded | 14794 chars / No |
-| Primary Risk | No bull traps. Fortress balance sheet, strong AI tailwinds, inventory normalization, no dilution or churn risks. |
-| Tribunal Summary | Strong CALL setup. Fortress balance sheet (AltmanZ 14.85), AI-driven revenue >60%, HBM stack height reversal increases test intensity. Inventory normalizing, not stalling. No dilution or customer concentration risks cited. |
+| As-Of / Direction | 2026-12-05 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 35% / -2.0 |
+| 10-K Corpus / Degraded | 14999 chars / No |
+| Primary Risk | Extreme put skew (98th pctl) signals hedging against downside despite strong AI growth. Inventory normalization (50/50) and thin short wing add execution risk. |
+| Tribunal Summary | Strong AI tailwinds and fortress balance sheet (AltmanZ 15.54) support CALL thesis. However, extreme put skew indicates significant institutional hedging or fear of a pullback. Inventory normalization and thin short wing structure increase volatility risk. No specific dilution or churn found. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

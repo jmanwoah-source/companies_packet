@@ -3,9 +3,9 @@ ticker: SWKS
 name: "Skyworks Solutions, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -12.72
-quant_composite_score: 43.64
-market_cap: 20352501369.0
+net_score: 15.12
+quant_composite_score: 57.56
+market_cap: 19185273908.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -34,7 +34,7 @@ tags:
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: a08384c55dad3a9c9999d36f0a68bd23678a606d2eb408b2a6bd60805538996e
+wiki_state_hash: fa98304d2202c09dece705bffb27624d6fd22f0d4a1e71d3bd872b95db9b3a2f
 ---
 
 # Skyworks Solutions, Inc. (SWKS)
@@ -45,12 +45,12 @@ wiki_state_hash: a08384c55dad3a9c9999d36f0a68bd23678a606d2eb408b2a6bd60805538996
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -12.72 / 43.64 |
-| Market Cap | $20.35B (Sweet Spot $2B-$80B: Yes) |
-| Price | 86.66 |
+| Net Score / Quant Composite | 15.12 / 57.56 |
+| Market Cap | $19.19B (Sweet Spot $2B-$80B: Yes) |
+| Price | 81.69 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.452 / 0.561 |
+| Bull / Bear Edge | 0.584 / 0.455 |
 
 ## 45-DTE Options Surface
 
@@ -66,8 +66,8 @@ wiki_state_hash: a08384c55dad3a9c9999d36f0a68bd23678a606d2eb408b2a6bd60805538996
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 60, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (3.52%)
+- Earnings: 2027-02-02 (days: 59, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (3.03%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

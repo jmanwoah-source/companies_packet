@@ -3,9 +3,9 @@ ticker: FSLR
 name: "First Solar, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -45.63
-quant_composite_score: 27.18
-market_cap: 16097429370.0
+net_score: -29.51
+quant_composite_score: 35.25
+market_cap: 16085606460.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 5144057bff82fa273f64fc5b05d5860d54567393639f7e90724ce4924401d1b0
+wiki_state_hash: 6ebecc987d28cf0819c1e650ecc17b665493f55c9a85c09a2ab586ccb17d2552
 ---
 
 # First Solar, Inc. (FSLR)
@@ -42,12 +42,12 @@ wiki_state_hash: 5144057bff82fa273f64fc5b05d5860d54567393639f7e90724ce4924401d1b
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -45.63 / 27.18 |
-| Market Cap | $16.10B (Sweet Spot $2B-$80B: Yes) |
-| Price | 149.77 |
+| Net Score / Quant Composite | -29.51 / 35.25 |
+| Market Cap | $16.09B (Sweet Spot $2B-$80B: Yes) |
+| Price | 149.66 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.418 / 0.837 |
+| Bull / Bear Edge | 0.509 / 0.767 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,7 @@ wiki_state_hash: 5144057bff82fa273f64fc5b05d5860d54567393639f7e90724ce4924401d1b
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (2.39%)
+- Constituent ETFs: XSD (2.14%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

@@ -3,9 +3,9 @@ ticker: JOBY
 name: "Joby Aviation, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -23.25
-quant_composite_score: 38.37
-market_cap: 4117392000.0
+net_score: 10.12
+quant_composite_score: 55.06
+market_cap: 3802233600.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: d5bd1cd105a3831f407be429229fb1240a1b1643519a6a464b385791a1ab8ad9
+wiki_state_hash: 70780fba9b9c911f1885be726f4e0d1bd798bf0806c35515dc5dd905b44a7d3b
 ---
 
 # Joby Aviation, Inc. (JOBY)
@@ -44,12 +44,12 @@ wiki_state_hash: d5bd1cd105a3831f407be429229fb1240a1b1643519a6a464b385791a1ab8ad
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -23.25 / 38.37 |
-| Market Cap | $4.12B (Sweet Spot $2B-$80B: Yes) |
-| Price | 4.05 |
+| Net Score / Quant Composite | 10.12 / 55.06 |
+| Market Cap | $3.80B (Sweet Spot $2B-$80B: Yes) |
+| Price | 3.74 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.487 / 0.688 |
+| Bull / Bear Edge | 0.649 / 0.563 |
 
 ## 45-DTE Options Surface
 
@@ -66,7 +66,7 @@ wiki_state_hash: d5bd1cd105a3831f407be429229fb1240a1b1643519a6a464b385791a1ab8ad
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (3.24%), ROBO (0.95%)
+- Constituent ETFs: JEDI (2.84%), ROBO (0.87%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

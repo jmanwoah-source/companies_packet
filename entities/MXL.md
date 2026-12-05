@@ -2,10 +2,10 @@
 ticker: MXL
 name: "MaxLinear, Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: NEUTRAL
-net_score: 30.27
-quant_composite_score: 65.14
-market_cap: 4079530000.0
+tier: EMERGING_EDGE
+net_score: 37.36
+quant_composite_score: 68.68
+market_cap: 4222400000.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -28,10 +28,10 @@ tags:
 - etf/xsd
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/neutral
+- tier/emerging_edge
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 6339eb631c2f7c39c51b18ba1e3086a4b0673d2114b993430c379c27a5b57e44
+wiki_state_hash: d669e9c038f38666a921ab7bdea289de6f15107a4d17938980d28354c7120398
 ---
 
 # MaxLinear, Inc. (MXL)
@@ -41,13 +41,13 @@ wiki_state_hash: 6339eb631c2f7c39c51b18ba1e3086a4b0673d2114b993430c379c27a5b57e4
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 30.27 / 65.14 |
-| Market Cap | $4.08B (Sweet Spot $2B-$80B: Yes) |
-| Price | 44.83 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 37.36 / 68.68 |
+| Market Cap | $4.22B (Sweet Spot $2B-$80B: Yes) |
+| Price | 46.40 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.660 / 0.394 |
+| Bull / Bear Edge | 0.698 / 0.364 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,7 @@ wiki_state_hash: 6339eb631c2f7c39c51b18ba1e3086a4b0673d2114b993430c379c27a5b57e4
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (1.93%)
+- Constituent ETFs: XSD (2.03%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

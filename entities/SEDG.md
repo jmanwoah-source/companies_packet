@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: MIRAGE_SHORT
 net_score: -73.84
 quant_composite_score: 13.08
-market_cap: 1300202400.0
+market_cap: 1310108704.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 74d99cc24be004de718ef8837add1c44d4b9d3414fef6014d2631015bbe7dc90
+wiki_state_hash: ca4976788d90aaef0949bc36351f7f5790b4a8e957c61a29720fd8f51310df49
 ---
 
 # SolarEdge Technologies, Inc. (SEDG)
@@ -43,8 +43,8 @@ wiki_state_hash: 74d99cc24be004de718ef8837add1c44d4b9d3414fef6014d2631015bbe7dc9
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | MIRAGE_SHORT |
 | Net Score / Quant Composite | -73.84 / 13.08 |
-| Market Cap | $1.30B (Sweet Spot $2B-$80B: No) |
-| Price | 21.00 |
+| Market Cap | $1.31B (Sweet Spot $2B-$80B: No) |
+| Price | 21.16 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.170 / 0.975 |

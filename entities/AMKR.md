@@ -2,10 +2,10 @@
 ticker: AMKR
 name: "Amkor Technology, Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: NEUTRAL
-net_score: 23.89
-quant_composite_score: 61.95
-market_cap: 8507323788.0
+tier: EMERGING_EDGE
+net_score: 40.72
+quant_composite_score: 70.36
+market_cap: 8254557396.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -27,10 +27,10 @@ tags:
 - pillar/semi_subsystems
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/neutral
+- tier/emerging_edge
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: e8565cdf1c13645703856a8dd6fc1a2f85e895e39c91ca8d759c02fde37e4088
+wiki_state_hash: 892d370135f7447014319e32d521c433921da7b3c81a486bf718a9baf3a7a86b
 ---
 
 # Amkor Technology, Inc. (AMKR)
@@ -40,13 +40,13 @@ wiki_state_hash: e8565cdf1c13645703856a8dd6fc1a2f85e895e39c91ca8d759c02fde37e408
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 23.89 / 61.95 |
-| Market Cap | $8.51B (Sweet Spot $2B-$80B: Yes) |
-| Price | 34.33 |
+| Tier | EMERGING_EDGE |
+| Net Score / Quant Composite | 40.72 / 70.36 |
+| Market Cap | $8.25B (Sweet Spot $2B-$80B: Yes) |
+| Price | 33.31 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.748 / 0.541 |
+| Bull / Bear Edge | 0.838 / 0.471 |
 
 ## 45-DTE Options Surface
 

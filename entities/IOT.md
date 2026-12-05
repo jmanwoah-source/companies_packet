@@ -3,9 +3,9 @@ ticker: IOT
 name: "Samsara Inc."
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 62.11
-quant_composite_score: 81.05
-market_cap: 23494481507.0
+net_score: 56.21
+quant_composite_score: 78.1
+market_cap: 25192734715.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 889c03b14868e4d5d4951780dae8d62dbc7fa255a0167e6ab6ae15c7306f740e
+wiki_state_hash: 5d8884a8058cd1149fbc829265f6479d1d2d648eb6276c7f1f3c9d5c2ab73799
 ---
 
 # Samsara Inc. (IOT)
@@ -43,12 +43,12 @@ wiki_state_hash: 889c03b14868e4d5d4951780dae8d62dbc7fa255a0167e6ab6ae15c7306f740
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 62.11 / 81.05 |
-| Market Cap | $23.49B (Sweet Spot $2B-$80B: Yes) |
-| Price | 40.12 |
+| Net Score / Quant Composite | 56.21 / 78.10 |
+| Market Cap | $25.19B (Sweet Spot $2B-$80B: Yes) |
+| Price | 43.02 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.777 / 0.159 |
+| Bull / Bear Edge | 0.737 / 0.196 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: 889c03b14868e4d5d4951780dae8d62dbc7fa255a0167e6ab6ae15c7306f740
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: -1, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: ROBO (1.56%)
+- Earnings: 2026-12-03 (days: -2, tag: POST_EARNINGS_DRIFT)
+- Constituent ETFs: ROBO (1.53%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

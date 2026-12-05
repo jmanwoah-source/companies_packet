@@ -2,10 +2,10 @@
 ticker: QCOM
 name: "QUALCOMM Incorporated"
 pillar: SEMI_SUBSYSTEMS
-tier: WATCHLIST
-net_score: -65.0
-quant_composite_score: 17.5
-market_cap: 191818900000.0
+tier: NEUTRAL
+net_score: -37.86
+quant_composite_score: 31.07
+market_cap: 173307900000.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,13 +30,13 @@ tags:
 - etf/smh
 - etf/xsd
 - mcap/mega_corridor
-- tier/watchlist
+- tier/neutral
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: ad8836a2e7cd60208a5939c6122f3e60b9c1e12171feddcc8e4230d848e0f290
+wiki_state_hash: 18223a99ccffa5bd469ebad528cdb5809abfbebba3bd92985996996a69ebcf04
 ---
 
 # QUALCOMM Incorporated (QCOM)
@@ -46,13 +46,13 @@ wiki_state_hash: ad8836a2e7cd60208a5939c6122f3e60b9c1e12171feddcc8e4230d848e0f29
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -65.00 / 17.50 |
-| Market Cap | $191.82B (Sweet Spot $2B-$80B: No) |
-| Price | 179.27 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -37.86 / 31.07 |
+| Market Cap | $173.31B (Sweet Spot $2B-$80B: No) |
+| Price | 161.97 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.283 / 0.942 |
+| Bull / Bear Edge | 0.464 / 0.802 |
 
 ## 45-DTE Options Surface
 
@@ -68,8 +68,8 @@ wiki_state_hash: ad8836a2e7cd60208a5939c6122f3e60b9c1e12171feddcc8e4230d848e0f29
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
-- Constituent ETFs: SMH (4.91%), XSD (3.14%), ROBO (1.57%), QTUM (1.33%)
+- Earnings: 2027-02-03 (days: 60, tag: CLEAN_WINDOW)
+- Constituent ETFs: SMH (4.43%), XSD (2.71%), ROBO (1.44%), QTUM (1.16%)
 
 ## Adversarial Red Team
 

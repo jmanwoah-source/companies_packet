@@ -3,9 +3,9 @@ ticker: AZZ
 name: "AZZ Inc."
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 85.05
-quant_composite_score: 92.52
-market_cap: 3825629980.0
+net_score: 86.39
+quant_composite_score: 93.2
+market_cap: 3911807644.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -31,7 +31,7 @@ tags:
 - tier/emerging_edge
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 625c4858009c948f1ae29a929d3b68cfcb21219c7f887984c47ccad900898caa
+wiki_state_hash: c93ebc63e587871ac973e197ebd1f57f30bf84249740185a8ea957e7d8d54926
 ---
 
 # AZZ Inc. (AZZ)
@@ -42,12 +42,12 @@ wiki_state_hash: 625c4858009c948f1ae29a929d3b68cfcb21219c7f887984c47ccad900898ca
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 85.05 / 92.52 |
-| Market Cap | $3.83B (Sweet Spot $2B-$80B: Yes) |
-| Price | 127.85 |
+| Net Score / Quant Composite | 86.39 / 93.20 |
+| Market Cap | $3.91B (Sweet Spot $2B-$80B: Yes) |
+| Price | 130.73 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 1.146 / 0.077 |
+| Bull / Bear Edge | 1.170 / 0.058 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: 625c4858009c948f1ae29a929d3b68cfcb21219c7f887984c47ccad900898ca
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-06 (days: 33, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-06 (days: 32, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: GRID (0.02%)
 
 <!-- STAGE5_START -->

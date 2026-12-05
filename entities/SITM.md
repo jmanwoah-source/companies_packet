@@ -3,9 +3,9 @@ ticker: SITM
 name: "SiTime Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: WATCHLIST
-net_score: -64.59
-quant_composite_score: 17.71
-market_cap: 12485971107.0
+net_score: -62.19
+quant_composite_score: 18.9
+market_cap: 12818277807.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -31,7 +31,7 @@ tags:
 - tier/watchlist
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 6f27f783f3083eeed28c371b8d13a7dfc93ef24df7b730d34195f8a7fbc394d2
+wiki_state_hash: 811394995a7c89cfa21e9a56e5b82e4ac83cd3d53bbfc68ef1ca885e4959e837
 ---
 
 # SiTime Corporation (SITM)
@@ -42,12 +42,12 @@ wiki_state_hash: 6f27f783f3083eeed28c371b8d13a7dfc93ef24df7b730d34195f8a7fbc394d
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -64.59 / 17.71 |
-| Market Cap | $12.49B (Sweet Spot $2B-$80B: Yes) |
-| Price | 413.31 |
+| Net Score / Quant Composite | -62.19 / 18.90 |
+| Market Cap | $12.82B (Sweet Spot $2B-$80B: Yes) |
+| Price | 424.31 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.151 / 0.804 |
+| Bull / Bear Edge | 0.170 / 0.789 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: 6f27f783f3083eeed28c371b8d13a7dfc93ef24df7b730d34195f8a7fbc394d
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
-- Constituent ETFs: XSD (2.15%)
+- Earnings: 2027-02-03 (days: 60, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.27%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: MIRAGE_SHORT
 net_score: -78.5
 quant_composite_score: 10.75
-market_cap: 21348429114.0
+market_cap: 23867471259.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 9b6c7c85de60d3efa90d541d093cbbdbdd58d0887a724fb18f923136544c1c4f
+wiki_state_hash: aa3bf3d4b59d1751360a57e7a7fe569adc6a9dea533fc76a33c90a2085a23291
 ---
 
 # Cerebras Systems Inc. (CBRS)
@@ -46,8 +46,8 @@ wiki_state_hash: 9b6c7c85de60d3efa90d541d093cbbdbdd58d0887a724fb18f923136544c1c4
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | MIRAGE_SHORT |
 | Net Score / Quant Composite | -78.50 / 10.75 |
-| Market Cap | $21.35B (Sweet Spot $2B-$80B: Yes) |
-| Price | 94.24 |
+| Market Cap | $23.87B (Sweet Spot $2B-$80B: Yes) |
+| Price | 105.36 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.147 / 1.046 |
@@ -67,7 +67,7 @@ wiki_state_hash: 9b6c7c85de60d3efa90d541d093cbbdbdd58d0887a724fb18f923136544c1c4
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (1.50%)
+- Constituent ETFs: XSD (1.85%)
 
 ## Adversarial Red Team
 

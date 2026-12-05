@@ -3,9 +3,9 @@ ticker: DIOD
 name: "Diodes Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 37.36
-quant_composite_score: 68.68
-market_cap: 3673544508.0
+net_score: 44.01
+quant_composite_score: 72.01
+market_cap: 3847051507.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 1d6e30bee52d190cf3a32836cc8c9f36ee17f88045c65778a8c1b3aa132ff24b
+wiki_state_hash: b403a3d75e58dfdc851bca13136b07f8c1e20348926c204b679e4813d4951f06
 ---
 
 # Diodes Incorporated (DIOD)
@@ -43,12 +43,12 @@ wiki_state_hash: 1d6e30bee52d190cf3a32836cc8c9f36ee17f88045c65778a8c1b3aa132ff24
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 37.36 / 68.68 |
-| Market Cap | $3.67B (Sweet Spot $2B-$80B: Yes) |
-| Price | 79.77 |
+| Net Score / Quant Composite | 44.01 / 72.01 |
+| Market Cap | $3.85B (Sweet Spot $2B-$80B: Yes) |
+| Price | 84.18 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.698 / 0.364 |
+| Bull / Bear Edge | 0.735 / 0.334 |
 
 ## 45-DTE Options Surface
 
@@ -65,7 +65,7 @@ wiki_state_hash: 1d6e30bee52d190cf3a32836cc8c9f36ee17f88045c65778a8c1b3aa132ff24
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (2.76%)
+- Constituent ETFs: XSD (2.78%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

@@ -3,9 +3,9 @@ ticker: QBTS
 name: "D-Wave Quantum Inc."
 pillar: AI_INFRA
 tier: GOLDEN
-net_score: 93.51
-quant_composite_score: 96.76
-market_cap: 2856802679.0
+net_score: 91.44
+quant_composite_score: 95.72
+market_cap: 3584194390.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 2877bdf4971b93af1020c51fc408c907708d7e0e7396d820f3d64aa179567bce
+wiki_state_hash: 175e147f7a78c762e052e001d343e87c03e2b7b633c721402c67b4f519e96d79
 ---
 
 # D-Wave Quantum Inc. (QBTS)
@@ -45,12 +45,12 @@ wiki_state_hash: 2877bdf4971b93af1020c51fc408c907708d7e0e7396d820f3d64aa179567bc
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | GOLDEN |
-| Net Score / Quant Composite | 93.51 / 96.76 |
-| Market Cap | $2.86B (Sweet Spot $2B-$80B: Yes) |
-| Price | 7.58 |
+| Net Score / Quant Composite | 91.44 / 95.72 |
+| Market Cap | $3.58B (Sweet Spot $2B-$80B: Yes) |
+| Price | 9.51 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.470 / 0.027 |
+| Bull / Bear Edge | 1.401 / 0.080 |
 
 ## 45-DTE Options Surface
 
@@ -67,17 +67,17 @@ wiki_state_hash: 2877bdf4971b93af1020c51fc408c907708d7e0e7396d820f3d64aa179567bc
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.45%)
+- Constituent ETFs: QTUM (0.60%)
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-11-28 / CALL |
-| Triage / Kill Risk / Score Adj | PASS / 35% / -2.0 |
-| 10-K Corpus / Degraded | 13900 chars / No |
-| Primary Risk | PiotroskiF=1/9 indicates severe fundamental weakness despite revenue growth. Thin short wing in 45D spread amplifies downside risk if execution stalls or RPO conversion delays. |
-| Tribunal Summary | High growth bookings mask underlying profitability issues (Piotroski 1/9). Thin short wing creates gamma risk. Reliance on large enterprise deals (Fortune 100) introduces execution risk. No immediate dilution, but fundamental health is fragile. |
+| As-Of / Direction | 2026-12-05 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 35% / -5.0 |
+| 10-K Corpus / Degraded | 15339 chars / No |
+| Primary Risk | Thin short wing in illiquid options creates gamma risk. Piotroski F=2/9 indicates weak fundamentals despite balance sheet strength. |
+| Tribunal Summary | Strong bookings growth and fortress balance sheet support thesis. However, thin short wing in low-liquidity options creates execution risk. Weak Piotroski score (2/9) highlights fundamental fragility despite recent revenue acceleration. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

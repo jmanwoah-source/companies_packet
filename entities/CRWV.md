@@ -5,7 +5,7 @@ pillar: NEXTGEN_COMPUTE
 tier: MIRAGE_SHORT
 net_score: -85.99
 quant_composite_score: 7.01
-market_cap: 24552949876.0
+market_cap: 26660665866.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 89b1660147980978d90af9ad9fada23bd8eb1fb4127befd753d9c922a7533333
+wiki_state_hash: 81c90f229552d699097f85ea73fdb98191df7b4f6aa329643d8986f7e53b96cc
 ---
 
 # CoreWeave, Inc. Class A Common Stock (CRWV)
@@ -46,8 +46,8 @@ wiki_state_hash: 89b1660147980978d90af9ad9fada23bd8eb1fb4127befd753d9c922a753333
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | MIRAGE_SHORT |
 | Net Score / Quant Composite | -85.99 / 7.01 |
-| Market Cap | $24.55B (Sweet Spot $2B-$80B: Yes) |
-| Price | 44.15 |
+| Market Cap | $26.66B (Sweet Spot $2B-$80B: Yes) |
+| Price | 47.94 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.016 / 1.115 |
@@ -67,17 +67,17 @@ wiki_state_hash: 89b1660147980978d90af9ad9fada23bd8eb1fb4127befd753d9c922a753333
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.67%)
+- Constituent ETFs: QTUM (0.75%)
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-11-28 / PUT |
-| Triage / Kill Risk / Score Adj | PASS / 75% / -10.0 |
-| 10-K Corpus / Degraded | 13949 chars / No |
-| Primary Risk | Massive $133B backlog and sold-out capacity through 2027 create a fundamental floor. High growth offsets distress metrics, making a 20-30% drop unlikely despite low AltmanZ. |
-| Tribunal Summary | Despite AltmanZ 0.03 indicating distress, the company has $133B backlog, 168% YoY revenue growth, and is sold out through 2027. The PUT thesis is invalidated by overwhelming demand and pricing power, creating a severe bear-trap risk for short sellers. |
+| As-Of / Direction | 2026-12-05 / PUT |
+| Triage / Kill Risk / Score Adj | PASS / 85% / -15.0 |
+| 10-K Corpus / Degraded | 15500 chars / No |
+| Primary Risk | Severe fundamental turnaround: AltmanZ 0.04 is likely a reporting artifact or temporary due to massive growth phase; actual metrics show fortress demand, $133B backlog, and rising margins. High squeeze risk. |
+| Tribunal Summary | PUT thesis is fundamentally broken. Despite low AltmanZ, the 10-K and transcript reveal a hyper-growth monopoly with $133B backlog, rising margins, and sold-out capacity through 2027. This is a classic short-squeeze setup, not a distress play. The 'distress' metrics are misleading for a high-growth infra provider. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

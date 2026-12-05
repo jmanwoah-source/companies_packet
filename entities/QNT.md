@@ -3,9 +3,9 @@ ticker: QNT
 name: "Quantinuum Inc. Class A Common Stock"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -26.79
-quant_composite_score: 36.61
-market_cap: 8957742549.0
+net_score: -35.94
+quant_composite_score: 32.03
+market_cap: 13565634806.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -26,12 +26,12 @@ s5_updated: "2026-12-04"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
-- mcap/mid
+- mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
 - signal/sympathy_lag
-wiki_state_hash: ca226177e3bdf9ab1696882a93762f26ee46099046c56f0eedbcdbb06413d24d
+wiki_state_hash: 86f6e2bedaea640c6c7e6aa58fb9507a4c21b3c52e74f0942587625b0c7c46e5
 ---
 
 # Quantinuum Inc. Class A Common Stock (QNT)
@@ -42,12 +42,12 @@ wiki_state_hash: ca226177e3bdf9ab1696882a93762f26ee46099046c56f0eedbcdbb06413d24
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -26.79 / 36.61 |
-| Market Cap | $8.96B (Sweet Spot $2B-$80B: Yes) |
-| Price | 34.02 |
+| Net Score / Quant Composite | -35.94 / 32.03 |
+| Market Cap | $13.57B (Sweet Spot $2B-$80B: Yes) |
+| Price | 51.52 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.383 / 0.617 |
+| Bull / Bear Edge | 0.336 / 0.655 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,7 @@ wiki_state_hash: ca226177e3bdf9ab1696882a93762f26ee46099046c56f0eedbcdbb06413d24
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.99%)
+- Constituent ETFs: QTUM (1.48%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

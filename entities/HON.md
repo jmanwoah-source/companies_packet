@@ -3,9 +3,9 @@ ticker: HON
 name: "Honeywell International Inc."
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 70.2
-quant_composite_score: 85.1
-market_cap: 72510074193.0
+net_score: 73.11
+quant_composite_score: 86.55
+market_cap: 73862021479.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 04a680ed622b0e6c545bf7285fd015424867b2c156b7b875203b479607f26084
+wiki_state_hash: 404cd9b305e47e52ebec48443af743e6ee585c2c260c0704f5ceac4494642b0e
 ---
 
 # Honeywell International Inc. (HON)
@@ -45,12 +45,12 @@ wiki_state_hash: 04a680ed622b0e6c545bf7285fd015424867b2c156b7b875203b479607f2608
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 70.20 / 85.10 |
-| Market Cap | $72.51B (Sweet Spot $2B-$80B: Yes) |
-| Price | 228.48 |
+| Net Score / Quant Composite | 73.11 / 86.55 |
+| Market Cap | $73.86B (Sweet Spot $2B-$80B: Yes) |
+| Price | 232.74 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.073 / 0.332 |
+| Bull / Bear Edge | 1.102 / 0.310 |
 
 ## 45-DTE Options Surface
 
@@ -67,7 +67,7 @@ wiki_state_hash: 04a680ed622b0e6c545bf7285fd015424867b2c156b7b875203b479607f2608
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.83%), GRID (0.38%)
+- Constituent ETFs: QTUM (0.76%), GRID (0.37%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

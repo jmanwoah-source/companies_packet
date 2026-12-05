@@ -3,9 +3,9 @@ ticker: PTC
 name: "PTC Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 24.91
-quant_composite_score: 62.45
-market_cap: 21384406050.0
+net_score: 13.16
+quant_composite_score: 56.58
+market_cap: 21423547299.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/filing_risk
-wiki_state_hash: 544c068eec7abffa4c26b5d99e07e4665ef8543a6b93a77374832c363b1edf05
+wiki_state_hash: 50ba3a6d7bb978a62a3e74fb73fa50a007e3956ec8f1a575acb4715c134c2c28
 ---
 
 # PTC Inc. (PTC)
@@ -42,12 +42,12 @@ wiki_state_hash: 544c068eec7abffa4c26b5d99e07e4665ef8543a6b93a77374832c363b1edf0
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 24.91 / 62.45 |
-| Market Cap | $21.38B (Sweet Spot $2B-$80B: Yes) |
-| Price | 196.85 |
+| Net Score / Quant Composite | 13.16 / 56.58 |
+| Market Cap | $21.42B (Sweet Spot $2B-$80B: Yes) |
+| Price | 196.50 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.632 / 0.416 |
+| Bull / Bear Edge | 0.575 / 0.463 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: 544c068eec7abffa4c26b5d99e07e4665ef8543a6b93a77374832c363b1edf0
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
-- Constituent ETFs: ROBO (2.14%)
+- Earnings: 2027-02-03 (days: 60, tag: CLEAN_WINDOW)
+- Constituent ETFs: ROBO (1.96%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

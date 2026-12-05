@@ -3,9 +3,9 @@ ticker: ENPH
 name: "Enphase Energy, Inc."
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 69.92
-quant_composite_score: 84.96
-market_cap: 2869890660.0
+net_score: 75.55
+quant_composite_score: 87.78
+market_cap: 2895030320.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 6dd2bb131e30a6636a3f29e695e6e78edcb772dd13d768582efecfeee7f3535c
+wiki_state_hash: 21c327c4054b759cc0063e973b9bda722088807d6c6ae9f0d3227d0f2fe7dbd2
 ---
 
 # Enphase Energy, Inc. (ENPH)
@@ -43,12 +43,12 @@ wiki_state_hash: 6dd2bb131e30a6636a3f29e695e6e78edcb772dd13d768582efecfeee7f3535
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 69.92 / 84.96 |
-| Market Cap | $2.87B (Sweet Spot $2B-$80B: Yes) |
-| Price | 21.69 |
+| Net Score / Quant Composite | 75.55 / 87.78 |
+| Market Cap | $2.90B (Sweet Spot $2B-$80B: Yes) |
+| Price | 21.88 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.022 / 0.286 |
+| Bull / Bear Edge | 1.080 / 0.242 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: 6dd2bb131e30a6636a3f29e695e6e78edcb772dd13d768582efecfeee7f3535
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 60, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (0.33%)
+- Earnings: 2027-02-02 (days: 59, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (0.32%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

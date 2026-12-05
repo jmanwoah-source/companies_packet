@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: WATCHLIST
 net_score: -73.32
 quant_composite_score: 13.34
-market_cap: 586489159.0
+market_cap: 651039898.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/watchlist
 - gate/note_convexity
-wiki_state_hash: 729ee381078486770ce9fdcaf78b21542869f73884bf355d5f8c284f7c222f97
+wiki_state_hash: 8c56dd5df8b37820e5b5b027f31b22d4b5447f251952978eb284c565b0ce3bbd
 ---
 
 # Energy Vault Holdings, Inc. (NRGV)
@@ -33,8 +33,8 @@ wiki_state_hash: 729ee381078486770ce9fdcaf78b21542869f73884bf355d5f8c284f7c222f9
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
 | Net Score / Quant Composite | -73.32 / 13.34 |
-| Market Cap | $586.5M (Sweet Spot $2B-$80B: No) |
-| Price | 3.18 |
+| Market Cap | $651.0M (Sweet Spot $2B-$80B: No) |
+| Price | 3.53 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.072 / 0.867 |
@@ -54,7 +54,7 @@ wiki_state_hash: 729ee381078486770ce9fdcaf78b21542869f73884bf355d5f8c284f7c222f9
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: GRID (0.06%)
+- Constituent ETFs: GRID (0.07%)
 
 ## Adversarial Red Team
 

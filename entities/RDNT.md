@@ -5,7 +5,7 @@ pillar: NEXTGEN_COMPUTE
 tier: WATCHLIST
 net_score: -65.45
 quant_composite_score: 17.28
-market_cap: 5748991618.0
+market_cap: 5719057159.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 150b26d85dd37d3034c35fd352864fec5e02e3050cd6585b9f68e3b60aecabb5
+wiki_state_hash: 3ec45fb6a4252cae4ba756352ef8d3395602da51a0c757ffe1623ca18348f073
 ---
 
 # RadNet, Inc. (RDNT)
@@ -44,8 +44,8 @@ wiki_state_hash: 150b26d85dd37d3034c35fd352864fec5e02e3050cd6585b9f68e3b60aecabb
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | WATCHLIST |
 | Net Score / Quant Composite | -65.45 / 17.28 |
-| Market Cap | $5.75B (Sweet Spot $2B-$80B: Yes) |
-| Price | 72.98 |
+| Market Cap | $5.72B (Sweet Spot $2B-$80B: Yes) |
+| Price | 72.60 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.144 / 0.809 |
@@ -65,7 +65,7 @@ wiki_state_hash: 150b26d85dd37d3034c35fd352864fec5e02e3050cd6585b9f68e3b60aecabb
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (1.88%)
+- Constituent ETFs: QTUM (1.58%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

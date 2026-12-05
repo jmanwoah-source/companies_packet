@@ -3,9 +3,9 @@ ticker: TRMB
 name: "Trimble Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -17.11
-quant_composite_score: 41.45
-market_cap: 12787174596.0
+net_score: -11.13
+quant_composite_score: 44.43
+market_cap: 12470819254.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -34,7 +34,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 84136bd227801f4675eb39687188ca9b6901b5fc9837516c252eb96e66471a0f
+wiki_state_hash: 7d2e111c71c27e8db805cb9e6e8fdd00a8890442d135e980c17b69059d7d8a6e
 ---
 
 # Trimble Inc. (TRMB)
@@ -45,12 +45,12 @@ wiki_state_hash: 84136bd227801f4675eb39687188ca9b6901b5fc9837516c252eb96e66471a0
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -17.11 / 41.45 |
-| Market Cap | $12.79B (Sweet Spot $2B-$80B: Yes) |
-| Price | 55.78 |
+| Net Score / Quant Composite | -11.13 / 44.43 |
+| Market Cap | $12.47B (Sweet Spot $2B-$80B: Yes) |
+| Price | 54.40 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.431 / 0.578 |
+| Bull / Bear Edge | 0.460 / 0.555 |
 
 ## 45-DTE Options Surface
 
@@ -67,7 +67,7 @@ wiki_state_hash: 84136bd227801f4675eb39687188ca9b6901b5fc9837516c252eb96e66471a0
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: ROBO (1.40%), GRID (0.06%)
+- Constituent ETFs: ROBO (1.26%), GRID (0.05%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: MIRAGE_SHORT
 net_score: -77.28
 quant_composite_score: 11.36
-market_cap: 976163804.0
+market_cap: 949452854.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/mirage_short
 - gate/note_convexity
-wiki_state_hash: 7e19fef5fe3fe37fc6bac62fbe893b9da6f295294898f9af31dc709225be7d99
+wiki_state_hash: f214ef052f92e53cdd9938180b5f4893fcf9894bdfc13caec31ee58901091712
 ---
 
 # Uniti Group Inc. (UNIT)
@@ -33,8 +33,8 @@ wiki_state_hash: 7e19fef5fe3fe37fc6bac62fbe893b9da6f295294898f9af31dc709225be7d9
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | MIRAGE_SHORT |
 | Net Score / Quant Composite | -77.28 / 11.36 |
-| Market Cap | $976.2M (Sweet Spot $2B-$80B: No) |
-| Price | 4.02 |
+| Market Cap | $949.5M (Sweet Spot $2B-$80B: No) |
+| Price | 3.91 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.029 / 0.902 |
@@ -54,17 +54,17 @@ wiki_state_hash: 7e19fef5fe3fe37fc6bac62fbe893b9da6f295294898f9af31dc709225be7d9
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: DTCR (1.74%)
+- Constituent ETFs: DTCR (1.71%)
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-11-28 / PUT |
+| As-Of / Direction | 2026-12-05 / PUT |
 | Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
-| 10-K Corpus / Degraded | 12000 chars / No |
-| Primary Risk | No bear traps. Extreme distress (AltmanZ 0.05), massive debt burden ($9.5B), and competitive churn risks confirm PUT thesis. No rebound floor. |
-| Tribunal Summary | Put thesis strongly supported by severe financial distress (AltmanZ 0.05), high leverage ($9.5B debt), and competitive headwinds. No evidence of turnaround or fortress balance sheet. |
+| 10-K Corpus / Degraded | 8262 chars / No |
+| Primary Risk | No bear traps. EBITDA decline and lack of guidance raise support PUT. No fortress cash or backlog inflection to trigger squeeze. |
+| Tribunal Summary | Low AltmanZ (0.05) and mixed Piotroski (4) confirm fragility. EBITDA miss and flat guidance provide near-term downside pressure. No hidden backlog or cash fortress to defend the stock. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: -39.43
 quant_composite_score: 30.28
-market_cap: 790584662.0
+market_cap: 909737065.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 09c168c9d229f03052d910ea44ecef7b76f788bf9025dc130baccd84a105cceb
+wiki_state_hash: e0d5b58fba7a2caee96f538407e1516ed94911f82cb4d1738a19a1f4b0e31780
 ---
 
 # Aevex Corp. (AVEX)
@@ -32,8 +32,8 @@ wiki_state_hash: 09c168c9d229f03052d910ea44ecef7b76f788bf9025dc130baccd84a105cce
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -39.43 / 30.28 |
-| Market Cap | $790.6M (Sweet Spot $2B-$80B: No) |
-| Price | 14.00 |
+| Market Cap | $909.7M (Sweet Spot $2B-$80B: No) |
+| Price | 16.11 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.316 / 0.671 |

@@ -7,14 +7,14 @@ tags:
   - hub/catalyst
   - pillar/nextgen_compute
   - etf/qtum
-wiki_state_hash: f9eae7914fd33fe7251f9fff8c7de7f188d24f3629ef58cb9a801e0f6a25ee66
+wiki_state_hash: a0f5ef6ba6c26ef50c3ceaff9f75e607a85f186b50ccb6382ebfb37a719be3d6
 ---
 
 # Mega-Cap Catalyst Hub: Amazon.com Inc (AMZN)
 
 - Role: Upstream / sector catalyst bellwether (not scored in $500M-$300B entity set)
 - Primary Pillar Hub: [[HUB_NEXTGEN_COMPUTE]]
-- ETF Benchmark Weights: QTUM (1.55%)
+- ETF Benchmark Weights: QTUM (1.43%)
 
 ## Linked Corridor Entities
 

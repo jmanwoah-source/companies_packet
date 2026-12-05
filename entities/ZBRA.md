@@ -3,9 +3,9 @@ ticker: ZBRA
 name: "Zebra Technologies Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -8.28
-quant_composite_score: 45.86
-market_cap: 15609506250.0
+net_score: -22.29
+quant_composite_score: 38.85
+market_cap: 15640113125.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 33915a2bf6f0e7470cc86ef6d2e84b916308d88ea38a383542c8300e7b8a1534
+wiki_state_hash: ef738ea2dbe4d44d9fa22020e13713c41d7c280f248dea3576846ce1f6c25445
 ---
 
 # Zebra Technologies Corporation (ZBRA)
@@ -41,12 +41,12 @@ wiki_state_hash: 33915a2bf6f0e7470cc86ef6d2e84b916308d88ea38a383542c8300e7b8a153
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -8.28 / 45.86 |
-| Market Cap | $15.61B (Sweet Spot $2B-$80B: Yes) |
-| Price | 331.50 |
+| Net Score / Quant Composite | -22.29 / 38.85 |
+| Market Cap | $15.64B (Sweet Spot $2B-$80B: Yes) |
+| Price | 332.15 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.474 / 0.544 |
+| Bull / Bear Edge | 0.406 / 0.599 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: 33915a2bf6f0e7470cc86ef6d2e84b916308d88ea38a383542c8300e7b8a153
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: ROBO (1.26%)
+- Constituent ETFs: ROBO (1.19%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

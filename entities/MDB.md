@@ -3,9 +3,9 @@ ticker: MDB
 name: "MongoDB, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: GOLDEN
-net_score: 91.84
-quant_composite_score: 95.92
-market_cap: 25747868471.0
+net_score: 93.52
+quant_composite_score: 96.76
+market_cap: 20939573846.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/golden
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: 1497b173db5512abc6887ace43e4790b549e3c4cce77f423db2a0f908075289e
+wiki_state_hash: 790ef6232125119cd4717d30d98da087fb4624b54e4f4767bae45e28fcd785be
 ---
 
 # MongoDB, Inc. (MDB)
@@ -42,12 +42,12 @@ wiki_state_hash: 1497b173db5512abc6887ace43e4790b549e3c4cce77f423db2a0f908075289
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | GOLDEN |
-| Net Score / Quant Composite | 91.84 / 95.92 |
-| Market Cap | $25.75B (Sweet Spot $2B-$80B: Yes) |
-| Price | 320.12 |
+| Net Score / Quant Composite | 93.52 / 96.76 |
+| Market Cap | $20.94B (Sweet Spot $2B-$80B: Yes) |
+| Price | 260.09 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.431 / 0.089 |
+| Bull / Bear Edge | 1.488 / 0.044 |
 
 ## 45-DTE Options Surface
 
@@ -63,18 +63,18 @@ wiki_state_hash: 1497b173db5512abc6887ace43e4790b549e3c4cce77f423db2a0f908075289
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: -3, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: QTUM (1.36%)
+- Earnings: 2026-12-01 (days: -4, tag: POST_EARNINGS_DRIFT)
+- Constituent ETFs: QTUM (0.98%)
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-12-02 / CALL |
-| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
-| 10-K Corpus / Degraded | 9982 chars / No |
-| Primary Risk | Strong fundamentals (AltmanZ 20.27, +30.8% OpInc). No dilution, churn, or inventory stall. Clean CALL setup with accelerating growth and fortress balance sheet. |
-| Tribunal Summary | Risk: AI adoption uncertainty and potential guidance misses. However, current momentum (Atlas +28.7%) and strong balance sheet (AltmanZ 20.27) outweigh binary risks for 30-60 DTE horizon. |
+| As-Of / Direction | 2026-12-05 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 25% / -2.0 |
+| 10-K Corpus / Degraded | 10313 chars / No |
+| Primary Risk | Thin short wing and low liquidity increase execution risk, but fundamentals are fortress-grade with accelerating growth and no dilution/churn traps. |
+| Tribunal Summary | Thesis holds: Strong balance sheet, accelerating revenue, AI tailwinds. Risk is purely structural (liquidity/wing thinness) and valuation sensitivity, not fundamental deterioration. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

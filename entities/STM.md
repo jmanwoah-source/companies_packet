@@ -2,10 +2,10 @@
 ticker: STM
 name: "STMicroelectronics N.V."
 pillar: SEMI_SUBSYSTEMS
-tier: EMERGING_EDGE
-net_score: 34.14
-quant_composite_score: 67.07
-market_cap: 36592527142.0
+tier: NEUTRAL
+net_score: 16.56
+quant_composite_score: 58.28
+market_cap: 37942098493.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,9 +30,9 @@ tags:
 - etf/smh
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
+- tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 53978264ba6c533d1625bae35475fe777460e2ef59050063a457e92bc90890d0
+wiki_state_hash: b0f97d63f7c9db62d56eae5c994164bd336fc58418d074a85301095b32380bc1
 ---
 
 # STMicroelectronics N.V. (STM)
@@ -42,13 +42,13 @@ wiki_state_hash: 53978264ba6c533d1625bae35475fe777460e2ef59050063a457e92bc90890d
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 34.14 / 67.07 |
-| Market Cap | $36.59B (Sweet Spot $2B-$80B: Yes) |
-| Price | 41.01 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 16.56 / 58.28 |
+| Market Cap | $37.94B (Sweet Spot $2B-$80B: Yes) |
+| Price | 42.53 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.826 / 0.523 |
+| Bull / Bear Edge | 0.735 / 0.593 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: 53978264ba6c533d1625bae35475fe777460e2ef59050063a457e92bc90890d
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 55, tag: CLEAN_WINDOW)
-- Constituent ETFs: SMH (0.98%), QTUM (0.85%), GRID (0.04%)
+- Earnings: 2027-01-28 (days: 54, tag: CLEAN_WINDOW)
+- Constituent ETFs: SMH (0.99%), QTUM (0.83%), GRID (0.04%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

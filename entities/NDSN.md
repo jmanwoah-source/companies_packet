@@ -3,9 +3,9 @@ ticker: NDSN
 name: "Nordson Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: EMERGING_EDGE
-net_score: 86.62
-quant_composite_score: 93.31
-market_cap: 18056074498.0
+net_score: 82.56
+quant_composite_score: 91.28
+market_cap: 18727809262.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -34,7 +34,7 @@ tags:
 - signal/squeeze_veto
 - signal/retail_crowded
 - signal/skew_extreme
-wiki_state_hash: 39ddc0097d241e59e70a3a84df730d37b2873002e28bf0c978f8a2ddb49c3878
+wiki_state_hash: 7ea657f83029372e400f7ccad0e54effb2e2a496c005ba137f9123a6a67b13ad
 ---
 
 # Nordson Corporation (NDSN)
@@ -45,12 +45,12 @@ wiki_state_hash: 39ddc0097d241e59e70a3a84df730d37b2873002e28bf0c978f8a2ddb49c387
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 86.62 / 93.31 |
-| Market Cap | $18.06B (Sweet Spot $2B-$80B: Yes) |
-| Price | 324.17 |
+| Net Score / Quant Composite | 82.56 / 91.28 |
+| Market Cap | $18.73B (Sweet Spot $2B-$80B: Yes) |
+| Price | 336.23 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 1.174 / 0.054 |
+| Bull / Bear Edge | 1.107 / 0.109 |
 
 ## 45-DTE Options Surface
 
@@ -66,8 +66,8 @@ wiki_state_hash: 39ddc0097d241e59e70a3a84df730d37b2873002e28bf0c978f8a2ddb49c387
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-15 (days: 11, tag: PRE_EARNINGS_RUNUP)
-- Constituent ETFs: ROBO (1.75%)
+- Earnings: 2026-12-15 (days: 10, tag: PRE_EARNINGS_RUNUP)
+- Constituent ETFs: ROBO (1.68%)
 
 ## Adversarial Red Team
 

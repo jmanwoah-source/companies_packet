@@ -3,9 +3,9 @@ ticker: LDOS
 name: "Leidos Holdings, Inc."
 pillar: DEFENSE
 tier: EMERGING_EDGE
-net_score: 85.96
-quant_composite_score: 92.98
-market_cap: 16076501100.0
+net_score: 80.36
+quant_composite_score: 90.18
+market_cap: 17161036650.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -32,7 +32,7 @@ tags:
 - tier/emerging_edge
 - gate/note_convexity
 - signal/retail_crowded
-wiki_state_hash: 1214f994b3ecc1c8903ad9fd3e659e964616fe69032f4446f0469cfed03f95e7
+wiki_state_hash: 7e4870a97d21349368db2db6b4452c2e376f006e5b21339ae8ebbd34af1b18af
 ---
 
 # Leidos Holdings, Inc. (LDOS)
@@ -43,12 +43,12 @@ wiki_state_hash: 1214f994b3ecc1c8903ad9fd3e659e964616fe69032f4446f0469cfed03f95e
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 85.96 / 92.98 |
-| Market Cap | $16.08B (Sweet Spot $2B-$80B: Yes) |
-| Price | 131.78 |
+| Net Score / Quant Composite | 80.36 / 90.18 |
+| Market Cap | $17.16B (Sweet Spot $2B-$80B: Yes) |
+| Price | 140.67 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 1.121 / 0.023 |
+| Bull / Bear Edge | 1.035 / 0.092 |
 
 ## 45-DTE Options Surface
 
@@ -65,7 +65,7 @@ wiki_state_hash: 1214f994b3ecc1c8903ad9fd3e659e964616fe69032f4446f0469cfed03f95e
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SHLD (2.68%), JEDI (1.34%)
+- Constituent ETFs: SHLD (2.89%), JEDI (1.24%)
 
 ## Adversarial Red Team
 

@@ -3,9 +3,9 @@ ticker: ARM
 name: "Arm Holdings plc American Depositary Shares"
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 76.8
-quant_composite_score: 88.4
-market_cap: 182538680025.0
+net_score: 83.49
+quant_composite_score: 91.75
+market_cap: 172687298870.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 57b30a0869de4d46ccd2df4456dd2f6850e21267c3d9891f697b5718861ae8d8
+wiki_state_hash: fe4d639636788c3731c16748b40cf7d30edeed5c2196a85a7c1b77d688d785cc
 ---
 
 # Arm Holdings plc American Depositary Shares (ARM)
@@ -44,12 +44,12 @@ wiki_state_hash: 57b30a0869de4d46ccd2df4456dd2f6850e21267c3d9891f697b5718861ae8d
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 76.80 / 88.40 |
-| Market Cap | $182.54B (Sweet Spot $2B-$80B: No) |
-| Price | 171.55 |
+| Net Score / Quant Composite | 83.49 / 91.75 |
+| Market Cap | $172.69B (Sweet Spot $2B-$80B: No) |
+| Price | 161.39 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.142 / 0.279 |
+| Bull / Bear Edge | 1.233 / 0.209 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +65,8 @@ wiki_state_hash: 57b30a0869de4d46ccd2df4456dd2f6850e21267c3d9891f697b5718861ae8d
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
-- Constituent ETFs: SMH (0.91%), QTUM (0.79%)
+- Earnings: 2027-02-03 (days: 60, tag: CLEAN_WINDOW)
+- Constituent ETFs: SMH (0.91%), QTUM (0.77%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

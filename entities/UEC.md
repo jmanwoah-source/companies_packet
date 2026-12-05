@@ -3,11 +3,11 @@ ticker: UEC
 name: "Uranium Energy Corp."
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 53.69
-quant_composite_score: 76.85
-market_cap: 2963596297.0
+net_score: 49.48
+quant_composite_score: 74.74
+market_cap: 3013154763.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_EARNINGS"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -29,10 +29,10 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
-- gate/note_low_liq
+- gate/note_earnings
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: b12578a690d19e0e8e3e418b00eb9c194773f75a71e8fa06a1296bc4da54ba0c
+wiki_state_hash: 601cdf1870e3a69a94a52a37b3ec9d02f12a304a0bc697edb3e1b1ac79f37596
 ---
 
 # Uranium Energy Corp. (UEC)
@@ -43,12 +43,12 @@ wiki_state_hash: b12578a690d19e0e8e3e418b00eb9c194773f75a71e8fa06a1296bc4da54ba0
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 53.69 / 76.85 |
-| Market Cap | $2.96B (Sweet Spot $2B-$80B: Yes) |
-| Price | 5.98 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Net Score / Quant Composite | 49.48 / 74.74 |
+| Market Cap | $3.01B (Sweet Spot $2B-$80B: Yes) |
+| Price | 6.08 |
+| Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.857 / 0.347 |
+| Bull / Bear Edge | 0.789 / 0.328 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: b12578a690d19e0e8e3e418b00eb9c194773f75a71e8fa06a1296bc4da54ba0
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: 6, tag: PRE_EARNINGS_RUNUP)
-- Constituent ETFs: URA (4.09%)
+- Earnings: 2026-12-10 (days: 5, tag: EARNINGS_BINARY_AVOID)
+- Constituent ETFs: URA (4.06%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

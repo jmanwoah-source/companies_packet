@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
 net_score: 72.88
 quant_composite_score: 86.44
-market_cap: 48197953441.0
+market_cap: 63716973046.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 6c660667caa798d252f615d522ef101dcb21bcceea9d9179277d9ba3099fdb47
+wiki_state_hash: c7966a261922f259e1d0761fe561ade191f3af3f3db4c4104fb33a220aa68da0
 ---
 
 # Bloom Energy Corporation (BE)
@@ -46,8 +46,8 @@ wiki_state_hash: 6c660667caa798d252f615d522ef101dcb21bcceea9d9179277d9ba3099fdb4
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
 | Net Score / Quant Composite | 72.88 / 86.44 |
-| Market Cap | $48.20B (Sweet Spot $2B-$80B: Yes) |
-| Price | 163.02 |
+| Market Cap | $63.72B (Sweet Spot $2B-$80B: Yes) |
+| Price | 215.51 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 1.075 / 0.288 |

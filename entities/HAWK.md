@@ -3,9 +3,9 @@ ticker: HAWK
 name: "HawkEye 360, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -17.11
-quant_composite_score: 41.45
-market_cap: 1808568579.0
+net_score: -34.16
+quant_composite_score: 32.92
+market_cap: 1959530921.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 018112586a10875921d16b3f4d87c59fdec7a979c8ecd21f9091a3ea42641d88
+wiki_state_hash: 9cc76c3dd1553ecb85781074cb3db7b0991d41434e2042eddc42fa086bd86c28
 ---
 
 # HawkEye 360, Inc. (HAWK)
@@ -31,12 +31,12 @@ wiki_state_hash: 018112586a10875921d16b3f4d87c59fdec7a979c8ecd21f9091a3ea42641d8
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -17.11 / 41.45 |
-| Market Cap | $1.81B (Sweet Spot $2B-$80B: No) |
-| Price | 18.21 |
+| Net Score / Quant Composite | -34.16 / 32.92 |
+| Market Cap | $1.96B (Sweet Spot $2B-$80B: No) |
+| Price | 19.73 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.431 / 0.578 |
+| Bull / Bear Edge | 0.345 / 0.647 |
 
 ## 45-DTE Options Surface
 

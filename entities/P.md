@@ -3,9 +3,9 @@ ticker: P
 name: "Everpure, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 30.54
-quant_composite_score: 65.27
-market_cap: 33809211420.0
+net_score: 1.03
+quant_composite_score: 50.51
+market_cap: 37446384125.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/sympathy_lag
-wiki_state_hash: 9d6d5b6987e0e17f395f24502a6a9b62adcdfe49a17104934819ffcac28cd5ab
+wiki_state_hash: f876e05ff939531866d1c2ff156488850a5134468d55e388c870faf24e0236ad
 ---
 
 # Everpure, Inc. (P)
@@ -41,12 +41,12 @@ wiki_state_hash: 9d6d5b6987e0e17f395f24502a6a9b62adcdfe49a17104934819ffcac28cd5a
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 30.54 / 65.27 |
-| Market Cap | $33.81B (Sweet Spot $2B-$80B: Yes) |
-| Price | 101.46 |
+| Net Score / Quant Composite | 1.03 / 50.51 |
+| Market Cap | $37.45B (Sweet Spot $2B-$80B: Yes) |
+| Price | 112.38 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.661 / 0.393 |
+| Bull / Bear Edge | 0.517 / 0.509 |
 
 ## 45-DTE Options Surface
 
@@ -62,7 +62,7 @@ wiki_state_hash: 9d6d5b6987e0e17f395f24502a6a9b62adcdfe49a17104934819ffcac28cd5a
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-18 (days: -16, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-18 (days: -17, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

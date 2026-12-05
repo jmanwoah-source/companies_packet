@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: MIRAGE_SHORT
 net_score: -84.61
 quant_composite_score: 7.7
-market_cap: 16933564580.0
+market_cap: 18319214680.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - tier/mirage_short
 - gate/note_low_liq
 - action/clean_short
-wiki_state_hash: 3b0e82bcd9ecf4243ec070748d9e153e25f764757f627a027695989476608d23
+wiki_state_hash: ca6f9b394c609f95c8db74af66afd043cab3734923248698500f1e94e633d4c9
 ---
 
 # FTAI Aviation Ltd. (FTAI)
@@ -42,8 +42,8 @@ wiki_state_hash: 3b0e82bcd9ecf4243ec070748d9e153e25f764757f627a027695989476608d2
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | MIRAGE_SHORT |
 | Net Score / Quant Composite | -84.61 / 7.70 |
-| Market Cap | $16.93B (Sweet Spot $2B-$80B: Yes) |
-| Price | 165.59 |
+| Market Cap | $18.32B (Sweet Spot $2B-$80B: Yes) |
+| Price | 179.14 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.035 / 1.090 |
@@ -69,11 +69,11 @@ wiki_state_hash: 3b0e82bcd9ecf4243ec070748d9e153e25f764757f627a027695989476608d2
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-11-28 / PUT |
+| As-Of / Direction | 2026-12-05 / PUT |
 | Triage / Kill Risk / Score Adj | CAUTION / 65% / -8.0 |
-| 10-K Corpus / Degraded | 13146 chars / No |
-| Primary Risk | High AltmanZ (4.31) and strong 2027 EBITDA/FCF guidance create a fundamental floor. Fortress balance sheet and positive cash flow trajectory are direct bear-trap risks for a PUT. |
-| Tribunal Summary | FTAI exhibits fortress balance sheet (Z=4.31) and positive operational inflection. Management guides for substantial EBITDA growth in 2027 with improving FCF conversion. The lack of distress signals and strong liquidity cushion significantly increases the risk of a short squeeze or valuation rebound, invalidating the bearish PUT thesis. |
+| 10-K Corpus / Degraded | 13860 chars / No |
+| Primary Risk | Fortress balance sheet (Z=4.50) and management explicitly guiding for substantial EBITDA/FCF growth in 2027, creating a fundamental floor and contradicting the distress/short thesis. |
+| Tribunal Summary | FTAI is not distressed. AltmanZ 4.50 indicates fortress balance sheet. Management explicitly guides for 'substantial step up' in EBITDA and 'confident' FCF growth for 2027, citing operating leverage and inventory on hand. This fundamental improvement and liquidity strength pose a severe bear-trap risk for a PUT, as the stock may re-rate higher on earnings growth rather than collapse on distress. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

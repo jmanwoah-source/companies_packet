@@ -3,10 +3,10 @@ ticker: NOC
 name: "Northrop Grumman Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: EMERGING_EDGE
-net_score: 49.25
-quant_composite_score: 74.62
-market_cap: 79764674080.0
-execution_sweet_spot: true
+net_score: 41.16
+quant_composite_score: 70.58
+market_cap: 83363155200.0
+execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
@@ -27,13 +27,12 @@ tags:
 - pillar/nextgen_compute
 - etf/qtum
 - etf/shld
-- mcap/large
-- mcap/sweet_spot_2b_80b
+- mcap/mega_corridor
 - tier/emerging_edge
 - gate/note_convexity
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 1806489d872bdb202e8c7c618f12108e7fa6322f0c27285dfcb729b9437f3f82
+wiki_state_hash: 1798e19cf212f4ee111f9c60f7de74f454aff351bfe3a9605048582a86dd833d
 ---
 
 # Northrop Grumman Corporation (NOC)
@@ -44,12 +43,12 @@ wiki_state_hash: 1806489d872bdb202e8c7c618f12108e7fa6322f0c27285dfcb729b9437f3f8
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 49.25 / 74.62 |
-| Market Cap | $79.76B (Sweet Spot $2B-$80B: Yes) |
-| Price | 561.47 |
+| Net Score / Quant Composite | 41.16 / 70.58 |
+| Market Cap | $83.36B (Sweet Spot $2B-$80B: No) |
+| Price | 586.80 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.767 / 0.308 |
+| Bull / Bear Edge | 0.719 / 0.347 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +64,8 @@ wiki_state_hash: 1806489d872bdb202e8c7c618f12108e7fa6322f0c27285dfcb729b9437f3f8
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 53, tag: CLEAN_WINDOW)
-- Constituent ETFs: SHLD (8.94%), QTUM (1.55%)
+- Earnings: 2027-01-26 (days: 52, tag: CLEAN_WINDOW)
+- Constituent ETFs: SHLD (7.75%), QTUM (1.42%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

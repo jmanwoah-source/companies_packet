@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: GOLDEN
 net_score: 93.6
 quant_composite_score: 96.8
-market_cap: 97166568400.0
+market_cap: 116631754900.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 5bab2c3171989131884ed33d877034c7cdfa31855a0bef5f0102900cc9bc2b6b
+wiki_state_hash: 421d82e8a2c93dfe7c359a8733091c0c761e935ff380915dd0464d776ff60169
 ---
 
 # Sandisk Corporation (SNDK)
@@ -44,8 +44,8 @@ wiki_state_hash: 5bab2c3171989131884ed33d877034c7cdfa31855a0bef5f0102900cc9bc2b6
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | GOLDEN |
 | Net Score / Quant Composite | 93.60 / 96.80 |
-| Market Cap | $97.17B (Sweet Spot $2B-$80B: No) |
-| Price | 85.36 |
+| Market Cap | $116.63B (Sweet Spot $2B-$80B: No) |
+| Price | 102.46 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
 | Bull / Bear Edge | 1.449 / 0.000 |
@@ -70,11 +70,11 @@ wiki_state_hash: 5bab2c3171989131884ed33d877034c7cdfa31855a0bef5f0102900cc9bc2b6
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-11-28 / CALL |
+| As-Of / Direction | 2026-12-05 / CALL |
 | Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
-| 10-K Corpus / Degraded | 7958 chars / No |
-| Primary Risk | No bull traps found. Fortress balance sheet (Z=12.91), strong margins, AI tailwinds, and post-spin operational clarity support CALL thesis. |
-| Tribunal Summary | Risk is low. Post-spin integration is complete. High margins and strong cash flow support valuation. No dilution or customer concentration risks identified in the provided materials. |
+| 10-K Corpus / Degraded | 9330 chars / No |
+| Primary Risk | Fortress balance sheet (Z=14.43), high margins (85.1%), strong FCF. No dilution or inventory stall. MFI 70.6 is overbought but not a kill signal. |
+| Tribunal Summary | MFI 70.6 indicates overbought conditions, but fortress balance sheet and strong AI-driven demand narrative support the call thesis. Thin short wing is a risk, but fundamentals are pristine. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

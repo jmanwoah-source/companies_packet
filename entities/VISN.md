@@ -3,9 +3,9 @@ ticker: VISN
 name: "Vistance Networks, Inc."
 pillar: AI_INFRA
 tier: WATCHLIST
-net_score: -68.8
-quant_composite_score: 15.6
-market_cap: 830624931.0
+net_score: -71.88
+quant_composite_score: 14.06
+market_cap: 857090922.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -30,7 +30,7 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 82c1de3595666ad78dd5ff6e5bf42b3b714698c1753f1208e282d4d726f9e30f
+wiki_state_hash: d7ab2893c8329d4aa9eb4e617379d925885a82d449dd19314f61a0f1724d65fd
 ---
 
 # Vistance Networks, Inc. (VISN)
@@ -41,12 +41,12 @@ wiki_state_hash: 82c1de3595666ad78dd5ff6e5bf42b3b714698c1753f1208e282d4d726f9e30
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -68.80 / 15.60 |
-| Market Cap | $830.6M (Sweet Spot $2B-$80B: No) |
-| Price | 4.08 |
+| Net Score / Quant Composite | -71.88 / 14.06 |
+| Market Cap | $857.1M (Sweet Spot $2B-$80B: No) |
+| Price | 4.21 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.115 / 0.833 |
+| Bull / Bear Edge | 0.086 / 0.856 |
 
 ## 45-DTE Options Surface
 

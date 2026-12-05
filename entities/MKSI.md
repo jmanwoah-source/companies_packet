@@ -3,9 +3,9 @@ ticker: MKSI
 name: "MKS Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 32.36
-quant_composite_score: 66.18
-market_cap: 12817461036.0
+net_score: 23.0
+quant_composite_score: 61.5
+market_cap: 14120507590.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 3e021419198d1771cf29b42580af2e909ea4102ad42668dc3fa82bafcf23ac9f
+wiki_state_hash: 2deba8bfe0d93d7f35fbc6819551455098a5f7b98821aa4859431e94dcd79200
 ---
 
 # MKS Inc. (MKSI)
@@ -41,12 +41,12 @@ wiki_state_hash: 3e021419198d1771cf29b42580af2e909ea4102ad42668dc3fa82bafcf23ac9
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 32.36 / 66.18 |
-| Market Cap | $12.82B (Sweet Spot $2B-$80B: Yes) |
-| Price | 189.55 |
+| Net Score / Quant Composite | 23.00 / 61.50 |
+| Market Cap | $14.12B (Sweet Spot $2B-$80B: Yes) |
+| Price | 208.82 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.671 / 0.385 |
+| Bull / Bear Edge | 0.623 / 0.424 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: 3e021419198d1771cf29b42580af2e909ea4102ad42668dc3fa82bafcf23ac9
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.88%)
+- Constituent ETFs: QTUM (0.93%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

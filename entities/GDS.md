@@ -2,10 +2,10 @@
 ticker: GDS
 name: "GDS Holdings Limited"
 pillar: AI_INFRA
-tier: MIRAGE_SHORT
-net_score: -74.7
-quant_composite_score: 12.65
-market_cap: 2422857542.0
+tier: WATCHLIST
+net_score: -68.8
+quant_composite_score: 15.6
+market_cap: 2431058888.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -28,9 +28,9 @@ tags:
 - etf/dtcr
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/mirage_short
+- tier/watchlist
 - gate/note_convexity
-wiki_state_hash: ccc6fd030f1ee198bb377f1010685f4171193097ffe552a5b27808d8985a26f3
+wiki_state_hash: 60d5cd0b8fb8422d78c3e040f8bddc3cbdc374f0bfcde2f03726d0112dc6871e
 ---
 
 # GDS Holdings Limited (GDS)
@@ -40,13 +40,13 @@ wiki_state_hash: ccc6fd030f1ee198bb377f1010685f4171193097ffe552a5b27808d8985a26f
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -74.70 / 12.65 |
-| Market Cap | $2.42B (Sweet Spot $2B-$80B: Yes) |
-| Price | 13.49 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -68.80 / 15.60 |
+| Market Cap | $2.43B (Sweet Spot $2B-$80B: Yes) |
+| Price | 12.63 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.058 / 0.879 |
+| Bull / Bear Edge | 0.115 / 0.833 |
 
 ## 45-DTE Options Surface
 
@@ -62,8 +62,8 @@ wiki_state_hash: ccc6fd030f1ee198bb377f1010685f4171193097ffe552a5b27808d8985a26f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-25 (days: -9, tag: CLEAN_WINDOW)
-- Constituent ETFs: DTCR (2.30%)
+- Earnings: 2026-11-25 (days: -10, tag: CLEAN_WINDOW)
+- Constituent ETFs: DTCR (2.14%)
 
 ## Adversarial Red Team
 

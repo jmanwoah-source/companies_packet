@@ -3,11 +3,11 @@ ticker: PL
 name: "Planet Labs PBC"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -29.95
-quant_composite_score: 35.02
-market_cap: 3811964800.0
+net_score: -34.18
+quant_composite_score: 32.91
+market_cap: 3849403740.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_EARNINGS"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -30,11 +30,11 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/note_earnings
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: a7b44c19b9e5db2d3e3c487b01e77130beaaace2ed81baa77f6f1844c7873af8
+wiki_state_hash: 4609b49530d472d40aaaf8ccf6fd246c41683fd9763696999db8d157a028f474
 ---
 
 # Planet Labs PBC (PL)
@@ -45,12 +45,12 @@ wiki_state_hash: a7b44c19b9e5db2d3e3c487b01e77130beaaace2ed81baa77f6f1844c7873af
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -29.95 / 35.02 |
-| Market Cap | $3.81B (Sweet Spot $2B-$80B: Yes) |
-| Price | 11.20 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Net Score / Quant Composite | -34.18 / 32.91 |
+| Market Cap | $3.85B (Sweet Spot $2B-$80B: Yes) |
+| Price | 11.31 |
+| Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.454 / 0.717 |
+| Bull / Bear Edge | 0.391 / 0.694 |
 
 ## 45-DTE Options Surface
 
@@ -66,8 +66,8 @@ wiki_state_hash: a7b44c19b9e5db2d3e3c487b01e77130beaaace2ed81baa77f6f1844c7873af
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: 6, tag: PRE_EARNINGS_RUNUP)
-- Constituent ETFs: JEDI (3.01%), SHLD (0.48%)
+- Earnings: 2026-12-10 (days: 5, tag: EARNINGS_BINARY_AVOID)
+- Constituent ETFs: JEDI (2.99%), SHLD (0.59%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

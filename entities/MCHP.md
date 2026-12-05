@@ -2,10 +2,10 @@
 ticker: MCHP
 name: "Microchip Technology Incorporated"
 pillar: SEMI_SUBSYSTEMS
-tier: NEUTRAL
-net_score: -37.86
-quant_composite_score: 31.07
-market_cap: 32854780362.0
+tier: WATCHLIST
+net_score: -65.0
+quant_composite_score: 17.5
+market_cap: 34013976688.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,10 +32,10 @@ tags:
 - etf/xsd
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/neutral
+- tier/watchlist
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: 3dc4af984da1b1792d5f2ef5baa1712cf79ea85190e13e3a231be2f9f0ff0ed6
+wiki_state_hash: b7c8b6f1b79c0aa313effd810c599eb72e10538abcff0cef4181880889d7093d
 ---
 
 # Microchip Technology Incorporated (MCHP)
@@ -45,13 +45,13 @@ wiki_state_hash: 3dc4af984da1b1792d5f2ef5baa1712cf79ea85190e13e3a231be2f9f0ff0ed
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -37.86 / 31.07 |
-| Market Cap | $32.85B (Sweet Spot $2B-$80B: Yes) |
-| Price | 60.37 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -65.00 / 17.50 |
+| Market Cap | $34.01B (Sweet Spot $2B-$80B: Yes) |
+| Price | 62.50 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.464 / 0.802 |
+| Bull / Bear Edge | 0.283 / 0.942 |
 
 ## 45-DTE Options Surface
 
@@ -68,7 +68,7 @@ wiki_state_hash: 3dc4af984da1b1792d5f2ef5baa1712cf79ea85190e13e3a231be2f9f0ff0ed
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (2.60%), DTCR (1.65%), ROBO (1.27%), QTUM (0.99%), SMH (0.83%)
+- Constituent ETFs: XSD (2.59%), DTCR (1.82%), ROBO (1.35%), QTUM (1.00%), SMH (0.87%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

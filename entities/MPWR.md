@@ -3,9 +3,9 @@ ticker: MPWR
 name: "Monolithic Power Systems, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 22.83
-quant_composite_score: 61.42
-market_cap: 61692495360.0
+net_score: 3.23
+quant_composite_score: 51.61
+market_cap: 65336440320.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -32,7 +32,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 45317dbd218e32a98a32a3c30cb196af40824778090deaa69bcc07f374e34604
+wiki_state_hash: 205bfb5fc5d30783948a4e0b4a19c90bfe7964d39e4eb36bd2a1e93df7331c1b
 ---
 
 # Monolithic Power Systems, Inc. (MPWR)
@@ -43,12 +43,12 @@ wiki_state_hash: 45317dbd218e32a98a32a3c30cb196af40824778090deaa69bcc07f374e3460
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 22.83 / 61.42 |
-| Market Cap | $61.69B (Sweet Spot $2B-$80B: Yes) |
-| Price | 1265.02 |
+| Net Score / Quant Composite | 3.23 / 51.61 |
+| Market Cap | $65.34B (Sweet Spot $2B-$80B: Yes) |
+| Price | 1339.74 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.622 / 0.425 |
+| Bull / Bear Edge | 0.528 / 0.500 |
 
 ## 45-DTE Options Surface
 
@@ -65,7 +65,7 @@ wiki_state_hash: 45317dbd218e32a98a32a3c30cb196af40824778090deaa69bcc07f374e3460
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (3.26%), SMH (1.52%)
+- Constituent ETFs: XSD (3.43%), SMH (1.67%)
 
 ## Adversarial Red Team
 

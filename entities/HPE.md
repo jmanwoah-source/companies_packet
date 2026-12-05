@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: EMERGING_EDGE
 net_score: 71.3
 quant_composite_score: 85.65
-market_cap: 56272160000.0
+market_cap: 60825520000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -35,7 +35,7 @@ tags:
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 4b3521f7c6fa358311d258c45484ed07eac19dd8382d59515f577f65313c98ff
+wiki_state_hash: e738969e5c88b363f00f60545b3d517bdc0c89b932322e53f4fb99b61e6d4eda
 ---
 
 # Hewlett Packard Enterprise Company (HPE)
@@ -47,8 +47,8 @@ wiki_state_hash: 4b3521f7c6fa358311d258c45484ed07eac19dd8382d59515f577f65313c98f
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
 | Net Score / Quant Composite | 71.30 / 85.65 |
-| Market Cap | $56.27B (Sweet Spot $2B-$80B: Yes) |
-| Price | 42.76 |
+| Market Cap | $60.83B (Sweet Spot $2B-$80B: Yes) |
+| Price | 46.22 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 1.132 / 0.372 |
@@ -67,8 +67,8 @@ wiki_state_hash: 4b3521f7c6fa358311d258c45484ed07eac19dd8382d59515f577f65313c98f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -11, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: DTCR (2.13%), QTUM (1.35%)
+- Earnings: 2026-11-23 (days: -12, tag: POST_EARNINGS_DRIFT)
+- Constituent ETFs: DTCR (2.38%), QTUM (1.38%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-04)

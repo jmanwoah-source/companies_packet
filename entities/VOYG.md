@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: MIRAGE_SHORT
 net_score: -74.7
 quant_composite_score: 12.65
-market_cap: 1094119285.0
+market_cap: 1209052516.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/mirage_short
 - gate/note_convexity
-wiki_state_hash: 67d32ffbf2d820409682cc963bbeb3f47ea5be422dede14600f725979fe8dcd2
+wiki_state_hash: 21a14980a254925ac7dfe20e249ea3b4982f20433cd06f06057137fa23208367
 ---
 
 # Voyager Technologies, Inc. (VOYG)
@@ -33,8 +33,8 @@ wiki_state_hash: 67d32ffbf2d820409682cc963bbeb3f47ea5be422dede14600f725979fe8dcd
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | MIRAGE_SHORT |
 | Net Score / Quant Composite | -74.70 / 12.65 |
-| Market Cap | $1.09B (Sweet Spot $2B-$80B: No) |
-| Price | 19.42 |
+| Market Cap | $1.21B (Sweet Spot $2B-$80B: No) |
+| Price | 21.46 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.058 / 0.879 |
@@ -54,17 +54,17 @@ wiki_state_hash: 67d32ffbf2d820409682cc963bbeb3f47ea5be422dede14600f725979fe8dcd
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SHLD (0.15%)
+- Constituent ETFs: SHLD (0.20%)
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-11-28 / PUT |
+| As-Of / Direction | 2026-12-05 / PUT |
 | Triage / Kill Risk / Score Adj | PASS / 75% / -10.0 |
-| 10-K Corpus / Degraded | 13146 chars / No |
-| Primary Risk | Severe bear trap: Record backlog ($742M), explosive revenue growth (+124%), and fortress defense contracts. High Z-score is misleading; fundamentals are surging. |
-| Tribunal Summary | VOYG is a high-growth defense/space stock with record backlog and revenue. Despite low AltmanZ (likely due to aggressive M&A/cash burn), the 10-K and transcript show strong operational momentum, not distress. PUT thesis is fundamentally contradicted by growth metrics. |
+| 10-K Corpus / Degraded | 13257 chars / No |
+| Primary Risk | Severe bear trap: AltmanZ 0.24 is a false distress signal; Q3 2026 shows explosive growth (135% bookings, $742M backlog), confirming a strong fundamental floor and momentum. |
+| Tribunal Summary | The low AltmanZ is misleading; the company is in a high-growth phase with record Q3 results, massive backlog, and strategic NASA/Defense contracts. The PUT thesis is fundamentally contradicted by the earnings transcript showing accelerating revenue and organic growth. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

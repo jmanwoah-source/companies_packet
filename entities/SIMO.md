@@ -3,9 +3,9 @@ ticker: SIMO
 name: "Silicon Motion Technology Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: EMERGING_EDGE
-net_score: 74.11
-quant_composite_score: 87.05
-market_cap: 5034640663.0
+net_score: 79.05
+quant_composite_score: 89.52
+market_cap: 5303083247.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -29,7 +29,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 2b7b59b608492838870260fe048c1cc3f19dadf1df59e7de5eb7534f665c6f60
+wiki_state_hash: 11761975a26134189a2733a29857b025b99a0814a4b401dc6af09b5b856560b3
 ---
 
 # Silicon Motion Technology Corporation (SIMO)
@@ -40,12 +40,12 @@ wiki_state_hash: 2b7b59b608492838870260fe048c1cc3f19dadf1df59e7de5eb7534f665c6f6
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 74.11 / 87.05 |
-| Market Cap | $5.03B (Sweet Spot $2B-$80B: Yes) |
-| Price | 150.04 |
+| Net Score / Quant Composite | 79.05 / 89.52 |
+| Market Cap | $5.30B (Sweet Spot $2B-$80B: Yes) |
+| Price | 158.04 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.962 / 0.152 |
+| Bull / Bear Edge | 1.018 / 0.106 |
 
 ## 45-DTE Options Surface
 
@@ -61,7 +61,7 @@ wiki_state_hash: 2b7b59b608492838870260fe048c1cc3f19dadf1df59e7de5eb7534f665c6f6
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
