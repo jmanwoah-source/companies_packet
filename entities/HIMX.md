@@ -14,22 +14,20 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 23.62
-s5_sv_pct: 59.74
+s5_action: "MONITOR"
+s5_d30: -10.44
+s5_sv_pct: 63.3
 s5_dtc: 1.92
-s5_pc_vol: 0.471
-s5_em_5d_pct: 13.54
-s5_div: null
+s5_pc_vol: 2.0
+s5_em_5d_pct: 11.34
+s5_div: 0.7
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - mcap/small
 - tier/emerging_edge
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
 wiki_state_hash: c9e7f12e5f24ca2c8b9004ed825a046e4537fba6e6cccc1b048f4bbb58a79419
 ---
 
@@ -66,16 +64,16 @@ wiki_state_hash: c9e7f12e5f24ca2c8b9004ed825a046e4537fba6e6cccc1b048f4bbb58a7941
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 23.62 | 59.74% | 1.92 | 0.471 | 13.54% | None | None |
+| -10.44 | 63.3% | 1.92 | 2.0 | 11.34% | 0.7 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $19.60 was 137% above HIMX's $8.25 price on Dec 4 (2 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $19.60 was 149% above HIMX's recorded price of $7.86 (2 analysts)
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on HIMX surged to 26% of volume, well above its 20-day avg of 16%
 - **[medium] `volume_drop_anomaly`:** HIMX shows unusual volume drop: 604.00K vs 1.25M average (0.5x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

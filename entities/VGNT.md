@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 3a8f6e3df3f043985c4c8de0468943daf420cf3e3c10336e8ae9c6e97d5b62df
+wiki_state_hash: aee896d8c7c1c2ac545cfed6778cfea78d606ca226306e54cb54d91c23535d8f
 ---
 
 # Versigent PLC (VGNT)
@@ -53,7 +53,7 @@ wiki_state_hash: 3a8f6e3df3f043985c4c8de0468943daf420cf3e3c10336e8ae9c6e97d5b62d
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

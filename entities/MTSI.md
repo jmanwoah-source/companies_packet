@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 9.14
-s5_sv_pct: 30.83
+s5_d30: -4.01
+s5_sv_pct: 41.63
 s5_dtc: 1.19
-s5_pc_vol: 1.579
-s5_em_5d_pct: 9.9
-s5_div: 0.0
+s5_pc_vol: 0.3
+s5_em_5d_pct: 10.65
+s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -31,7 +31,7 @@ tags:
 - tier/emerging_edge
 - gate/note_convexity
 - signal/sympathy_lag
-wiki_state_hash: c9061a2362e78c0a2d1a83330c47659b8a7843ea5bcf431148f985179577b328
+wiki_state_hash: 604712ddb459bb8cebd6c23f9cf9fa1c6846531b9c7203ec0fbeb0141a5e8408
 ---
 
 # MACOM Technology Solutions Holdings, Inc. (MTSI)
@@ -63,7 +63,7 @@ wiki_state_hash: c9061a2362e78c0a2d1a83330c47659b8a7843ea5bcf431148f985179577b32
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-04 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.45%)
 
 ## Adversarial Red Team
@@ -79,17 +79,17 @@ wiki_state_hash: c9061a2362e78c0a2d1a83330c47659b8a7843ea5bcf431148f985179577b32
 | Tribunal Summary | A=73 B=58 C=95 fin=78 mc=16112732482 kill=0% MODERATE_BULL |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[CRDO]], [[MXL]], [[SMTC]], [[SWKS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 9.14 | 30.83% | 1.19 | 1.5792 | 9.9% | 0.0 | None |
+| -4.01 | 41.63% | 1.19 | 0.3 | 10.65% | None | None |
 - **Sympathy Lag Alert:** Trailing surging peer(s): [[SWKS]]
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $322.63 was 42% above MTSI's recorded price of $226.35 (16 analysts)
 - **[medium] `analyst_called_it`:** MTSI rose 24.0% over the 5 sessions to Dec 3. Quinn Bolton at Needham raised its price target to $300 on Nov 5, 20 days before the move began. Of the 4 firms that published a price target on MTSI in the 90 days before the move, 1 had revised upward, 2 had revised downward and 1 left targets unchanged.
-- **[medium] `analyst_target_divergence`:** Analyst mean target $322.63 was 30% above MTSI's $247.85 price on Dec 4 (16 analysts)
 - **[medium] `price_sentiment_divergence`:** MTSI price up 6.8% with lower than average volume (1.19M vs 1.53M average, 0.8x), weak move that may not be sustainable
 <!-- STAGE5_END -->

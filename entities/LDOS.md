@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.92
-s5_sv_pct: 46.74
+s5_d30: -6.19
+s5_sv_pct: 53.96
 s5_dtc: 2.64
-s5_pc_vol: 0.179
-s5_em_5d_pct: 5.09
-s5_div: -0.068
+s5_pc_vol: 0.369
+s5_em_5d_pct: 4.88
+s5_div: 0.295
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/defense
 - etf/jedi
@@ -31,7 +31,6 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-- signal/retail_crowded
 wiki_state_hash: 7e4870a97d21349368db2db6b4452c2e376f006e5b21339ae8ebbd34af1b18af
 ---
 
@@ -78,13 +77,13 @@ wiki_state_hash: 7e4870a97d21349368db2db6b4452c2e376f006e5b21339ae8ebbd34af1b18a
 | Tribunal Summary | Strong book-to-bill (1.2x) and fortress balance sheet (AltmanZ 3.15) support the call thesis. However, the 30% FCF decline and pending VA contract RFP introduce margin and binary execution risks that temper the bullish conviction for a 30-60 DTE horizon. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CACI]], [[LHX]], [[PSN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.92 | 46.74% | 2.64 | 0.1791 | 5.09% | -0.0676 | 0.0 |
+| -6.19 | 53.96% | 2.64 | 0.3687 | 4.88% | 0.2951 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `options_pc_ratio_extreme`:** LDOS put/call volume ratio fell to the 5th percentile of its 1-year range (0.08): call activity is unusually dominant relative to this stock's own history.

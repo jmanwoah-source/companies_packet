@@ -14,25 +14,23 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 20.33
-s5_sv_pct: 50.26
+s5_action: "MONITOR"
+s5_d30: -3.39
+s5_sv_pct: 64.95
 s5_dtc: 4.73
-s5_pc_vol: 0.019
+s5_pc_vol: 0.144
 s5_em_5d_pct: 11.75
-s5_div: 0.1
+s5_div: -0.029
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/ai_infra
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/watchlist
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: e8981fed86b5d6e3e2cad1c72d181df8f1f14e662cc70b8e218c4a328a2d61d6
+wiki_state_hash: e29228e5708cdd80681be50480df0902752a8e99ba1ce39e494c446222ae2cb8
 ---
 
 # Viasat, Inc. (VSAT)
@@ -64,20 +62,20 @@ wiki_state_hash: e8981fed86b5d6e3e2cad1c72d181df8f1f14e662cc70b8e218c4a328a2d61d
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-04 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[IRDM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 20.33 | 50.26% | 4.73 | 0.0193 | 11.75% | 0.1 | 0.0 |
+| -3.39 | 64.95% | 4.73 | 0.1436 | 11.75% | -0.0292 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $107.64 was 43% above VSAT's $74.97 price on Dec 4 (10 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $107.64 was 50% above VSAT's recorded price of $71.39 (10 analysts)
 - **[medium] `options_oi_wall_concentration`:** VSAT has a large put open-interest wall at the $60 strike for 2027-01-15: 30,168 contracts, 51% of all put open interest. Large walls often act as reference levels into expiry.
 - **[medium] `sentiment_price_divergence`:** VSAT sentiment reads bullish (0.33) while the share price fell 4.6% on Dec 2
 <!-- STAGE5_END -->

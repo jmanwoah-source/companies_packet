@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 0.66
-s5_sv_pct: 36.97
+s5_d30: -4.01
+s5_sv_pct: 30.22
 s5_dtc: 1.7
-s5_pc_vol: 0.627
-s5_em_5d_pct: 7.08
-s5_div: -0.2
+s5_pc_vol: 1.686
+s5_em_5d_pct: 7.36
+s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - mcap/large
@@ -66,16 +66,16 @@ wiki_state_hash: 75aefeeaa1c184651679a2600e46c0c8909d78c70aef598d9f9d191e3625af0
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ENTG]], [[MKSI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.66 | 36.97% | 1.7 | 0.6271 | 7.08% | -0.2 | 0.0 |
+| -4.01 | 30.22% | 1.7 | 1.6861 | 7.36% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $173.30 was 42% above Q's $121.69 price on Dec 4 (10 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $173.30 was 50% above Q's recorded price of $115.47 (10 analysts)
 - **[medium] `sentiment_price_divergence`:** Q sentiment reads bearish (-0.50) while the share price rose 3.9% on Dec 3
 - **[medium] `price_sentiment_divergence`:** Q price up 3.9% with lower than average volume (1.63M vs 2.16M average, 0.8x), weak move that may not be sustainable
 <!-- STAGE5_END -->

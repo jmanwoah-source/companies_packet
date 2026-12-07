@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.04
-s5_sv_pct: 54.17
+s5_d30: 4.01
+s5_sv_pct: 55.79
 s5_dtc: 2.58
-s5_pc_vol: 0.612
-s5_em_5d_pct: 9.49
-s5_div: 0.07
+s5_pc_vol: 2.735
+s5_em_5d_pct: 10.24
+s5_div: 0.272
 s5_wc_mat: 0.156
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/ai_infra
 - mcap/large
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/sympathy_lag
-wiki_state_hash: f876e05ff939531866d1c2ff156488850a5134468d55e388c870faf24e0236ad
+wiki_state_hash: 8f606c247238dc9849034bd719873aa482dde0359455375c114791192652b7ea
 ---
 
 # Everpure, Inc. (P)
@@ -62,21 +62,21 @@ wiki_state_hash: f876e05ff939531866d1c2ff156488850a5134468d55e388c870faf24e0236a
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-18 (days: -17, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-18 (days: -19, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[DELL]], [[NTAP]], [[NTNX]], [[QMCO]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.04 | 54.17% | 2.58 | 0.612 | 9.49% | 0.0698 | 0.156 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[NTNX]]
+| 4.01 | 55.79% | 2.58 | 2.7346 | 10.24% | 0.2718 | 0.156 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[QMCO]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $150.72 was 26% above P's $119.32 price on Dec 4 (18 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $150.72 was 34% above P's recorded price of $112.41 (18 analysts)
 - **[medium] `analyst_called_it`:** P rose 21.1% over the 5 sessions to Dec 2. Piper Sandler raised its price target to $133 on Aug 27, 89 days before the move began. Of the 13 firms that published a price target on P in the 90 days before the move, 13 had revised upward, 0 had revised downward and 0 left targets unchanged.
 - **[medium] `price_sentiment_divergence`:** P price up 5.0% with lower than average volume (2.81M vs 3.92M average, 0.7x), weak move that may not be sustainable
 <!-- STAGE5_END -->

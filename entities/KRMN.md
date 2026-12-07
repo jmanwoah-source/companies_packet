@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -28.65
-s5_sv_pct: 56.88
+s5_d30: -8.03
+s5_sv_pct: 47.44
 s5_dtc: 4.1
-s5_pc_vol: 0.122
-s5_em_5d_pct: 10.93
-s5_div: 0.046
+s5_pc_vol: 4.152
+s5_em_5d_pct: 11.13
+s5_div: 0.049
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/defense
 - etf/shld
@@ -67,17 +67,17 @@ wiki_state_hash: a1838d3bd90a61a695df8992a9d9cf8ca95535df1fba6be1b416a5ae51eb190
 - Constituent ETFs: SHLD (0.68%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[KTOS]], [[MRCY]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -28.65 | 56.88% | 4.1 | 0.1221 | 10.93% | 0.0456 | None |
+| -8.03 | 47.44% | 4.1 | 4.1522 | 11.13% | 0.0489 | None |
 - **Sympathy Lag Alert:** Trailing surging peer(s): [[MRCY]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $66.64 was 98% above KRMN's $33.52 price on Dec 4 (14 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $65.23 was 107% above KRMN's recorded price of $31.39 (13 analysts)
 - **[medium] `analyst_called_it`:** KRMN fell 28.1% over the 5 sessions to Nov 20. Clarke Jeffries at Piper Sandler cut its price target to $59 on Oct 23, 21 days before the move began. Of the 5 firms that published a price target on KRMN in the 90 days before the move, 1 had revised downward, 0 had revised upward and 4 left targets unchanged.
 - **[medium] `analyst_called_it`:** KRMN fell 23.5% over the 5 sessions to Nov 18. Truist Securities cut its price target to $85 on Aug 13, 90 days before the move began. Of the 6 firms that published a price target on KRMN in the 90 days before the move, 2 had revised downward, 0 had revised upward and 4 left targets unchanged.
 <!-- STAGE5_END -->

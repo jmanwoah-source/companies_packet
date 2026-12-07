@@ -2,9 +2,9 @@
 ticker: QUBT
 name: "Quantum Computing, Inc."
 pillar: NEXTGEN_COMPUTE
-tier: EMERGING_EDGE
-net_score: 84.04
-quant_composite_score: 92.02
+tier: GOLDEN
+net_score: 88.19
+quant_composite_score: 94.09
 market_cap: 1277625798.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -15,24 +15,24 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 15.86
-s5_sv_pct: 53.11
+s5_d30: 2.8
+s5_sv_pct: 52.58
 s5_dtc: 7.8
-s5_pc_vol: 0.117
-s5_em_5d_pct: 13.26
-s5_div: 0.238
+s5_pc_vol: 0.821
+s5_em_5d_pct: 17.32
+s5_div: 0.108
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
 - mcap/small
-- tier/emerging_edge
+- tier/golden
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/sympathy_lag
-wiki_state_hash: 960be39cbc8026f8f8df31c1b211ab74841d1f8077abe1ef5e84965b46b30e33
+wiki_state_hash: a31a67bdde8f67b0e6d97b8f6aaed3a0e927dd76c3ac7f83d25716cd21312635
 ---
 
 # Quantum Computing, Inc. (QUBT)
@@ -42,25 +42,25 @@ wiki_state_hash: 960be39cbc8026f8f8df31c1b211ab74841d1f8077abe1ef5e84965b46b30e3
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 84.04 / 92.02 |
+| Tier | GOLDEN |
+| Net Score / Quant Composite | 88.19 / 94.09 |
 | Market Cap | $1.28B (Sweet Spot $2B-$80B: No) |
 | Price | 5.63 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.224 / 0.184 |
+| Bull / Bear Edge | 1.265 / 0.089 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9596 / 1.1677 / 0.822 |
-| Primary 0.45d Spread / OI / DTE | 59.79% / 82 / 49 |
-| 25d Skew Norm / 5d Delta | 0.4229 / 0.3394 |
-| 25d Call Wing (Spread / OI) | 134.43% / 0.0 |
-| 25d Put Wing (Spread / OI) | 171.13% / 0.0 |
-| Risk Note |  | convexity_gate: spread 59.8%; OI 82 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.8583 / 1.1414 / 0.752 |
+| Primary 0.45d Spread / OI / DTE | 65.26% / 118 / 46 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 191.11% / 1.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 65.3% |
 
 ## Catalyst & Constituent ETFs
 
@@ -71,24 +71,24 @@ wiki_state_hash: 960be39cbc8026f8f8df31c1b211ab74841d1f8077abe1ef5e84965b46b30e3
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-11-28 / CALL |
+| As-Of / Direction | 2026-12-07 / CALL |
 | Triage / Kill Risk / Score Adj | PASS / 35% / -5.0 |
-| 10-K Corpus / Degraded | 5347 chars / No |
-| Primary Risk | Piotroski F=2/9 indicates weak fundamentals/operations. Litigation history suggests governance/execution risks, though balance sheet is strong. |
-| Tribunal Summary | Strong balance sheet (AltmanZ 14.19) and oversold technicals (MFI 26.7) support the call thesis. However, critically weak fundamentals (Piotroski F=2/9) and ongoing legal disputes with BV Advisory create execution risk. No customer concentration data available to verify revenue stability. |
+| 10-K Corpus / Degraded | 14646 chars / No |
+| Primary Risk | PiotroskiF=2/9 signals weak fundamentals despite fortress balance sheet. Thin short wing in debit spread amplifies downside risk if guidance misses. |
+| Tribunal Summary | Strong balance sheet (AltmanZ 16.48) and record revenue support thesis, but PiotroskiF=2/9 indicates poor operational efficiency. The 45D debit spread has a thin short wing, leaving significant downside exposure if the Dirac-3 shipment or integration milestones slip. No major bull traps detected, but fundamental weakness warrants caution. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[INFQ]], [[IONQ]], [[QBTS]], [[QNT]], [[RGTI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 15.86 | 53.11% | 7.8 | 0.1174 | 13.26% | 0.2378 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[INFQ]]
+| 2.8 | 52.58% | 7.8 | 0.8213 | 17.32% | 0.1077 | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[INFQ]], [[IONQ]], [[QBTS]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $18.00 was 189% above QUBT's $6.21 price on Dec 4 (6 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $18.00 was 219% above QUBT's recorded price of $5.63 (6 analysts)
 - **[high] `volume_spike_anomaly`:** QUBT shows unusual volume spike: 27.99M vs 9.01M average (3.1x normal), indicating increased interest or potential news catalyst
 - **[medium] `volume_spike_anomaly`:** QUBT shows unusual volume spike: 19.90M vs 8.46M average (2.4x normal), indicating increased interest or potential news catalyst
 <!-- STAGE5_END -->

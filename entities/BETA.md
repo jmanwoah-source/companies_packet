@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -15.69
-s5_sv_pct: 73.93
+s5_d30: 4.85
+s5_sv_pct: 64.26
 s5_dtc: 4.68
-s5_pc_vol: 0.173
-s5_em_5d_pct: 12.72
-s5_div: 0.554
+s5_pc_vol: 1.233
+s5_em_5d_pct: 12.03
+s5_div: 0.246
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/defense
 - mcap/mid
@@ -65,16 +65,16 @@ wiki_state_hash: ef9ae03470b2a5ffc803754cc2a4c97e9afcfe72f6117466e7506798c7f59e6
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ACHR]], [[JOBY]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -15.69 | 73.93% | 4.68 | 0.1731 | 12.72% | 0.5541 | None |
+| 4.85 | 64.26% | 4.68 | 1.2326 | 12.03% | 0.2456 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $31.33 was 63% above BETA's $19.15 price on Dec 4 (9 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $31.33 was 71% above BETA's recorded price of $18.27 (9 analysts)
 - **[medium] `price_sentiment_divergence`:** BETA price up 5.3% with lower than average volume (1.79M vs 2.53M average, 0.7x), weak move that may not be sustainable
 - **[medium] `price_sentiment_divergence`:** BETA price down 2.2% with lower than average volume (1.54M vs 2.54M average, 0.6x), weak move that may not be sustainable
 <!-- STAGE5_END -->

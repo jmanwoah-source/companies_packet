@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 31.01
-s5_sv_pct: 34.38
+s5_d30: -15.76
+s5_sv_pct: 50.42
 s5_dtc: 1.25
-s5_pc_vol: 1.555
-s5_em_5d_pct: 8.87
-s5_div: 0.385
+s5_pc_vol: 0.661
+s5_em_5d_pct: 9.42
+s5_div: 0.76
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - etf/smh
@@ -32,7 +32,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 205bfb5fc5d30783948a4e0b4a19c90bfe7964d39e4eb36bd2a1e93df7331c1b
+wiki_state_hash: 51f270cc3c9a7010f61744dbe324af3ac0557d51c2270671da9a19f3f018018b
 ---
 
 # Monolithic Power Systems, Inc. (MPWR)
@@ -64,7 +64,7 @@ wiki_state_hash: 205bfb5fc5d30783948a4e0b4a19c90bfe7964d39e4eb36bd2a1e93df7331c1
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-04 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (3.43%), SMH (1.67%)
 
 ## Adversarial Red Team
@@ -78,16 +78,16 @@ wiki_state_hash: 205bfb5fc5d30783948a4e0b4a19c90bfe7964d39e4eb36bd2a1e93df7331c1
 | Tribunal Summary | While the balance sheet is fortress-like with an Altman Z of 11.83 and minimal debt, the company has admitted to a material weakness in internal controls, necessitating a restatement of the prior year and three quarters of the current year. This restatement, driven by an error in accounting for foreign tax incentives, introduces significant legal, regulatory, and reputational risk that could depress valuation multiples. The risk factors highlight heavy dependence on Asia and China, exposing the company to geopolitical and supply chain shocks that are outside its control. Although margins are i |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ON]], [[POWI]], [[TXN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 31.01 | 34.38% | 1.25 | 1.5548 | 8.87% | 0.385 | 0.0 |
+| -15.76 | 50.42% | 1.25 | 0.661 | 9.42% | 0.7605 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $1831.36 was 36% above MPWR's recorded price of $1339.74 (14 analysts)
 - **[medium] `analyst_called_it`:** MPWR rose 22.1% over the 5 sessions to Dec 3. Hans Mosesmann at Rosenblatt Securities raised its price target to $1700 on Oct 30, 26 days before the move began. Of the 4 firms that published a price target on MPWR in the 90 days before the move, 1 had revised upward, 2 had revised downward and 1 left targets unchanged.
-- **[medium] `analyst_target_divergence`:** Analyst mean target $1831.36 was 25% above MPWR's $1458.09 price on Dec 4 (14 analysts)
 - **[medium] `sentiment_price_divergence`:** MPWR sentiment reads bearish (-0.29) while the share price rose 6.3% on Dec 3
 <!-- STAGE5_END -->

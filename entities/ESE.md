@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 8.03
-s5_sv_pct: 66.37
+s5_d30: 0.0
+s5_sv_pct: 35.96
 s5_dtc: 2.56
-s5_pc_vol: 0.167
-s5_em_5d_pct: 4.54
-s5_div: -0.033
-s5_wc_mat: 0.337
-s5_updated: "2026-12-04"
+s5_pc_vol: 0.0
+s5_em_5d_pct: 4.68
+s5_div: -0.156
+s5_wc_mat: 0.476
+s5_updated: "2026-12-07"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,8 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
+- signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 48f289808a3a890c7c6dad29d226b960e9eb15c2060d32f182b53ea81e040c25
+wiki_state_hash: aa9189b4f8e19f86ee29f4ee2bf4289faabfbac1cc761a7257b88027ced38aa7
 ---
 
 # ESCO Technologies Inc. (ESE)
@@ -63,20 +64,24 @@ wiki_state_hash: 48f289808a3a890c7c6dad29d226b960e9eb15c2060d32f182b53ea81e040c2
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-19 (days: -16, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.03%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 8.03 | 66.37% | 2.56 | 0.1667 | 4.54% | -0.0333 | 0.337 |
+| 0.0 | 35.96% | 2.56 | 0.0 | 4.68% | -0.1556 | 0.476 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $329.00 was 41% above ESE's $231.75 price on Dec 4 (4 analysts)
+- **[medium] `sentiment_price_divergence`:** ESE sentiment reads bullish (0.33) while the share price fell 4.5% on Dec 4
+- **[medium] `analyst_target_divergence`:** Analyst mean target $329.00 was 48% above ESE's recorded price of $221.23 (4 analysts)
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on ESE surged to 25% of volume, well above its 20-day avg of 16%
-- **[medium] `options_skew_extreme`:** ESE 25-delta skew flattened to the 0th percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
+
+### SEC Item 1A Risk Diff (10-K 2026-11-30, mat=0.476)
+- [MODIFIED] This Form 10 K, including Item 1, Business, Item 2, Properties, Item 3, Legal Proceedings, Item 7, Management’s Discussion and Analysis of Financial Condition and Results of Operations, and Item 7A, Q
+- [MODIFIED] Sales to the U.S. Government and its prime contractors and subcontractors represent a significant portion of our business. In 2026, approximately 25% of our revenues were generated from sales to the U
 <!-- STAGE5_END -->

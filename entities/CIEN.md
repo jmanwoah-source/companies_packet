@@ -3,8 +3,8 @@ ticker: CIEN
 name: "Ciena Corporation"
 pillar: AI_INFRA
 tier: EMERGING_EDGE
-net_score: 68.2
-quant_composite_score: 84.1
+net_score: 64.71
+quant_composite_score: 82.36
 market_cap: 39424188035.0
 execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 37.02
-s5_sv_pct: 25.75
+s5_d30: -3.1
+s5_sv_pct: 25.12
 s5_dtc: 1.28
-s5_pc_vol: 0.762
+s5_pc_vol: 1.059
 s5_em_5d_pct: 13.47
-s5_div: 0.083
+s5_div: 0.044
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/ai_infra
 - mcap/large
@@ -30,7 +30,7 @@ tags:
 - tier/emerging_edge
 - gate/note_earnings
 - signal/skew_extreme
-wiki_state_hash: 1e949779270504021fd5a50b07f2564a3cd1c0b9736bdac5011446a7bd189905
+wiki_state_hash: 3706884cf010f734198d9104abe9816a96cf1ab19edf769e36858abf7a50a311
 ---
 
 # Ciena Corporation (CIEN)
@@ -41,41 +41,41 @@ wiki_state_hash: 1e949779270504021fd5a50b07f2564a3cd1c0b9736bdac5011446a7bd18990
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 68.20 / 84.10 |
+| Net Score / Quant Composite | 64.71 / 82.36 |
 | Market Cap | $39.42B (Sweet Spot $2B-$80B: Yes) |
 | Price | 278.01 |
 | Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.000 / 0.292 |
+| Bull / Bear Edge | 1.000 / 0.346 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8917 / 1.2068 / 0.739 |
-| Primary 0.45d Spread / OI / DTE | 51.99% / 0 / 49 |
-| 25d Skew Norm / 5d Delta | 0.1478 / 0.0147 |
-| 25d Call Wing (Spread / OI) | 149.64% / 0.0 |
-| 25d Put Wing (Spread / OI) | 56.44% / 0.0 |
-| Risk Note |  | convexity_gate: spread 52.0%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.8917 / 1.0646 / 0.838 |
+| Primary 0.45d Spread / OI / DTE | 64.00% / 0 / 46 |
+| 25d Skew Norm / 5d Delta | 0.0694 / 0.0887 |
+| 25d Call Wing (Spread / OI) | 127.93% / 0.0 |
+| 25d Put Wing (Spread / OI) | 54.12% / 0.0 |
+| Risk Note |  | convexity_gate: spread 64.0%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: 5, tag: EARNINGS_BINARY_AVOID)
+- Earnings: 2026-12-10 (days: 3, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ANET]], [[NOK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 37.02 | 25.75% | 1.28 | 0.7625 | 13.47% | 0.083 | 0.0 |
+| -3.1 | 25.12% | 1.28 | 1.0592 | 13.47% | 0.0441 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `options_skew_extreme`:** CIEN 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
 - **[medium] `analyst_rating_acceleration`:** 3 analyst rating actions on CIEN in the last 7 days (reiterating only)
-- **[medium] `analyst_target_divergence`:** Analyst mean target $480.24 was 63% above CIEN's $293.40 price on Dec 4 (20 analysts)
-- **[medium] `analyst_called_it`:** CIEN rose 21.8% over the 5 sessions to Dec 2. Simon Leopold at Raymond James raised its price target to $600 on Sep 3, 82 days before the move began. Of the 11 firms that published a price target on CIEN in the 90 days before the move, 5 had revised upward, 5 had revised downward and 1 left targets unchanged.
+- **[medium] `sentiment_price_divergence`:** CIEN sentiment reads bullish (0.10) while the share price fell 3.1% on Dec 6
 <!-- STAGE5_END -->

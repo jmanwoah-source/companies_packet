@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -2.8
-s5_sv_pct: 68.88
+s5_d30: 4.11
+s5_sv_pct: 79.34
 s5_dtc: 4.6
-s5_pc_vol: 0.588
-s5_em_5d_pct: 10.1
-s5_div: -0.081
+s5_pc_vol: 11.0
+s5_em_5d_pct: 10.65
+s5_div: -0.117
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
@@ -75,18 +75,18 @@ wiki_state_hash: 22e8eb85ea889cb8aa779f1e7a31815312c3f332438bf2fce5215e6760d4114
 | Tribunal Summary | PUT thesis faces severe headwinds: Fortress balance sheet, strong AI-driven demand, growing backlog, and merger support. High probability of upside surprise or stability. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -2.8 | 68.88% | 4.6 | 0.5882 | 10.1% | -0.0808 | 0.0 |
+| 4.11 | 79.34% | 4.6 | 11.0 | 10.65% | -0.1167 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $58.67 was 41% above VECO's $41.37 price on Dec 4 (3 analysts)
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on VECO surged to 26% of volume, well above its 20-day avg of 16%
-- **[medium] `price_sentiment_divergence`:** VECO price down 4.4% with lower than average volume (443.08K vs 685.68K average, 0.6x), weak move that may not be sustainable
+- **[high] `options_pc_ratio_extreme`:** VECO put/call volume ratio reached the 100th percentile of its 1-year range (11.00): put activity is unusually heavy relative to this stock's own history.
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on VECO surged to 38% of volume, well above its 20-day avg of 17%
+- **[medium] `analyst_target_divergence`:** Analyst mean target $58.67 was 48% above VECO's recorded price of $39.59 (3 analysts)
 
 ### Active Narratives
 - Vicor Executives Sell Shares Amid Market Turbulence *(sent=-0.7272727272727273)*

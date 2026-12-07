@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 9.1
-s5_sv_pct: 43.66
+s5_action: "MONITOR"
+s5_d30: -9.54
+s5_sv_pct: 38.18
 s5_dtc: 3.66
-s5_pc_vol: 0.015
-s5_em_5d_pct: 9.69
-s5_div: 0.273
+s5_pc_vol: 0.142
+s5_em_5d_pct: 10.31
+s5_div: 0.406
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,9 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
-wiki_state_hash: 72d3a8dd511e47dc1d92345c68568f16b71ad29184186371145d0a3d9a468b4c
+wiki_state_hash: eab496c6c53b159bfd60e45459c6633a3a4c750d9e75938cd940258172496ee9
 ---
 
 # Allegro MicroSystems, Inc. (ALGM)
@@ -64,7 +62,7 @@ wiki_state_hash: 72d3a8dd511e47dc1d92345c68568f16b71ad29184186371145d0a3d9a468b4
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-04 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.65%)
 
 ## Adversarial Red Team
@@ -80,16 +78,16 @@ wiki_state_hash: 72d3a8dd511e47dc1d92345c68568f16b71ad29184186371145d0a3d9a468b4
 | Tribunal Summary | A=65 B=52 C=85 fin=67 mc=5253226110 kill=5% MODERATE_BULL |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[DIOD]], [[MCHP]], [[ON]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 9.1 | 43.66% | 3.66 | 0.0145 | 9.69% | 0.2728 | None |
+| -9.54 | 38.18% | 3.66 | 0.1418 | 10.31% | 0.4059 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $47.64 was 41% above ALGM's $33.57 price on Dec 4 (14 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $47.64 was 55% above ALGM's recorded price of $30.66 (14 analysts)
 - **[medium] `volume_spike_anomaly`:** ALGM shows unusual volume spike: 5.39M vs 2.42M average (2.2x normal), indicating increased interest or potential news catalyst
 - **[medium] `sentiment_price_divergence`:** ALGM sentiment reads bearish (-1.00) while the share price rose 2.5% on Nov 30
 <!-- STAGE5_END -->

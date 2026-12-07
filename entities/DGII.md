@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 8994542fa8f4a09fd2113c84c71f0bbe31809161181979a8f602201630aaa8aa
+wiki_state_hash: daeef3dae6049424f0c1ca15df75d0b52a2295706c3eba08137ee6de615686ed
 ---
 
 # Digi International Inc. (DGII)
@@ -54,7 +54,7 @@ wiki_state_hash: 8994542fa8f4a09fd2113c84c71f0bbe31809161181979a8f602201630aaa8a
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.01%)
 
 <!-- STAGE5_START -->

@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 11.68
-s5_sv_pct: 54.38
+s5_d30: 0.0
+s5_sv_pct: 60.9
 s5_dtc: 5.71
-s5_pc_vol: 0.632
-s5_em_5d_pct: 11.2
-s5_div: 0.49
+s5_pc_vol: 0.731
+s5_em_5d_pct: 11.96
+s5_div: 0.472
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
@@ -31,7 +31,6 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-- signal/sympathy_lag
 wiki_state_hash: aefa2baace75a4bad55e17b88e0f1f3f7699b29d5c57968a8d75afc17a74f71e
 ---
 
@@ -68,17 +67,16 @@ wiki_state_hash: aefa2baace75a4bad55e17b88e0f1f3f7699b29d5c57968a8d75afc17a74f71
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[AEHR]], [[FORM]], [[KLIC]], [[TER]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 11.68 | 54.38% | 5.71 | 0.6316 | 11.2% | 0.49 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[FORM]], [[KLIC]]
+| 0.0 | 60.9% | 5.71 | 0.7313 | 11.96% | 0.4725 | None |
 
 ### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** COHU sentiment reads bullish (1.00) while the share price fell 5.1% on Dec 6
+- **[medium] `analyst_target_divergence`:** Analyst mean target $72.63 was 63% above COHU's recorded price of $44.33 (8 analysts)
 - **[medium] `analyst_called_it`:** COHU rose 24.0% over the 5 sessions to Dec 3. Robert W. Baird raised its price target to $83 on Oct 29, 27 days before the move began. Of the 4 firms that published a price target on COHU in the 90 days before the move, 3 had revised upward, 0 had revised downward and 1 left targets unchanged.
-- **[medium] `analyst_target_divergence`:** Analyst mean target $72.63 was 54% above COHU's $46.88 price on Dec 4 (8 analysts)
-- **[medium] `price_sentiment_divergence`:** COHU price up 4.6% with lower than average volume (807.88K vs 1.04M average, 0.8x), weak move that may not be sustainable
 <!-- STAGE5_END -->

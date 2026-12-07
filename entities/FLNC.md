@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 30.78
-s5_sv_pct: 52.71
+s5_d30: 14.09
+s5_sv_pct: 50.85
 s5_dtc: 4.97
-s5_pc_vol: 0.052
-s5_em_5d_pct: 14.78
-s5_div: 0.378
+s5_pc_vol: 0.15
+s5_em_5d_pct: 15.05
+s5_div: 0.349
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,7 +31,7 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 699b48b5f15e88ff5cc41194486b2aa818836f80256aec213d1deda2ba0b2c8a
+wiki_state_hash: 8099565e0ed5d362e28c6ef34f8153bb26680c7c9d0060402c0e9036a5aa60dd
 ---
 
 # Fluence Energy, Inc. (FLNC)
@@ -63,7 +63,7 @@ wiki_state_hash: 699b48b5f15e88ff5cc41194486b2aa818836f80256aec213d1deda2ba0b2c8
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -12, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-23 (days: -14, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.07%)
 
 ## Adversarial Red Team
@@ -77,13 +77,13 @@ wiki_state_hash: 699b48b5f15e88ff5cc41194486b2aa818836f80256aec213d1deda2ba0b2c8
 | Tribunal Summary | Interim leadership and zero Piotroski score indicate severe operational fragility. No evidence of turnaround or cash fortress. High distress supports PUT thesis. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 30.78 | 52.71% | 4.97 | 0.0522 | 14.78% | 0.378 | None |
+| 14.09 | 50.85% | 4.97 | 0.1498 | 15.05% | 0.3492 | None |
 
 ### PRO Anomalies
 - **[medium] `price_sentiment_divergence`:** FLNC price down 5.1% with lower than average volume (8.02M vs 11.74M average, 0.7x), weak move that may not be sustainable

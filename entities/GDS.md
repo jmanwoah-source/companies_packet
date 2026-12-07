@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.01
-s5_sv_pct: 34.09
+s5_d30: 9.54
+s5_sv_pct: 60.68
 s5_dtc: 4.97
-s5_pc_vol: 0.185
-s5_em_5d_pct: 13.06
-s5_div: 0.28
+s5_pc_vol: 5.466
+s5_em_5d_pct: 12.44
+s5_div: -0.1
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/ai_infra
 - etf/dtcr
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/watchlist
 - gate/note_convexity
-wiki_state_hash: 60d5cd0b8fb8422d78c3e040f8bddc3cbdc374f0bfcde2f03726d0112dc6871e
+wiki_state_hash: a4f227264e065828bc2e04f08173c9afd889465b533565d3bb34ef933e9ad4ca
 ---
 
 # GDS Holdings Limited (GDS)
@@ -62,7 +62,7 @@ wiki_state_hash: 60d5cd0b8fb8422d78c3e040f8bddc3cbdc374f0bfcde2f03726d0112dc6871
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-25 (days: -10, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-25 (days: -12, tag: CLEAN_WINDOW)
 - Constituent ETFs: DTCR (2.14%)
 
 ## Adversarial Red Team
@@ -77,16 +77,16 @@ wiki_state_hash: 60d5cd0b8fb8422d78c3e040f8bddc3cbdc374f0bfcde2f03726d0112dc6871
 | Tribunal Summary | PUT thesis faces bear-trap risk from fortress-like operational metrics: 80%+ revenue from top 3 customers, 100% committed capacity, and historic utilization rates. Low AltmanZ reflects leverage, not operational fragility. Short squeeze risk elevated by 34% short volume and analyst divergence. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[DLR]], [[EQIX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 34.09% | 4.97 | 0.1852 | 13.06% | 0.28 | None |
+| 9.54 | 60.68% | 4.97 | 5.4663 | 12.44% | -0.1 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $38.93 was 188% above GDS's $13.50 price on Dec 4 (16 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $38.66 was 206% above GDS's recorded price of $12.63 (16 analysts)
 - **[medium] `price_sentiment_divergence`:** GDS price up 2.7% with significantly lower volume (2.80M vs 5.64M average, 0.5x), weak move that may not be sustainable
 - **[medium] `volume_drop_anomaly`:** GDS shows unusual volume drop: 2.80M vs 5.64M average (0.5x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

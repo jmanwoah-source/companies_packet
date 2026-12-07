@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 36.05
-s5_sv_pct: 57.14
+s5_d30: 14.45
+s5_sv_pct: 58.29
 s5_dtc: 5.35
-s5_pc_vol: 0.179
-s5_em_5d_pct: 7.15
+s5_pc_vol: 0.0
+s5_em_5d_pct: 7.49
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/defense
 - etf/jedi
@@ -33,9 +33,8 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-- signal/retail_crowded
 - signal/skew_extreme
-wiki_state_hash: 05c66007a91c25750abfbd94596d5afa606da0e18b7277911ddd655bf3409930
+wiki_state_hash: 00781615bc64378e9c730e44e16a7a938c05e4d5c108c176736802eca67302de
 ---
 
 # Mercury Systems, Inc. (MRCY)
@@ -67,20 +66,20 @@ wiki_state_hash: 05c66007a91c25750abfbd94596d5afa606da0e18b7277911ddd655bf340993
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (1.66%), SHLD (0.90%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[KRMN]], [[KTOS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 36.05 | 57.14% | 5.35 | 0.1793 | 7.15% | None | 0.0 |
+| 14.45 | 58.29% | 5.35 | 0.0 | 7.49% | None | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `options_pc_ratio_extreme`:** MRCY put/call volume ratio fell to the 2nd percentile of its 1-year range (0.00): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `options_pc_ratio_extreme`:** MRCY put/call volume ratio fell to the 2nd percentile of its 1-year range (0.00): call activity is unusually dominant relative to this stock's own history.
 - **[medium] `options_skew_extreme`:** MRCY 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `sentiment_price_divergence`:** MRCY sentiment reads bearish (-0.25) while the share price rose 6.4% on Dec 1
-- **[medium] `analyst_target_divergence`:** Analyst mean target $105.92 sits 29% above current price $81.95 for MRCY (12 analysts)
 <!-- STAGE5_END -->

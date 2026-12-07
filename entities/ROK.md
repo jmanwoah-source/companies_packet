@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -1.87
-s5_sv_pct: 58.45
+s5_d30: 5.55
+s5_sv_pct: 68.55
 s5_dtc: 2.4
-s5_pc_vol: 4.177
+s5_pc_vol: 1.579
 s5_em_5d_pct: 4.19
-s5_div: -0.182
+s5_div: -0.167
 s5_wc_mat: 0.294
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -31,8 +31,7 @@ tags:
 - tier/emerging_edge
 - gate/note_convexity
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 71b8c0bf6e0bd4e93a68166f37bbc1328418821653fe631592a8c48a4cb00e2b
+wiki_state_hash: f82a5f2829731cc8d0d69ef913a75f89c6be4f74203826fd16d375dde94407d1
 ---
 
 # Rockwell Automation, Inc. (ROK)
@@ -64,18 +63,17 @@ wiki_state_hash: 71b8c0bf6e0bd4e93a68166f37bbc1328418821653fe631592a8c48a4cb00e2
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-04 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.76%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[EMR]], [[ETN]], [[HON]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -1.87 | 58.45% | 2.4 | 4.1769 | 4.19% | -0.1825 | 0.294 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[HON]]
+| 5.55 | 68.55% | 2.4 | 1.5789 | 4.19% | -0.1667 | 0.294 |
 
 ### PRO Anomalies
 - **[medium] `price_sentiment_divergence`:** ROK price up 2.4% with lower than average volume (520.70K vs 1.04M average, 0.5x), weak move that may not be sustainable

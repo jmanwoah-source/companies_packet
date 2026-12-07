@@ -15,22 +15,21 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -7.46
-s5_sv_pct: 48.91
+s5_d30: -8.03
+s5_sv_pct: 51.97
 s5_dtc: 2.12
-s5_pc_vol: 0.526
-s5_em_5d_pct: 9.07
-s5_div: null
+s5_pc_vol: 0.163
+s5_em_5d_pct: 8.11
+s5_div: 0.373
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/watchlist
 - gate/note_convexity
-- signal/sympathy_lag
-wiki_state_hash: f3b4da06a564e1fc291284ca9dc8056618b3066420121740888eacbcfc4b819c
+wiki_state_hash: 704465f917f79b2598656ce691004dfc4bcff6b8433681d200ccd74bde993b59
 ---
 
 # United Microelectronics Corporation (UMC)
@@ -62,21 +61,20 @@ wiki_state_hash: f3b4da06a564e1fc291284ca9dc8056618b3066420121740888eacbcfc4b819
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 53, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[GFS]], [[TSEM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -7.46 | 48.91% | 2.12 | 0.5261 | 9.07% | None | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[GFS]]
+| -8.03 | 51.97% | 2.12 | 0.1633 | 8.11% | 0.3734 | None |
 
 ### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** UMC sentiment reads bullish (0.50) while the share price fell 4.4% on Dec 4
 - **[medium] `price_sentiment_divergence`:** UMC price up 3.7% with lower than average volume (8.57M vs 14.89M average, 0.6x), weak move that may not be sustainable
 - **[high] `company_kpi_trend`:** UMC: Capacity Utilization up 14.0 points year over year, Q3 2025 to Q3 2026 (favorable)
-- **[high] `company_kpi_trend`:** UMC: Gross Profit up 43.0% year over year, Q3 2025 to Q3 2026 (favorable)
 <!-- STAGE5_END -->

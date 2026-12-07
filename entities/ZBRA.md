@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -33.09
-s5_sv_pct: 45.42
+s5_d30: -13.56
+s5_sv_pct: 45.35
 s5_dtc: 1.22
-s5_pc_vol: 3.122
-s5_em_5d_pct: 5.36
+s5_pc_vol: 5.071
+s5_em_5d_pct: 5.43
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -66,13 +66,13 @@ wiki_state_hash: ef738ea2dbe4d44d9fa22020e13713c41d7c280f248dea3576846ce1f6c2544
 - Constituent ETFs: ROBO (1.19%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CGNX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -33.09 | 45.42% | 1.22 | 3.122 | 5.36% | None | 0.0 |
+| -13.56 | 45.35% | 1.22 | 5.0714 | 5.43% | None | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $411.49 was 25% above ZBRA's $328.89 price on Dec 4 (16 analysts)

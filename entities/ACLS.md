@@ -15,21 +15,20 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -13.54
-s5_sv_pct: 55.81
+s5_d30: 9.54
+s5_sv_pct: 70.95
 s5_dtc: 2.59
-s5_pc_vol: 0.185
-s5_em_5d_pct: 8.59
-s5_div: -0.08
+s5_pc_vol: 0.53
+s5_em_5d_pct: 8.39
+s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-- signal/sympathy_lag
 wiki_state_hash: 857e50fbd7b81965545c16f064d4ec4641711fd9f70ae9286df37279efb39aba
 ---
 
@@ -66,17 +65,16 @@ wiki_state_hash: 857e50fbd7b81965545c16f064d4ec4641711fd9f70ae9286df37279efb39ab
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ACMR]], [[AEHR]], [[AMAT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -13.54 | 55.81% | 2.59 | 0.1848 | 8.59% | -0.08 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[AMAT]]
+| 9.54 | 70.95% | 2.59 | 0.5303 | 8.39% | None | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** ACLS sentiment reads bullish (0.67) while the share price fell 4.6% on Dec 4
 - **[medium] `sentiment_price_divergence`:** ACLS sentiment reads bullish (0.38) while the share price fell 4.7% on Dec 2
 - **[medium] `analyst_target_divergence`:** Analyst mean target $132.00 was 25% above ACLS's $105.13 price on Dec 3 (3 analysts)
-- **[medium] `sentiment_price_divergence`:** ACLS sentiment reads bullish (0.57) while the share price fell 4.7% on Dec 2
 <!-- STAGE5_END -->

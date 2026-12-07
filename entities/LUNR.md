@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 16.23
-s5_sv_pct: 41.95
+s5_d30: 5.53
+s5_sv_pct: 53.99
 s5_dtc: 3.09
-s5_pc_vol: 0.321
-s5_em_5d_pct: 12.92
-s5_div: 0.388
+s5_pc_vol: 0.971
+s5_em_5d_pct: 14.16
+s5_div: 0.39
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/defense
 - etf/jedi
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: ca67f0cc1c97fb6749e56dda13e465bb83d761c4e7826712bb7167144d26481b
+wiki_state_hash: bb44c630db9bd0c22be9d80247cc2c75a020713c3842d7c242b12cb6a5364f95
 ---
 
 # Intuitive Machines, Inc. (LUNR)
@@ -55,12 +55,12 @@ wiki_state_hash: ca67f0cc1c97fb6749e56dda13e465bb83d761c4e7826712bb7167144d26481
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9598 / 1.4334 / 0.670 |
-| Primary 0.45d Spread / OI / DTE | 115.21% / 0 / 49 |
-| 25d Skew Norm / 5d Delta | 0.0173 / -0.1596 |
-| 25d Call Wing (Spread / OI) | 195.60% / 0.0 |
-| 25d Put Wing (Spread / OI) | 196.67% / 0.0 |
-| Risk Note |  | convexity_gate: spread 115.2%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.9744 / 1.3693 / 0.712 |
+| Primary 0.45d Spread / OI / DTE | 44.21% / 50 / 46 |
+| 25d Skew Norm / 5d Delta | -0.0127 / -0.1117 |
+| 25d Call Wing (Spread / OI) | 36.36% / 0.0 |
+| 25d Put Wing (Spread / OI) | 32.26% / 0.0 |
+| Risk Note |  | convexity_gate: spread 44.2%; OI 50 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -78,18 +78,18 @@ wiki_state_hash: ca67f0cc1c97fb6749e56dda13e465bb83d761c4e7826712bb7167144d26481
 | Tribunal Summary | Despite low AltmanZ, the company reports record revenue, positive adjusted EBITDA, and $1.9B backlog. The transcript highlights successful integration of acquisitions and strong government/commercial demand, suggesting the 'distress' metrics are lagging indicators of a turnaround rather than imminent collapse. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[RKLB]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 16.23 | 41.95% | 3.09 | 0.3213 | 12.92% | 0.3878 | 0.0 |
+| 5.53 | 53.99% | 3.09 | 0.9706 | 14.16% | 0.3904 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $24.27 was 115% above LUNR's $11.24 price on Dec 4 (11 analysts)
-- **[medium] `analyst_called_it`:** LUNR rose 26.2% over the 5 sessions to Dec 2. Michael Leshock at Keybanc raised its price target to $30 on Nov 2, 22 days before the move began. Of the 3 firms that published a price target on LUNR in the 90 days before the move, 2 had revised upward, 0 had revised downward and 1 left targets unchanged.
-- **[medium] `options_pc_ratio_extreme`:** LUNR put/call volume ratio fell to the 2nd percentile of its 1-year range (0.15): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `options_pc_ratio_extreme`:** LUNR put/call volume ratio reached the 98th percentile of its 1-year range (0.97): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $24.27 was 131% above LUNR's recorded price of $10.47 (11 analysts)
+- **[medium] `options_pc_ratio_extreme`:** LUNR put/call volume ratio reached the 98th percentile of its 1-year range (0.97): put activity is unusually heavy relative to this stock's own history.
 
 ### Active Narratives
 - Intuitive Machines Stock Surges as Analysts Raise Price Targets *(sent=0.8333333333333334)*

@@ -15,21 +15,21 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 14.71
-s5_sv_pct: 29.99
+s5_d30: -13.56
+s5_sv_pct: 31.98
 s5_dtc: 1.0
-s5_pc_vol: 0.2
-s5_em_5d_pct: 9.01
-s5_div: -0.029
+s5_pc_vol: 0.541
+s5_em_5d_pct: 9.49
+s5_div: -0.082
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: e966b8817e325f82ec7b2e7ac3d4193bc45216f95c7463ad0ed23bdc715269e0
+wiki_state_hash: ccce37fb87ff3ce989626c62a60206c781dccb5eb6e740b608acbe4e504a8351
 ---
 
 # ASE Technology Holding Co., Ltd. (ASX)
@@ -61,20 +61,20 @@ wiki_state_hash: e966b8817e325f82ec7b2e7ac3d4193bc45216f95c7463ad0ed23bdc715269e
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-04 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[AMKR]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 14.71 | 29.99% | 1.0 | 0.2002 | 9.01% | -0.0292 | None |
+| -13.56 | 31.98% | 1.0 | 0.5408 | 9.49% | -0.0816 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $52.96 was 48% above ASX's $35.69 price on Dec 4 (3 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $52.96 was 54% above ASX's recorded price of $34.17 (3 analysts)
 - **[high] `company_kpi_trend`:** ASX: ATM EBITDA (Company-Defined) up 87.5% year over year, Q3 2025 to Q3 2026 (favorable)
 - **[high] `company_kpi_trend`:** ASX: Diluted EPS (Per Ordinary Share) up 142.3% year over year, Q3 2025 to Q3 2026 (favorable)
 <!-- STAGE5_END -->

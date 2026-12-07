@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 7.71
-s5_sv_pct: 59.38
+s5_d30: 0.0
+s5_sv_pct: 69.77
 s5_dtc: 3.36
-s5_pc_vol: 0.737
-s5_em_5d_pct: 5.98
-s5_div: 0.463
+s5_pc_vol: 0.364
+s5_em_5d_pct: 6.32
+s5_div: 0.25
 s5_wc_mat: 0.945
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -32,8 +32,10 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
+- signal/retail_crowded
 - signal/filing_risk
-wiki_state_hash: 0c5935294af46a720d92ffe5c6ddafdb11ee6f49de5b0e7e85eb8d3fb2d67785
+- signal/skew_extreme
+wiki_state_hash: f5175e6caaeb5ee4f8866db965a479b27e10b1e143f2f14befc949118bc316b2
 ---
 
 # EnerSys (ENS)
@@ -65,7 +67,7 @@ wiki_state_hash: 0c5935294af46a720d92ffe5c6ddafdb11ee6f49de5b0e7e85eb8d3fb2d6778
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.02%)
 
 ## Adversarial Red Team
@@ -79,18 +81,18 @@ wiki_state_hash: 0c5935294af46a720d92ffe5c6ddafdb11ee6f49de5b0e7e85eb8d3fb2d6778
 | Tribunal Summary | CALL thesis supported by fortress balance sheet and strong fundamentals. Primary risks are external (weather/climate) rather than internal operational failures. No dilution or customer concentration red flags. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 7.71 | 59.38% | 3.36 | 0.7368 | 5.98% | 0.4625 | 0.945 |
+| 0.0 | 69.77% | 3.36 | 0.3636 | 6.32% | 0.2498 | 0.945 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $231.98 was 65% above ENS's $140.30 price on Dec 4 (4 analysts)
-- **[medium] `price_sentiment_divergence`:** ENS price up 3.6% with significantly lower volume (272.66K vs 771.42K average, 0.4x), weak move that may not be sustainable
-- **[medium] `volume_drop_anomaly`:** ENS shows unusual volume drop: 272.66K vs 771.42K average (0.4x normal), indicating decreased interest or consolidation phase
+- **[medium] `options_skew_extreme`:** ENS 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $231.98 was 69% above ENS's recorded price of $137.19 (4 analysts)
+- **[medium] `options_skew_extreme`:** ENS 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-12, mat=0.945)
 - [MODIFIED] Risk Factors in our 2026 Annual Report and our Quarterly Report on Form 10-Q for the period ended July 5, 2026, which could materially affect our business, financial condition or future results. We ma

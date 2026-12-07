@@ -7,32 +7,30 @@ net_score: 93.6
 quant_composite_score: 96.8
 market_cap: 116631754900.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 70.1
-s5_sv_pct: 45.27
+s5_action: "MONITOR"
+s5_d30: 2.56
+s5_sv_pct: 44.61
 s5_dtc: 1.0
-s5_pc_vol: 0.519
-s5_em_5d_pct: 13.75
-s5_div: 0.169
+s5_pc_vol: 0.543
+s5_em_5d_pct: 15.05
+s5_div: 0.028
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
 - tier/golden
-- gate/approved
-- liquidity/normal
-- action/veto_squeeze
-- signal/squeeze_veto
+- gate/note_convexity
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 421d82e8a2c93dfe7c359a8733091c0c761e935ff380915dd0464d776ff60169
+wiki_state_hash: 232a892f6000334628a06b8b974e843290f12950ad23ba69987cd7b628995572
 ---
 
 # Sandisk Corporation (SNDK)
@@ -46,24 +44,25 @@ wiki_state_hash: 421d82e8a2c93dfe7c359a8733091c0c761e935ff380915dd0464d776ff6016
 | Net Score / Quant Composite | 93.60 / 96.80 |
 | Market Cap | $116.63B (Sweet Spot $2B-$80B: No) |
 | Price | 102.46 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
 | Bull / Bear Edge | 1.449 / 0.000 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9911 / 1.6836 / 0.589 |
-| Primary 0.45d Spread / OI / DTE | 10.63% / 129 / 49 |
-| 25d Skew Norm / 5d Delta | 0.0622 / -0.0213 |
-| 25d Call Wing (Spread / OI) | 11.11% / 41.0 |
-| 25d Put Wing (Spread / OI) | 16.06% / 6.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9924 / 1.3477 / 0.736 |
+| Primary 0.45d Spread / OI / DTE | 4.26% / 84 / 46 |
+| 25d Skew Norm / 5d Delta | 0.0503 / -0.0353 |
+| 25d Call Wing (Spread / OI) | 13.04% / 143.0 |
+| 25d Put Wing (Spread / OI) | 7.02% / 30.0 |
+| Risk Note |  | convexity_gate: OI 84 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-04 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -77,20 +76,20 @@ wiki_state_hash: 421d82e8a2c93dfe7c359a8733091c0c761e935ff380915dd0464d776ff6016
 | Tribunal Summary | MFI 70.6 indicates overbought conditions, but fortress balance sheet and strong AI-driven demand narrative support the call thesis. Thin short wing is a risk, but fundamentals are pristine. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[STX]], [[WDC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 70.1 | 45.27% | 1.0 | 0.5187 | 13.75% | 0.1686 | None |
+| 2.56 | 44.61% | 1.0 | 0.5429 | 15.05% | 0.0278 | None |
 
 ### PRO Anomalies
-- **[high] `analyst_called_it`:** SNDK rose 37.4% over the 5 sessions to Dec 3. Mizuho Securities raised its price target to $2050 on Oct 6, 50 days before the move began. Of the 3 firms that published a price target on SNDK in the 90 days before the move, 1 had revised upward, 0 had revised downward and 2 left targets unchanged.
-- **[medium] `analyst_target_divergence`:** Analyst mean target $236.00 was 133% above SNDK's $101.12 price on Dec 4 (24 analysts)
-- **[medium] `options_pc_ratio_extreme`:** SNDK put/call volume ratio fell to the 2nd percentile of its 1-year range (0.52): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `options_pc_ratio_extreme`:** SNDK put/call volume ratio fell to the 3rd percentile of its 1-year range (0.54): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on SNDK surged to 23% of volume, well above its 20-day avg of 15%
+- **[medium] `sentiment_price_divergence`:** SNDK sentiment reads bullish (0.30) while the share price fell 10.9% on Dec 6
 
 ### Active Narratives
+- Micron Shifts NAND Production From Mobile Phones to Data-Center SSDs *(sent=-0.07142857142857142)*
 - US Stock Futures Rise as Tech Extends Rebound; Tesla and SpaceX in Focus on Merger Report *(sent=0.8)*
-- Sandisk Jumps 16% as Kioxia and Nvidia Test 1.1 Petabytes of Flash as AI Memory in One Rack *(sent=0.9411764705882352)*
 <!-- STAGE5_END -->

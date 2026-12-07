@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 29.87
-s5_sv_pct: 28.9
+s5_d30: 0.0
+s5_sv_pct: 36.29
 s5_dtc: 1.35
-s5_pc_vol: 0.122
-s5_em_5d_pct: 7.63
-s5_div: -0.008
+s5_pc_vol: 0.251
+s5_em_5d_pct: 8.87
+s5_div: -0.228
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - mcap/large
@@ -65,16 +65,16 @@ wiki_state_hash: 7310cd006a781a03fdebeff80ab6919c2799979c72bd82e952c82a49a293ae1
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[INTC]], [[TSEM]], [[UMC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 29.87 | 28.9% | 1.35 | 0.1221 | 7.63% | -0.0083 | None |
+| 0.0 | 36.29% | 1.35 | 0.2514 | 8.87% | -0.2283 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $64.32 was 56% above GFS's $41.12 price on Dec 4 (22 analysts)
+- **[medium] `sentiment_price_divergence`:** GFS sentiment reads bullish (1.00) while the share price fell 6.2% on Dec 4
+- **[medium] `analyst_target_divergence`:** Analyst mean target $64.32 was 66% above GFS's recorded price of $38.59 (22 analysts)
 - **[medium] `price_sentiment_divergence`:** GFS price up 4.2% with significantly lower volume (1.61M vs 3.84M average, 0.4x), weak move that may not be sustainable
-- **[medium] `volume_drop_anomaly`:** GFS shows unusual volume drop: 1.61M vs 3.84M average (0.4x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

@@ -14,24 +14,22 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 26.25
-s5_sv_pct: 55.89
+s5_action: "MONITOR"
+s5_d30: 5.53
+s5_sv_pct: 77.87
 s5_dtc: 4.4
-s5_pc_vol: 0.478
-s5_em_5d_pct: 9.76
-s5_div: 0.26
+s5_pc_vol: 0.623
+s5_em_5d_pct: 9.49
+s5_div: 0.129
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - mcap/small
 - tier/emerging_edge
 - gate/note_earnings
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: cd90b243a4fb1f797bcb494d14ec74e5e2eb4fa4c166e6f12e57f06ee67453c3
+wiki_state_hash: 8e24d17956b9667cfe7ad1160b3b1436f733a12eec21ca23b8c1ea100b749e95
 ---
 
 # Photronics, Inc. (PLAB)
@@ -63,20 +61,20 @@ wiki_state_hash: cd90b243a4fb1f797bcb494d14ec74e5e2eb4fa4c166e6f12e57f06ee67453c
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-09 (days: 4, tag: EARNINGS_BINARY_AVOID)
+- Earnings: 2026-12-09 (days: 2, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 26.25 | 55.89% | 4.4 | 0.4784 | 9.76% | 0.2603 | 0.0 |
+| 5.53 | 77.87% | 4.4 | 0.6231 | 9.49% | 0.1292 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $41.33 was 48% above PLAB's $27.86 price on Dec 4 (3 analysts)
-- **[medium] `mentions_3std_deviation`:** PLAB Mentions is significantly above, 3.2 standard deviations above baseline (current: 9.00, baseline: 2.92)
-- **[medium] `mention_anomaly`:** PLAB experiencing significant mention volume spike: 9 mentions (2.6σ above its recent baseline)
+- **[medium] `options_skew_extreme`:** PLAB 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `sentiment_price_divergence`:** PLAB sentiment reads bullish (0.33) while the share price fell 3.9% on Dec 6
+- **[medium] `analyst_target_divergence`:** Analyst mean target $41.33 was 56% above PLAB's recorded price of $26.33 (3 analysts)
 <!-- STAGE5_END -->

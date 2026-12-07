@@ -3,26 +3,26 @@ ticker: LRCX
 name: "Lam Research Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: GOLDEN
-net_score: 91.59
-quant_composite_score: 95.8
+net_score: 90.19
+quant_composite_score: 95.09
 market_cap: 245462101500.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "NORMAL"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 13.08
-s5_sv_pct: 26.03
+s5_d30: 5.88
+s5_sv_pct: 19.83
 s5_dtc: 2.08
-s5_pc_vol: 0.865
-s5_em_5d_pct: 9.35
-s5_div: 0.073
+s5_pc_vol: 1.119
+s5_em_5d_pct: 9.9
+s5_div: 0.138
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -30,10 +30,9 @@ tags:
 - mcap/mega_corridor
 - tier/golden
 - gate/note_convexity
-- liquidity/normal
+- liquidity/thin_risk
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 4cc700db223903698a2f01971b623a824ca887b83c0573e39221a5c2e6c2d0ba
+wiki_state_hash: a4e090068b45beaaa9aacc81dad74350777d9c05a5ae06aabe13a51fc53dcb1e
 ---
 
 # Lam Research Corporation (LRCX)
@@ -44,28 +43,28 @@ wiki_state_hash: 4cc700db223903698a2f01971b623a824ca887b83c0573e39221a5c2e6c2d0b
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | GOLDEN |
-| Net Score / Quant Composite | 91.59 / 95.80 |
+| Net Score / Quant Composite | 90.19 / 95.09 |
 | Market Cap | $245.46B (Sweet Spot $2B-$80B: No) |
 | Price | 196.50 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.381 / 0.052 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.312 / 0.052 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6964 / 1.1816 / 0.589 |
-| Primary 0.45d Spread / OI / DTE | 11.45% / 1 / 49 |
-| 25d Skew Norm / 5d Delta | 0.0821 / -0.1231 |
-| 25d Call Wing (Spread / OI) | 33.74% / 1.0 |
-| 25d Put Wing (Spread / OI) | 29.94% / 0.0 |
-| Risk Note |  | convexity_gate: OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7051 / 1.0285 / 0.686 |
+| Primary 0.45d Spread / OI / DTE | 16.30% / 4 / 46 |
+| 25d Skew Norm / 5d Delta | 0.1249 / 0.0132 |
+| 25d Call Wing (Spread / OI) | 19.30% / 28.0 |
+| 25d Put Wing (Spread / OI) | 20.73% / 0.0 |
+| Risk Note |  | convexity_gate: OI 4 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 53, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (3.69%), QTUM (0.86%)
 
 ## Adversarial Red Team
@@ -79,17 +78,16 @@ wiki_state_hash: 4cc700db223903698a2f01971b623a824ca887b83c0573e39221a5c2e6c2d0b
 | Tribunal Summary | Clean CALL setup. LRCX exhibits fortress balance sheet and strong fundamentals. No material red flags like dilution, churn, or inventory stalls. Standard semi cyclicality is the only headwind. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ACMR]], [[AMAT]], [[KLAC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 13.08 | 26.03% | 2.08 | 0.8651 | 9.35% | 0.0727 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[AMAT]]
+| 5.88 | 19.83% | 2.08 | 1.1189 | 9.9% | 0.1382 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $357.40 was 69% above LRCX's $210.94 price on Dec 4 (30 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $357.40 was 81% above LRCX's recorded price of $196.50 (30 analysts)
 - **[medium] `sentiment_anomaly`:** LRCX showing significant sentiment anomaly: 1.00 (2.8σ above its recent baseline)
 - **[medium] `sentiment_3std_deviation`:** LRCX Sentiment is significantly above, 3.2 standard deviations above baseline (current: 1.00, baseline: 0.02)
 

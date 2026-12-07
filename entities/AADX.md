@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: c81404cc8e85e3cad50e07520ce46290077e073179c942cd8a392c314f86a605
+wiki_state_hash: b2ad9f0eed8cef45f8e36b7e70c3ed395e9353ec601d78dcb6e645790d680583
 ---
 
 # Applied Aerospace & Defense, Inc. (AADX)
@@ -53,7 +53,7 @@ wiki_state_hash: c81404cc8e85e3cad50e07520ce46290077e073179c942cd8a392c314f86a60
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: -3, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-02 (days: -5, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: SHLD (0.07%)
 
 <!-- STAGE5_START -->

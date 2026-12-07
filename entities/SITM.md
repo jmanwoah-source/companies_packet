@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -20.79
-s5_sv_pct: 46.26
+s5_d30: -4.01
+s5_sv_pct: 33.69
 s5_dtc: 1.38
-s5_pc_vol: 1.214
-s5_em_5d_pct: 10.52
-s5_div: 0.217
+s5_pc_vol: 1.718
+s5_em_5d_pct: 11.55
+s5_div: 0.587
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -31,7 +31,7 @@ tags:
 - tier/watchlist
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 811394995a7c89cfa21e9a56e5b82e4ac83cd3d53bbfc68ef1ca885e4959e837
+wiki_state_hash: 146fb1e2a62e097033ea68d1c46321d49a1237c8f71792910ae6e0fa02ace757
 ---
 
 # SiTime Corporation (SITM)
@@ -63,20 +63,20 @@ wiki_state_hash: 811394995a7c89cfa21e9a56e5b82e4ac83cd3d53bbfc68ef1ca885e4959e83
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.27%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MCHP]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -20.79 | 46.26% | 1.38 | 1.2143 | 10.52% | 0.2173 | 0.0 |
+| -4.01 | 33.69% | 1.38 | 1.7184 | 11.55% | 0.5866 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $699.17 was 47% above SITM's $472.50 price on Dec 4 (12 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $233.06 was 64% above SITM's recorded price of $141.44 (12 analysts)
 - **[medium] `sentiment_price_divergence`:** SITM sentiment reads bearish (-0.67) while the share price rose 4.4% on Dec 3
 - **[medium] `options_skew_extreme`:** SITM 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
 <!-- STAGE5_END -->

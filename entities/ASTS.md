@@ -3,8 +3,8 @@ ticker: ASTS
 name: "AST SpaceMobile, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -23.16
-quant_composite_score: 38.42
+net_score: -16.93
+quant_composite_score: 41.53
 market_cap: 11444101679.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 16.4
-s5_sv_pct: 61.44
+s5_d30: 19.33
+s5_sv_pct: 61.78
 s5_dtc: 3.56
-s5_pc_vol: 1.285
-s5_em_5d_pct: 14.36
-s5_div: 0.037
+s5_pc_vol: 0.664
+s5_em_5d_pct: 14.98
+s5_div: -0.0
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/defense
 - etf/jedi
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: af4e720ee3a510ffe1816a0adce8a9fdc835bdbf6bdcda99b2e82776113b4e94
+wiki_state_hash: f8df42965543a7913ee6e9ff4a72845922cfb71f0565f39b655c25d8d90bf90a
 ---
 
 # AST SpaceMobile, Inc. (ASTS)
@@ -44,24 +44,24 @@ wiki_state_hash: af4e720ee3a510ffe1816a0adce8a9fdc835bdbf6bdcda99b2e82776113b4e9
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -23.16 / 38.42 |
+| Net Score / Quant Composite | -16.93 / 41.53 |
 | Market Cap | $11.44B (Sweet Spot $2B-$80B: Yes) |
 | Price | 27.94 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.517 / 0.718 |
+| Bull / Bear Edge | 0.573 / 0.718 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9065 / 1.3444 / 0.674 |
-| Primary 0.45d Spread / OI / DTE | 50.48% / 5 / 49 |
-| 25d Skew Norm / 5d Delta | 0.0706 / -0.0237 |
-| 25d Call Wing (Spread / OI) | 76.67% / 0.0 |
-| 25d Put Wing (Spread / OI) | 46.40% / 0.0 |
-| Risk Note |  | convexity_gate: spread 50.5%; OI 5 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 1.0290 / 1.2589 / 0.817 |
+| Primary 0.45d Spread / OI / DTE | 51.35% / 65 / 46 |
+| 25d Skew Norm / 5d Delta | 0.0075 / -0.0208 |
+| 25d Call Wing (Spread / OI) | 96.17% / 0.0 |
+| 25d Put Wing (Spread / OI) | 19.32% / 53.0 |
+| Risk Note |  | convexity_gate: spread 51.3%; OI 65 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -69,16 +69,16 @@ wiki_state_hash: af4e720ee3a510ffe1816a0adce8a9fdc835bdbf6bdcda99b2e82776113b4e9
 - Constituent ETFs: JEDI (3.17%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[IRDM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 16.4 | 61.44% | 3.56 | 1.2848 | 14.36% | 0.0374 | None |
+| 19.33 | 61.78% | 3.56 | 0.6637 | 14.98% | -0.0004 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $55.68 was 83% above ASTS's $30.39 price on Dec 4 (12 analysts)
+- **[medium] `sentiment_price_divergence`:** ASTS sentiment reads bullish (0.27) while the share price fell 3.9% on Dec 6
+- **[medium] `analyst_target_divergence`:** Analyst mean target $55.68 was 99% above ASTS's recorded price of $27.94 (12 analysts)
 - **[medium] `options_pc_ratio_extreme`:** ASTS put/call volume ratio reached the 99th percentile of its 1-year range (1.28): put activity is unusually heavy relative to this stock's own history.
-- **[medium] `analyst_called_it`:** ASTS rose 27.7% over the 5 sessions to Dec 2. Mike Crawford at B.Riley Financial raised its price target to $65 on Oct 2, 53 days before the move began. Of the 6 firms that published a price target on ASTS in the 90 days before the move, 2 had revised upward, 2 had revised downward and 2 left targets unchanged.
 <!-- STAGE5_END -->

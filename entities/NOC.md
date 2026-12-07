@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -9.44
-s5_sv_pct: 52.59
+s5_d30: 4.01
+s5_sv_pct: 36.66
 s5_dtc: 2.42
-s5_pc_vol: 0.199
-s5_em_5d_pct: 3.92
-s5_div: 0.277
+s5_pc_vol: 0.433
+s5_em_5d_pct: 3.58
+s5_div: 0.114
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -31,8 +31,7 @@ tags:
 - tier/emerging_edge
 - gate/note_convexity
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 1798e19cf212f4ee111f9c60f7de74f454aff351bfe3a9605048582a86dd833d
+wiki_state_hash: 16ed98e050b4d54e830abd39381dc92e40e6a28254ed23dece4b6627cae99932
 ---
 
 # Northrop Grumman Corporation (NOC)
@@ -64,21 +63,20 @@ wiki_state_hash: 1798e19cf212f4ee111f9c60f7de74f454aff351bfe3a9605048582a86dd833
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-26 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (7.75%), QTUM (1.42%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[GD]], [[LHX]], [[LMT]], [[RTX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -9.44 | 52.59% | 2.42 | 0.1988 | 3.92% | 0.2768 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[LMT]]
+| 4.01 | 36.66% | 2.42 | 0.4331 | 3.58% | 0.1136 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** NOC sentiment reads bearish (-0.50) while the share price rose 0.5% on Dec 6
 - **[medium] `options_pc_ratio_extreme`:** NOC put/call volume ratio fell to the 3rd percentile of its 1-year range (0.20): call activity is unusually dominant relative to this stock's own history.
 - **[medium] `sentiment_price_divergence`:** NOC sentiment reads bullish (0.56) while the share price fell 0.7% on Dec 1
-- **[medium] `sentiment_price_divergence`:** NOC sentiment reads bullish (0.60) while the share price fell 0.7% on Dec 1
 <!-- STAGE5_END -->

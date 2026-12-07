@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -6.81
-s5_sv_pct: 46.49
+s5_d30: 0.0
+s5_sv_pct: 42.89
 s5_dtc: 2.35
-s5_pc_vol: 0.907
-s5_em_5d_pct: 6.46
-s5_div: 0.17
+s5_pc_vol: 0.349
+s5_em_5d_pct: 6.12
+s5_div: -0.097
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/defense
 - etf/shld
@@ -77,16 +77,16 @@ wiki_state_hash: 944795c4ce2d0c33c980b9f8c1b996418446fe978cc703ccc5a8fd088e15a51
 | Tribunal Summary | BWXT's long thesis is structurally tethered to the U.S. federal budget, with 68% of revenue derived from government contracts that are subject to annual appropriation and termination for convenience. While the company reports a strong Altman Z-score (6.74) and positive gross margin momentum (+139 bps QoQ), the lack of a PSFV carveout (0.0976) indicates that the current growth is not sufficiently decoupled from share count growth to justify a 'fortress' rating against dilution risks. The 0.18% YoY share count increase is minimal, but the absence of a documented backlog-to-revenue ratio in the p |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -6.81 | 46.49% | 2.35 | 0.9068 | 6.46% | 0.1703 | None |
+| 0.0 | 42.89% | 2.35 | 0.3486 | 6.12% | -0.097 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $196.69 was 49% above BWXT's $131.97 price on Dec 4 (16 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $197.67 was 50% above BWXT's recorded price of $131.03 (15 analysts)
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on BWXT surged to 28% of volume, well above its 20-day avg of 14%
 - **[medium] `price_sentiment_divergence`:** BWXT price up 2.7% with significantly lower volume (396.34K vs 1.20M average, 0.3x), weak move that may not be sustainable
 <!-- STAGE5_END -->

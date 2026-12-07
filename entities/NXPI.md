@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -0.72
-s5_sv_pct: 62.66
+s5_d30: -22.23
+s5_sv_pct: 36.25
 s5_dtc: 1.19
-s5_pc_vol: 0.337
-s5_em_5d_pct: 6.53
-s5_div: -0.053
+s5_pc_vol: 0.52
+s5_em_5d_pct: 6.94
+s5_div: -0.02
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - etf/grid
@@ -34,8 +34,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: d987743da5b0eb1f5b2a6700044d29d7dd5d3d06ec45246a53e5371a1a1c6add
+wiki_state_hash: 1e9ec72e1fbcd39abe8bcf86e98049fed40c3e06edae4ebcb2980179d63be6ac
 ---
 
 # NXP Semiconductors N.V. (NXPI)
@@ -67,7 +66,7 @@ wiki_state_hash: d987743da5b0eb1f5b2a6700044d29d7dd5d3d06ec45246a53e5371a1a1c6ad
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-01 (days: 58, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-01 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (3.64%), SMH (1.59%), QTUM (1.32%), GRID (0.32%)
 
 ## Adversarial Red Team
@@ -81,14 +80,13 @@ wiki_state_hash: d987743da5b0eb1f5b2a6700044d29d7dd5d3d06ec45246a53e5371a1a1c6ad
 | Tribunal Summary | The PUT thesis relies on distress, but NXPI exhibits a fortress balance sheet (AltmanZ 3.78) and strong operational fundamentals (PiotroskiF 8). While revenue declined, the company is actively acquiring (TTTech, Kinara) to drive growth in automotive/IoT. The strong financial position acts as a floor against the severe downside required for the PUT to profit, creating a significant bear-trap risk. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ADI]], [[AMBA]], [[MCHP]], [[QCOM]], [[TXN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -0.72 | 62.66% | 1.19 | 0.3371 | 6.53% | -0.0535 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[QCOM]], [[TXN]]
+| -22.23 | 36.25% | 1.19 | 0.5205 | 6.94% | -0.0198 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on NXPI surged to 22% of volume, well above its 20-day avg of 14%

@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -1.96
-s5_sv_pct: 62.71
+s5_action: "VETO_SQUEEZE"
+s5_d30: 0.0
+s5_sv_pct: 58.93
 s5_dtc: 11.04
-s5_pc_vol: 0.0
-s5_em_5d_pct: 9.83
-s5_div: -0.17
+s5_pc_vol: 2.174
+s5_em_5d_pct: 10.65
+s5_div: 0.183
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -30,7 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 3c50f6c80712cf2612fc8133c8b3eefaab73c04a0d3bc399bee1ac25e6572a39
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: 1f847ba199e6b8d7285b1d3e10429a57698f2e2196034649edb149e71a959f5e
 ---
 
 # Wipro Limited (WIT)
@@ -62,17 +64,17 @@ wiki_state_hash: 3c50f6c80712cf2612fc8133c8b3eefaab73c04a0d3bc399bee1ac25e6572a3
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-15 (days: 41, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-15 (days: 39, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.36%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -1.96 | 62.71% | 11.04 | 0.0 | 9.83% | -0.1702 | None |
+| 0.0 | 58.93% | 11.04 | 2.1739 | 10.65% | 0.1833 | None |
 
 ### PRO Anomalies
 - **[medium] `volume_drop_anomaly`:** WIT shows unusual volume drop: 2.81M vs 5.92M average (0.5x normal), indicating decreased interest or consolidation phase

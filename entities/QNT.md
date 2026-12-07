@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -19.09
-s5_sv_pct: 57.0
+s5_d30: -9.1
+s5_sv_pct: 58.18
 s5_dtc: 1.74
-s5_pc_vol: 0.46
-s5_em_5d_pct: 15.88
-s5_div: -0.003
+s5_pc_vol: 1.951
+s5_em_5d_pct: 16.63
+s5_div: -0.123
 s5_wc_mat: 0.256
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/sympathy_lag
-wiki_state_hash: 86f6e2bedaea640c6c7e6aa58fb9507a4c21b3c52e74f0942587625b0c7c46e5
+wiki_state_hash: 6ec47b64c73da9ae5322e4db4e34ac012d0d0b598aced007f41717cf1930d9f0
 ---
 
 # Quantinuum Inc. Class A Common Stock (QNT)
@@ -63,21 +63,21 @@ wiki_state_hash: 86f6e2bedaea640c6c7e6aa58fb9507a4c21b3c52e74f0942587625b0c7c46e
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-04 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.48%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[IONQ]], [[QBTS]], [[QUBT]], [[RGTI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -19.09 | 57.0% | 1.74 | 0.4597 | 15.88% | -0.0033 | 0.256 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[QBTS]], [[QUBT]]
+| -9.1 | 58.18% | 1.74 | 1.9507 | 16.63% | -0.1235 | 0.256 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[IONQ]], [[QBTS]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $71.15 was 26% above QNT's $56.15 price on Dec 4 (13 analysts)
+- **[medium] `volume_spike_anomaly`:** QNT shows unusual volume spike: 10.48M vs 4.16M average (2.5x normal), indicating increased interest or potential news catalyst
+- **[medium] `analyst_target_divergence`:** Analyst mean target $71.15 was 38% above QNT's recorded price of $51.52 (13 analysts)
 - **[medium] `mentions_3std_deviation`:** QNT Mentions is significantly above, 3.2 standard deviations above baseline (current: 25.00, baseline: 7.93)
-- **[medium] `mention_anomaly`:** QNT experiencing significant mention volume spike: 25 mentions (2.7σ above its recent baseline)
 <!-- STAGE5_END -->

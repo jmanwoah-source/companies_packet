@@ -16,13 +16,13 @@ pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: 4.01
-s5_sv_pct: 45.13
+s5_sv_pct: 55.98
 s5_dtc: 7.94
-s5_pc_vol: 0.667
-s5_em_5d_pct: 7.08
+s5_pc_vol: 0.5
+s5_em_5d_pct: 7.15
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -66,16 +66,16 @@ wiki_state_hash: 69ddf864aa4b3b897fcf209afa1af4fe567440254aacd0a704a94b07b427bd6
 - Constituent ETFs: ROBO (1.63%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 45.13% | 7.94 | 0.6667 | 7.08% | None | 0.0 |
+| 4.01 | 55.98% | 7.94 | 0.5 | 7.15% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $185.00 was 44% above NOVT's $127.92 price on Dec 4 (2 analysts)
+- **[medium] `sentiment_price_divergence`:** NOVT sentiment reads bullish (1.00) while the share price fell 2.4% on Dec 6
+- **[medium] `analyst_target_divergence`:** Analyst mean target $185.00 was 48% above NOVT's recorded price of $124.52 (2 analysts)
 - **[medium] `price_sentiment_divergence`:** NOVT price up 2.2% with lower than average volume (311.58K vs 542.49K average, 0.6x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** NOVT price up 6.1% with lower than average volume (498.03K vs 645.86K average, 0.8x), weak move that may not be sustainable
 <!-- STAGE5_END -->

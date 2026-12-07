@@ -14,21 +14,22 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "CLEAN_SHORT"
-s5_d30: -1.27
-s5_sv_pct: 26.7
+s5_action: "VETO_SQUEEZE"
+s5_d30: 17.54
+s5_sv_pct: 22.34
 s5_dtc: 3.27
-s5_pc_vol: 0.976
-s5_em_5d_pct: 15.33
+s5_pc_vol: 0.237
+s5_em_5d_pct: 15.74
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/ai_infra
 - mcap/small
 - tier/mirage_short
 - gate/note_convexity
-- action/clean_short
+- action/veto_squeeze
+- signal/squeeze_veto
 wiki_state_hash: 71a819d314a19852db24d7c57f5402c2431071533439f2ad76ac63845d480fb7
 ---
 
@@ -75,16 +76,20 @@ wiki_state_hash: 71a819d314a19852db24d7c57f5402c2431071533439f2ad76ac63845d480fb
 | Tribunal Summary | High mention anomaly (92 mentions) and analyst target divergence ($29.33 vs $13.96) suggest potential short squeeze or retail frenzy. However, fundamental distress (Z=-9.19) outweighs sentiment for 30-60 DTE. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `CLEAN_SHORT` | **Signal Hubs:** [[HUB_SIGNAL_CLEAN_SHORT]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[NTAP]], [[P]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -1.27 | 26.7% | 3.27 | 0.9758 | 15.33% | None | None |
+| 17.54 | 22.34% | 3.27 | 0.2371 | 15.74% | None | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $29.33 was 110% above QMCO's $13.96 price on Dec 4 (3 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $29.33 was 112% above QMCO's recorded price of $13.80 (3 analysts)
 - **[high] `mentions_3std_deviation`:** QMCO Mentions is significantly above, 9.2 standard deviations above baseline (current: 92.00, baseline: 13.52)
 - **[high] `mention_anomaly`:** QMCO experiencing extreme mention volume spike: 92 mentions (4.6σ above its recent baseline)
+
+### Active Narratives
+- Eight Tech Firms Back US Push to Speed Post-Quantum Encryption After NSA Warning on AI Findings *(sent=0.25)*
+- Anthropic Says Its AI Found a Theoretical Quantum Attack on Post-Quantum Encryption Standards *(sent=0.4)*
 <!-- STAGE5_END -->

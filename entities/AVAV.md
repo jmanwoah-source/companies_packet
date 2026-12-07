@@ -3,26 +3,26 @@ ticker: AVAV
 name: "AeroVironment, Inc."
 pillar: DEFENSE
 tier: WATCHLIST
-net_score: -63.27
-quant_composite_score: 18.36
+net_score: -62.24
+quant_composite_score: 18.88
 market_cap: 5288402042.0
 execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -11.12
-s5_sv_pct: 40.09
+s5_d30: -33.09
+s5_sv_pct: 47.32
 s5_dtc: 3.93
-s5_pc_vol: 0.068
-s5_em_5d_pct: 12.23
-s5_div: -0.341
+s5_pc_vol: 0.129
+s5_em_5d_pct: 12.51
+s5_div: -0.263
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/defense
 - etf/jedi
@@ -32,8 +32,7 @@ tags:
 - tier/watchlist
 - gate/note_earnings
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 4acba14b38ff295a50dc1753d2734aadac208fdd035793b58753147f136c640c
+wiki_state_hash: c849d1c613106792b9126c0a936d2bed69f17c58dea1e300494eb87abe76096c
 ---
 
 # AeroVironment, Inc. (AVAV)
@@ -44,28 +43,28 @@ wiki_state_hash: 4acba14b38ff295a50dc1753d2734aadac208fdd035793b58753147f136c640
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -63.27 / 18.36 |
+| Net Score / Quant Composite | -62.24 / 18.88 |
 | Market Cap | $5.29B (Sweet Spot $2B-$80B: Yes) |
 | Price | 104.06 |
 | Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.297 / 0.931 |
+| Bull / Bear Edge | 0.190 / 0.809 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8065 / 0.9586 / 0.841 |
-| Primary 0.45d Spread / OI / DTE | 76.74% / 0 / 49 |
-| 25d Skew Norm / 5d Delta | -0.0107 / -0.1540 |
-| 25d Call Wing (Spread / OI) | 117.70% / 0.0 |
-| 25d Put Wing (Spread / OI) | 110.13% / 0.0 |
-| Risk Note |  | convexity_gate: spread 76.7%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.7990 / 0.8860 / 0.902 |
+| Primary 0.45d Spread / OI / DTE | 101.84% / 0 / 46 |
+| 25d Skew Norm / 5d Delta | -0.0140 / 0.0179 |
+| 25d Call Wing (Spread / OI) | 75.00% / 0.0 |
+| 25d Put Wing (Spread / OI) | 71.11% / 0.0 |
+| Risk Note |  | convexity_gate: spread 101.8%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-08 (days: 3, tag: EARNINGS_BINARY_AVOID)
+- Earnings: 2026-12-08 (days: 1, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: JEDI (2.70%), SHLD (0.70%)
 
 ## Adversarial Red Team
@@ -80,17 +79,16 @@ wiki_state_hash: 4acba14b38ff295a50dc1753d2734aadac208fdd035793b58753147f136c640
 | Tribunal Summary | The long thesis is structurally compromised by the explicit admission that the Space reporting unit's carrying value exceeded fair value due to a stop-work order and customer termination, resulting in a $241M impairment. This is not a temporary dip but a signal of failed commercialization or program cancellation in a core growth pillar. Concurrently, gross margins have collapsed by over 560 bps quarter-over-quarter, suggesting severe cost overruns or pricing pressure that the company cannot currently absorb. With a negative PSFV and no backlog carveout, the 6.27% YoY share dilution is dilutive |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[KTOS]], [[ONDS]], [[RDW]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -11.12 | 40.09% | 3.93 | 0.0676 | 12.23% | -0.341 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[RDW]]
+| -33.09 | 47.32% | 3.93 | 0.1292 | 12.51% | -0.2632 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $210.86 was 94% above AVAV's $108.66 price on Dec 4 (24 analysts)
-- **[high] `options_pc_ratio_extreme`:** AVAV put/call volume ratio fell to the 1st percentile of its 1-year range (0.07): call activity is unusually dominant relative to this stock's own history.
-- **[medium] `options_skew_extreme`:** AVAV 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `options_pc_ratio_extreme`:** AVAV put/call volume ratio fell to the 1st percentile of its 1-year range (0.13): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $210.86 was 102% above AVAV's recorded price of $104.06 (24 analysts)
+- **[medium] `options_pc_ratio_extreme`:** AVAV put/call volume ratio fell to the 1st percentile of its 1-year range (0.13): call activity is unusually dominant relative to this stock's own history.
 <!-- STAGE5_END -->

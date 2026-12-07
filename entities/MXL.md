@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -8.91
-s5_sv_pct: 46.38
+s5_d30: -18.01
+s5_sv_pct: 43.83
 s5_dtc: 1.46
-s5_pc_vol: 0.117
-s5_em_5d_pct: 13.33
-s5_div: 0.181
+s5_pc_vol: 0.551
+s5_em_5d_pct: 13.47
+s5_div: 0.344
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -31,7 +31,7 @@ tags:
 - tier/emerging_edge
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: d669e9c038f38666a921ab7bdea289de6f15107a4d17938980d28354c7120398
+wiki_state_hash: 1541f6430af11b07d3660b779ea1dd38173365ca3a9b93b9ae566af1504acfed
 ---
 
 # MaxLinear, Inc. (MXL)
@@ -63,20 +63,20 @@ wiki_state_hash: d669e9c038f38666a921ab7bdea289de6f15107a4d17938980d28354c712039
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-04 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.03%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CRDO]], [[MTSI]], [[SMTC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -8.91 | 46.38% | 1.46 | 0.1173 | 13.33% | 0.1815 | 0.0 |
+| -18.01 | 43.83% | 1.46 | 0.5515 | 13.47% | 0.3442 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $90.91 was 95% above MXL's recorded price of $46.40 (11 analysts)
 - **[medium] `analyst_called_it`:** MXL rose 21.9% over the 5 sessions to Dec 3. Wells Fargo raised its price target to $78 on Oct 20, 36 days before the move began. Of the 4 firms that published a price target on MXL in the 90 days before the move, 1 had revised upward, 1 had revised downward and 2 left targets unchanged.
-- **[medium] `analyst_target_divergence`:** Analyst mean target $90.91 was 77% above MXL's $51.27 price on Dec 4 (11 analysts)
 - **[medium] `sentiment_price_divergence`:** MXL sentiment reads bullish (0.33) while the share price fell 1.9% on Dec 2
 <!-- STAGE5_END -->

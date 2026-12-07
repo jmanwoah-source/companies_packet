@@ -15,22 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 5.53
-s5_sv_pct: 41.56
+s5_d30: -8.03
+s5_sv_pct: 45.95
 s5_dtc: 1.39
-s5_pc_vol: 0.29
-s5_em_5d_pct: 14.91
-s5_div: 0.285
+s5_pc_vol: 1.304
+s5_em_5d_pct: 15.67
+s5_div: 0.239
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - mcap/small
 - tier/golden
 - gate/note_low_liq
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 6fa9d72b16f1e9b5d194c1f1c40fb2d6ee700dd7a8cc5b3846276381f5340545
+wiki_state_hash: a5c022ad69df151e347e62aee5dc0ad537cf0de2911510bdbd3cbb41bdf3cdc5
 ---
 
 # Aehr Test Systems (AEHR)
@@ -53,16 +52,16 @@ wiki_state_hash: 6fa9d72b16f1e9b5d194c1f1c40fb2d6ee700dd7a8cc5b3846276381f534054
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.0703 / 1.7373 / 0.616 |
-| Primary 0.45d Spread / OI / DTE | 50.47% / 10 / 49 |
-| 25d Skew Norm / 5d Delta | 0.0496 / -0.1329 |
-| 25d Call Wing (Spread / OI) | 71.26% / 0.0 |
-| 25d Put Wing (Spread / OI) | 53.66% / 0.0 |
-| Risk Note |  | convexity_gate: spread 50.5%; OI 10 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 1.1058 / 1.6115 / 0.686 |
+| Primary 0.45d Spread / OI / DTE | 36.00% / 1 / 46 |
+| 25d Skew Norm / 5d Delta | 0.0399 / -0.0528 |
+| 25d Call Wing (Spread / OI) | 78.05% / 6.0 |
+| 25d Put Wing (Spread / OI) | 43.90% / 5.0 |
+| Risk Note |  | convexity_gate: spread 36.0%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-04 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -76,19 +75,18 @@ wiki_state_hash: 6fa9d72b16f1e9b5d194c1f1c40fb2d6ee700dd7a8cc5b3846276381f534054
 | Tribunal Summary | Thesis holds. Record revenue, B2B 1.4, AltmanZ 28.51. Risks: Thin short wing (liquidity), insider selling (EVP), sector cyclicality. No dilution/churn/inventory issues found. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ACLS]], [[ACMR]], [[COHU]], [[FORM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.53 | 41.56% | 1.39 | 0.2904 | 14.91% | 0.2852 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[FORM]]
+| -8.03 | 45.95% | 1.39 | 1.3039 | 15.67% | 0.2394 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $117.00 was 104% above AEHR's $57.18 price on Dec 4 (5 analysts)
-- **[medium] `price_sentiment_divergence`:** AEHR price up 6.2% with lower than average volume (1.70M vs 2.42M average, 0.7x), weak move that may not be sustainable
-- **[medium] `options_oi_wall_concentration`:** AEHR has a large put open-interest wall at the $7.50 strike for 2027-01-15: 13,131 contracts, 23% of all put open interest. Large walls often act as reference levels into expiry.
+- **[medium] `options_skew_extreme`:** AEHR 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $117.00 was 127% above AEHR's recorded price of $51.43 (5 analysts)
+- **[medium] `options_skew_extreme`:** AEHR 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
 
 ### Active Narratives
 - Sandisk Extends Slide as TrendForce Flags Softer NAND Prices, Leaving Shares About 74% Below June Peak *(sent=-0.9)*

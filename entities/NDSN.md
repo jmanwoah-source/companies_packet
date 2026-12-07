@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 22.65
-s5_sv_pct: 72.9
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 70.72
 s5_dtc: 4.4
-s5_pc_vol: 0.0
-s5_em_5d_pct: 3.99
-s5_div: -0.036
+s5_pc_vol: 0.333
+s5_em_5d_pct: 4.06
+s5_div: -0.023
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -30,11 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
-- signal/retail_crowded
 - signal/skew_extreme
-wiki_state_hash: 7ea657f83029372e400f7ccad0e54effb2e2a496c005ba137f9123a6a67b13ad
+wiki_state_hash: f608f4fddd8c304e17f4bf8fbb5e0c894b0efed82a5efccd611408eb492603df
 ---
 
 # Nordson Corporation (NDSN)
@@ -66,7 +63,7 @@ wiki_state_hash: 7ea657f83029372e400f7ccad0e54effb2e2a496c005ba137f9123a6a67b13a
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-15 (days: 10, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2026-12-15 (days: 8, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: ROBO (1.68%)
 
 ## Adversarial Red Team
@@ -80,13 +77,13 @@ wiki_state_hash: 7ea657f83029372e400f7ccad0e54effb2e2a496c005ba137f9123a6a67b13a
 | Tribunal Summary | Low risk. Strong balance sheet, positive earnings momentum, no dilution, no customer concentration, no inventory stall. Thin short wing is the only structural risk. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 22.65 | 72.9% | 4.4 | 0.0 | 3.99% | -0.0364 | 0.0 |
+| 0.0 | 70.72% | 4.4 | 0.3333 | 4.06% | -0.0234 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `mention_anomaly`:** NDSN experiencing significant mention volume spike: 10 mentions (2.1σ above its recent baseline)

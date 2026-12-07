@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 6.77
-s5_sv_pct: 49.28
+s5_d30: 7.71
+s5_sv_pct: 52.82
 s5_dtc: 1.77
-s5_pc_vol: 0.61
-s5_em_5d_pct: 9.21
-s5_div: -0.072
+s5_pc_vol: 0.16
+s5_em_5d_pct: 9.35
+s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -78,16 +78,16 @@ wiki_state_hash: 25165ba2479c6adc3c26057ea53d1121dc45218ba073c9cbb9c9b03b14eea34
 | Tribunal Summary | The bear case relies on the opacity of the customer base, as the sliced 10-K contains no Item 8 notes on major customers or concentration, forcing a default assumption of low concentration that may mask hidden dependencies. While the engine signals show a robust financial fortress with an Altman Z of 4.88 and positive gross margin momentum (+38.83 bps QoQ), the lack of backlog or deferred revenue growth evidence (only +6.43% QoQ) in the text prevents confirming the S-curve ramp narrative. The 4.76% YoY share count growth is manageable and not flagged as a dilution kill, but without visible RPO |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MKSI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 6.77 | 49.28% | 1.77 | 0.6103 | 9.21% | -0.0723 | 0.0 |
+| 7.71 | 52.82% | 1.77 | 0.1604 | 9.35% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $383.58 was 62% above AEIS's $236.24 price on Dec 4 (12 analysts)
+- **[medium] `sentiment_price_divergence`:** AEIS sentiment reads bullish (0.50) while the share price fell 6.2% on Dec 4
+- **[medium] `analyst_target_divergence`:** Analyst mean target $383.58 was 73% above AEIS's recorded price of $221.64 (12 analysts)
 - **[medium] `sentiment_price_divergence`:** AEIS sentiment reads bullish (0.17) while the share price fell 2.4% on Dec 2
-- **[medium] `sentiment_price_divergence`:** AEIS sentiment reads bullish (0.22) while the share price fell 2.4% on Dec 2
 <!-- STAGE5_END -->

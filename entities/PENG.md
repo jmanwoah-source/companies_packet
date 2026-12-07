@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 23.99
-s5_sv_pct: 39.93
+s5_d30: 0.0
+s5_sv_pct: 38.42
 s5_dtc: 2.36
-s5_pc_vol: 0.543
-s5_em_5d_pct: 13.95
-s5_div: 0.344
+s5_pc_vol: 1.008
+s5_em_5d_pct: 13.47
+s5_div: 0.176
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/ai_infra
 - etf/xsd
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 4a74d2944dcc150c98d63c64834a78f391746f7c845197759c822e2bbae49557
+wiki_state_hash: e0d1b75def9a95a30f554ac11d2efc0f68e952b6b366b0b18f16b3c459cdcccd
 ---
 
 # Penguin Solutions, Inc. (PENG)
@@ -62,20 +62,20 @@ wiki_state_hash: 4a74d2944dcc150c98d63c64834a78f391746f7c845197759c822e2bbae4955
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-05 (days: 31, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-05 (days: 29, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: XSD (2.36%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[SMCI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 23.99 | 39.93% | 2.36 | 0.5431 | 13.95% | 0.3437 | None |
+| 0.0 | 38.42% | 2.36 | 1.0084 | 13.47% | 0.1756 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $85.63 was 84% above PENG's $46.39 price on Dec 4 (8 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $85.63 was 95% above PENG's recorded price of $43.80 (8 analysts)
 - **[medium] `price_sentiment_divergence`:** PENG price up 2.6% with lower than average volume (1.60M vs 2.06M average, 0.8x), weak move that may not be sustainable
 - **[medium] `analyst_called_it`:** PENG rose 20.3% over the 5 sessions to Dec 2. Kevin Cassidy at Rosenblatt Securities raised its price target to $100 on Oct 7, 48 days before the move began. Of the 6 firms that published a price target on PENG in the 90 days before the move, 5 had revised upward, 0 had revised downward and 1 left targets unchanged.
 <!-- STAGE5_END -->

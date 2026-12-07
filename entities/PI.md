@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 32.73
-s5_sv_pct: 56.83
+s5_action: "MONITOR"
+s5_d30: -9.54
+s5_sv_pct: 68.96
 s5_dtc: 7.08
-s5_pc_vol: 0.23
-s5_em_5d_pct: 8.25
-s5_div: 0.268
+s5_pc_vol: 1.492
+s5_em_5d_pct: 8.94
+s5_div: 0.233
 s5_wc_mat: 0.027
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,10 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/watchlist
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 1b9388a12174e65681308244c8e1e847b697b5af7079c40f147b5b8878989a8e
+wiki_state_hash: bb9f103dd3fd4fc1dd4af9f823f7730be135a51e9f6dac4b804eea30a14ca493
 ---
 
 # Impinj, Inc. (PI)
@@ -65,17 +63,17 @@ wiki_state_hash: 1b9388a12174e65681308244c8e1e847b697b5af7079c40f147b5b8878989a8
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-04 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (3.36%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 32.73 | 56.83% | 7.08 | 0.2304 | 8.25% | 0.2683 | 0.027 |
+| -9.54 | 68.96% | 7.08 | 1.4915 | 8.94% | 0.2333 | 0.027 |
 
 ### PRO Anomalies
 - **[medium] `analyst_called_it`:** PI rose 26.6% over the 5 sessions to Dec 3. Blayne Curtis at Jefferies raised its price target to $220 on Oct 29, 27 days before the move began. Of the 2 firms that published a price target on PI in the 90 days before the move, 2 had revised upward, 0 had revised downward and 0 left targets unchanged.

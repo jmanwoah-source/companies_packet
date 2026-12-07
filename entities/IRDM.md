@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -6.73
-s5_sv_pct: 52.36
+s5_action: "VETO_SQUEEZE"
+s5_d30: 5.53
+s5_sv_pct: 63.33
 s5_dtc: 3.86
-s5_pc_vol: 0.239
-s5_em_5d_pct: 3.99
-s5_div: 0.824
+s5_pc_vol: 1.562
+s5_em_5d_pct: 5.36
+s5_div: 0.435
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/defense
 - etf/jedi
@@ -30,6 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/sympathy_lag
 wiki_state_hash: 2ed0da39546bcd19292616c0a21ba17b5bf586144ce23f915bf63ccdcb7151c6
 ---
@@ -67,17 +69,17 @@ wiki_state_hash: 2ed0da39546bcd19292616c0a21ba17b5bf586144ce23f915bf63ccdcb7151c
 - Constituent ETFs: JEDI (1.97%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ASTS]], [[VSAT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -6.73 | 52.36% | 3.86 | 0.2386 | 3.99% | 0.8236 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[ASTS]], [[VSAT]]
+| 5.53 | 63.33% | 3.86 | 1.5625 | 5.36% | 0.4349 | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ASTS]]
 
 ### PRO Anomalies
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on IRDM surged to 29% of volume, well above its 20-day avg of 18%
 - **[medium] `sentiment_price_divergence`:** IRDM sentiment reads bearish (-0.20) while the share price rose 2.1% on Dec 1
 - **[medium] `volume_spike_anomaly`:** IRDM shows unusual volume spike: 1.61M vs 801.20K average (2.0x normal), indicating increased interest or potential news catalyst
-- **[medium] `sentiment_anomaly`:** IRDM showing significant sentiment anomaly: -1.00 (2.5σ below its recent baseline)
 <!-- STAGE5_END -->

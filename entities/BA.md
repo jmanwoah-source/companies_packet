@@ -3,32 +3,33 @@ ticker: BA
 name: "The Boeing Company"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -43.6
-quant_composite_score: 28.2
+net_score: -53.23
+quant_composite_score: 23.38
 market_cap: 134312340331.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "RICH_VOL"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 6.07
-s5_sv_pct: 34.36
+s5_d30: -36.61
+s5_sv_pct: 36.38
 s5_dtc: 2.22
-s5_pc_vol: 4.525
-s5_em_5d_pct: 4.47
-s5_div: 0.108
+s5_pc_vol: 1.86
+s5_em_5d_pct: 4.68
+s5_div: 0.259
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/defense
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: db6b7ca94594760929279f29a2aaaf7be3350dd1f8071233ba2d3d6820382437
+- gate/note_convexity
+- liquidity/thin_risk
+wiki_state_hash: 8328bfe9718fd247d4331b1f7580b12a1be025dc3d148ae03536a11b102cbd2a
 ---
 
 # The Boeing Company (BA)
@@ -39,41 +40,41 @@ wiki_state_hash: db6b7ca94594760929279f29a2aaaf7be3350dd1f8071233ba2d3d682038243
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -43.60 / 28.20 |
+| Net Score / Quant Composite | -53.23 / 23.38 |
 | Market Cap | $134.31B (Sweet Spot $2B-$80B: No) |
 | Price | 169.49 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.213 / 0.611 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.259 / 0.763 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.3370 / 0.2917 / 1.155 |
-| Primary 0.45d Spread / OI / DTE | 96.06% / 2 / 49 |
-| 25d Skew Norm / 5d Delta | -0.0039 / -0.1788 |
-| 25d Call Wing (Spread / OI) | 46.99% / 2.0 |
-| 25d Put Wing (Spread / OI) | 59.21% / 0.0 |
-| Risk Note |  | convexity_gate: spread 96.1%; OI 2 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3351 / 0.2915 / 1.149 |
+| Primary 0.45d Spread / OI / DTE | 14.11% / 9 / 46 |
+| 25d Skew Norm / 5d Delta | 0.1337 / -0.0729 |
+| 25d Call Wing (Spread / OI) | 25.35% / 77.0 |
+| 25d Put Wing (Spread / OI) | 20.86% / 3.0 |
+| Risk Note |  | convexity_gate: OI 9 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-26 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[RTX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 6.07 | 34.36% | 2.22 | 4.5253 | 4.47% | 0.1076 | 0.0 |
+| -36.61 | 36.38% | 2.22 | 1.8602 | 4.68% | 0.2591 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $233.04 was 34% above BA's $173.57 price on Dec 4 (27 analysts)
-- **[high] `options_pc_ratio_extreme`:** BA put/call volume ratio reached the 100th percentile of its 1-year range (4.53): put activity is unusually heavy relative to this stock's own history.
-- **[medium] `options_pc_ratio_extreme`:** BA put/call volume ratio reached the 95th percentile of its 1-year range (1.30): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `options_pc_ratio_extreme`:** BA put/call volume ratio reached the 97th percentile of its 1-year range (1.86): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $233.04 was 37% above BA's recorded price of $169.49 (27 analysts)
+- **[medium] `options_pc_ratio_extreme`:** BA put/call volume ratio reached the 97th percentile of its 1-year range (1.86): put activity is unusually heavy relative to this stock's own history.
 <!-- STAGE5_END -->

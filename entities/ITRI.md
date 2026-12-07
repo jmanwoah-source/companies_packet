@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 9.1
-s5_sv_pct: 62.96
+s5_d30: 0.0
+s5_sv_pct: 72.44
 s5_dtc: 9.13
-s5_pc_vol: 0.32
-s5_em_5d_pct: 4.26
+s5_pc_vol: 0.5
+s5_em_5d_pct: 4.61
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -67,16 +67,16 @@ wiki_state_hash: 120d34bc26c55ff7041a0a617296fce6faf80b891d4cf2ee21e8b852418bfba
 - Constituent ETFs: GRID (0.48%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 9.1 | 62.96% | 9.13 | 0.32 | 4.26% | None | 0.0 |
+| 0.0 | 72.44% | 9.13 | 0.5 | 4.61% | None | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** ITRI sentiment reads bullish (1.00) while the share price fell 1.5% on Dec 4
 - **[medium] `analyst_target_divergence`:** Analyst mean target $128.56 sits 26% above current price $101.39 for ITRI (9 analysts)
 - **[medium] `options_skew_extreme`:** ITRI 25-delta skew flattened to the 2nd percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
-- **[medium] `sentiment_price_divergence`:** ITRI sentiment reads bearish (-0.50) while the share price rose 2.3% on Nov 27
 <!-- STAGE5_END -->

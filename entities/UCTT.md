@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 44.86
+s5_d30: -8.03
+s5_sv_pct: 40.4
 s5_dtc: 2.68
-s5_pc_vol: 1.319
-s5_em_5d_pct: 12.65
-s5_div: 0.018
+s5_pc_vol: 2.821
+s5_em_5d_pct: 12.72
+s5_div: 0.045
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - mcap/small
@@ -65,16 +65,16 @@ wiki_state_hash: 9c02a20926f8a259cc4c161fe569a555db653348798c20983ce1b8a82f9895c
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 44.86% | 2.68 | 1.3191 | 12.65% | 0.0175 | 0.0 |
+| -8.03 | 40.4% | 2.68 | 2.8205 | 12.72% | 0.0449 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $101.00 was 149% above UCTT's $40.41 price on Dec 4 (7 analysts)
-- **[medium] `price_sentiment_divergence`:** UCTT price up 3.6% with lower than average volume (955.83K vs 1.22M average, 0.8x), weak move that may not be sustainable
-- **[medium] `options_pc_ratio_extreme`:** UCTT put/call volume ratio reached the 97th percentile of its 1-year range (2.58): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `options_pc_ratio_extreme`:** UCTT put/call volume ratio reached the 97th percentile of its 1-year range (2.82): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $101.00 was 173% above UCTT's recorded price of $36.95 (7 analysts)
+- **[medium] `options_pc_ratio_extreme`:** UCTT put/call volume ratio reached the 97th percentile of its 1-year range (2.82): put activity is unusually heavy relative to this stock's own history.
 <!-- STAGE5_END -->

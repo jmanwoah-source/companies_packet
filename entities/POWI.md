@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 13.68
-s5_sv_pct: 72.34
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 77.54
 s5_dtc: 5.12
-s5_pc_vol: 0.375
-s5_em_5d_pct: 9.35
-s5_div: 0.058
+s5_pc_vol: 0.25
+s5_em_5d_pct: 8.45
+s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,11 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: f7b82fb8e0eb50208faa9bfe2670cb894957874d8fa8e172b10a1a70a1c46b8e
+wiki_state_hash: 4ffa3588e5e5fb9d3f6e8e4e6c22de748e21b4674828047076baa3f67e7f4975
 ---
 
 # Power Integrations, Inc. (POWI)
@@ -66,21 +63,20 @@ wiki_state_hash: f7b82fb8e0eb50208faa9bfe2670cb894957874d8fa8e172b10a1a70a1c46b8
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-04 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.55%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[DIOD]], [[MPWR]], [[NVTS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 13.68 | 72.34% | 5.12 | 0.375 | 9.35% | 0.0583 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[MPWR]]
+| 0.0 | 77.54% | 5.12 | 0.25 | 8.45% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $58.50 was 30% above POWI's $44.76 price on Dec 4 (4 analysts)
+- **[medium] `mention_anomaly`:** POWI experiencing significant mention volume spike: 10 mentions (2.4σ above its recent baseline)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $58.50 was 36% above POWI's recorded price of $42.96 (4 analysts)
 - **[medium] `options_skew_extreme`:** POWI 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `price_sentiment_divergence`:** POWI price up 4.4% with lower than average volume (467.21K vs 752.64K average, 0.6x), weak move that may not be sustainable
 <!-- STAGE5_END -->

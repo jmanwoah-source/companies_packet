@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 0.0
-s5_sv_pct: 35.74
+s5_action: "MONITOR"
+s5_d30: -4.01
+s5_sv_pct: 65.79
 s5_dtc: 4.62
-s5_pc_vol: 0.21
-s5_em_5d_pct: 11.89
-s5_div: 0.496
+s5_pc_vol: 0.353
+s5_em_5d_pct: 11.48
+s5_div: 0.248
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/energy_materials
 - etf/remx
@@ -30,8 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
+- signal/retail_crowded
 wiki_state_hash: 53011480ff787edd5854a35515519c04a947eda25739e55ea52076431b866e97
 ---
 
@@ -68,16 +67,16 @@ wiki_state_hash: 53011480ff787edd5854a35515519c04a947eda25739e55ea52076431b866e9
 - Constituent ETFs: REMX (3.42%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 35.74% | 4.62 | 0.2098 | 11.89% | 0.4958 | None |
+| -4.01 | 65.79% | 4.62 | 0.353 | 11.48% | 0.2479 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $20.55 was 152% above ALM's $8.15 price on Dec 4 (13 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $20.63 was 180% above ALM's recorded price of $7.35 (13 analysts)
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on ALM surged to 29% of volume, well above its 20-day avg of 16%
 - **[high] `company_kpi_trend`:** ALM: Income from Mining Operations up 1972.1% year over year, Q3 2025 to Q3 2026 (favorable)
-- **[high] `company_kpi_trend`:** ALM: Panasqueira Mine Income from Mining Operations up 1604.7% year over year, Q3 2025 to Q3 2026 (favorable)
 <!-- STAGE5_END -->

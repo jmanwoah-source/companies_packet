@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 23.99
-s5_sv_pct: 54.13
+s5_action: "MONITOR"
+s5_d30: -5.24
+s5_sv_pct: 58.89
 s5_dtc: 7.77
-s5_pc_vol: 0.23
-s5_em_5d_pct: 6.67
-s5_div: -0.194
+s5_pc_vol: 0.179
+s5_em_5d_pct: 6.74
+s5_div: -0.306
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,8 +30,6 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
 wiki_state_hash: 13f60869c70c1064082e195cf0894fb3e439317eaef800f8eff16b0576a174ea
 ---
 
@@ -68,16 +66,16 @@ wiki_state_hash: 13f60869c70c1064082e195cf0894fb3e439317eaef800f8eff16b0576a174e
 - Constituent ETFs: GRID (0.01%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 23.99 | 54.13% | 7.77 | 0.2304 | 6.67% | -0.1944 | 0.0 |
+| -5.24 | 58.89% | 7.77 | 0.1789 | 6.74% | -0.3062 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $145.00 was 27% above BDC's $113.62 price on Dec 4 (6 analysts)
+- **[medium] `sentiment_price_divergence`:** BDC sentiment reads bullish (0.50) while the share price fell 1.3% on Dec 4
+- **[medium] `analyst_target_divergence`:** Analyst mean target $145.00 was 29% above BDC's recorded price of $112.17 (6 analysts)
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on BDC surged to 32% of volume, well above its 20-day avg of 21%
-- **[medium] `price_sentiment_divergence`:** BDC price up 4.0% with significantly lower volume (133.72K vs 374.66K average, 0.4x), weak move that may not be sustainable
 <!-- STAGE5_END -->

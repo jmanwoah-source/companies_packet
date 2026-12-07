@@ -2,9 +2,9 @@
 ticker: AXTI
 name: "AXT, Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: EMERGING_EDGE
-net_score: 38.24
-quant_composite_score: 69.12
+tier: NEUTRAL
+net_score: 19.18
+quant_composite_score: 59.59
 market_cap: 2412010282.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -14,23 +14,25 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -3.07
-s5_sv_pct: 42.97
+s5_action: "VETO_SQUEEZE"
+s5_d30: 19.08
+s5_sv_pct: 49.07
 s5_dtc: 1.15
-s5_pc_vol: 0.986
-s5_em_5d_pct: 15.74
-s5_div: 0.026
+s5_pc_vol: 0.433
+s5_em_5d_pct: 15.81
+s5_div: 0.135
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
+- tier/neutral
 - gate/note_low_liq
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: e5aa6b0d1b48ffcd4db54177525657c3ee1a943986c3da1e44cb4923578abff8
+wiki_state_hash: 408276b6e4187fd0218da3ab41eea9e3d7934f43f02988b410e8cc28a188e0fd
 ---
 
 # AXT, Inc. (AXTI)
@@ -40,25 +42,25 @@ wiki_state_hash: e5aa6b0d1b48ffcd4db54177525657c3ee1a943986c3da1e44cb4923578abff
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 38.24 / 69.12 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 19.18 / 59.59 |
 | Market Cap | $2.41B (Sweet Spot $2B-$80B: Yes) |
 | Price | 36.70 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.848 / 0.506 |
+| Bull / Bear Edge | 0.724 / 0.559 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.1482 / 1.8760 / 0.612 |
-| Primary 0.45d Spread / OI / DTE | 32.56% / 0 / 49 |
-| 25d Skew Norm / 5d Delta | 0.0307 / -0.1126 |
-| 25d Call Wing (Spread / OI) | 85.71% / 0.0 |
-| 25d Put Wing (Spread / OI) | 136.45% / 0.0 |
-| Risk Note |  | convexity_gate: spread 32.6%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 1.1296 / 1.6969 / 0.666 |
+| Primary 0.45d Spread / OI / DTE | 36.62% / 0 / 46 |
+| 25d Skew Norm / 5d Delta | 0.1263 / 0.0556 |
+| 25d Call Wing (Spread / OI) | 75.00% / 0.0 |
+| 25d Put Wing (Spread / OI) | 30.51% / 0.0 |
+| Risk Note |  | convexity_gate: spread 36.6%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -77,16 +79,16 @@ wiki_state_hash: e5aa6b0d1b48ffcd4db54177525657c3ee1a943986c3da1e44cb4923578abff
 | Tribunal Summary | The long thesis relies on the company's ability to convert aggressive capital raises into revenue growth, evidenced by a 45.58% increase in share count. While the engine signals confirm this dilution is currently accretive (PSFV 0.748) and margins are expanding (GM +1108 bps QoQ), the business model is heavily exposed to PRC regulatory and trade risks, including the uncertainty of the Tongmei IPO and potential export restrictions. The lack of disclosed customer concentration data suggests a diversified but potentially fragmented customer base, where no single anchor client provides a safety ne |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -3.07 | 42.97% | 1.15 | 0.9856 | 15.74% | 0.0263 | None |
+| 19.08 | 49.07% | 1.15 | 0.433 | 15.81% | 0.1345 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $82.77 was 100% above AXTI's $41.37 price on Dec 4 (7 analysts)
+- **[medium] `sentiment_price_divergence`:** AXTI sentiment reads bullish (0.29) while the share price fell 9.0% on Dec 6
+- **[medium] `analyst_target_divergence`:** Analyst mean target $82.77 was 125% above AXTI's recorded price of $36.70 (7 analysts)
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on AXTI surged to 23% of volume, well above its 20-day avg of 14%
-- **[medium] `price_sentiment_divergence`:** AXTI price up 7.5% with lower than average volume (7.06M vs 10.68M average, 0.7x), weak move that may not be sustainable
 <!-- STAGE5_END -->

@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 23.99
-s5_sv_pct: 42.24
+s5_d30: -1.22
+s5_sv_pct: 31.14
 s5_dtc: 1.82
-s5_pc_vol: 0.447
-s5_em_5d_pct: 11.2
-s5_div: -0.087
+s5_pc_vol: 0.133
+s5_em_5d_pct: 10.79
+s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
@@ -30,7 +30,7 @@ tags:
 - tier/emerging_edge
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 8c493d77e3ebccac5133de402dd8c9307d0254870f3750a809ff90a46ff6d23b
+wiki_state_hash: e76da229cba5bfc5c7f1345d9d085ab400028c4197cb4b8596c83190f9764390
 ---
 
 # FormFactor, Inc. (FORM)
@@ -62,20 +62,20 @@ wiki_state_hash: 8c493d77e3ebccac5133de402dd8c9307d0254870f3750a809ff90a46ff6d23
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[AEHR]], [[COHU]], [[KLAC]], [[TER]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 23.99 | 42.24% | 1.82 | 0.4472 | 11.2% | -0.0875 | 0.0 |
+| -1.22 | 31.14% | 1.82 | 0.1334 | 10.79% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $137.70 was 58% above FORM's $86.63 price on Dec 4 (10 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $137.70 was 72% above FORM's recorded price of $79.83 (10 analysts)
 - **[medium] `sentiment_price_divergence`:** FORM sentiment reads bullish (0.50) while the share price fell 0.8% on Dec 2
 - **[medium] `options_pc_ratio_extreme`:** FORM put/call volume ratio reached the 98th percentile of its 1-year range (5.32): put activity is unusually heavy relative to this stock's own history.
 <!-- STAGE5_END -->

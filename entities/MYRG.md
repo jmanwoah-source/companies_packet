@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -22.23
-s5_sv_pct: 71.73
+s5_action: "VETO_SQUEEZE"
+s5_d30: 4.01
+s5_sv_pct: 73.5
 s5_dtc: 2.03
-s5_pc_vol: 0.4
-s5_em_5d_pct: 7.42
-s5_div: null
+s5_pc_vol: 9.0
+s5_em_5d_pct: 7.29
+s5_div: 0.817
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,8 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-- signal/sympathy_lag
 wiki_state_hash: 939a6659dd8496c122a5e74bb88c05e7ebb454225b2a6a0a5cd5ff292c9b6cfb
 ---
 
@@ -68,17 +69,16 @@ wiki_state_hash: 939a6659dd8496c122a5e74bb88c05e7ebb454225b2a6a0a5cd5ff292c9b6cf
 - Constituent ETFs: GRID (0.52%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[MTZ]], [[PRIM]], [[PWR]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -22.23 | 71.73% | 2.03 | 0.4 | 7.42% | None | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[PRIM]]
+| 4.01 | 73.5% | 2.03 | 9.0 | 7.29% | 0.8167 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `mention_anomaly`:** MYRG experiencing significant mention volume spike: 6 mentions (2.2σ above its recent baseline)
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on MYRG surged to 31% of volume, well above its 20-day avg of 19%
-- **[medium] `sentiment_price_divergence`:** MYRG sentiment reads bearish (-1.00) while the share price rose 3.0% on Nov 30
+- **[medium] `options_pc_ratio_extreme`:** MYRG put/call volume ratio reached the 97th percentile of its 1-year range (9.00): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `sentiment_price_divergence`:** MYRG sentiment reads bullish (1.00) while the share price fell 3.9% on Dec 6
+- **[medium] `options_pc_ratio_extreme`:** MYRG put/call volume ratio reached the 97th percentile of its 1-year range (9.00): put activity is unusually heavy relative to this stock's own history.
 <!-- STAGE5_END -->

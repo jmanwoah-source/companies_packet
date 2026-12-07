@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -7.37
-s5_sv_pct: 36.85
+s5_d30: -14.45
+s5_sv_pct: 24.67
 s5_dtc: 2.03
-s5_pc_vol: null
-s5_em_5d_pct: 0.9
-s5_div: -0.354
+s5_pc_vol: 0.026
+s5_em_5d_pct: 0.76
+s5_div: -0.305
 s5_wc_mat: 0.741
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/ai_infra
 - etf/robo
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/filing_risk
-wiki_state_hash: 50ba3a6d7bb978a62a3e74fb73fa50a007e3956ec8f1a575acb4715c134c2c28
+wiki_state_hash: d1bd240fe150e9b15eeccdf366307507ec89e936520ff38d8838048bb56f6824
 ---
 
 # PTC Inc. (PTC)
@@ -63,17 +63,17 @@ wiki_state_hash: 50ba3a6d7bb978a62a3e74fb73fa50a007e3956ec8f1a575acb4715c134c2c2
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.96%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ADSK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -7.37 | 36.85% | 2.03 | None | 0.9% | -0.3545 | 0.741 |
+| -14.45 | 24.67% | 2.03 | 0.0263 | 0.76% | -0.3054 | 0.741 |
 
 ### PRO Anomalies
 - **[medium] `sentisense_score_3std_deviation`:** PTC SentiSense Score is significantly above, 3.2 standard deviations above baseline (current: 48.08, baseline: 3.05)

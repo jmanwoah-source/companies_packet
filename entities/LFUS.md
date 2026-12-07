@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 9.54
-s5_sv_pct: 39.94
+s5_d30: 0.0
+s5_sv_pct: 48.99
 s5_dtc: 4.76
-s5_pc_vol: 0.852
-s5_em_5d_pct: 6.46
+s5_pc_vol: 8.0
+s5_em_5d_pct: 6.6
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 7f93d023cfa00d67700ecece30a85c908cc44e5bc4a886c07ba8491960d6d049
+wiki_state_hash: f23cd42bec6a895685db2f33f265a78fbd7df65230e0dc03a414e99f3693b1f4
 ---
 
 # Littelfuse, Inc. (LFUS)
@@ -62,17 +62,17 @@ wiki_state_hash: 7f93d023cfa00d67700ecece30a85c908cc44e5bc4a886c07ba8491960d6d04
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 53, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.05%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[DIOD]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 9.54 | 39.94% | 4.76 | 0.8519 | 6.46% | None | None |
+| 0.0 | 48.99% | 4.76 | 8.0 | 6.6% | None | None |
 
 ### PRO Anomalies
 - **[medium] `sentiment_price_divergence`:** LFUS sentiment reads bullish (0.50) while the share price fell 2.0% on Dec 2

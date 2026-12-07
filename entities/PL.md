@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 20.5
-s5_sv_pct: 54.25
+s5_action: "MONITOR"
+s5_d30: -5.53
+s5_sv_pct: 57.99
 s5_dtc: 4.55
-s5_pc_vol: 0.281
-s5_em_5d_pct: 14.85
-s5_div: -0.051
+s5_pc_vol: 0.798
+s5_em_5d_pct: 14.09
+s5_div: -0.095
 s5_wc_mat: 0.182
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/defense
 - etf/jedi
@@ -31,10 +31,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_earnings
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 4609b49530d472d40aaaf8ccf6fd246c41683fd9763696999db8d157a028f474
+wiki_state_hash: 2a4a63a26a2787e21859287a569c455230f52c5666b1badfbc14f97befc98e4d
 ---
 
 # Planet Labs PBC (PL)
@@ -57,29 +55,29 @@ wiki_state_hash: 4609b49530d472d40aaaf8ccf6fd246c41683fd9763696999db8d157a028f47
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 1.0196 / 0.9835 / 1.037 |
-| Primary 0.45d Spread / OI / DTE | 80.00% / 0 / 49 |
-| 25d Skew Norm / 5d Delta | -0.3036 / -0.4391 |
-| 25d Call Wing (Spread / OI) | 184.00% / 0.0 |
-| 25d Put Wing (Spread / OI) | 153.85% / 0.0 |
-| Risk Note |  | convexity_gate: spread 80.0%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.9933 / 0.9427 / 1.054 |
+| Primary 0.45d Spread / OI / DTE | 85.71% / 0 / 46 |
+| 25d Skew Norm / 5d Delta | -0.0438 / -0.0746 |
+| 25d Call Wing (Spread / OI) | 178.95% / 0.0 |
+| 25d Put Wing (Spread / OI) | 100.00% / 0.0 |
+| Risk Note |  | convexity_gate: spread 85.7%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: 5, tag: EARNINGS_BINARY_AVOID)
+- Earnings: 2026-12-10 (days: 3, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: JEDI (2.99%), SHLD (0.59%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 20.5 | 54.25% | 4.55 | 0.2811 | 14.85% | -0.0506 | 0.182 |
+| -5.53 | 57.99% | 4.55 | 0.7985 | 14.09% | -0.0949 | 0.182 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $29.23 was 139% above PL's $12.19 price on Dec 4 (12 analysts)
+- **[medium] `mention_anomaly`:** PL experiencing significant mention volume drop: 5 mentions (2.1σ below its recent baseline)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $29.23 was 158% above PL's recorded price of $11.31 (12 analysts)
 - **[medium] `mention_anomaly`:** PL experiencing significant mention volume spike: 42 mentions (2.2σ above its recent baseline)
-- **[medium] `earnings_upcoming`:** Planet Labs PBC (PL) reports earnings on 2026-12-10 (after close). Estimated EPS: $-0.03 (Q3 2027)
 <!-- STAGE5_END -->

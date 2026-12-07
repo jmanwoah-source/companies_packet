@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 16.42
-s5_sv_pct: 62.42
+s5_d30: 35.1
+s5_sv_pct: 56.92
 s5_dtc: 5.24
-s5_pc_vol: 0.149
-s5_em_5d_pct: 15.39
-s5_div: -0.006
+s5_pc_vol: 0.674
+s5_em_5d_pct: 16.77
+s5_div: 0.05
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/ai_infra
 - etf/qtum
@@ -34,7 +34,7 @@ tags:
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 175e147f7a78c762e052e001d343e87c03e2b7b633c721402c67b4f519e96d79
+wiki_state_hash: 5d5a570161dd691ac5892670b395f88b93b290b1755ae0369fc99774e2a3cb57
 ---
 
 # D-Wave Quantum Inc. (QBTS)
@@ -57,12 +57,12 @@ wiki_state_hash: 175e147f7a78c762e052e001d343e87c03e2b7b633c721402c67b4f519e96d7
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.1529 / 1.4489 / 0.796 |
-| Primary 0.45d Spread / OI / DTE | 64.55% / 49 / 49 |
-| 25d Skew Norm / 5d Delta | 0.0296 / -0.0933 |
-| 25d Call Wing (Spread / OI) | 145.68% / 5.0 |
-| 25d Put Wing (Spread / OI) | 196.83% / 0.0 |
-| Risk Note |  | convexity_gate: spread 64.6%; OI 49 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.9471 / 1.4530 / 0.652 |
+| Primary 0.45d Spread / OI / DTE | 61.54% / 295 / 46 |
+| 25d Skew Norm / 5d Delta | -0.1891 / -0.2189 |
+| 25d Call Wing (Spread / OI) | 94.21% / 2.0 |
+| 25d Put Wing (Spread / OI) | 83.19% / 2.0 |
+| Risk Note |  | convexity_gate: spread 61.5% |
 
 ## Catalyst & Constituent ETFs
 
@@ -80,19 +80,19 @@ wiki_state_hash: 175e147f7a78c762e052e001d343e87c03e2b7b633c721402c67b4f519e96d7
 | Tribunal Summary | Strong bookings growth and fortress balance sheet support thesis. However, thin short wing in low-liquidity options creates execution risk. Weak Piotroski score (2/9) highlights fundamental fragility despite recent revenue acceleration. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[INFQ]], [[IONQ]], [[QNT]], [[QUBT]], [[RGTI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 16.42 | 62.42% | 5.24 | 0.1488 | 15.39% | -0.0059 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[INFQ]]
+| 35.1 | 56.92% | 5.24 | 0.6737 | 16.77% | 0.0498 | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[IONQ]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $23.72 was 122% above QBTS's $10.64 price on Dec 4 (17 analysts)
-- **[medium] `sentisense_score_3std_deviation`:** QBTS SentiSense Score is significantly above, 3.1 standard deviations above baseline (current: 30.11, baseline: -16.44)
-- **[high] `options_pc_ratio_extreme`:** QBTS put/call volume ratio fell to the 0th percentile of its 1-year range (0.15): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `options_skew_extreme`:** QBTS 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `sentiment_price_divergence`:** QBTS sentiment reads bearish (-0.75) while the share price rose 3.5% on Dec 6
+- **[medium] `analyst_target_divergence`:** Analyst mean target $23.72 was 149% above QBTS's recorded price of $9.51 (17 analysts)
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-16, mat=0.886)
 - [MODIFIED] Item 1A. Risk Factors Except as set forth below, there have been no material changes from the risk factors set forth in our Annual Report on Form 10-K for the year ended December 31, 2025, as filed wi

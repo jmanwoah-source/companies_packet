@@ -3,8 +3,8 @@ ticker: JCI
 name: "Johnson Controls International plc"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -26.06
-quant_composite_score: 36.97
+net_score: -51.84
+quant_composite_score: 24.08
 market_cap: 86602858000.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -37.45
-s5_sv_pct: 33.8
+s5_d30: -8.15
+s5_sv_pct: 30.05
 s5_dtc: 1.45
-s5_pc_vol: 0.2
-s5_em_5d_pct: 4.74
-s5_div: 0.008
+s5_pc_vol: 1.495
+s5_em_5d_pct: 4.95
+s5_div: -0.117
 s5_wc_mat: 0.713
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: f637741986b93b5e55819c5373befef7dbf97a79c8a331c79c7c6e90894e4544
+wiki_state_hash: 81e1f54dead2b9163a8b1b5eff2facf486de1ea103c00aa93debc149c1c856dd
 ---
 
 # Johnson Controls International plc (JCI)
@@ -42,28 +42,28 @@ wiki_state_hash: f637741986b93b5e55819c5373befef7dbf97a79c8a331c79c7c6e90894e454
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -26.06 / 36.97 |
+| Net Score / Quant Composite | -51.84 / 24.08 |
 | Market Cap | $86.60B (Sweet Spot $2B-$80B: No) |
 | Price | 144.29 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.527 / 0.753 |
+| Bull / Bear Edge | 0.361 / 0.849 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3440 / 0.4708 / 0.731 |
-| Primary 0.45d Spread / OI / DTE | 39.32% / 0 / 49 |
-| 25d Skew Norm / 5d Delta | -0.0509 / -0.2245 |
-| 25d Call Wing (Spread / OI) | 90.91% / 5.0 |
-| 25d Put Wing (Spread / OI) | 96.30% / 0.0 |
-| Risk Note |  | convexity_gate: spread 39.3%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3414 / 0.4560 / 0.749 |
+| Primary 0.45d Spread / OI / DTE | 19.61% / 0 / 46 |
+| 25d Skew Norm / 5d Delta | 0.2200 / 0.1361 |
+| 25d Call Wing (Spread / OI) | 42.55% / 0.0 |
+| 25d Put Wing (Spread / OI) | 23.73% / 0.0 |
+| Risk Note |  | convexity_gate: spread 19.6%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (8.90%)
 
 ## Adversarial Red Team
@@ -78,13 +78,13 @@ wiki_state_hash: f637741986b93b5e55819c5373befef7dbf97a79c8a331c79c7c6e90894e454
 | Tribunal Summary | The corpus provides no evidence of customer concentration, WIP inventory stalls, or dilution spirals. The engine signals confirm negative share count growth and improving gross margins, which de-risk the thesis against typical structural failure modes. While the Altman Z-score (3.765) is below the 4.5 waiver threshold, the absence of negative FCF or backlog deterioration in the provided slice prevents a fortress erosion argument. The long thesis survives on reported facts of margin expansion and share count contraction. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -37.45 | 33.8% | 1.45 | 0.1999 | 4.74% | 0.0079 | 0.713 |
+| -8.15 | 30.05% | 1.45 | 1.4951 | 4.95% | -0.1171 | 0.713 |
 
 ### PRO Anomalies
 - **[medium] `sentiment_price_divergence`:** JCI sentiment reads bearish (-0.30) while the share price rose 2.7% on Dec 3

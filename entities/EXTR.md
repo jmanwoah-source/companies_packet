@@ -14,23 +14,25 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "MONITOR"
+s5_action: "VETO_SQUEEZE"
 s5_d30: 0.0
-s5_sv_pct: 40.83
+s5_sv_pct: 52.48
 s5_dtc: 1.82
-s5_pc_vol: 0.007
-s5_em_5d_pct: 7.15
-s5_div: 0.308
+s5_pc_vol: 0.029
+s5_em_5d_pct: 8.45
+s5_div: 0.305
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/ai_infra
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: c7febfb1e077be6e22ccfb06b373b34854113616995df340b6c1709606edccf1
+wiki_state_hash: d51a99747de6c4437c26b066ceeb513c33aa1f83d8606839691844f927041522
 ---
 
 # Extreme Networks, Inc. (EXTR)
@@ -62,17 +64,17 @@ wiki_state_hash: c7febfb1e077be6e22ccfb06b373b34854113616995df340b6c1709606edccf
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 53, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 40.83% | 1.82 | 0.0073 | 7.15% | 0.3085 | 0.0 |
+| 0.0 | 52.48% | 1.82 | 0.029 | 8.45% | 0.3049 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `options_pc_ratio_extreme`:** EXTR put/call volume ratio fell to the 4th percentile of its 1-year range (0.01): call activity is unusually dominant relative to this stock's own history.

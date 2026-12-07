@@ -2,7 +2,7 @@
 ticker: SAIC
 name: "Science Applications International Corporation"
 pillar: DEFENSE
-tier: EMERGING_EDGE
+tier: GOLDEN
 net_score: 88.39
 quant_composite_score: 94.19
 market_cap: 7108765792.0
@@ -20,9 +20,9 @@ tags:
 - etf/jedi
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
+- tier/golden
 - gate/note_convexity
-wiki_state_hash: aabf49bedc022d89acb512707f9535c9ae78a0a424480de82017e9684c75dbf2
+wiki_state_hash: 38cbe7d5441cbfdc443c04221b63d01d6088f5813c5a4c743dcbda2f40693c6b
 ---
 
 # Science Applications International Corporation (SAIC)
@@ -32,7 +32,7 @@ wiki_state_hash: aabf49bedc022d89acb512707f9535c9ae78a0a424480de82017e9684c75dbf
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | EMERGING_EDGE |
+| Tier | GOLDEN |
 | Net Score / Quant Composite | 88.39 / 94.19 |
 | Market Cap | $7.11B (Sweet Spot $2B-$80B: Yes) |
 | Price | 169.67 |
@@ -54,19 +54,19 @@ wiki_state_hash: aabf49bedc022d89acb512707f9535c9ae78a0a424480de82017e9684c75dbf
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: -2, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-03 (days: -4, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: JEDI (1.55%)
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-11-05T00:36Z / NONE |
-| Triage / Kill Risk / Score Adj | N/A / 65% / N/A |
-| 10-K Corpus / Degraded | 14000 chars / No |
+| As-Of / Direction | 2026-12-07 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
+| 10-K Corpus / Degraded | 13257 chars / No |
 | Customer Concentration | 98.0% |
-| Primary Risk | Extreme customer concentration (98% U.S. government) creates a single-point-of-failure structural risk where any budgetary impasse, CR delay, or DoW acquisition strategy shift directly halts revenue generation, a vector not de-risked by backlog evidence in the provided slice. |
-| Tribunal Summary | SAIC is a pure-play proxy for U.S. federal defense and intelligence spending, with 98% of revenue tied to a single customer entity that is currently navigating a complex appropriations landscape including recent shutdowns and CR extensions. The 10-K explicitly flags that the DoW's new Acquisition Transformation Strategy may restructure contract requirements and shift priorities, posing a direct threat to SAIC's legacy service model. While the July 2025 reconciliation package provides near-term funding visibility, the structural dependence on government budget cycles means that any future impas |
+| Primary Risk | No bull traps. Strong balance sheet (Z=3.21), high Piotroski (8/9), margin expansion (8% OCG), sticky gov contracts. Low risk. |
+| Tribunal Summary | Gov spending cuts/CRs are standard sector risks, not specific traps. 98% concentration is structural, not a churn risk. Strong financials and margin growth support CALL thesis. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

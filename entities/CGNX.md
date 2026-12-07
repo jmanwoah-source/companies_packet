@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -26.48
-s5_sv_pct: 48.65
+s5_action: "VETO_SQUEEZE"
+s5_d30: 0.0
+s5_sv_pct: 56.22
 s5_dtc: 2.26
-s5_pc_vol: 0.298
-s5_em_5d_pct: 6.53
-s5_div: 0.403
+s5_pc_vol: 0.838
+s5_em_5d_pct: 6.26
+s5_div: 0.397
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -30,6 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 wiki_state_hash: 5b931458ea5d7d94edc1ed7226496d8ec3bd6ba5df1e38e0026075f0b7ed7a33
 ---
 
@@ -76,16 +78,16 @@ wiki_state_hash: 5b931458ea5d7d94edc1ed7226496d8ec3bd6ba5df1e38e0026075f0b7ed7a3
 | Tribunal Summary | Clean CALL setup. Fortress balance sheet (AltmanZ 10.5) and strong fundamentals (Piotroski 7/9) support thesis. No customer concentration, inventory stall, or dilution risks identified in the 10-K excerpt. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[ZBRA]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -26.48 | 48.65% | 2.26 | 0.2982 | 6.53% | 0.4031 | None |
+| 0.0 | 56.22% | 2.26 | 0.8378 | 6.26% | 0.3967 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $69.80 was 35% above CGNX's $51.63 price on Dec 4 (20 analysts)
+- **[medium] `sentiment_price_divergence`:** CGNX sentiment reads bullish (1.00) while the share price fell 3.2% on Dec 4
+- **[medium] `analyst_target_divergence`:** Analyst mean target $69.80 was 39% above CGNX's recorded price of $49.99 (20 analysts)
 - **[medium] `sentiment_price_divergence`:** CGNX sentiment reads bullish (0.76) while the share price fell 2.4% on Dec 2
-- **[medium] `mention_anomaly`:** CGNX experiencing significant mention volume spike: 21 mentions (2.2σ above its recent baseline)
 <!-- STAGE5_END -->

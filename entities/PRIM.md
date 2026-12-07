@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 25.27
-s5_sv_pct: 41.39
+s5_action: "MONITOR"
+s5_d30: -2.62
+s5_sv_pct: 55.11
 s5_dtc: 2.61
-s5_pc_vol: 0.35
-s5_em_5d_pct: 9.55
-s5_div: null
+s5_pc_vol: 1.0
+s5_em_5d_pct: 9.14
+s5_div: -0.331
 s5_wc_mat: 0.28
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,8 +30,6 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
 wiki_state_hash: 343d1c1c971b8ba3e8e8ae9e63ca9f295196ae1b9d9046d2c0f66075308cb9f0
 ---
@@ -79,18 +77,18 @@ wiki_state_hash: 343d1c1c971b8ba3e8e8ae9e63ca9f295196ae1b9d9046d2c0f66075308cb9f
 | Tribunal Summary | Thesis relies on 2027 realization of deferred 2026 revenue. Regulatory headwinds in renewables create execution risk. Thin options liquidity exacerbates volatility risk. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MTZ]], [[MYRG]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 25.27 | 41.39% | 2.61 | 0.35 | 9.55% | None | 0.28 |
+| -2.62 | 55.11% | 2.61 | 1.0 | 9.14% | -0.3306 | 0.28 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $97.67 was 37% above PRIM's $71.15 price on Dec 4 (15 analysts)
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on PRIM surged to 19% of volume, well above its 20-day avg of 12%
-- **[medium] `analyst_called_it`:** PRIM rose 27.7% over the 5 sessions to Dec 2. Piper Sandler raised its price target to $90 on Sep 9, 76 days before the move began. Of the 4 firms that published a price target on PRIM in the 90 days before the move, 1 had revised upward, 3 had revised downward and 0 left targets unchanged.
+- **[medium] `options_skew_extreme`:** PRIM 25-delta skew flattened to the 1st percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on PRIM surged to 24% of volume, well above its 20-day avg of 12%
+- **[medium] `sentiment_price_divergence`:** PRIM sentiment reads bullish (1.00) while the share price fell 5.4% on Dec 4
 
 ### Active Narratives
 - Primoris Services Corporation Investigated for Securities Fraud *(sent=-1.0)*

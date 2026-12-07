@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -41.79
-s5_sv_pct: 40.3
+s5_d30: -24.07
+s5_sv_pct: 48.27
 s5_dtc: 2.13
-s5_pc_vol: 1.103
-s5_em_5d_pct: 3.99
-s5_div: 0.309
+s5_pc_vol: 1.252
+s5_em_5d_pct: 4.13
+s5_div: 0.075
 s5_wc_mat: 0.136
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/ai_infra
 - etf/dtcr
@@ -66,13 +66,13 @@ wiki_state_hash: 62c813d0852570a5c8e7c5a9d9a568bc8ca687a6a3c84ef41457bee29b251aa
 - Constituent ETFs: DTCR (14.04%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[DLR]], [[GDS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -41.79 | 40.3% | 2.13 | 1.1029 | 3.99% | 0.3091 | 0.136 |
+| -24.07 | 48.27% | 2.13 | 1.2522 | 4.13% | 0.0755 | 0.136 |
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $1234.88 sits 25% above current price $983.30 for EQIX (32 analysts)

@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 8.03
-s5_sv_pct: 53.85
+s5_d30: -4.01
+s5_sv_pct: 27.47
 s5_dtc: 1.78
-s5_pc_vol: 1.39
-s5_em_5d_pct: 8.59
-s5_div: -0.067
+s5_pc_vol: 0.321
+s5_em_5d_pct: 8.73
+s5_div: -0.029
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 2d52ed88868d7b04c57ce178afb9231a599865faba1154b6bc54fecf41ee00e0
+wiki_state_hash: fa4bebe87bea8718b49a01ad7356af37acccb78396423032d25f75fd9a275085
 ---
 
 # nVent Electric plc (NVT)
@@ -62,20 +62,20 @@ wiki_state_hash: 2d52ed88868d7b04c57ce178afb9231a599865faba1154b6bc54fecf41ee00e
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-05 (days: 60, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (2.33%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[FPS]], [[HUBB]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 8.03 | 53.85% | 1.78 | 1.3901 | 8.59% | -0.0667 | None |
+| -4.01 | 27.47% | 1.78 | 0.3214 | 8.73% | -0.0292 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $191.61 was 62% above NVT's $118.15 price on Dec 4 (18 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $189.89 was 69% above NVT's recorded price of $112.09 (18 analysts)
 - **[medium] `sentiment_price_divergence`:** NVT sentiment reads bullish (0.33) while the share price fell 1.7% on Dec 2
 - **[high] `company_kpi_trend`:** NVT: Adjusted EPS from Continuing Operations up 67.0% year over year, Q3 2025 to Q3 2026 (favorable)
 <!-- STAGE5_END -->

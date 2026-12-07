@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -9.54
-s5_sv_pct: 36.73
+s5_d30: 9.54
+s5_sv_pct: 49.68
 s5_dtc: 4.42
-s5_pc_vol: 0.3
-s5_em_5d_pct: 1.38
-s5_div: -0.0
+s5_pc_vol: 2.5
+s5_em_5d_pct: 1.31
+s5_div: -0.127
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 8195d5913d85c0cd2b65a2e954dc4d1a9b4f39bb04c3bbb47a997fc7fbdac16d
+wiki_state_hash: b2af674faa7c110d924e0b3d41fb56cadc44954550a4627d10c79b72b3a42e00
 ---
 
 # Silicon Laboratories Inc. (SLAB)
@@ -62,17 +62,17 @@ wiki_state_hash: 8195d5913d85c0cd2b65a2e954dc4d1a9b4f39bb04c3bbb47a997fc7fbdac16
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.86%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MCHP]], [[ON]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -9.54 | 36.73% | 4.42 | 0.3 | 1.38% | -0.0004 | 0.0 |
+| 9.54 | 49.68% | 4.42 | 2.5 | 1.31% | -0.1268 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `short_interest_spike`:** Short interest in SLAB rose 30% to 2.22M shares (6.8% of float, ~4.4 days to cover)

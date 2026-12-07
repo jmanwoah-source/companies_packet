@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -0.72
-s5_sv_pct: 39.36
+s5_d30: -4.01
+s5_sv_pct: 74.84
 s5_dtc: 2.36
-s5_pc_vol: 0.0
-s5_em_5d_pct: 2.06
-s5_div: 0.214
+s5_pc_vol: 0.929
+s5_em_5d_pct: 1.45
+s5_div: 0.247
 s5_wc_mat: 0.814
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -31,7 +31,7 @@ tags:
 - tier/watchlist
 - gate/note_convexity
 - signal/filing_risk
-wiki_state_hash: f6ad320d5b64bbdc2aed57f8f5db4b35cf19f64998ea6ff1de58312e629a1f7f
+wiki_state_hash: 961d04e604016f99008449dc5b147b89f57865da07b95ca4db3a7306db60f44f
 ---
 
 # Synaptics Incorporated (SYNA)
@@ -63,17 +63,17 @@ wiki_state_hash: f6ad320d5b64bbdc2aed57f8f5db4b35cf19f64998ea6ff1de58312e629a1f7
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-04 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (3.50%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -0.72 | 39.36% | 2.36 | 0.0 | 2.06% | 0.2139 | 0.814 |
+| -4.01 | 74.84% | 2.36 | 0.9286 | 1.45% | 0.2475 | 0.814 |
 
 ### PRO Anomalies
 - **[medium] `options_pc_ratio_extreme`:** SYNA put/call volume ratio fell to the 2nd percentile of its 1-year range (0.00): call activity is unusually dominant relative to this stock's own history.

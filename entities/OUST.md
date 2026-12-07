@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.87
-s5_sv_pct: 66.04
+s5_d30: 0.0
+s5_sv_pct: 55.83
 s5_dtc: 2.02
-s5_pc_vol: 0.208
-s5_em_5d_pct: 13.2
-s5_div: 0.002
+s5_pc_vol: 0.222
+s5_em_5d_pct: 13.4
+s5_div: 0.007
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/watchlist
 - gate/note_low_liq
-wiki_state_hash: 3f6323dfb4fb4070cf543a4df57c3f6cd4913a2b88f79ceb0a1b2ca1b8fc75b7
+wiki_state_hash: 84e48fbfe6cbef4f14427e205bc7347c2057c8b7463c0f2bb2911a33d2800430
 ---
 
 # Ouster, Inc. (OUST)
@@ -53,12 +53,12 @@ wiki_state_hash: 3f6323dfb4fb4070cf543a4df57c3f6cd4913a2b88f79ceb0a1b2ca1b8fc75b
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9419 / 1.3894 / 0.678 |
-| Primary 0.45d Spread / OI / DTE | 53.66% / 0 / 49 |
-| 25d Skew Norm / 5d Delta | 0.0655 / -0.1151 |
-| 25d Call Wing (Spread / OI) | 86.96% / 0.0 |
-| 25d Put Wing (Spread / OI) | 70.00% / 0.0 |
-| Risk Note |  | convexity_gate: spread 53.7%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.8733 / 1.3830 / 0.631 |
+| Primary 0.45d Spread / OI / DTE | 24.49% / 2 / 46 |
+| 25d Skew Norm / 5d Delta | 0.0772 / -0.0324 |
+| 25d Call Wing (Spread / OI) | 91.67% / 0.0 |
+| 25d Put Wing (Spread / OI) | 55.56% / 1.0 |
+| Risk Note |  | convexity_gate: spread 24.5%; OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -76,16 +76,16 @@ wiki_state_hash: 3f6323dfb4fb4070cf543a4df57c3f6cd4913a2b88f79ceb0a1b2ca1b8fc75b
 | Tribunal Summary | Strong balance sheet (AltmanZ 12.13) mitigates distress risk. High cash reserves allow continued operation despite significant losses ($60M net loss, $973M deficit) and high R&D burn ($65M). No immediate solvency threat. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.87 | 66.04% | 2.02 | 0.208 | 13.2% | 0.0017 | None |
+| 0.0 | 55.83% | 2.02 | 0.2218 | 13.4% | 0.0067 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $50.83 was 49% above OUST's $34.11 price on Dec 4 (6 analysts)
+- **[medium] `sentiment_price_divergence`:** OUST sentiment reads bullish (0.20) while the share price fell 6.3% on Dec 6
+- **[medium] `analyst_target_divergence`:** Analyst mean target $50.83 was 61% above OUST's recorded price of $31.49 (6 analysts)
 - **[medium] `sentiment_price_divergence`:** OUST sentiment reads bearish (-0.23) while the share price rose 2.5% on Dec 3
-- **[medium] `sentiment_price_divergence`:** OUST sentiment reads bearish (-0.10) while the share price rose 4.6% on Nov 30
 <!-- STAGE5_END -->

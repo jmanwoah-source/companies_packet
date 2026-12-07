@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -21.34
-s5_sv_pct: 50.81
+s5_d30: -24.08
+s5_sv_pct: 52.04
 s5_dtc: 8.92
-s5_pc_vol: 0.341
-s5_em_5d_pct: 6.67
-s5_div: 0.324
+s5_pc_vol: 0.599
+s5_em_5d_pct: 5.71
+s5_div: null
 s5_wc_mat: 0.986
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -68,16 +68,16 @@ wiki_state_hash: 3ec45fb6a4252cae4ba756352ef8d3395602da51a0c757ffe1623ca18348f07
 - Constituent ETFs: QTUM (1.58%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -21.34 | 50.81% | 8.92 | 0.3405 | 6.67% | 0.3241 | 0.986 |
+| -24.08 | 52.04% | 8.92 | 0.5992 | 5.71% | None | 0.986 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $97.00 was 38% above RDNT's $70.20 price on Dec 4 (8 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $97.00 was 33% above RDNT's recorded price of $72.60 (8 analysts)
 - **[medium] `volume_spike_anomaly`:** RDNT shows unusual volume spike: 1.30M vs 616.49K average (2.1x normal), indicating increased interest or potential news catalyst
 - **[medium] `options_skew_extreme`:** RDNT 25-delta skew flattened to the 3rd percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
 

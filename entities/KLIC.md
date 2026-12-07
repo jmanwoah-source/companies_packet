@@ -14,25 +14,24 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 32.11
-s5_sv_pct: 41.36
+s5_action: "MONITOR"
+s5_d30: -7.4
+s5_sv_pct: 30.28
 s5_dtc: 2.86
-s5_pc_vol: 0.814
-s5_em_5d_pct: 8.59
-s5_div: 0.1
+s5_pc_vol: 0.542
+s5_em_5d_pct: 9.83
+s5_div: -0.108
 s5_wc_mat: 0.721
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/filing_risk
-wiki_state_hash: 4afaa15725e742fddffc9edd73cd7194a98a4c32f518c0c06d648ee42d6b221a
+- signal/skew_extreme
+wiki_state_hash: 670458377741f4862a22cf1b880cb374783d69f8dbdcc44354cade1c3e536422
 ---
 
 # Kulicke and Soffa Industries, Inc. (KLIC)
@@ -64,22 +63,22 @@ wiki_state_hash: 4afaa15725e742fddffc9edd73cd7194a98a4c32f518c0c06d648ee42d6b221
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-18 (days: -17, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[COHU]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 32.11 | 41.36% | 2.86 | 0.8143 | 8.59% | 0.1 | 0.721 |
+| -7.4 | 30.28% | 2.86 | 0.5417 | 9.83% | -0.1077 | 0.721 |
 
 ### PRO Anomalies
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on KLIC surged to 20% of volume, well above its 20-day avg of 13%
-- **[medium] `price_sentiment_divergence`:** KLIC price up 3.2% with lower than average volume (684.24K vs 867.59K average, 0.8x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** KLIC price down 2.3% with lower than average volume (432.03K vs 850.92K average, 0.5x), weak move that may not be sustainable
+- **[medium] `options_skew_extreme`:** KLIC 25-delta skew flattened to the 3rd percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
+- **[medium] `sentiment_price_divergence`:** KLIC sentiment reads bullish (1.00) while the share price fell 6.8% on Dec 4
+- **[medium] `analyst_target_divergence`:** Analyst mean target $77.00 was 27% above KLIC's recorded price of $60.39 (3 analysts)
 
 ### SEC Item 1A Risk Diff (10-K 2026-11-19, mat=0.721)
 - [MODIFIED] The threat of terrorism or acts of war, risks and rumors of war, escalation and civil disturbances, including the geopolitical tensions in the Middle East and Eastern Europe, increases the uncertainty

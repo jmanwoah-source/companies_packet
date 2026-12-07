@@ -15,22 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -5.53
-s5_sv_pct: 45.0
+s5_d30: 6.22
+s5_sv_pct: 60.8
 s5_dtc: 2.67
-s5_pc_vol: 0.198
-s5_em_5d_pct: 10.45
-s5_div: 0.213
+s5_pc_vol: 0.565
+s5_em_5d_pct: 10.58
+s5_div: 0.074
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_low_liq
-- signal/sympathy_lag
-wiki_state_hash: 892d370135f7447014319e32d521c433921da7b3c81a486bf718a9baf3a7a86b
+wiki_state_hash: d8354b5672fe1fc017f1aa4f1c4edec0d585a18d692cbe4977115f49ad5cc767
 ---
 
 # Amkor Technology, Inc. (AMKR)
@@ -53,12 +52,12 @@ wiki_state_hash: 892d370135f7447014319e32d521c433921da7b3c81a486bf718a9baf3a7a86
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7317 / 1.1980 / 0.611 |
-| Primary 0.45d Spread / OI / DTE | 43.14% / 0 / 49 |
-| 25d Skew Norm / 5d Delta | 0.0865 / -0.1837 |
-| 25d Call Wing (Spread / OI) | 29.79% / 0.0 |
-| 25d Put Wing (Spread / OI) | 82.35% / 0.0 |
-| Risk Note |  | convexity_gate: spread 43.1%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7607 / 1.1053 / 0.688 |
+| Primary 0.45d Spread / OI / DTE | 64.00% / 12 / 46 |
+| 25d Skew Norm / 5d Delta | 0.0619 / -0.1279 |
+| 25d Call Wing (Spread / OI) | 90.91% / 1.0 |
+| 25d Put Wing (Spread / OI) | 76.36% / 0.0 |
+| Risk Note |  | convexity_gate: spread 64.0%; OI 12 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -76,17 +75,16 @@ wiki_state_hash: 892d370135f7447014319e32d521c433921da7b3c81a486bf718a9baf3a7a86
 | Tribunal Summary | Amkor is a capital-intensive OSAT with no backlog, meaning its revenue is entirely spot-market and subject to immediate cyclical volatility. The 2025 print shows a classic operating leverage failure: revenue grew only 6.2%, but gross margin compressed 80 bps to 14.0% due to rising overhead and compensation costs, indicating that the company is buying growth with margin rather than scaling efficiently. With a high fixed-cost base and no contractual demand visibility (backlog), any slight dip in semiconductor demand will trigger a severe earnings cliff. The thesis relies on 'technology leadershi |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ASX]], [[INTC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -5.53 | 45.0% | 2.67 | 0.1981 | 10.45% | 0.2134 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[ASX]]
+| 6.22 | 60.8% | 2.67 | 0.5646 | 10.58% | 0.0737 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $64.60 was 78% above AMKR's $36.24 price on Dec 4 (10 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $64.60 was 93% above AMKR's recorded price of $33.31 (10 analysts)
 - **[medium] `sentiment_price_divergence`:** AMKR sentiment reads bearish (-0.50) while the share price rose 4.5% on Dec 3
 - **[medium] `options_oi_wall_concentration`:** AMKR has a large put open-interest wall at the $25 strike for 2026-12-18: 19,967 contracts, 27% of all put open interest. Large walls often act as reference levels into expiry.
 <!-- STAGE5_END -->

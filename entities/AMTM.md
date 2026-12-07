@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-wiki_state_hash: 2853c75139a002f33b8eacc3a5774c57b7b75434c9ecfc69fb0c51f2f7c18c8d
+wiki_state_hash: 762a20aef4b64ec12f6fb60c0a2a51e4092f7054c293f50f44574d2cadb20be7
 ---
 
 # Amentum Holdings, Inc. (AMTM)
@@ -54,7 +54,7 @@ wiki_state_hash: 2853c75139a002f33b8eacc3a5774c57b7b75434c9ecfc69fb0c51f2f7c18c8
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -12, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-11-23 (days: -14, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: SHLD (0.84%)
 
 ## Adversarial Red Team

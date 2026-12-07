@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 23.83
-s5_sv_pct: 45.21
+s5_action: "MONITOR"
+s5_d30: -4.01
+s5_sv_pct: 49.73
 s5_dtc: 9.09
-s5_pc_vol: 1.252
-s5_em_5d_pct: 11.75
-s5_div: 0.028
+s5_pc_vol: 0.369
+s5_em_5d_pct: 7.42
+s5_div: -0.116
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/ai_infra
 - etf/robo
@@ -30,9 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
-wiki_state_hash: 5d8884a8058cd1149fbc829265f6479d1d2d648eb6276c7f1f3c9d5c2ab73799
+wiki_state_hash: 4b37888143756cd0616bef20918deaea9de4d8da17a56374f690a7a573efe0d5
 ---
 
 # Samsara Inc. (IOT)
@@ -55,29 +53,29 @@ wiki_state_hash: 5d8884a8058cd1149fbc829265f6479d1d2d648eb6276c7f1f3c9d5c2ab7379
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4943 / 0.3845 / 1.285 |
-| Primary 0.45d Spread / OI / DTE | 61.05% / 0 / 49 |
-| 25d Skew Norm / 5d Delta | 0.2171 / 0.0786 |
-| 25d Call Wing (Spread / OI) | 94.34% / 0.0 |
-| 25d Put Wing (Spread / OI) | 193.85% / 0.0 |
-| Risk Note |  | convexity_gate: spread 61.1%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5202 / 0.3595 / 1.447 |
+| Primary 0.45d Spread / OI / DTE | 50.00% / 0 / 46 |
+| 25d Skew Norm / 5d Delta | 0.3458 / 0.4695 |
+| 25d Call Wing (Spread / OI) | 100.00% / 138.0 |
+| 25d Put Wing (Spread / OI) | 126.76% / 0.0 |
+| Risk Note |  | convexity_gate: spread 50.0%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: -2, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-03 (days: -4, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: ROBO (1.53%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 23.83 | 45.21% | 9.09 | 1.2519 | 11.75% | 0.0283 | None |
+| -4.01 | 49.73% | 9.09 | 0.3692 | 7.42% | -0.1164 | None |
 
 ### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** IOT sentiment reads bullish (0.50) while the share price fell 0.9% on Dec 6
+- **[medium] `volume_spike_anomaly`:** IOT shows unusual volume spike: 12.72M vs 4.94M average (2.6x normal), indicating increased interest or potential news catalyst
 - **[high] `mention_anomaly`:** IOT experiencing extreme mention volume spike: 50 mentions (4.2σ above its recent baseline)
-- **[high] `mentions_3std_deviation`:** IOT Mentions is significantly above, 7.0 standard deviations above baseline (current: 50.00, baseline: 8.17)
-- **[medium] `options_oi_wall_concentration`:** IOT has a large call open-interest wall at the $45 strike for 2027-01-15: 14,377 contracts, 15% of all call open interest. Large walls often act as reference levels into expiry.
 <!-- STAGE5_END -->

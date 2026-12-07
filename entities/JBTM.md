@@ -16,13 +16,13 @@ pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: -4.01
-s5_sv_pct: 80.19
+s5_sv_pct: 77.62
 s5_dtc: 6.02
-s5_pc_vol: null
-s5_em_5d_pct: 3.85
+s5_pc_vol: 0.0
+s5_em_5d_pct: 4.47
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -77,16 +77,16 @@ wiki_state_hash: b5aa51cd01d5f52ce561112caa7298db0c5eb89819d6b43a027650659db92d9
 | Tribunal Summary | Thesis relies on 2028 margin target, but near-term CPG weakness and tariff-driven supply chain distractions create execution risk. Low liquidity and thin short wing amplify downside if guidance slips. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 80.19% | 6.02 | None | 3.85% | None | 0.0 |
+| -4.01 | 77.62% | 6.02 | 0.0 | 4.47% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $160.13 was 28% above JBTM's $124.99 price on Dec 4 (8 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $160.13 was 26% above JBTM's recorded price of $126.96 (8 analysts)
 - **[medium] `sentiment_price_divergence`:** JBTM sentiment reads bullish (0.50) while the share price fell 0.5% on Dec 2
 - **[medium] `options_skew_extreme`:** JBTM 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
 

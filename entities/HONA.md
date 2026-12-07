@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 17.43
-s5_sv_pct: 57.71
+s5_d30: 14.45
+s5_sv_pct: 49.63
 s5_dtc: 2.8
-s5_pc_vol: 0.189
-s5_em_5d_pct: 5.23
-s5_div: -0.017
+s5_pc_vol: 1.062
+s5_em_5d_pct: 5.43
+s5_div: -0.003
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/defense
 - etf/qtum
@@ -69,16 +69,16 @@ wiki_state_hash: 51dc319f79457498b4b333d1872ba0e8c4efa7a045b187f6fdd648dd5f11f86
 - Constituent ETFs: QTUM (0.55%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 17.43 | 57.71% | 2.8 | 0.1888 | 5.23% | -0.017 | 0.0 |
+| 14.45 | 49.63% | 2.8 | 1.0615 | 5.43% | -0.0032 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `options_oi_wall_concentration`:** HONA has a large call open-interest wall at the $210 strike for 2026-12-18: 19,889 contracts, 19% of all call open interest. Large walls often act as reference levels into expiry.
+- **[medium] `sentiment_price_divergence`:** HONA sentiment reads bearish (-1.00) while the share price rose 0.5% on Dec 6
+- **[medium] `options_oi_wall_concentration`:** HONA has a large call open-interest wall at the $210 strike for 2026-12-18: 19,940 contracts, 19% of all call open interest. Large walls often act as reference levels into expiry.
 - **[medium] `sentiment_price_divergence`:** HONA sentiment reads bullish (0.50) while the share price fell 2.3% on Dec 2
-- **[medium] `options_pc_ratio_extreme`:** HONA put/call volume ratio fell to the 4th percentile of its 1-year range (0.04): call activity is unusually dominant relative to this stock's own history.
 <!-- STAGE5_END -->

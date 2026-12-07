@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -32.14
-s5_sv_pct: 44.21
+s5_d30: -11.51
+s5_sv_pct: 40.64
 s5_dtc: 2.74
-s5_pc_vol: 1.628
-s5_em_5d_pct: 8.32
-s5_div: -0.021
+s5_pc_vol: 4.466
+s5_em_5d_pct: 9.07
+s5_div: 0.061
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -66,16 +66,16 @@ wiki_state_hash: 2deba8bfe0d93d7f35fbc6819551455098a5f7b98821aa4859431e94dcd7920
 - Constituent ETFs: QTUM (0.93%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[AEIS]], [[ENTG]], [[Q]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -32.14 | 44.21% | 2.74 | 1.6279 | 8.32% | -0.0209 | None |
+| -11.51 | 40.64% | 2.74 | 4.4661 | 9.07% | 0.0607 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $337.71 was 51% above MKSI's $223.27 price on Dec 4 (14 analysts)
+- **[medium] `sentiment_price_divergence`:** MKSI sentiment reads bullish (0.33) while the share price fell 4.7% on Dec 6
+- **[medium] `analyst_target_divergence`:** Analyst mean target $337.71 was 61% above MKSI's recorded price of $208.82 (14 analysts)
 - **[medium] `mention_anomaly`:** MKSI experiencing significant mention volume spike: 30 mentions (2.0σ above its recent baseline)
-- **[medium] `price_sentiment_divergence`:** MKSI price up 6.0% with lower than average volume (1.24M vs 1.57M average, 0.8x), weak move that may not be sustainable
 <!-- STAGE5_END -->

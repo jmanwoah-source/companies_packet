@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -4.01
-s5_sv_pct: 66.08
+s5_action: "VETO_SQUEEZE"
+s5_d30: 0.0
+s5_sv_pct: 75.88
 s5_dtc: 2.72
-s5_pc_vol: 4.759
-s5_em_5d_pct: 4.47
-s5_div: 0.656
+s5_pc_vol: 0.391
+s5_em_5d_pct: 4.26
+s5_div: 0.564
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/defense
 - etf/shld
@@ -30,8 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
 - gate/note_convexity
-- signal/sympathy_lag
-wiki_state_hash: 68d82bf8c243f8ba99a51e1faf230f7035bf3a8a6f2babeb3a5c0bfd063b0312
+- action/veto_squeeze
+- signal/squeeze_veto
+- signal/retail_crowded
+wiki_state_hash: 6630402e25fd78d7e698dd84932d00e7c0be2573896df6bee877bea81c44016d
 ---
 
 # Huntington Ingalls Industries, Inc. (HII)
@@ -63,7 +65,7 @@ wiki_state_hash: 68d82bf8c243f8ba99a51e1faf230f7035bf3a8a6f2babeb3a5c0bfd063b031
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-04 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (2.05%)
 
 ## Adversarial Red Team
@@ -78,19 +80,18 @@ wiki_state_hash: 68d82bf8c243f8ba99a51e1faf230f7035bf3a8a6f2babeb3a5c0bfd063b031
 | Tribunal Summary | Thesis holds. Defense prime with 100% gov revenue is standard. Key risk is political budget cuts, not operational. Q3 results beat, guidance raised, margins improving. AltmanZ 2.94 is safe. Thin short wing is a liquidity risk, not a fundamental kill. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-07)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[GD]], [[LMT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 66.08% | 2.72 | 4.7586 | 4.47% | 0.6563 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[LMT]]
+| 0.0 | 75.88% | 2.72 | 0.3913 | 4.26% | 0.5639 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on HII surged to 34% of volume, well above its 20-day avg of 22%
 - **[medium] `options_pc_ratio_extreme`:** HII put/call volume ratio reached the 98th percentile of its 1-year range (4.76): put activity is unusually heavy relative to this stock's own history.
 - **[medium] `volume_drop_anomaly`:** HII shows unusual volume drop: 165.33K vs 374.16K average (0.4x normal), indicating decreased interest or consolidation phase
-- **[high] `company_kpi_trend`:** HII: Total Backlog up 54.7% year over year, Q3 2025 to Q3 2026 (favorable)
 
 ### Active Narratives
 - Vanguard Discloses Multi-Billion Dollar Stake in Several Large-Cap Stocks *(sent=0.0)*

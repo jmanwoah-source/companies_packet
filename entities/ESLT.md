@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: b66a1ea0c38e97b41a1f6bce6e9481214c80010caa45b7f806e8d344a32c5a28
+wiki_state_hash: b63015d540cdc222d40703c534b42e641449c1d798102c1e523d5fe9a77e7c86
 ---
 
 # Elbit Systems Ltd. (ESLT)
@@ -54,7 +54,7 @@ wiki_state_hash: b66a1ea0c38e97b41a1f6bce6e9481214c80010caa45b7f806e8d344a32c5a2
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-17 (days: -18, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-17 (days: -20, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (0.68%)
 
 <!-- STAGE5_START -->

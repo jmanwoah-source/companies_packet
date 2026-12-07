@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 24.34
-s5_sv_pct: 76.58
+s5_d30: 13.56
+s5_sv_pct: 77.51
 s5_dtc: 4.54
-s5_pc_vol: 0.32
-s5_em_5d_pct: 6.94
-s5_div: -0.134
+s5_pc_vol: 0.172
+s5_em_5d_pct: 7.36
+s5_div: -0.087
 s5_wc_mat: 0.714
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -34,7 +34,7 @@ tags:
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: fa98304d2202c09dece705bffb27624d6fd22f0d4a1e71d3bd872b95db9b3a2f
+wiki_state_hash: 919ca4143fe3b93de5caf69a46a1982f60c9e66d5d736d46aff0bf2aef711353
 ---
 
 # Skyworks Solutions, Inc. (SWKS)
@@ -66,17 +66,17 @@ wiki_state_hash: fa98304d2202c09dece705bffb27624d6fd22f0d4a1e71d3bd872b95db9b3a2
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (3.03%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[CRUS]], [[MTSI]], [[QCOM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 24.34 | 76.58% | 4.54 | 0.3199 | 6.94% | -0.1339 | 0.714 |
+| 13.56 | 77.51% | 4.54 | 0.1721 | 7.36% | -0.0871 | 0.714 |
 
 ### PRO Anomalies
 - **[medium] `sentiment_price_divergence`:** SWKS sentiment reads bearish (-0.33) while the share price rose 6.0% on Dec 3

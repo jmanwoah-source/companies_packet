@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -18.22
-s5_sv_pct: 65.36
+s5_d30: 4.01
+s5_sv_pct: 56.41
 s5_dtc: 2.19
-s5_pc_vol: 0.723
-s5_em_5d_pct: 4.47
-s5_div: 0.356
+s5_pc_vol: 0.569
+s5_em_5d_pct: 4.33
+s5_div: 0.194
 s5_wc_mat: 0.0
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/ai_infra
 - etf/dtcr
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 76b4849d889ef26645152f229302311dcf219a9cbbe6bd07dcc6773186f4313a
+wiki_state_hash: 65d2cb4170f49efee50ac1a86a018548f19057574a8eef83fc519d7282cd3676
 ---
 
 # Crown Castle Inc. (CCI)
@@ -63,17 +63,17 @@ wiki_state_hash: 76b4849d889ef26645152f229302311dcf219a9cbbe6bd07dcc6773186f4313
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: DTCR (11.04%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[AMT]], [[SBAC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -18.22 | 65.36% | 2.19 | 0.7225 | 4.47% | 0.3565 | 0.0 |
+| 4.01 | 56.41% | 2.19 | 0.5694 | 4.33% | 0.1944 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `options_oi_wall_concentration`:** CCI has a large call open-interest wall at the $85 strike for 2027-01-15: 15,516 contracts, 34% of all call open interest. Large walls often act as reference levels into expiry.

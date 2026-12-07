@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -15.17
-s5_sv_pct: 39.35
+s5_d30: -4.01
+s5_sv_pct: 58.91
 s5_dtc: 2.91
-s5_pc_vol: 0.474
-s5_em_5d_pct: 4.4
+s5_pc_vol: 0.156
+s5_em_5d_pct: 4.47
 s5_div: null
 s5_wc_mat: 0.471
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/ai_infra
 - etf/dtcr
@@ -68,13 +68,13 @@ wiki_state_hash: cbf8dd61d99b25629cac8b1c4da0441408566ba971cc67fe33538de6f265681
 - Constituent ETFs: DTCR (4.92%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[AMT]], [[CCI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -15.17 | 39.35% | 2.91 | 0.4737 | 4.4% | None | 0.471 |
+| -4.01 | 58.91% | 2.91 | 0.1558 | 4.47% | None | 0.471 |
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $222.19 was 27% above SBAC's $173.75 price on Dec 4 (21 analysts)

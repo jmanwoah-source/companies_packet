@@ -16,13 +16,13 @@ pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: 0.0
-s5_sv_pct: 34.25
+s5_sv_pct: 46.89
 s5_dtc: 1.4
-s5_pc_vol: 1.657
+s5_pc_vol: 0.704
 s5_em_5d_pct: 6.67
 s5_div: 0.0
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -66,16 +66,16 @@ wiki_state_hash: a72de52aa8ebca0a651e87f4f60ac3bea2a384c0aa89196b991abdf76fd13f5
 - Constituent ETFs: GRID (0.08%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 34.25% | 1.4 | 1.6565 | 6.67% | 0.0 | None |
+| 0.0 | 46.89% | 1.4 | 0.7037 | 6.67% | 0.0 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $419.36 was 25% above WCC's $334.26 price on Dec 4 (11 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $419.36 was 29% above WCC's recorded price of $323.06 (11 analysts)
 - **[high] `company_kpi_trend`:** WCC: Adjusted EBITDA up 32.7% year over year, Q3 2025 to Q3 2026 (favorable)
 - **[high] `company_kpi_trend`:** WCC: Adjusted Earnings per Diluted Share up 47.2% year over year, Q3 2025 to Q3 2026 (favorable)
 <!-- STAGE5_END -->

@@ -3,8 +3,8 @@ ticker: WOLF
 name: "Wolfspeed Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: MIRAGE_SHORT
-net_score: -76.62
-quant_composite_score: 11.69
+net_score: -79.77
+quant_composite_score: 10.12
 market_cap: 1098428499.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "CLEAN_SHORT"
-s5_d30: -22.4
-s5_sv_pct: 38.23
+s5_d30: -3.32
+s5_sv_pct: 46.17
 s5_dtc: 9.72
-s5_pc_vol: 0.222
-s5_em_5d_pct: 13.88
-s5_div: 0.269
+s5_pc_vol: 0.787
+s5_em_5d_pct: 13.95
+s5_div: -0.155
 s5_wc_mat: null
-s5_updated: "2026-12-04"
+s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,7 +30,7 @@ tags:
 - tier/mirage_short
 - gate/note_low_liq
 - action/clean_short
-wiki_state_hash: d574a510a01c5db1ec2061413ac5d95e6e4af1026c52e56c2f471efa0fd558b3
+wiki_state_hash: 4bbbc35723c55b74da41c8439b84360b0094f01a5519d55d579f0d3383f330f4
 ---
 
 # Wolfspeed Inc. (WOLF)
@@ -41,28 +41,28 @@ wiki_state_hash: d574a510a01c5db1ec2061413ac5d95e6e4af1026c52e56c2f471efa0fd558b
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -76.62 / 11.69 |
+| Net Score / Quant Composite | -79.77 / 10.12 |
 | Market Cap | $1.10B (Sweet Spot $2B-$80B: No) |
 | Price | 20.50 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.170 / 1.029 |
+| Bull / Bear Edge | 0.101 / 1.029 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9798 / 1.3299 / 0.737 |
-| Primary 0.45d Spread / OI / DTE | 54.46% / 0 / 49 |
-| 25d Skew Norm / 5d Delta | -0.0059 / -0.1168 |
-| 25d Call Wing (Spread / OI) | 82.00% / 0.0 |
-| 25d Put Wing (Spread / OI) | 64.12% / 0.0 |
-| Risk Note |  | convexity_gate: spread 54.5%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.9982 / 1.3032 / 0.766 |
+| Primary 0.45d Spread / OI / DTE | 24.16% / 0 / 46 |
+| 25d Skew Norm / 5d Delta | 0.0407 / -0.0112 |
+| 25d Call Wing (Spread / OI) | 54.34% / 0.0 |
+| 25d Put Wing (Spread / OI) | 31.97% / 0.0 |
+| Risk Note |  | convexity_gate: spread 24.2%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (0.80%)
 
 ## Adversarial Red Team
@@ -76,13 +76,13 @@ wiki_state_hash: d574a510a01c5db1ec2061413ac5d95e6e4af1026c52e56c2f471efa0fd558b
 | Tribunal Summary | PUT thesis supported by AltmanZ 0.36 and margin pressure, but thesis_kill_prob rises due to post-Ch11 restructuring floor and $1.5B government loan commitment which mitigates bankruptcy risk. Stock is a 'zombie' with state backing, not a free-fall. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-04)
+## Stage 5: Live Signal Telemetry (2026-12-07)
 - **Action:** `CLEAN_SHORT` | **Signal Hubs:** [[HUB_SIGNAL_CLEAN_SHORT]]
 - **Sympathy Peers:** [[NVTS]], [[ON]], [[STM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -22.4 | 38.23% | 9.72 | 0.2217 | 13.88% | 0.2687 | None |
+| -3.32 | 46.17% | 9.72 | 0.7874 | 13.95% | -0.155 | None |
 
 ### PRO Anomalies
 - **[medium] `analyst_called_it`:** WOLF rose 23.3% over the 5 sessions to Dec 3. Christopher Rolland at Susquehanna raised its price target to $25 on Oct 21, 35 days before the move began. Of the 1 firm that published a price target on WOLF in the 90 days before the move, 1 had revised upward, 0 had revised downward and 0 left targets unchanged.
