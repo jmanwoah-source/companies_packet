@@ -2,16 +2,16 @@
 ticker: NTAP
 name: "NetApp, Inc."
 pillar: AI_INFRA
-tier: EMERGING_EDGE
-net_score: 39.42
-quant_composite_score: 69.71
+tier: NEUTRAL
+net_score: 21.61
+quant_composite_score: 60.8
 market_cap: 33699032777.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
@@ -27,11 +27,11 @@ tags:
 - pillar/ai_infra
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
+- tier/neutral
+- gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 0fa4fe2caf940df5a91bbb13379deffd0213bb3ddbab101dcba5fa7848a7c61a
+wiki_state_hash: c17929079bfa80f6d022bc2b1d6bbb80b679f9b56a38ff9d2632ac45f5bb3c29
 ---
 
 # NetApp, Inc. (NTAP)
@@ -41,25 +41,25 @@ wiki_state_hash: 0fa4fe2caf940df5a91bbb13379deffd0213bb3ddbab101dcba5fa7848a7c61
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 39.42 / 69.71 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 21.61 / 60.80 |
 | Market Cap | $33.70B (Sweet Spot $2B-$80B: Yes) |
 | Price | 172.42 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.770 / 0.416 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.814 / 0.628 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5104 / 0.6770 / 0.754 |
+| Primary 0.45d Spread / OI / DTE | 35.29% / 449 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1865 / 0.1447 |
+| 25d Call Wing (Spread / OI) | 53.16% / 175.0 |
+| 25d Put Wing (Spread / OI) | 48.65% / 51.0 |
+| Risk Note |  | convexity_gate: spread 35.3% |
 
 ## Catalyst & Constituent ETFs
 

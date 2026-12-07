@@ -2,9 +2,9 @@
 ticker: CIEN
 name: "Ciena Corporation"
 pillar: AI_INFRA
-tier: EMERGING_EDGE
-net_score: 64.71
-quant_composite_score: 82.36
+tier: NEUTRAL
+net_score: 78.48
+quant_composite_score: 89.24
 market_cap: 39424188035.0
 execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
@@ -27,10 +27,10 @@ tags:
 - pillar/ai_infra
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
+- tier/neutral
 - gate/note_earnings
 - signal/skew_extreme
-wiki_state_hash: 3706884cf010f734198d9104abe9816a96cf1ab19edf769e36858abf7a50a311
+wiki_state_hash: 127afc96f5cb1aa7ff2aa69e2421a46d74aaf13999bbe2c0aa9f25654f7c5832
 ---
 
 # Ciena Corporation (CIEN)
@@ -40,25 +40,25 @@ wiki_state_hash: 3706884cf010f734198d9104abe9816a96cf1ab19edf769e36858abf7a50a31
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 64.71 / 82.36 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 78.48 / 89.24 |
 | Market Cap | $39.42B (Sweet Spot $2B-$80B: Yes) |
 | Price | 278.01 |
 | Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.000 / 0.346 |
+| Bull / Bear Edge | 1.139 / 0.239 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8917 / 1.0646 / 0.838 |
-| Primary 0.45d Spread / OI / DTE | 64.00% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0694 / 0.0887 |
-| 25d Call Wing (Spread / OI) | 127.93% / 0.0 |
-| 25d Put Wing (Spread / OI) | 54.12% / 0.0 |
-| Risk Note |  | convexity_gate: spread 64.0%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.9388 / 1.0482 / 0.896 |
+| Primary 0.45d Spread / OI / DTE | 37.30% / 366 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0639 / 0.0832 |
+| 25d Call Wing (Spread / OI) | 85.71% / 172.0 |
+| 25d Put Wing (Spread / OI) | 66.67% / 413.0 |
+| Risk Note |  | convexity_gate: spread 37.3% |
 
 ## Catalyst & Constituent ETFs
 

@@ -2,9 +2,9 @@
 ticker: SMTC
 name: "Semtech Corporation"
 pillar: SEMI_SUBSYSTEMS
-tier: EMERGING_EDGE
-net_score: 67.13
-quant_composite_score: 83.56
+tier: NEUTRAL
+net_score: 53.21
+quant_composite_score: 76.6
 market_cap: 9880624560.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -28,12 +28,12 @@ tags:
 - etf/xsd
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
+- tier/neutral
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 6bda109dbdfbe5dba90f7e674fa77e0d51ff4aa2450d59a152f5967f9f441c1c
+wiki_state_hash: 554a40b87485b533222938198ff658607289783eceb68dfae7f93ff3624085da
 ---
 
 # Semtech Corporation (SMTC)
@@ -43,25 +43,25 @@ wiki_state_hash: 6bda109dbdfbe5dba90f7e674fa77e0d51ff4aa2450d59a152f5967f9f441c1
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 67.13 / 83.56 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 53.21 / 76.60 |
 | Market Cap | $9.88B (Sweet Spot $2B-$80B: Yes) |
 | Price | 105.37 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.093 / 0.402 |
+| Bull / Bear Edge | 0.957 / 0.453 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8611 / 1.4695 / 0.586 |
-| Primary 0.45d Spread / OI / DTE | 23.20% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1316 / 0.0511 |
-| 25d Call Wing (Spread / OI) | 55.56% / 0.0 |
-| 25d Put Wing (Spread / OI) | 30.63% / 0.0 |
-| Risk Note |  | convexity_gate: spread 23.2%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.8728 / 1.3950 / 0.626 |
+| Primary 0.45d Spread / OI / DTE | 24.39% / 74 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0729 / -0.0076 |
+| 25d Call Wing (Spread / OI) | 40.96% / 105.0 |
+| 25d Put Wing (Spread / OI) | 12.31% / 709.0 |
+| Risk Note |  | convexity_gate: spread 24.4%; OI 74 < 100 |
 
 ## Catalyst & Constituent ETFs
 

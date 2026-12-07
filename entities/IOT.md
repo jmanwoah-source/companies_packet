@@ -2,15 +2,15 @@
 ticker: IOT
 name: "Samsara Inc."
 pillar: AI_INFRA
-tier: EMERGING_EDGE
-net_score: 56.21
-quant_composite_score: 78.1
+tier: NEUTRAL
+net_score: 63.19
+quant_composite_score: 81.59
 market_cap: 25192734715.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -28,9 +28,10 @@ tags:
 - etf/robo
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_low_liq
-wiki_state_hash: 4b37888143756cd0616bef20918deaea9de4d8da17a56374f690a7a573efe0d5
+- tier/neutral
+- gate/approved
+- liquidity/normal
+wiki_state_hash: 63512747022011624bc4ad021c22554857d92282ea18c2cf0b1c8819b76ac73b
 ---
 
 # Samsara Inc. (IOT)
@@ -40,25 +41,24 @@ wiki_state_hash: 4b37888143756cd0616bef20918deaea9de4d8da17a56374f690a7a573efe0d
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 56.21 / 78.10 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 63.19 / 81.59 |
 | Market Cap | $25.19B (Sweet Spot $2B-$80B: Yes) |
 | Price | 43.02 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.737 / 0.196 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.781 / 0.148 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.5202 / 0.3595 / 1.447 |
-| Primary 0.45d Spread / OI / DTE | 50.00% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.3458 / 0.4695 |
-| 25d Call Wing (Spread / OI) | 100.00% / 138.0 |
-| 25d Put Wing (Spread / OI) | 126.76% / 0.0 |
-| Risk Note |  | convexity_gate: spread 50.0%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.5261 / 0.3751 / 1.403 |
+| Primary 0.45d Spread / OI / DTE | 9.71% / 1150 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0703 / 0.1940 |
+| 25d Call Wing (Spread / OI) | 142.86% / 766.0 |
+| 25d Put Wing (Spread / OI) | 105.88% / 567.0 |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,15 +3,15 @@ ticker: SNOW
 name: "Snowflake Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -56.09
-quant_composite_score: 21.95
+net_score: -62.65
+quant_composite_score: 18.67
 market_cap: 103437432000.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "TIGHT"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
@@ -28,11 +28,12 @@ tags:
 - etf/qtum
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/tight
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 6b211ed4615c5af677ea9a35824672c1cad58345cb5349c72135ea832f1da72d
+wiki_state_hash: daea32c2aa676ef00afe30b0917023cd2f1de535f761d4727c43cfb6935670aa
 ---
 
 # Snowflake Inc. (SNOW)
@@ -43,24 +44,23 @@ wiki_state_hash: 6b211ed4615c5af677ea9a35824672c1cad58345cb5349c72135ea832f1da72
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -56.09 / 21.95 |
+| Net Score / Quant Composite | -62.65 / 18.67 |
 | Market Cap | $103.44B (Sweet Spot $2B-$80B: No) |
 | Price | 293.19 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.239 / 0.779 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.192 / 0.817 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.5427 / 0.5576 / 0.973 |
-| Primary 0.45d Spread / OI / DTE | 20.91% / 3 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1087 / 0.1371 |
-| 25d Call Wing (Spread / OI) | 17.94% / 6.0 |
-| 25d Put Wing (Spread / OI) | 27.75% / 0.0 |
-| Risk Note |  | convexity_gate: spread 20.9%; OI 3 < 100 |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.5481 / 0.5759 / 0.952 |
+| Primary 0.45d Spread / OI / DTE | 5.76% / 1400 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1164 / 0.1448 |
+| 25d Call Wing (Spread / OI) | 8.81% / 2563.0 |
+| 25d Put Wing (Spread / OI) | 5.10% / 6042.0 |
 
 ## Catalyst & Constituent ETFs
 

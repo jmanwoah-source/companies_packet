@@ -2,16 +2,16 @@
 ticker: MXL
 name: "MaxLinear, Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: EMERGING_EDGE
-net_score: 37.36
-quant_composite_score: 68.68
+tier: NEUTRAL
+net_score: 56.4
+quant_composite_score: 78.2
 market_cap: 4222400000.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,10 +28,11 @@ tags:
 - etf/xsd
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
+- tier/neutral
+- gate/approved
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 1541f6430af11b07d3660b779ea1dd38173365ca3a9b93b9ae566af1504acfed
+wiki_state_hash: 7cd313ca0ad45a2bb49ced5a283cf8e2a40eea9434d8b72623321478964070b5
 ---
 
 # MaxLinear, Inc. (MXL)
@@ -41,25 +42,24 @@ wiki_state_hash: 1541f6430af11b07d3660b779ea1dd38173365ca3a9b93b9ae566af1504acfe
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 37.36 / 68.68 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 56.40 / 78.20 |
 | Market Cap | $4.22B (Sweet Spot $2B-$80B: Yes) |
 | Price | 46.40 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.698 / 0.364 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.961 / 0.418 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9962 / 1.4639 / 0.680 |
+| Primary 0.45d Spread / OI / DTE | 8.70% / 122 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0443 / -0.0524 |
+| 25d Call Wing (Spread / OI) | 22.22% / 599.0 |
+| 25d Put Wing (Spread / OI) | 28.57% / 20.0 |
 
 ## Catalyst & Constituent ETFs
 

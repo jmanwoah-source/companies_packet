@@ -2,16 +2,16 @@
 ticker: LRCX
 name: "Lam Research Corporation"
 pillar: SEMI_SUBSYSTEMS
-tier: GOLDEN
-net_score: 90.19
-quant_composite_score: 95.09
+tier: NEUTRAL
+net_score: 84.73
+quant_composite_score: 92.37
 market_cap: 245462101500.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,11 +28,11 @@ tags:
 - etf/qtum
 - etf/smh
 - mcap/mega_corridor
-- tier/golden
-- gate/note_convexity
-- liquidity/thin_risk
+- tier/neutral
+- gate/approved
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: a4e090068b45beaaa9aacc81dad74350777d9c05a5ae06aabe13a51fc53dcb1e
+wiki_state_hash: ddcdade2cf95d53419a32c841f5811527f25ed17351c532d23dcb73b8e22a13e
 ---
 
 # Lam Research Corporation (LRCX)
@@ -42,25 +42,24 @@ wiki_state_hash: a4e090068b45beaaa9aacc81dad74350777d9c05a5ae06aabe13a51fc53dcb1
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | GOLDEN |
-| Net Score / Quant Composite | 90.19 / 95.09 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 84.73 / 92.37 |
 | Market Cap | $245.46B (Sweet Spot $2B-$80B: No) |
 | Price | 196.50 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.312 / 0.052 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 1.199 / 0.140 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7051 / 1.0285 / 0.686 |
-| Primary 0.45d Spread / OI / DTE | 16.30% / 4 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1249 / 0.0132 |
-| 25d Call Wing (Spread / OI) | 19.30% / 28.0 |
-| 25d Put Wing (Spread / OI) | 20.73% / 0.0 |
-| Risk Note |  | convexity_gate: OI 4 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7464 / 0.9811 / 0.761 |
+| Primary 0.45d Spread / OI / DTE | 11.34% / 1386 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0969 / -0.0148 |
+| 25d Call Wing (Spread / OI) | 7.34% / 2956.0 |
+| 25d Put Wing (Spread / OI) | 7.31% / 982.0 |
 
 ## Catalyst & Constituent ETFs
 

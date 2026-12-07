@@ -2,9 +2,9 @@
 ticker: AVAV
 name: "AeroVironment, Inc."
 pillar: DEFENSE
-tier: WATCHLIST
-net_score: -62.24
-quant_composite_score: 18.88
+tier: NEUTRAL
+net_score: -61.41
+quant_composite_score: 19.3
 market_cap: 5288402042.0
 execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
@@ -29,10 +29,10 @@ tags:
 - etf/shld
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/watchlist
+- tier/neutral
 - gate/note_earnings
 - signal/skew_extreme
-wiki_state_hash: c849d1c613106792b9126c0a936d2bed69f17c58dea1e300494eb87abe76096c
+wiki_state_hash: 3a8b11d055c8fe7877d8ad5995fe25e221d4a85a3f6a47655a52db18afdbd344
 ---
 
 # AeroVironment, Inc. (AVAV)
@@ -42,25 +42,25 @@ wiki_state_hash: c849d1c613106792b9126c0a936d2bed69f17c58dea1e300494eb87abe76096
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -62.24 / 18.88 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -61.41 / 19.30 |
 | Market Cap | $5.29B (Sweet Spot $2B-$80B: Yes) |
 | Price | 104.06 |
 | Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.190 / 0.809 |
+| Bull / Bear Edge | 0.201 / 0.809 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.7990 / 0.8860 / 0.902 |
-| Primary 0.45d Spread / OI / DTE | 101.84% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | -0.0140 / 0.0179 |
-| 25d Call Wing (Spread / OI) | 75.00% / 0.0 |
-| 25d Put Wing (Spread / OI) | 71.11% / 0.0 |
-| Risk Note |  | convexity_gate: spread 101.8%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.8262 / 0.8148 / 1.014 |
+| Primary 0.45d Spread / OI / DTE | 49.71% / 3458 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0894 / 0.1213 |
+| 25d Call Wing (Spread / OI) | 84.30% / 94.0 |
+| 25d Put Wing (Spread / OI) | 51.69% / 146.0 |
+| Risk Note |  | convexity_gate: spread 49.7% |
 
 ## Catalyst & Constituent ETFs
 

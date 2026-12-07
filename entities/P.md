@@ -3,15 +3,15 @@ ticker: P
 name: "Everpure, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 1.03
-quant_composite_score: 50.51
+net_score: 19.29
+quant_composite_score: 59.64
 market_cap: 37446384125.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,9 +28,10 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/approved
+- liquidity/normal
 - signal/sympathy_lag
-wiki_state_hash: 8f606c247238dc9849034bd719873aa482dde0359455375c114791192652b7ea
+wiki_state_hash: 300c5cc35df534dc6fb40a5984eab3c542c092b17e3c276209d3d35d9fa803af
 ---
 
 # Everpure, Inc. (P)
@@ -41,24 +42,23 @@ wiki_state_hash: 8f606c247238dc9849034bd719873aa482dde0359455375c114791192652b7e
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 1.03 / 50.51 |
+| Net Score / Quant Composite | 19.29 / 59.64 |
 | Market Cap | $37.45B (Sweet Spot $2B-$80B: Yes) |
 | Price | 112.38 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.517 / 0.509 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.725 / 0.558 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7402 / 0.9294 / 0.796 |
+| Primary 0.45d Spread / OI / DTE | 11.46% / 2514 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0723 / -0.0246 |
+| 25d Call Wing (Spread / OI) | 16.67% / 1535.0 |
+| 25d Put Wing (Spread / OI) | 25.00% / 1230.0 |
 
 ## Catalyst & Constituent ETFs
 

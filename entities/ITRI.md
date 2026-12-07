@@ -3,15 +3,15 @@ ticker: ITRI
 name: "Itron, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -31.44
-quant_composite_score: 34.28
+net_score: -12.17
+quant_composite_score: 43.91
 market_cap: 4577709948.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,9 +29,9 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 120d34bc26c55ff7041a0a617296fce6faf80b891d4cf2ee21e8b852418bfba1
+wiki_state_hash: 3e6d26c8e303bd0afd803364f7c418e99f1d20ebed5d92579d2516f9d26b688c
 ---
 
 # Itron, Inc. (ITRI)
@@ -42,24 +42,24 @@ wiki_state_hash: 120d34bc26c55ff7041a0a617296fce6faf80b891d4cf2ee21e8b852418bfba
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -31.44 / 34.28 |
+| Net Score / Quant Composite | -12.17 / 43.91 |
 | Market Cap | $4.58B (Sweet Spot $2B-$80B: Yes) |
 | Price | 104.37 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.359 / 0.636 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.501 / 0.605 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3182 / 0.3022 / 1.053 |
+| Primary 0.45d Spread / OI / DTE | 109.86% / 15 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0192 / 0.0296 |
+| 25d Call Wing (Spread / OI) | 192.98% / 10.0 |
+| 25d Put Wing (Spread / OI) | 194.52% / 115.0 |
+| Risk Note |  | convexity_gate: spread 109.9%; OI 15 < 100 |
 
 ## Catalyst & Constituent ETFs
 

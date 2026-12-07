@@ -2,16 +2,16 @@
 ticker: OSIS
 name: "OSI Systems, Inc."
 pillar: DEFENSE
-tier: EMERGING_EDGE
-net_score: 66.61
-quant_composite_score: 83.3
+tier: NEUTRAL
+net_score: 63.06
+quant_composite_score: 81.53
 market_cap: 3214844080.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,10 +28,10 @@ tags:
 - etf/shld
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
+- tier/neutral
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 1d8816e4d84f8ea9cc2e99782631cf8ddeb76a111b404afb1ff0f7fbd9a97a4b
+wiki_state_hash: f635885512b0a92ae0a0f2c016eb1416b36b2dd2e42c8d1d889efbe0e638a125
 ---
 
 # OSI Systems, Inc. (OSIS)
@@ -41,25 +41,25 @@ wiki_state_hash: 1d8816e4d84f8ea9cc2e99782631cf8ddeb76a111b404afb1ff0f7fbd9a97a4
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 66.61 / 83.30 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 63.06 / 81.53 |
 | Market Cap | $3.21B (Sweet Spot $2B-$80B: Yes) |
 | Price | 204.40 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.891 / 0.208 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.908 / 0.278 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3765 / 0.4175 / 0.902 |
+| Primary 0.45d Spread / OI / DTE | 32.46% / 1 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0181 / -0.1106 |
+| 25d Call Wing (Spread / OI) | 103.23% / 5.0 |
+| 25d Put Wing (Spread / OI) | 111.95% / 49.0 |
+| Risk Note |  | convexity_gate: spread 32.5%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 

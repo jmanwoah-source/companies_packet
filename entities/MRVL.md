@@ -2,16 +2,16 @@
 ticker: MRVL
 name: "Marvell Technology, Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: EMERGING_EDGE
-net_score: 72.72
-quant_composite_score: 86.36
+tier: NEUTRAL
+net_score: 58.62
+quant_composite_score: 79.31
 market_cap: 133037677318.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "TIGHT"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -30,12 +30,12 @@ tags:
 - etf/smh
 - etf/xsd
 - mcap/mega_corridor
-- tier/emerging_edge
-- gate/note_convexity
-- liquidity/normal
+- tier/neutral
+- gate/approved
+- liquidity/tight
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 7e22cb4d4fbcac4d17cc4bdd672ebd72c830aa73c4f025e30e412f90e0c451c2
+wiki_state_hash: e6dc15fdb896db73e3eb118e0de991957bc3465791ebeccd1c2e6e5b785e5050
 ---
 
 # Marvell Technology, Inc. (MRVL)
@@ -45,25 +45,24 @@ wiki_state_hash: 7e22cb4d4fbcac4d17cc4bdd672ebd72c830aa73c4f025e30e412f90e0c451c
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 72.72 / 86.36 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 58.62 / 79.31 |
 | Market Cap | $133.04B (Sweet Spot $2B-$80B: No) |
 | Price | 151.91 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.116 / 0.331 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 1.025 / 0.454 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7491 / 1.1620 / 0.645 |
-| Primary 0.45d Spread / OI / DTE | 8.45% / 20 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1097 / 0.0136 |
-| 25d Call Wing (Spread / OI) | 8.70% / 60.0 |
-| 25d Put Wing (Spread / OI) | 13.43% / 8.0 |
-| Risk Note |  | convexity_gate: OI 20 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7795 / 1.1386 / 0.685 |
+| Primary 0.45d Spread / OI / DTE | 0.00% / 3095 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1164 / 0.0203 |
+| 25d Call Wing (Spread / OI) | 6.59% / 5986.0 |
+| 25d Put Wing (Spread / OI) | 8.91% / 6604.0 |
 
 ## Catalyst & Constituent ETFs
 

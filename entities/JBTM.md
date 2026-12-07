@@ -2,16 +2,16 @@
 ticker: JBTM
 name: "JBT Marel Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
-tier: EMERGING_EDGE
-net_score: 83.65
-quant_composite_score: 91.82
+tier: NEUTRAL
+net_score: 58.11
+quant_composite_score: 79.06
 market_cap: 6484850184.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "RICH_VOL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,10 +28,10 @@ tags:
 - etf/robo
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
+- tier/neutral
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: b5aa51cd01d5f52ce561112caa7298db0c5eb89819d6b43a027650659db92d95
+wiki_state_hash: 582b9ff57e5f48e6881a818a1c88915c22da3dd3d9c4ac0a10bb9ae77322c532
 ---
 
 # JBT Marel Corporation (JBTM)
@@ -41,25 +41,25 @@ wiki_state_hash: b5aa51cd01d5f52ce561112caa7298db0c5eb89819d6b43a027650659db92d9
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 83.65 / 91.82 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 58.11 / 79.06 |
 | Market Cap | $6.48B (Sweet Spot $2B-$80B: Yes) |
 | Price | 126.96 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 1.082 / 0.054 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.695 / 0.131 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.3359 / 0.2354 / 1.427 |
+| Primary 0.45d Spread / OI / DTE | 73.27% / 3 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0051 / 0.0076 |
+| 25d Call Wing (Spread / OI) | 171.13% / 202.0 |
+| 25d Put Wing (Spread / OI) | 159.18% / 5.0 |
+| Risk Note |  | convexity_gate: spread 73.3%; OI 3 < 100 |
 
 ## Catalyst & Constituent ETFs
 

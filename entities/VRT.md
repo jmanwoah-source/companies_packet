@@ -2,16 +2,16 @@
 ticker: VRT
 name: "Vertiv Holdings Co"
 pillar: ENERGY_MATERIALS
-tier: EMERGING_EDGE
-net_score: 51.08
-quant_composite_score: 75.54
+tier: NEUTRAL
+net_score: 49.5
+quant_composite_score: 74.75
 market_cap: 73754392400.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "TIGHT"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -27,10 +27,11 @@ tags:
 - pillar/energy_materials
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_low_liq
+- tier/neutral
+- gate/approved
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: fa6fb60bc7f224ed25d0c05a1a12c1e6857733ba2f7dd6bf90206a6482b451ad
+wiki_state_hash: 7ca22f012740d3ce8b9f13999d17ea24bf406ddaa43cbdf4f96fae9a086b1cc3
 ---
 
 # Vertiv Holdings Co (VRT)
@@ -40,25 +41,24 @@ wiki_state_hash: fa6fb60bc7f224ed25d0c05a1a12c1e6857733ba2f7dd6bf90206a6482b451a
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 51.08 / 75.54 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 49.50 / 74.75 |
 | Market Cap | $73.75B (Sweet Spot $2B-$80B: Yes) |
 | Price | 191.54 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.907 / 0.428 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.891 / 0.430 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6967 / 0.9536 / 0.731 |
-| Primary 0.45d Spread / OI / DTE | 21.72% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1718 / 0.1191 |
-| 25d Call Wing (Spread / OI) | 29.67% / 5.0 |
-| 25d Put Wing (Spread / OI) | 44.07% / 3.0 |
-| Risk Note |  | convexity_gate: spread 21.7%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7117 / 0.9866 / 0.721 |
+| Primary 0.45d Spread / OI / DTE | 5.00% / 335 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1097 / 0.0570 |
+| 25d Call Wing (Spread / OI) | 10.31% / 1573.0 |
+| 25d Put Wing (Spread / OI) | 6.41% / 1095.0 |
 
 ## Catalyst & Constituent ETFs
 

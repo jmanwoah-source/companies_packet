@@ -2,15 +2,15 @@
 ticker: DLR
 name: "Digital Realty Trust, Inc."
 pillar: AI_INFRA
-tier: WATCHLIST
-net_score: -64.46
-quant_composite_score: 17.77
+tier: NEUTRAL
+net_score: -72.1
+quant_composite_score: 13.95
 market_cap: 64095971267.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -28,11 +28,10 @@ tags:
 - etf/dtcr
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/watchlist
-- gate/note_convexity
-- liquidity/thin_risk
+- tier/neutral
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: a0c671261d1e0ea1d9c1375a7bdd2658bd1bc4a6863764a4c406e2a85f42b10e
+wiki_state_hash: 40ee951b3e2a4a26bd1fe6672609c1cfdeafc5a15c20855e759fa9f9bb0dc6a9
 ---
 
 # Digital Realty Trust, Inc. (DLR)
@@ -42,25 +41,25 @@ wiki_state_hash: a0c671261d1e0ea1d9c1375a7bdd2658bd1bc4a6863764a4c406e2a85f42b10
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -64.46 / 17.77 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -72.10 / 13.95 |
 | Market Cap | $64.10B (Sweet Spot $2B-$80B: Yes) |
 | Price | 169.42 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.269 / 0.920 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.200 / 0.973 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3029 / 0.3663 / 0.827 |
-| Primary 0.45d Spread / OI / DTE | 15.93% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.2156 / 0.0531 |
-| 25d Call Wing (Spread / OI) | 30.30% / 0.0 |
-| 25d Put Wing (Spread / OI) | 24.66% / 0.0 |
-| Risk Note |  | convexity_gate: OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.2900 / 0.3710 / 0.782 |
+| Primary 0.45d Spread / OI / DTE | 54.17% / 270 / 39 |
+| 25d Skew Norm / 5d Delta | 0.2176 / 0.0551 |
+| 25d Call Wing (Spread / OI) | 27.91% / 604.0 |
+| 25d Put Wing (Spread / OI) | 25.00% / 423.0 |
+| Risk Note |  | convexity_gate: spread 54.2% |
 
 ## Catalyst & Constituent ETFs
 

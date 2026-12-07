@@ -3,15 +3,15 @@ ticker: SWKS
 name: "Skyworks Solutions, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 15.12
-quant_composite_score: 57.56
+net_score: -7.32
+quant_composite_score: 46.34
 market_cap: 19185273908.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
@@ -29,12 +29,12 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 919ca4143fe3b93de5caf69a46a1982f60c9e66d5d736d46aff0bf2aef711353
+wiki_state_hash: dcf95c083955b2ddf478ea46e60a819c17ee2dc552539d7dc6645069e5568449
 ---
 
 # Skyworks Solutions, Inc. (SWKS)
@@ -45,24 +45,24 @@ wiki_state_hash: 919ca4143fe3b93de5caf69a46a1982f60c9e66d5d736d46aff0bf2aef71135
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 15.12 / 57.56 |
+| Net Score / Quant Composite | -7.32 / 46.34 |
 | Market Cap | $19.19B (Sweet Spot $2B-$80B: Yes) |
 | Price | 81.69 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.584 / 0.455 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.566 / 0.628 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5799 / 0.6724 / 0.863 |
+| Primary 0.45d Spread / OI / DTE | 66.67% / 171 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0547 / -0.0104 |
+| 25d Call Wing (Spread / OI) | 29.41% / 604.0 |
+| 25d Put Wing (Spread / OI) | 34.48% / 2430.0 |
+| Risk Note |  | convexity_gate: spread 66.7% |
 
 ## Catalyst & Constituent ETFs
 

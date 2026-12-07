@@ -2,16 +2,16 @@
 ticker: IONQ
 name: "IonQ, Inc."
 pillar: NEXTGEN_COMPUTE
-tier: WATCHLIST
-net_score: -69.93
-quant_composite_score: 15.04
+tier: NEUTRAL
+net_score: -73.84
+quant_composite_score: 13.08
 market_cap: 13402028370.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "A_PLUS_LONG"
@@ -29,12 +29,13 @@ tags:
 - etf/xsd
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/watchlist
-- gate/note_low_liq
+- tier/neutral
+- gate/approved
+- liquidity/normal
 - action/a_plus_long
 - signal/early_inst_bull
 - signal/skew_extreme
-wiki_state_hash: 433dab931a16778521b3375e054f68c97461e79eaf6226eb34d8276dc7c5e392
+wiki_state_hash: 9c7fc00f721852b35251eda238111cf2922ea8f73145ae6b0160057ee1bec7bd
 ---
 
 # IonQ, Inc. (IONQ)
@@ -44,25 +45,24 @@ wiki_state_hash: 433dab931a16778521b3375e054f68c97461e79eaf6226eb34d8276dc7c5e39
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -69.93 / 15.04 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -73.84 / 13.08 |
 | Market Cap | $13.40B (Sweet Spot $2B-$80B: Yes) |
 | Price | 30.99 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.239 / 0.975 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.170 / 0.975 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9941 / 1.5024 / 0.662 |
-| Primary 0.45d Spread / OI / DTE | 24.79% / 187 / 46 |
-| 25d Skew Norm / 5d Delta | -0.0010 / -0.0316 |
-| 25d Call Wing (Spread / OI) | 64.03% / 0.0 |
-| 25d Put Wing (Spread / OI) | 31.06% / 28.0 |
-| Risk Note |  | convexity_gate: spread 24.8% |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9847 / 1.2687 / 0.776 |
+| Primary 0.45d Spread / OI / DTE | 8.73% / 11828 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0316 / 0.0010 |
+| 25d Call Wing (Spread / OI) | 7.36% / 12163.0 |
+| 25d Put Wing (Spread / OI) | 9.39% / 6842.0 |
 
 ## Catalyst & Constituent ETFs
 

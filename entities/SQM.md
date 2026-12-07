@@ -2,16 +2,16 @@
 ticker: SQM
 name: "Sociedad Química y Minera de Chile S.A."
 pillar: ENERGY_MATERIALS
-tier: EMERGING_EDGE
-net_score: 36.85
-quant_composite_score: 68.43
+tier: NEUTRAL
+net_score: 22.38
+quant_composite_score: 61.19
 market_cap: 13924843871.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "RICH_VOL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -20,9 +20,9 @@ tags:
 - etf/remx
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
-wiki_state_hash: c818143b120f3e381a2d3e40be5930d6f6cba56d614d20d84dbc376d5645346e
+- tier/neutral
+- gate/note_low_liq
+wiki_state_hash: 1b2b3c1a4046695d60f750e9d936b690f912032b76fb095c124f883f392376bf
 ---
 
 # Sociedad Química y Minera de Chile S.A. (SQM)
@@ -32,25 +32,25 @@ wiki_state_hash: c818143b120f3e381a2d3e40be5930d6f6cba56d614d20d84dbc376d5645346
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 36.85 / 68.43 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 22.38 / 61.19 |
 | Market Cap | $13.92B (Sweet Spot $2B-$80B: Yes) |
 | Price | 48.75 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.695 / 0.366 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.486 / 0.293 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.5058 / 0.3821 / 1.324 |
+| Primary 0.45d Spread / OI / DTE | 154.64% / 35 / 39 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 122.58% / 65.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Risk Note |  | convexity_gate: spread 154.6%; OI 35 < 100 |
 
 ## Catalyst & Constituent ETFs
 

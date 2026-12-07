@@ -3,15 +3,15 @@ ticker: INTC
 name: "Intel Corp."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -39.57
-quant_composite_score: 30.22
+net_score: -2.61
+quant_composite_score: 48.69
 market_cap: 289508050000.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "TIGHT"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -31,10 +31,10 @@ tags:
 - etf/xsd
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_convexity
-- liquidity/normal
+- gate/approved
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: b15536ed671d172fc8707913a189a7463d63e848ea0596968c52207008591abf
+wiki_state_hash: 7836fd1d0317e0a6a69e99c2e7f84f883844298eb0d1486176dfd3db003f77e8
 ---
 
 # Intel Corp. (INTC)
@@ -45,24 +45,23 @@ wiki_state_hash: b15536ed671d172fc8707913a189a7463d63e848ea0596968c52207008591ab
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -39.57 / 30.22 |
+| Net Score / Quant Composite | -2.61 / 48.69 |
 | Market Cap | $289.51B (Sweet Spot $2B-$80B: No) |
 | Price | 54.47 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.430 / 0.786 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.588 / 0.610 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7281 / 0.9948 / 0.732 |
-| Primary 0.45d Spread / OI / DTE | 9.76% / 37 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1074 / 0.0339 |
-| 25d Call Wing (Spread / OI) | 19.95% / 5.0 |
-| 25d Put Wing (Spread / OI) | 8.90% / 82.0 |
-| Risk Note |  | convexity_gate: OI 37 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7374 / 0.9630 / 0.766 |
+| Primary 0.45d Spread / OI / DTE | 2.70% / 25648 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0715 / -0.0020 |
+| 25d Call Wing (Spread / OI) | 7.10% / 8295.0 |
+| 25d Put Wing (Spread / OI) | 2.43% / 24809.0 |
 
 ## Catalyst & Constituent ETFs
 

@@ -2,15 +2,15 @@
 ticker: AMAT
 name: "Applied Materials, Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: EMERGING_EDGE
-net_score: 86.81
-quant_composite_score: 93.4
+tier: NEUTRAL
+net_score: 79.68
+quant_composite_score: 89.84
 market_cap: 255220937669.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -28,10 +28,11 @@ tags:
 - etf/qtum
 - etf/smh
 - mcap/mega_corridor
-- tier/emerging_edge
-- gate/note_low_liq
+- tier/neutral
+- gate/approved
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 0225dca416731e18dc64bc047b7e101b1d9df759ab317114ecdcf1030f5e88aa
+wiki_state_hash: d2e0ac203cd7cf23c1ed8d09b554d7d129d4eb345fe4fbc72f6235a693fe1835
 ---
 
 # Applied Materials, Inc. (AMAT)
@@ -41,25 +42,24 @@ wiki_state_hash: 0225dca416731e18dc64bc047b7e101b1d9df759ab317114ecdcf1030f5e88a
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 86.81 / 93.40 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 79.68 / 89.84 |
 | Market Cap | $255.22B (Sweet Spot $2B-$80B: No) |
 | Price | 321.60 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.267 / 0.140 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.154 / 0.228 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6735 / 0.9890 / 0.681 |
-| Primary 0.45d Spread / OI / DTE | 23.68% / 3 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1210 / 0.0522 |
-| 25d Call Wing (Spread / OI) | 35.75% / 1.0 |
-| 25d Put Wing (Spread / OI) | 28.57% / 1.0 |
-| Risk Note |  | convexity_gate: spread 23.7%; OI 3 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6835 / 0.9742 / 0.702 |
+| Primary 0.45d Spread / OI / DTE | 7.94% / 605 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1184 / 0.0496 |
+| 25d Call Wing (Spread / OI) | 22.84% / 613.0 |
+| 25d Put Wing (Spread / OI) | 7.93% / 595.0 |
 
 ## Catalyst & Constituent ETFs
 

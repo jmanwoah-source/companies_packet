@@ -2,16 +2,16 @@
 ticker: MRCY
 name: "Mercury Systems, Inc."
 pillar: DEFENSE
-tier: EMERGING_EDGE
-net_score: 63.07
-quant_composite_score: 81.54
+tier: NEUTRAL
+net_score: 85.29
+quant_composite_score: 92.64
 market_cap: 5283782406.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
@@ -29,12 +29,12 @@ tags:
 - etf/shld
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
+- tier/neutral
+- gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 00781615bc64378e9c730e44e16a7a938c05e4d5c108c176736802eca67302de
+wiki_state_hash: 1b7368274d4a0f35bb9e0f80dd47fe65ec75811ee1aca42b39054d46ce401d8c
 ---
 
 # Mercury Systems, Inc. (MRCY)
@@ -44,25 +44,25 @@ wiki_state_hash: 00781615bc64378e9c730e44e16a7a938c05e4d5c108c176736802eca67302d
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 63.07 / 81.54 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 85.29 / 92.64 |
 | Market Cap | $5.28B (Sweet Spot $2B-$80B: Yes) |
 | Price | 86.73 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.863 / 0.231 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.263 / 0.186 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5732 / 0.6849 / 0.837 |
+| Primary 0.45d Spread / OI / DTE | 59.34% / 39 / 39 |
+| 25d Skew Norm / 5d Delta | -0.0337 / -0.4159 |
+| 25d Call Wing (Spread / OI) | 118.37% / 6.0 |
+| 25d Put Wing (Spread / OI) | 148.15% / 2.0 |
+| Risk Note |  | convexity_gate: spread 59.3%; OI 39 < 100 |
 
 ## Catalyst & Constituent ETFs
 

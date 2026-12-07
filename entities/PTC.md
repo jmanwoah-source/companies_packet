@@ -3,13 +3,13 @@ ticker: PTC
 name: "PTC Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 13.16
-quant_composite_score: 56.58
+net_score: -11.13
+quant_composite_score: 44.43
 market_cap: 21423547299.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/filing_risk
-wiki_state_hash: d1bd240fe150e9b15eeccdf366307507ec89e936520ff38d8838048bb56f6824
+wiki_state_hash: c80bfe0cb5693ed0f93cd0f57a6db5bb454678ce6bfa9dfe4a488c0aadef62ff
 ---
 
 # PTC Inc. (PTC)
@@ -42,12 +42,12 @@ wiki_state_hash: d1bd240fe150e9b15eeccdf366307507ec89e936520ff38d8838048bb56f682
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 13.16 / 56.58 |
+| Net Score / Quant Composite | -11.13 / 44.43 |
 | Market Cap | $21.42B (Sweet Spot $2B-$80B: Yes) |
 | Price | 196.50 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.575 / 0.463 |
+| Bull / Bear Edge | 0.460 / 0.555 |
 
 ## 45-DTE Options Surface
 
@@ -59,7 +59,7 @@ wiki_state_hash: d1bd240fe150e9b15eeccdf366307507ec89e936520ff38d8838048bb56f682
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 

@@ -2,15 +2,15 @@
 ticker: ALAB
 name: "Astera Labs, Inc. Common Stock"
 pillar: SEMI_SUBSYSTEMS
-tier: EMERGING_EDGE
-net_score: 64.99
-quant_composite_score: 82.49
+tier: NEUTRAL
+net_score: 72.65
+quant_composite_score: 86.32
 market_cap: 35206352360.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -30,10 +30,11 @@ tags:
 - etf/xsd
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_low_liq
+- tier/neutral
+- gate/approved
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 4bab74903261797eb5f74056a4af2ec72dea2dda8bdb2dafc61ce70b7a1d1bff
+wiki_state_hash: 1bc480ada6035f3eee1a3e6dc2c0da8cb10f4f70c40730941e061e7c0d554fe1
 ---
 
 # Astera Labs, Inc. Common Stock (ALAB)
@@ -43,25 +44,24 @@ wiki_state_hash: 4bab74903261797eb5f74056a4af2ec72dea2dda8bdb2dafc61ce70b7a1d1bf
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 64.99 / 82.49 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 72.65 / 86.32 |
 | Market Cap | $35.21B (Sweet Spot $2B-$80B: Yes) |
 | Price | 201.43 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.973 / 0.314 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.097 / 0.314 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9509 / 1.4559 / 0.653 |
-| Primary 0.45d Spread / OI / DTE | 35.52% / 1 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0979 / 0.0156 |
-| 25d Call Wing (Spread / OI) | 67.87% / 0.0 |
-| 25d Put Wing (Spread / OI) | 46.15% / 0.0 |
-| Risk Note |  | convexity_gate: spread 35.5%; OI 1 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.0095 / 1.4433 / 0.699 |
+| Primary 0.45d Spread / OI / DTE | 8.17% / 345 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0029 / -0.0794 |
+| 25d Call Wing (Spread / OI) | 37.19% / 1713.0 |
+| 25d Put Wing (Spread / OI) | 28.32% / 1326.0 |
 
 ## Catalyst & Constituent ETFs
 

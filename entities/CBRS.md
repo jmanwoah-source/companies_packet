@@ -2,15 +2,15 @@
 ticker: CBRS
 name: "Cerebras Systems Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: MIRAGE_SHORT
-net_score: -83.42
-quant_composite_score: 8.29
+tier: NEUTRAL
+net_score: -85.3
+quant_composite_score: 7.35
 market_cap: 23867471259.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -28,12 +28,13 @@ tags:
 - etf/xsd
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/mirage_short
-- gate/note_low_liq
+- tier/neutral
+- gate/approved
+- liquidity/tight
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: ee23f4cb99f9e0440ef38aa38f89f7e7177298fbe3bc0b279529ce9f0afe4a34
+wiki_state_hash: 6b8a4218335b333bca8a1574a68f20f468dd04086fbb49611958010c465339c8
 ---
 
 # Cerebras Systems Inc. (CBRS)
@@ -43,25 +44,24 @@ wiki_state_hash: ee23f4cb99f9e0440ef38aa38f89f7e7177298fbe3bc0b279529ce9f0afe4a3
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -83.42 / 8.29 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -85.30 / 7.35 |
 | Market Cap | $23.87B (Sweet Spot $2B-$80B: Yes) |
 | Price | 105.36 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.078 / 1.099 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.023 / 1.099 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9886 / 1.5464 / 0.639 |
-| Primary 0.45d Spread / OI / DTE | 56.84% / 12 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0311 / 0.0452 |
-| 25d Call Wing (Spread / OI) | 61.73% / 16.0 |
-| 25d Put Wing (Spread / OI) | 34.01% / 3.0 |
-| Risk Note |  | convexity_gate: spread 56.8%; OI 12 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.0269 / 1.5014 / 0.684 |
+| Primary 0.45d Spread / OI / DTE | 6.64% / 341 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0955 / 0.1096 |
+| 25d Call Wing (Spread / OI) | 33.33% / 1483.0 |
+| 25d Put Wing (Spread / OI) | 22.82% / 830.0 |
 
 ## Catalyst & Constituent ETFs
 

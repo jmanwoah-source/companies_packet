@@ -2,16 +2,16 @@
 ticker: RKLB
 name: "Rocket Lab USA, Inc."
 pillar: DEFENSE
-tier: EMERGING_EDGE
-net_score: 55.57
-quant_composite_score: 77.78
+tier: NEUTRAL
+net_score: -9.88
+quant_composite_score: 45.06
 market_cap: 35348929776.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "TIGHT"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,11 +28,11 @@ tags:
 - etf/jedi
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
-- liquidity/thin_risk
+- tier/neutral
+- gate/approved
+- liquidity/tight
 - signal/filing_risk
-wiki_state_hash: 082e2d793901171794d9aead6ed2c259a77173397e0dee8d20d0429917627852
+wiki_state_hash: 451df50c3eb305711f507270f39fa66343107d72f555dc68bab9c17184e6a97b
 ---
 
 # Rocket Lab USA, Inc. (RKLB)
@@ -42,25 +42,24 @@ wiki_state_hash: 082e2d793901171794d9aead6ed2c259a77173397e0dee8d20d042991762785
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 55.57 / 77.78 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -9.88 / 45.06 |
 | Market Cap | $35.35B (Sweet Spot $2B-$80B: Yes) |
 | Price | 55.93 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.931 / 0.399 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.607 / 0.691 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8072 / 1.1431 / 0.706 |
-| Primary 0.45d Spread / OI / DTE | 17.58% / 3 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0559 / -0.0424 |
-| 25d Call Wing (Spread / OI) | 68.98% / 0.0 |
-| 25d Put Wing (Spread / OI) | 26.80% / 0.0 |
-| Risk Note |  | convexity_gate: OI 3 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8191 / 1.0249 / 0.799 |
+| Primary 0.45d Spread / OI / DTE | 5.26% / 6346 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0281 / -0.0702 |
+| 25d Call Wing (Spread / OI) | 12.15% / 14364.0 |
+| 25d Put Wing (Spread / OI) | 9.66% / 12766.0 |
 
 ## Catalyst & Constituent ETFs
 

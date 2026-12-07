@@ -2,14 +2,14 @@
 ticker: UNIT
 name: "Uniti Group Inc."
 pillar: AI_INFRA
-tier: MIRAGE_SHORT
-net_score: -77.28
-quant_composite_score: 11.36
+tier: NEUTRAL
+net_score: -82.73
+quant_composite_score: 8.63
 market_cap: 949452854.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
@@ -19,9 +19,9 @@ tags:
 - pillar/ai_infra
 - etf/dtcr
 - mcap/small
-- tier/mirage_short
-- gate/note_convexity
-wiki_state_hash: f214ef052f92e53cdd9938180b5f4893fcf9894bdfc13caec31ee58901091712
+- tier/neutral
+- gate/note_low_liq
+wiki_state_hash: 3062a2efb706934cf5b6b08843eb7875d3d2af494b386c5ea8b24484c046f3b8
 ---
 
 # Uniti Group Inc. (UNIT)
@@ -31,25 +31,25 @@ wiki_state_hash: f214ef052f92e53cdd9938180b5f4893fcf9894bdfc13caec31ee5890109171
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -77.28 / 11.36 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -82.73 / 8.63 |
 | Market Cap | $949.5M (Sweet Spot $2B-$80B: No) |
 | Price | 3.91 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.029 / 0.902 |
+| Bull / Bear Edge | 0.035 / 1.037 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9389 / 1.1718 / 0.801 |
+| Primary 0.45d Spread / OI / DTE | 155.56% / 5 / 39 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Risk Note |  | convexity_gate: spread 155.6%; OI 5 < 100 |
 
 ## Catalyst & Constituent ETFs
 

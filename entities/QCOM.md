@@ -3,15 +3,15 @@ ticker: QCOM
 name: "QUALCOMM Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -49.64
-quant_composite_score: 25.18
+net_score: -67.91
+quant_composite_score: 16.05
 market_cap: 173307900000.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -31,12 +31,12 @@ tags:
 - etf/xsd
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
+- gate/approved
+- liquidity/normal
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 00d117fc94bdfa5e2e18b136653f9e9287d8156c6a686e2a25370b1ad7c75061
+wiki_state_hash: 950d54219d622f51c8a3364dfb7640c6182f1c683ccc12282b3e49445a95822d
 ---
 
 # QUALCOMM Incorporated (QCOM)
@@ -47,24 +47,23 @@ wiki_state_hash: 00d117fc94bdfa5e2e18b136653f9e9287d8156c6a686e2a25370b1ad7c7506
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -49.64 / 25.18 |
+| Net Score / Quant Composite | -67.91 / 16.05 |
 | Market Cap | $173.31B (Sweet Spot $2B-$80B: No) |
 | Price | 161.97 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.339 / 0.802 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.203 / 0.907 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5198 / 0.6644 / 0.782 |
-| Primary 0.45d Spread / OI / DTE | 17.72% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1004 / 0.0054 |
-| 25d Call Wing (Spread / OI) | 51.40% / 4.0 |
-| 25d Put Wing (Spread / OI) | 38.84% / 2.0 |
-| Risk Note |  | convexity_gate: OI 0 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5660 / 0.6422 / 0.881 |
+| Primary 0.45d Spread / OI / DTE | 9.18% / 3851 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0837 / -0.0113 |
+| 25d Call Wing (Spread / OI) | 5.97% / 6249.0 |
+| 25d Put Wing (Spread / OI) | 14.71% / 4154.0 |
 
 ## Catalyst & Constituent ETFs
 

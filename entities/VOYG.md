@@ -2,16 +2,16 @@
 ticker: VOYG
 name: "Voyager Technologies, Inc."
 pillar: DEFENSE
-tier: MIRAGE_SHORT
-net_score: -74.7
-quant_composite_score: 12.65
+tier: NEUTRAL
+net_score: -80.33
+quant_composite_score: 9.84
 market_cap: 1209052516.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -19,9 +19,9 @@ tags:
 - pillar/defense
 - etf/shld
 - mcap/small
-- tier/mirage_short
-- gate/note_convexity
-wiki_state_hash: 21a14980a254925ac7dfe20e249ea3b4982f20433cd06f06057137fa23208367
+- tier/neutral
+- gate/note_low_liq
+wiki_state_hash: a34dc0c1452a76c968bec8c5a25f63d293aa371e8f69673c9ed35f6cdae1c1d1
 ---
 
 # Voyager Technologies, Inc. (VOYG)
@@ -31,25 +31,25 @@ wiki_state_hash: 21a14980a254925ac7dfe20e249ea3b4982f20433cd06f06057137fa2320836
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -74.70 / 12.65 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -80.33 / 9.84 |
 | Market Cap | $1.21B (Sweet Spot $2B-$80B: No) |
 | Price | 21.46 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.058 / 0.879 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.069 / 1.011 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9063 / 1.0997 / 0.824 |
+| Primary 0.45d Spread / OI / DTE | 60.24% / 95 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0529 / -0.0120 |
+| 25d Call Wing (Spread / OI) | 88.89% / 88.0 |
+| 25d Put Wing (Spread / OI) | 31.58% / 1145.0 |
+| Risk Note |  | convexity_gate: spread 60.2%; OI 95 < 100 |
 
 ## Catalyst & Constituent ETFs
 

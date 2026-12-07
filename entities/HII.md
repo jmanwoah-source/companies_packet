@@ -2,16 +2,16 @@
 ticker: HII
 name: "Huntington Ingalls Industries, Inc."
 pillar: DEFENSE
-tier: EMERGING_EDGE
-net_score: 75.6
-quant_composite_score: 87.8
+tier: NEUTRAL
+net_score: 80.35
+quant_composite_score: 90.18
 market_cap: 12417637627.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
@@ -28,12 +28,12 @@ tags:
 - etf/shld
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
+- tier/neutral
+- gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/retail_crowded
-wiki_state_hash: 6630402e25fd78d7e698dd84932d00e7c0be2573896df6bee877bea81c44016d
+wiki_state_hash: e4e9e24e9d47b10b77a25e3ab87e80b3fe9f67ffd17eb47177eed1fd0953120d
 ---
 
 # Huntington Ingalls Industries, Inc. (HII)
@@ -43,25 +43,25 @@ wiki_state_hash: 6630402e25fd78d7e698dd84932d00e7c0be2573896df6bee877bea81c44016
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 75.60 / 87.80 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 80.35 / 90.18 |
 | Market Cap | $12.42B (Sweet Spot $2B-$80B: Yes) |
 | Price | 315.12 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.978 / 0.139 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.081 / 0.139 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3552 / 0.3446 / 1.031 |
+| Primary 0.45d Spread / OI / DTE | 22.57% / 17 / 39 |
+| 25d Skew Norm / 5d Delta | -0.0206 / 0.0272 |
+| 25d Call Wing (Spread / OI) | 64.15% / 4.0 |
+| 25d Put Wing (Spread / OI) | 49.57% / 3.0 |
+| Risk Note |  | convexity_gate: spread 22.6%; OI 17 < 100 |
 
 ## Catalyst & Constituent ETFs
 

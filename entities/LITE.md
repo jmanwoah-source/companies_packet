@@ -2,9 +2,9 @@
 ticker: LITE
 name: "Lumentum Holdings Inc."
 pillar: AI_INFRA
-tier: EMERGING_EDGE
-net_score: 59.74
-quant_composite_score: 79.87
+tier: NEUTRAL
+net_score: 64.17
+quant_composite_score: 82.08
 market_cap: 52404091253.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -27,12 +27,12 @@ tags:
 - pillar/ai_infra
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
+- tier/neutral
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: a6626774d2336cfd10df5a7ab84a896eaa12daf1f4c05da4ea10b773f687e448
+wiki_state_hash: 7246e4525e0968dacdb5ce90072b607fa763c2893fad4653cc4cecc425429c74
 ---
 
 # Lumentum Holdings Inc. (LITE)
@@ -42,25 +42,25 @@ wiki_state_hash: a6626774d2336cfd10df5a7ab84a896eaa12daf1f4c05da4ea10b773f687e44
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 59.74 / 79.87 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 64.17 / 82.08 |
 | Market Cap | $52.40B (Sweet Spot $2B-$80B: Yes) |
 | Price | 577.87 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.931 / 0.346 |
+| Bull / Bear Edge | 0.966 / 0.319 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8185 / 1.2695 / 0.645 |
-| Primary 0.45d Spread / OI / DTE | 34.66% / 1 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0980 / 0.0138 |
-| 25d Call Wing (Spread / OI) | 69.18% / 0.0 |
-| 25d Put Wing (Spread / OI) | 53.31% / 0.0 |
-| Risk Note |  | convexity_gate: spread 34.7%; OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.8347 / 1.2495 / 0.668 |
+| Primary 0.45d Spread / OI / DTE | 36.79% / 410 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0653 / -0.0189 |
+| 25d Call Wing (Spread / OI) | 76.84% / 89.0 |
+| 25d Put Wing (Spread / OI) | 30.24% / 598.0 |
+| Risk Note |  | convexity_gate: spread 36.8% |
 
 ## Catalyst & Constituent ETFs
 

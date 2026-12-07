@@ -3,15 +3,15 @@ ticker: NOK
 name: "Nokia Oyj"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 1.15
-quant_composite_score: 50.57
+net_score: 20.91
+quant_composite_score: 60.46
 market_cap: 44818770102.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,8 +29,9 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: 138752ef2a23da69878d6e0178e8824aa8d95226007811c6aa5bd1b5d13dca20
+- gate/approved
+- liquidity/normal
+wiki_state_hash: 57d50427b8926654e32114a767638d6a1738862dcae40dbd528284137f6fd628
 ---
 
 # Nokia Oyj (NOK)
@@ -41,24 +42,23 @@ wiki_state_hash: 138752ef2a23da69878d6e0178e8824aa8d95226007811c6aa5bd1b5d13dca2
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 1.15 / 50.57 |
+| Net Score / Quant Composite | 20.91 / 60.46 |
 | Market Cap | $44.82B (Sweet Spot $2B-$80B: Yes) |
 | Price | 7.92 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.630 / 0.621 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.757 / 0.576 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4911 / 0.6736 / 0.729 |
-| Primary 0.45d Spread / OI / DTE | 54.55% / 103 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0373 / -0.0173 |
-| 25d Call Wing (Spread / OI) | 13.95% / 59.0 |
-| 25d Put Wing (Spread / OI) | 31.58% / 19.0 |
-| Risk Note |  | convexity_gate: spread 54.5% |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5646 / 0.6615 / 0.854 |
+| Primary 0.45d Spread / OI / DTE | 8.51% / 8091 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0338 / -1.7532 |
+| 25d Call Wing (Spread / OI) | 11.11% / 32455.0 |
+| 25d Put Wing (Spread / OI) | 8.00% / 26135.0 |
 
 ## Catalyst & Constituent ETFs
 

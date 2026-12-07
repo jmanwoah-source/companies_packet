@@ -3,15 +3,15 @@ ticker: GXO
 name: "GXO Logistics, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -8.28
-quant_composite_score: 45.86
+net_score: 24.27
+quant_composite_score: 62.13
 market_cap: 6747841628.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -21,8 +21,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-wiki_state_hash: 91f8f76442b979499ee8d4d1c161c32be7a0d9878989038825f020dfb9fa56f3
+- gate/note_low_liq
+wiki_state_hash: 7adcb3669a5d29f7f441d635345ed85fe50525d74b47b665d4e268e3082adbe7
 ---
 
 # GXO Logistics, Inc. (GXO)
@@ -33,24 +33,24 @@ wiki_state_hash: 91f8f76442b979499ee8d4d1c161c32be7a0d9878989038825f020dfb9fa56f
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -8.28 / 45.86 |
+| Net Score / Quant Composite | 24.27 / 62.13 |
 | Market Cap | $6.75B (Sweet Spot $2B-$80B: Yes) |
 | Price | 59.70 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.474 / 0.544 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.774 / 0.563 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.3303 / 0.3837 / 0.861 |
+| Primary 0.45d Spread / OI / DTE | 23.38% / 1434 / 39 |
+| 25d Skew Norm / 5d Delta | -0.0176 / -0.0658 |
+| 25d Call Wing (Spread / OI) | 86.96% / 2918.0 |
+| 25d Put Wing (Spread / OI) | 34.15% / 163.0 |
+| Risk Note |  | convexity_gate: spread 23.4% |
 
 ## Catalyst & Constituent ETFs
 

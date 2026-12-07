@@ -7,7 +7,7 @@ entity_count: 17
 tags:
   - hub/pillar
   - pillar/physical_ai_robotics
-wiki_state_hash: a61ae0d1f7c32490669a8e8dda8c18b4c2ecec2f0566564efc9680a6bbad1c6f
+wiki_state_hash: 38bfd7b3167380dc683ba16cc704a50aae7fafcf0e373da5c56b90ae7126db87
 ---
 
 # Physical AI & Robotics (HUB_PHYSICAL_AI_ROBOTICS)
@@ -26,24 +26,24 @@ wiki_state_hash: a61ae0d1f7c32490669a8e8dda8c18b4c2ecec2f0566564efc9680a6bbad1c6
 
 | Ticker | Net Score | Gate | Liquidity | Sweet Spot |
 |---|---|---|---|---|
-| [[XPEV]] | -84.65 | NOTE_LOW_LIQ | N/A | Yes |
+| [[XPEV]] | -73.74 | NOTE_CONVEXITY | N/A | Yes |
 
 ## All Entities (17)
 
-- [[AMBA]] — NEUTRAL (net 20.50, NOTE_LOW_LIQ)
-- [[CGNX]] — EMERGING_EDGE (net 72.69, NOTE_CONVEXITY)
-- [[COHR]] — NEUTRAL (net -56.32, NOTE_CONVEXITY)
-- [[DE]] — WATCHLIST (net -71.89, NOTE_LOW_LIQ)
-- [[GXO]] — NEUTRAL (net -8.28, NOTE_CONVEXITY)
-- [[IPGP]] — EMERGING_EDGE (net 56.15, NOTE_CONVEXITY)
-- [[JBTM]] — EMERGING_EDGE (net 83.65, NOTE_CONVEXITY)
-- [[JOBY]] — NEUTRAL (net 16.49, NOTE_LOW_LIQ)
-- [[NDSN]] — EMERGING_EDGE (net 82.56, NOTE_CONVEXITY)
-- [[NOVT]] — NEUTRAL (net -35.42, NOTE_CONVEXITY)
-- [[OCTV]] — EMERGING_EDGE (net 87.47, NOTE_CONVEXITY)
-- [[ONDS]] — EMERGING_EDGE (net 52.68, NOTE_LOW_LIQ)
-- [[OUST]] — WATCHLIST (net -68.17, NOTE_LOW_LIQ)
-- [[ROK]] — EMERGING_EDGE (net 45.54, NOTE_CONVEXITY)
-- [[SYM]] — EMERGING_EDGE (net 85.86, NOTE_LOW_LIQ)
-- [[XPEV]] — MIRAGE_SHORT (net -84.65, NOTE_LOW_LIQ)
-- [[ZBRA]] — NEUTRAL (net -22.29, NOTE_CONVEXITY)
+- [[AMBA]] — NEUTRAL (net -29.08, NOTE_LOW_LIQ)
+- [[CGNX]] — NEUTRAL (net 72.78, NOTE_LOW_LIQ)
+- [[COHR]] — NEUTRAL (net -56.32, APPROVED)
+- [[DE]] — NEUTRAL (net -71.89, NOTE_LOW_LIQ)
+- [[GXO]] — NEUTRAL (net 24.27, NOTE_LOW_LIQ)
+- [[IPGP]] — NEUTRAL (net 89.20, NOTE_LOW_LIQ)
+- [[JBTM]] — NEUTRAL (net 58.11, NOTE_LOW_LIQ)
+- [[JOBY]] — NEUTRAL (net 20.13, NOTE_LOW_LIQ)
+- [[NDSN]] — NEUTRAL (net 82.04, NOTE_LOW_LIQ)
+- [[NOVT]] — NEUTRAL (net -43.70, NOTE_LOW_LIQ)
+- [[OCTV]] — NEUTRAL (net 84.27, NOTE_LOW_LIQ)
+- [[ONDS]] — NEUTRAL (net 41.12, NOTE_LOW_LIQ)
+- [[OUST]] — NEUTRAL (net -75.13, NOTE_LOW_LIQ)
+- [[ROK]] — EMERGING_EDGE (net 52.68, NOTE_LOW_LIQ)
+- [[SYM]] — NEUTRAL (net 87.90, NOTE_LOW_LIQ)
+- [[XPEV]] — MIRAGE_SHORT (net -73.74, NOTE_CONVEXITY)
+- [[ZBRA]] — NEUTRAL (net 3.88, NOTE_LOW_LIQ)

@@ -28,13 +28,13 @@ asof: 2026-12-07
 ## 7-Layer Macro Friction (2026-12-07)
 - **Regime:** `RETAIL_CAPITULATION_SNAPBACK` | **Friction Score:** `-38.47`
 - **30-60 DTE Directive:** `DEBIT_SPREAD_45D_ONLY (cap vega / event-vol guard)`
-- **Fast Referees:** `VIX/VIX3M=0.9773` | `HYG-IEF=-0.348%` | `IWM-SPY=-0.637%` | `UUP=-0.267%`
+- **Fast Referees:** `VIX/VIX3M=0.9773` | `HYG-IEF=-0.348%` | `IWM-SPY=-0.628%` | `UUP=-0.267%`
 - **Plumbing & Credit Tail:** `CCC OAS=13.58%` (20d `0.41`) | `SOFR-IORB=1.0 bps` | `NetLiq=$5774.39B` (4w `-16.46B`) | `Real10Y=2.9%` | `DGS2=4.79%`
 
 ### Qwen 3.8 Contradiction Brief
-1. **Regime Contradiction:** RETAIL_CAPITULATION_SNAPBACK clashes with VIX/VIX3M=0.9773 contango, signaling false calm despite HYG-IEF_1d=-0.348% credit stress and IWM-SPY_1d=-0.637% small-cap underperformance.
-2. **Plumbing Strain:** CCC_OAS=13.58 (20d=0.41) reveals severe liquidity friction, while NetLiq=$5774.39B (4w=-16.46B) drains reserves, contradicting the low anxiety (Mood=32.67590703924223) and positive RetSent=0.1419.
-3. **Event Risk:** DEBIT_SPREAD_45D_ONLY hedges against 2026-12-10 CPI events, but UUP_1d=-0.267% and SOFR-IORB=1.0bps suggest hidden dollar/liquidity mispricing that the current narrative ignores.
+- **Regime vs Referees:** Retail capitulation snapback clashes with 32.7 [FEAR_HIGH_ANXIETY] sentiment, while 2026-12-10 CPI releases test the DEBIT_SPREAD_45D_ONLY directive.
+- **Plumbing vs Narrative:** CCC OAS at 13.58% [SEVERE_TAIL_STRESS] contrasts with HYG-IEF -0.348% [CREDIT_SOFT], highlighting divergent credit signals.
+- **Event & Structure Risk:** Cleveland CPI on 2026-12-10 threatens vega caps as VIX/VIX3M 0.9773 [FLATTENING_CONTANGO] and NetLiq -16.5B [DRAINING] tighten liquidity.
 
 ### Per-Pillar Friction
 | Pillar | Covered | Avg d30 | Squeeze Vetoes | Crowded |

@@ -2,7 +2,7 @@
 ticker: HWM
 name: "Howmet Aerospace Inc."
 pillar: DEFENSE
-tier: EMERGING_EDGE
+tier: NEUTRAL
 net_score: 87.47
 quant_composite_score: 93.73
 market_cap: 90921094434.0
@@ -26,10 +26,10 @@ s5_updated: "2026-12-07"
 tags:
 - pillar/defense
 - mcap/mega_corridor
-- tier/emerging_edge
+- tier/neutral
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: 730c2235d47247b9b199e4e565e07fdf66930e8d172ba7591054201c984e7fe3
+wiki_state_hash: dc7f9fcb333aedd8b1b690909afdebd7aad8b8f84ee98d31d29d6f145304158e
 ---
 
 # Howmet Aerospace Inc. (HWM)
@@ -39,7 +39,7 @@ wiki_state_hash: 730c2235d47247b9b199e4e565e07fdf66930e8d172ba7591054201c984e7fe
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | EMERGING_EDGE |
+| Tier | NEUTRAL |
 | Net Score / Quant Composite | 87.47 / 93.73 |
 | Market Cap | $90.92B (Sweet Spot $2B-$80B: No) |
 | Price | 228.64 |
@@ -52,12 +52,12 @@ wiki_state_hash: 730c2235d47247b9b199e4e565e07fdf66930e8d172ba7591054201c984e7fe
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3721 / 0.3910 / 0.952 |
-| Primary 0.45d Spread / OI / DTE | 39.13% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0118 / 0.0446 |
-| 25d Call Wing (Spread / OI) | 79.78% / 0.0 |
-| 25d Put Wing (Spread / OI) | 15.38% / 0.0 |
-| Risk Note |  | convexity_gate: spread 39.1%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3848 / 0.3868 / 0.995 |
+| Primary 0.45d Spread / OI / DTE | 34.74% / 1296 / 39 |
+| 25d Skew Norm / 5d Delta | -0.0109 / 0.0219 |
+| 25d Call Wing (Spread / OI) | 79.19% / 526.0 |
+| 25d Put Wing (Spread / OI) | 37.24% / 437.0 |
+| Risk Note |  | convexity_gate: spread 34.7% |
 
 ## Catalyst & Constituent ETFs
 

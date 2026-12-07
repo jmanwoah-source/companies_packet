@@ -3,15 +3,15 @@ ticker: ENTG
 name: "Entegris, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -57.04
-quant_composite_score: 21.48
+net_score: -47.21
+quant_composite_score: 26.39
 market_cap: 24348680000.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
@@ -28,10 +28,10 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: a9b07b2a9bd50989b2f5834db1d4ab2c0cbb964f27cc6115bbc9eb9e4a8da28a
+wiki_state_hash: 839e7fecb0c4fa9da583721eed0d3168a3e3cac8f85f0df93a9b7f27c2448ae3
 ---
 
 # Entegris, Inc. (ENTG)
@@ -42,24 +42,24 @@ wiki_state_hash: a9b07b2a9bd50989b2f5834db1d4ab2c0cbb964f27cc6115bbc9eb9e4a8da28
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -57.04 / 21.48 |
+| Net Score / Quant Composite | -47.21 / 26.39 |
 | Market Cap | $24.35B (Sweet Spot $2B-$80B: Yes) |
 | Price | 159.35 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.207 / 0.758 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.385 / 0.821 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7454 / 1.1146 / 0.669 |
+| Primary 0.45d Spread / OI / DTE | 31.37% / 2314 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1162 / 0.0284 |
+| 25d Call Wing (Spread / OI) | 68.16% / 53.0 |
+| 25d Put Wing (Spread / OI) | 47.62% / 80.0 |
+| Risk Note |  | convexity_gate: spread 31.4% |
 
 ## Catalyst & Constituent ETFs
 

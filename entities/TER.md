@@ -3,14 +3,14 @@ ticker: TER
 name: "Teradyne, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: GOLDEN
-net_score: 92.32
-quant_composite_score: 96.16
+net_score: 90.27
+quant_composite_score: 95.14
 market_cap: 36783050000.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -31,9 +31,10 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/golden
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 8fec8b2b5d280f84e017be40bbadcd17c4fd19366857bcd11c1dc976d52888f2
+wiki_state_hash: 2a66840e9ca01c53aacb748f7439af80fa37d4c7e38c32bef60b762a3bfea092
 ---
 
 # Teradyne, Inc. (TER)
@@ -44,24 +45,24 @@ wiki_state_hash: 8fec8b2b5d280f84e017be40bbadcd17c4fd19366857bcd11c1dc976d52888f
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | GOLDEN |
-| Net Score / Quant Composite | 92.32 / 96.16 |
+| Net Score / Quant Composite | 90.27 / 95.14 |
 | Market Cap | $36.78B (Sweet Spot $2B-$80B: Yes) |
 | Price | 235.60 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.404 / 0.035 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.368 / 0.105 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8135 / 1.0802 / 0.753 |
-| Primary 0.45d Spread / OI / DTE | 39.57% / 2 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0749 / -0.0300 |
-| 25d Call Wing (Spread / OI) | 73.68% / 0.0 |
-| 25d Put Wing (Spread / OI) | 48.65% / 0.0 |
-| Risk Note |  | convexity_gate: spread 39.6%; OI 2 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8248 / 1.0864 / 0.759 |
+| Primary 0.45d Spread / OI / DTE | 15.93% / 152 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0341 / -0.0708 |
+| 25d Call Wing (Spread / OI) | 43.58% / 214.0 |
+| 25d Put Wing (Spread / OI) | 52.53% / 161.0 |
+| Risk Note |  | convexity_gate: spread 15.9% |
 
 ## Catalyst & Constituent ETFs
 
@@ -72,11 +73,11 @@ wiki_state_hash: 8fec8b2b5d280f84e017be40bbadcd17c4fd19366857bcd11c1dc976d52888f
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-12-05 / CALL |
-| Triage / Kill Risk / Score Adj | PASS / 35% / -2.0 |
+| As-Of / Direction | 2026-12-07 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 20% / +5.0 |
 | 10-K Corpus / Degraded | 14999 chars / No |
-| Primary Risk | Extreme put skew (98th pctl) signals hedging against downside despite strong AI growth. Inventory normalization (50/50) and thin short wing add execution risk. |
-| Tribunal Summary | Strong AI tailwinds and fortress balance sheet (AltmanZ 15.54) support CALL thesis. However, extreme put skew indicates significant institutional hedging or fear of a pullback. Inventory normalization and thin short wing structure increase volatility risk. No specific dilution or churn found. |
+| Primary Risk | No evidence of dilution, churn, margin compression, or guidance cuts. Inventory normalization cited as positive. No thesis-breaking red flags. |
+| Tribunal Summary | Strong AI-driven growth (70% YoY) and >60% AI revenue mix support bullish thesis. Customer concentration is acknowledged but stable. Inventory build is balanced (50/50). No dilution or churn risks identified in transcript or 10-K. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-07)

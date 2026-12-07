@@ -3,15 +3,15 @@ ticker: XPEV
 name: "XPeng Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: MIRAGE_SHORT
-net_score: -84.65
-quant_composite_score: 7.67
+net_score: -73.74
+quant_composite_score: 13.13
 market_cap: 7666559621.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "CLEAN_SHORT"
@@ -29,9 +29,9 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/mirage_short
-- gate/note_low_liq
+- gate/note_convexity
 - action/clean_short
-wiki_state_hash: 914cb1e7e1bbe9e411a3e79f15b8c9da29b6dd4fde3f010baa3e1d1711be5c5b
+wiki_state_hash: a58427f459f8c29194e0b7539f5eee7b71bb0e0f742ad452f449d31749489d9d
 ---
 
 # XPeng Inc. (XPEV)
@@ -42,24 +42,24 @@ wiki_state_hash: 914cb1e7e1bbe9e411a3e79f15b8c9da29b6dd4fde3f010baa3e1d1711be5c5
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -84.65 / 7.67 |
+| Net Score / Quant Composite | -73.74 / 13.13 |
 | Market Cap | $7.67B (Sweet Spot $2B-$80B: Yes) |
 | Price | 8.07 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.040 / 1.097 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.068 / 0.871 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5015 / 0.7714 / 0.650 |
-| Primary 0.45d Spread / OI / DTE | 82.35% / 3 / 46 |
-| 25d Skew Norm / 5d Delta | 0.3697 / 0.3605 |
-| 25d Call Wing (Spread / OI) | 185.71% / 0.0 |
-| 25d Put Wing (Spread / OI) | 133.33% / 3.0 |
-| Risk Note |  | convexity_gate: spread 82.4%; OI 3 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
@@ -70,11 +70,11 @@ wiki_state_hash: 914cb1e7e1bbe9e411a3e79f15b8c9da29b6dd4fde3f010baa3e1d1711be5c5
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-12-05 / PUT |
-| Triage / Kill Risk / Score Adj | PASS / 45% / +5.0 |
-| 10-K Corpus / Degraded | 10243 chars / No |
-| Primary Risk | Improving operational metrics (FCF > 2B RMB, margin expansion) and strategic VW partnership provide a fundamental floor, countering pure distress thesis. |
-| Tribunal Summary | While AltmanZ is low, the company is generating positive operating cash flow and expanding margins. The VW partnership and AI tech licensing create a strategic floor, reducing the probability of a catastrophic collapse over 30-60 days. |
+| As-Of / Direction | 2026-12-07 / PUT |
+| Triage / Kill Risk / Score Adj | PASS / 32% / -2.0 |
+| 10-K Corpus / Degraded | 10292 chars / No |
+| Primary Risk | No fortress balance sheet (Z=0.47). Weak fundamentals (F=2). Management admits demand/cost challenges. AI/Robotics narrative is speculative and does not offset near-term financial distress or margin pressure. |
+| Tribunal Summary | PUT thesis supported by severe distress (Z=0.47, F=2). Management confirms demand/cost pressures. Bear trap risks limited to speculative AI/Robotics narrative and potential short squeeze (DTC 5.11%, ShortVol 51.56%). No cash fortress or backlog inflection to protect downside. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-07)

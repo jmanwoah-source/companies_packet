@@ -3,15 +3,15 @@ ticker: TRMB
 name: "Trimble Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -11.13
-quant_composite_score: 44.43
+net_score: -34.16
+quant_composite_score: 32.92
 market_cap: 12470819254.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+options_gate: "APPROVED"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
@@ -30,9 +30,10 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/approved
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 7d2e111c71c27e8db805cb9e6e8fdd00a8890442d135e980c17b69059d7d8a6e
+wiki_state_hash: 6a930b9b921d24b150124cff764a42639df99362248de04048adcc096fee2396
 ---
 
 # Trimble Inc. (TRMB)
@@ -43,24 +44,24 @@ wiki_state_hash: 7d2e111c71c27e8db805cb9e6e8fdd00a8890442d135e980c17b69059d7d8a6
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -11.13 / 44.43 |
+| Net Score / Quant Composite | -34.16 / 32.92 |
 | Market Cap | $12.47B (Sweet Spot $2B-$80B: Yes) |
 | Price | 54.40 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.460 / 0.555 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.345 / 0.647 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3226 / 0.3371 / 0.957 |
+| Primary 0.45d Spread / OI / DTE | 15.05% / 614 / 39 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 111.11% / 1768.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Risk Note |  | convexity_gate: spread 15.1% |
 
 ## Catalyst & Constituent ETFs
 

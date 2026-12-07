@@ -2,9 +2,9 @@
 ticker: LUNR
 name: "Intuitive Machines, Inc."
 pillar: DEFENSE
-tier: WATCHLIST
-net_score: -71.13
-quant_composite_score: 14.44
+tier: NEUTRAL
+net_score: -58.77
+quant_composite_score: 20.62
 market_cap: 2335700599.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -28,11 +28,11 @@ tags:
 - etf/jedi
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/watchlist
+- tier/neutral
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: bb44c630db9bd0c22be9d80247cc2c75a020713c3842d7c242b12cb6a5364f95
+wiki_state_hash: f93091812663b00b6a4b3f32f42f91dce18d09afc6a4c4ab8ff4d338fc82e27a
 ---
 
 # Intuitive Machines, Inc. (LUNR)
@@ -42,25 +42,25 @@ wiki_state_hash: bb44c630db9bd0c22be9d80247cc2c75a020713c3842d7c242b12cb6a5364f9
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -71.13 / 14.44 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -58.77 / 20.62 |
 | Market Cap | $2.34B (Sweet Spot $2B-$80B: Yes) |
 | Price | 10.47 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.228 / 0.984 |
+| Bull / Bear Edge | 0.331 / 0.904 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9744 / 1.3693 / 0.712 |
-| Primary 0.45d Spread / OI / DTE | 44.21% / 50 / 46 |
-| 25d Skew Norm / 5d Delta | -0.0127 / -0.1117 |
-| 25d Call Wing (Spread / OI) | 36.36% / 0.0 |
-| 25d Put Wing (Spread / OI) | 32.26% / 0.0 |
-| Risk Note |  | convexity_gate: spread 44.2%; OI 50 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 1.0097 / 1.1845 / 0.852 |
+| Primary 0.45d Spread / OI / DTE | 30.51% / 877 / 39 |
+| 25d Skew Norm / 5d Delta | -0.0666 / -0.1656 |
+| 25d Call Wing (Spread / OI) | 69.57% / 1941.0 |
+| 25d Put Wing (Spread / OI) | 28.57% / 713.0 |
+| Risk Note |  | convexity_gate: spread 30.5% |
 
 ## Catalyst & Constituent ETFs
 

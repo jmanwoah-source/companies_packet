@@ -7,10 +7,10 @@ net_score: -51.84
 quant_composite_score: 24.08
 market_cap: 86602858000.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -28,10 +28,11 @@ tags:
 - etf/grid
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 81e1f54dead2b9163a8b1b5eff2facf486de1ea103c00aa93debc149c1c856dd
+wiki_state_hash: 44d24cc891204db09a7278b1b5ec9c86897c4bd8b7a569ef60976e2000bef2d7
 ---
 
 # Johnson Controls International plc (JCI)
@@ -45,21 +46,20 @@ wiki_state_hash: 81e1f54dead2b9163a8b1b5eff2facf486de1ea103c00aa93debc149c1c856d
 | Net Score / Quant Composite | -51.84 / 24.08 |
 | Market Cap | $86.60B (Sweet Spot $2B-$80B: No) |
 | Price | 144.29 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.361 / 0.849 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3414 / 0.4560 / 0.749 |
-| Primary 0.45d Spread / OI / DTE | 19.61% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.2200 / 0.1361 |
-| 25d Call Wing (Spread / OI) | 42.55% / 0.0 |
-| 25d Put Wing (Spread / OI) | 23.73% / 0.0 |
-| Risk Note |  | convexity_gate: spread 19.6%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.3472 / 0.4411 / 0.787 |
+| Primary 0.45d Spread / OI / DTE | 13.86% / 580 / 39 |
+| 25d Skew Norm / 5d Delta | 0.2183 / 0.1344 |
+| 25d Call Wing (Spread / OI) | 27.03% / 441.0 |
+| 25d Put Wing (Spread / OI) | 18.56% / 463.0 |
 
 ## Catalyst & Constituent ETFs
 

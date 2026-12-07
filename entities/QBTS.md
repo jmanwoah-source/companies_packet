@@ -2,9 +2,9 @@
 ticker: QBTS
 name: "D-Wave Quantum Inc."
 pillar: AI_INFRA
-tier: GOLDEN
-net_score: 91.44
-quant_composite_score: 95.72
+tier: NEUTRAL
+net_score: 80.85
+quant_composite_score: 90.43
 market_cap: 3584194390.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -28,13 +28,13 @@ tags:
 - etf/qtum
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/golden
+- tier/neutral
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 5d5a570161dd691ac5892670b395f88b93b290b1755ae0369fc99774e2a3cb57
+wiki_state_hash: 4dd2a63d3cba47581100e64b7c30d314a496c41eec466253fb145c12c584713d
 ---
 
 # D-Wave Quantum Inc. (QBTS)
@@ -44,25 +44,25 @@ wiki_state_hash: 5d5a570161dd691ac5892670b395f88b93b290b1755ae0369fc99774e2a3cb5
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | GOLDEN |
-| Net Score / Quant Composite | 91.44 / 95.72 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 80.85 / 90.43 |
 | Market Cap | $3.58B (Sweet Spot $2B-$80B: Yes) |
 | Price | 9.51 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.401 / 0.080 |
+| Bull / Bear Edge | 1.194 / 0.239 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9471 / 1.4530 / 0.652 |
-| Primary 0.45d Spread / OI / DTE | 61.54% / 295 / 46 |
-| 25d Skew Norm / 5d Delta | -0.1891 / -0.2189 |
-| 25d Call Wing (Spread / OI) | 94.21% / 2.0 |
-| 25d Put Wing (Spread / OI) | 83.19% / 2.0 |
-| Risk Note |  | convexity_gate: spread 61.5% |
+| IV 45d / RV 20d / Vol Ratio | 1.0395 / 1.2893 / 0.806 |
+| Primary 0.45d Spread / OI / DTE | 56.52% / 8001 / 39 |
+| 25d Skew Norm / 5d Delta | -0.0554 / -0.0852 |
+| 25d Call Wing (Spread / OI) | 20.00% / 3554.0 |
+| 25d Put Wing (Spread / OI) | 36.56% / 1434.0 |
+| Risk Note |  | convexity_gate: spread 56.5% |
 
 ## Catalyst & Constituent ETFs
 

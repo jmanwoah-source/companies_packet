@@ -2,16 +2,16 @@
 ticker: BE
 name: "Bloom Energy Corporation"
 pillar: ENERGY_MATERIALS
-tier: EMERGING_EDGE
-net_score: 65.41
-quant_composite_score: 82.7
+tier: NEUTRAL
+net_score: 71.73
+quant_composite_score: 85.86
 market_cap: 63716973046.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "TIGHT"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
@@ -27,14 +27,14 @@ tags:
 - pillar/energy_materials
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
-- liquidity/thin_risk
+- tier/neutral
+- gate/approved
+- liquidity/tight
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 9779fb89256f3cde90c6fae8f87abb997f46466245a2e3e103fa5fb96a0353be
+wiki_state_hash: d1e2f38455c82a05b353f074cdc57c116aae7b4c37473080fb1dc353faac9498
 ---
 
 # Bloom Energy Corporation (BE)
@@ -44,25 +44,24 @@ wiki_state_hash: 9779fb89256f3cde90c6fae8f87abb997f46466245a2e3e103fa5fb96a0353b
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 65.41 / 82.70 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 71.73 / 85.86 |
 | Market Cap | $63.72B (Sweet Spot $2B-$80B: Yes) |
 | Price | 215.51 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.006 / 0.341 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 1.064 / 0.297 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9076 / 1.4805 / 0.613 |
-| Primary 0.45d Spread / OI / DTE | 12.62% / 25 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0843 / 0.0947 |
-| 25d Call Wing (Spread / OI) | 35.44% / 1.0 |
-| 25d Put Wing (Spread / OI) | 20.63% / 2.0 |
-| Risk Note |  | convexity_gate: OI 25 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9411 / 1.5116 / 0.623 |
+| Primary 0.45d Spread / OI / DTE | 5.73% / 2239 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0709 / 0.0813 |
+| 25d Call Wing (Spread / OI) | 6.71% / 5357.0 |
+| 25d Put Wing (Spread / OI) | 8.19% / 2058.0 |
 
 ## Catalyst & Constituent ETFs
 

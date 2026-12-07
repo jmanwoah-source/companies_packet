@@ -2,14 +2,14 @@
 ticker: SYNA
 name: "Synaptics Incorporated"
 pillar: SEMI_SUBSYSTEMS
-tier: WATCHLIST
+tier: NEUTRAL
 net_score: -71.04
 quant_composite_score: 14.48
 market_cap: 4578709625.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -28,10 +28,10 @@ tags:
 - etf/xsd
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/watchlist
+- tier/neutral
 - gate/note_convexity
 - signal/filing_risk
-wiki_state_hash: 961d04e604016f99008449dc5b147b89f57865da07b95ca4db3a7306db60f44f
+wiki_state_hash: 1b566d8640da4276426c0fa186ae141400d1b6dfa702f730aa2b418af09cd250
 ---
 
 # Synaptics Incorporated (SYNA)
@@ -41,11 +41,11 @@ wiki_state_hash: 961d04e604016f99008449dc5b147b89f57865da07b95ca4db3a7306db60f44
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | WATCHLIST |
+| Tier | NEUTRAL |
 | Net Score / Quant Composite | -71.04 / 14.48 |
 | Market Cap | $4.58B (Sweet Spot $2B-$80B: Yes) |
 | Price | 115.25 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.094 / 0.849 |
 
@@ -59,7 +59,7 @@ wiki_state_hash: 961d04e604016f99008449dc5b147b89f57865da07b95ca4db3a7306db60f44
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 

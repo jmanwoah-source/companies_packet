@@ -2,14 +2,14 @@
 ticker: HON
 name: "Honeywell International Inc."
 pillar: ENERGY_MATERIALS
-tier: EMERGING_EDGE
-net_score: 64.26
-quant_composite_score: 82.13
+tier: NEUTRAL
+net_score: 18.43
+quant_composite_score: 59.22
 market_cap: 73862021479.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
@@ -29,13 +29,13 @@ tags:
 - etf/qtum
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
+- tier/neutral
+- gate/approved
 - liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: dad0b48e7df0fa891a900341d9ce40998bf4c4bf13fe01b0cec6f9dfaaab6a95
+wiki_state_hash: e8357399c33db3c38ed3ab4f496f53375a4750783bfa5f0ab7697d72bd1da184
 ---
 
 # Honeywell International Inc. (HON)
@@ -45,25 +45,24 @@ wiki_state_hash: dad0b48e7df0fa891a900341d9ce40998bf4c4bf13fe01b0cec6f9dfaaab6a9
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 64.26 / 82.13 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 18.43 / 59.22 |
 | Market Cap | $73.86B (Sweet Spot $2B-$80B: Yes) |
 | Price | 232.74 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.918 / 0.270 |
+| Bull / Bear Edge | 0.621 / 0.463 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.2817 / 0.3094 / 0.910 |
-| Primary 0.45d Spread / OI / DTE | 17.93% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | -0.0518 / -0.0551 |
-| 25d Call Wing (Spread / OI) | 70.68% / 0.0 |
-| 25d Put Wing (Spread / OI) | 128.68% / 0.0 |
-| Risk Note |  | convexity_gate: OI 0 < 100 |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.2822 / 0.3067 / 0.920 |
+| Primary 0.45d Spread / OI / DTE | 12.57% / 1243 / 39 |
+| 25d Skew Norm / 5d Delta | -0.0028 / -0.0061 |
+| 25d Call Wing (Spread / OI) | 32.91% / 1099.0 |
+| 25d Put Wing (Spread / OI) | 42.25% / 611.0 |
 
 ## Catalyst & Constituent ETFs
 

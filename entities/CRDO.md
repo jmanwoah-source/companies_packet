@@ -2,16 +2,16 @@
 ticker: CRDO
 name: "Credo Technology Group Holding Ltd"
 pillar: AI_INFRA
-tier: EMERGING_EDGE
-net_score: 86.38
-quant_composite_score: 93.19
+tier: NEUTRAL
+net_score: 80.04
+quant_composite_score: 90.02
 market_cap: 19334652910.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,11 +28,12 @@ tags:
 - etf/xsd
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_low_liq
+- tier/neutral
+- gate/approved
+- liquidity/normal
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: e5cccea5cacebb1ad2bef168a60bd90b50d69cd7fb2a83d1dff694415c18c318
+wiki_state_hash: 3eada26b19a21219e9ef53024736923693537cbbda81e50aac6f49966dadb7af
 ---
 
 # Credo Technology Group Holding Ltd (CRDO)
@@ -42,25 +43,24 @@ wiki_state_hash: e5cccea5cacebb1ad2bef168a60bd90b50d69cd7fb2a83d1dff694415c18c31
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 86.38 / 93.19 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 80.04 / 90.02 |
 | Market Cap | $19.33B (Sweet Spot $2B-$80B: Yes) |
 | Price | 102.25 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.325 / 0.213 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 1.201 / 0.266 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8841 / 1.4000 / 0.631 |
-| Primary 0.45d Spread / OI / DTE | 34.15% / 17 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0425 / -0.0082 |
-| 25d Call Wing (Spread / OI) | 36.14% / 6.0 |
-| 25d Put Wing (Spread / OI) | 29.57% / 1.0 |
-| Risk Note |  | convexity_gate: spread 34.1%; OI 17 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9751 / 1.3761 / 0.709 |
+| Primary 0.45d Spread / OI / DTE | 10.78% / 236 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0570 / 0.0063 |
+| 25d Call Wing (Spread / OI) | 11.24% / 557.0 |
+| 25d Put Wing (Spread / OI) | 6.80% / 1437.0 |
 
 ## Catalyst & Constituent ETFs
 

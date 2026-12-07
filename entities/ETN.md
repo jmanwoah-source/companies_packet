@@ -3,15 +3,15 @@ ticker: ETN
 name: "Eaton Corporation plc"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -48.96
-quant_composite_score: 25.52
+net_score: -28.74
+quant_composite_score: 35.63
 market_cap: 133170030000.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "TIGHT"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,10 +28,10 @@ tags:
 - etf/grid
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
+- gate/approved
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 21f24bdae09089d06fd60502ec0e0168ca7fdf1adf063b461db9e4fd3380932c
+wiki_state_hash: 356ad95f3835309fb3b6e110370eea1396399d6e97f18930720dee961fcdc054
 ---
 
 # Eaton Corporation plc (ETN)
@@ -42,24 +42,23 @@ wiki_state_hash: 21f24bdae09089d06fd60502ec0e0168ca7fdf1adf063b461db9e4fd3380932
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -48.96 / 25.52 |
+| Net Score / Quant Composite | -28.74 / 35.63 |
 | Market Cap | $133.17B (Sweet Spot $2B-$80B: No) |
 | Price | 342.78 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.374 / 0.829 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.489 / 0.740 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4493 / 0.5937 / 0.757 |
-| Primary 0.45d Spread / OI / DTE | 15.38% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0944 / 0.0436 |
-| 25d Call Wing (Spread / OI) | 31.88% / 3.0 |
-| 25d Put Wing (Spread / OI) | 15.71% / 0.0 |
-| Risk Note |  | convexity_gate: OI 0 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.4573 / 0.5881 / 0.778 |
+| Primary 0.45d Spread / OI / DTE | 5.74% / 182 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1345 / 0.0837 |
+| 25d Call Wing (Spread / OI) | 14.55% / 432.0 |
+| 25d Put Wing (Spread / OI) | 11.63% / 560.0 |
 
 ## Catalyst & Constituent ETFs
 

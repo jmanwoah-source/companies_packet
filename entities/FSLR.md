@@ -3,13 +3,13 @@ ticker: FSLR
 name: "First Solar, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -42.21
-quant_composite_score: 28.9
+net_score: -22.95
+quant_composite_score: 38.53
 market_cap: 16085606460.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 86845fb434b2542aaee7d99dcb4f295897ecaaf808fc5515384d9c40b49fd1b0
+wiki_state_hash: 2c04bcd26b90d29db32a5bd95ccc8c94653d91b5e8963852e06e24945e7cbcdf
 ---
 
 # First Solar, Inc. (FSLR)
@@ -42,24 +42,24 @@ wiki_state_hash: 86845fb434b2542aaee7d99dcb4f295897ecaaf808fc5515384d9c40b49fd1b
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -42.21 / 28.90 |
+| Net Score / Quant Composite | -22.95 / 38.53 |
 | Market Cap | $16.09B (Sweet Spot $2B-$80B: Yes) |
 | Price | 149.66 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.385 / 0.767 |
+| Bull / Bear Edge | 0.423 / 0.622 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5363 / 0.6200 / 0.865 |
-| Primary 0.45d Spread / OI / DTE | 39.02% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0567 / 0.0199 |
-| 25d Call Wing (Spread / OI) | 77.12% / 0.0 |
-| 25d Put Wing (Spread / OI) | 69.55% / 0.0 |
-| Risk Note |  | convexity_gate: spread 39.0%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.5678 / 0.6002 / 0.946 |
+| Primary 0.45d Spread / OI / DTE | 23.49% / 613 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0481 / 0.0113 |
+| 25d Call Wing (Spread / OI) | 85.27% / 4964.0 |
+| 25d Put Wing (Spread / OI) | 27.72% / 2510.0 |
+| Risk Note |  | convexity_gate: spread 23.5% |
 
 ## Catalyst & Constituent ETFs
 

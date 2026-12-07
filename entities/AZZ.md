@@ -3,15 +3,15 @@ ticker: AZZ
 name: "AZZ Inc."
 pillar: ENERGY_MATERIALS
 tier: EMERGING_EDGE
-net_score: 86.39
-quant_composite_score: 93.2
+net_score: 86.81
+quant_composite_score: 93.41
 market_cap: 3911807644.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,9 +29,9 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
-- gate/note_convexity
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: e071607773479151a64cbade76d9c277d4aba58b1830be174a550d81db15b6a7
+wiki_state_hash: 8ca00b2a0af20d5830aac32df1a848ddb4c2e81eb6a0a1087d1e5a7f3d1127cb
 ---
 
 # AZZ Inc. (AZZ)
@@ -42,29 +42,39 @@ wiki_state_hash: e071607773479151a64cbade76d9c277d4aba58b1830be174a550d81db15b6a
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 86.39 / 93.20 |
+| Net Score / Quant Composite | 86.81 / 93.41 |
 | Market Cap | $3.91B (Sweet Spot $2B-$80B: Yes) |
 | Price | 130.73 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 1.170 / 0.058 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.204 / 0.077 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.4401 / 0.4350 / 1.012 |
+| Primary 0.45d Spread / OI / DTE | 36.80% / 1 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1279 / -0.0597 |
+| 25d Call Wing (Spread / OI) | 102.70% / 2.0 |
+| 25d Put Wing (Spread / OI) | 101.75% / 0.0 |
+| Risk Note |  | convexity_gate: spread 36.8%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
 - Earnings: 2027-01-06 (days: 30, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: GRID (0.02%)
+
+## Adversarial Red Team
+
+| Field | Value |
+|---|---|
+| As-Of / Direction | 2026-12-07 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 10% / +5.0 |
+| 10-K Corpus / Degraded | 13942 chars / No |
+| Primary Risk | No material red flags detected in transcript or 10-K. Strong organic growth and steady backlog support bullish thesis. |
+| Tribunal Summary | Transcript shows strong Q2 execution (+16.7% sales) and steady backlog with no churn. Acquisition impact minimal (1 month). Winter risk noted but managed. No dilution or margin compression evident. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-07)

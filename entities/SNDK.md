@@ -7,11 +7,11 @@ net_score: 93.6
 quant_composite_score: 96.8
 market_cap: 116631754900.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "TIGHT"
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
@@ -27,10 +27,10 @@ tags:
 - pillar/ai_infra
 - mcap/mega_corridor
 - tier/golden
-- gate/note_convexity
+- gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 232a892f6000334628a06b8b974e843290f12950ad23ba69987cd7b628995572
+wiki_state_hash: c83b48a3d6eecfdac91dd7be577f5bb18a14622fad45bdc1bb32cbed04eece65
 ---
 
 # Sandisk Corporation (SNDK)
@@ -44,21 +44,20 @@ wiki_state_hash: 232a892f6000334628a06b8b974e843290f12950ad23ba69987cd7b62899557
 | Net Score / Quant Composite | 93.60 / 96.80 |
 | Market Cap | $116.63B (Sweet Spot $2B-$80B: No) |
 | Price | 102.46 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / OK |
 | Bull / Bear Edge | 1.449 / 0.000 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9924 / 1.3477 / 0.736 |
-| Primary 0.45d Spread / OI / DTE | 4.26% / 84 / 46 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.0210 / 1.4109 / 0.724 |
+| Primary 0.45d Spread / OI / DTE | 2.30% / 15766 / 39 |
 | 25d Skew Norm / 5d Delta | 0.0503 / -0.0353 |
-| 25d Call Wing (Spread / OI) | 13.04% / 143.0 |
-| 25d Put Wing (Spread / OI) | 7.02% / 30.0 |
-| Risk Note |  | convexity_gate: OI 84 < 100 |
+| 25d Call Wing (Spread / OI) | 7.79% / 6990.0 |
+| 25d Put Wing (Spread / OI) | 5.50% / 1556.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -69,11 +68,11 @@ wiki_state_hash: 232a892f6000334628a06b8b974e843290f12950ad23ba69987cd7b62899557
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-12-05 / CALL |
-| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
-| 10-K Corpus / Degraded | 9330 chars / No |
-| Primary Risk | Fortress balance sheet (Z=14.43), high margins (85.1%), strong FCF. No dilution or inventory stall. MFI 70.6 is overbought but not a kill signal. |
-| Tribunal Summary | MFI 70.6 indicates overbought conditions, but fortress balance sheet and strong AI-driven demand narrative support the call thesis. Thin short wing is a risk, but fundamentals are pristine. |
+| As-Of / Direction | 2026-12-07 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 30% / +2.0 |
+| 10-K Corpus / Degraded | 9096 chars / No |
+| Primary Risk | Short volume spike (23%) and put/call ratio anomaly (3rd percentile) suggest institutional hedging or short interest despite bullish transcript. Sentiment-price divergence (-10.9% drop) indicates potential trap. |
+| Tribunal Summary | Bullish transcript contradicted by technicals: 23% short volume, extreme call skew, and 10.9% price drop. While fundamentals are strong (AltmanZ 14.43, above guidance), the disconnect suggests a potential liquidity trap or short-squeeze reversal risk rather than organic demand surge. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-07)

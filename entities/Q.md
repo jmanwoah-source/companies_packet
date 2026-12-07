@@ -3,15 +3,15 @@ ticker: Q
 name: "Qnity Electronics, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -4.78
-quant_composite_score: 47.61
+net_score: 34.14
+quant_composite_score: 67.07
 market_cap: 24138236202.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,9 +28,9 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 75aefeeaa1c184651679a2600e46c0c8909d78c70aef598d9f9d191e3625af05
+wiki_state_hash: cb5b0b3d161e2fdfbb679df4a9c52f7dae3f17639471ec0e4fe8ab70845fe1e9
 ---
 
 # Qnity Electronics, Inc. (Q)
@@ -41,24 +41,24 @@ wiki_state_hash: 75aefeeaa1c184651679a2600e46c0c8909d78c70aef598d9f9d191e3625af0
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -4.78 / 47.61 |
+| Net Score / Quant Composite | 34.14 / 67.07 |
 | Market Cap | $24.14B (Sweet Spot $2B-$80B: Yes) |
 | Price | 115.47 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.490 / 0.531 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.826 / 0.523 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5610 / 0.7331 / 0.765 |
+| Primary 0.45d Spread / OI / DTE | 19.05% / 19 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0488 / -0.0757 |
+| 25d Call Wing (Spread / OI) | 32.26% / 534.0 |
+| 25d Put Wing (Spread / OI) | 25.35% / 89.0 |
+| Risk Note |  | convexity_gate: spread 19.0%; OI 19 < 100 |
 
 ## Catalyst & Constituent ETFs
 

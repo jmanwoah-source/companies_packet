@@ -3,15 +3,15 @@ ticker: DELL
 name: "Dell Technologies Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 24.15
-quant_composite_score: 62.08
+net_score: 67.58
+quant_composite_score: 83.79
 market_cap: 225198513672.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "TIGHT"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
@@ -27,10 +27,10 @@ tags:
 - pillar/ai_infra
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
+- gate/approved
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 139ddbd7f68743654dd96fd9c7b7bf6005cb8c4834665f2fa392e79ff8776777
+wiki_state_hash: ae39e056ec371a79eff23fc7ce7bd7048dc96b5c6958009137145d453a41d169
 ---
 
 # Dell Technologies Inc. (DELL)
@@ -41,24 +41,23 @@ wiki_state_hash: 139ddbd7f68743654dd96fd9c7b7bf6005cb8c4834665f2fa392e79ff877677
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 24.15 / 62.08 |
+| Net Score / Quant Composite | 67.58 / 83.79 |
 | Market Cap | $225.20B (Sweet Spot $2B-$80B: No) |
 | Price | 354.19 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.821 / 0.612 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 1.097 / 0.399 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7284 / 1.2285 / 0.593 |
-| Primary 0.45d Spread / OI / DTE | 14.01% / 7 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1450 / 0.0622 |
-| 25d Call Wing (Spread / OI) | 16.44% / 19.0 |
-| 25d Put Wing (Spread / OI) | 12.14% / 6.0 |
-| Risk Note |  | convexity_gate: OI 7 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7495 / 1.2247 / 0.612 |
+| Primary 0.45d Spread / OI / DTE | 6.15% / 780 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1219 / 0.0391 |
+| 25d Call Wing (Spread / OI) | 11.09% / 2057.0 |
+| 25d Put Wing (Spread / OI) | 8.61% / 1323.0 |
 
 ## Catalyst & Constituent ETFs
 

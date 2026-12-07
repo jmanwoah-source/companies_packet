@@ -3,14 +3,14 @@ ticker: SNPS
 name: "Synopsys, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -39.88
-quant_composite_score: 30.06
+net_score: -49.48
+quant_composite_score: 25.26
 market_cap: 77890714767.0
 execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -31,8 +31,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_earnings
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 820bbd35a9b5d6398a33e2b61345252bab6abf04c557b2df1cfaf6b80c70b644
+wiki_state_hash: 439a9db8f37c32fd8988d4a5c5a249068704ffd1670ca6902722df1e303f61a8
 ---
 
 # Synopsys, Inc. (SNPS)
@@ -43,24 +44,23 @@ wiki_state_hash: 820bbd35a9b5d6398a33e2b61345252bab6abf04c557b2df1cfaf6b80c70b64
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -39.88 / 30.06 |
+| Net Score / Quant Composite | -49.48 / 25.26 |
 | Market Cap | $77.89B (Sweet Spot $2B-$80B: Yes) |
 | Price | 406.45 |
 | Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.339 / 0.698 |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.283 / 0.744 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.5543 / 0.5390 / 1.028 |
-| Primary 0.45d Spread / OI / DTE | 26.42% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1182 / 0.0558 |
-| 25d Call Wing (Spread / OI) | 72.92% / 0.0 |
-| 25d Put Wing (Spread / OI) | 46.15% / 0.0 |
-| Risk Note |  | convexity_gate: spread 26.4%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.5915 / 0.5305 / 1.115 |
+| Primary 0.45d Spread / OI / DTE | 13.00% / 357 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0930 / 0.0306 |
+| 25d Call Wing (Spread / OI) | 58.00% / 138.0 |
+| 25d Put Wing (Spread / OI) | 47.41% / 332.0 |
 
 ## Catalyst & Constituent ETFs
 

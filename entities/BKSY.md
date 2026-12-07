@@ -2,16 +2,16 @@
 ticker: BKSY
 name: "BlackSky Technology Inc."
 pillar: DEFENSE
-tier: WATCHLIST
-net_score: -61.82
-quant_composite_score: 19.09
+tier: NEUTRAL
+net_score: -36.84
+quant_composite_score: 31.58
 market_cap: 660915465.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -20,9 +20,9 @@ tags:
 - etf/jedi
 - etf/shld
 - mcap/small
-- tier/watchlist
-- gate/note_convexity
-wiki_state_hash: 0fcfd4e61eae34afeae947aa00d6b67ac63625185dcd6ed22b90f1293533f447
+- tier/neutral
+- gate/note_low_liq
+wiki_state_hash: 7b3e13b299f9bb032afcba28dc4748c4575f745cf3de0b7785ac73b13e7274f5
 ---
 
 # BlackSky Technology Inc. (BKSY)
@@ -32,25 +32,25 @@ wiki_state_hash: 0fcfd4e61eae34afeae947aa00d6b67ac63625185dcd6ed22b90f1293533f44
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -61.82 / 19.09 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -36.84 / 31.58 |
 | Market Cap | $660.9M (Sweet Spot $2B-$80B: No) |
 | Price | 16.08 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.172 / 0.786 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.469 / 0.798 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8509 / 1.0135 / 0.840 |
+| Primary 0.45d Spread / OI / DTE | 38.46% / 6 / 39 |
+| 25d Skew Norm / 5d Delta | -0.1181 / -0.2274 |
+| 25d Call Wing (Spread / OI) | 56.00% / 135.0 |
+| 25d Put Wing (Spread / OI) | 140.00% / 208.0 |
+| Risk Note |  | convexity_gate: spread 38.5%; OI 6 < 100 |
 
 ## Catalyst & Constituent ETFs
 

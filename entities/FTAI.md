@@ -2,19 +2,19 @@
 ticker: FTAI
 name: "FTAI Aviation Ltd."
 pillar: DEFENSE
-tier: MIRAGE_SHORT
-net_score: -84.61
-quant_composite_score: 7.7
+tier: NEUTRAL
+net_score: -71.89
+quant_composite_score: 14.05
 market_cap: 18319214680.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
-s5_action: "CLEAN_SHORT"
+s5_action: "MONITOR"
 s5_d30: -9.54
 s5_sv_pct: 65.83
 s5_dtc: 3.29
@@ -27,10 +27,9 @@ tags:
 - pillar/defense
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/mirage_short
+- tier/neutral
 - gate/note_low_liq
-- action/clean_short
-wiki_state_hash: 1bfde1d463fa23657f4b4729a2ae3b6a91252b1f35a1a9546c48b632ca277a02
+wiki_state_hash: be1e22093ddfb7d11186c7e6800a8c8250f6f9abe35539e0ed45581e481f5c55
 ---
 
 # FTAI Aviation Ltd. (FTAI)
@@ -40,25 +39,25 @@ wiki_state_hash: 1bfde1d463fa23657f4b4729a2ae3b6a91252b1f35a1a9546c48b632ca277a0
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -84.61 / 7.70 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -71.89 / 14.05 |
 | Market Cap | $18.32B (Sweet Spot $2B-$80B: Yes) |
 | Price | 179.14 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.035 / 1.090 |
+| Bull / Bear Edge | 0.132 / 0.902 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6478 / 0.8711 / 0.744 |
-| Primary 0.45d Spread / OI / DTE | 56.00% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0823 / 0.0665 |
-| 25d Call Wing (Spread / OI) | 91.89% / 0.0 |
-| 25d Put Wing (Spread / OI) | 89.23% / 0.0 |
-| Risk Note |  | convexity_gate: spread 56.0%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.7303 / 0.7977 / 0.916 |
+| Primary 0.45d Spread / OI / DTE | 32.20% / 76 / 39 |
+| 25d Skew Norm / 5d Delta | -0.0663 / -0.0821 |
+| 25d Call Wing (Spread / OI) | 62.75% / 97.0 |
+| 25d Put Wing (Spread / OI) | 72.59% / 96.0 |
+| Risk Note |  | convexity_gate: spread 32.2%; OI 76 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -77,7 +76,7 @@ wiki_state_hash: 1bfde1d463fa23657f4b4729a2ae3b6a91252b1f35a1a9546c48b632ca277a0
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-07)
-- **Action:** `CLEAN_SHORT` | **Signal Hubs:** [[HUB_SIGNAL_CLEAN_SHORT]]
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |

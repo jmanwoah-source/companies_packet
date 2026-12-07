@@ -2,14 +2,14 @@
 ticker: MDB
 name: "MongoDB, Inc."
 pillar: NEXTGEN_COMPUTE
-tier: GOLDEN
+tier: NEUTRAL
 net_score: 92.69
 quant_composite_score: 96.34
 market_cap: 20939573846.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
@@ -28,10 +28,10 @@ tags:
 - etf/qtum
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/golden
+- tier/neutral
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: ea732b1aebb6dc15cfe8825b7a1e45d26bb99e646288006640b69b125dba06a4
+wiki_state_hash: 68e490d8e69fe20ec76727bbe87582626d02adba242143f76d6d818f10a2e56b
 ---
 
 # MongoDB, Inc. (MDB)
@@ -41,11 +41,11 @@ wiki_state_hash: ea732b1aebb6dc15cfe8825b7a1e45d26bb99e646288006640b69b125dba06a
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | GOLDEN |
+| Tier | NEUTRAL |
 | Net Score / Quant Composite | 92.69 / 96.34 |
 | Market Cap | $20.94B (Sweet Spot $2B-$80B: Yes) |
 | Price | 260.09 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 1.488 / 0.098 |
 
@@ -54,12 +54,12 @@ wiki_state_hash: ea732b1aebb6dc15cfe8825b7a1e45d26bb99e646288006640b69b125dba06a
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5996 / 0.9635 / 0.622 |
-| Primary 0.45d Spread / OI / DTE | 51.76% / 1 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0762 / 0.0332 |
-| 25d Call Wing (Spread / OI) | 77.78% / 1.0 |
-| 25d Put Wing (Spread / OI) | 81.68% / 4.0 |
-| Risk Note |  | convexity_gate: spread 51.8%; OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6141 / 0.9553 / 0.643 |
+| Primary 0.45d Spread / OI / DTE | 22.65% / 203 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1202 / 0.0772 |
+| 25d Call Wing (Spread / OI) | 8.45% / 429.0 |
+| 25d Put Wing (Spread / OI) | 38.17% / 650.0 |
+| Risk Note |  | convexity_gate: spread 22.6% |
 
 ## Catalyst & Constituent ETFs
 

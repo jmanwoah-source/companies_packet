@@ -2,16 +2,16 @@
 ticker: NOC
 name: "Northrop Grumman Corporation"
 pillar: NEXTGEN_COMPUTE
-tier: EMERGING_EDGE
-net_score: 41.16
-quant_composite_score: 70.58
+tier: NEUTRAL
+net_score: 42.58
+quant_composite_score: 71.29
 market_cap: 83363155200.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "RICH_VOL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,10 +28,10 @@ tags:
 - etf/qtum
 - etf/shld
 - mcap/mega_corridor
-- tier/emerging_edge
-- gate/note_convexity
+- tier/neutral
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 16ed98e050b4d54e830abd39381dc92e40e6a28254ed23dece4b6627cae99932
+wiki_state_hash: e45cbed20db1f504a67ab62c7975f24f18639f86eb9b65ff1b000e37674d763c
 ---
 
 # Northrop Grumman Corporation (NOC)
@@ -41,25 +41,25 @@ wiki_state_hash: 16ed98e050b4d54e830abd39381dc92e40e6a28254ed23dece4b6627cae9993
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 41.16 / 70.58 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 42.58 / 71.29 |
 | Market Cap | $83.36B (Sweet Spot $2B-$80B: No) |
 | Price | 586.80 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.719 / 0.347 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.602 / 0.216 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.2838 / 0.2444 / 1.161 |
+| Primary 0.45d Spread / OI / DTE | 39.08% / 10 / 39 |
+| 25d Skew Norm / 5d Delta | -0.0447 / -0.0194 |
+| 25d Call Wing (Spread / OI) | 70.89% / 73.0 |
+| 25d Put Wing (Spread / OI) | 85.35% / 1.0 |
+| Risk Note |  | convexity_gate: spread 39.1%; OI 10 < 100 |
 
 ## Catalyst & Constituent ETFs
 

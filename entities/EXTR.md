@@ -3,15 +3,15 @@ ticker: EXTR
 name: "Extreme Networks, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 19.1
-quant_composite_score: 59.55
+net_score: 31.83
+quant_composite_score: 65.92
 market_cap: 3765181700.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
@@ -28,11 +28,11 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: d51a99747de6c4437c26b066ceeb513c33aa1f83d8606839691844f927041522
+wiki_state_hash: 9edde29529bb4c4b00f040c2ccbb1069b8e52e9c9424b5ede10f4675b5a6b857
 ---
 
 # Extreme Networks, Inc. (EXTR)
@@ -43,24 +43,24 @@ wiki_state_hash: d51a99747de6c4437c26b066ceeb513c33aa1f83d8606839691844f92704152
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 19.10 / 59.55 |
+| Net Score / Quant Composite | 31.83 / 65.92 |
 | Market Cap | $3.77B (Sweet Spot $2B-$80B: Yes) |
 | Price | 28.70 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.604 / 0.439 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.759 / 0.479 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5590 / 0.6321 / 0.884 |
+| Primary 0.45d Spread / OI / DTE | 139.39% / 6 / 39 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| 25d Put Wing (Spread / OI) | 184.00% / 0.0 |
+| Risk Note |  | convexity_gate: spread 139.4%; OI 6 < 100 |
 
 ## Catalyst & Constituent ETFs
 

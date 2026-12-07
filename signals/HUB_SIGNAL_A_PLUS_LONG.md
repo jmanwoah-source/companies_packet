@@ -8,4 +8,4 @@ Back to [[SIGNAL_COCKPIT]] | [[HUB_MACRO_REGIME]]
 
 | Ticker | Tier | Net | Conv | d30 | SV% | DTC | P/C Vol | 5d EM | Div | SEC Mat |
 |---|---|---:|---|---:|---:|---:|---:|---:|---:|---:|
-| [[IONQ]] | WATCHLIST | -69.9 | CHEAP_CONVEXITY | 47.9 | 40.5% | 2.15 | 0.735 | 16.29% | -0.3276 | None |
+| [[IONQ]] | NEUTRAL | -73.8 | CHEAP_CONVEXITY | 47.9 | 40.5% | 2.15 | 0.735 | 16.29% | -0.3276 | None |

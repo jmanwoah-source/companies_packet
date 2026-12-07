@@ -2,16 +2,16 @@
 ticker: MTSI
 name: "MACOM Technology Solutions Holdings, Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: EMERGING_EDGE
-net_score: 58.67
-quant_composite_score: 79.33
+tier: NEUTRAL
+net_score: 62.18
+quant_composite_score: 81.09
 market_cap: 17380864659.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,10 +28,10 @@ tags:
 - etf/xsd
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
+- tier/neutral
+- gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: 604712ddb459bb8cebd6c23f9cf9fa1c6846531b9c7203ec0fbeb0141a5e8408
+wiki_state_hash: 1f788068f0deb594dfe420e8a4fcd215165178adfa030a6bf53d2442b73edd1b
 ---
 
 # MACOM Technology Solutions Holdings, Inc. (MTSI)
@@ -41,25 +41,25 @@ wiki_state_hash: 604712ddb459bb8cebd6c23f9cf9fa1c6846531b9c7203ec0fbeb0141a5e840
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 58.67 / 79.33 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 62.18 / 81.09 |
 | Market Cap | $17.38B (Sweet Spot $2B-$80B: Yes) |
 | Price | 226.35 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.830 / 0.258 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.950 / 0.331 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7710 / 1.2140 / 0.635 |
+| Primary 0.45d Spread / OI / DTE | 29.35% / 3 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0931 / -0.0118 |
+| 25d Call Wing (Spread / OI) | 64.71% / 21.0 |
+| 25d Put Wing (Spread / OI) | 45.36% / 2.0 |
+| Risk Note |  | convexity_gate: spread 29.4%; OI 3 < 100 |
 
 ## Catalyst & Constituent ETFs
 

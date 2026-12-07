@@ -3,8 +3,8 @@ ticker: LMT
 name: "Lockheed Martin Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: EMERGING_EDGE
-net_score: 65.84
-quant_composite_score: 82.92
+net_score: 63.06
+quant_composite_score: 81.53
 market_cap: 144865319790.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -31,7 +31,7 @@ tags:
 - tier/emerging_edge
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 618eb473d2d285a2176854f54f1923630eb787597891ffa8d3e3fc1568575280
+wiki_state_hash: 5458d8713df950afc1dd2d3d6cab977fbf4e12768f1226884cbb94a994f68137
 ---
 
 # Lockheed Martin Corporation (LMT)
@@ -42,29 +42,39 @@ wiki_state_hash: 618eb473d2d285a2176854f54f1923630eb787597891ffa8d3e3fc156857528
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 65.84 / 82.92 |
+| Net Score / Quant Composite | 63.06 / 81.53 |
 | Market Cap | $144.87B (Sweet Spot $2B-$80B: No) |
 | Price | 627.11 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.910 / 0.239 |
+| Bull / Bear Edge | 0.908 / 0.278 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.2688 / 0.2667 / 1.008 |
-| Primary 0.45d Spread / OI / DTE | 38.10% / 7 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0889 / 0.1279 |
-| 25d Call Wing (Spread / OI) | 105.88% / 35.0 |
-| 25d Put Wing (Spread / OI) | 91.89% / 0.0 |
-| Risk Note |  | convexity_gate: spread 38.1%; OI 7 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.2648 / 0.2659 / 0.996 |
+| Primary 0.45d Spread / OI / DTE | 21.02% / 223 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0121 / 0.0511 |
+| 25d Call Wing (Spread / OI) | 50.85% / 274.0 |
+| 25d Put Wing (Spread / OI) | 12.77% / 25.0 |
+| Risk Note |  | convexity_gate: spread 21.0% |
 
 ## Catalyst & Constituent ETFs
 
 - Earnings: 2027-01-26 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (7.77%), QTUM (1.54%)
+
+## Adversarial Red Team
+
+| Field | Value |
+|---|---|
+| As-Of / Direction | 2026-12-07 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 10% / +5.0 |
+| 10-K Corpus / Degraded | 14706 chars / No |
+| Primary Risk | No evidence found. Strong backlog, raised guidance, fortress balance sheet, no dilution. |
+| Tribunal Summary | Strong bull case: Record backlog $292B, raised FY guidance, F-35 upside. No dilution, churn, or margin compression. Geopolitical tailwinds support durability. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-07)

@@ -2,9 +2,9 @@
 ticker: WDC
 name: "Western Digital Corporation"
 pillar: AI_INFRA
-tier: GOLDEN
-net_score: 88.76
-quant_composite_score: 94.38
+tier: NEUTRAL
+net_score: 87.07
+quant_composite_score: 93.54
 market_cap: 118151311720.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -26,10 +26,10 @@ s5_updated: "2026-12-07"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
-- tier/golden
+- tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 081d87c6c8b03054fa5ec1225e091695171601a1e876c30c5dfe294f47fa15df
+wiki_state_hash: d6e8c41c178013456fd30fb74537826567f917b05224a46db09e0fadf8a618fa
 ---
 
 # Western Digital Corporation (WDC)
@@ -39,25 +39,25 @@ wiki_state_hash: 081d87c6c8b03054fa5ec1225e091695171601a1e876c30c5dfe294f47fa15d
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | GOLDEN |
-| Net Score / Quant Composite | 88.76 / 94.38 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 87.07 / 93.54 |
 | Market Cap | $118.15B (Sweet Spot $2B-$80B: No) |
 | Price | 315.64 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.332 / 0.133 |
+| Bull / Bear Edge | 1.242 / 0.106 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7914 / 1.0469 / 0.756 |
-| Primary 0.45d Spread / OI / DTE | 40.93% / 8 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0302 / -0.0374 |
-| 25d Call Wing (Spread / OI) | 64.30% / 0.0 |
-| 25d Put Wing (Spread / OI) | 22.43% / 5.0 |
-| Risk Note |  | convexity_gate: spread 40.9%; OI 8 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7572 / 1.0574 / 0.716 |
+| Primary 0.45d Spread / OI / DTE | 33.26% / 406 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0576 / -0.0100 |
+| 25d Call Wing (Spread / OI) | 29.93% / 1167.0 |
+| 25d Put Wing (Spread / OI) | 13.49% / 621.0 |
+| Risk Note |  | convexity_gate: spread 33.3% |
 
 ## Catalyst & Constituent ETFs
 

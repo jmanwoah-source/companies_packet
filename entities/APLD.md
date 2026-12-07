@@ -2,16 +2,16 @@
 ticker: APLD
 name: "Applied Digital Corp."
 pillar: AI_INFRA
-tier: WATCHLIST
-net_score: -67.77
-quant_composite_score: 16.12
+tier: NEUTRAL
+net_score: -49.8
+quant_composite_score: 25.1
 market_cap: 4381589659.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "THIN_RISK"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,10 +28,11 @@ tags:
 - etf/dtcr
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/watchlist
-- gate/note_low_liq
+- tier/neutral
+- gate/approved
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 18e7bd5ba4c575c05a03dd1a8d6bf94d57597c675af3a6dfb53086a8e2028f4b
+wiki_state_hash: e6e98b35a7c26af229174cb3b779c7f92ff28dcacb7819acbda377b909869d5f
 ---
 
 # Applied Digital Corp. (APLD)
@@ -41,25 +42,25 @@ wiki_state_hash: 18e7bd5ba4c575c05a03dd1a8d6bf94d57597c675af3a6dfb53086a8e2028f4
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -67.77 / 16.12 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -49.80 / 25.10 |
 | Market Cap | $4.38B (Sweet Spot $2B-$80B: Yes) |
 | Price | 14.49 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.283 / 0.984 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / OK |
+| Bull / Bear Edge | 0.386 / 0.851 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.1129 / 1.4425 / 0.771 |
-| Primary 0.45d Spread / OI / DTE | 78.75% / 15 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1160 / 0.0563 |
-| 25d Call Wing (Spread / OI) | 162.79% / 1.0 |
-| 25d Put Wing (Spread / OI) | 79.65% / 0.0 |
-| Risk Note |  | convexity_gate: spread 78.7%; OI 15 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.2048 / 1.4202 / 0.848 |
+| Primary 0.45d Spread / OI / DTE | 16.14% / 7909 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0618 / 0.0021 |
+| 25d Call Wing (Spread / OI) | 9.52% / 7960.0 |
+| 25d Put Wing (Spread / OI) | 6.06% / 1253.0 |
+| Risk Note |  | convexity_gate: spread 16.1% |
 
 ## Catalyst & Constituent ETFs
 

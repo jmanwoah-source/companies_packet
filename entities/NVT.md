@@ -2,16 +2,16 @@
 ticker: NVT
 name: "nVent Electric plc"
 pillar: ENERGY_MATERIALS
-tier: EMERGING_EDGE
-net_score: 63.07
-quant_composite_score: 81.54
+tier: NEUTRAL
+net_score: 64.54
+quant_composite_score: 82.27
 market_cap: 18113526545.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,9 +28,9 @@ tags:
 - etf/grid
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
-wiki_state_hash: fa4bebe87bea8718b49a01ad7356af37acccb78396423032d25f75fd9a275085
+- tier/neutral
+- gate/note_low_liq
+wiki_state_hash: dbf51f9d75db9462ea1a643ffcb7d23685ec650538e875420b9ef285b0628ac5
 ---
 
 # nVent Electric plc (NVT)
@@ -40,25 +40,25 @@ wiki_state_hash: fa4bebe87bea8718b49a01ad7356af37acccb78396423032d25f75fd9a27508
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 63.07 / 81.54 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 64.54 / 82.27 |
 | Market Cap | $18.11B (Sweet Spot $2B-$80B: Yes) |
 | Price | 112.09 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.863 / 0.231 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.005 / 0.353 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6143 / 0.7008 / 0.876 |
+| Primary 0.45d Spread / OI / DTE | 44.27% / 112 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1940 / -0.0305 |
+| 25d Call Wing (Spread / OI) | 80.29% / 171.0 |
+| 25d Put Wing (Spread / OI) | 55.32% / 80.0 |
+| Risk Note |  | convexity_gate: spread 44.3% |
 
 ## Catalyst & Constituent ETFs
 

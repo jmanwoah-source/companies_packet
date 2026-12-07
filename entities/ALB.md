@@ -3,14 +3,14 @@ ticker: ALB
 name: "Albemarle Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -58.32
-quant_composite_score: 20.84
+net_score: -51.78
+quant_composite_score: 24.11
 market_cap: 10002514801.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
+options_gate: "APPROVED"
+conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -29,9 +29,10 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 5709de09453a820a213ef8c2d8442064bac6597546a9213c8707bb4517507eb6
+wiki_state_hash: 85642691c7e60b1f390c1e390c6be5566fdc3fdf0a75ed5607785074a2032563
 ---
 
 # Albemarle Corporation (ALB)
@@ -42,24 +43,23 @@ wiki_state_hash: 5709de09453a820a213ef8c2d8442064bac6597546a9213c8707bb4517507eb
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -58.32 / 20.84 |
+| Net Score / Quant Composite | -51.78 / 24.11 |
 | Market Cap | $10.00B (Sweet Spot $2B-$80B: Yes) |
 | Price | 84.76 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.229 / 0.796 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.151 / 0.638 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.4237 / 0.3845 / 1.102 |
-| Primary 0.45d Spread / OI / DTE | 45.96% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1633 / 0.1109 |
-| 25d Call Wing (Spread / OI) | 74.80% / 0.0 |
-| 25d Put Wing (Spread / OI) | 47.97% / 0.0 |
-| Risk Note |  | convexity_gate: spread 46.0%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.4615 / 0.3799 / 1.215 |
+| Primary 0.45d Spread / OI / DTE | 11.28% / 726 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1480 / 0.0956 |
+| 25d Call Wing (Spread / OI) | 25.95% / 1398.0 |
+| 25d Put Wing (Spread / OI) | 42.48% / 617.0 |
 
 ## Catalyst & Constituent ETFs
 

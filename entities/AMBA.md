@@ -3,8 +3,8 @@ ticker: AMBA
 name: "Ambarella, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 20.5
-quant_composite_score: 60.25
+net_score: -29.08
+quant_composite_score: 35.46
 market_cap: 1565680241.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 5450a0010d9968a5da1cd9ba4ebbb038c07e8ee02a2b403fed036c0bf2a5faa3
+wiki_state_hash: fd72996f77d72ec893f9410e3093ea7a745c73c715acf6c5f159d615804c3f1f
 ---
 
 # Ambarella, Inc. (AMBA)
@@ -42,24 +42,24 @@ wiki_state_hash: 5450a0010d9968a5da1cd9ba4ebbb038c07e8ee02a2b403fed036c0bf2a5faa
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 20.50 / 60.25 |
+| Net Score / Quant Composite | -29.08 / 35.46 |
 | Market Cap | $1.57B (Sweet Spot $2B-$80B: No) |
 | Price | 35.47 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.731 / 0.554 |
+| Bull / Bear Edge | 0.487 / 0.742 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7838 / 1.3384 / 0.586 |
-| Primary 0.45d Spread / OI / DTE | 81.90% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1258 / 0.0968 |
-| 25d Call Wing (Spread / OI) | 190.24% / 0.0 |
-| 25d Put Wing (Spread / OI) | 121.84% / 0.0 |
-| Risk Note |  | convexity_gate: spread 81.9%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.9473 / 1.3377 / 0.708 |
+| Primary 0.45d Spread / OI / DTE | 46.73% / 21 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0656 / 0.0366 |
+| 25d Call Wing (Spread / OI) | 28.57% / 195.0 |
+| 25d Put Wing (Spread / OI) | 58.82% / 128.0 |
+| Risk Note |  | convexity_gate: spread 46.7%; OI 21 < 100 |
 
 ## Catalyst & Constituent ETFs
 

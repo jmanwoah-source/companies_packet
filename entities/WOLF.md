@@ -2,19 +2,19 @@
 ticker: WOLF
 name: "Wolfspeed Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: MIRAGE_SHORT
-net_score: -79.77
-quant_composite_score: 10.12
+tier: NEUTRAL
+net_score: -83.96
+quant_composite_score: 8.02
 market_cap: 1098428499.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "CLEAN_SHORT"
+s5_action: "MONITOR"
 s5_d30: -3.32
 s5_sv_pct: 46.17
 s5_dtc: 9.72
@@ -27,10 +27,10 @@ tags:
 - pillar/semi_subsystems
 - etf/xsd
 - mcap/small
-- tier/mirage_short
-- gate/note_low_liq
-- action/clean_short
-wiki_state_hash: 4bbbc35723c55b74da41c8439b84360b0094f01a5519d55d579f0d3383f330f4
+- tier/neutral
+- gate/approved
+- liquidity/tight
+wiki_state_hash: 271028704d620c1165b657c15389789551190c4b7b9c86c5df34f24e2c25bd3d
 ---
 
 # Wolfspeed Inc. (WOLF)
@@ -40,25 +40,24 @@ wiki_state_hash: 4bbbc35723c55b74da41c8439b84360b0094f01a5519d55d579f0d3383f330f
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -79.77 / 10.12 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -83.96 / 8.02 |
 | Market Cap | $1.10B (Sweet Spot $2B-$80B: No) |
 | Price | 20.50 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.101 / 1.029 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.045 / 1.082 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9982 / 1.3032 / 0.766 |
-| Primary 0.45d Spread / OI / DTE | 24.16% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0407 / -0.0112 |
-| 25d Call Wing (Spread / OI) | 54.34% / 0.0 |
-| 25d Put Wing (Spread / OI) | 31.97% / 0.0 |
-| Risk Note |  | convexity_gate: spread 24.2%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.0458 / 1.1794 / 0.887 |
+| Primary 0.45d Spread / OI / DTE | 7.74% / 430 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0780 / 0.2211 |
+| 25d Call Wing (Spread / OI) | 15.05% / 799.0 |
+| 25d Put Wing (Spread / OI) | 20.41% / 1675.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -77,7 +76,7 @@ wiki_state_hash: 4bbbc35723c55b74da41c8439b84360b0094f01a5519d55d579f0d3383f330f
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-07)
-- **Action:** `CLEAN_SHORT` | **Signal Hubs:** [[HUB_SIGNAL_CLEAN_SHORT]]
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[NVTS]], [[ON]], [[STM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |

@@ -2,9 +2,9 @@
 ticker: AMKR
 name: "Amkor Technology, Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: EMERGING_EDGE
-net_score: 40.72
-quant_composite_score: 70.36
+tier: NEUTRAL
+net_score: 5.27
+quant_composite_score: 52.63
 market_cap: 8254557396.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -27,9 +27,9 @@ tags:
 - pillar/semi_subsystems
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
+- tier/neutral
 - gate/note_low_liq
-wiki_state_hash: d8354b5672fe1fc017f1aa4f1c4edec0d585a18d692cbe4977115f49ad5cc767
+wiki_state_hash: be77dabd2597434c092a66682a208e68e945e1c94f1df02ae0b803ae025c92ec
 ---
 
 # Amkor Technology, Inc. (AMKR)
@@ -39,25 +39,25 @@ wiki_state_hash: d8354b5672fe1fc017f1aa4f1c4edec0d585a18d692cbe4977115f49ad5cc76
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 40.72 / 70.36 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 5.27 / 52.63 |
 | Market Cap | $8.25B (Sweet Spot $2B-$80B: Yes) |
 | Price | 33.31 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.838 / 0.471 |
+| Bull / Bear Edge | 0.656 / 0.611 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7607 / 1.1053 / 0.688 |
-| Primary 0.45d Spread / OI / DTE | 64.00% / 12 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0619 / -0.1279 |
-| 25d Call Wing (Spread / OI) | 90.91% / 1.0 |
-| 25d Put Wing (Spread / OI) | 76.36% / 0.0 |
-| Risk Note |  | convexity_gate: spread 64.0%; OI 12 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7571 / 1.0778 / 0.702 |
+| Primary 0.45d Spread / OI / DTE | 33.01% / 55 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1364 / 0.0357 |
+| 25d Call Wing (Spread / OI) | 87.18% / 133.0 |
+| 25d Put Wing (Spread / OI) | 89.66% / 429.0 |
+| Risk Note |  | convexity_gate: spread 33.0%; OI 55 < 100 |
 
 ## Catalyst & Constituent ETFs
 

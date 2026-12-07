@@ -2,16 +2,16 @@
 ticker: GDS
 name: "GDS Holdings Limited"
 pillar: AI_INFRA
-tier: WATCHLIST
-net_score: -68.8
-quant_composite_score: 15.6
+tier: NEUTRAL
+net_score: -77.9
+quant_composite_score: 11.05
 market_cap: 2431058888.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,9 +28,9 @@ tags:
 - etf/dtcr
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/watchlist
-- gate/note_convexity
-wiki_state_hash: a4f227264e065828bc2e04f08173c9afd889465b533565d3bb34ef933e9ad4ca
+- tier/neutral
+- gate/note_low_liq
+wiki_state_hash: c772f115430d912ea26670bec752cfbb772a045c4b3a708b521951cb3f962334
 ---
 
 # GDS Holdings Limited (GDS)
@@ -40,25 +40,25 @@ wiki_state_hash: a4f227264e065828bc2e04f08173c9afd889465b533565d3bb34ef933e9ad4c
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -68.80 / 15.60 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -77.90 / 11.05 |
 | Market Cap | $2.43B (Sweet Spot $2B-$80B: Yes) |
 | Price | 12.63 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.115 / 0.833 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.124 / 1.011 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7881 / 1.0250 / 0.769 |
+| Primary 0.45d Spread / OI / DTE | 56.41% / 87 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0231 / 0.0197 |
+| 25d Call Wing (Spread / OI) | 113.04% / 195.0 |
+| 25d Put Wing (Spread / OI) | 120.00% / 382.0 |
+| Risk Note |  | convexity_gate: spread 56.4%; OI 87 < 100 |
 
 ## Catalyst & Constituent ETFs
 

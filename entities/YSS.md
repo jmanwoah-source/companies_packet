@@ -2,16 +2,16 @@
 ticker: YSS
 name: "York Space Systems, Inc."
 pillar: DEFENSE
-tier: WATCHLIST
-net_score: -68.8
-quant_composite_score: 15.6
+tier: NEUTRAL
+net_score: -71.88
+quant_composite_score: 14.06
 market_cap: 580237032.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -19,9 +19,9 @@ tags:
 - pillar/defense
 - etf/shld
 - mcap/small
-- tier/watchlist
-- gate/note_convexity
-wiki_state_hash: f222e1b9817c7ae4d06bdde9f660e10cdbcd46c2848cd37a071ced6a086c71be
+- tier/neutral
+- gate/note_low_liq
+wiki_state_hash: 39c77bfc7c2ead04a3c654d8b2239b7b4f415ed6b8aed030abe66f3804879a5a
 ---
 
 # York Space Systems, Inc. (YSS)
@@ -31,25 +31,25 @@ wiki_state_hash: f222e1b9817c7ae4d06bdde9f660e10cdbcd46c2848cd37a071ced6a086c71b
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -68.80 / 15.60 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -71.88 / 14.06 |
 | Market Cap | $580.2M (Sweet Spot $2B-$80B: No) |
 | Price | 4.28 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.115 / 0.833 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.086 / 0.856 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 1.4058 / 1.5310 / 0.918 |
+| Primary 0.45d Spread / OI / DTE | 72.73% / 191 / 39 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 155.56% / 246.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Risk Note |  | convexity_gate: spread 72.7% |
 
 ## Catalyst & Constituent ETFs
 

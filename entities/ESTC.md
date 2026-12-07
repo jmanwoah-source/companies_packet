@@ -2,16 +2,16 @@
 ticker: ESTC
 name: "Elastic N.V."
 pillar: AI_INFRA
-tier: EMERGING_EDGE
-net_score: 66.61
-quant_composite_score: 83.3
+tier: NEUTRAL
+net_score: 83.2
+quant_composite_score: 91.6
 market_cap: 8462286118.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,11 +28,11 @@ tags:
 - etf/qtum
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
+- tier/neutral
+- gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: c75b9becea18386b2d6e0e4216abcea52754f4d02a7ae063167884d3fd6d2984
+wiki_state_hash: 19db4904e807576d20ba17c23ef11d80cb54bb7771e62080c0d7236e9ae97786
 ---
 
 # Elastic N.V. (ESTC)
@@ -42,25 +42,25 @@ wiki_state_hash: c75b9becea18386b2d6e0e4216abcea52754f4d02a7ae063167884d3fd6d298
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 66.61 / 83.30 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 83.20 / 91.60 |
 | Market Cap | $8.46B (Sweet Spot $2B-$80B: Yes) |
 | Price | 80.06 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.891 / 0.208 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.228 / 0.213 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5251 / 0.5935 / 0.885 |
+| Primary 0.45d Spread / OI / DTE | 43.48% / 117 / 39 |
+| 25d Skew Norm / 5d Delta | -0.1339 / -0.1361 |
+| 25d Call Wing (Spread / OI) | 77.23% / 469.0 |
+| 25d Put Wing (Spread / OI) | 89.66% / 333.0 |
+| Risk Note |  | convexity_gate: spread 43.5% |
 
 ## Catalyst & Constituent ETFs
 

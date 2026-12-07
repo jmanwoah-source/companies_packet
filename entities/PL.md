@@ -3,8 +3,8 @@ ticker: PL
 name: "Planet Labs PBC"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -34.18
-quant_composite_score: 32.91
+net_score: -22.99
+quant_composite_score: 38.5
 market_cap: 3849403740.0
 execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
@@ -32,7 +32,7 @@ tags:
 - tier/neutral
 - gate/note_earnings
 - signal/skew_extreme
-wiki_state_hash: 2a4a63a26a2787e21859287a569c455230f52c5666b1badfbc14f97befc98e4d
+wiki_state_hash: 80fb50527c87c18b1a4a35e468ee36602df6a896e3f750a287b0152e067ec094
 ---
 
 # Planet Labs PBC (PL)
@@ -43,24 +43,24 @@ wiki_state_hash: 2a4a63a26a2787e21859287a569c455230f52c5666b1badfbc14f97befc98e4
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -34.18 / 32.91 |
+| Net Score / Quant Composite | -22.99 / 38.50 |
 | Market Cap | $3.85B (Sweet Spot $2B-$80B: Yes) |
 | Price | 11.31 |
 | Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.391 / 0.694 |
+| Bull / Bear Edge | 0.449 / 0.647 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.9933 / 0.9427 / 1.054 |
-| Primary 0.45d Spread / OI / DTE | 85.71% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | -0.0438 / -0.0746 |
-| 25d Call Wing (Spread / OI) | 178.95% / 0.0 |
-| 25d Put Wing (Spread / OI) | 100.00% / 0.0 |
-| Risk Note |  | convexity_gate: spread 85.7%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 1.0086 / 0.8785 / 1.148 |
+| Primary 0.45d Spread / OI / DTE | 21.05% / 2426 / 39 |
+| 25d Skew Norm / 5d Delta | -0.0902 / -0.5396 |
+| 25d Call Wing (Spread / OI) | 54.55% / 155.0 |
+| 25d Put Wing (Spread / OI) | 18.18% / 126.0 |
+| Risk Note |  | convexity_gate: spread 21.1% |
 
 ## Catalyst & Constituent ETFs
 

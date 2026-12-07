@@ -2,15 +2,15 @@
 ticker: ADI
 name: "Analog Devices, Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: EMERGING_EDGE
-net_score: 67.27
-quant_composite_score: 83.63
+tier: NEUTRAL
+net_score: 55.6
+quant_composite_score: 77.8
 market_cap: 168980185427.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -30,11 +30,12 @@ tags:
 - etf/smh
 - etf/xsd
 - mcap/mega_corridor
-- tier/emerging_edge
-- gate/note_low_liq
+- tier/neutral
+- gate/approved
+- liquidity/normal
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 22ff3e598f6f1e6a7898131baff2265f9daedcacf8a45d663181190f0dc1d976
+wiki_state_hash: 8897d4c8737b190b5d6f88d5df6e2b6a3ff88cccfa493f598fac152dcfe5c921
 ---
 
 # Analog Devices, Inc. (ADI)
@@ -44,25 +45,24 @@ wiki_state_hash: 22ff3e598f6f1e6a7898131baff2265f9daedcacf8a45d663181190f0dc1d97
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 67.27 / 83.63 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 55.60 / 77.80 |
 | Market Cap | $168.98B (Sweet Spot $2B-$80B: No) |
 | Price | 350.09 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.094 / 0.401 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.004 / 0.471 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4752 / 1.0116 / 0.470 |
-| Primary 0.45d Spread / OI / DTE | 19.16% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1357 / -0.0667 |
-| 25d Call Wing (Spread / OI) | 41.06% / 0.0 |
-| 25d Put Wing (Spread / OI) | 24.88% / 0.0 |
-| Risk Note |  | convexity_gate: spread 19.2%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.4965 / 1.0135 / 0.490 |
+| Primary 0.45d Spread / OI / DTE | 11.82% / 264 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1305 / -0.0719 |
+| 25d Call Wing (Spread / OI) | 38.30% / 334.0 |
+| 25d Put Wing (Spread / OI) | 26.00% / 1351.0 |
 
 ## Catalyst & Constituent ETFs
 

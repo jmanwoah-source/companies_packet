@@ -3,15 +3,15 @@ ticker: IBM
 name: "International Business Machines Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 0.87
-quant_composite_score: 50.44
+net_score: -16.93
+quant_composite_score: 41.53
 market_cap: 255759141041.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,8 +29,9 @@ tags:
 - etf/qtum
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: acabe586326ac61b89eb2551918b2aaa0ab6d4d336bffb473325d383e7afa703
+- gate/approved
+- liquidity/normal
+wiki_state_hash: ad00e8019798602543f33dd47a5893010e3b0e8c0be400230a8c56a289be06a7
 ---
 
 # International Business Machines Corporation (IBM)
@@ -41,24 +42,23 @@ wiki_state_hash: acabe586326ac61b89eb2551918b2aaa0ab6d4d336bffb473325d383e7afa70
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 0.87 / 50.44 |
+| Net Score / Quant Composite | -16.93 / 41.53 |
 | Market Cap | $255.76B (Sweet Spot $2B-$80B: No) |
 | Price | 270.61 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.659 / 0.651 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.573 / 0.718 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3787 / 0.4398 / 0.861 |
-| Primary 0.45d Spread / OI / DTE | 20.87% / 9 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0187 / 0.1148 |
-| 25d Call Wing (Spread / OI) | 17.82% / 27.0 |
-| 25d Put Wing (Spread / OI) | 44.09% / 3.0 |
-| Risk Note |  | convexity_gate: spread 20.9%; OI 9 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.3797 / 0.4359 / 0.871 |
+| Primary 0.45d Spread / OI / DTE | 11.08% / 2612 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0008 / 0.0969 |
+| 25d Call Wing (Spread / OI) | 8.82% / 8675.0 |
+| 25d Put Wing (Spread / OI) | 10.14% / 3405.0 |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,14 +3,14 @@ ticker: BA
 name: "The Boeing Company"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -53.23
-quant_composite_score: 23.38
+net_score: -65.07
+quant_composite_score: 17.47
 market_cap: 134312340331.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -27,9 +27,9 @@ tags:
 - pillar/defense
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
-wiki_state_hash: 8328bfe9718fd247d4331b1f7580b12a1be025dc3d148ae03536a11b102cbd2a
+- gate/approved
+- liquidity/tight
+wiki_state_hash: 575cef5a855081c3e676ce99a066857e7060e774f6adabe676da0de7b77ef136
 ---
 
 # The Boeing Company (BA)
@@ -40,24 +40,23 @@ wiki_state_hash: 8328bfe9718fd247d4331b1f7580b12a1be025dc3d148ae03536a11b102cbd2
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -53.23 / 23.38 |
+| Net Score / Quant Composite | -65.07 / 17.47 |
 | Market Cap | $134.31B (Sweet Spot $2B-$80B: No) |
 | Price | 169.49 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.259 / 0.763 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.172 / 0.833 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3351 / 0.2915 / 1.149 |
-| Primary 0.45d Spread / OI / DTE | 14.11% / 9 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1337 / -0.0729 |
-| 25d Call Wing (Spread / OI) | 25.35% / 77.0 |
-| 25d Put Wing (Spread / OI) | 20.86% / 3.0 |
-| Risk Note |  | convexity_gate: OI 9 < 100 |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3371 / 0.3012 / 1.119 |
+| Primary 0.45d Spread / OI / DTE | 5.56% / 3505 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1071 / -0.0995 |
+| 25d Call Wing (Spread / OI) | 21.76% / 4672.0 |
+| 25d Put Wing (Spread / OI) | 11.59% / 12184.0 |
 
 ## Catalyst & Constituent ETFs
 

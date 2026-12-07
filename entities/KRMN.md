@@ -9,7 +9,7 @@ market_cap: 4160232843.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/sympathy_lag
-wiki_state_hash: a1838d3bd90a61a695df8992a9d9cf8ca95535df1fba6be1b416a5ae51eb1906
+wiki_state_hash: 2f2642674e1d9159b2f1b55334a19d797d685c003b834375615e3bcfc2a30cc5
 ---
 
 # Karman Holdings Inc. (KRMN)
@@ -45,7 +45,7 @@ wiki_state_hash: a1838d3bd90a61a695df8992a9d9cf8ca95535df1fba6be1b416a5ae51eb190
 | Net Score / Quant Composite | 7.12 / 53.56 |
 | Market Cap | $4.16B (Sweet Spot $2B-$80B: Yes) |
 | Price | 31.39 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.546 / 0.486 |
 
@@ -59,7 +59,7 @@ wiki_state_hash: a1838d3bd90a61a695df8992a9d9cf8ca95535df1fba6be1b416a5ae51eb190
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 

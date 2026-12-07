@@ -3,15 +3,15 @@ ticker: KLIC
 name: "Kulicke and Soffa Industries, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -28.01
-quant_composite_score: 36.0
+net_score: -39.37
+quant_composite_score: 30.31
 market_cap: 3193586132.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,10 +28,10 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 670458377741f4862a22cf1b880cb374783d69f8dbdcc44354cade1c3e536422
+wiki_state_hash: 2bb83e01703ce4ab26db024a259926f1383eabc170851027829278dc9b6cca22
 ---
 
 # Kulicke and Soffa Industries, Inc. (KLIC)
@@ -42,24 +42,24 @@ wiki_state_hash: 670458377741f4862a22cf1b880cb374783d69f8dbdcc44354cade1c3e53642
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -28.01 / 36.00 |
+| Net Score / Quant Composite | -39.37 / 30.31 |
 | Market Cap | $3.19B (Sweet Spot $2B-$80B: Yes) |
 | Price | 60.39 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.377 / 0.622 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.431 / 0.785 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6763 / 0.9215 / 0.734 |
+| Primary 0.45d Spread / OI / DTE | 59.57% / 20 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1245 / -0.0640 |
+| 25d Call Wing (Spread / OI) | 177.78% / 87.0 |
+| 25d Put Wing (Spread / OI) | 156.63% / 20.0 |
+| Risk Note |  | convexity_gate: spread 59.6%; OI 20 < 100 |
 
 ## Catalyst & Constituent ETFs
 

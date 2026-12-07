@@ -2,16 +2,16 @@
 ticker: ACHR
 name: "Archer Aviation Inc."
 pillar: DEFENSE
-tier: EMERGING_EDGE
-net_score: 68.2
-quant_composite_score: 84.1
+tier: NEUTRAL
+net_score: 35.96
+quant_composite_score: 67.98
 market_cap: 2645042660.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,11 +28,11 @@ tags:
 - etf/jedi
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_low_liq
+- tier/neutral
+- gate/note_convexity
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 9fbcb0570a44552f1bbb14c4e3c3dcab675e8f1ab5ca721176141c8a40d73ef5
+wiki_state_hash: 1a5a077d4058d71269ed76874819fbe6a185cdc958622debc57f77be5aab93af
 ---
 
 # Archer Aviation Inc. (ACHR)
@@ -42,25 +42,25 @@ wiki_state_hash: 9fbcb0570a44552f1bbb14c4e3c3dcab675e8f1ab5ca721176141c8a40d73ef
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 68.20 / 84.10 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 35.96 / 67.98 |
 | Market Cap | $2.65B (Sweet Spot $2B-$80B: Yes) |
 | Price | 3.38 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.000 / 0.292 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.690 / 0.370 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8928 / 1.0920 / 0.818 |
-| Primary 0.45d Spread / OI / DTE | 21.43% / 0 / 46 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 34.48% / 67.0 |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 21.4%; OI 0 < 100 |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 

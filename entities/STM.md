@@ -3,15 +3,15 @@ ticker: STM
 name: "STMicroelectronics N.V."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -13.94
-quant_composite_score: 43.03
+net_score: -26.8
+quant_composite_score: 36.6
 market_cap: 37942098493.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -31,8 +31,9 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: 1ee86777b05fba5ab6c6da3fa7bc9ff9339d544be38029221986145aa36bf314
+- gate/approved
+- liquidity/normal
+wiki_state_hash: b47be5922555fa53c1d823ac6c4019289ed09439912ee06fb6f2de1079a59399
 ---
 
 # STMicroelectronics N.V. (STM)
@@ -43,24 +44,23 @@ wiki_state_hash: 1ee86777b05fba5ab6c6da3fa7bc9ff9339d544be38029221986145aa36bf31
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -13.94 / 43.03 |
+| Net Score / Quant Composite | -26.80 / 36.60 |
 | Market Cap | $37.94B (Sweet Spot $2B-$80B: Yes) |
 | Price | 42.53 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.569 / 0.689 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.499 / 0.732 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5921 / 0.8334 / 0.711 |
-| Primary 0.45d Spread / OI / DTE | 29.13% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.4256 / 0.2049 |
-| 25d Call Wing (Spread / OI) | 90.00% / 0.0 |
-| 25d Put Wing (Spread / OI) | 98.90% / 0.0 |
-| Risk Note |  | convexity_gate: spread 29.1%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5546 / 0.8266 / 0.671 |
+| Primary 0.45d Spread / OI / DTE | 9.52% / 1995 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0777 / -0.1430 |
+| 25d Call Wing (Spread / OI) | 15.38% / 623.0 |
+| 25d Put Wing (Spread / OI) | 10.53% / 485.0 |
 
 ## Catalyst & Constituent ETFs
 

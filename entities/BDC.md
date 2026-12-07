@@ -3,15 +3,15 @@ ticker: BDC
 name: "Belden Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -26.79
-quant_composite_score: 36.61
+net_score: -36.84
+quant_composite_score: 31.58
 market_cap: 4385847000.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,8 +29,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-wiki_state_hash: 13f60869c70c1064082e195cf0894fb3e439317eaef800f8eff16b0576a174ea
+- gate/note_low_liq
+wiki_state_hash: 83c80725247dc87701757ba62537383afacbb9adacb42324f6683c7370465c61
 ---
 
 # Belden Inc. (BDC)
@@ -41,24 +41,24 @@ wiki_state_hash: 13f60869c70c1064082e195cf0894fb3e439317eaef800f8eff16b0576a174e
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -26.79 / 36.61 |
+| Net Score / Quant Composite | -36.84 / 31.58 |
 | Market Cap | $4.39B (Sweet Spot $2B-$80B: Yes) |
 | Price | 112.17 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.383 / 0.617 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.469 / 0.798 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5254 / 0.7164 / 0.733 |
+| Primary 0.45d Spread / OI / DTE | 75.27% / 0 / 39 |
+| 25d Skew Norm / 5d Delta | -0.1469 / -0.3240 |
+| 25d Call Wing (Spread / OI) | 132.08% / 8.0 |
+| 25d Put Wing (Spread / OI) | 100.85% / 1.0 |
+| Risk Note |  | convexity_gate: spread 75.3%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

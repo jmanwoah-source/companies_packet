@@ -2,25 +2,25 @@
 ticker: AEVA
 name: "Aeva Technologies, Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: MIRAGE_SHORT
-net_score: -74.79
-quant_composite_score: 12.61
+tier: NEUTRAL
+net_score: -78.68
+quant_composite_score: 10.66
 market_cap: 756277685.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "UNCOVERED"
 tags:
 - pillar/semi_subsystems
 - mcap/small
-- tier/mirage_short
-- gate/note_convexity
-wiki_state_hash: d91d568d65ea4f900689920e1d5ecb26af805d0504574ac2e523904f85bc68c6
+- tier/neutral
+- gate/note_low_liq
+wiki_state_hash: fa69a6ffb72d278d2b989c3fbaa68b1815a61fae41f70925d49446488b2df392
 ---
 
 # Aeva Technologies, Inc. (AEVA)
@@ -30,25 +30,25 @@ wiki_state_hash: d91d568d65ea4f900689920e1d5ecb26af805d0504574ac2e523904f85bc68c
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -74.79 / 12.61 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -78.68 / 10.66 |
 | Market Cap | $756.3M (Sweet Spot $2B-$80B: No) |
 | Price | 10.82 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.057 / 0.879 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.090 / 0.994 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.1599 / 1.4775 / 0.785 |
+| Primary 0.45d Spread / OI / DTE | 40.00% / 5099 / 39 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| 25d Put Wing (Spread / OI) | 104.00% / 2729.0 |
+| Risk Note |  | convexity_gate: spread 40.0% |
 
 ## Catalyst & Constituent ETFs
 

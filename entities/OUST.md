@@ -2,9 +2,9 @@
 ticker: OUST
 name: "Ouster, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
-tier: WATCHLIST
-net_score: -68.17
-quant_composite_score: 15.92
+tier: NEUTRAL
+net_score: -75.13
+quant_composite_score: 12.43
 market_cap: 2298680852.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -28,9 +28,9 @@ tags:
 - etf/robo
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/watchlist
+- tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 84e48fbfe6cbef4f14427e205bc7347c2057c8b7463c0f2bb2911a33d2800430
+wiki_state_hash: 43554035d28e0575f52654bef1212dc9dd3f700698104445abad5e72a4661788
 ---
 
 # Ouster, Inc. (OUST)
@@ -40,25 +40,25 @@ wiki_state_hash: 84e48fbfe6cbef4f14427e205bc7347c2057c8b7463c0f2bb2911a33d280043
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -68.17 / 15.92 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -75.13 / 12.43 |
 | Market Cap | $2.30B (Sweet Spot $2B-$80B: Yes) |
 | Price | 31.49 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.231 / 0.939 |
+| Bull / Bear Edge | 0.162 / 0.992 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8733 / 1.3830 / 0.631 |
-| Primary 0.45d Spread / OI / DTE | 24.49% / 2 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0772 / -0.0324 |
-| 25d Call Wing (Spread / OI) | 91.67% / 0.0 |
-| 25d Put Wing (Spread / OI) | 55.56% / 1.0 |
-| Risk Note |  | convexity_gate: spread 24.5%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.8911 / 1.3028 / 0.684 |
+| Primary 0.45d Spread / OI / DTE | 35.29% / 1568 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0814 / 0.0299 |
+| 25d Call Wing (Spread / OI) | 80.85% / 157.0 |
+| 25d Put Wing (Spread / OI) | 58.46% / 510.0 |
+| Risk Note |  | convexity_gate: spread 35.3% |
 
 ## Catalyst & Constituent ETFs
 

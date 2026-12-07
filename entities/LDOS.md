@@ -2,16 +2,16 @@
 ticker: LDOS
 name: "Leidos Holdings, Inc."
 pillar: DEFENSE
-tier: EMERGING_EDGE
-net_score: 80.36
-quant_composite_score: 90.18
+tier: NEUTRAL
+net_score: 78.08
+quant_composite_score: 89.04
 market_cap: 17161036650.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,9 +29,9 @@ tags:
 - etf/shld
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
-wiki_state_hash: 7e4870a97d21349368db2db6b4452c2e376f006e5b21339ae8ebbd34af1b18af
+- tier/neutral
+- gate/note_low_liq
+wiki_state_hash: ec35d607e30b9e1e5b4e9403f40b532ccb9a00a9a0f3af265dc5d133ff74cfa2
 ---
 
 # Leidos Holdings, Inc. (LDOS)
@@ -41,25 +41,25 @@ wiki_state_hash: 7e4870a97d21349368db2db6b4452c2e376f006e5b21339ae8ebbd34af1b18a
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 80.36 / 90.18 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 78.08 / 89.04 |
 | Market Cap | $17.16B (Sweet Spot $2B-$80B: Yes) |
 | Price | 140.67 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 1.035 / 0.092 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.052 / 0.162 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3643 / 0.3599 / 1.012 |
+| Primary 0.45d Spread / OI / DTE | 43.48% / 182 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0162 / 0.0700 |
+| 25d Call Wing (Spread / OI) | 54.87% / 221.0 |
+| 25d Put Wing (Spread / OI) | 49.28% / 24.0 |
+| Risk Note |  | convexity_gate: spread 43.5% |
 
 ## Catalyst & Constituent ETFs
 

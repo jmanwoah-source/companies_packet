@@ -2,13 +2,13 @@
 ticker: INFQ
 name: "Infleqtion Inc"
 pillar: NEXTGEN_COMPUTE
-tier: EMERGING_EDGE
-net_score: 71.98
-quant_composite_score: 85.99
+tier: NEUTRAL
+net_score: -35.94
+quant_composite_score: 32.03
 market_cap: 2079209425.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -28,12 +28,12 @@ tags:
 - etf/qtum
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
+- tier/neutral
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/sympathy_lag
-wiki_state_hash: 0dd27a874f3a984b328d2ae904e5fcb4d8d75a628ef296ec9bc740e2fdce69df
+wiki_state_hash: 173eb1057dc2d4d9895558af3eacf4f4bd6c51faba98db65da847e5e58c3f01c
 ---
 
 # Infleqtion Inc (INFQ)
@@ -43,25 +43,25 @@ wiki_state_hash: 0dd27a874f3a984b328d2ae904e5fcb4d8d75a628ef296ec9bc740e2fdce69d
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 71.98 / 85.99 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -35.94 / 32.03 |
 | Market Cap | $2.08B (Sweet Spot $2B-$80B: Yes) |
 | Price | 9.19 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.090 / 0.319 |
+| Bull / Bear Edge | 0.336 / 0.655 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.0363 / 1.3662 / 0.758 |
-| Primary 0.45d Spread / OI / DTE | 56.41% / 6 / 46 |
-| 25d Skew Norm / 5d Delta | -0.0574 / 0.0518 |
-| 25d Call Wing (Spread / OI) | 44.44% / 97.0 |
-| 25d Put Wing (Spread / OI) | 72.73% / 0.0 |
-| Risk Note |  | convexity_gate: spread 56.4%; OI 6 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 1.1282 / 1.1893 / 0.949 |
+| Primary 0.45d Spread / OI / DTE | 35.90% / 8981 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0622 / N/A |
+| 25d Call Wing (Spread / OI) | 66.67% / 7832.0 |
+| 25d Put Wing (Spread / OI) | 85.71% / 1796.0 |
+| Risk Note |  | convexity_gate: spread 35.9% |
 
 ## Catalyst & Constituent ETFs
 

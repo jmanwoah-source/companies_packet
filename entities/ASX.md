@@ -3,15 +3,15 @@ ticker: ASX
 name: "ASE Technology Holding Co., Ltd."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -8.76
-quant_composite_score: 45.62
+net_score: -13.25
+quant_composite_score: 43.38
 market_cap: 75432792885.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,8 +28,8 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-wiki_state_hash: ccce37fb87ff3ce989626c62a60206c781dccb5eb6e740b608acbe4e504a8351
+- gate/note_low_liq
+wiki_state_hash: 2742825a117d811b426c28509712df12c328cd981dba8e09c867ced056ed099b
 ---
 
 # ASE Technology Holding Co., Ltd. (ASX)
@@ -40,24 +40,24 @@ wiki_state_hash: ccce37fb87ff3ce989626c62a60206c781dccb5eb6e740b608acbe4e504a835
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -8.76 / 45.62 |
+| Net Score / Quant Composite | -13.25 / 43.38 |
 | Market Cap | $75.43B (Sweet Spot $2B-$80B: Yes) |
 | Price | 34.17 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.471 / 0.546 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.567 / 0.680 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7024 / 1.2215 / 0.575 |
+| Primary 0.45d Spread / OI / DTE | 29.33% / 784 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1065 / -0.0608 |
+| 25d Call Wing (Spread / OI) | 52.17% / 957.0 |
+| 25d Put Wing (Spread / OI) | 43.48% / 3300.0 |
+| Risk Note |  | convexity_gate: spread 29.3% |
 
 ## Catalyst & Constituent ETFs
 

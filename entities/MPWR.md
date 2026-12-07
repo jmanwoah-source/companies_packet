@@ -3,15 +3,15 @@ ticker: MPWR
 name: "Monolithic Power Systems, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 3.23
-quant_composite_score: 51.61
+net_score: -18.1
+quant_composite_score: 40.95
 market_cap: 65336440320.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -31,8 +31,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 51f270cc3c9a7010f61744dbe324af3ac0557d51c2270671da9a19f3f018018b
+wiki_state_hash: 74f3febfca1d397823cae14fc39bceb4411a74ec24f0c61c728924bda0fe60f8
 ---
 
 # Monolithic Power Systems, Inc. (MPWR)
@@ -43,24 +44,24 @@ wiki_state_hash: 51f270cc3c9a7010f61744dbe324af3ac0557d51c2270671da9a19f3f018018
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 3.23 / 51.61 |
+| Net Score / Quant Composite | -18.10 / 40.95 |
 | Market Cap | $65.34B (Sweet Spot $2B-$80B: Yes) |
 | Price | 1339.74 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.528 / 0.500 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.543 / 0.699 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6824 / 1.2303 / 0.555 |
+| Primary 0.45d Spread / OI / DTE | 14.72% / 31 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1332 / 0.0212 |
+| 25d Call Wing (Spread / OI) | 37.67% / 17.0 |
+| 25d Put Wing (Spread / OI) | 26.85% / 26.0 |
+| Risk Note |  | convexity_gate: OI 31 < 100 |
 
 ## Catalyst & Constituent ETFs
 

@@ -2,16 +2,16 @@
 ticker: NET
 name: "Cloudflare, Inc."
 pillar: NEXTGEN_COMPUTE
-tier: WATCHLIST
-net_score: -60.9
-quant_composite_score: 19.55
+tier: NEUTRAL
+net_score: -57.34
+quant_composite_score: 21.33
 market_cap: 124839338876.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "TIGHT"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -27,11 +27,11 @@ tags:
 - pillar/nextgen_compute
 - etf/qtum
 - mcap/mega_corridor
-- tier/watchlist
+- tier/neutral
 - gate/approved
-- liquidity/thin_risk
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 0c6d924199e3ce1ffa62658ad2154afeb260a6a5dda984b11168bf0848f07890
+wiki_state_hash: 17e98f9578f28f940d1e260778001bc14b42e0ef948578d8e856616a6a9b6c79
 ---
 
 # Cloudflare, Inc. (NET)
@@ -41,24 +41,24 @@ wiki_state_hash: 0c6d924199e3ce1ffa62658ad2154afeb260a6a5dda984b11168bf0848f0789
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -60.90 / 19.55 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -57.34 / 21.33 |
 | Market Cap | $124.84B (Sweet Spot $2B-$80B: No) |
 | Price | 384.01 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.285 / 0.886 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.287 / 0.842 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6954 / 0.8995 / 0.773 |
-| Primary 0.45d Spread / OI / DTE | 13.04% / 287 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0322 / -0.0178 |
-| 25d Call Wing (Spread / OI) | 20.92% / 0.0 |
-| 25d Put Wing (Spread / OI) | 17.75% / 0.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7153 / 0.9001 / 0.795 |
+| Primary 0.45d Spread / OI / DTE | 6.22% / 629 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0610 / 0.0110 |
+| 25d Call Wing (Spread / OI) | 10.05% / 248.0 |
+| 25d Put Wing (Spread / OI) | 11.22% / 2555.0 |
 
 ## Catalyst & Constituent ETFs
 

@@ -2,16 +2,16 @@
 ticker: PRIM
 name: "Primoris Services Corporation"
 pillar: ENERGY_MATERIALS
-tier: EMERGING_EDGE
-net_score: 81.76
-quant_composite_score: 90.88
+tier: NEUTRAL
+net_score: 92.01
+quant_composite_score: 96.01
 market_cap: 3535181645.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,10 +28,10 @@ tags:
 - etf/grid
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
+- tier/neutral
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 343d1c1c971b8ba3e8e8ae9e63ca9f295196ae1b9d9046d2c0f66075308cb9f0
+wiki_state_hash: 8aa30117c74033273ac098617c4d125136a84254a5b1948f5bb80c808f25ff06
 ---
 
 # Primoris Services Corporation (PRIM)
@@ -41,25 +41,25 @@ wiki_state_hash: 343d1c1c971b8ba3e8e8ae9e63ca9f295196ae1b9d9046d2c0f66075308cb9f
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 81.76 / 90.88 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 92.01 / 96.01 |
 | Market Cap | $3.54B (Sweet Spot $2B-$80B: Yes) |
 | Price | 67.30 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 1.054 / 0.077 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.418 / 0.067 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6870 / 0.9922 / 0.692 |
+| Primary 0.45d Spread / OI / DTE | 65.17% / 9 / 39 |
+| 25d Skew Norm / 5d Delta | -0.0383 / -0.1906 |
+| 25d Call Wing (Spread / OI) | 118.18% / 502.0 |
+| 25d Put Wing (Spread / OI) | 96.00% / 3.0 |
+| Risk Note |  | convexity_gate: spread 65.2%; OI 9 < 100 |
 
 ## Catalyst & Constituent ETFs
 

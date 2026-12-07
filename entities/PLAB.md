@@ -2,14 +2,14 @@
 ticker: PLAB
 name: "Photronics, Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: EMERGING_EDGE
-net_score: 80.5
-quant_composite_score: 90.25
+tier: NEUTRAL
+net_score: 85.46
+quant_composite_score: 92.73
 market_cap: 1553395407.0
 execution_sweet_spot: false
 options_gate: "NOTE_EARNINGS"
 conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -26,10 +26,10 @@ s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - mcap/small
-- tier/emerging_edge
+- tier/neutral
 - gate/note_earnings
 - signal/skew_extreme
-wiki_state_hash: 8e24d17956b9667cfe7ad1160b3b1436f733a12eec21ca23b8c1ea100b749e95
+wiki_state_hash: cc65d15009ec76f04a956953c0d3a858b5fbfab7bc85bec20630793d867dfcb3
 ---
 
 # Photronics, Inc. (PLAB)
@@ -39,13 +39,13 @@ wiki_state_hash: 8e24d17956b9667cfe7ad1160b3b1436f733a12eec21ca23b8c1ea100b749e9
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 80.50 / 90.25 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 85.46 / 92.73 |
 | Market Cap | $1.55B (Sweet Spot $2B-$80B: No) |
 | Price | 26.33 |
-| Options Gate / Structure | NOTE_EARNINGS / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 1.037 / 0.091 |
+| Bull / Bear Edge | 1.112 / 0.030 |
 
 ## 45-DTE Options Surface
 
@@ -57,7 +57,7 @@ wiki_state_hash: 8e24d17956b9667cfe7ad1160b3b1436f733a12eec21ca23b8c1ea100b749e9
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 

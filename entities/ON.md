@@ -3,13 +3,13 @@ ticker: ON
 name: "ON Semiconductor Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 19.4
-quant_composite_score: 59.7
+net_score: -17.85
+quant_composite_score: 41.08
 market_cap: 25844597225.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -34,7 +34,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 1dc5821ed0c470c4f595ad84f2f02eee7ac55f33f40a006f9a27aab9a513ccb3
+wiki_state_hash: da5872ea640ef478edac2ca55df4219068ffcb926138d1cf6907d4703b9f0fde
 ---
 
 # ON Semiconductor Corporation (ON)
@@ -45,24 +45,24 @@ wiki_state_hash: 1dc5821ed0c470c4f595ad84f2f02eee7ac55f33f40a006f9a27aab9a513ccb
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 19.40 / 59.70 |
+| Net Score / Quant Composite | -17.85 / 41.08 |
 | Market Cap | $25.84B (Sweet Spot $2B-$80B: Yes) |
 | Price | 66.39 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.725 / 0.558 |
+| Bull / Bear Edge | 0.544 / 0.698 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6214 / 0.8321 / 0.747 |
-| Primary 0.45d Spread / OI / DTE | 29.27% / 1 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1162 / -0.2241 |
-| 25d Call Wing (Spread / OI) | 50.42% / 2.0 |
-| 25d Put Wing (Spread / OI) | 39.81% / 1.0 |
-| Risk Note |  | convexity_gate: spread 29.3%; OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6409 / 0.8412 / 0.762 |
+| Primary 0.45d Spread / OI / DTE | 35.18% / 648 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1039 / -0.2364 |
+| 25d Call Wing (Spread / OI) | 27.38% / 4175.0 |
+| 25d Put Wing (Spread / OI) | 50.96% / 3852.0 |
+| Risk Note |  | convexity_gate: spread 35.2% |
 
 ## Catalyst & Constituent ETFs
 

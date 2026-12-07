@@ -3,15 +3,15 @@ ticker: ALM
 name: "Almonty Industries Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 23.0
-quant_composite_score: 61.5
+net_score: 74.86
+quant_composite_score: 87.43
 market_cap: 2085503700.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,9 +29,9 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/note_low_liq
 - signal/retail_crowded
-wiki_state_hash: 53011480ff787edd5854a35515519c04a947eda25739e55ea52076431b866e97
+wiki_state_hash: 24ac00f28f1dc0192544f2421786c2bb2dcd538d719429e7b82298fdf549588d
 ---
 
 # Almonty Industries Inc. (ALM)
@@ -42,24 +42,24 @@ wiki_state_hash: 53011480ff787edd5854a35515519c04a947eda25739e55ea52076431b866e9
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 23.00 / 61.50 |
+| Net Score / Quant Composite | 74.86 / 87.43 |
 | Market Cap | $2.09B (Sweet Spot $2B-$80B: Yes) |
 | Price | 7.35 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.623 / 0.424 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.090 / 0.266 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9773 / 1.1361 / 0.860 |
+| Primary 0.45d Spread / OI / DTE | 80.00% / 126 / 39 |
+| 25d Skew Norm / 5d Delta | -0.0173 / N/A |
+| 25d Call Wing (Spread / OI) | 100.00% / 596.0 |
+| 25d Put Wing (Spread / OI) | 40.00% / 155.0 |
+| Risk Note |  | convexity_gate: spread 80.0% |
 
 ## Catalyst & Constituent ETFs
 

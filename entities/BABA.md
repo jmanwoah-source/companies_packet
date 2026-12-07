@@ -2,16 +2,16 @@
 ticker: BABA
 name: "Alibaba Group Holding Limited"
 pillar: NEXTGEN_COMPUTE
-tier: EMERGING_EDGE
-net_score: 49.22
-quant_composite_score: 74.61
+tier: NEUTRAL
+net_score: 18.43
+quant_composite_score: 59.22
 market_cap: 212403662892.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "TIGHT"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -27,10 +27,11 @@ tags:
 - pillar/nextgen_compute
 - etf/qtum
 - mcap/mega_corridor
-- tier/emerging_edge
-- gate/note_low_liq
+- tier/neutral
+- gate/approved
+- liquidity/tight
 - signal/sympathy_lag
-wiki_state_hash: 42fbafe6f0c8efcada2cc4721daa745c92ef58412ecf2f0a30a5b767c2b85fe0
+wiki_state_hash: 8994f81eae2bb07060888e08a40377441af9b65f09e83f328800a86337a7dd47
 ---
 
 # Alibaba Group Holding Limited (BABA)
@@ -40,25 +41,24 @@ wiki_state_hash: 42fbafe6f0c8efcada2cc4721daa745c92ef58412ecf2f0a30a5b767c2b85fe
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 49.22 / 74.61 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 18.43 / 59.22 |
 | Market Cap | $212.40B (Sweet Spot $2B-$80B: No) |
 | Price | 85.38 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.813 / 0.355 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.621 / 0.463 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.4745 / 0.4760 / 0.997 |
-| Primary 0.45d Spread / OI / DTE | 37.29% / 5 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0487 / 0.0219 |
-| 25d Call Wing (Spread / OI) | 91.71% / 6.0 |
-| 25d Put Wing (Spread / OI) | 102.90% / 0.0 |
-| Risk Note |  | convexity_gate: spread 37.3%; OI 5 < 100 |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.4428 / 0.4732 / 0.936 |
+| Primary 0.45d Spread / OI / DTE | 6.90% / 7838 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0395 / 0.0127 |
+| 25d Call Wing (Spread / OI) | 10.84% / 6078.0 |
+| 25d Put Wing (Spread / OI) | 15.52% / 18517.0 |
 
 ## Catalyst & Constituent ETFs
 

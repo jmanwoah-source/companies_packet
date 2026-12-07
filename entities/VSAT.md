@@ -2,16 +2,16 @@
 ticker: VSAT
 name: "Viasat, Inc."
 pillar: AI_INFRA
-tier: WATCHLIST
-net_score: -61.82
-quant_composite_score: 19.09
+tier: NEUTRAL
+net_score: -65.84
+quant_composite_score: 17.08
 market_cap: 9936744045.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
@@ -27,10 +27,10 @@ tags:
 - pillar/ai_infra
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/watchlist
-- gate/note_convexity
+- tier/neutral
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: e29228e5708cdd80681be50480df0902752a8e99ba1ce39e494c446222ae2cb8
+wiki_state_hash: 65aeff147b82a25349b6242616b309f1400e3e6bc34371aa7a413630ee598703
 ---
 
 # Viasat, Inc. (VSAT)
@@ -40,25 +40,25 @@ wiki_state_hash: e29228e5708cdd80681be50480df0902752a8e99ba1ce39e494c446222ae2cb
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -61.82 / 19.09 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -65.84 / 17.08 |
 | Market Cap | $9.94B (Sweet Spot $2B-$80B: Yes) |
 | Price | 71.39 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.172 / 0.786 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.161 / 0.833 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.9804 / 1.0199 / 0.961 |
+| Primary 0.45d Spread / OI / DTE | 22.95% / 1002 / 39 |
+| 25d Skew Norm / 5d Delta | -0.1094 / 0.0095 |
+| 25d Call Wing (Spread / OI) | 8.00% / 12499.0 |
+| 25d Put Wing (Spread / OI) | 29.51% / 30173.0 |
+| Risk Note |  | convexity_gate: spread 23.0% |
 
 ## Catalyst & Constituent ETFs
 

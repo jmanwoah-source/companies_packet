@@ -2,16 +2,16 @@
 ticker: RMBS
 name: "Rambus Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: GOLDEN
-net_score: 87.47
-quant_composite_score: 93.74
+tier: NEUTRAL
+net_score: 92.99
+quant_composite_score: 96.49
 market_cap: 8312791520.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
@@ -28,12 +28,13 @@ tags:
 - etf/xsd
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/golden
-- gate/note_convexity
+- tier/neutral
+- gate/approved
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 787d8156cf6ea01e48a1b7cf6f8aba1f9d244ad0c0e6e16f359188bf5ec28cc8
+wiki_state_hash: c220b4a3c040c27e60d05de1a403dff587696a86c89d80ca631267b2da09efa1
 ---
 
 # Rambus Inc. (RMBS)
@@ -43,25 +44,25 @@ wiki_state_hash: 787d8156cf6ea01e48a1b7cf6f8aba1f9d244ad0c0e6e16f359188bf5ec28cc
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | GOLDEN |
-| Net Score / Quant Composite | 87.47 / 93.74 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 92.99 / 96.49 |
 | Market Cap | $8.31B (Sweet Spot $2B-$80B: Yes) |
 | Price | 77.62 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 1.150 / 0.000 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.426 / 0.017 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7836 / 1.0226 / 0.766 |
+| Primary 0.45d Spread / OI / DTE | 17.05% / 172 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0770 / -0.0977 |
+| 25d Call Wing (Spread / OI) | 40.78% / 90.0 |
+| 25d Put Wing (Spread / OI) | 17.28% / 260.0 |
+| Risk Note |  | convexity_gate: spread 17.1% |
 
 ## Catalyst & Constituent ETFs
 

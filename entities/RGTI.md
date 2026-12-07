@@ -2,16 +2,16 @@
 ticker: RGTI
 name: "Rigetti Computing, Inc."
 pillar: NEXTGEN_COMPUTE
-tier: EMERGING_EDGE
-net_score: 51.66
-quant_composite_score: 75.83
+tier: NEUTRAL
+net_score: -36.84
+quant_composite_score: 31.58
 market_cap: 3659208525.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "TIGHT"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,12 +29,13 @@ tags:
 - etf/xsd
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_low_liq
+- tier/neutral
+- gate/approved
+- liquidity/tight
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 3d3b8838bae95e47574cf7e94ce9452abca2ebc90475e29266d6fb76318b066f
+wiki_state_hash: 66be8298185625782d46d38d02b222b1e74c330725df9dd29665beb7ff37f341
 ---
 
 # Rigetti Computing, Inc. (RGTI)
@@ -44,25 +45,24 @@ wiki_state_hash: 3d3b8838bae95e47574cf7e94ce9452abca2ebc90475e29266d6fb76318b066
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 51.66 / 75.83 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -36.84 / 31.58 |
 | Market Cap | $3.66B (Sweet Spot $2B-$80B: Yes) |
 | Price | 10.68 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.929 / 0.443 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.469 / 0.798 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.0441 / 1.5265 / 0.684 |
-| Primary 0.45d Spread / OI / DTE | 30.96% / 39 / 46 |
-| 25d Skew Norm / 5d Delta | -0.0155 / -0.1532 |
-| 25d Call Wing (Spread / OI) | 95.89% / 29.0 |
-| 25d Put Wing (Spread / OI) | 100.95% / 1.0 |
-| Risk Note |  | convexity_gate: spread 31.0%; OI 39 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.0230 / 1.3410 / 0.763 |
+| Primary 0.45d Spread / OI / DTE | 2.90% / 13752 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0416 / -0.0961 |
+| 25d Call Wing (Spread / OI) | 10.53% / 13902.0 |
+| 25d Put Wing (Spread / OI) | 9.84% / 2460.0 |
 
 ## Catalyst & Constituent ETFs
 

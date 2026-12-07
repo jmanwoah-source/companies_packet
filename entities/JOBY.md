@@ -3,12 +3,12 @@ ticker: JOBY
 name: "Joby Aviation, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 16.49
-quant_composite_score: 58.25
+net_score: 20.13
+quant_composite_score: 60.07
 market_cap: 3802233600.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -36,7 +36,7 @@ tags:
 - signal/retail_crowded
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 396e80dd8e64fecf4e0a62d3b0cec221f1b78edb0ab74cb6a61a49a76f7a2c4e
+wiki_state_hash: 50cea110c1c92870d120db9b5fc1eed71076f626f72c8650dee698dd89e729a9
 ---
 
 # Joby Aviation, Inc. (JOBY)
@@ -47,24 +47,24 @@ wiki_state_hash: 396e80dd8e64fecf4e0a62d3b0cec221f1b78edb0ab74cb6a61a49a76f7a2c4
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 16.49 / 58.25 |
+| Net Score / Quant Composite | 20.13 / 60.07 |
 | Market Cap | $3.80B (Sweet Spot $2B-$80B: Yes) |
 | Price | 3.74 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.705 / 0.563 |
+| Bull / Bear Edge | 0.609 / 0.435 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7328 / 1.0192 / 0.719 |
-| Primary 0.45d Spread / OI / DTE | 118.37% / 4 / 46 |
-| 25d Skew Norm / 5d Delta | -0.1968 / N/A |
-| 25d Call Wing (Spread / OI) | 122.58% / 0.0 |
-| 25d Put Wing (Spread / OI) | 96.77% / 0.0 |
-| Risk Note |  | convexity_gate: spread 118.4%; OI 4 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.8201 / 0.8966 / 0.915 |
+| Primary 0.45d Spread / OI / DTE | 35.29% / 4462 / 39 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | 70.97% / 1982.0 |
+| Risk Note |  | convexity_gate: spread 35.3% |
 
 ## Catalyst & Constituent ETFs
 

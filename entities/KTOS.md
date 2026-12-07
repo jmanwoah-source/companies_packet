@@ -2,15 +2,15 @@
 ticker: KTOS
 name: "Kratos Defense & Security Solutions, Inc."
 pillar: DEFENSE
-tier: EMERGING_EDGE
-net_score: 46.07
-quant_composite_score: 73.04
+tier: NEUTRAL
+net_score: 55.09
+quant_composite_score: 77.54
 market_cap: 5815768662.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -29,10 +29,11 @@ tags:
 - etf/shld
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_low_liq
+- tier/neutral
+- gate/approved
+- liquidity/thin_risk
 - signal/sympathy_lag
-wiki_state_hash: 34e45d8fbf854283261f3668270ebe3eca3fc24fb66bb10ee7949f0a45d7eb2f
+wiki_state_hash: d062a21d5dc849cb95acb03438019163188e7c30dd59b77e45d0ba3e31fbda4a
 ---
 
 # Kratos Defense & Security Solutions, Inc. (KTOS)
@@ -42,25 +43,25 @@ wiki_state_hash: 34e45d8fbf854283261f3668270ebe3eca3fc24fb66bb10ee7949f0a45d7eb2
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 46.07 / 73.04 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 55.09 / 77.54 |
 | Market Cap | $5.82B (Sweet Spot $2B-$80B: Yes) |
 | Price | 30.89 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.793 / 0.370 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.952 / 0.425 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.6435 / 0.6958 / 0.925 |
-| Primary 0.45d Spread / OI / DTE | 45.45% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | -0.0937 / -0.0560 |
-| 25d Call Wing (Spread / OI) | 155.56% / 0.0 |
-| 25d Put Wing (Spread / OI) | 57.78% / 0.0 |
-| Risk Note |  | convexity_gate: spread 45.5%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6072 / 0.6764 / 0.898 |
+| Primary 0.45d Spread / OI / DTE | 17.78% / 899 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0104 / 0.0481 |
+| 25d Call Wing (Spread / OI) | 28.57% / 1381.0 |
+| 25d Put Wing (Spread / OI) | 75.86% / 228.0 |
+| Risk Note |  | convexity_gate: spread 17.8% |
 
 ## Catalyst & Constituent ETFs
 

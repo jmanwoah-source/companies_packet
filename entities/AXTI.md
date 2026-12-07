@@ -3,15 +3,15 @@ ticker: AXTI
 name: "AXT, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 19.18
-quant_composite_score: 59.59
+net_score: 59.21
+quant_composite_score: 79.6
 market_cap: 2412010282.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
@@ -32,7 +32,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 408276b6e4187fd0218da3ab41eea9e3d7934f43f02988b410e8cc28a188e0fd
+wiki_state_hash: 367b981baf70fab29f69e0e46a56fc6b8d49ccd171916cb1849599bb438ec836
 ---
 
 # AXT, Inc. (AXTI)
@@ -43,24 +43,24 @@ wiki_state_hash: 408276b6e4187fd0218da3ab41eea9e3d7934f43f02988b410e8cc28a188e0f
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 19.18 / 59.59 |
+| Net Score / Quant Composite | 59.21 / 79.60 |
 | Market Cap | $2.41B (Sweet Spot $2B-$80B: Yes) |
 | Price | 36.70 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.724 / 0.559 |
+| Liquidity Tier / Short Wing | N/A / OK |
+| Bull / Bear Edge | 0.927 / 0.349 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.1296 / 1.6969 / 0.666 |
-| Primary 0.45d Spread / OI / DTE | 36.62% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1263 / 0.0556 |
-| 25d Call Wing (Spread / OI) | 75.00% / 0.0 |
-| 25d Put Wing (Spread / OI) | 30.51% / 0.0 |
-| Risk Note |  | convexity_gate: spread 36.6%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 1.2067 / 1.6868 / 0.715 |
+| Primary 0.45d Spread / OI / DTE | 20.47% / 612 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0629 / -0.0078 |
+| 25d Call Wing (Spread / OI) | 13.33% / 1244.0 |
+| 25d Put Wing (Spread / OI) | 8.96% / 4402.0 |
+| Risk Note |  | convexity_gate: spread 20.5% |
 
 ## Catalyst & Constituent ETFs
 

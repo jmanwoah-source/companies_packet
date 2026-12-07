@@ -3,15 +3,15 @@ ticker: AEIS
 name: "Advanced Energy Industries, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 27.75
-quant_composite_score: 63.87
+net_score: 66.75
+quant_composite_score: 83.38
 market_cap: 8972428485.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,9 +29,9 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 25165ba2479c6adc3c26057ea53d1121dc45218ba073c9cbb9c9b03b14eea34f
+wiki_state_hash: 4515706c6d40120254f0f38cae9698f0efd495601e0566105a60e2bc4b8639bf
 ---
 
 # Advanced Energy Industries, Inc. (AEIS)
@@ -42,24 +42,24 @@ wiki_state_hash: 25165ba2479c6adc3c26057ea53d1121dc45218ba073c9cbb9c9b03b14eea34
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 27.75 / 63.87 |
+| Net Score / Quant Composite | 66.75 / 83.38 |
 | Market Cap | $8.97B (Sweet Spot $2B-$80B: Yes) |
 | Price | 221.64 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.647 / 0.405 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.018 / 0.332 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7032 / 0.9446 / 0.744 |
+| Primary 0.45d Spread / OI / DTE | 18.75% / 28 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0657 / -0.0664 |
+| 25d Call Wing (Spread / OI) | 57.58% / 51.0 |
+| 25d Put Wing (Spread / OI) | 40.00% / 23.0 |
+| Risk Note |  | convexity_gate: spread 18.8%; OI 28 < 100 |
 
 ## Catalyst & Constituent ETFs
 

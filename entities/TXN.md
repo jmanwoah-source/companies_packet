@@ -3,13 +3,13 @@ ticker: TXN
 name: "Texas Instruments Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 29.49
-quant_composite_score: 64.74
+net_score: 61.37
+quant_composite_score: 80.69
 market_cap: 257856756300.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -32,7 +32,7 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 836778ba7d654314db9bce17340bae5cdb270dede49a69f5a632d126624c6e28
+wiki_state_hash: c0a77b35871ceee433dfb9536cb155f937a34be368b087436e52ab354abfd270
 ---
 
 # Texas Instruments Incorporated (TXN)
@@ -43,24 +43,24 @@ wiki_state_hash: 836778ba7d654314db9bce17340bae5cdb270dede49a69f5a632d126624c6e2
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 29.49 / 64.74 |
+| Net Score / Quant Composite | 61.37 / 80.69 |
 | Market Cap | $257.86B (Sweet Spot $2B-$80B: No) |
 | Price | 282.19 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.747 / 0.488 |
+| Bull / Bear Edge | 0.974 / 0.366 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4778 / 0.7968 / 0.600 |
-| Primary 0.45d Spread / OI / DTE | 19.40% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1101 / -0.0083 |
-| 25d Call Wing (Spread / OI) | 33.99% / 0.0 |
-| 25d Put Wing (Spread / OI) | 34.90% / 0.0 |
-| Risk Note |  | convexity_gate: spread 19.4%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4783 / 0.7996 / 0.598 |
+| Primary 0.45d Spread / OI / DTE | 21.26% / 270 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0849 / -0.0335 |
+| 25d Call Wing (Spread / OI) | 8.87% / 1041.0 |
+| 25d Put Wing (Spread / OI) | 25.85% / 1500.0 |
+| Risk Note |  | convexity_gate: spread 21.3% |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,15 +3,15 @@ ticker: CCI
 name: "Crown Castle Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -39.43
-quant_composite_score: 30.28
+net_score: -60.06
+quant_composite_score: 19.97
 market_cap: 36548834135.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,9 +29,9 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 65d2cb4170f49efee50ac1a86a018548f19057574a8eef83fc519d7282cd3676
+wiki_state_hash: 1364ecfd02b7a69b942e76a807195c0a4b44effd02849df6902ebaeea50fdd12
 ---
 
 # Crown Castle Inc. (CCI)
@@ -42,24 +42,24 @@ wiki_state_hash: 65d2cb4170f49efee50ac1a86a018548f19057574a8eef83fc519d7282cd367
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -39.43 / 30.28 |
+| Net Score / Quant Composite | -60.06 / 19.97 |
 | Market Cap | $36.55B (Sweet Spot $2B-$80B: Yes) |
 | Price | 85.90 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.316 / 0.671 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.304 / 0.893 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.2670 / 0.3147 / 0.849 |
+| Primary 0.45d Spread / OI / DTE | 20.22% / 317 / 39 |
+| 25d Skew Norm / 5d Delta | 0.2772 / 0.1162 |
+| 25d Call Wing (Spread / OI) | 77.78% / 384.0 |
+| 25d Put Wing (Spread / OI) | 58.06% / 396.0 |
+| Risk Note |  | convexity_gate: spread 20.2% |
 
 ## Catalyst & Constituent ETFs
 

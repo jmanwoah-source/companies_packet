@@ -2,15 +2,15 @@
 ticker: UEC
 name: "Uranium Energy Corp."
 pillar: ENERGY_MATERIALS
-tier: EMERGING_EDGE
-net_score: 45.28
-quant_composite_score: 72.64
+tier: NEUTRAL
+net_score: -29.62
+quant_composite_score: 35.19
 market_cap: 3013154763.0
 execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -28,11 +28,12 @@ tags:
 - etf/ura
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
+- tier/neutral
 - gate/note_earnings
+- liquidity/normal
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: e3919305b9c5b77e5e9aeac3a9ccd2573bc884a6141c75fccc1e4685da00cf93
+wiki_state_hash: 0ddca9c1d33438bfa4d901b84a7a21350f1fe750913f23c2015a8370e062216c
 ---
 
 # Uranium Energy Corp. (UEC)
@@ -42,25 +43,24 @@ wiki_state_hash: e3919305b9c5b77e5e9aeac3a9ccd2573bc884a6141c75fccc1e4685da00cf9
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 45.28 / 72.64 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -29.62 / 35.19 |
 | Market Cap | $3.01B (Sweet Spot $2B-$80B: Yes) |
 | Price | 6.08 |
 | Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.743 / 0.328 |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.415 / 0.674 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.7944 / 0.8668 / 0.916 |
-| Primary 0.45d Spread / OI / DTE | 106.67% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 178.57% / 3.0 |
-| Risk Note |  | convexity_gate: spread 106.7%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.8377 / 0.8321 / 1.007 |
+| Primary 0.45d Spread / OI / DTE | 11.38% / 1833 / 39 |
+| 25d Skew Norm / 5d Delta | -0.0560 / -0.0463 |
+| 25d Call Wing (Spread / OI) | 14.29% / 5993.0 |
+| 25d Put Wing (Spread / OI) | 50.00% / 1533.0 |
 
 ## Catalyst & Constituent ETFs
 

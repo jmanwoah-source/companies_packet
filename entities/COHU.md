@@ -3,15 +3,15 @@ ticker: COHU
 name: "Cohu, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -20.48
-quant_composite_score: 39.76
+net_score: 10.18
+quant_composite_score: 55.09
 market_cap: 2098957719.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
@@ -28,10 +28,10 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: aefa2baace75a4bad55e17b88e0f1f3f7699b29d5c57968a8d75afc17a74f71e
+wiki_state_hash: b769ff9c36409aed23b4c6d1e4960452d53d5cea4737c73b09a57f6eec28a789
 ---
 
 # Cohu, Inc. (COHU)
@@ -42,24 +42,24 @@ wiki_state_hash: aefa2baace75a4bad55e17b88e0f1f3f7699b29d5c57968a8d75afc17a74f71
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -20.48 / 39.76 |
+| Net Score / Quant Composite | 10.18 / 55.09 |
 | Market Cap | $2.10B (Sweet Spot $2B-$80B: Yes) |
 | Price | 44.33 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.415 / 0.591 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.680 / 0.593 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8466 / 1.0085 / 0.840 |
+| Primary 0.45d Spread / OI / DTE | 62.94% / 16 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1202 / -0.0409 |
+| 25d Call Wing (Spread / OI) | 134.69% / 8.0 |
+| 25d Put Wing (Spread / OI) | 92.31% / 1.0 |
+| Risk Note |  | convexity_gate: spread 62.9%; OI 16 < 100 |
 
 ## Catalyst & Constituent ETFs
 

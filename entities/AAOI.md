@@ -2,15 +2,15 @@
 ticker: AAOI
 name: "Applied Optoelectronics, Inc."
 pillar: AI_INFRA
-tier: EMERGING_EDGE
-net_score: 54.44
-quant_composite_score: 77.22
+tier: NEUTRAL
+net_score: 44.85
+quant_composite_score: 72.43
 market_cap: 3562749975.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -27,10 +27,11 @@ tags:
 - pillar/ai_infra
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_low_liq
+- tier/neutral
+- gate/approved
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 5798b307c8b387a16ff5af37d5f973ab82de3cfebce01f75bc2ee3ee86d0fa83
+wiki_state_hash: c63c40d245e73c857369b8af181c6a170541fa9927e94d9c8b746440a58c0130
 ---
 
 # Applied Optoelectronics, Inc. (AAOI)
@@ -40,25 +41,24 @@ wiki_state_hash: 5798b307c8b387a16ff5af37d5f973ab82de3cfebce01f75bc2ee3ee86d0fa8
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 54.44 / 77.22 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 44.85 / 72.43 |
 | Market Cap | $3.56B (Sweet Spot $2B-$80B: Yes) |
 | Price | 39.25 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.918 / 0.399 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.863 / 0.452 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.1743 / 1.4094 / 0.833 |
-| Primary 0.45d Spread / OI / DTE | 32.91% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0404 / 0.0113 |
-| 25d Call Wing (Spread / OI) | 64.79% / 0.0 |
-| 25d Put Wing (Spread / OI) | 11.20% / 1.0 |
-| Risk Note |  | convexity_gate: spread 32.9%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.2124 / 1.3878 / 0.874 |
+| Primary 0.45d Spread / OI / DTE | 7.59% / 721 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0719 / 0.0428 |
+| 25d Call Wing (Spread / OI) | 30.30% / 2026.0 |
+| 25d Put Wing (Spread / OI) | 13.33% / 1113.0 |
 
 ## Catalyst & Constituent ETFs
 

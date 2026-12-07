@@ -3,14 +3,14 @@ ticker: FPS
 name: "Forgent Power Solutions, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -23.16
-quant_composite_score: 38.42
+net_score: 44.85
+quant_composite_score: 72.43
 market_cap: 6012143490.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -29,11 +29,12 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/retail_crowded
-wiki_state_hash: 30ce80c46bd26d32dd3d7f340ac53b4f34f7418d928140956c667a18ab84670e
+wiki_state_hash: 187ffee2a4a985e082ee1b4d9ae867e3b1b614aee4d38a36489aae2dba340272
 ---
 
 # Forgent Power Solutions, Inc. (FPS)
@@ -44,24 +45,23 @@ wiki_state_hash: 30ce80c46bd26d32dd3d7f340ac53b4f34f7418d928140956c667a18ab84670
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -23.16 / 38.42 |
+| Net Score / Quant Composite | 44.85 / 72.43 |
 | Market Cap | $6.01B (Sweet Spot $2B-$80B: Yes) |
 | Price | 21.90 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.517 / 0.718 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.863 / 0.452 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8961 / 1.3578 / 0.660 |
-| Primary 0.45d Spread / OI / DTE | 30.77% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1032 / 0.0532 |
-| 25d Call Wing (Spread / OI) | 78.79% / 4.0 |
-| 25d Put Wing (Spread / OI) | 48.89% / 0.0 |
-| Risk Note |  | convexity_gate: spread 30.8%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9055 / 1.3576 / 0.667 |
+| Primary 0.45d Spread / OI / DTE | 12.50% / 424 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1175 / 0.0675 |
+| 25d Call Wing (Spread / OI) | 23.53% / 4171.0 |
+| 25d Put Wing (Spread / OI) | 12.77% / 392.0 |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,15 +3,15 @@ ticker: RTX
 name: "RTX Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -0.53
-quant_composite_score: 49.74
+net_score: 32.36
+quant_composite_score: 66.18
 market_cap: 278335494400.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "RICH_VOL"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -30,9 +30,9 @@ tags:
 - etf/shld
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_low_liq
+- gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 46741a7300de881580bb4a39a9c42d4423654487cecc3854cafeada5954e0095
+wiki_state_hash: d875fbef6c833c5f21ee632010f698d351e2ad88533ffcaa9d5b38267bfe18b1
 ---
 
 # RTX Corporation (RTX)
@@ -43,24 +43,24 @@ wiki_state_hash: 46741a7300de881580bb4a39a9c42d4423654487cecc3854cafeada5954e009
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -0.53 / 49.74 |
+| Net Score / Quant Composite | 32.36 / 66.18 |
 | Market Cap | $278.34B (Sweet Spot $2B-$80B: No) |
 | Price | 206.26 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.403 / 0.407 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.671 / 0.385 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.2812 / 0.2337 / 1.203 |
-| Primary 0.45d Spread / OI / DTE | 26.67% / 1 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0569 / 0.1029 |
-| 25d Call Wing (Spread / OI) | 54.89% / 104.0 |
-| 25d Put Wing (Spread / OI) | 41.11% / 1.0 |
-| Risk Note |  | convexity_gate: spread 26.7%; OI 1 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 

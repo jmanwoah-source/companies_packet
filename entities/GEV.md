@@ -3,14 +3,14 @@ ticker: GEV
 name: "GE Vernova Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 0.36
-quant_composite_score: 50.18
+net_score: -15.38
+quant_composite_score: 42.31
 market_cap: 207816491911.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -28,10 +28,10 @@ tags:
 - etf/grid
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
+- gate/approved
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: d2a45abab93a65262fccec0cd9438bd7539f1e48928cea9dd1b1d9656fda86ad
+wiki_state_hash: b0d1c1b3933131a1efd9bc9962c1ebe79cbc6583cdd7ff19c1c784cefe2855e3
 ---
 
 # GE Vernova Inc. (GEV)
@@ -42,24 +42,23 @@ wiki_state_hash: d2a45abab93a65262fccec0cd9438bd7539f1e48928cea9dd1b1d9656fda86a
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 0.36 / 50.18 |
+| Net Score / Quant Composite | -15.38 / 42.31 |
 | Market Cap | $207.82B (Sweet Spot $2B-$80B: No) |
 | Price | 785.17 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.632 / 0.629 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.562 / 0.694 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5515 / 0.7066 / 0.780 |
-| Primary 0.45d Spread / OI / DTE | 14.24% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1416 / 0.0768 |
-| 25d Call Wing (Spread / OI) | 32.53% / 0.0 |
-| 25d Put Wing (Spread / OI) | 21.61% / 1.0 |
-| Risk Note |  | convexity_gate: OI 0 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5767 / 0.7360 / 0.783 |
+| Primary 0.45d Spread / OI / DTE | 8.99% / 404 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1666 / 0.1018 |
+| 25d Call Wing (Spread / OI) | 34.48% / 288.0 |
+| 25d Put Wing (Spread / OI) | 14.56% / 639.0 |
 
 ## Catalyst & Constituent ETFs
 

@@ -2,14 +2,14 @@
 ticker: LASR
 name: "nLIGHT, Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: EMERGING_EDGE
-net_score: 87.3
-quant_composite_score: 93.65
+tier: NEUTRAL
+net_score: 90.23
+quant_composite_score: 95.11
 market_cap: 2323540590.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -27,10 +27,10 @@ tags:
 - pillar/semi_subsystems
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
+- tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 3c0c736453bee98e26e67e109d348abd04f4125af15f36424723ef20ec04241b
+wiki_state_hash: a27870d120e9b8f9457c00f62b85a6e910331cb9623fd3ac9a50685790351c15
 ---
 
 # nLIGHT, Inc. (LASR)
@@ -40,25 +40,25 @@ wiki_state_hash: 3c0c736453bee98e26e67e109d348abd04f4125af15f36424723ef20ec04241
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 87.30 / 93.65 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 90.23 / 95.11 |
 | Market Cap | $2.32B (Sweet Spot $2B-$80B: Yes) |
 | Price | 39.90 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.301 / 0.157 |
+| Bull / Bear Edge | 1.367 / 0.105 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6673 / 1.4528 / 0.459 |
-| Primary 0.45d Spread / OI / DTE | 77.23% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0342 / -0.0585 |
-| 25d Call Wing (Spread / OI) | 151.02% / 7.0 |
-| 25d Put Wing (Spread / OI) | 136.84% / 0.0 |
-| Risk Note |  | convexity_gate: spread 77.2%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7505 / 1.1431 / 0.656 |
+| Primary 0.45d Spread / OI / DTE | 33.33% / 36 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0324 / 0.0526 |
+| 25d Call Wing (Spread / OI) | 30.77% / 88.0 |
+| 25d Put Wing (Spread / OI) | 17.28% / 118.0 |
+| Risk Note |  | convexity_gate: spread 33.3%; OI 36 < 100 |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,15 +3,15 @@ ticker: LFUS
 name: "Littelfuse, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 32.36
-quant_composite_score: 66.18
+net_score: 63.3
+quant_composite_score: 81.65
 market_cap: 9937087095.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,8 +29,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-wiki_state_hash: f23cd42bec6a895685db2f33f265a78fbd7df65230e0dc03a414e99f3693b1f4
+- gate/note_low_liq
+wiki_state_hash: 5c2924e3a2dc826ee3edae695840d8a83c1b106ff3028175b153527a30c066f3
 ---
 
 # Littelfuse, Inc. (LFUS)
@@ -41,24 +41,24 @@ wiki_state_hash: f23cd42bec6a895685db2f33f265a78fbd7df65230e0dc03a414e99f3693b1f
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 32.36 / 66.18 |
+| Net Score / Quant Composite | 63.30 / 81.65 |
 | Market Cap | $9.94B (Sweet Spot $2B-$80B: Yes) |
 | Price | 391.17 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.671 / 0.385 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.989 / 0.354 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.4975 / 0.6784 / 0.733 |
+| Primary 0.45d Spread / OI / DTE | 15.76% / 0 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0997 / -0.0379 |
+| 25d Call Wing (Spread / OI) | 45.40% / 0.0 |
+| 25d Put Wing (Spread / OI) | 36.00% / 0.0 |
+| Risk Note |  | convexity_gate: spread 15.8%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

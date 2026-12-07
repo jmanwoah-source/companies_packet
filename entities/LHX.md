@@ -2,15 +2,15 @@
 ticker: LHX
 name: "L3Harris Technologies, Inc."
 pillar: DEFENSE
-tier: EMERGING_EDGE
-net_score: 82.41
-quant_composite_score: 91.21
+tier: NEUTRAL
+net_score: 80.35
+quant_composite_score: 90.18
 market_cap: 50302200150.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -29,12 +29,11 @@ tags:
 - etf/shld
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
-- liquidity/thin_risk
+- tier/neutral
+- gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 4828a62abc531ab0cf77efb274388afd97041650884bfae8784baaaf794abd65
+wiki_state_hash: 63a49e97150ff6b56a3c07d3a74c8aeb8b01d63e9bfada8bd9503d1792da18e9
 ---
 
 # L3Harris Technologies, Inc. (LHX)
@@ -44,25 +43,25 @@ wiki_state_hash: 4828a62abc531ab0cf77efb274388afd97041650884bfae8784baaaf794abd6
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 82.41 / 91.21 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 80.35 / 90.18 |
 | Market Cap | $50.30B (Sweet Spot $2B-$80B: Yes) |
 | Price | 270.15 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.110 / 0.116 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.081 / 0.139 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.2736 / 0.2878 / 0.951 |
-| Primary 0.45d Spread / OI / DTE | 13.84% / 1 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0457 / -0.0544 |
-| 25d Call Wing (Spread / OI) | 55.74% / 79.0 |
-| 25d Put Wing (Spread / OI) | 21.69% / 0.0 |
-| Risk Note |  | convexity_gate: OI 1 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.2780 / 0.3002 / 0.926 |
+| Primary 0.45d Spread / OI / DTE | 20.69% / 239 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0043 / -0.0958 |
+| 25d Call Wing (Spread / OI) | 25.00% / 517.0 |
+| 25d Put Wing (Spread / OI) | 21.62% / 210.0 |
+| Risk Note |  | convexity_gate: spread 20.7% |
 
 ## Catalyst & Constituent ETFs
 

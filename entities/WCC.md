@@ -3,15 +3,15 @@ ticker: WCC
 name: "WESCO International, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -52.25
-quant_composite_score: 23.88
+net_score: -51.64
+quant_composite_score: 24.18
 market_cap: 15723274311.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,8 +29,8 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-wiki_state_hash: a72de52aa8ebca0a651e87f4f60ac3bea2a384c0aa89196b991abdf76fd13f58
+- gate/note_low_liq
+wiki_state_hash: 2ef30abe23b1f32169b668c2a057059c6036c0624c8875bb6e1c80be014f0dce
 ---
 
 # WESCO International, Inc. (WCC)
@@ -41,24 +41,24 @@ wiki_state_hash: a72de52aa8ebca0a651e87f4f60ac3bea2a384c0aa89196b991abdf76fd13f5
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -52.25 / 23.88 |
+| Net Score / Quant Composite | -51.64 / 24.18 |
 | Market Cap | $15.72B (Sweet Spot $2B-$80B: Yes) |
 | Price | 323.06 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.239 / 0.732 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.356 / 0.842 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.4986 / 0.6488 / 0.768 |
+| Primary 0.45d Spread / OI / DTE | 15.48% / 48 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0562 / -0.0854 |
+| 25d Call Wing (Spread / OI) | 38.30% / 9.0 |
+| 25d Put Wing (Spread / OI) | 41.46% / 20.0 |
+| Risk Note |  | convexity_gate: spread 15.5%; OI 48 < 100 |
 
 ## Catalyst & Constituent ETFs
 

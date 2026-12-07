@@ -2,16 +2,16 @@
 ticker: CRWV
 name: "CoreWeave, Inc. Class A Common Stock"
 pillar: NEXTGEN_COMPUTE
-tier: MIRAGE_SHORT
+tier: WATCHLIST
 net_score: -83.19
 quant_composite_score: 8.41
 market_cap: 26660665866.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "TIGHT"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,10 +28,11 @@ tags:
 - etf/qtum
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/mirage_short
-- gate/note_low_liq
+- tier/watchlist
+- gate/approved
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 8464d9cf16e69baa427d2826318983b0bd2ae970137f6236a25dbbddceaf046f
+wiki_state_hash: 2d127333084875af0367bf55e19c2c367d759c17844a0ae183d61ce68cf166ab
 ---
 
 # CoreWeave, Inc. Class A Common Stock (CRWV)
@@ -41,25 +42,24 @@ wiki_state_hash: 8464d9cf16e69baa427d2826318983b0bd2ae970137f6236a25dbbddceaf046
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | MIRAGE_SHORT |
+| Tier | WATCHLIST |
 | Net Score / Quant Composite | -83.19 / 8.41 |
 | Market Cap | $26.66B (Sweet Spot $2B-$80B: Yes) |
 | Price | 47.94 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / OK |
 | Bull / Bear Edge | 0.058 / 1.073 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.0562 / 1.5584 / 0.678 |
-| Primary 0.45d Spread / OI / DTE | 36.17% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1327 / 0.0459 |
-| 25d Call Wing (Spread / OI) | 47.22% / 0.0 |
-| 25d Put Wing (Spread / OI) | 10.32% / 5.0 |
-| Risk Note |  | convexity_gate: spread 36.2%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.0400 / 1.5352 / 0.677 |
+| Primary 0.45d Spread / OI / DTE | 3.43% / 8357 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1484 / 0.0616 |
+| 25d Call Wing (Spread / OI) | 4.35% / 25670.0 |
+| 25d Put Wing (Spread / OI) | 11.41% / 4658.0 |
 
 ## Catalyst & Constituent ETFs
 

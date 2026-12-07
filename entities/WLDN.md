@@ -2,16 +2,16 @@
 ticker: WLDN
 name: "Willdan Group, Inc."
 pillar: ENERGY_MATERIALS
-tier: EMERGING_EDGE
-net_score: 84.86
-quant_composite_score: 92.43
+tier: NEUTRAL
+net_score: 64.37
+quant_composite_score: 82.19
 market_cap: 1133211834.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "RICH_VOL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -19,9 +19,9 @@ tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/small
-- tier/emerging_edge
-- gate/note_convexity
-wiki_state_hash: 1bbbb2f649b002341c13fe768ef7c05ee2c2b55e744672f4d056a6aecdc9c811
+- tier/neutral
+- gate/note_low_liq
+wiki_state_hash: 4dfb8b11fb5c1e96038aa612a3fc314d3ada52d75f141a90e199355b6508c389
 ---
 
 # Willdan Group, Inc. (WLDN)
@@ -31,25 +31,25 @@ wiki_state_hash: 1bbbb2f649b002341c13fe768ef7c05ee2c2b55e744672f4d056a6aecdc9c81
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 84.86 / 92.43 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 64.37 / 82.19 |
 | Market Cap | $1.13B (Sweet Spot $2B-$80B: No) |
 | Price | 73.94 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 1.102 / 0.039 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.747 / 0.098 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.5267 / 0.4291 / 1.228 |
+| Primary 0.45d Spread / OI / DTE | 100.00% / 17 / 39 |
+| 25d Skew Norm / 5d Delta | 0.2109 / 0.0275 |
+| 25d Call Wing (Spread / OI) | 130.43% / 5.0 |
+| 25d Put Wing (Spread / OI) | 171.13% / 0.0 |
+| Risk Note |  | convexity_gate: spread 100.0%; OI 17 < 100 |
 
 ## Catalyst & Constituent ETFs
 

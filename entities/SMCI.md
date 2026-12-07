@@ -2,16 +2,16 @@
 ticker: SMCI
 name: "Super Micro Computer, Inc."
 pillar: AI_INFRA
-tier: WATCHLIST
-net_score: -72.1
-quant_composite_score: 13.95
+tier: NEUTRAL
+net_score: -74.19
+quant_composite_score: 12.91
 market_cap: 16170838310.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,11 +28,12 @@ tags:
 - etf/dtcr
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/watchlist
-- gate/note_low_liq
+- tier/neutral
+- gate/approved
+- liquidity/normal
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 3b060dc79d5a48b8931adc5202a1477be0dce892f58c753cd03276c4e4360598
+wiki_state_hash: 93cd8e0c86e300aa48ab538db9ff7e1c894808e4df217c0c25ca9f79c2d69204
 ---
 
 # Super Micro Computer, Inc. (SMCI)
@@ -42,25 +43,24 @@ wiki_state_hash: 3b060dc79d5a48b8931adc5202a1477be0dce892f58c753cd03276c4e436059
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -72.10 / 13.95 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -74.19 / 12.91 |
 | Market Cap | $16.17B (Sweet Spot $2B-$80B: Yes) |
 | Price | 24.53 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.200 / 0.973 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.172 / 0.984 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8137 / 1.0180 / 0.799 |
-| Primary 0.45d Spread / OI / DTE | 41.86% / 10 / 46 |
-| 25d Skew Norm / 5d Delta | 0.1895 / 0.1318 |
-| 25d Call Wing (Spread / OI) | 53.42% / 2.0 |
-| 25d Put Wing (Spread / OI) | 41.89% / 84.0 |
-| Risk Note |  | convexity_gate: spread 41.9%; OI 10 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8531 / 1.0099 / 0.845 |
+| Primary 0.45d Spread / OI / DTE | 9.26% / 4104 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1148 / 0.0571 |
+| 25d Call Wing (Spread / OI) | 13.95% / 17232.0 |
+| 25d Put Wing (Spread / OI) | 4.58% / 33091.0 |
 
 ## Catalyst & Constituent ETFs
 

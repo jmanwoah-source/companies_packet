@@ -3,15 +3,15 @@ ticker: NBIS
 name: "Nebius Group N.V."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -23.16
-quant_composite_score: 38.42
+net_score: 77.18
+quant_composite_score: 88.59
 market_cap: 24396000000.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "TIGHT"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,9 +29,10 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: a011ffcb5b3252a01e508c55aafc132d82001937d312b157dd2c88c6574e2e5b
+wiki_state_hash: f13b83e7672897a1abf2496d884566e475277d69be9a4bd0544a3736310ac4c3
 ---
 
 # Nebius Group N.V. (NBIS)
@@ -42,24 +43,23 @@ wiki_state_hash: a011ffcb5b3252a01e508c55aafc132d82001937d312b157dd2c88c6574e2e5
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -23.16 / 38.42 |
+| Net Score / Quant Composite | 77.18 / 88.59 |
 | Market Cap | $24.40B (Sweet Spot $2B-$80B: Yes) |
 | Price | 101.65 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.517 / 0.718 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 1.093 / 0.222 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.1238 / 1.7159 / 0.655 |
-| Primary 0.45d Spread / OI / DTE | 18.94% / 14 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0717 / 0.0287 |
-| 25d Call Wing (Spread / OI) | 20.99% / 8.0 |
-| 25d Put Wing (Spread / OI) | 13.75% / 86.0 |
-| Risk Note |  | convexity_gate: spread 18.9%; OI 14 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.1079 / 1.6829 / 0.658 |
+| Primary 0.45d Spread / OI / DTE | 6.90% / 2562 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0791 / 0.0092 |
+| 25d Call Wing (Spread / OI) | 6.45% / 3555.0 |
+| 25d Put Wing (Spread / OI) | 10.17% / 11630.0 |
 
 ## Catalyst & Constituent ETFs
 

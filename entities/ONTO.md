@@ -3,15 +3,15 @@ ticker: ONTO
 name: "Onto Innovation Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 3.05
-quant_composite_score: 51.53
+net_score: -9.19
+quant_composite_score: 45.4
 market_cap: 9268588369.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -30,7 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 49ed16f48a019a837dcf3a32a166beb3288e8bbbd0339f7ecca224136ca759be
+- liquidity/thin_risk
+wiki_state_hash: c368735acbfb366cb15b753fdcd169d34360713e2d2325d3cd17c81042350799
 ---
 
 # Onto Innovation Inc. (ONTO)
@@ -41,24 +42,24 @@ wiki_state_hash: 49ed16f48a019a837dcf3a32a166beb3288e8bbbd0339f7ecca224136ca759b
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 3.05 / 51.53 |
+| Net Score / Quant Composite | -9.19 / 45.40 |
 | Market Cap | $9.27B (Sweet Spot $2B-$80B: Yes) |
 | Price | 188.83 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.527 / 0.501 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.587 / 0.665 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7941 / 1.0557 / 0.752 |
+| Primary 0.45d Spread / OI / DTE | 13.62% / 20 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0714 / -0.1081 |
+| 25d Call Wing (Spread / OI) | 42.02% / 43.0 |
+| 25d Put Wing (Spread / OI) | 13.46% / 127.0 |
+| Risk Note |  | convexity_gate: OI 20 < 100 |
 
 ## Catalyst & Constituent ETFs
 

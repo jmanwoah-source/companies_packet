@@ -2,14 +2,14 @@
 ticker: GFS
 name: "GLOBALFOUNDRIES Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: EMERGING_EDGE
-net_score: 61.23
-quant_composite_score: 80.62
+tier: NEUTRAL
+net_score: 58.67
+quant_composite_score: 79.33
 market_cap: 21176304949.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -27,9 +27,9 @@ tags:
 - pillar/semi_subsystems
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
+- tier/neutral
 - gate/note_convexity
-wiki_state_hash: 7310cd006a781a03fdebeff80ab6919c2799979c72bd82e952c82a49a293ae11
+wiki_state_hash: 4988c4749cd2e13b02564e5f26b567828806f442b59ea5dd179d82a259b6a429
 ---
 
 # GLOBALFOUNDRIES Inc. (GFS)
@@ -39,13 +39,13 @@ wiki_state_hash: 7310cd006a781a03fdebeff80ab6919c2799979c72bd82e952c82a49a293ae1
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 61.23 / 80.62 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 58.67 / 79.33 |
 | Market Cap | $21.18B (Sweet Spot $2B-$80B: Yes) |
 | Price | 38.59 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.848 / 0.243 |
+| Bull / Bear Edge | 0.830 / 0.258 |
 
 ## 45-DTE Options Surface
 
@@ -57,7 +57,7 @@ wiki_state_hash: 7310cd006a781a03fdebeff80ab6919c2799979c72bd82e952c82a49a293ae1
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 

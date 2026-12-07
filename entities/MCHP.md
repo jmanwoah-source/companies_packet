@@ -2,19 +2,19 @@
 ticker: MCHP
 name: "Microchip Technology Incorporated"
 pillar: SEMI_SUBSYSTEMS
-tier: MIRAGE_SHORT
-net_score: -75.48
-quant_composite_score: 12.26
+tier: NEUTRAL
+net_score: -68.73
+quant_composite_score: 15.63
 market_cap: 34013976688.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "CLEAN_SHORT"
+s5_action: "MONITOR"
 s5_d30: -4.01
 s5_sv_pct: 50.51
 s5_dtc: 1.83
@@ -32,10 +32,10 @@ tags:
 - etf/xsd
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/mirage_short
-- gate/note_low_liq
-- action/clean_short
-wiki_state_hash: 78cc670c8a07d3be22f8ae0172c4fa730d08311eb76eb8e6a16b86d82f1dea93
+- tier/neutral
+- gate/approved
+- liquidity/thin_risk
+wiki_state_hash: da88efac21d47841139f2f66dd17bba982de461e9de7808dde59672fca96f29e
 ---
 
 # Microchip Technology Incorporated (MCHP)
@@ -45,25 +45,25 @@ wiki_state_hash: 78cc670c8a07d3be22f8ae0172c4fa730d08311eb76eb8e6a16b86d82f1dea9
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -75.48 / 12.26 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -68.73 / 15.63 |
 | Market Cap | $34.01B (Sweet Spot $2B-$80B: Yes) |
 | Price | 62.50 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.158 / 0.995 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.226 / 0.943 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5974 / 0.8631 / 0.692 |
-| Primary 0.45d Spread / OI / DTE | 41.61% / 6 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0611 / 0.0305 |
-| 25d Call Wing (Spread / OI) | 74.63% / 0.0 |
-| 25d Put Wing (Spread / OI) | 60.87% / 0.0 |
-| Risk Note |  | convexity_gate: spread 41.6%; OI 6 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6313 / 0.7775 / 0.812 |
+| Primary 0.45d Spread / OI / DTE | 16.87% / 555 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1045 / 0.0739 |
+| 25d Call Wing (Spread / OI) | 21.54% / 3629.0 |
+| 25d Put Wing (Spread / OI) | 25.24% / 754.0 |
+| Risk Note |  | convexity_gate: spread 16.9% |
 
 ## Catalyst & Constituent ETFs
 
@@ -82,7 +82,7 @@ wiki_state_hash: 78cc670c8a07d3be22f8ae0172c4fa730d08311eb76eb8e6a16b86d82f1dea9
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-07)
-- **Action:** `CLEAN_SHORT` | **Signal Hubs:** [[HUB_SIGNAL_CLEAN_SHORT]]
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ADI]], [[NXPI]], [[ON]], [[SLAB]], [[TXN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |

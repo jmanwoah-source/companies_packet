@@ -2,15 +2,15 @@
 ticker: EMR
 name: "Emerson Electric Co."
 pillar: ENERGY_MATERIALS
-tier: EMERGING_EDGE
-net_score: 53.9
-quant_composite_score: 76.95
+tier: NEUTRAL
+net_score: 35.23
+quant_composite_score: 67.62
 market_cap: 91605228000.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -28,12 +28,11 @@ tags:
 - etf/grid
 - etf/robo
 - mcap/mega_corridor
-- tier/emerging_edge
-- gate/note_convexity
-- liquidity/thin_risk
+- tier/neutral
+- gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: e3e1f605ee0602baf7ce755f570928647190c4d3f3909f19c9441c082856f3fb
+wiki_state_hash: d40ad0b20b69c197fbbde0c8df22ca14441ae7e3a0c7c9071ba3c611b5ce5555
 ---
 
 # Emerson Electric Co. (EMR)
@@ -43,25 +42,25 @@ wiki_state_hash: e3e1f605ee0602baf7ce755f570928647190c4d3f3909f19c9441c082856f3f
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 53.90 / 76.95 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 35.23 / 67.62 |
 | Market Cap | $91.61B (Sweet Spot $2B-$80B: No) |
 | Price | 166.98 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.920 / 0.408 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.832 / 0.519 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3184 / 0.4013 / 0.793 |
-| Primary 0.45d Spread / OI / DTE | 17.91% / 4 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0537 / 0.1013 |
-| 25d Call Wing (Spread / OI) | 31.41% / 1.0 |
-| 25d Put Wing (Spread / OI) | 75.27% / 0.0 |
-| Risk Note |  | convexity_gate: OI 4 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.3548 / 0.4110 / 0.863 |
+| Primary 0.45d Spread / OI / DTE | 42.42% / 2786 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0395 / 0.0871 |
+| 25d Call Wing (Spread / OI) | 33.96% / 1566.0 |
+| 25d Put Wing (Spread / OI) | 26.87% / 313.0 |
+| Risk Note |  | convexity_gate: spread 42.4% |
 
 ## Catalyst & Constituent ETFs
 

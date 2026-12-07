@@ -3,15 +3,15 @@ ticker: NXPI
 name: "NXP Semiconductors N.V."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -48.38
-quant_composite_score: 25.81
+net_score: -73.39
+quant_composite_score: 13.3
 market_cap: 67701435800.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -32,9 +32,10 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/approved
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 1e9ec72e1fbcd39abe8bcf86e98049fed40c3e06edae4ebcb2980179d63be6ac
+wiki_state_hash: 8e665299e612f286e0e0096243c743e9305b40d6baf247482c3e77beebe1e04a
 ---
 
 # NXP Semiconductors N.V. (NXPI)
@@ -45,24 +46,23 @@ wiki_state_hash: 1e9ec72e1fbcd39abe8bcf86e98049fed40c3e06edae4ebcb2980179d63be6a
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -48.38 / 25.81 |
+| Net Score / Quant Composite | -73.39 / 13.30 |
 | Market Cap | $67.70B (Sweet Spot $2B-$80B: Yes) |
 | Price | 268.60 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.264 / 0.713 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.181 / 0.978 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5005 / 0.7171 / 0.698 |
+| Primary 0.45d Spread / OI / DTE | 8.59% / 1019 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1399 / 0.0230 |
+| 25d Call Wing (Spread / OI) | 23.73% / 6072.0 |
+| 25d Put Wing (Spread / OI) | 46.62% / 942.0 |
 
 ## Catalyst & Constituent ETFs
 

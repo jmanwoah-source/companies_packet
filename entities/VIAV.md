@@ -3,15 +3,15 @@ ticker: VIAV
 name: "Viavi Solutions Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -28.66
-quant_composite_score: 35.67
+net_score: -9.88
+quant_composite_score: 45.06
 market_cap: 7611289676.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,10 +28,10 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 11c48a43323c29210160a71951e331be9c57ed31263a3c58691a8419ac36b8eb
+wiki_state_hash: 5840144eecc3baede92afd5e5ef95e344f867b248630a044390f245133e20922
 ---
 
 # Viavi Solutions Inc. (VIAV)
@@ -42,24 +42,24 @@ wiki_state_hash: 11c48a43323c29210160a71951e331be9c57ed31263a3c58691a8419ac36b8e
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -28.66 / 35.67 |
+| Net Score / Quant Composite | -9.88 / 45.06 |
 | Market Cap | $7.61B (Sweet Spot $2B-$80B: Yes) |
 | Price | 30.95 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.374 / 0.624 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.607 / 0.691 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8028 / 1.0041 / 0.799 |
+| Primary 0.45d Spread / OI / DTE | 77.89% / 405 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0286 / -0.0376 |
+| 25d Call Wing (Spread / OI) | 104.76% / 226.0 |
+| 25d Put Wing (Spread / OI) | 96.30% / 28.0 |
+| Risk Note |  | convexity_gate: spread 77.9% |
 
 ## Catalyst & Constituent ETFs
 

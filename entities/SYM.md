@@ -2,14 +2,14 @@
 ticker: SYM
 name: "Symbotic Inc."
 pillar: PHYSICAL_AI_ROBOTICS
-tier: EMERGING_EDGE
-net_score: 85.86
-quant_composite_score: 92.93
+tier: NEUTRAL
+net_score: 87.9
+quant_composite_score: 93.95
 market_cap: 23958740545.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
@@ -28,12 +28,12 @@ tags:
 - etf/robo
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
+- tier/neutral
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/retail_crowded
-wiki_state_hash: f84bb3f5d0f3d74ad2de222bee12537c92d848666c2e54ecddc4e11a05325fe9
+wiki_state_hash: 91cd1338d6ce4ff5beafc5e426b5877fc68b0945c265e22c1a1933aa7a523b89
 ---
 
 # Symbotic Inc. (SYM)
@@ -43,30 +43,40 @@ wiki_state_hash: f84bb3f5d0f3d74ad2de222bee12537c92d848666c2e54ecddc4e11a05325fe
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 85.86 / 92.93 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 87.90 / 93.95 |
 | Market Cap | $23.96B (Sweet Spot $2B-$80B: Yes) |
 | Price | 39.30 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.345 / 0.250 |
+| Bull / Bear Edge | 1.266 / 0.101 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6215 / 0.7020 / 0.885 |
-| Primary 0.45d Spread / OI / DTE | 123.23% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | -0.3332 / -0.1964 |
-| 25d Call Wing (Spread / OI) | 192.86% / 0.0 |
-| 25d Put Wing (Spread / OI) | 69.09% / 0.0 |
-| Risk Note |  | convexity_gate: spread 123.2%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.6501 / 0.7167 / 0.907 |
+| Primary 0.45d Spread / OI / DTE | 50.00% / 728 / 39 |
+| 25d Skew Norm / 5d Delta | -0.0117 / 0.1251 |
+| 25d Call Wing (Spread / OI) | 123.40% / 347.0 |
+| 25d Put Wing (Spread / OI) | 43.90% / 226.0 |
+| Risk Note |  | convexity_gate: spread 50.0% |
 
 ## Catalyst & Constituent ETFs
 
 - Earnings: 2026-11-23 (days: -14, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: ROBO (1.56%)
+
+## Adversarial Red Team
+
+| Field | Value |
+|---|---|
+| As-Of / Direction | 2026-12-07 / CALL |
+| Triage / Kill Risk / Score Adj | FAIL / 77% / -12.0 |
+| 10-K Corpus / Degraded | 8038 chars / No |
+| Primary Risk | Backlog heavily concentrated in Walmart ($7B). Loss or delay of this single customer would devastate revenue and thesis. |
+| Tribunal Summary | Bull trap risk stems from extreme customer concentration. Walmart represents ~31% of total backlog. A churn or delay in this single relationship creates severe downside risk for a long call setup. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-07)

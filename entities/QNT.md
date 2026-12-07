@@ -3,15 +3,15 @@ ticker: QNT
 name: "Quantinuum Inc. Class A Common Stock"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -35.94
-quant_composite_score: 32.03
+net_score: -14.61
+quant_composite_score: 42.7
 market_cap: 13565634806.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,9 +29,10 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/approved
+- liquidity/normal
 - signal/sympathy_lag
-wiki_state_hash: 6ec47b64c73da9ae5322e4db4e34ac012d0d0b598aced007f41717cf1930d9f0
+wiki_state_hash: 360b3db54c448f98f18c1b20669520d970a2550618ab98ec51bbaa4907e42e9a
 ---
 
 # Quantinuum Inc. Class A Common Stock (QNT)
@@ -42,24 +43,23 @@ wiki_state_hash: 6ec47b64c73da9ae5322e4db4e34ac012d0d0b598aced007f41717cf1930d9f
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -35.94 / 32.03 |
+| Net Score / Quant Composite | -14.61 / 42.70 |
 | Market Cap | $13.57B (Sweet Spot $2B-$80B: Yes) |
 | Price | 51.52 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.336 / 0.655 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.584 / 0.709 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.1442 / 1.4313 / 0.799 |
+| Primary 0.45d Spread / OI / DTE | 11.97% / 1464 / 39 |
+| 25d Skew Norm / 5d Delta | -0.0821 / -0.0740 |
+| 25d Call Wing (Spread / OI) | 72.73% / 372.0 |
+| 25d Put Wing (Spread / OI) | 54.81% / 3.0 |
 
 ## Catalyst & Constituent ETFs
 

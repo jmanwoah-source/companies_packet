@@ -3,15 +3,15 @@ ticker: PENG
 name: "Penguin Solutions, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -24.27
-quant_composite_score: 37.86
+net_score: -4.34
+quant_composite_score: 47.83
 market_cap: 2638573320.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,8 +29,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-wiki_state_hash: e0d1b75def9a95a30f554ac11d2efc0f68e952b6b366b0b18f16b3c459cdcccd
+- gate/note_low_liq
+wiki_state_hash: 3e894ac15fb443610db4efa607474a4c651458d98581a2d72e89e95e248b89a8
 ---
 
 # Penguin Solutions, Inc. (PENG)
@@ -41,24 +41,24 @@ wiki_state_hash: e0d1b75def9a95a30f554ac11d2efc0f68e952b6b366b0b18f16b3c459cdccc
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -24.27 / 37.86 |
+| Net Score / Quant Composite | -4.34 / 47.83 |
 | Market Cap | $2.64B (Sweet Spot $2B-$80B: Yes) |
 | Price | 43.80 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.437 / 0.647 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.628 / 0.665 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.0166 / 1.2354 / 0.823 |
+| Primary 0.45d Spread / OI / DTE | 56.21% / 357 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0706 / 0.0176 |
+| 25d Call Wing (Spread / OI) | 68.66% / 1381.0 |
+| 25d Put Wing (Spread / OI) | 48.74% / 670.0 |
+| Risk Note |  | convexity_gate: spread 56.2% |
 
 ## Catalyst & Constituent ETFs
 

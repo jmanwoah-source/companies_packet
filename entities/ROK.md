@@ -3,15 +3,15 @@ ticker: ROK
 name: "Rockwell Automation, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: EMERGING_EDGE
-net_score: 45.54
-quant_composite_score: 72.77
+net_score: 52.68
+quant_composite_score: 76.34
 market_cap: 44191168580.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,9 +29,9 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/emerging_edge
-- gate/note_convexity
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: f82a5f2829731cc8d0d69ef913a75f89c6be4f74203826fd16d375dde94407d1
+wiki_state_hash: 734f9651d4dec964a133e3f7a7658e437c3eee5d40b710610768e1cef9e8a3cd
 ---
 
 # Rockwell Automation, Inc. (ROK)
@@ -42,29 +42,39 @@ wiki_state_hash: f82a5f2829731cc8d0d69ef913a75f89c6be4f74203826fd16d375dde94407d
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 45.54 / 72.77 |
+| Net Score / Quant Composite | 52.68 / 76.34 |
 | Market Cap | $44.19B (Sweet Spot $2B-$80B: Yes) |
 | Price | 402.62 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.744 / 0.326 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.936 / 0.438 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.3173 / 0.4408 / 0.720 |
+| Primary 0.45d Spread / OI / DTE | 26.09% / 31 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0161 / -0.0702 |
+| 25d Call Wing (Spread / OI) | 45.67% / 28.0 |
+| 25d Put Wing (Spread / OI) | 28.97% / 67.0 |
+| Risk Note |  | convexity_gate: spread 26.1%; OI 31 < 100 |
 
 ## Catalyst & Constituent ETFs
 
 - Earnings: 2027-02-04 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.76%)
+
+## Adversarial Red Team
+
+| Field | Value |
+|---|---|
+| As-Of / Direction | 2026-12-07 / CALL |
+| Triage / Kill Risk / Score Adj | CAUTION / 43% / -5.0 |
+| 10-K Corpus / Degraded | 14721 chars / No |
+| Primary Risk | Revenue growth deceleration (-10pts YoY) and ARR headwinds contradict 'strong double-digit earnings growth' narrative; thin short wing amplifies gamma risk. |
+| Tribunal Summary | Bull trap risk: Revenue growth deceleration and ARR disappointment signal demand softening. Management attributes delays to project timing, but organic growth drop is material. Thin short wing in 45D spread exacerbates downside risk if guidance is cut. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-07)

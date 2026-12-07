@@ -2,7 +2,7 @@
 ticker: FCEL
 name: "FuelCell Energy, Inc."
 pillar: ENERGY_MATERIALS
-tier: WATCHLIST
+tier: NEUTRAL
 net_score: -69.4
 quant_composite_score: 15.3
 market_cap: 822728677.0
@@ -26,11 +26,11 @@ s5_updated: "2026-12-07"
 tags:
 - pillar/energy_materials
 - mcap/small
-- tier/watchlist
+- tier/neutral
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 5e3d8020de0a541f7bf60059ea5f572dddceb1a56c1b2e0b772aa2d5b561f778
+wiki_state_hash: 1c2a3c020f0912c0cdece0ce8daba9480125f3d22d05b12c9c98c5cdaba1da62
 ---
 
 # FuelCell Energy, Inc. (FCEL)
@@ -40,7 +40,7 @@ wiki_state_hash: 5e3d8020de0a541f7bf60059ea5f572dddceb1a56c1b2e0b772aa2d5b561f77
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | WATCHLIST |
+| Tier | NEUTRAL |
 | Net Score / Quant Composite | -69.40 / 15.30 |
 | Market Cap | $822.7M (Sweet Spot $2B-$80B: No) |
 | Price | 10.29 |
@@ -53,12 +53,12 @@ wiki_state_hash: 5e3d8020de0a541f7bf60059ea5f572dddceb1a56c1b2e0b772aa2d5b561f77
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.1420 / 1.4800 / 0.772 |
-| Primary 0.45d Spread / OI / DTE | 50.00% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | -0.1129 / -0.0644 |
-| 25d Call Wing (Spread / OI) | 123.81% / 0.0 |
-| 25d Put Wing (Spread / OI) | 43.48% / 0.0 |
-| Risk Note |  | convexity_gate: spread 50.0%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 1.2150 / 1.4734 / 0.825 |
+| Primary 0.45d Spread / OI / DTE | 22.22% / 3295 / 39 |
+| 25d Skew Norm / 5d Delta | -0.1137 / -0.0656 |
+| 25d Call Wing (Spread / OI) | 94.74% / 597.0 |
+| 25d Put Wing (Spread / OI) | 62.07% / 591.0 |
+| Risk Note |  | convexity_gate: spread 22.2% |
 
 ## Catalyst & Constituent ETFs
 

@@ -2,16 +2,16 @@
 ticker: NTNX
 name: "Nutanix, Inc."
 pillar: AI_INFRA
-tier: EMERGING_EDGE
-net_score: 88.39
-quant_composite_score: 94.19
+tier: NEUTRAL
+net_score: 92.21
+quant_composite_score: 96.1
 market_cap: 13103449370.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
@@ -28,11 +28,12 @@ tags:
 - etf/qtum
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
+- tier/neutral
+- gate/approved
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 06904adca18bf8baabef6afb5b146531ec12a5ff458835a928a6867e480cd428
+wiki_state_hash: e6917cfb566fca1aeac667b3780f8c874a02afc8a9d700a4508b96f1b3178615
 ---
 
 # Nutanix, Inc. (NTNX)
@@ -42,25 +43,24 @@ wiki_state_hash: 06904adca18bf8baabef6afb5b146531ec12a5ff458835a928a6867e480cd42
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 88.39 / 94.19 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 92.21 / 96.10 |
 | Market Cap | $13.10B (Sweet Spot $2B-$80B: Yes) |
 | Price | 48.07 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 1.230 / 0.046 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.442 / 0.080 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.4302 / 0.7210 / 0.597 |
+| Primary 0.45d Spread / OI / DTE | 14.63% / 1257 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0907 / 0.0059 |
+| 25d Call Wing (Spread / OI) | 128.57% / 344.0 |
+| 25d Put Wing (Spread / OI) | 61.22% / 87.0 |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,15 +3,15 @@ ticker: LSCC
 name: "Lattice Semiconductor Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -26.79
-quant_composite_score: 36.61
+net_score: 9.24
+quant_composite_score: 54.62
 market_cap: 20484766275.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -30,8 +30,8 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-wiki_state_hash: 0dfd79008657f30c51f5d4420f05a14f8c9f980636ff3d9ad6ac57a25a14a29b
+- gate/note_low_liq
+wiki_state_hash: 8a2d91a5c393797337ed6946e4d58cc3dd1234c51691f6ed4abc91cb68373f07
 ---
 
 # Lattice Semiconductor Corporation (LSCC)
@@ -42,24 +42,24 @@ wiki_state_hash: 0dfd79008657f30c51f5d4420f05a14f8c9f980636ff3d9ad6ac57a25a14a29
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -26.79 / 36.61 |
+| Net Score / Quant Composite | 9.24 / 54.62 |
 | Market Cap | $20.48B (Sweet Spot $2B-$80B: Yes) |
 | Price | 144.03 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.383 / 0.617 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.699 / 0.621 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8038 / 1.2183 / 0.660 |
+| Primary 0.45d Spread / OI / DTE | 24.88% / 401 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0101 / -0.1366 |
+| 25d Call Wing (Spread / OI) | 31.37% / 104.0 |
+| 25d Put Wing (Spread / OI) | 52.80% / 49.0 |
+| Risk Note |  | convexity_gate: spread 24.9% |
 
 ## Catalyst & Constituent ETFs
 

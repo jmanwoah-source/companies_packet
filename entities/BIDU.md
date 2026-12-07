@@ -2,14 +2,14 @@
 ticker: BIDU
 name: "Baidu, Inc."
 pillar: NEXTGEN_COMPUTE
-tier: EMERGING_EDGE
-net_score: 73.8
-quant_composite_score: 86.9
+tier: NEUTRAL
+net_score: 86.9
+quant_composite_score: 93.45
 market_cap: 21241382990.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
-structure_hint: "SINGLE_LEG_45D"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
@@ -28,11 +28,11 @@ tags:
 - etf/qtum
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
+- tier/neutral
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 4d4753392a3671c49bd6e1c27b6257605bb4fb23d2e54d91576cbcc00c9917f1
+wiki_state_hash: 9ec6196de46ac5fd334ae98c8c86703443f0dd2666185caabb0464c5df970f81
 ---
 
 # Baidu, Inc. (BIDU)
@@ -42,25 +42,25 @@ wiki_state_hash: 4d4753392a3671c49bd6e1c27b6257605bb4fb23d2e54d91576cbcc00c9917f
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 73.80 / 86.90 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 86.90 / 93.45 |
 | Market Cap | $21.24B (Sweet Spot $2B-$80B: Yes) |
 | Price | 62.47 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.958 / 0.154 |
+| Bull / Bear Edge | 1.263 / 0.133 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.4606 / 0.4903 / 0.939 |
-| Primary 0.45d Spread / OI / DTE | 95.52% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0758 / N/A |
-| 25d Call Wing (Spread / OI) | 148.34% / 0.0 |
-| 25d Put Wing (Spread / OI) | 140.30% / 0.0 |
-| Risk Note |  | convexity_gate: spread 95.5%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.4272 / 0.4780 / 0.894 |
+| Primary 0.45d Spread / OI / DTE | 36.04% / 918 / 39 |
+| 25d Skew Norm / 5d Delta | -0.0459 / N/A |
+| 25d Call Wing (Spread / OI) | 15.03% / 3221.0 |
+| 25d Put Wing (Spread / OI) | 50.67% / 2905.0 |
+| Risk Note |  | convexity_gate: spread 36.0% |
 
 ## Catalyst & Constituent ETFs
 

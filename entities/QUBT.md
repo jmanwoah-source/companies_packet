@@ -2,9 +2,9 @@
 ticker: QUBT
 name: "Quantum Computing, Inc."
 pillar: NEXTGEN_COMPUTE
-tier: GOLDEN
-net_score: 88.19
-quant_composite_score: 94.09
+tier: NEUTRAL
+net_score: 85.92
+quant_composite_score: 92.96
 market_cap: 1277625798.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -27,12 +27,12 @@ tags:
 - pillar/nextgen_compute
 - etf/qtum
 - mcap/small
-- tier/golden
+- tier/neutral
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/sympathy_lag
-wiki_state_hash: a31a67bdde8f67b0e6d97b8f6aaed3a0e927dd76c3ac7f83d25716cd21312635
+wiki_state_hash: 1560b4b706451f0a1eb958d83de7550a78706d7580a46e2c26a4c0b1fa8b69f3
 ---
 
 # Quantum Computing, Inc. (QUBT)
@@ -42,25 +42,25 @@ wiki_state_hash: a31a67bdde8f67b0e6d97b8f6aaed3a0e927dd76c3ac7f83d25716cd2131263
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | GOLDEN |
-| Net Score / Quant Composite | 88.19 / 94.09 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 85.92 / 92.96 |
 | Market Cap | $1.28B (Sweet Spot $2B-$80B: No) |
 | Price | 5.63 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.265 / 0.089 |
+| Bull / Bear Edge | 1.274 / 0.177 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8583 / 1.1414 / 0.752 |
-| Primary 0.45d Spread / OI / DTE | 65.26% / 118 / 46 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 191.11% / 1.0 |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 65.3% |
+| IV 45d / RV 20d / Vol Ratio | 0.9149 / 1.0347 / 0.884 |
+| Primary 0.45d Spread / OI / DTE | 113.04% / 2622 / 39 |
+| 25d Skew Norm / 5d Delta | -0.1595 / -1.0886 |
+| 25d Call Wing (Spread / OI) | 48.28% / 11541.0 |
+| 25d Put Wing (Spread / OI) | 33.77% / 9432.0 |
+| Risk Note |  | convexity_gate: spread 113.0% |
 
 ## Catalyst & Constituent ETFs
 

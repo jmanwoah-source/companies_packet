@@ -2,16 +2,16 @@
 ticker: FEIM
 name: "Frequency Electronics, Inc."
 pillar: DEFENSE
-tier: EMERGING_EDGE
-net_score: 46.1
-quant_composite_score: 73.05
+tier: NEUTRAL
+net_score: 52.11
+quant_composite_score: 76.06
 market_cap: 692630753.0
 execution_sweet_spot: false
 options_gate: "NOTE_EARNINGS"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+conv_flag: "RICH_VOL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -19,9 +19,9 @@ tags:
 - pillar/defense
 - etf/jedi
 - mcap/small
-- tier/emerging_edge
+- tier/neutral
 - gate/note_earnings
-wiki_state_hash: aeadaf33ae0697bc397c11c9ad339be6929e847da3454e88ae3a2e60a46e993c
+wiki_state_hash: 87f01fb77a3162f7a006adfcdc52df6845e711f30bc8262afba9c60321acdcb4
 ---
 
 # Frequency Electronics, Inc. (FEIM)
@@ -31,25 +31,25 @@ wiki_state_hash: aeadaf33ae0697bc397c11c9ad339be6929e847da3454e88ae3a2e60a46e993
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 46.10 / 73.05 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 52.11 / 76.06 |
 | Market Cap | $692.6M (Sweet Spot $2B-$80B: No) |
 | Price | 61.44 |
-| Options Gate / Structure | NOTE_EARNINGS / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.748 / 0.324 |
+| Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.676 / 0.185 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.9745 / 0.7961 / 1.224 |
+| Primary 0.45d Spread / OI / DTE | 59.05% / 1 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0218 / -0.0712 |
+| 25d Call Wing (Spread / OI) | 96.30% / 103.0 |
+| 25d Put Wing (Spread / OI) | 90.91% / 2.0 |
+| Risk Note |  | convexity_gate: spread 59.0%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 

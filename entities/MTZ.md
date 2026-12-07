@@ -3,15 +3,15 @@ ticker: MTZ
 name: "MasTec, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 8.14
-quant_composite_score: 54.07
+net_score: 14.63
+quant_composite_score: 57.31
 market_cap: 14540013885.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
@@ -29,10 +29,10 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: b365ff3b4635af0209c524082315937774441120ae086a4502a7bf351ab86c40
+wiki_state_hash: 743b72693ba1b3d38370f5ed64a1f7253f6d1d0a082e973758386f07c276a750
 ---
 
 # MasTec, Inc. (MTZ)
@@ -43,24 +43,24 @@ wiki_state_hash: b365ff3b4635af0209c524082315937774441120ae086a4502a7bf351ab86c4
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 8.14 / 54.07 |
+| Net Score / Quant Composite | 14.63 / 57.31 |
 | Market Cap | $14.54B (Sweet Spot $2B-$80B: Yes) |
 | Price | 181.06 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.551 / 0.482 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.702 / 0.576 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6455 / 0.9786 / 0.660 |
+| Primary 0.45d Spread / OI / DTE | 30.48% / 53 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0917 / -0.0862 |
+| 25d Call Wing (Spread / OI) | 18.95% / 178.0 |
+| 25d Put Wing (Spread / OI) | 45.16% / 354.0 |
+| Risk Note |  | convexity_gate: spread 30.5%; OI 53 < 100 |
 
 ## Catalyst & Constituent ETFs
 

@@ -2,16 +2,16 @@
 ticker: OKLO
 name: "Oklo Inc."
 pillar: ENERGY_MATERIALS
-tier: EMERGING_EDGE
-net_score: 83.41
-quant_composite_score: 91.71
+tier: NEUTRAL
+net_score: 83.98
+quant_composite_score: 91.99
 market_cap: 3858922358.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "APPROVED"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "TIGHT"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,11 +28,11 @@ tags:
 - etf/ura
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
-- liquidity/thin_risk
+- tier/neutral
+- gate/approved
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: f1ae936e04f077997ce2c79ad0b7b618508f6870e82ac30b72a9ba9bb2bf1f38
+wiki_state_hash: bf7b93bda04d54071b18d2a88caf63dc8601a6e025d6bd36b7fd3de25d79b266
 ---
 
 # Oklo Inc. (OKLO)
@@ -42,25 +42,24 @@ wiki_state_hash: f1ae936e04f077997ce2c79ad0b7b618508f6870e82ac30b72a9ba9bb2bf1f3
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 83.41 / 91.71 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 83.98 / 91.99 |
 | Market Cap | $3.86B (Sweet Spot $2B-$80B: Yes) |
 | Price | 19.76 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.208 / 0.186 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 1.134 / 0.096 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9058 / 1.2316 / 0.736 |
-| Primary 0.45d Spread / OI / DTE | 13.19% / 5 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0678 / 0.0791 |
-| 25d Call Wing (Spread / OI) | 25.77% / 9.0 |
-| 25d Put Wing (Spread / OI) | 17.46% / 0.0 |
-| Risk Note |  | convexity_gate: OI 5 < 100 |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.9571 / 0.9835 / 0.973 |
+| Primary 0.45d Spread / OI / DTE | 3.43% / 1518 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0446 / -0.1362 |
+| 25d Call Wing (Spread / OI) | 10.17% / 4930.0 |
+| 25d Put Wing (Spread / OI) | 12.50% / 4034.0 |
 
 ## Catalyst & Constituent ETFs
 

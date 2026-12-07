@@ -3,15 +3,15 @@ ticker: NOVT
 name: "Novanta Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -35.42
-quant_composite_score: 32.29
+net_score: -43.7
+quant_composite_score: 28.15
 market_cap: 4709388773.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,8 +29,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-wiki_state_hash: 69ddf864aa4b3b897fcf209afa1af4fe567440254aacd0a704a94b07b427bd61
+- gate/note_low_liq
+wiki_state_hash: b9325576f3a12a497e7a21ff7166c7e7945251cf42531f0f9e2cf3091112e4cb
 ---
 
 # Novanta Inc. (NOVT)
@@ -41,24 +41,24 @@ wiki_state_hash: 69ddf864aa4b3b897fcf209afa1af4fe567440254aacd0a704a94b07b427bd6
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -35.42 / 32.29 |
+| Net Score / Quant Composite | -43.70 / 28.15 |
 | Market Cap | $4.71B (Sweet Spot $2B-$80B: Yes) |
 | Price | 124.52 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.338 / 0.653 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.406 / 0.804 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5261 / 0.9602 / 0.548 |
+| Primary 0.45d Spread / OI / DTE | 75.00% / 2 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1266 / 0.0518 |
+| 25d Call Wing (Spread / OI) | 159.18% / 0.0 |
+| 25d Put Wing (Spread / OI) | 86.13% / 0.0 |
+| Risk Note |  | convexity_gate: spread 75.0%; OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 

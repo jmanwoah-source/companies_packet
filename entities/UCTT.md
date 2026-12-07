@@ -2,16 +2,16 @@
 ticker: UCTT
 name: "Ultra Clean Holdings, Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: EMERGING_EDGE
-net_score: 65.99
-quant_composite_score: 83.0
+tier: NEUTRAL
+net_score: 75.97
+quant_composite_score: 87.98
 market_cap: 1772127875.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -26,10 +26,11 @@ s5_updated: "2026-12-07"
 tags:
 - pillar/semi_subsystems
 - mcap/small
-- tier/emerging_edge
-- gate/note_convexity
+- tier/neutral
+- gate/approved
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 9c02a20926f8a259cc4c161fe569a555db653348798c20983ce1b8a82f9895ca
+wiki_state_hash: 240177f47171407f5e5be6bfcbca0cc7077851332e9163f7796a0fe228db8713
 ---
 
 # Ultra Clean Holdings, Inc. (UCTT)
@@ -39,25 +40,25 @@ wiki_state_hash: 9c02a20926f8a259cc4c161fe569a555db653348798c20983ce1b8a82f9895c
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 65.99 / 83.00 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 75.97 / 87.98 |
 | Market Cap | $1.77B (Sweet Spot $2B-$80B: No) |
 | Price | 36.95 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.886 / 0.212 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.109 / 0.262 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9187 / 1.1120 / 0.826 |
+| Primary 0.45d Spread / OI / DTE | 16.00% / 284 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1220 / 0.0419 |
+| 25d Call Wing (Spread / OI) | 80.70% / 10.0 |
+| 25d Put Wing (Spread / OI) | 47.19% / 4.0 |
+| Risk Note |  | convexity_gate: spread 16.0% |
 
 ## Catalyst & Constituent ETFs
 

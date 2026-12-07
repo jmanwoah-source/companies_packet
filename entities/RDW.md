@@ -7,10 +7,10 @@ net_score: -48.57
 quant_composite_score: 25.72
 market_cap: 1716502340.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -28,9 +28,10 @@ tags:
 - etf/jedi
 - mcap/small
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: b04a5f820f87183c53e0f73aff34484d745f8f73073457ba10ba91ed1929717e
+wiki_state_hash: 278016400ff5181db6a9261e7a304377e5bb396c75969293949e7977d8e6b775
 ---
 
 # Redwire Corp (RDW)
@@ -44,21 +45,21 @@ wiki_state_hash: b04a5f820f87183c53e0f73aff34484d745f8f73073457ba10ba91ed1929717
 | Net Score / Quant Composite | -48.57 / 25.72 |
 | Market Cap | $1.72B (Sweet Spot $2B-$80B: No) |
 | Price | 6.86 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.400 / 0.851 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8450 / 1.2454 / 0.678 |
-| Primary 0.45d Spread / OI / DTE | 46.15% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | -0.0815 / -0.1030 |
-| 25d Call Wing (Spread / OI) | 90.91% / 0.0 |
-| 25d Put Wing (Spread / OI) | 80.00% / 5.0 |
-| Risk Note |  | convexity_gate: spread 46.2%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8625 / 1.1154 / 0.773 |
+| Primary 0.45d Spread / OI / DTE | 18.18% / 1373 / 39 |
+| 25d Skew Norm / 5d Delta | -0.0188 / -0.0822 |
+| 25d Call Wing (Spread / OI) | 18.18% / 7781.0 |
+| 25d Put Wing (Spread / OI) | 40.00% / 615.0 |
+| Risk Note |  | convexity_gate: spread 18.2% |
 
 ## Catalyst & Constituent ETFs
 

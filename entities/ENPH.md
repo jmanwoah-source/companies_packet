@@ -2,16 +2,16 @@
 ticker: ENPH
 name: "Enphase Energy, Inc."
 pillar: ENERGY_MATERIALS
-tier: EMERGING_EDGE
-net_score: 76.86
-quant_composite_score: 88.43
+tier: NEUTRAL
+net_score: 59.92
+quant_composite_score: 79.96
 market_cap: 2895030320.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "THIN_RISK"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,11 +28,12 @@ tags:
 - etf/grid
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_low_liq
+- tier/neutral
+- gate/approved
+- liquidity/thin_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 9619503b0d4b1dd984c172f34113b1a480c3254c722791790122f0c3eb76b35d
+wiki_state_hash: 1241f43e0c71938bd5f6d311a837ed53bd670b9fa789e61dfeebff983216a340
 ---
 
 # Enphase Energy, Inc. (ENPH)
@@ -42,25 +43,25 @@ wiki_state_hash: 9619503b0d4b1dd984c172f34113b1a480c3254c722791790122f0c3eb76b35
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 76.86 / 88.43 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 59.92 / 79.96 |
 | Market Cap | $2.90B (Sweet Spot $2B-$80B: Yes) |
 | Price | 21.88 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.038 / 0.173 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / OK |
+| Bull / Bear Edge | 0.839 / 0.251 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.6866 / 0.6882 / 0.998 |
-| Primary 0.45d Spread / OI / DTE | 108.03% / 0 / 46 |
-| 25d Skew Norm / 5d Delta | -0.2592 / -0.1884 |
-| 25d Call Wing (Spread / OI) | 197.65% / 0.0 |
-| 25d Put Wing (Spread / OI) | 82.50% / 4.0 |
-| Risk Note |  | convexity_gate: spread 108.0%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.7264 / 0.6941 / 1.046 |
+| Primary 0.45d Spread / OI / DTE | 17.57% / 892 / 39 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 11.27% / 2292.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 17.6% |
 
 ## Catalyst & Constituent ETFs
 

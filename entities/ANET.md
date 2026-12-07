@@ -2,15 +2,15 @@
 ticker: ANET
 name: "Arista Networks, Inc."
 pillar: AI_INFRA
-tier: EMERGING_EDGE
-net_score: 60.34
-quant_composite_score: 80.17
+tier: NEUTRAL
+net_score: 64.71
+quant_composite_score: 82.36
 market_cap: 247689570000.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -26,11 +26,11 @@ s5_updated: "2026-12-07"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
-- tier/emerging_edge
-- gate/note_convexity
-- liquidity/thin_risk
+- tier/neutral
+- gate/approved
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 7e612207d147d36f1f3a9273614d4974427a326294895fe1cd1b3bd7051ada08
+wiki_state_hash: cc984ef2df90a31e7ad2c3cd1c1a52d49da298450207037b919a51f0f524f3e1
 ---
 
 # Arista Networks, Inc. (ANET)
@@ -40,25 +40,24 @@ wiki_state_hash: 7e612207d147d36f1f3a9273614d4974427a326294895fe1cd1b3bd7051ada0
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 60.34 / 80.17 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 64.71 / 82.36 |
 | Market Cap | $247.69B (Sweet Spot $2B-$80B: No) |
 | Price | 196.05 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.966 / 0.372 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.000 / 0.346 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5869 / 0.8866 / 0.662 |
-| Primary 0.45d Spread / OI / DTE | 15.94% / 23 / 46 |
-| 25d Skew Norm / 5d Delta | 0.0913 / 0.0414 |
-| 25d Call Wing (Spread / OI) | 26.34% / 5.0 |
-| 25d Put Wing (Spread / OI) | 20.35% / 8.0 |
-| Risk Note |  | convexity_gate: OI 23 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5926 / 0.8578 / 0.691 |
+| Primary 0.45d Spread / OI / DTE | 6.59% / 2933 / 39 |
+| 25d Skew Norm / 5d Delta | 0.1129 / 0.0630 |
+| 25d Call Wing (Spread / OI) | 26.17% / 3510.0 |
+| 25d Put Wing (Spread / OI) | 12.83% / 1623.0 |
 
 ## Catalyst & Constituent ETFs
 

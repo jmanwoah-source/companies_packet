@@ -2,16 +2,16 @@
 ticker: VMI
 name: "Valmont Industries, Inc."
 pillar: ENERGY_MATERIALS
-tier: EMERGING_EDGE
-net_score: 68.82
-quant_composite_score: 84.41
+tier: NEUTRAL
+net_score: 84.27
+quant_composite_score: 92.14
 market_cap: 8272656655.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -20,9 +20,9 @@ tags:
 - etf/grid
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
-- gate/note_convexity
-wiki_state_hash: 86b02959d3d99b60417a6653a81a4f5d00c60823fcaf4e32f4328a751ead4115
+- tier/neutral
+- gate/note_low_liq
+wiki_state_hash: 1de22989b9df72971d23e41e902e932591c3a8b7135af81af81bd673c1ec3638
 ---
 
 # Valmont Industries, Inc. (VMI)
@@ -32,25 +32,25 @@ wiki_state_hash: 86b02959d3d99b60417a6653a81a4f5d00c60823fcaf4e32f4328a751ead411
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 68.82 / 84.41 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 84.27 / 92.14 |
 | Market Cap | $8.27B (Sweet Spot $2B-$80B: Yes) |
 | Price | 432.22 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.910 / 0.193 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.245 / 0.200 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.3361 / 0.4108 / 0.818 |
+| Primary 0.45d Spread / OI / DTE | 40.74% / 1 / 39 |
+| 25d Skew Norm / 5d Delta | 0.0226 / -0.1849 |
+| 25d Call Wing (Spread / OI) | 98.51% / 1.0 |
+| 25d Put Wing (Spread / OI) | 77.30% / 0.0 |
+| Risk Note |  | convexity_gate: spread 40.7%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 

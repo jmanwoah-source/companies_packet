@@ -2,14 +2,14 @@
 ticker: WIT
 name: "Wipro Limited"
 pillar: NEXTGEN_COMPUTE
-tier: EMERGING_EDGE
-net_score: 56.55
-quant_composite_score: 78.27
+tier: NEUTRAL
+net_score: 23.0
+quant_composite_score: 61.5
 market_cap: 21767135324.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
@@ -28,11 +28,11 @@ tags:
 - etf/qtum
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/emerging_edge
+- tier/neutral
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 1f847ba199e6b8d7285b1d3e10429a57698f2e2196034649edb149e71a959f5e
+wiki_state_hash: b9d351a1f7c15c7f192dacb0ac61175c337f19d2df182bb1ac681100bafff029
 ---
 
 # Wipro Limited (WIT)
@@ -42,13 +42,13 @@ wiki_state_hash: 1f847ba199e6b8d7285b1d3e10429a57698f2e2196034649edb149e71a959f5
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | EMERGING_EDGE |
-| Net Score / Quant Composite | 56.55 / 78.27 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | 23.00 / 61.50 |
 | Market Cap | $21.77B (Sweet Spot $2B-$80B: Yes) |
 | Price | 2.20 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.815 / 0.270 |
+| Bull / Bear Edge | 0.623 / 0.424 |
 
 ## 45-DTE Options Surface
 
@@ -60,7 +60,7 @@ wiki_state_hash: 1f847ba199e6b8d7285b1d3e10429a57698f2e2196034649edb149e71a959f5
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 

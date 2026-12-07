@@ -2,14 +2,14 @@
 ticker: FLNC
 name: "Fluence Energy, Inc."
 pillar: ENERGY_MATERIALS
-tier: MIRAGE_SHORT
+tier: WATCHLIST
 net_score: -77.69
 quant_composite_score: 11.16
 market_cap: 1043951793.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
@@ -27,11 +27,11 @@ tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/small
-- tier/mirage_short
+- tier/watchlist
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 8099565e0ed5d362e28c6ef34f8153bb26680c7c9d0060402c0e9036a5aa60dd
+wiki_state_hash: 974d446c94a2eafe33e74832d213b365cee1943ef801e901a8377f21af3c6b93
 ---
 
 # Fluence Energy, Inc. (FLNC)
@@ -41,11 +41,11 @@ wiki_state_hash: 8099565e0ed5d362e28c6ef34f8153bb26680c7c9d0060402c0e9036a5aa60d
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | MIRAGE_SHORT |
+| Tier | WATCHLIST |
 | Net Score / Quant Composite | -77.69 / 11.16 |
 | Market Cap | $1.04B (Sweet Spot $2B-$80B: No) |
 | Price | 5.19 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.024 / 0.906 |
 
@@ -59,7 +59,7 @@ wiki_state_hash: 8099565e0ed5d362e28c6ef34f8153bb26680c7c9d0060402c0e9036a5aa60d
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
