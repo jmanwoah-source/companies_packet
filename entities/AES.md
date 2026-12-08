@@ -3,8 +3,8 @@ ticker: AES
 name: "The AES Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -48.44
-quant_composite_score: 25.78
+net_score: -66.36
+quant_composite_score: 16.82
 market_cap: 10732012456.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 4ed7bf3439c031d7aa12a1068677314862cb9a1671598cbae0c2e86cdc1138ea
+wiki_state_hash: 0e148d086ff6e6d52c1f4ddad0313544d3ef9f53a49ad771c27330cbec54b7c6
 ---
 
 # The AES Corporation (AES)
@@ -32,12 +32,12 @@ wiki_state_hash: 4ed7bf3439c031d7aa12a1068677314862cb9a1671598cbae0c2e86cdc1138e
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -48.44 / 25.78 |
+| Net Score / Quant Composite | -66.36 / 16.82 |
 | Market Cap | $10.73B (Sweet Spot $2B-$80B: Yes) |
 | Price | 15.04 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.264 / 0.713 |
+| Bull / Bear Edge | 0.178 / 0.857 |
 
 ## 45-DTE Options Surface
 

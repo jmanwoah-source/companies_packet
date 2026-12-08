@@ -3,33 +3,33 @@ ticker: HWM
 name: "Howmet Aerospace Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 87.47
-quant_composite_score: 93.73
+net_score: 74.78
+quant_composite_score: 87.39
 market_cap: 90921094434.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 3.17
-s5_sv_pct: 35.09
+s5_d30: -5.53
+s5_sv_pct: 46.19
 s5_dtc: 2.73
-s5_pc_vol: 3.66
-s5_em_5d_pct: 5.09
-s5_div: -0.183
-s5_wc_mat: null
-s5_updated: "2026-12-07"
+s5_pc_vol: 0.948
+s5_em_5d_pct: 5.29
+s5_div: -0.044
+s5_wc_mat: 0.0
+s5_updated: "2026-12-08"
 tags:
 - pillar/defense
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_low_liq
-- signal/sympathy_lag
-wiki_state_hash: dc7f9fcb333aedd8b1b690909afdebd7aad8b8f84ee98d31d29d6f145304158e
+- gate/approved
+- liquidity/thin_risk
+wiki_state_hash: 7658b8240b3f72950b03f3a75b27d867b2a2c26590d5931c69bae131fd281215
 ---
 
 # Howmet Aerospace Inc. (HWM)
@@ -40,24 +40,23 @@ wiki_state_hash: dc7f9fcb333aedd8b1b690909afdebd7aad8b8f84ee98d31d29d6f145304158
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 87.47 / 93.73 |
+| Net Score / Quant Composite | 74.78 / 87.39 |
 | Market Cap | $90.92B (Sweet Spot $2B-$80B: No) |
 | Price | 228.64 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.196 / 0.046 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.876 / 0.053 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3848 / 0.3868 / 0.995 |
-| Primary 0.45d Spread / OI / DTE | 34.74% / 1296 / 39 |
-| 25d Skew Norm / 5d Delta | -0.0109 / 0.0219 |
-| 25d Call Wing (Spread / OI) | 79.19% / 526.0 |
-| 25d Put Wing (Spread / OI) | 37.24% / 437.0 |
-| Risk Note |  | convexity_gate: spread 34.7% |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3631 / 0.3868 / 0.939 |
+| Primary 0.45d Spread / OI / DTE | 15.09% / 1298 / 38 |
+| 25d Skew Norm / 5d Delta | 0.0763 / 0.1091 |
+| 25d Call Wing (Spread / OI) | 45.33% / 525.0 |
+| 25d Put Wing (Spread / OI) | 10.81% / 451.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -75,19 +74,18 @@ wiki_state_hash: dc7f9fcb333aedd8b1b690909afdebd7aad8b8f84ee98d31d29d6f145304158
 | Tribunal Summary | Risk: Labor disputes, environmental compliance, climate regulation costs. Sentiment anomaly (-0.50) and short vol positioning (41.95%) suggest short-term volatility, but fundamentals (29% rev growth, 32.5% margin) and fortress balance sheet support the long call thesis. No dilution or churn. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-07)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-08)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ARXS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 3.17 | 35.09% | 2.73 | 3.6605 | 5.09% | -0.1828 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[ARXS]]
+| -5.53 | 46.19% | 2.73 | 0.9477 | 5.29% | -0.0445 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $296.29 was 29% above HWM's recorded price of $228.64 (21 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $296.29 was 30% above HWM's recorded price of $227.48 (21 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on HWM surged to 175% of volume, well above its 20-day avg of 15%
 - **[medium] `sentiment_anomaly`:** HWM showing significant sentiment anomaly: -0.50 (2.2σ below its recent baseline)
-- **[medium] `sentiment_3std_deviation`:** HWM Sentiment is significantly below, 3.4 standard deviations below baseline (current: -0.50, baseline: 0.48)
 
 ### Active Narratives
 - Howmet Aerospace Exceeds Q2 2026 Earnings Expectations *(sent=0.5)*

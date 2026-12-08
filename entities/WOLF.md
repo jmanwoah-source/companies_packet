@@ -3,34 +3,34 @@ ticker: WOLF
 name: "Wolfspeed Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -83.96
-quant_composite_score: 8.02
+net_score: -91.22
+quant_composite_score: 4.39
 market_cap: 1098428499.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -3.32
-s5_sv_pct: 46.17
+s5_d30: 0.0
+s5_sv_pct: 59.41
 s5_dtc: 9.72
-s5_pc_vol: 0.787
-s5_em_5d_pct: 13.95
+s5_pc_vol: 0.356
+s5_em_5d_pct: 14.64
 s5_div: -0.155
 s5_wc_mat: null
-s5_updated: "2026-12-07"
+s5_updated: "2026-12-08"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
 - mcap/small
 - tier/neutral
 - gate/approved
-- liquidity/tight
-wiki_state_hash: 271028704d620c1165b657c15389789551190c4b7b9c86c5df34f24e2c25bd3d
+- liquidity/thin_risk
+wiki_state_hash: 7676a55a1d4aba395801b2d12fd6222c25bbd1e9a67d80211f193efc9149a3eb
 ---
 
 # Wolfspeed Inc. (WOLF)
@@ -41,27 +41,27 @@ wiki_state_hash: 271028704d620c1165b657c15389789551190c4b7b9c86c5df34f24e2c25bd3
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -83.96 / 8.02 |
+| Net Score / Quant Composite | -91.22 / 4.39 |
 | Market Cap | $1.10B (Sweet Spot $2B-$80B: No) |
 | Price | 20.50 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.045 / 1.082 |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.050 / 1.359 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.0458 / 1.1794 / 0.887 |
-| Primary 0.45d Spread / OI / DTE | 7.74% / 430 / 39 |
-| 25d Skew Norm / 5d Delta | 0.0780 / 0.2211 |
-| 25d Call Wing (Spread / OI) | 15.05% / 799.0 |
-| 25d Put Wing (Spread / OI) | 20.41% / 1675.0 |
+| IV 45d / RV 20d / Vol Ratio | 1.0528 / 1.1794 / 0.893 |
+| Primary 0.45d Spread / OI / DTE | 16.04% / 429 / 38 |
+| 25d Skew Norm / 5d Delta | 0.0140 / 0.1571 |
+| 25d Call Wing (Spread / OI) | 34.21% / 838.0 |
+| 25d Put Wing (Spread / OI) | 13.20% / 1677.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 58, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (0.80%)
 
 ## Adversarial Red Team
@@ -75,16 +75,16 @@ wiki_state_hash: 271028704d620c1165b657c15389789551190c4b7b9c86c5df34f24e2c25bd3
 | Tribunal Summary | PUT thesis supported by AltmanZ 0.36 and margin pressure, but thesis_kill_prob rises due to post-Ch11 restructuring floor and $1.5B government loan commitment which mitigates bankruptcy risk. Stock is a 'zombie' with state backing, not a free-fall. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-07)
+## Stage 5: Live Signal Telemetry (2026-12-08)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[NVTS]], [[ON]], [[STM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -3.32 | 46.17% | 9.72 | 0.7874 | 13.95% | -0.155 | None |
+| 0.0 | 59.41% | 9.72 | 0.3558 | 14.64% | -0.155 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_called_it`:** WOLF rose 23.3% over the 5 sessions to Dec 3. Christopher Rolland at Susquehanna raised its price target to $25 on Oct 21, 35 days before the move began. Of the 1 firm that published a price target on WOLF in the 90 days before the move, 1 had revised upward, 0 had revised downward and 0 left targets unchanged.
-- **[medium] `price_sentiment_divergence`:** WOLF price up 3.6% with lower than average volume (1.62M vs 2.80M average, 0.6x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** WOLF price down 4.2% with lower than average volume (1.96M vs 2.77M average, 0.7x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $24.00 was 26% above WOLF's recorded price of $18.98 (2 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on WOLF surged to 219% of volume, well above its 20-day avg of 21%
+- **[medium] `price_sentiment_divergence`:** WOLF price down 7.4% with lower than average volume (1.79M vs 2.70M average, 0.7x), weak move that may not be sustainable
 <!-- STAGE5_END -->

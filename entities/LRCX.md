@@ -3,8 +3,8 @@ ticker: LRCX
 name: "Lam Research Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 84.73
-quant_composite_score: 92.37
+net_score: 46.1
+quant_composite_score: 73.05
 market_cap: 245462101500.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 5.88
-s5_sv_pct: 19.83
+s5_d30: -17.46
+s5_sv_pct: 27.77
 s5_dtc: 2.08
-s5_pc_vol: 1.119
-s5_em_5d_pct: 9.9
-s5_div: 0.138
-s5_wc_mat: null
-s5_updated: "2026-12-07"
+s5_pc_vol: 0.623
+s5_em_5d_pct: 10.31
+s5_div: 0.174
+s5_wc_mat: 0.712
+s5_updated: "2026-12-08"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -31,8 +31,10 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/normal
+- signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: ddcdade2cf95d53419a32c841f5811527f25ed17351c532d23dcb73b8e22a13e
+- signal/sympathy_lag
+wiki_state_hash: db42a7a6d3189e178068de864754d4825033c8f66f10e939d6874d4c1e8200e4
 ---
 
 # Lam Research Corporation (LRCX)
@@ -43,27 +45,27 @@ wiki_state_hash: ddcdade2cf95d53419a32c841f5811527f25ed17351c532d23dcb73b8e22a13
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 84.73 / 92.37 |
+| Net Score / Quant Composite | 46.10 / 73.05 |
 | Market Cap | $245.46B (Sweet Spot $2B-$80B: No) |
 | Price | 196.50 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 1.199 / 0.140 |
+| Bull / Bear Edge | 0.599 / 0.175 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7464 / 0.9811 / 0.761 |
-| Primary 0.45d Spread / OI / DTE | 11.34% / 1386 / 39 |
-| 25d Skew Norm / 5d Delta | 0.0969 / -0.0148 |
-| 25d Call Wing (Spread / OI) | 7.34% / 2956.0 |
-| 25d Put Wing (Spread / OI) | 7.31% / 982.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7353 / 0.9811 / 0.749 |
+| Primary 0.45d Spread / OI / DTE | 9.06% / 1400 / 38 |
+| 25d Skew Norm / 5d Delta | 0.1085 / -0.0032 |
+| 25d Call Wing (Spread / OI) | 12.02% / 3395.0 |
+| 25d Put Wing (Spread / OI) | 15.72% / 1672.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (3.69%), QTUM (0.86%)
 
 ## Adversarial Red Team
@@ -77,18 +79,19 @@ wiki_state_hash: ddcdade2cf95d53419a32c841f5811527f25ed17351c532d23dcb73b8e22a13
 | Tribunal Summary | Clean CALL setup. LRCX exhibits fortress balance sheet and strong fundamentals. No material red flags like dilution, churn, or inventory stalls. Standard semi cyclicality is the only headwind. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-07)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-08)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ACMR]], [[AMAT]], [[KLAC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.88 | 19.83% | 2.08 | 1.1189 | 9.9% | 0.1382 | None |
+| -17.46 | 27.77% | 2.08 | 0.6228 | 10.31% | 0.1738 | 0.712 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[KLAC]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $357.40 was 81% above LRCX's recorded price of $196.50 (30 analysts)
-- **[medium] `sentiment_anomaly`:** LRCX showing significant sentiment anomaly: 1.00 (2.8σ above its recent baseline)
-- **[medium] `sentiment_3std_deviation`:** LRCX Sentiment is significantly above, 3.2 standard deviations above baseline (current: 1.00, baseline: 0.02)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $357.40 was 87% above LRCX's recorded price of $190.42 (30 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on LRCX surged to 68% of volume, well above its 20-day avg of 12%
+- **[medium] `price_sentiment_divergence`:** LRCX price down 3.1% with lower than average volume (10.82M vs 13.59M average, 0.8x), weak move that may not be sustainable
 
 ### SEC Item 1A Risk Diff (10-Q 2026-10-22, mat=0.712)
 - [MODIFIED] Lam Research Corporation 2027 Q1 10-Q 24

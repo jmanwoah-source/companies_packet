@@ -3,37 +3,35 @@ ticker: LEU
 name: "Centrus Energy Corp."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -20.08
-quant_composite_score: 39.96
+net_score: -48.7
+quant_composite_score: 25.65
 market_cap: 1661583200.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 19.94
-s5_sv_pct: 57.9
+s5_action: "MONITOR"
+s5_d30: -26.25
+s5_sv_pct: 55.26
 s5_dtc: 6.13
-s5_pc_vol: 0.87
-s5_em_5d_pct: 12.37
-s5_div: 0.197
+s5_pc_vol: 0.587
+s5_em_5d_pct: 13.26
+s5_div: 0.206
 s5_wc_mat: 0.0
-s5_updated: "2026-12-07"
+s5_updated: "2026-12-08"
 tags:
 - pillar/energy_materials
 - etf/ura
 - mcap/small
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
-- action/veto_squeeze
-- signal/squeeze_veto
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 766b103224862004405f139042f6f609b3bcb5d903d1bcd2e5034ecb6db4c939
+wiki_state_hash: e732e23132f22854e68a9ecfe2932e975109ab15f5a09504ce39005a45ae6237
 ---
 
 # Centrus Energy Corp. (LEU)
@@ -44,23 +42,23 @@ wiki_state_hash: 766b103224862004405f139042f6f609b3bcb5d903d1bcd2e5034ecb6db4c93
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -20.08 / 39.96 |
+| Net Score / Quant Composite | -48.70 / 25.65 |
 | Market Cap | $1.66B (Sweet Spot $2B-$80B: No) |
 | Price | 83.50 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.463 / 0.636 |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.312 / 0.765 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.9625 / 0.9135 / 1.054 |
-| Primary 0.45d Spread / OI / DTE | 12.39% / 102 / 39 |
-| 25d Skew Norm / 5d Delta | -0.0027 / -0.0882 |
-| 25d Call Wing (Spread / OI) | 25.95% / 226.0 |
-| 25d Put Wing (Spread / OI) | 43.48% / 40.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.9432 / 0.9135 / 1.032 |
+| Primary 0.45d Spread / OI / DTE | 9.38% / 126 / 38 |
+| 25d Skew Norm / 5d Delta | 0.0499 / -0.0356 |
+| 25d Call Wing (Spread / OI) | 34.86% / 345.0 |
+| 25d Put Wing (Spread / OI) | 11.97% / 219.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -68,16 +66,16 @@ wiki_state_hash: 766b103224862004405f139042f6f609b3bcb5d903d1bcd2e5034ecb6db4c93
 - Constituent ETFs: URA (2.24%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-07)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-08)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 19.94 | 57.9% | 6.13 | 0.87 | 12.37% | 0.1965 | 0.0 |
+| -26.25 | 55.26% | 6.13 | 0.5865 | 13.26% | 0.2061 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `sentiment_price_divergence`:** LEU sentiment reads bullish (0.25) while the share price fell 2.7% on Dec 6
-- **[medium] `analyst_target_divergence`:** Analyst mean target $172.50 was 106% above LEU's recorded price of $83.50 (20 analysts)
-- **[medium] `sentiment_price_divergence`:** LEU sentiment reads bearish (-0.40) while the share price rose 3.8% on Dec 1
+- **[medium] `analyst_target_divergence`:** Analyst mean target $172.50 was 131% above LEU's recorded price of $74.59 (20 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on LEU surged to 150% of volume, well above its 20-day avg of 20%
+- **[medium] `sentiment_price_divergence`:** LEU sentiment reads bullish (0.44) while the share price fell 2.1% on Dec 7
 <!-- STAGE5_END -->

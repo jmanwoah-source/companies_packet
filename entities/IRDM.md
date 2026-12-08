@@ -3,8 +3,8 @@ ticker: IRDM
 name: "Iridium Communications Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 59.26
-quant_composite_score: 79.63
+net_score: 38.28
+quant_composite_score: 69.14
 market_cap: 4845476557.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 5.53
-s5_sv_pct: 63.33
+s5_d30: 0.0
+s5_sv_pct: 53.45
 s5_dtc: 3.86
-s5_pc_vol: 1.562
-s5_em_5d_pct: 5.36
-s5_div: 0.435
+s5_pc_vol: 0.268
+s5_em_5d_pct: 5.29
+s5_div: 0.28
 s5_wc_mat: null
-s5_updated: "2026-12-07"
+s5_updated: "2026-12-08"
 tags:
 - pillar/defense
 - etf/jedi
@@ -32,8 +32,7 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-- signal/sympathy_lag
-wiki_state_hash: 61b3e5588d7249e94c1d483434317712b2fc972d35b388cbfd21e23a8bd975be
+wiki_state_hash: 00d03c13076190d506af17c5de0baee2424ed69ece0c22ed3c7214c391b9fe58
 ---
 
 # Iridium Communications Inc. (IRDM)
@@ -44,12 +43,12 @@ wiki_state_hash: 61b3e5588d7249e94c1d483434317712b2fc972d35b388cbfd21e23a8bd975b
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 59.26 / 79.63 |
+| Net Score / Quant Composite | 38.28 / 69.14 |
 | Market Cap | $4.85B (Sweet Spot $2B-$80B: Yes) |
 | Price | 45.72 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.834 / 0.254 |
+| Bull / Bear Edge | 0.635 / 0.292 |
 
 ## 45-DTE Options Surface
 
@@ -69,17 +68,16 @@ wiki_state_hash: 61b3e5588d7249e94c1d483434317712b2fc972d35b388cbfd21e23a8bd975b
 - Constituent ETFs: JEDI (1.97%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-07)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-08)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[ASTS]], [[VSAT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.53 | 63.33% | 3.86 | 1.5625 | 5.36% | 0.4349 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[ASTS]]
+| 0.0 | 53.45% | 3.86 | 0.2679 | 5.29% | 0.2797 | None |
 
 ### PRO Anomalies
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on IRDM surged to 207% of volume, well above its 20-day avg of 18%
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on IRDM surged to 29% of volume, well above its 20-day avg of 18%
 - **[medium] `sentiment_price_divergence`:** IRDM sentiment reads bearish (-0.20) while the share price rose 2.1% on Dec 1
-- **[medium] `volume_spike_anomaly`:** IRDM shows unusual volume spike: 1.61M vs 801.20K average (2.0x normal), indicating increased interest or potential news catalyst
 <!-- STAGE5_END -->

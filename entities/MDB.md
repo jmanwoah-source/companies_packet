@@ -3,35 +3,36 @@ ticker: MDB
 name: "MongoDB, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 92.69
-quant_composite_score: 96.34
+net_score: 85.47
+quant_composite_score: 92.73
 market_cap: 20939573846.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -6.72
-s5_sv_pct: 40.12
+s5_d30: 15.81
+s5_sv_pct: 44.06
 s5_dtc: 2.29
-s5_pc_vol: 0.587
-s5_em_5d_pct: 8.25
-s5_div: 0.015
-s5_wc_mat: null
-s5_updated: "2026-12-07"
+s5_pc_vol: 0.729
+s5_em_5d_pct: 9.07
+s5_div: 0.002
+s5_wc_mat: 0.567
+s5_updated: "2026-12-08"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
-- signal/sympathy_lag
-wiki_state_hash: 68e490d8e69fe20ec76727bbe87582626d02adba242143f76d6d818f10a2e56b
+- gate/approved
+- liquidity/normal
+- signal/filing_risk
+wiki_state_hash: 47f4684a62c1ce057981605c9b7425e2d75de7289c8aeb287fc10bc43ee478fc
 ---
 
 # MongoDB, Inc. (MDB)
@@ -42,28 +43,27 @@ wiki_state_hash: 68e490d8e69fe20ec76727bbe87582626d02adba242143f76d6d818f10a2e56
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 92.69 / 96.34 |
+| Net Score / Quant Composite | 85.47 / 92.73 |
 | Market Cap | $20.94B (Sweet Spot $2B-$80B: Yes) |
 | Price | 260.09 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.488 / 0.098 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 1.133 / 0.051 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6141 / 0.9553 / 0.643 |
-| Primary 0.45d Spread / OI / DTE | 22.65% / 203 / 39 |
-| 25d Skew Norm / 5d Delta | 0.1202 / 0.0772 |
-| 25d Call Wing (Spread / OI) | 8.45% / 429.0 |
-| 25d Put Wing (Spread / OI) | 38.17% / 650.0 |
-| Risk Note |  | convexity_gate: spread 22.6% |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5787 / 0.9553 / 0.606 |
+| Primary 0.45d Spread / OI / DTE | 8.20% / 426 / 38 |
+| 25d Skew Norm / 5d Delta | 0.0572 / 0.0142 |
+| 25d Call Wing (Spread / OI) | 6.52% / 803.0 |
+| 25d Put Wing (Spread / OI) | 11.48% / 717.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: -6, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-01 (days: -7, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: QTUM (0.98%)
 
 ## Adversarial Red Team
@@ -77,19 +77,18 @@ wiki_state_hash: 68e490d8e69fe20ec76727bbe87582626d02adba242143f76d6d818f10a2e56
 | Tribunal Summary | Thesis holds: Strong balance sheet, accelerating revenue, AI tailwinds. Risk is purely structural (liquidity/wing thinness) and valuation sensitivity, not fundamental deterioration. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-07)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-08)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ESTC]], [[SNOW]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -6.72 | 40.12% | 2.29 | 0.5871 | 8.25% | 0.0151 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[SNOW]]
+| 15.81 | 44.06% | 2.29 | 0.7291 | 9.07% | 0.0018 | 0.567 |
 
 ### PRO Anomalies
-- **[high] `analyst_rating_acceleration`:** 5 analyst rating actions on MDB in the last 7 days (reiterating only)
-- **[medium] `analyst_target_divergence`:** Analyst mean target $416.48 was 60% above MDB's recorded price of $260.09 (36 analysts)
-- **[high] `mentions_3std_deviation`:** MDB Mentions is significantly above, 6.5 standard deviations above baseline (current: 169.00, baseline: 19.41)
+- **[medium] `analyst_called_it`:** MDB fell 21.6% over the 5 sessions to Dec 7. Karl Keirstead at UBS cut its price target to $410 on Sep 2, 89 days before the move began. Of the 13 firms that published a price target on MDB in the 90 days before the move, 4 had revised downward, 8 had revised upward and 1 left targets unchanged.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $413.70 was 60% above MDB's recorded price of $257.13 (36 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on MDB surged to 157% of volume, well above its 20-day avg of 17%
 
 ### SEC Item 1A Risk Diff (10-Q 2026-12-01, mat=0.567)
 - [ADDED] •We rely on the performance of highly skilled personnel, including senior management and our engineering, professional services, sales and technology professionals; if we are unable to retain or motiv

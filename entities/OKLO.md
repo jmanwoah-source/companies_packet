@@ -3,8 +3,8 @@ ticker: OKLO
 name: "Oklo Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 83.98
-quant_composite_score: 91.99
+net_score: 59.23
+quant_composite_score: 79.62
 market_cap: 3858922358.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -9.04
-s5_sv_pct: 43.92
+s5_d30: 11.73
+s5_sv_pct: 38.55
 s5_dtc: 3.05
-s5_pc_vol: 0.47
-s5_em_5d_pct: 12.51
-s5_div: 0.267
-s5_wc_mat: null
-s5_updated: "2026-12-07"
+s5_pc_vol: 0.459
+s5_em_5d_pct: 13.13
+s5_div: 0.208
+s5_wc_mat: 0.727
+s5_updated: "2026-12-08"
 tags:
 - pillar/energy_materials
 - etf/ura
@@ -31,8 +31,9 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/tight
+- signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: bf7b93bda04d54071b18d2a88caf63dc8601a6e025d6bd36b7fd3de25d79b266
+wiki_state_hash: 17b80d1f098e1eea26a2d500409cea20f88154dd469b97a56e431e168bc7fe8a
 ---
 
 # Oklo Inc. (OKLO)
@@ -43,23 +44,23 @@ wiki_state_hash: bf7b93bda04d54071b18d2a88caf63dc8601a6e025d6bd36b7fd3de25d79b26
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 83.98 / 91.99 |
+| Net Score / Quant Composite | 59.23 / 79.62 |
 | Market Cap | $3.86B (Sweet Spot $2B-$80B: Yes) |
 | Price | 19.76 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 1.134 / 0.096 |
+| Bull / Bear Edge | 0.695 / 0.116 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.9571 / 0.9835 / 0.973 |
-| Primary 0.45d Spread / OI / DTE | 3.43% / 1518 / 39 |
-| 25d Skew Norm / 5d Delta | 0.0446 / -0.1362 |
-| 25d Call Wing (Spread / OI) | 10.17% / 4930.0 |
-| 25d Put Wing (Spread / OI) | 12.50% / 4034.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.9297 / 0.9835 / 0.945 |
+| Primary 0.45d Spread / OI / DTE | 5.68% / 2022 / 38 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 4.51% / 6296.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
 
 ## Catalyst & Constituent ETFs
 
@@ -77,18 +78,18 @@ wiki_state_hash: bf7b93bda04d54071b18d2a88caf63dc8601a6e025d6bd36b7fd3de25d79b26
 | Tribunal Summary | Strong balance sheet (AltmanZ 20.76) and clear path to commercialization (Groves-1 op, fuel control). However, zero revenue history and extreme options skew (99th percentile) suggest high volatility risk for a 30-60 DTE call. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-07)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-08)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[SMR]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -9.04 | 43.92% | 3.05 | 0.4698 | 12.51% | 0.2665 | None |
+| 11.73 | 38.55% | 3.05 | 0.4594 | 13.13% | 0.2085 | 0.727 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $55.43 was 180% above OKLO's recorded price of $19.76 (21 analysts)
-- **[medium] `options_pc_ratio_extreme`:** OKLO put/call volume ratio fell to the 2nd percentile of its 1-year range (0.20): call activity is unusually dominant relative to this stock's own history.
-- **[medium] `options_skew_extreme`:** OKLO 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $55.43 was 199% above OKLO's recorded price of $18.52 (21 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on OKLO surged to 72% of volume, well above its 20-day avg of 18%
+- **[medium] `sentiment_price_divergence`:** OKLO sentiment reads bullish (0.42) while the share price fell 1.9% on Dec 7
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-06, mat=0.727)
 - [MODIFIED] There are numerous factors that affect our business and operating results, many of which are beyond our control. Except as provided below, there are no material changes to the risk factors previously 

@@ -3,8 +3,8 @@ ticker: TDC
 name: "Teradata Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 71.8
-quant_composite_score: 85.9
+net_score: 54.56
+quant_composite_score: 77.28
 market_cap: 3293142000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: ca58984686faf7b92c296e01f1a09ec0b4b4206adc25ef059daee2f2dbeaa2e0
+wiki_state_hash: ab544ef870de8a0abe052fe95559d57ad8cf032d0adec8ee2a8a5d450a9a4504
 ---
 
 # Teradata Corporation (TDC)
@@ -33,24 +33,24 @@ wiki_state_hash: ca58984686faf7b92c296e01f1a09ec0b4b4206adc25ef059daee2f2dbeaa2e
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 71.80 / 85.90 |
+| Net Score / Quant Composite | 54.56 / 77.28 |
 | Market Cap | $3.29B (Sweet Spot $2B-$80B: Yes) |
 | Price | 36.03 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.805 / 0.037 |
+| Bull / Bear Edge | 0.565 / 0.044 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4701 / 0.3550 / 1.324 |
-| Primary 0.45d Spread / OI / DTE | 88.89% / 142 / 39 |
-| 25d Skew Norm / 5d Delta | 0.0647 / -0.1979 |
-| 25d Call Wing (Spread / OI) | 120.00% / 550.0 |
-| 25d Put Wing (Spread / OI) | 84.21% / 118.0 |
-| Risk Note |  | convexity_gate: spread 88.9% |
+| IV 45d / RV 20d / Vol Ratio | 0.4289 / 0.3550 / 1.208 |
+| Primary 0.45d Spread / OI / DTE | 48.28% / 142 / 38 |
+| 25d Skew Norm / 5d Delta | 0.0424 / -0.2202 |
+| 25d Call Wing (Spread / OI) | 62.86% / 550.0 |
+| 25d Put Wing (Spread / OI) | 122.58% / 119.0 |
+| Risk Note |  | convexity_gate: spread 48.3% |
 
 ## Catalyst & Constituent ETFs
 

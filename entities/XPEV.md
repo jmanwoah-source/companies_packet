@@ -2,36 +2,36 @@
 ticker: XPEV
 name: "XPeng Inc."
 pillar: PHYSICAL_AI_ROBOTICS
-tier: MIRAGE_SHORT
-net_score: -73.74
-quant_composite_score: 13.13
+tier: WATCHLIST
+net_score: -86.09
+quant_composite_score: 6.95
 market_cap: 7666559621.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+liquidity_tier: "NORMAL"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
-s5_action: "CLEAN_SHORT"
-s5_d30: -16.16
-s5_sv_pct: 51.56
+s5_action: "MONITOR"
+s5_d30: -13.65
+s5_sv_pct: 59.73
 s5_dtc: 5.11
-s5_pc_vol: 0.292
-s5_em_5d_pct: 7.63
-s5_div: 0.078
+s5_pc_vol: 0.069
+s5_em_5d_pct: 6.81
+s5_div: 0.129
 s5_wc_mat: null
-s5_updated: "2026-12-07"
+s5_updated: "2026-12-08"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/mirage_short
-- gate/note_convexity
-- action/clean_short
-wiki_state_hash: a58427f459f8c29194e0b7539f5eee7b71bb0e0f742ad452f449d31749489d9d
+- tier/watchlist
+- gate/approved
+- liquidity/normal
+wiki_state_hash: fcc7560bc55081b106f229723301a9137e686948f8c5ff0a88424dae3a1c2e0d
 ---
 
 # XPeng Inc. (XPEV)
@@ -41,25 +41,24 @@ wiki_state_hash: a58427f459f8c29194e0b7539f5eee7b71bb0e0f742ad452f449d31749489d9
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
-| Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -73.74 / 13.13 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -86.09 / 6.95 |
 | Market Cap | $7.67B (Sweet Spot $2B-$80B: Yes) |
 | Price | 8.07 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.068 / 0.871 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.101 / 1.204 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5504 / 0.7243 / 0.760 |
+| Primary 0.45d Spread / OI / DTE | 8.85% / 1171 / 38 |
+| 25d Skew Norm / 5d Delta | 0.1414 / -0.3783 |
+| 25d Call Wing (Spread / OI) | 186.21% / 6392.0 |
+| 25d Put Wing (Spread / OI) | 187.10% / 4667.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -77,18 +76,18 @@ wiki_state_hash: a58427f459f8c29194e0b7539f5eee7b71bb0e0f742ad452f449d31749489d9
 | Tribunal Summary | PUT thesis supported by severe distress (Z=0.47, F=2). Management confirms demand/cost pressures. Bear trap risks limited to speculative AI/Robotics narrative and potential short squeeze (DTC 5.11%, ShortVol 51.56%). No cash fortress or backlog inflection to protect downside. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-07)
-- **Action:** `CLEAN_SHORT` | **Signal Hubs:** [[HUB_SIGNAL_CLEAN_SHORT]]
+## Stage 5: Live Signal Telemetry (2026-12-08)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -16.16 | 51.56% | 5.11 | 0.2924 | 7.63% | 0.0779 | None |
+| -13.65 | 59.73% | 5.11 | 0.0688 | 6.81% | 0.1285 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $15.50 was 92% above XPEV's recorded price of $8.07 (25 analysts)
-- **[medium] `sentiment_price_divergence`:** XPEV sentiment reads bullish (0.50) while the share price fell 1.1% on Dec 3
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on XPEV surged to 33% of volume, well above its 20-day avg of 18%
+- **[medium] `analyst_target_divergence`:** Analyst mean target $15.48 was 91% above XPEV's recorded price of $8.10 (25 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on XPEV surged to 109% of volume, well above its 20-day avg of 19%
+- **[medium] `sentiment_price_divergence`:** XPEV sentiment reads bullish (0.44) while the share price fell 2.3% on Dec 7
 
 ### Active Narratives
 - Tesla Shareholder Meeting: Musk Eyes EU and China FSD Approval This Month, Floats a Cybercab Every 5 Seconds *(sent=0.1904761904761905)*

@@ -3,26 +3,26 @@ ticker: ARM
 name: "Arm Holdings plc American Depositary Shares"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 76.61
-quant_composite_score: 88.31
+net_score: 29.41
+quant_composite_score: 64.71
 market_cap: 172687298870.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 8.03
-s5_sv_pct: 50.88
+s5_d30: -8.73
+s5_sv_pct: 51.7
 s5_dtc: 2.58
-s5_pc_vol: 1.443
-s5_em_5d_pct: 11.48
-s5_div: 0.055
+s5_pc_vol: 1.293
+s5_em_5d_pct: 11.62
+s5_div: 0.081
 s5_wc_mat: null
-s5_updated: "2026-12-07"
+s5_updated: "2026-12-08"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -30,9 +30,9 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 4866d5940e50d62052ec3c295e12c9a1846b650356793070f8acd8033e51ee2c
+wiki_state_hash: 9e4223d2237a998eea5c4a32f5297ea4bc020901caa2f8b7d3fbfadc80117f28
 ---
 
 # Arm Holdings plc American Depositary Shares (ARM)
@@ -43,40 +43,40 @@ wiki_state_hash: 4866d5940e50d62052ec3c295e12c9a1846b650356793070f8acd8033e51ee2
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 76.61 / 88.31 |
+| Net Score / Quant Composite | 29.41 / 64.71 |
 | Market Cap | $172.69B (Sweet Spot $2B-$80B: No) |
 | Price | 161.39 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 1.086 / 0.227 |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.542 / 0.285 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8315 / 1.1777 / 0.706 |
-| Primary 0.45d Spread / OI / DTE | 14.39% / 995 / 39 |
-| 25d Skew Norm / 5d Delta | 0.0987 / 0.0119 |
-| 25d Call Wing (Spread / OI) | 11.20% / 1336.0 |
-| 25d Put Wing (Spread / OI) | 5.97% / 2010.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8186 / 1.1777 / 0.695 |
+| Primary 0.45d Spread / OI / DTE | 5.11% / 2681 / 38 |
+| 25d Skew Norm / 5d Delta | 0.0986 / 0.0118 |
+| 25d Call Wing (Spread / OI) | 11.06% / 1194.0 |
+| 25d Put Wing (Spread / OI) | 8.37% / 2037.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 58, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (0.91%), QTUM (0.77%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-07)
+## Stage 5: Live Signal Telemetry (2026-12-08)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 8.03 | 50.88% | 2.58 | 1.4434 | 11.48% | 0.0548 | None |
+| -8.73 | 51.7% | 2.58 | 1.2934 | 11.62% | 0.081 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $267.42 was 65% above ARM's recorded price of $161.39 (41 analysts)
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on ARM surged to 30% of volume, well above its 20-day avg of 19%
-- **[medium] `sentiment_price_divergence`:** ARM sentiment reads bullish (0.50) while the share price fell 3.2% on Dec 2
+- **[medium] `analyst_target_divergence`:** Analyst mean target $267.42 was 73% above ARM's recorded price of $153.85 (41 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on ARM surged to 95% of volume, well above its 20-day avg of 20%
+- **[medium] `price_sentiment_divergence`:** ARM price down 4.7% with lower than average volume (4.91M vs 6.19M average, 0.8x), weak move that may not be sustainable
 <!-- STAGE5_END -->

@@ -3,8 +3,8 @@ ticker: ESE
 name: "ESCO Technologies Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 85.92
-quant_composite_score: 92.96
+net_score: 67.22
+quant_composite_score: 83.61
 market_cap: 5731531047.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 35.96
+s5_d30: 1.39
+s5_sv_pct: 61.01
 s5_dtc: 2.56
-s5_pc_vol: 0.0
-s5_em_5d_pct: 4.68
-s5_div: -0.156
+s5_pc_vol: 0.556
+s5_em_5d_pct: 4.81
+s5_div: -0.067
 s5_wc_mat: 0.476
-s5_updated: "2026-12-07"
+s5_updated: "2026-12-08"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 521a43f4ba1c0a46a4cbca9d3eed50b20489747271e8a57fcb887ebcacd2ce02
+wiki_state_hash: e0d0ee5639ff730df98d1d38568f122ba35323e68b4efc6a28d603de82da7fdc
 ---
 
 # ESCO Technologies Inc. (ESE)
@@ -43,43 +43,43 @@ wiki_state_hash: 521a43f4ba1c0a46a4cbca9d3eed50b20489747271e8a57fcb887ebcacd2ce0
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 85.92 / 92.96 |
+| Net Score / Quant Composite | 67.22 / 83.61 |
 | Market Cap | $5.73B (Sweet Spot $2B-$80B: Yes) |
 | Price | 221.23 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.274 / 0.177 |
+| Bull / Bear Edge | 0.879 / 0.186 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3360 / 0.4564 / 0.736 |
-| Primary 0.45d Spread / OI / DTE | 44.63% / 0 / 39 |
-| 25d Skew Norm / 5d Delta | 0.0432 / -0.1352 |
-| 25d Call Wing (Spread / OI) | 96.97% / 4.0 |
-| 25d Put Wing (Spread / OI) | 69.23% / 1.0 |
-| Risk Note |  | convexity_gate: spread 44.6%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3578 / 0.4564 / 0.784 |
+| Primary 0.45d Spread / OI / DTE | 37.76% / 0 / 38 |
+| 25d Skew Norm / 5d Delta | -0.0073 / -0.1857 |
+| 25d Call Wing (Spread / OI) | 79.19% / 3.0 |
+| 25d Put Wing (Spread / OI) | 75.86% / 1.0 |
+| Risk Note |  | convexity_gate: spread 37.8%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.03%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-07)
+## Stage 5: Live Signal Telemetry (2026-12-08)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 35.96% | 2.56 | 0.0 | 4.68% | -0.1556 | 0.476 |
+| 1.39 | 61.01% | 2.56 | 0.5556 | 4.81% | -0.0667 | 0.476 |
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $329.00 was 49% above ESE's recorded price of $220.24 (4 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on ESE surged to 405% of volume, well above its 20-day avg of 16%
 - **[medium] `sentiment_price_divergence`:** ESE sentiment reads bullish (0.33) while the share price fell 4.5% on Dec 4
-- **[medium] `analyst_target_divergence`:** Analyst mean target $329.00 was 48% above ESE's recorded price of $221.23 (4 analysts)
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on ESE surged to 25% of volume, well above its 20-day avg of 16%
 
 ### SEC Item 1A Risk Diff (10-K 2026-11-30, mat=0.476)
 - [MODIFIED] This Form 10 K, including Item 1, Business, Item 2, Properties, Item 3, Legal Proceedings, Item 7, Management’s Discussion and Analysis of Financial Condition and Results of Operations, and Item 7A, Q

@@ -3,15 +3,15 @@ ticker: ATRO
 name: "Astronics Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 78.12
-quant_composite_score: 89.06
+net_score: 60.55
+quant_composite_score: 80.27
 market_cap: 2855021099.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 6a33e81ceec4d54d8829ea52ba6c59a6da0cb06a59b7590178b3367d2eb55fdc
+wiki_state_hash: 87bfef75b260826b7b93bf5adc8584e6b6f43d9d48369411082fb8633c9b4ae6
 ---
 
 # Astronics Corporation (ATRO)
@@ -32,24 +32,24 @@ wiki_state_hash: 6a33e81ceec4d54d8829ea52ba6c59a6da0cb06a59b7590178b3367d2eb55fd
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 78.12 / 89.06 |
+| Net Score / Quant Composite | 60.55 / 80.27 |
 | Market Cap | $2.86B (Sweet Spot $2B-$80B: Yes) |
 | Price | 64.31 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 1.104 / 0.213 |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.841 / 0.244 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5351 / 0.6271 / 0.853 |
-| Primary 0.45d Spread / OI / DTE | 113.51% / 9 / 39 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 113.5%; OI 9 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5160 / 0.6271 / 0.823 |
+| Primary 0.45d Spread / OI / DTE | 91.36% / 9 / 38 |
+| 25d Skew Norm / 5d Delta | 0.0680 / -0.0058 |
+| 25d Call Wing (Spread / OI) | 192.16% / 158.0 |
+| 25d Put Wing (Spread / OI) | 116.98% / 0.0 |
+| Risk Note |  | convexity_gate: spread 91.4%; OI 9 < 100 |
 
 ## Catalyst & Constituent ETFs
 

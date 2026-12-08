@@ -3,8 +3,8 @@ ticker: AMKR
 name: "Amkor Technology, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 5.27
-quant_composite_score: 52.63
+net_score: -54.07
+quant_composite_score: 22.97
 market_cap: 8254557396.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -16,20 +16,20 @@ pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: 6.22
-s5_sv_pct: 60.8
+s5_sv_pct: 60.6
 s5_dtc: 2.67
-s5_pc_vol: 0.565
-s5_em_5d_pct: 10.58
+s5_pc_vol: 0.358
+s5_em_5d_pct: 11.0
 s5_div: 0.074
 s5_wc_mat: null
-s5_updated: "2026-12-07"
+s5_updated: "2026-12-08"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: be77dabd2597434c092a66682a208e68e945e1c94f1df02ae0b803ae025c92ec
+wiki_state_hash: 323b2d103bfc144f92595740e9915938067652f312a1a5cc33a7fc44cee5555d
 ---
 
 # Amkor Technology, Inc. (AMKR)
@@ -40,24 +40,24 @@ wiki_state_hash: be77dabd2597434c092a66682a208e68e945e1c94f1df02ae0b803ae025c92e
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 5.27 / 52.63 |
+| Net Score / Quant Composite | -54.07 / 22.97 |
 | Market Cap | $8.25B (Sweet Spot $2B-$80B: Yes) |
 | Price | 33.31 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.656 / 0.611 |
+| Bull / Bear Edge | 0.307 / 0.821 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7571 / 1.0778 / 0.702 |
-| Primary 0.45d Spread / OI / DTE | 33.01% / 55 / 39 |
-| 25d Skew Norm / 5d Delta | 0.1364 / 0.0357 |
-| 25d Call Wing (Spread / OI) | 87.18% / 133.0 |
-| 25d Put Wing (Spread / OI) | 89.66% / 429.0 |
-| Risk Note |  | convexity_gate: spread 33.0%; OI 55 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7336 / 1.0778 / 0.681 |
+| Primary 0.45d Spread / OI / DTE | 29.17% / 58 / 38 |
+| 25d Skew Norm / 5d Delta | 0.2501 / 0.1494 |
+| 25d Call Wing (Spread / OI) | 85.71% / 136.0 |
+| 25d Put Wing (Spread / OI) | 30.30% / 429.0 |
+| Risk Note |  | convexity_gate: spread 29.2%; OI 58 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -75,16 +75,16 @@ wiki_state_hash: be77dabd2597434c092a66682a208e68e945e1c94f1df02ae0b803ae025c92e
 | Tribunal Summary | Amkor is a capital-intensive OSAT with no backlog, meaning its revenue is entirely spot-market and subject to immediate cyclical volatility. The 2025 print shows a classic operating leverage failure: revenue grew only 6.2%, but gross margin compressed 80 bps to 14.0% due to rising overhead and compensation costs, indicating that the company is buying growth with margin rather than scaling efficiently. With a high fixed-cost base and no contractual demand visibility (backlog), any slight dip in semiconductor demand will trigger a severe earnings cliff. The thesis relies on 'technology leadershi |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-07)
+## Stage 5: Live Signal Telemetry (2026-12-08)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ASX]], [[INTC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 6.22 | 60.8% | 2.67 | 0.5646 | 10.58% | 0.0737 | None |
+| 6.22 | 60.6% | 2.67 | 0.3585 | 11.0% | 0.0738 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $64.60 was 93% above AMKR's recorded price of $33.31 (10 analysts)
-- **[medium] `sentiment_price_divergence`:** AMKR sentiment reads bearish (-0.50) while the share price rose 4.5% on Dec 3
-- **[medium] `options_oi_wall_concentration`:** AMKR has a large put open-interest wall at the $25 strike for 2026-12-18: 19,967 contracts, 27% of all put open interest. Large walls often act as reference levels into expiry.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $64.60 was 104% above AMKR's recorded price of $31.63 (10 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on AMKR surged to 202% of volume, well above its 20-day avg of 20%
+- **[medium] `options_oi_wall_concentration`:** AMKR has a large put open-interest wall at the $25 strike for 2026-12-18: 19,967 contracts, 28% of all put open interest. Large walls often act as reference levels into expiry.
 <!-- STAGE5_END -->

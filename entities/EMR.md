@@ -3,8 +3,8 @@ ticker: EMR
 name: "Emerson Electric Co."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 35.23
-quant_composite_score: 67.62
+net_score: -12.7
+quant_composite_score: 43.65
 market_cap: 91605228000.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -2.83
-s5_sv_pct: 32.18
+s5_d30: -32.11
+s5_sv_pct: 36.46
 s5_dtc: 3.32
-s5_pc_vol: 1.077
-s5_em_5d_pct: 4.33
-s5_div: -0.05
+s5_pc_vol: 0.419
+s5_em_5d_pct: 4.54
+s5_div: -0.106
 s5_wc_mat: 0.123
-s5_updated: "2026-12-07"
+s5_updated: "2026-12-08"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,8 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: d40ad0b20b69c197fbbde0c8df22ca14441ae7e3a0c7c9071ba3c611b5ce5555
+wiki_state_hash: 5aa2f96df6b69cfeab0f1294044fb6c47ba1f013141f84e55e1d8d11d2f3909e
 ---
 
 # Emerson Electric Co. (EMR)
@@ -43,42 +42,41 @@ wiki_state_hash: d40ad0b20b69c197fbbde0c8df22ca14441ae7e3a0c7c9071ba3c611b5ce555
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 35.23 / 67.62 |
+| Net Score / Quant Composite | -12.70 / 43.65 |
 | Market Cap | $91.61B (Sweet Spot $2B-$80B: No) |
 | Price | 166.98 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.832 / 0.519 |
+| Bull / Bear Edge | 0.541 / 0.650 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3548 / 0.4110 / 0.863 |
-| Primary 0.45d Spread / OI / DTE | 42.42% / 2786 / 39 |
-| 25d Skew Norm / 5d Delta | 0.0395 / 0.0871 |
-| 25d Call Wing (Spread / OI) | 33.96% / 1566.0 |
-| 25d Put Wing (Spread / OI) | 26.87% / 313.0 |
-| Risk Note |  | convexity_gate: spread 42.4% |
+| IV 45d / RV 20d / Vol Ratio | 0.3442 / 0.4110 / 0.837 |
+| Primary 0.45d Spread / OI / DTE | 40.00% / 2786 / 38 |
+| 25d Skew Norm / 5d Delta | 0.0113 / 0.0589 |
+| 25d Call Wing (Spread / OI) | 82.35% / 1567.0 |
+| 25d Put Wing (Spread / OI) | 20.22% / 642.0 |
+| Risk Note |  | convexity_gate: spread 40.0% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 57, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.81%), GRID (0.46%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-07)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-08)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ETN]], [[HON]], [[ROK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -2.83 | 32.18% | 3.32 | 1.0771 | 4.33% | -0.0504 | 0.123 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[HON]]
+| -32.11 | 36.46% | 3.32 | 0.419 | 4.54% | -0.1058 | 0.123 |
 
 ### PRO Anomalies
-- **[medium] `options_skew_extreme`:** EMR 25-delta skew flattened to the 2nd percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
-- **[medium] `sentiment_price_divergence`:** EMR sentiment reads bullish (0.25) while the share price fell 1.9% on Dec 6
-- **[medium] `options_skew_extreme`:** EMR 25-delta skew flattened to the 2nd percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on EMR surged to 102% of volume, well above its 20-day avg of 17%
+- **[medium] `sentiment_price_divergence`:** EMR sentiment reads bullish (0.38) while the share price fell 1.2% on Dec 7
+- **[medium] `price_sentiment_divergence`:** EMR price down 2.3% with significantly lower volume (0 vs 2.84M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

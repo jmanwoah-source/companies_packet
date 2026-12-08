@@ -3,12 +3,12 @@ ticker: KOPN
 name: "Kopin Corp."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -62.5
-quant_composite_score: 18.75
+net_score: -76.11
+quant_composite_score: 11.94
 market_cap: 584057628.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -20,8 +20,8 @@ tags:
 - etf/xsd
 - mcap/small
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: 9b5ea3e348dcb9ad8103369bec7b21e5801ddf4d16bdf229202a82a082f584fd
+- gate/note_convexity
+wiki_state_hash: f9bac42b3179bc6478d14c6feb401801cf6c701edc7dbb19e90839cabb11505a
 ---
 
 # Kopin Corp. (KOPN)
@@ -32,24 +32,24 @@ wiki_state_hash: 9b5ea3e348dcb9ad8103369bec7b21e5801ddf4d16bdf229202a82a082f584f
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -62.50 / 18.75 |
+| Net Score / Quant Composite | -76.11 / 11.94 |
 | Market Cap | $584.1M (Sweet Spot $2B-$80B: No) |
 | Price | 3.14 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.249 / 0.872 |
+| Bull / Bear Edge | 0.104 / 0.953 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9071 / 1.0924 / 0.830 |
-| Primary 0.45d Spread / OI / DTE | 163.64% / 3659 / 39 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 38 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 100.00% / 2195.0 |
+| 25d Call Wing (Spread / OI) | 120.00% / 2170.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 163.6% |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
