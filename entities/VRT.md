@@ -3,8 +3,8 @@ ticker: VRT
 name: "Vertiv Holdings Co"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 4.5
-quant_composite_score: 52.25
+net_score: 25.21
+quant_composite_score: 62.6
 market_cap: 73754392400.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -19.89
-s5_sv_pct: 40.86
+s5_d30: 6.99
+s5_sv_pct: 43.25
 s5_dtc: 1.44
-s5_pc_vol: 0.732
-s5_em_5d_pct: 9.9
-s5_div: 0.106
+s5_pc_vol: 0.946
+s5_em_5d_pct: 9.55
+s5_div: 0.114
 s5_wc_mat: 0.0
-s5_updated: "2026-12-08"
+s5_updated: "2026-12-09"
 tags:
 - pillar/energy_materials
 - mcap/large
@@ -31,7 +31,7 @@ tags:
 - gate/approved
 - liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 7bafc6bbd8e7caebf77a38d629049d9505a8d0d8c5e28dc195c249004010eec1
+wiki_state_hash: 1b2342ece8b74208becb92e4c857508d3fda5cf3e789a6df73f02fe9a1a491ed
 ---
 
 # Vertiv Holdings Co (VRT)
@@ -42,23 +42,23 @@ wiki_state_hash: 7bafc6bbd8e7caebf77a38d629049d9505a8d0d8c5e28dc195c249004010eec
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 4.50 / 52.25 |
+| Net Score / Quant Composite | 25.21 / 62.60 |
 | Market Cap | $73.75B (Sweet Spot $2B-$80B: Yes) |
 | Price | 191.54 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.582 / 0.543 |
+| Bull / Bear Edge | 0.657 / 0.438 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7011 / 0.9866 / 0.711 |
-| Primary 0.45d Spread / OI / DTE | 9.28% / 679 / 38 |
-| 25d Skew Norm / 5d Delta | 0.1160 / 0.0633 |
-| 25d Call Wing (Spread / OI) | 9.09% / 1556.0 |
-| 25d Put Wing (Spread / OI) | 5.41% / 1122.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6810 / 0.9352 / 0.728 |
+| Primary 0.45d Spread / OI / DTE | 10.27% / 930 / 37 |
+| 25d Skew Norm / 5d Delta | 0.1176 / 0.0009 |
+| 25d Call Wing (Spread / OI) | 13.89% / 1610.0 |
+| 25d Put Wing (Spread / OI) | 11.67% / 5316.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -66,16 +66,16 @@ wiki_state_hash: 7bafc6bbd8e7caebf77a38d629049d9505a8d0d8c5e28dc195c249004010eec
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-08)
+## Stage 5: Live Signal Telemetry (2026-12-09)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ETN]], [[FPS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -19.89 | 40.86% | 1.44 | 0.7315 | 9.9% | 0.106 | 0.0 |
+| 6.99 | 43.25% | 1.44 | 0.9463 | 9.55% | 0.1135 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $321.05 was 83% above VRT's recorded price of $174.77 (30 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on VRT surged to 143% of volume, well above its 20-day avg of 18%
-- **[medium] `price_sentiment_divergence`:** VRT price down 8.8% with significantly lower volume (0 vs 6.56M average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $321.05 was 79% above VRT's recorded price of $178.85 (30 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on VRT surged to 93% of volume, well above its 20-day avg of 19%
+- **[medium] `options_skew_extreme`:** VRT 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
 <!-- STAGE5_END -->

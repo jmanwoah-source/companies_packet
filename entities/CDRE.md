@@ -3,8 +3,8 @@ ticker: CDRE
 name: "Cadre Holdings, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -27.34
-quant_composite_score: 36.33
+net_score: -21.65
+quant_composite_score: 39.18
 market_cap: 1419821817.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 5684fff766dc5b74dfde496fce240dd64de700216eb87df12af5797257fd5e95
+wiki_state_hash: e3abd8bcde3571b47d78a5c670a4a705191e6fab5a8f250e1df11a2b850925c1
 ---
 
 # Cadre Holdings, Inc. (CDRE)
@@ -31,12 +31,12 @@ wiki_state_hash: 5684fff766dc5b74dfde496fce240dd64de700216eb87df12af5797257fd5e9
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -27.34 / 36.33 |
+| Net Score / Quant Composite | -21.65 / 39.18 |
 | Market Cap | $1.42B (Sweet Spot $2B-$80B: No) |
 | Price | 33.08 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.372 / 0.611 |
+| Bull / Bear Edge | 0.403 / 0.590 |
 
 ## 45-DTE Options Surface
 

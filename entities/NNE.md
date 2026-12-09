@@ -3,8 +3,8 @@ ticker: NNE
 name: "Nano Nuclear Energy Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 73.85
-quant_composite_score: 86.92
+net_score: 76.46
+quant_composite_score: 88.23
 market_cap: 462618961.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: fe2e6c937bca351e192ea2b840ce8472ba6c791e7a4b16faf540e6d5a628087d
+wiki_state_hash: d687df623fef4f1148bb82978ae64d0c798de2bc0cc0ad370e71771a7120fbee
 ---
 
 # Nano Nuclear Energy Inc. (NNE)
@@ -32,28 +32,28 @@ wiki_state_hash: fe2e6c937bca351e192ea2b840ce8472ba6c791e7a4b16faf540e6d5a628087
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 73.85 / 86.92 |
+| Net Score / Quant Composite | 76.46 / 88.23 |
 | Market Cap | $462.6M (Sweet Spot $2B-$80B: No) |
 | Price | 8.57 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.884 / 0.079 |
+| Bull / Bear Edge | 0.932 / 0.076 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.9886 / 1.0029 / 0.986 |
-| Primary 0.45d Spread / OI / DTE | 35.29% / 137 / 38 |
-| 25d Skew Norm / 5d Delta | -0.0116 / 0.3326 |
-| 25d Call Wing (Spread / OI) | 40.00% / 1083.0 |
-| 25d Put Wing (Spread / OI) | 47.62% / 78.0 |
-| Risk Note |  | convexity_gate: spread 35.3% |
+| IV 45d / RV 20d / Vol Ratio | 0.9376 / 0.8855 / 1.059 |
+| Primary 0.45d Spread / OI / DTE | 37.50% / 224 / 37 |
+| 25d Skew Norm / 5d Delta | 0.0967 / 0.4409 |
+| 25d Call Wing (Spread / OI) | 80.00% / 1102.0 |
+| 25d Put Wing (Spread / OI) | 83.33% / 125.0 |
+| Risk Note |  | convexity_gate: spread 37.5% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-30 (days: -8, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-11-30 (days: -9, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: URA (0.58%)
 
 ## Adversarial Red Team

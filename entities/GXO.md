@@ -3,8 +3,8 @@ ticker: GXO
 name: "GXO Logistics, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -18.05
-quant_composite_score: 40.97
+net_score: -15.8
+quant_composite_score: 42.1
 market_cap: 6747841628.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 5832b716ade2c9ec3e66dc61fbad38c71c1a9eb302ced48e015c076be58777e4
+wiki_state_hash: d37164ea28d3835dd33186df3b7c327e7a8a61aa8625fb4f18c2726c30b4f24b
 ---
 
 # GXO Logistics, Inc. (GXO)
@@ -33,24 +33,24 @@ wiki_state_hash: 5832b716ade2c9ec3e66dc61fbad38c71c1a9eb302ced48e015c076be58777e
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -18.05 / 40.97 |
+| Net Score / Quant Composite | -15.80 / 42.10 |
 | Market Cap | $6.75B (Sweet Spot $2B-$80B: Yes) |
 | Price | 59.70 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.522 / 0.677 |
+| Bull / Bear Edge | 0.520 / 0.655 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3214 / 0.3837 / 0.838 |
-| Primary 0.45d Spread / OI / DTE | 24.24% / 1435 / 38 |
-| 25d Skew Norm / 5d Delta | -0.1276 / -0.1758 |
-| 25d Call Wing (Spread / OI) | 75.56% / 2924.0 |
-| 25d Put Wing (Spread / OI) | 73.17% / 163.0 |
-| Risk Note |  | convexity_gate: spread 24.2% |
+| IV 45d / RV 20d / Vol Ratio | 0.3178 / 0.3818 / 0.832 |
+| Primary 0.45d Spread / OI / DTE | 29.41% / 1435 / 37 |
+| 25d Skew Norm / 5d Delta | -0.0837 / N/A |
+| 25d Call Wing (Spread / OI) | 75.56% / 2926.0 |
+| 25d Put Wing (Spread / OI) | 76.92% / 163.0 |
+| Risk Note |  | convexity_gate: spread 29.4% |
 
 ## Catalyst & Constituent ETFs
 

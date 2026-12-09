@@ -3,8 +3,8 @@ ticker: NVT
 name: "nVent Electric plc"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 16.7
-quant_composite_score: 58.35
+net_score: 31.79
+quant_composite_score: 65.89
 market_cap: 18113526545.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -8.03
-s5_sv_pct: 52.35
+s5_d30: -24.37
+s5_sv_pct: 41.73
 s5_dtc: 1.78
-s5_pc_vol: 0.192
-s5_em_5d_pct: 9.01
+s5_pc_vol: 1.011
+s5_em_5d_pct: 8.8
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-08"
+s5_updated: "2026-12-09"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,8 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- signal/sympathy_lag
-wiki_state_hash: df8a5502db774268795c79d3fb01caa84289884c7f6fa0ff87fe065ec69f89bf
+wiki_state_hash: c7cb3c612b65ed3cb2288690571d8f252bfcb491226111de92c1fe5e8db21645
 ---
 
 # nVent Electric plc (NVT)
@@ -42,42 +41,41 @@ wiki_state_hash: df8a5502db774268795c79d3fb01caa84289884c7f6fa0ff87fe065ec69f89b
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 16.70 / 58.35 |
+| Net Score / Quant Composite | 31.79 / 65.89 |
 | Market Cap | $18.11B (Sweet Spot $2B-$80B: Yes) |
 | Price | 112.09 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.631 / 0.488 |
+| Bull / Bear Edge | 0.690 / 0.410 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5359 / 0.7008 / 0.765 |
-| Primary 0.45d Spread / OI / DTE | 23.62% / 112 / 38 |
-| 25d Skew Norm / 5d Delta | 0.3290 / 0.1045 |
-| 25d Call Wing (Spread / OI) | 34.78% / 420.0 |
-| 25d Put Wing (Spread / OI) | 73.17% / 80.0 |
-| Risk Note |  | convexity_gate: spread 23.6% |
+| IV 45d / RV 20d / Vol Ratio | 0.5194 / 0.6454 / 0.805 |
+| Primary 0.45d Spread / OI / DTE | 33.07% / 295 / 37 |
+| 25d Skew Norm / 5d Delta | 0.4199 / N/A |
+| 25d Call Wing (Spread / OI) | 69.23% / 129.0 |
+| 25d Put Wing (Spread / OI) | 57.14% / 126.0 |
+| Risk Note |  | convexity_gate: spread 33.1% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-05 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-05 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (2.33%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-08)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-09)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[FPS]], [[HUBB]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -8.03 | 52.35% | 1.78 | 0.1918 | 9.01% | None | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[HUBB]]
+| -24.37 | 41.73% | 1.78 | 1.0107 | 8.8% | None | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $189.89 was 73% above NVT's recorded price of $109.32 (18 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $188.72 was 72% above NVT's recorded price of $109.35 (18 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on NVT surged to 79% of volume, well above its 20-day avg of 17%
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on NVT surged to 281% of volume, well above its 20-day avg of 16%
-- **[medium] `price_sentiment_divergence`:** NVT price down 2.5% with significantly lower volume (0 vs 2.82M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

@@ -3,8 +3,8 @@ ticker: AOSL
 name: "Alpha and Omega Semiconductor Limited"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -38.01
-quant_composite_score: 30.99
+net_score: -24.94
+quant_composite_score: 37.53
 market_cap: 767257464.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 5b4b8bd74d5b7865d0c0871d13018f3f79654f12c9c72dafb41b990ecc8b5788
+wiki_state_hash: 73b171ae600a4eda178dfa9ae3002e8e047929779f77dc22bc53cc65ce19c2ff
 ---
 
 # Alpha and Omega Semiconductor Limited (AOSL)
@@ -32,24 +32,24 @@ wiki_state_hash: 5b4b8bd74d5b7865d0c0871d13018f3f79654f12c9c72dafb41b990ecc8b578
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -38.01 / 30.99 |
+| Net Score / Quant Composite | -24.94 / 37.53 |
 | Market Cap | $767.3M (Sweet Spot $2B-$80B: No) |
 | Price | 25.31 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.339 / 0.679 |
+| Bull / Bear Edge | 0.442 / 0.658 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7717 / 1.5561 / 0.496 |
-| Primary 0.45d Spread / OI / DTE | 106.49% / 53 / 38 |
+| IV 45d / RV 20d / Vol Ratio | 0.8274 / 1.3433 / 0.616 |
+| Primary 0.45d Spread / OI / DTE | 25.29% / 53 / 37 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 125.00% / 86.0 |
-| Risk Note |  | convexity_gate: spread 106.5%; OI 53 < 100 |
+| 25d Call Wing (Spread / OI) | 85.71% / 34.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 25.3%; OI 53 < 100 |
 
 ## Catalyst & Constituent ETFs
 

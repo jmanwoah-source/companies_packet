@@ -3,8 +3,8 @@ ticker: BIDU
 name: "Baidu, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 63.24
-quant_composite_score: 81.62
+net_score: 59.35
+quant_composite_score: 79.67
 market_cap: 21241382990.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 20.68
-s5_sv_pct: 54.5
+s5_d30: 24.18
+s5_sv_pct: 52.92
 s5_dtc: 4.06
-s5_pc_vol: 1.888
-s5_em_5d_pct: 6.32
-s5_div: 0.021
+s5_pc_vol: 2.51
+s5_em_5d_pct: 6.67
+s5_div: -0.025
 s5_wc_mat: null
-s5_updated: "2026-12-08"
+s5_updated: "2026-12-09"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -32,8 +32,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-- signal/sympathy_lag
-wiki_state_hash: 1eac43a987bfd592de7578366e2b009cce93cdbd53654c117f8aa7ca0d24d0e9
+wiki_state_hash: 1061738b4d1cd2c6a77f81cdfd6256411fbdbcbabea7b525d8ebc315a399d0b8
 ---
 
 # Baidu, Inc. (BIDU)
@@ -44,24 +43,24 @@ wiki_state_hash: 1eac43a987bfd592de7578366e2b009cce93cdbd53654c117f8aa7ca0d24d0e
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 63.24 / 81.62 |
+| Net Score / Quant Composite | 59.35 / 79.67 |
 | Market Cap | $21.24B (Sweet Spot $2B-$80B: Yes) |
 | Price | 62.47 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.766 / 0.133 |
+| Bull / Bear Edge | 0.801 / 0.221 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.4435 / 0.4780 / 0.928 |
-| Primary 0.45d Spread / OI / DTE | 29.63% / 1126 / 38 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 23.08% / 3355.0 |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 29.6% |
+| IV 45d / RV 20d / Vol Ratio | 0.4340 / 0.4759 / 0.912 |
+| Primary 0.45d Spread / OI / DTE | 28.40% / 1136 / 37 |
+| 25d Skew Norm / 5d Delta | 0.1993 / 0.2081 |
+| 25d Call Wing (Spread / OI) | 33.33% / 3384.0 |
+| 25d Put Wing (Spread / OI) | 74.16% / 2922.0 |
+| Risk Note |  | convexity_gate: spread 28.4% |
 
 ## Catalyst & Constituent ETFs
 
@@ -79,19 +78,18 @@ wiki_state_hash: 1eac43a987bfd592de7578366e2b009cce93cdbd53654c117f8aa7ca0d24d0e
 | Tribunal Summary | Bullish AI Cloud growth (94% YoY) is offset by AltmanZ 1.19 distress signal and explicit margin pressure from ad headwinds/capex. Thin short wing amplifies downside if AI monetization lags. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-08)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-09)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[BABA]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 20.68 | 54.5% | 4.06 | 1.8878 | 6.32% | 0.0207 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[BABA]]
+| 24.18 | 52.92% | 4.06 | 2.5102 | 6.67% | -0.0248 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $117.44 was 84% above BIDU's recorded price of $63.82 (31 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on BIDU surged to 68% of volume, well above its 20-day avg of 17%
-- **[medium] `sentiment_price_divergence`:** BIDU sentiment reads bullish (0.67) while the share price fell 2.1% on Dec 7
+- **[medium] `analyst_target_divergence`:** Analyst mean target $117.43 was 87% above BIDU's recorded price of $62.67 (31 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on BIDU surged to 69% of volume, well above its 20-day avg of 18%
+- **[medium] `sentiment_price_divergence`:** BIDU sentiment reads bullish (0.75) while the share price fell 1.8% on Dec 7
 
 ### Active Narratives
 - US Approves Nearly 900,000 Nvidia and AMD AI Chips for Chinese Firms Including Alibaba and Tencent *(sent=0.4827586206896552)*

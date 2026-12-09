@@ -3,8 +3,8 @@ ticker: PRIM
 name: "Primoris Services Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 77.44
-quant_composite_score: 88.72
+net_score: 77.45
+quant_composite_score: 88.73
 market_cap: 3535181645.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 41.7
+s5_d30: -8.03
+s5_sv_pct: 50.77
 s5_dtc: 2.61
-s5_pc_vol: 10.0
-s5_em_5d_pct: 9.76
-s5_div: -0.327
+s5_pc_vol: 0.005
+s5_em_5d_pct: 9.83
+s5_div: -0.35
 s5_wc_mat: 0.28
-s5_updated: "2026-12-08"
+s5_updated: "2026-12-09"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: a42c58d256e29aa02e9511391a63716ceccb14d88745b8175ea1db32366f4448
+wiki_state_hash: fe09c34939d4eb1194198a2bcb826a867e709bdce75d935d918ca65edd514455
 ---
 
 # Primoris Services Corporation (PRIM)
@@ -42,24 +42,24 @@ wiki_state_hash: a42c58d256e29aa02e9511391a63716ceccb14d88745b8175ea1db32366f444
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 77.44 / 88.72 |
+| Net Score / Quant Composite | 77.45 / 88.73 |
 | Market Cap | $3.54B (Sweet Spot $2B-$80B: Yes) |
 | Price | 67.30 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.957 / 0.080 |
+| Bull / Bear Edge | 0.954 / 0.077 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6443 / 0.9922 / 0.649 |
-| Primary 0.45d Spread / OI / DTE | 68.49% / 500 / 38 |
-| 25d Skew Norm / 5d Delta | -0.0750 / -0.2273 |
-| 25d Call Wing (Spread / OI) | 135.80% / 502.0 |
-| 25d Put Wing (Spread / OI) | 113.40% / 2.0 |
-| Risk Note |  | convexity_gate: spread 68.5% |
+| IV 45d / RV 20d / Vol Ratio | 0.6978 / 0.9417 / 0.741 |
+| Primary 0.45d Spread / OI / DTE | 58.82% / 0 / 37 |
+| 25d Skew Norm / 5d Delta | 0.0651 / N/A |
+| 25d Call Wing (Spread / OI) | 157.65% / 502.0 |
+| 25d Put Wing (Spread / OI) | 103.70% / 5.0 |
+| Risk Note |  | convexity_gate: spread 58.8%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -77,18 +77,18 @@ wiki_state_hash: a42c58d256e29aa02e9511391a63716ceccb14d88745b8175ea1db32366f444
 | Tribunal Summary | Thesis relies on 2027 realization of deferred 2026 revenue. Regulatory headwinds in renewables create execution risk. Thin options liquidity exacerbates volatility risk. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-08)
+## Stage 5: Live Signal Telemetry (2026-12-09)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MTZ]], [[MYRG]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 41.7% | 2.61 | 10.0 | 9.76% | -0.3267 | 0.28 |
+| -8.03 | 50.77% | 2.61 | 0.0051 | 9.83% | -0.35 | 0.28 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $97.53 was 52% above PRIM's recorded price of $64.15 (15 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on PRIM surged to 261% of volume, well above its 20-day avg of 13%
-- **[medium] `options_pc_ratio_extreme`:** PRIM put/call volume ratio reached the 99th percentile of its 1-year range (10.00): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $97.53 was 49% above PRIM's recorded price of $65.31 (15 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on PRIM surged to 299% of volume, well above its 20-day avg of 14%
+- **[medium] `sentiment_price_divergence`:** PRIM sentiment reads bearish (-0.50) while the share price rose 1.8% on Dec 7
 
 ### Active Narratives
 - Primoris Services Corporation Investigated for Securities Fraud *(sent=-1.0)*

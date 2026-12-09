@@ -3,35 +3,37 @@ ticker: ROK
 name: "Rockwell Automation, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -5.06
-quant_composite_score: 47.47
+net_score: 1.07
+quant_composite_score: 50.53
 market_cap: 44191168580.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 2.59
-s5_sv_pct: 53.4
+s5_d30: -43.88
+s5_sv_pct: 52.79
 s5_dtc: 2.4
-s5_pc_vol: 0.386
-s5_em_5d_pct: 4.61
-s5_div: -0.07
+s5_pc_vol: 0.226
+s5_em_5d_pct: 4.4
+s5_div: -0.044
 s5_wc_mat: 0.294
-s5_updated: "2026-12-08"
+s5_updated: "2026-12-09"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: b1631851a10ebc41120e0bfd008ac1c0fd7ce8d029500b0dcf49539ed75198e6
+- signal/sympathy_lag
+wiki_state_hash: 0f46c144fd593a9f8d1d793a10db71bc3506eb9c33c9eeae54ed0dc8ba341426
 ---
 
 # Rockwell Automation, Inc. (ROK)
@@ -42,28 +44,27 @@ wiki_state_hash: b1631851a10ebc41120e0bfd008ac1c0fd7ce8d029500b0dcf49539ed75198e
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -5.06 / 47.47 |
+| Net Score / Quant Composite | 1.07 / 50.53 |
 | Market Cap | $44.19B (Sweet Spot $2B-$80B: Yes) |
 | Price | 402.62 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.548 / 0.591 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.568 / 0.559 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3156 / 0.4408 / 0.716 |
-| Primary 0.45d Spread / OI / DTE | 25.45% / 75 / 38 |
-| 25d Skew Norm / 5d Delta | 0.1169 / 0.0306 |
-| 25d Call Wing (Spread / OI) | 56.67% / 28.0 |
-| 25d Put Wing (Spread / OI) | 36.36% / 67.0 |
-| Risk Note |  | convexity_gate: spread 25.5%; OI 75 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.3159 / 0.4240 / 0.745 |
+| Primary 0.45d Spread / OI / DTE | 18.52% / 165 / 37 |
+| 25d Skew Norm / 5d Delta | 0.2032 / N/A |
+| 25d Call Wing (Spread / OI) | 65.17% / 31.0 |
+| 25d Put Wing (Spread / OI) | 40.00% / 67.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 58, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.76%)
 
 ## Adversarial Red Team
@@ -77,16 +78,17 @@ wiki_state_hash: b1631851a10ebc41120e0bfd008ac1c0fd7ce8d029500b0dcf49539ed75198e
 | Tribunal Summary | Bull trap risk: Revenue growth deceleration and ARR disappointment signal demand softening. Management attributes delays to project timing, but organic growth drop is material. Thin short wing in 45D spread exacerbates downside risk if guidance is cut. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-08)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-09)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[EMR]], [[ETN]], [[HON]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 2.59 | 53.4% | 2.4 | 0.3864 | 4.61% | -0.0702 | 0.294 |
+| -43.88 | 52.79% | 2.4 | 0.2255 | 4.4% | -0.0439 | 0.294 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ETN]]
 
 ### PRO Anomalies
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on ROK surged to 208% of volume, well above its 20-day avg of 21%
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on ROK surged to 144% of volume, well above its 20-day avg of 21%
 - **[medium] `price_sentiment_divergence`:** ROK price down 2.9% with lower than average volume (778.30K vs 974.01K average, 0.8x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** ROK price up 2.4% with lower than average volume (520.70K vs 1.04M average, 0.5x), weak move that may not be sustainable
 <!-- STAGE5_END -->
