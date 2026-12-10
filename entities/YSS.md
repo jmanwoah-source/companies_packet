@@ -3,15 +3,15 @@ ticker: YSS
 name: "York Space Systems, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -68.29
-quant_composite_score: 15.85
+net_score: -84.98
+quant_composite_score: 7.51
 market_cap: 580237032.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "RICH_VOL"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 779888f5eff58f2df49131bc25f6bdd038b6bdfb20b3e86a1aa526a2a75e9faa
+wiki_state_hash: ecea39ef568dd4419bead5b8bcf20205a5280b953910d21063fccfab5ee85227
 ---
 
 # York Space Systems, Inc. (YSS)
@@ -32,24 +32,24 @@ wiki_state_hash: 779888f5eff58f2df49131bc25f6bdd038b6bdfb20b3e86a1aa526a2a75e9fa
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -68.29 / 15.85 |
+| Net Score / Quant Composite | -84.98 / 7.51 |
 | Market Cap | $580.2M (Sweet Spot $2B-$80B: No) |
 | Price | 4.28 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.050 / 0.759 |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.076 / 1.143 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 2.2352 / 1.4250 / 1.569 |
-| Primary 0.45d Spread / OI / DTE | 170.37% / 94 / 37 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.0360 / 1.4518 / 0.714 |
+| Primary 0.45d Spread / OI / DTE | 66.67% / 109 / 36 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 120.00% / 94.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 170.4%; OI 94 < 100; IV 224% >= 150% |
+| Risk Note |  | convexity_gate: spread 66.7% |
 
 ## Catalyst & Constituent ETFs
 

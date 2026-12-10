@@ -3,8 +3,8 @@ ticker: HON
 name: "Honeywell International Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -14.91
-quant_composite_score: 42.54
+net_score: -17.29
+quant_composite_score: 41.35
 market_cap: 73862021479.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -26.19
-s5_sv_pct: 61.52
-s5_dtc: 2.98
-s5_pc_vol: 0.777
-s5_em_5d_pct: 3.78
-s5_div: 0.002
+s5_action: "VETO_SQUEEZE"
+s5_d30: 28.59
+s5_sv_pct: 62.55
+s5_dtc: 2.67
+s5_pc_vol: 1.242
+s5_em_5d_pct: 3.85
+s5_div: 0.186
 s5_wc_mat: 0.0
-s5_updated: "2026-12-09"
+s5_updated: "2026-12-10"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,8 +31,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: d922ba7f77cbc463f258f94ca7a2ce1883087a170b182dec448173f1ea631179
+wiki_state_hash: 7f57df57ecd25c82626e7a6cf2804face234f040342dfcb5a6a62d2290209350
 ---
 
 # Honeywell International Inc. (HON)
@@ -43,41 +45,41 @@ wiki_state_hash: d922ba7f77cbc463f258f94ca7a2ce1883087a170b182dec448173f1ea63117
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -14.91 / 42.54 |
+| Net Score / Quant Composite | -17.29 / 41.35 |
 | Market Cap | $73.86B (Sweet Spot $2B-$80B: Yes) |
 | Price | 232.74 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.442 / 0.569 |
+| Bull / Bear Edge | 0.391 / 0.539 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.2534 / 0.2737 / 0.926 |
-| Primary 0.45d Spread / OI / DTE | 46.15% / 854 / 37 |
-| 25d Skew Norm / 5d Delta | 0.1089 / 0.1198 |
-| 25d Call Wing (Spread / OI) | 48.78% / 1147.0 |
-| 25d Put Wing (Spread / OI) | 68.49% / 621.0 |
-| Risk Note |  | convexity_gate: spread 46.2% |
+| IV 45d / RV 20d / Vol Ratio | 0.2974 / 0.2797 / 1.063 |
+| Primary 0.45d Spread / OI / DTE | 31.29% / 1349 / 36 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 97.93% / 850.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 31.3% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 57, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (0.76%), GRID (0.37%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-09)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-10)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[EMR]], [[ROK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -26.19 | 61.52% | 2.98 | 0.7775 | 3.78% | 0.0023 | 0.0 |
+| 28.59 | 62.55% | 2.67 | 1.2424 | 3.85% | 0.186 | 0.0 |
 
 ### PRO Anomalies
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on HON surged to 175% of volume, well above its 20-day avg of 14%
+- **[medium] `sentiment_price_divergence`:** HON sentiment reads bullish (0.31) while the share price fell 2.4% on Dec 9
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on HON surged to 141% of volume, well above its 20-day avg of 14%
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on HON surged to 214% of volume, well above its 20-day avg of 14%
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on HON surged to 21% of volume, well above its 20-day avg of 13%
 <!-- STAGE5_END -->

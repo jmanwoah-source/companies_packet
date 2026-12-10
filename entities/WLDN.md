@@ -3,15 +3,15 @@ ticker: WLDN
 name: "Willdan Group, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 51.21
-quant_composite_score: 75.61
+net_score: 49.88
+quant_composite_score: 74.94
 market_cap: 1133211834.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: c907f8a3904cf322066f62648c69ce0814d36e5a88923e9e41d3d397e1cdd027
+wiki_state_hash: d3ed01a9eeca58aa11e99d149936804fc0683a201dc50f5b63240520776683c1
 ---
 
 # Willdan Group, Inc. (WLDN)
@@ -32,24 +32,24 @@ wiki_state_hash: c907f8a3904cf322066f62648c69ce0814d36e5a88923e9e41d3d397e1cdd02
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 51.21 / 75.61 |
+| Net Score / Quant Composite | 49.88 / 74.94 |
 | Market Cap | $1.13B (Sweet Spot $2B-$80B: No) |
 | Price | 73.94 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.551 / 0.070 |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.503 / 0.037 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4944 / 0.4213 / 1.173 |
-| Primary 0.45d Spread / OI / DTE | 132.20% / 45 / 37 |
-| 25d Skew Norm / 5d Delta | 0.1715 / N/A |
-| 25d Call Wing (Spread / OI) | 189.74% / 7.0 |
-| 25d Put Wing (Spread / OI) | 92.54% / 2.0 |
-| Risk Note |  | convexity_gate: spread 132.2%; OI 45 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5567 / 0.4049 / 1.375 |
+| Primary 0.45d Spread / OI / DTE | 85.71% / 18 / 36 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 85.7%; OI 18 < 100 |
 
 ## Catalyst & Constituent ETFs
 

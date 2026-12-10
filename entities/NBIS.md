@@ -3,8 +3,8 @@ ticker: NBIS
 name: "Nebius Group N.V."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 64.73
-quant_composite_score: 82.36
+net_score: 51.84
+quant_composite_score: 75.92
 market_cap: 24396000000.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 31.91
-s5_sv_pct: 38.6
-s5_dtc: 1.72
-s5_pc_vol: 1.36
-s5_em_5d_pct: 15.94
-s5_div: 0.124
+s5_d30: -59.57
+s5_sv_pct: 51.49
+s5_dtc: 1.67
+s5_pc_vol: 0.499
+s5_em_5d_pct: 16.01
+s5_div: 0.192
 s5_wc_mat: null
-s5_updated: "2026-12-09"
+s5_updated: "2026-12-10"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -32,7 +32,7 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: b71caf42c394ef3925cf71c7d5d0318457a035f8931b7ccb4e8d8e4152309748
+wiki_state_hash: fe4597041daf0ed390aea7d5b1376d1bb796b5c2aaa2b91dfbdd116e4ef544f3
 ---
 
 # Nebius Group N.V. (NBIS)
@@ -43,23 +43,23 @@ wiki_state_hash: b71caf42c394ef3925cf71c7d5d0318457a035f8931b7ccb4e8d8e415230974
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 64.73 / 82.36 |
+| Net Score / Quant Composite | 51.84 / 75.92 |
 | Market Cap | $24.40B (Sweet Spot $2B-$80B: Yes) |
 | Price | 101.65 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.901 / 0.246 |
+| Bull / Bear Edge | 0.757 / 0.270 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.1051 / 1.6404 / 0.674 |
-| Primary 0.45d Spread / OI / DTE | 6.76% / 2541 / 37 |
-| 25d Skew Norm / 5d Delta | 0.0889 / -0.0176 |
-| 25d Call Wing (Spread / OI) | 3.85% / 2709.0 |
-| 25d Put Wing (Spread / OI) | 4.71% / 9166.0 |
+| IV 45d / RV 20d / Vol Ratio | 1.1406 / 1.6725 / 0.682 |
+| Primary 0.45d Spread / OI / DTE | 5.93% / 6211 / 36 |
+| 25d Skew Norm / 5d Delta | 0.0790 / -0.0275 |
+| 25d Call Wing (Spread / OI) | 4.55% / 3403.0 |
+| 25d Put Wing (Spread / OI) | 8.91% / 12943.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,16 +67,16 @@ wiki_state_hash: b71caf42c394ef3925cf71c7d5d0318457a035f8931b7ccb4e8d8e415230974
 - Constituent ETFs: QTUM (0.71%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-09)
+## Stage 5: Live Signal Telemetry (2026-12-10)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CRWV]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 31.91 | 38.6% | 1.72 | 1.3597 | 15.94% | 0.1241 | None |
+| -59.57 | 51.49% | 1.67 | 0.4986 | 16.01% | 0.1922 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $226.62 was 144% above NBIS's recorded price of $92.54 (21 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on NBIS surged to 62% of volume, well above its 20-day avg of 19%
-- **[high] `options_pc_ratio_extreme`:** NBIS put/call volume ratio reached the 100th percentile of its 1-year range (1.36): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $224.95 was 124% above NBIS's recorded price of $100.11 (22 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on NBIS surged to 60% of volume, well above its 20-day avg of 19%
+- **[medium] `sentiment_price_divergence`:** NBIS sentiment reads bullish (0.33) while the share price fell 3.0% on Dec 9
 <!-- STAGE5_END -->

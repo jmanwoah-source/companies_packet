@@ -3,26 +3,26 @@ ticker: OKLO
 name: "Oklo Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 60.35
-quant_composite_score: 80.17
+net_score: 52.72
+quant_composite_score: 76.36
 market_cap: 3858922358.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
-short_wing_warning: "OK"
+liquidity_tier: "NORMAL"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.14
-s5_sv_pct: 36.15
-s5_dtc: 3.05
-s5_pc_vol: 0.263
-s5_em_5d_pct: 13.26
-s5_div: 0.136
+s5_d30: -43.26
+s5_sv_pct: 35.17
+s5_dtc: 4.32
+s5_pc_vol: 0.312
+s5_em_5d_pct: 13.2
+s5_div: 0.097
 s5_wc_mat: 0.727
-s5_updated: "2026-12-09"
+s5_updated: "2026-12-10"
 tags:
 - pillar/energy_materials
 - etf/ura
@@ -30,10 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/tight
+- liquidity/normal
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: bbfe3534f7fb2e8008f718acb73daf8f7d6f125e0606f61cb76f7c54b8c4432c
+wiki_state_hash: 6d23150c234238e56063fd018a9f7d8a1b1afdfa69bb298bb691e2cd148cd10a
 ---
 
 # Oklo Inc. (OKLO)
@@ -44,23 +44,23 @@ wiki_state_hash: bbfe3534f7fb2e8008f718acb73daf8f7d6f125e0606f61cb76f7c54b8c4432
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 60.35 / 80.17 |
+| Net Score / Quant Composite | 52.72 / 76.36 |
 | Market Cap | $3.86B (Sweet Spot $2B-$80B: Yes) |
 | Price | 19.76 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.760 / 0.166 |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.672 / 0.173 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.9277 / 0.8470 / 1.095 |
-| Primary 0.45d Spread / OI / DTE | 4.44% / 3085 / 37 |
-| 25d Skew Norm / 5d Delta | 0.0573 / 0.0342 |
-| 25d Call Wing (Spread / OI) | 6.37% / 6576.0 |
-| 25d Put Wing (Spread / OI) | 16.67% / 1673.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.9257 / 0.8421 / 1.099 |
+| Primary 0.45d Spread / OI / DTE | 9.15% / 2514 / 36 |
+| 25d Skew Norm / 5d Delta | 0.0796 / 0.0565 |
+| 25d Call Wing (Spread / OI) | 28.92% / 3160.0 |
+| 25d Put Wing (Spread / OI) | 10.67% / 4363.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -78,18 +78,18 @@ wiki_state_hash: bbfe3534f7fb2e8008f718acb73daf8f7d6f125e0606f61cb76f7c54b8c4432
 | Tribunal Summary | Strong balance sheet (AltmanZ 20.76) and clear path to commercialization (Groves-1 op, fuel control). However, zero revenue history and extreme options skew (99th percentile) suggest high volatility risk for a 30-60 DTE call. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-09)
+## Stage 5: Live Signal Telemetry (2026-12-10)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[SMR]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.14 | 36.15% | 3.05 | 0.2632 | 13.26% | 0.1363 | 0.727 |
+| -43.26 | 35.17% | 4.32 | 0.312 | 13.2% | 0.0969 | 0.727 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $55.43 was 190% above OKLO's recorded price of $19.08 (21 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on OKLO surged to 72% of volume, well above its 20-day avg of 18%
-- **[medium] `price_sentiment_divergence`:** OKLO price up 3.0% with significantly lower volume (0 vs 8.46M average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $50.59 was 156% above OKLO's recorded price of $19.70 (22 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on OKLO surged to 91% of volume, well above its 20-day avg of 18%
+- **[medium] `sentiment_price_divergence`:** OKLO sentiment reads bullish (0.33) while the share price fell 2.6% on Dec 9
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-06, mat=0.727)
 - [MODIFIED] There are numerous factors that affect our business and operating results, many of which are beyond our control. Except as provided below, there are no material changes to the risk factors previously 

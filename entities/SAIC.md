@@ -3,8 +3,8 @@ ticker: SAIC
 name: "Science Applications International Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 88.88
-quant_composite_score: 94.44
+net_score: 83.71
+quant_composite_score: 91.85
 market_cap: 7108765792.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: f99f8f97833a90dc5276f3fe32f7c1dc437e80d8bee61ba2f92800240892cc8a
+wiki_state_hash: 59c7d55f6ea682ad6029205bada0ca7d76accdf2db5224fe990f6f4b778d1136
 ---
 
 # Science Applications International Corporation (SAIC)
@@ -33,28 +33,28 @@ wiki_state_hash: f99f8f97833a90dc5276f3fe32f7c1dc437e80d8bee61ba2f92800240892cc8
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 88.88 / 94.44 |
+| Net Score / Quant Composite | 83.71 / 91.85 |
 | Market Cap | $7.11B (Sweet Spot $2B-$80B: Yes) |
 | Price | 169.67 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.263 / 0.059 |
+| Bull / Bear Edge | 1.091 / 0.062 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3696 / 0.4916 / 0.752 |
-| Primary 0.45d Spread / OI / DTE | 45.93% / 5 / 37 |
-| 25d Skew Norm / 5d Delta | 0.0376 / N/A |
-| 25d Call Wing (Spread / OI) | 87.02% / 15.0 |
-| 25d Put Wing (Spread / OI) | 108.26% / 0.0 |
-| Risk Note |  | convexity_gate: spread 45.9%; OI 5 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3743 / 0.5048 / 0.742 |
+| Primary 0.45d Spread / OI / DTE | 73.68% / 13 / 36 |
+| 25d Skew Norm / 5d Delta | 0.0807 / N/A |
+| 25d Call Wing (Spread / OI) | 140.43% / 8.0 |
+| 25d Put Wing (Spread / OI) | 112.06% / 3.0 |
+| Risk Note |  | convexity_gate: spread 73.7%; OI 13 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: -6, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-03 (days: -7, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: JEDI (1.55%)
 
 ## Adversarial Red Team

@@ -3,35 +3,37 @@ ticker: FPS
 name: "Forgent Power Solutions, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 30.06
-quant_composite_score: 65.03
+net_score: 18.42
+quant_composite_score: 59.21
 market_cap: 6012143490.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 8.12
-s5_sv_pct: 38.18
-s5_dtc: 1.38
-s5_pc_vol: 1.171
-s5_em_5d_pct: 12.51
-s5_div: 0.165
+s5_d30: -2.84
+s5_sv_pct: 38.75
+s5_dtc: 2.01
+s5_pc_vol: 0.07
+s5_em_5d_pct: 12.99
+s5_div: 0.264
 s5_wc_mat: null
-s5_updated: "2026-12-09"
+s5_updated: "2026-12-10"
 tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - signal/retail_crowded
-wiki_state_hash: 12fa41c5c2c2a7e56640811dd0250ef377dca5cdefe35b495bafa49832f18823
+- signal/sympathy_lag
+wiki_state_hash: da2da3383ec1e3b457baf9a9de4eeba4a69a21a8a78094785e963accd93920d5
 ---
 
 # Forgent Power Solutions, Inc. (FPS)
@@ -42,24 +44,23 @@ wiki_state_hash: 12fa41c5c2c2a7e56640811dd0250ef377dca5cdefe35b495bafa49832f1882
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 30.06 / 65.03 |
+| Net Score / Quant Composite | 18.42 / 59.21 |
 | Market Cap | $6.01B (Sweet Spot $2B-$80B: Yes) |
 | Price | 21.90 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.728 / 0.464 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.643 / 0.485 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8501 / 1.2519 / 0.679 |
-| Primary 0.45d Spread / OI / DTE | 38.71% / 3259 / 37 |
-| 25d Skew Norm / 5d Delta | 0.0423 / -0.0241 |
-| 25d Call Wing (Spread / OI) | 31.58% / 608.0 |
-| 25d Put Wing (Spread / OI) | 30.77% / 6232.0 |
-| Risk Note |  | convexity_gate: spread 38.7% |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8967 / 1.2776 / 0.702 |
+| Primary 0.45d Spread / OI / DTE | 16.67% / 484 / 36 |
+| 25d Skew Norm / 5d Delta | 0.0282 / -0.0382 |
+| 25d Call Wing (Spread / OI) | 66.67% / 613.0 |
+| 25d Put Wing (Spread / OI) | 22.22% / 378.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -77,16 +78,17 @@ wiki_state_hash: 12fa41c5c2c2a7e56640811dd0250ef377dca5cdefe35b495bafa49832f1882
 | Tribunal Summary | The long thesis relies on a narrative of AI-driven demand, but the financial signals reveal a company in distress. A 31.88% year-over-year increase in share count is a massive dilution event that erodes equity value, while the -100% quarter-over-quarter change in deferred revenue suggests a complete collapse in future revenue visibility or a significant accounting restatement. Although backlog grew 256%, the lack of evidence for inventory management combined with the extreme dilution and revenue recognition red flags creates a high probability of structural failure. The 'fortress' financial me |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-09)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-10)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[HUBB]], [[NVT]], [[VRT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 8.12 | 38.18% | 1.38 | 1.1715 | 12.51% | 0.1648 | None |
+| -2.84 | 38.75% | 2.01 | 0.0698 | 12.99% | 0.2638 | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[HUBB]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $38.77 was 87% above FPS's recorded price of $20.71 (13 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on FPS surged to 139% of volume, well above its 20-day avg of 15%
-- **[medium] `short_interest_spike`:** Short interest in FPS rose 27% to 17.52M shares (9.2% of float, ~1.4 days to cover)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $38.77 was 71% above FPS's recorded price of $22.55 (13 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on FPS surged to 157% of volume, well above its 20-day avg of 16%
+- **[medium] `sentiment_price_divergence`:** FPS sentiment reads bullish (0.50) while the share price fell 1.1% on Dec 9
 <!-- STAGE5_END -->

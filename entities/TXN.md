@@ -3,26 +3,26 @@ ticker: TXN
 name: "Texas Instruments Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -0.08
-quant_composite_score: 49.96
+net_score: -11.49
+quant_composite_score: 44.26
 market_cap: 257856756300.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "TIGHT"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -32.85
-s5_sv_pct: 52.48
-s5_dtc: 2.65
-s5_pc_vol: 0.996
-s5_em_5d_pct: 6.39
-s5_div: 0.04
+s5_d30: -2.05
+s5_sv_pct: 51.57
+s5_dtc: 2.66
+s5_pc_vol: 0.86
+s5_em_5d_pct: 6.6
+s5_div: -0.065
 s5_wc_mat: 0.0
-s5_updated: "2026-12-09"
+s5_updated: "2026-12-10"
 tags:
 - pillar/semi_subsystems
 - etf/grid
@@ -32,9 +32,10 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
+- liquidity/tight
+- signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 2f5bea1ec267467e14b0d5fa9cf9f1e1aa908f6744d373a32b610872ef459eda
+wiki_state_hash: d604b326a2bb2bfb07377290c9f48f8d4629338057a5526be781d0d00dbd0315
 ---
 
 # Texas Instruments Incorporated (TXN)
@@ -45,27 +46,27 @@ wiki_state_hash: 2f5bea1ec267467e14b0d5fa9cf9f1e1aa908f6744d373a32b610872ef459ed
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -0.08 / 49.96 |
+| Net Score / Quant Composite | -11.49 / 44.26 |
 | Market Cap | $257.86B (Sweet Spot $2B-$80B: No) |
 | Price | 282.19 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.562 / 0.562 |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.435 / 0.533 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4621 / 0.7660 / 0.603 |
-| Primary 0.45d Spread / OI / DTE | 15.17% / 507 / 37 |
-| 25d Skew Norm / 5d Delta | 0.1647 / 0.1089 |
-| 25d Call Wing (Spread / OI) | 9.52% / 1153.0 |
-| 25d Put Wing (Spread / OI) | 24.39% / 1845.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.4944 / 0.7725 / 0.640 |
+| Primary 0.45d Spread / OI / DTE | 7.93% / 283 / 36 |
+| 25d Skew Norm / 5d Delta | 0.1218 / 0.0660 |
+| 25d Call Wing (Spread / OI) | 13.77% / 1037.0 |
+| 25d Put Wing (Spread / OI) | 18.54% / 1206.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 48, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-26 (days: 47, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (6.23%), XSD (3.19%), QTUM (1.37%), GRID (1.24%)
 
 ## Adversarial Red Team
@@ -80,17 +81,17 @@ wiki_state_hash: 2f5bea1ec267467e14b0d5fa9cf9f1e1aa908f6744d373a32b610872ef459ed
 | Tribunal Summary | Texas Instruments presents a fortress balance sheet with a high Altman Z-score and negligible dilution, making a fundamental collapse unlikely in the near term. However, the long thesis is vulnerable to the cyclical nature of the industrial semiconductor market, where any macroeconomic contraction could lead to sharp inventory destocking by customers. The lack of specific customer concentration data in the provided slice prevents identifying a single point of failure, but the broad exposure to industrial end-markets means the company is a beta play on global manufacturing health. The bear case |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-09)
+## Stage 5: Live Signal Telemetry (2026-12-10)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ADI]], [[MCHP]], [[MPWR]], [[NXPI]], [[QCOM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -32.85 | 52.48% | 2.65 | 0.9962 | 6.39% | 0.04 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[MCHP]], [[QCOM]]
+| -2.05 | 51.57% | 2.66 | 0.86 | 6.6% | -0.0645 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[QCOM]], [[STM]]
 
 ### PRO Anomalies
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on TXN surged to 144% of volume, well above its 20-day avg of 14%
-- **[medium] `short_interest_spike`:** Short interest in TXN rose 36% to 24.90M shares (2.8% of float, ~2.7 days to cover)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on TXN surged to 109% of volume, well above its 20-day avg of 14%
+- **[medium] `trending_stock_bearish`:** TXN is trending bearish with a -4.1% price move and negative sentiment shift
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on TXN surged to 70% of volume, well above its 20-day avg of 14%
+- **[medium] `sentiment_price_divergence`:** TXN sentiment reads bullish (0.69) while the share price fell 2.1% on Dec 9
 <!-- STAGE5_END -->

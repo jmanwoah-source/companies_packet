@@ -3,8 +3,8 @@ ticker: ESLT
 name: "Elbit Systems Ltd."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -2.48
-quant_composite_score: 48.76
+net_score: -12.65
+quant_composite_score: 43.67
 market_cap: 34400728413.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 988bcba233d7a49579b8398984c4ac621b298d1ac6086afb83b0389b94401b0d
+wiki_state_hash: 5d924f5bee7cb41482ca3051d6b2ff53da93d1d6b627aa2b5b485b07ec4ee335
 ---
 
 # Elbit Systems Ltd. (ESLT)
@@ -33,24 +33,24 @@ wiki_state_hash: 988bcba233d7a49579b8398984c4ac621b298d1ac6086afb83b0389b94401b0
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -2.48 / 48.76 |
+| Net Score / Quant Composite | -12.65 / 43.67 |
 | Market Cap | $34.40B (Sweet Spot $2B-$80B: Yes) |
 | Price | 733.77 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.569 / 0.590 |
+| Bull / Bear Edge | 0.510 / 0.618 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3420 / 0.4224 / 0.810 |
-| Primary 0.45d Spread / OI / DTE | 27.07% / 2 / 37 |
-| 25d Skew Norm / 5d Delta | 0.1117 / N/A |
-| 25d Call Wing (Spread / OI) | 69.16% / 0.0 |
-| 25d Put Wing (Spread / OI) | 71.70% / 1.0 |
-| Risk Note |  | convexity_gate: spread 27.1%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3357 / 0.4194 / 0.800 |
+| Primary 0.45d Spread / OI / DTE | 27.11% / 4 / 36 |
+| 25d Skew Norm / 5d Delta | 0.1126 / N/A |
+| 25d Call Wing (Spread / OI) | 66.67% / 0.0 |
+| 25d Put Wing (Spread / OI) | 62.55% / 0.0 |
+| Risk Note |  | convexity_gate: spread 27.1%; OI 4 < 100 |
 
 ## Catalyst & Constituent ETFs
 

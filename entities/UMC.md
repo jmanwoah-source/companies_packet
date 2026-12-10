@@ -3,8 +3,8 @@ ticker: UMC
 name: "United Microelectronics Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -87.69
-quant_composite_score: 6.16
+net_score: -87.56
+quant_composite_score: 6.22
 market_cap: 34521913474.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,22 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -6.05
-s5_sv_pct: 48.52
-s5_dtc: 2.12
-s5_pc_vol: 0.049
-s5_em_5d_pct: 7.97
-s5_div: 0.023
+s5_d30: -22.65
+s5_sv_pct: 49.77
+s5_dtc: 2.64
+s5_pc_vol: 0.089
+s5_em_5d_pct: 9.55
+s5_div: -0.015
 s5_wc_mat: null
-s5_updated: "2026-12-09"
+s5_updated: "2026-12-10"
 tags:
 - pillar/semi_subsystems
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- signal/sympathy_lag
-wiki_state_hash: 748b792ccb716a807e70772a7688374c4d77f3d66bae590b993dd7d8831b0f1e
+wiki_state_hash: 98bc5cc46cb5c02638791844ea52ea157879f769701b642dcec1640ac26bd778
 ---
 
 # United Microelectronics Corporation (UMC)
@@ -41,42 +40,41 @@ wiki_state_hash: 748b792ccb716a807e70772a7688374c4d77f3d66bae590b993dd7d8831b0f1
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -87.69 / 6.16 |
+| Net Score / Quant Composite | -87.56 / 6.22 |
 | Market Cap | $34.52B (Sweet Spot $2B-$80B: Yes) |
 | Price | 13.84 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.061 / 1.219 |
+| Bull / Bear Edge | 0.065 / 1.218 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6254 / 0.9786 / 0.639 |
-| Primary 0.45d Spread / OI / DTE | 70.27% / 398 / 37 |
-| 25d Skew Norm / 5d Delta | 0.1861 / N/A |
-| 25d Call Wing (Spread / OI) | 76.92% / 1568.0 |
-| 25d Put Wing (Spread / OI) | 47.62% / 911.0 |
-| Risk Note |  | convexity_gate: spread 70.3% |
+| IV 45d / RV 20d / Vol Ratio | 0.6413 / 0.9817 / 0.653 |
+| Primary 0.45d Spread / OI / DTE | 22.22% / 448 / 36 |
+| 25d Skew Norm / 5d Delta | 0.1074 / N/A |
+| 25d Call Wing (Spread / OI) | 13.33% / 6699.0 |
+| 25d Put Wing (Spread / OI) | 40.00% / 909.0 |
+| Risk Note |  | convexity_gate: spread 22.2% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 49, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 48, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-09)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-10)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[GFS]], [[TSEM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -6.05 | 48.52% | 2.12 | 0.0494 | 7.97% | 0.0234 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[TSEM]]
+| -22.65 | 49.77% | 2.64 | 0.0891 | 9.55% | -0.0155 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $16.90 was 26% above UMC's recorded price of $13.34 (5 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on UMC surged to 58% of volume, well above its 20-day avg of 13%
-- **[medium] `volume_drop_anomaly`:** UMC shows unusual volume drop: 6.76M vs 14.98M average (0.5x normal), indicating decreased interest or consolidation phase
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on UMC surged to 67% of volume, well above its 20-day avg of 13%
+- **[medium] `short_interest_spike`:** Short interest in UMC rose 33% to 44.61M shares (~2.6 days to cover)
+- **[medium] `price_sentiment_divergence`:** UMC price up 2.2% with lower than average volume (10.16M vs 15.15M average, 0.7x), weak move that may not be sustainable
 <!-- STAGE5_END -->

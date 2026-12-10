@@ -3,36 +3,37 @@ ticker: EMR
 name: "Emerson Electric Co."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -30.28
-quant_composite_score: 34.86
+net_score: -32.09
+quant_composite_score: 33.96
 market_cap: 91605228000.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "APPROVED"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.72
-s5_sv_pct: 36.57
-s5_dtc: 3.32
-s5_pc_vol: 0.296
-s5_em_5d_pct: 4.54
-s5_div: -0.044
+s5_d30: 10.2
+s5_sv_pct: 36.19
+s5_dtc: 3.77
+s5_pc_vol: 0.545
+s5_em_5d_pct: 4.81
+s5_div: -0.084
 s5_wc_mat: 0.123
-s5_updated: "2026-12-09"
+s5_updated: "2026-12-10"
 tags:
 - pillar/energy_materials
 - etf/grid
 - etf/robo
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 40724822b74bf20e31d6caf9f112e978a1c74abdec1e5e1e8ba980e31947a549
+wiki_state_hash: 05a731addc92941e5ea0f021a2238f647baf311985e483114d6e95067bfe6ce2
 ---
 
 # Emerson Electric Co. (EMR)
@@ -43,42 +44,41 @@ wiki_state_hash: 40724822b74bf20e31d6caf9f112e978a1c74abdec1e5e1e8ba980e31947a54
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -30.28 / 34.86 |
+| Net Score / Quant Composite | -32.09 / 33.96 |
 | Market Cap | $91.61B (Sweet Spot $2B-$80B: No) |
 | Price | 166.98 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.466 / 0.732 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.359 / 0.642 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3226 / 0.3790 / 0.851 |
-| Primary 0.45d Spread / OI / DTE | 23.08% / 2785 / 37 |
-| 25d Skew Norm / 5d Delta | 0.1007 / 0.1737 |
-| 25d Call Wing (Spread / OI) | 40.00% / 1569.0 |
-| 25d Put Wing (Spread / OI) | 65.12% / 643.0 |
-| Risk Note |  | convexity_gate: spread 23.1% |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3644 / 0.3774 / 0.966 |
+| Primary 0.45d Spread / OI / DTE | 17.89% / 461 / 36 |
+| 25d Skew Norm / 5d Delta | 0.0807 / 0.1537 |
+| 25d Call Wing (Spread / OI) | 34.34% / 2789.0 |
+| 25d Put Wing (Spread / OI) | 59.15% / 453.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.81%), GRID (0.46%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-09)
+## Stage 5: Live Signal Telemetry (2026-12-10)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ETN]], [[HON]], [[ROK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.72 | 36.57% | 3.32 | 0.296 | 4.54% | -0.0436 | 0.123 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[ETN]]
+| 10.2 | 36.19% | 3.77 | 0.5453 | 4.81% | -0.0843 | 0.123 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[HON]]
 
 ### PRO Anomalies
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on EMR surged to 59% of volume, well above its 20-day avg of 17%
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on EMR surged to 102% of volume, well above its 20-day avg of 17%
-- **[medium] `sentiment_price_divergence`:** EMR sentiment reads bullish (0.38) while the share price fell 1.2% on Dec 7
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on EMR surged to 151% of volume, well above its 20-day avg of 16%
+- **[medium] `sentiment_price_divergence`:** EMR sentiment reads bullish (0.25) while the share price fell 2.7% on Dec 9
+- **[medium] `options_skew_extreme`:** EMR 25-delta skew flattened to the 4th percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
 <!-- STAGE5_END -->

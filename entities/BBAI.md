@@ -3,14 +3,14 @@ ticker: BBAI
 name: "BigBear.ai Holdings, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -56.48
-quant_composite_score: 21.76
+net_score: -63.82
+quant_composite_score: 18.09
 market_cap: 909828909.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -20,8 +20,9 @@ tags:
 - etf/shld
 - mcap/small
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: 1128dcc6d13b629b34015f2274d4a8c1afd26625273ab6c22689510493fda908
+- gate/approved
+- liquidity/thin_risk
+wiki_state_hash: 3522f683f1f622b2e18cbc36fc359f8ee7de23a0f9a3f1c80282f92a1ced32cd
 ---
 
 # BigBear.ai Holdings, Inc. (BBAI)
@@ -32,24 +33,23 @@ wiki_state_hash: 1128dcc6d13b629b34015f2274d4a8c1afd26625273ab6c22689510493fda90
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -56.48 / 21.76 |
+| Net Score / Quant Composite | -63.82 / 18.09 |
 | Market Cap | $909.8M (Sweet Spot $2B-$80B: No) |
 | Price | 1.89 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.251 / 0.795 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.191 / 0.833 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.8851 / 0.9396 / 0.942 |
-| Primary 0.45d Spread / OI / DTE | 30.77% / 11871 / 37 |
-| 25d Skew Norm / 5d Delta | -0.1717 / N/A |
-| 25d Call Wing (Spread / OI) | 40.00% / 12972.0 |
-| 25d Put Wing (Spread / OI) | 166.67% / 5537.0 |
-| Risk Note |  | convexity_gate: spread 30.8% |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.9694 / 0.9381 / 1.033 |
+| Primary 0.45d Spread / OI / DTE | 16.67% / 11881 / 36 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | 76.92% / 5543.0 |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,8 +3,8 @@ ticker: VMI
 name: "Valmont Industries, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 54.11
-quant_composite_score: 77.06
+net_score: 54.92
+quant_composite_score: 77.46
 market_cap: 8272656655.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: c812ed7e2e41fa80c07e85cb96856e14757da3113069e2e4cd0e71a50f34d280
+wiki_state_hash: e952e9d65e483395988e24688be3dee9dc8f33e0de43e849d3b9c7264002d42f
 ---
 
 # Valmont Industries, Inc. (VMI)
@@ -33,24 +33,24 @@ wiki_state_hash: c812ed7e2e41fa80c07e85cb96856e14757da3113069e2e4cd0e71a50f34d28
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 54.11 / 77.06 |
+| Net Score / Quant Composite | 54.92 / 77.46 |
 | Market Cap | $8.27B (Sweet Spot $2B-$80B: Yes) |
 | Price | 432.22 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.796 / 0.281 |
+| Bull / Bear Edge | 0.767 / 0.243 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3049 / 0.3904 / 0.781 |
-| Primary 0.45d Spread / OI / DTE | 50.98% / 0 / 37 |
-| 25d Skew Norm / 5d Delta | 0.2214 / N/A |
-| 25d Call Wing (Spread / OI) | 126.53% / 1.0 |
-| 25d Put Wing (Spread / OI) | 115.41% / 0.0 |
-| Risk Note |  | convexity_gate: spread 51.0%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3403 / 0.3919 / 0.868 |
+| Primary 0.45d Spread / OI / DTE | 57.71% / 0 / 36 |
+| 25d Skew Norm / 5d Delta | -0.0021 / N/A |
+| 25d Call Wing (Spread / OI) | 86.15% / 0.0 |
+| 25d Put Wing (Spread / OI) | 94.55% / 1.0 |
+| Risk Note |  | convexity_gate: spread 57.7%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

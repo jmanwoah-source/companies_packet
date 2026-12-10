@@ -3,26 +3,26 @@ ticker: IBM
 name: "International Business Machines Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -34.32
-quant_composite_score: 32.84
+net_score: -44.65
+quant_composite_score: 27.67
 market_cap: 255759141041.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
+liquidity_tier: "NORMAL"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 39.65
-s5_sv_pct: 67.42
-s5_dtc: 4.71
-s5_pc_vol: 0.332
+s5_action: "MONITOR"
+s5_d30: -2.42
+s5_sv_pct: 60.1
+s5_dtc: 3.44
+s5_pc_vol: 0.559
 s5_em_5d_pct: 5.36
-s5_div: -0.089
+s5_div: -0.092
 s5_wc_mat: 0.0
-s5_updated: "2026-12-09"
+s5_updated: "2026-12-10"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,10 +30,8 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
-- liquidity/tight
-- action/veto_squeeze
-- signal/squeeze_veto
-wiki_state_hash: e9da3e46e9c2f56d05fa9bad4518011c28796e32f1f8b0eaca3fa1655e3961f4
+- liquidity/normal
+wiki_state_hash: cf83f0351d7706afa8bde2d4d6b0bba0c1a666ab5360dc318d841aae680ca3a0
 ---
 
 # International Business Machines Corporation (IBM)
@@ -44,40 +42,40 @@ wiki_state_hash: e9da3e46e9c2f56d05fa9bad4518011c28796e32f1f8b0eaca3fa1655e3961f
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -34.32 / 32.84 |
+| Net Score / Quant Composite | -44.65 / 27.67 |
 | Market Cap | $255.76B (Sweet Spot $2B-$80B: No) |
 | Price | 270.61 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.444 / 0.748 |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.411 / 0.819 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3935 / 0.4864 / 0.809 |
-| Primary 0.45d Spread / OI / DTE | 5.66% / 2375 / 37 |
-| 25d Skew Norm / 5d Delta | -0.0363 / 0.0050 |
-| 25d Call Wing (Spread / OI) | 6.06% / 2883.0 |
-| 25d Put Wing (Spread / OI) | 17.51% / 712.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.3868 / 0.4889 / 0.791 |
+| Primary 0.45d Spread / OI / DTE | 9.20% / 3236 / 36 |
+| 25d Skew Norm / 5d Delta | 0.0204 / 0.0617 |
+| 25d Call Wing (Spread / OI) | 10.43% / 9275.0 |
+| 25d Put Wing (Spread / OI) | 13.79% / 3636.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 49, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 48, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.32%), GRID (1.19%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-09)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-10)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 39.65 | 67.42% | 4.71 | 0.3324 | 5.36% | -0.0895 | 0.0 |
+| -2.42 | 60.1% | 3.44 | 0.5594 | 5.36% | -0.0922 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** IBM sentiment reads bullish (0.63) while the share price fell 2.8% on Dec 9
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on IBM surged to 121% of volume, well above its 20-day avg of 17%
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on IBM surged to 195% of volume, well above its 20-day avg of 16%
-- **[medium] `price_sentiment_divergence`:** IBM price up 6.8% with significantly lower volume (0 vs 6.11M average, 0.0x), weak move that may not be sustainable
-- **[medium] `trending_stock_bullish`:** IBM is trending bullish with a 6.8% price move and positive sentiment shift
 <!-- STAGE5_END -->

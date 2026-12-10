@@ -3,12 +3,12 @@ ticker: GXO
 name: "GXO Logistics, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -15.8
-quant_composite_score: 42.1
+net_score: -27.79
+quant_composite_score: 36.1
 market_cap: 6747841628.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: d37164ea28d3835dd33186df3b7c327e7a8a61aa8625fb4f18c2726c30b4f24b
+wiki_state_hash: ae31b0792deb548a3f3bee08423a2bd637dcb87b24a3138b4a6c8d53b3e5cf6b
 ---
 
 # GXO Logistics, Inc. (GXO)
@@ -33,24 +33,24 @@ wiki_state_hash: d37164ea28d3835dd33186df3b7c327e7a8a61aa8625fb4f18c2726c30b4f24
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -15.80 / 42.10 |
+| Net Score / Quant Composite | -27.79 / 36.10 |
 | Market Cap | $6.75B (Sweet Spot $2B-$80B: Yes) |
 | Price | 59.70 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.520 / 0.655 |
+| Bull / Bear Edge | 0.353 / 0.596 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3178 / 0.3818 / 0.832 |
-| Primary 0.45d Spread / OI / DTE | 29.41% / 1435 / 37 |
-| 25d Skew Norm / 5d Delta | -0.0837 / N/A |
-| 25d Call Wing (Spread / OI) | 75.56% / 2926.0 |
-| 25d Put Wing (Spread / OI) | 76.92% / 163.0 |
-| Risk Note |  | convexity_gate: spread 29.4% |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3588 / 0.3775 / 0.951 |
+| Primary 0.45d Spread / OI / DTE | 48.78% / 2582 / 36 |
+| 25d Skew Norm / 5d Delta | 0.1201 / N/A |
+| 25d Call Wing (Spread / OI) | 42.11% / 1435.0 |
+| 25d Put Wing (Spread / OI) | 46.15% / 155.0 |
+| Risk Note |  | convexity_gate: spread 48.8% |
 
 ## Catalyst & Constituent ETFs
 

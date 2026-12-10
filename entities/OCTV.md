@@ -3,12 +3,12 @@ ticker: OCTV
 name: "Octave Intelligence plc"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 64.77
-quant_composite_score: 82.39
+net_score: 57.95
+quant_composite_score: 78.98
 market_cap: 6066693941.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -21,8 +21,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: 755ef4f6fe850a75d403539d2c172bb49c3a5e768eabf92b7204e8d17032adfe
+- gate/note_convexity
+wiki_state_hash: 66fdac81fa445b654109b5dba7b0c529a059307529495f48c78615734a52f698
 ---
 
 # Octave Intelligence plc (OCTV)
@@ -33,24 +33,24 @@ wiki_state_hash: 755ef4f6fe850a75d403539d2c172bb49c3a5e768eabf92b7204e8d17032adf
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 64.77 / 82.39 |
+| Net Score / Quant Composite | 57.95 / 78.98 |
 | Market Cap | $6.07B (Sweet Spot $2B-$80B: Yes) |
 | Price | 22.60 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.763 / 0.108 |
+| Bull / Bear Edge | 0.675 / 0.113 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.4036 / 0.4053 / 0.996 |
-| Primary 0.45d Spread / OI / DTE | 25.00% / 6 / 37 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 36 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 44.44% / 60.0 |
-| Risk Note |  | convexity_gate: spread 25.0%; OI 6 < 100 |
+| 25d Call Wing (Spread / OI) | 35.29% / 6.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 

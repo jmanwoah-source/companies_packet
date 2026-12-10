@@ -3,8 +3,8 @@ ticker: XPEV
 name: "XPeng Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: WATCHLIST
-net_score: -83.12
-quant_composite_score: 8.44
+net_score: -89.5
+quant_composite_score: 5.25
 market_cap: 7666559621.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -27.58
-s5_sv_pct: 56.7
-s5_dtc: 5.11
-s5_pc_vol: 0.287
-s5_em_5d_pct: 6.94
-s5_div: 0.271
+s5_action: "VETO_SQUEEZE"
+s5_d30: 2.25
+s5_sv_pct: 52.32
+s5_dtc: 4.09
+s5_pc_vol: 0.073
+s5_em_5d_pct: 6.74
+s5_div: 0.103
 s5_wc_mat: null
-s5_updated: "2026-12-09"
+s5_updated: "2026-12-10"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -30,7 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/watchlist
 - gate/note_low_liq
-wiki_state_hash: 27d08f2eccff85c2f90dcfae84602cb8790882e0f4a599963fd3cb3e1155070d
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: 5200374a4552e5fefb1194ce8f105ff240c9dd824e6002776d5e20a7092ee9ad
 ---
 
 # XPeng Inc. (XPEV)
@@ -41,24 +43,24 @@ wiki_state_hash: 27d08f2eccff85c2f90dcfae84602cb8790882e0f4a599963fd3cb3e1155070
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -83.12 / 8.44 |
+| Net Score / Quant Composite | -89.50 / 5.25 |
 | Market Cap | $7.67B (Sweet Spot $2B-$80B: Yes) |
 | Price | 8.07 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.151 / 1.165 |
+| Bull / Bear Edge | 0.053 / 1.282 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5114 / 0.7223 / 0.708 |
-| Primary 0.45d Spread / OI / DTE | 35.29% / 1188 / 37 |
-| 25d Skew Norm / 5d Delta | -0.0323 / -0.0490 |
-| 25d Call Wing (Spread / OI) | 23.26% / 6396.0 |
-| 25d Put Wing (Spread / OI) | 187.10% / 4687.0 |
-| Risk Note |  | convexity_gate: spread 35.3% |
+| IV 45d / RV 20d / Vol Ratio | 0.5526 / 0.7231 / 0.764 |
+| Primary 0.45d Spread / OI / DTE | 23.81% / 6275 / 36 |
+| 25d Skew Norm / 5d Delta | 0.0588 / 0.0421 |
+| 25d Call Wing (Spread / OI) | 34.48% / 9542.0 |
+| 25d Put Wing (Spread / OI) | 84.85% / 5841.0 |
+| Risk Note |  | convexity_gate: spread 23.8% |
 
 ## Catalyst & Constituent ETFs
 
@@ -76,18 +78,18 @@ wiki_state_hash: 27d08f2eccff85c2f90dcfae84602cb8790882e0f4a599963fd3cb3e1155070
 | Tribunal Summary | AltmanZ 0.47 and PiotroskiF 2 confirm distress. Short volume spike (164%) and price decline contradict bullish sentiment. Management highlights margin improvement but lacks fortress liquidity. No major buyout or turnaround inflection detected. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-09)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-10)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -27.58 | 56.7% | 5.11 | 0.287 | 6.94% | 0.2712 | None |
+| 2.25 | 52.32% | 4.09 | 0.0731 | 6.74% | 0.1032 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $15.48 was 94% above XPEV's recorded price of $7.97 (25 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $15.47 was 94% above XPEV's recorded price of $7.97 (25 analysts)
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on XPEV surged to 33% of volume, well above its 20-day avg of 21%
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on XPEV surged to 164% of volume, well above its 20-day avg of 20%
-- **[medium] `sentiment_price_divergence`:** XPEV sentiment reads bullish (0.44) while the share price fell 1.6% on Dec 7
 
 ### Active Narratives
 - Tesla Shareholder Meeting: Musk Eyes EU and China FSD Approval This Month, Floats a Cybercab Every 5 Seconds *(sent=0.1904761904761905)*

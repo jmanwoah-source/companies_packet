@@ -3,14 +3,14 @@ ticker: NNE
 name: "Nano Nuclear Energy Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 76.46
-quant_composite_score: 88.23
+net_score: 72.18
+quant_composite_score: 86.09
 market_cap: 462618961.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -20,8 +20,9 @@ tags:
 - etf/ura
 - mcap/small
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: d687df623fef4f1148bb82978ae64d0c798de2bc0cc0ad370e71771a7120fbee
+- gate/approved
+- liquidity/normal
+wiki_state_hash: 7cc1770002213321ff0b1fb0a750faf943b2521428eced3ce535ba9cecb7565b
 ---
 
 # Nano Nuclear Energy Inc. (NNE)
@@ -32,28 +33,27 @@ wiki_state_hash: d687df623fef4f1148bb82978ae64d0c798de2bc0cc0ad370e71771a7120fbe
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 76.46 / 88.23 |
+| Net Score / Quant Composite | 72.18 / 86.09 |
 | Market Cap | $462.6M (Sweet Spot $2B-$80B: No) |
 | Price | 8.57 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.932 / 0.076 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.854 / 0.080 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.9376 / 0.8855 / 1.059 |
-| Primary 0.45d Spread / OI / DTE | 37.50% / 224 / 37 |
-| 25d Skew Norm / 5d Delta | 0.0967 / 0.4409 |
-| 25d Call Wing (Spread / OI) | 80.00% / 1102.0 |
-| 25d Put Wing (Spread / OI) | 83.33% / 125.0 |
-| Risk Note |  | convexity_gate: spread 37.5% |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.9873 / 0.8693 / 1.136 |
+| Primary 0.45d Spread / OI / DTE | 9.52% / 233 / 36 |
+| 25d Skew Norm / 5d Delta | -0.0111 / 0.3331 |
+| 25d Call Wing (Spread / OI) | 66.67% / 43.0 |
+| 25d Put Wing (Spread / OI) | 120.00% / 10.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-30 (days: -9, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-11-30 (days: -10, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: URA (0.58%)
 
 ## Adversarial Red Team
