@@ -3,36 +3,35 @@ ticker: ETN
 name: "Eaton Corporation plc"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -62.79
-quant_composite_score: 18.6
+net_score: -55.45
+quant_composite_score: 22.27
 market_cap: 133170030000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
-short_wing_warning: "OK"
+liquidity_tier: "NORMAL"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -30.7
-s5_sv_pct: 41.73
+s5_d30: 2.9
+s5_sv_pct: 29.89
 s5_dtc: 2.67
-s5_pc_vol: 1.072
-s5_em_5d_pct: 6.39
-s5_div: -0.085
+s5_pc_vol: 1.537
+s5_em_5d_pct: 6.81
+s5_div: -0.121
 s5_wc_mat: 0.0
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
-- liquidity/tight
+- liquidity/normal
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 2822f15f2e08cf8ecbd961b53fa44812ab27917b69eda513f606550c21280ac8
+wiki_state_hash: 1af8468eb94e1993c08535716e31f5c1e22bbeab4fb85bff49f5948626fb5313
 ---
 
 # Eaton Corporation plc (ETN)
@@ -43,41 +42,40 @@ wiki_state_hash: 2822f15f2e08cf8ecbd961b53fa44812ab27917b69eda513f606550c21280ac
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -62.79 / 18.60 |
+| Net Score / Quant Composite | -55.45 / 22.27 |
 | Market Cap | $133.17B (Sweet Spot $2B-$80B: No) |
 | Price | 342.78 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.300 / 0.927 |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.319 / 0.850 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4759 / 0.5654 / 0.842 |
-| Primary 0.45d Spread / OI / DTE | 7.31% / 209 / 36 |
-| 25d Skew Norm / 5d Delta | 0.0828 / 0.0238 |
-| 25d Call Wing (Spread / OI) | 9.03% / 219.0 |
-| 25d Put Wing (Spread / OI) | 11.65% / 503.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.4685 / 0.5847 / 0.801 |
+| Primary 0.45d Spread / OI / DTE | 10.96% / 227 / 35 |
+| 25d Skew Norm / 5d Delta | 0.0835 / -0.0109 |
+| 25d Call Wing (Spread / OI) | 37.74% / 546.0 |
+| 25d Put Wing (Spread / OI) | 41.79% / 824.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 53, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (7.63%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-11)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[EMR]], [[HUBB]], [[ROK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -30.7 | 41.73% | 2.67 | 1.0721 | 6.39% | -0.0851 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[HUBB]]
+| 2.9 | 29.89% | 2.67 | 1.5368 | 6.81% | -0.1211 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `sentiment_price_divergence`:** ETN sentiment reads bullish (0.10) while the share price fell 3.7% on Dec 9
-- **[medium] `analyst_target_divergence`:** Analyst mean target $456.85 was 35% above ETN's recorded price of $336.56 (26 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on ETN surged to 207% of volume, well above its 20-day avg of 16%
+- **[medium] `analyst_target_divergence`:** Analyst mean target $456.85 was 42% above ETN's recorded price of $319.93 (26 analysts)
+- **[medium] `sentiment_price_divergence`:** ETN sentiment reads bullish (0.11) while the share price fell 4.9% on Dec 10
+- **[medium] `price_sentiment_divergence`:** ETN price down 4.9% with significantly lower volume (0 vs 2.86M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

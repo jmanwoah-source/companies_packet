@@ -3,8 +3,8 @@ ticker: HMDPF
 name: "Hammond Power Solutions Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -81.43
-quant_composite_score: 9.28
+net_score: -79.17
+quant_composite_score: 10.41
 market_cap: 1614069596.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 8c0528744993c05ba378b82db28ad39a660250fbb2d64e5c35c90b3685cb8c45
+wiki_state_hash: 34b8a57f6c0710e37ba428a97f4a4f96487442b04502a08c94e8954f183ac624
 ---
 
 # Hammond Power Solutions Inc. (HMDPF)
@@ -32,12 +32,12 @@ wiki_state_hash: 8c0528744993c05ba378b82db28ad39a660250fbb2d64e5c35c90b3685cb8c4
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -81.43 / 9.28 |
+| Net Score / Quant Composite | -79.17 / 10.41 |
 | Market Cap | $1.61B (Sweet Spot $2B-$80B: No) |
 | Price | 135.58 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.062 / 1.031 |
+| Bull / Bear Edge | 0.071 / 0.986 |
 
 ## 45-DTE Options Surface
 

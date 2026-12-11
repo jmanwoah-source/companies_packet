@@ -3,8 +3,8 @@ ticker: MYRG
 name: "MYR Group Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 55.71
-quant_composite_score: 77.85
+net_score: 63.96
+quant_composite_score: 81.98
 market_cap: 4579448400.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.01
-s5_sv_pct: 66.58
+s5_d30: -1.19
+s5_sv_pct: 56.78
 s5_dtc: 3.11
-s5_pc_vol: 3.333
-s5_em_5d_pct: 7.77
-s5_div: 0.8
+s5_pc_vol: 0.0
+s5_em_5d_pct: 7.97
+s5_div: 0.875
 s5_wc_mat: 0.0
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 3da35827806be27baae2ff4c192ee9ce457cacb225c7e94257c02dea172fe5ca
+wiki_state_hash: 92ba077273e055b050855c9b8c4e17507ab85c757be95000b29d4cdbaa75db76
 ---
 
 # MYR Group Inc. (MYRG)
@@ -42,24 +42,24 @@ wiki_state_hash: 3da35827806be27baae2ff4c192ee9ce457cacb225c7e94257c02dea172fe5c
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 55.71 / 77.85 |
+| Net Score / Quant Composite | 63.96 / 81.98 |
 | Market Cap | $4.58B (Sweet Spot $2B-$80B: Yes) |
 | Price | 294.12 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.750 / 0.216 |
+| Bull / Bear Edge | 0.850 / 0.206 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5921 / 0.6721 / 0.881 |
-| Primary 0.45d Spread / OI / DTE | 89.31% / 3 / 36 |
-| 25d Skew Norm / 5d Delta | 0.0730 / N/A |
-| 25d Call Wing (Spread / OI) | 133.60% / 7.0 |
-| 25d Put Wing (Spread / OI) | 140.20% / 1.0 |
-| Risk Note |  | convexity_gate: spread 89.3%; OI 3 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5434 / 0.7125 / 0.763 |
+| Primary 0.45d Spread / OI / DTE | 50.00% / 3 / 35 |
+| 25d Skew Norm / 5d Delta | 0.0832 / N/A |
+| 25d Call Wing (Spread / OI) | 118.73% / 8.0 |
+| 25d Put Wing (Spread / OI) | 84.39% / 5.0 |
+| Risk Note |  | convexity_gate: spread 50.0%; OI 3 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,16 +67,16 @@ wiki_state_hash: 3da35827806be27baae2ff4c192ee9ce457cacb225c7e94257c02dea172fe5c
 - Constituent ETFs: GRID (0.52%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
+## Stage 5: Live Signal Telemetry (2026-12-11)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MTZ]], [[PRIM]], [[PWR]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 66.58% | 3.11 | 3.3333 | 7.77% | 0.8 | 0.0 |
+| -1.19 | 56.78% | 3.11 | 0.0 | 7.97% | 0.875 | 0.0 |
 
 ### PRO Anomalies
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on MYRG surged to 231% of volume, well above its 20-day avg of 20%
+- **[medium] `analyst_target_divergence`:** Analyst mean target $357.00 was 32% above MYRG's recorded price of $269.25 (6 analysts)
 - **[medium] `short_interest_spike`:** Short interest in MYRG rose 20% to 792.11K shares (5.2% of float, ~3.1 days to cover)
-- **[medium] `price_sentiment_divergence`:** MYRG price up 4.6% with significantly lower volume (0 vs 242.38K average, 0.0x), weak move that may not be sustainable
+- **[medium] `price_sentiment_divergence`:** MYRG price down 6.7% with lower than average volume (166.57K vs 236.92K average, 0.7x), weak move that may not be sustainable
 <!-- STAGE5_END -->

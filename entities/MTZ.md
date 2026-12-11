@@ -3,8 +3,8 @@ ticker: MTZ
 name: "MasTec, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -46.25
-quant_composite_score: 26.87
+net_score: -42.93
+quant_composite_score: 28.54
 market_cap: 14540013885.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -19.08
-s5_sv_pct: 66.58
+s5_action: "VETO_SQUEEZE"
+s5_d30: 8.37
+s5_sv_pct: 54.06
 s5_dtc: 3.22
-s5_pc_vol: 0.596
-s5_em_5d_pct: 9.07
-s5_div: 0.519
+s5_pc_vol: 0.727
+s5_em_5d_pct: 9.69
+s5_div: 0.604
 s5_wc_mat: null
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,7 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 3d6378088ae502b613b163bf2421ad902bfb0625a5f5c93ce63a607005b2e45d
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: e944de1e2d7c8efc64210b42b93552833400924fcb0904fec5396f4c51e22c8a
 ---
 
 # MasTec, Inc. (MTZ)
@@ -41,24 +43,24 @@ wiki_state_hash: 3d6378088ae502b613b163bf2421ad902bfb0625a5f5c93ce63a607005b2e45
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -46.25 / 26.87 |
+| Net Score / Quant Composite | -42.93 / 28.54 |
 | Market Cap | $14.54B (Sweet Spot $2B-$80B: Yes) |
 | Price | 181.06 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.356 / 0.782 |
+| Bull / Bear Edge | 0.383 / 0.773 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6731 / 0.9345 / 0.720 |
-| Primary 0.45d Spread / OI / DTE | 23.92% / 82 / 36 |
-| 25d Skew Norm / 5d Delta | 0.1086 / N/A |
-| 25d Call Wing (Spread / OI) | 34.04% / 235.0 |
-| 25d Put Wing (Spread / OI) | 11.76% / 53.0 |
-| Risk Note |  | convexity_gate: spread 23.9%; OI 82 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6546 / 0.9548 / 0.686 |
+| Primary 0.45d Spread / OI / DTE | 19.64% / 82 / 35 |
+| 25d Skew Norm / 5d Delta | 0.0516 / N/A |
+| 25d Call Wing (Spread / OI) | 31.58% / 235.0 |
+| 25d Put Wing (Spread / OI) | 32.73% / 403.0 |
+| Risk Note |  | convexity_gate: spread 19.6%; OI 82 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -66,16 +68,16 @@ wiki_state_hash: 3d6378088ae502b613b163bf2421ad902bfb0625a5f5c93ce63a607005b2e45
 - Constituent ETFs: GRID (0.06%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-11)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[MYRG]], [[PRIM]], [[PWR]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -19.08 | 66.58% | 3.22 | 0.5961 | 9.07% | 0.5192 | None |
+| 8.37 | 54.06% | 3.22 | 0.7267 | 9.69% | 0.6042 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $297.83 was 66% above MTZ's recorded price of $178.84 (23 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on MTZ surged to 220% of volume, well above its 20-day avg of 23%
-- **[medium] `sentiment_price_divergence`:** MTZ sentiment reads bullish (0.33) while the share price fell 2.6% on Dec 9
+- **[medium] `analyst_target_divergence`:** Analyst mean target $294.65 was 77% above MTZ's recorded price of $165.69 (23 analysts)
+- **[medium] `price_sentiment_divergence`:** MTZ price down 7.4% with lower than average volume (1.07M vs 1.71M average, 0.6x), weak move that may not be sustainable
+- **[medium] `sentiment_price_divergence`:** MTZ sentiment reads bullish (0.33) while the share price fell 7.4% on Dec 9
 <!-- STAGE5_END -->

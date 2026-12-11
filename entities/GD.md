@@ -3,26 +3,26 @@ ticker: GD
 name: "General Dynamics Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 61.7
-quant_composite_score: 80.85
+net_score: 84.07
+quant_composite_score: 92.03
 market_cap: 101904172640.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "RICH_VOL"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -2.84
-s5_sv_pct: 45.78
+s5_action: "VETO_SQUEEZE"
+s5_d30: 13.83
+s5_sv_pct: 62.28
 s5_dtc: 2.55
-s5_pc_vol: 0.101
-s5_em_5d_pct: 2.89
-s5_div: -0.19
+s5_pc_vol: 1.25
+s5_em_5d_pct: 3.03
+s5_div: -0.367
 s5_wc_mat: 0.0
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/defense
 - etf/jedi
@@ -30,8 +30,9 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/note_low_liq
-- signal/sympathy_lag
-wiki_state_hash: 3e60817aa225f5f88f4d0a77229cdba0dfec604973ac8d403ecbcfc535ff4f30
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: 12d45935746033479b68a5a2cb44481617efea1c7a44f91da26504809d94f693
 ---
 
 # General Dynamics Corporation (GD)
@@ -42,54 +43,53 @@ wiki_state_hash: 3e60817aa225f5f88f4d0a77229cdba0dfec604973ac8d403ecbcfc535ff4f3
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 61.70 / 80.85 |
+| Net Score / Quant Composite | 84.07 / 92.03 |
 | Market Cap | $101.90B (Sweet Spot $2B-$80B: No) |
 | Price | 377.11 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.634 / 0.021 |
+| Bull / Bear Edge | 1.065 / 0.025 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.2355 / 0.1935 / 1.217 |
-| Primary 0.45d Spread / OI / DTE | 25.13% / 316 / 36 |
-| 25d Skew Norm / 5d Delta | -0.0102 / -0.0511 |
-| 25d Call Wing (Spread / OI) | 68.61% / 229.0 |
-| 25d Put Wing (Spread / OI) | 40.00% / 108.0 |
-| Risk Note |  | convexity_gate: spread 25.1% |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.2063 / 0.1954 / 1.056 |
+| Primary 0.45d Spread / OI / DTE | 57.36% / 317 / 35 |
+| 25d Skew Norm / 5d Delta | 0.0412 / -0.0796 |
+| 25d Call Wing (Spread / OI) | 40.00% / 285.0 |
+| 25d Put Wing (Spread / OI) | 86.01% / 128.0 |
+| Risk Note |  | convexity_gate: spread 57.4% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 48, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 47, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (7.73%), JEDI (0.68%)
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-12-05 / CALL |
-| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
-| 10-K Corpus / Degraded | 14264 chars / No |
-| Primary Risk | No bull traps found. Strong fundamentals, fortress balance sheet, and accelerating backlog conversion support CALL thesis. Thin short wing poses gamma risk but not fundamental risk. |
-| Tribunal Summary | CALL thesis is robust. Q3 beat, margin expansion, and strong defense demand (Marine/Aerospace) drive upside. Risks are limited to short squeeze volatility and potential FY27 budget delays, but current data supports bullish continuation. |
+| As-Of / Direction | 2026-12-11 / CALL |
+| Triage / Kill Risk / Score Adj | FAIL / 55% / -8.0 |
+| 10-K Corpus / Degraded | 14255 chars / No |
+| Primary Risk | Extreme short squeeze pressure (149% vol) and anomalous call skew (0.10 PC ratio) signal crowded long positioning vulnerable to reversal. |
+| Tribunal Summary | Despite strong Q3 earnings beat and raised guidance, the setup faces severe risk from extreme short volume (149% of avg) and put/call ratio at 1st percentile (0.10). This indicates a crowded long trade susceptible to sharp reversal, contradicting the bullish call thesis. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-11)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[HII]], [[LHX]], [[LMT]], [[NOC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -2.84 | 45.78% | 2.55 | 0.1005 | 2.89% | -0.1896 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[LHX]]
+| 13.83 | 62.28% | 2.55 | 1.25 | 3.03% | -0.3667 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** GD sentiment reads bullish (0.86) while the share price fell 0.6% on Dec 10
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on GD surged to 149% of volume, well above its 20-day avg of 17%
 - **[high] `options_pc_ratio_extreme`:** GD put/call volume ratio fell to the 1st percentile of its 1-year range (0.10): call activity is unusually dominant relative to this stock's own history.
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on GD surged to 136% of volume, well above its 20-day avg of 16%
 
 ### Active Narratives
 - General Dynamics Posts Q2 Earnings Beat, Revenue Increase *(sent=0.3888888888888889)*

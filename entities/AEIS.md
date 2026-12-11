@@ -3,8 +3,8 @@ ticker: AEIS
 name: "Advanced Energy Industries, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -7.02
-quant_composite_score: 46.49
+net_score: 3.87
+quant_composite_score: 51.93
 market_cap: 8972428485.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 5.4
-s5_sv_pct: 66.59
+s5_d30: 5.53
+s5_sv_pct: 48.25
 s5_dtc: 2.8
-s5_pc_vol: 0.022
-s5_em_5d_pct: 9.97
+s5_pc_vol: 0.41
+s5_em_5d_pct: 9.69
 s5_div: 0.006
 s5_wc_mat: 0.0
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: fbfdcd3179629d60d58c61ff3c467d3f914881297ca201a98603d81e907a0276
+wiki_state_hash: b3d86338c723fd7304c8c3970e5cf7d48e518a29202c1dcfd101ca69fcec8fce
 ---
 
 # Advanced Energy Industries, Inc. (AEIS)
@@ -42,24 +42,24 @@ wiki_state_hash: fbfdcd3179629d60d58c61ff3c467d3f914881297ca201a98603d81e907a027
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -7.02 / 46.49 |
+| Net Score / Quant Composite | 3.87 / 51.93 |
 | Market Cap | $8.97B (Sweet Spot $2B-$80B: Yes) |
 | Price | 221.64 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.506 / 0.566 |
+| Bull / Bear Edge | 0.574 / 0.541 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6842 / 0.8620 / 0.794 |
-| Primary 0.45d Spread / OI / DTE | 28.80% / 28 / 36 |
-| 25d Skew Norm / 5d Delta | 0.0778 / N/A |
-| 25d Call Wing (Spread / OI) | 62.77% / 32.0 |
-| 25d Put Wing (Spread / OI) | 46.58% / 31.0 |
-| Risk Note |  | convexity_gate: spread 28.8%; OI 28 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6620 / 0.8469 / 0.782 |
+| Primary 0.45d Spread / OI / DTE | 27.07% / 28 / 35 |
+| 25d Skew Norm / 5d Delta | 0.0789 / N/A |
+| 25d Call Wing (Spread / OI) | 84.88% / 51.0 |
+| 25d Put Wing (Spread / OI) | 56.55% / 23.0 |
+| Risk Note |  | convexity_gate: spread 27.1%; OI 28 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -78,16 +78,16 @@ wiki_state_hash: fbfdcd3179629d60d58c61ff3c467d3f914881297ca201a98603d81e907a027
 | Tribunal Summary | The bear case relies on the opacity of the customer base, as the sliced 10-K contains no Item 8 notes on major customers or concentration, forcing a default assumption of low concentration that may mask hidden dependencies. While the engine signals show a robust financial fortress with an Altman Z of 4.88 and positive gross margin momentum (+38.83 bps QoQ), the lack of backlog or deferred revenue growth evidence (only +6.43% QoQ) in the text prevents confirming the S-curve ramp narrative. The 4.76% YoY share count growth is manageable and not flagged as a dilution kill, but without visible RPO |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
+## Stage 5: Live Signal Telemetry (2026-12-11)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MKSI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.4 | 66.59% | 2.8 | 0.022 | 9.97% | 0.0065 | 0.0 |
+| 5.53 | 48.25% | 2.8 | 0.4101 | 9.69% | 0.0065 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `sentiment_price_divergence`:** AEIS sentiment reads bullish (0.50) while the share price fell 1.9% on Dec 9
-- **[medium] `analyst_target_divergence`:** Analyst mean target $380.67 was 80% above AEIS's recorded price of $210.93 (12 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on AEIS surged to 737% of volume, well above its 20-day avg of 20%
+- **[medium] `analyst_target_divergence`:** Analyst mean target $380.67 was 84% above AEIS's recorded price of $206.33 (12 analysts)
+- **[medium] `sentiment_price_divergence`:** AEIS sentiment reads bullish (0.67) while the share price fell 2.2% on Dec 10
+- **[medium] `price_sentiment_divergence`:** AEIS price down 2.2% with significantly lower volume (0 vs 592.76K average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

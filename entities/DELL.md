@@ -3,8 +3,8 @@ ticker: DELL
 name: "Dell Technologies Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 26.64
-quant_composite_score: 63.32
+net_score: 48.54
+quant_composite_score: 74.27
 market_cap: 225198513672.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -60.08
-s5_sv_pct: 40.54
+s5_d30: -13.28
+s5_sv_pct: 51.09
 s5_dtc: 1.0
-s5_pc_vol: 1.025
-s5_em_5d_pct: 10.58
-s5_div: -0.11
+s5_pc_vol: 1.018
+s5_em_5d_pct: 11.07
+s5_div: 0.058
 s5_wc_mat: 0.0
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
@@ -30,7 +30,8 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 92656eac1b473afdcaf3dc0aa55789d70c22cf6de2f4158a10d709992279cd8f
+- signal/sympathy_lag
+wiki_state_hash: 5668484691cd10dbd3fdf09f0d8cf8205e8c81f1cdeb52586dd03dcee0452531
 ---
 
 # Dell Technologies Inc. (DELL)
@@ -41,40 +42,41 @@ wiki_state_hash: 92656eac1b473afdcaf3dc0aa55789d70c22cf6de2f4158a10d709992279cd8
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 26.64 / 63.32 |
+| Net Score / Quant Composite | 48.54 / 74.27 |
 | Market Cap | $225.20B (Sweet Spot $2B-$80B: No) |
 | Price | 354.19 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.652 / 0.420 |
+| Bull / Bear Edge | 0.790 / 0.340 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7696 / 1.2106 / 0.636 |
-| Primary 0.45d Spread / OI / DTE | 7.92% / 3565 / 36 |
-| 25d Skew Norm / 5d Delta | 0.1080 / 0.0216 |
-| 25d Call Wing (Spread / OI) | 9.57% / 2229.0 |
-| 25d Put Wing (Spread / OI) | 8.75% / 1336.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7684 / 1.1660 / 0.659 |
+| Primary 0.45d Spread / OI / DTE | 4.80% / 556 / 35 |
+| 25d Skew Norm / 5d Delta | 0.1232 / -0.0218 |
+| 25d Call Wing (Spread / OI) | 6.94% / 758.0 |
+| 25d Put Wing (Spread / OI) | 7.41% / 1984.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-24 (days: -16, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-24 (days: -17, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-11)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[HPE]], [[NTAP]], [[SMCI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -60.08 | 40.54% | 1.0 | 1.0246 | 10.58% | -0.1104 | 0.0 |
+| -13.28 | 51.09% | 1.0 | 1.0183 | 11.07% | 0.0584 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[HPE]], [[P]], [[SMCI]]
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $477.24 was 44% above DELL's recorded price of $329.99 (25 analysts)
+- **[medium] `price_sentiment_divergence`:** DELL price down 6.8% with lower than average volume (6.33M vs 11.11M average, 0.6x), weak move that may not be sustainable
 - **[medium] `sentiment_price_divergence`:** DELL sentiment reads bullish (0.25) while the share price fell 4.1% on Dec 9
-- **[medium] `analyst_target_divergence`:** Analyst mean target $477.24 was 34% above DELL's recorded price of $354.01 (25 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on DELL surged to 68% of volume, well above its 20-day avg of 20%
 <!-- STAGE5_END -->

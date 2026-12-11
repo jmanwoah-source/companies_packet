@@ -3,8 +3,8 @@ ticker: ADSK
 name: "Autodesk, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -3.09
-quant_composite_score: 48.46
+net_score: 9.38
+quant_composite_score: 54.69
 market_cap: 50304800000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 5.53
-s5_sv_pct: 61.76
+s5_action: "VETO_SQUEEZE"
+s5_d30: 20.02
+s5_sv_pct: 67.7
 s5_dtc: 4.24
-s5_pc_vol: 2.316
-s5_em_5d_pct: 5.16
-s5_div: -0.28
+s5_pc_vol: 0.707
+s5_em_5d_pct: 5.23
+s5_div: -0.321
 s5_wc_mat: 0.0
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/ai_infra
 - etf/robo
@@ -30,8 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 73abda2276a2bb8450dbf439e957d07c23ee62c3885cb0a3e6b69ea56118813d
+wiki_state_hash: c812145144819e392fa61315b63b2f4d39b88249faaad7404deccdd1a98db519
 ---
 
 # Autodesk, Inc. (ADSK)
@@ -42,41 +44,41 @@ wiki_state_hash: 73abda2276a2bb8450dbf439e957d07c23ee62c3885cb0a3e6b69ea56118813
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -3.09 / 48.46 |
+| Net Score / Quant Composite | 9.38 / 54.69 |
 | Market Cap | $50.30B (Sweet Spot $2B-$80B: Yes) |
 | Price | 241.85 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.480 / 0.506 |
+| Bull / Bear Edge | 0.510 / 0.430 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3988 / 0.3917 / 1.018 |
-| Primary 0.45d Spread / OI / DTE | 38.04% / 209 / 36 |
-| 25d Skew Norm / 5d Delta | -0.0306 / 0.1838 |
-| 25d Call Wing (Spread / OI) | 56.60% / 941.0 |
-| 25d Put Wing (Spread / OI) | 33.85% / 284.0 |
-| Risk Note |  | convexity_gate: spread 38.0% |
+| IV 45d / RV 20d / Vol Ratio | 0.4442 / 0.4002 / 1.110 |
+| Primary 0.45d Spread / OI / DTE | 66.67% / 209 / 35 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | 117.81% / 281.0 |
+| Risk Note |  | convexity_gate: spread 66.7% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-24 (days: -16, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-24 (days: -17, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.26%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-11)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[PTC]], [[TRMB]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.53 | 61.76% | 4.24 | 2.3158 | 5.16% | -0.28 | 0.0 |
+| 20.02 | 67.7% | 4.24 | 0.7066 | 5.23% | -0.3212 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `sentiment_price_divergence`:** ADSK sentiment reads bullish (0.25) while the share price fell 2.6% on Dec 9
-- **[medium] `analyst_target_divergence`:** Analyst mean target $308.42 was 29% above ADSK's recorded price of $237.44 (34 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on ADSK surged to 211% of volume, well above its 20-day avg of 23%
+- **[medium] `analyst_target_divergence`:** Analyst mean target $308.42 was 33% above ADSK's recorded price of $230.95 (34 analysts)
+- **[medium] `sentiment_price_divergence`:** ADSK sentiment reads bullish (0.50) while the share price fell 2.7% on Dec 10
+- **[medium] `price_sentiment_divergence`:** ADSK price down 2.7% with lower than average volume (1.37M vs 2.00M average, 0.7x), weak move that may not be sustainable
 <!-- STAGE5_END -->

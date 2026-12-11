@@ -3,35 +3,35 @@ ticker: AAOI
 name: "Applied Optoelectronics, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 19.53
-quant_composite_score: 59.77
+net_score: 26.45
+quant_composite_score: 63.23
 market_cap: 3562749975.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.11
-s5_sv_pct: 38.62
+s5_d30: 30.13
+s5_sv_pct: 37.5
 s5_dtc: 1.47
-s5_pc_vol: 0.701
-s5_em_5d_pct: 16.22
-s5_div: 0.133
+s5_pc_vol: 0.688
+s5_em_5d_pct: 15.6
+s5_div: 0.207
 s5_wc_mat: 0.0
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/ai_infra
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/normal
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 0a781a3abee1fee8d729ec62971eb28c96273f370c54c523f8db59a055ced37c
+wiki_state_hash: f32721ec28ce817b869d9d3c61d0173ce2eef5cf4c1fea607a0516f8a132f8bc
 ---
 
 # Applied Optoelectronics, Inc. (AAOI)
@@ -42,23 +42,23 @@ wiki_state_hash: 0a781a3abee1fee8d729ec62971eb28c96273f370c54c523f8db59a055ced37
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 19.53 / 59.77 |
+| Net Score / Quant Composite | 26.45 / 63.23 |
 | Market Cap | $3.56B (Sweet Spot $2B-$80B: Yes) |
 | Price | 39.25 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.621 / 0.453 |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.663 / 0.433 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.1558 / 1.3784 / 0.839 |
-| Primary 0.45d Spread / OI / DTE | 9.84% / 737 / 36 |
-| 25d Skew Norm / 5d Delta | 0.0440 / 0.0167 |
-| 25d Call Wing (Spread / OI) | 5.41% / 920.0 |
-| 25d Put Wing (Spread / OI) | 11.76% / 927.0 |
+| IV 45d / RV 20d / Vol Ratio | 1.1250 / 1.2577 / 0.894 |
+| Primary 0.45d Spread / OI / DTE | 7.41% / 413 / 35 |
+| 25d Skew Norm / 5d Delta | 0.0587 / 0.0183 |
+| 25d Call Wing (Spread / OI) | 8.45% / 926.0 |
+| 25d Put Wing (Spread / OI) | 8.00% / 930.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -66,16 +66,16 @@ wiki_state_hash: 0a781a3abee1fee8d729ec62971eb28c96273f370c54c523f8db59a055ced37
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
+## Stage 5: Live Signal Telemetry (2026-12-11)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[COHR]], [[LITE]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.11 | 38.62% | 1.47 | 0.7014 | 16.22% | 0.1329 | 0.0 |
+| 30.13 | 37.5% | 1.47 | 0.6881 | 15.6% | 0.2075 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $109.00 was 194% above AAOI's recorded price of $37.02 (5 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on AAOI surged to 46% of volume, well above its 20-day avg of 15%
-- **[medium] `sentiment_price_divergence`:** AAOI sentiment reads bullish (0.50) while the share price fell 1.0% on Dec 9
+- **[medium] `analyst_target_divergence`:** Analyst mean target $109.00 was 216% above AAOI's recorded price of $34.46 (5 analysts)
+- **[medium] `analyst_called_it`:** AAOI fell 21.2% over the 5 sessions to Dec 10. Ryan Koontx at Needham cut its price target to $100 on Nov 6, 27 days before the move began. Of the 1 firm that published a price target on AAOI in the 90 days before the move, 1 had revised downward, 0 had revised upward and 0 left targets unchanged.
+- **[medium] `price_sentiment_divergence`:** AAOI price down 6.9% with lower than average volume (7.22M vs 10.95M average, 0.7x), weak move that may not be sustainable
 <!-- STAGE5_END -->

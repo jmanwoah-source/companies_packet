@@ -3,26 +3,26 @@ ticker: HPE
 name: "Hewlett Packard Enterprise Company"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 26.64
-quant_composite_score: 63.32
+net_score: 41.8
+quant_composite_score: 70.9
 market_cap: 60825520000.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
-short_wing_warning: "OK"
+liquidity_tier: null
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -11.12
-s5_sv_pct: 39.87
+s5_action: "A_PLUS_LONG"
+s5_d30: 12.68
+s5_sv_pct: 37.28
 s5_dtc: 2.14
-s5_pc_vol: 0.981
-s5_em_5d_pct: 9.01
-s5_div: -0.158
+s5_pc_vol: 0.871
+s5_em_5d_pct: 9.42
+s5_div: -0.13
 s5_wc_mat: 0.0
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/ai_infra
 - etf/dtcr
@@ -30,10 +30,12 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/normal
+- gate/note_low_liq
+- action/a_plus_long
+- signal/early_inst_bull
 - signal/skew_extreme
-wiki_state_hash: 21f976dc37678a0b1805c29c2c1cc0e91de5e308c0d2ea37a8c1c138010c01ee
+- signal/sympathy_lag
+wiki_state_hash: ddd57fe22a99541095815a02feb13811fe8e3c1537b7d03df13c3df1465d6814
 ---
 
 # Hewlett Packard Enterprise Company (HPE)
@@ -44,40 +46,42 @@ wiki_state_hash: 21f976dc37678a0b1805c29c2c1cc0e91de5e308c0d2ea37a8c1c138010c01e
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 26.64 / 63.32 |
+| Net Score / Quant Composite | 41.80 / 70.90 |
 | Market Cap | $60.83B (Sweet Spot $2B-$80B: Yes) |
 | Price | 46.22 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.652 / 0.420 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.780 / 0.402 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6838 / 1.0969 / 0.623 |
-| Primary 0.45d Spread / OI / DTE | 9.82% / 794 / 36 |
-| 25d Skew Norm / 5d Delta | 0.0668 / -0.0440 |
-| 25d Call Wing (Spread / OI) | 10.03% / 9998.0 |
-| 25d Put Wing (Spread / OI) | 5.46% / 2751.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6823 / 1.1117 / 0.614 |
+| Primary 0.45d Spread / OI / DTE | 21.43% / 1305 / 35 |
+| 25d Skew Norm / 5d Delta | 0.0267 / -0.3146 |
+| 25d Call Wing (Spread / OI) | 0.00% / 9978.0 |
+| 25d Put Wing (Spread / OI) | 108.72% / 1503.0 |
+| Risk Note |  | convexity_gate: spread 21.4% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -17, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-23 (days: -18, tag: CLEAN_WINDOW)
 - Constituent ETFs: DTCR (2.38%), QTUM (1.38%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-11)
+- **Action:** `A_PLUS_LONG` | **Signal Hubs:** [[HUB_SIGNAL_A_PLUS_LONG]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ANET]], [[DELL]], [[SMCI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -11.12 | 39.87% | 2.14 | 0.9811 | 9.01% | -0.1579 | 0.0 |
+| 12.68 | 37.28% | 2.14 | 0.8705 | 9.42% | -0.1303 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[SMCI]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $64.39 was 36% above HPE's recorded price of $47.15 (21 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on HPE surged to 129% of volume, well above its 20-day avg of 14%
-- **[medium] `sentiment_price_divergence`:** HPE sentiment reads bullish (0.56) while the share price fell 1.3% on Dec 9
+- **[medium] `analyst_target_divergence`:** Analyst mean target $64.39 was 47% above HPE's recorded price of $43.76 (21 analysts)
+- **[medium] `sentiment_price_divergence`:** HPE sentiment reads bullish (0.47) while the share price fell 7.2% on Dec 10
+- **[medium] `price_sentiment_divergence`:** HPE price down 7.2% with lower than average volume (13.93M vs 23.63M average, 0.6x), weak move that may not be sustainable
 <!-- STAGE5_END -->

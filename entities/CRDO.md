@@ -3,26 +3,26 @@ ticker: CRDO
 name: "Credo Technology Group Holding Ltd"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 57.71
-quant_composite_score: 78.86
+net_score: 58.76
+quant_composite_score: 79.38
 market_cap: 19334652910.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -24.36
-s5_sv_pct: 40.4
+s5_d30: -22.75
+s5_sv_pct: 55.28
 s5_dtc: 1.29
-s5_pc_vol: 0.604
-s5_em_5d_pct: 14.23
-s5_div: 0.194
+s5_pc_vol: 1.435
+s5_em_5d_pct: 14.78
+s5_div: 0.131
 s5_wc_mat: 0.0
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/ai_infra
 - etf/xsd
@@ -30,9 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/tight
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 1fccba63d1444d49d41a96eaf7287a3ec61707e1ec70801d98e497cb6e9e8919
+- signal/sympathy_lag
+wiki_state_hash: c1fb903fbcbfad82550aff79cca5847be4055d75f6f41fe0f911213c961f06ee
 ---
 
 # Credo Technology Group Holding Ltd (CRDO)
@@ -43,27 +44,27 @@ wiki_state_hash: 1fccba63d1444d49d41a96eaf7287a3ec61707e1ec70801d98e497cb6e9e891
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 57.71 / 78.86 |
+| Net Score / Quant Composite | 58.76 / 79.38 |
 | Market Cap | $19.33B (Sweet Spot $2B-$80B: Yes) |
 | Price | 102.25 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.851 / 0.291 |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.913 / 0.340 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9992 / 1.3350 / 0.749 |
-| Primary 0.45d Spread / OI / DTE | 6.45% / 500 / 36 |
-| 25d Skew Norm / 5d Delta | 0.0516 / -0.0465 |
-| 25d Call Wing (Spread / OI) | 36.84% / 768.0 |
-| 25d Put Wing (Spread / OI) | 7.41% / 993.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.9362 / 1.2979 / 0.721 |
+| Primary 0.45d Spread / OI / DTE | 9.15% / 565 / 35 |
+| 25d Skew Norm / 5d Delta | 0.0695 / 0.0270 |
+| 25d Call Wing (Spread / OI) | 8.45% / 781.0 |
+| 25d Put Wing (Spread / OI) | 15.73% / 1072.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: -9, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-01 (days: -10, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: XSD (1.91%)
 
 ## Adversarial Red Team
@@ -78,16 +79,17 @@ wiki_state_hash: 1fccba63d1444d49d41a96eaf7287a3ec61707e1ec70801d98e497cb6e9e891
 | Tribunal Summary | Credo's revenue growth is heavily dependent on a handful of hyperscale customers, with the top 10 accounting for 90% of total revenue and no long-term purchase commitments to secure future volumes. The recent 368 bps decline in gross margin suggests that the company is facing pricing pressure or cost inflation that is not being offset by volume growth, threatening the sustainability of its high net income. While the balance sheet is strong (Altman Z 8.16), the lack of backlog visibility and the fabless model's exposure to supply chain and customer capex cycles leave the thesis vulnerable to a  |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-11)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ALAB]], [[MRVL]], [[MTSI]], [[MXL]], [[SMTC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -24.36 | 40.4% | 1.29 | 0.6043 | 14.23% | 0.1938 | 0.0 |
+| -22.75 | 55.28% | 1.29 | 1.4347 | 14.78% | 0.1305 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[MRVL]], [[MXL]]
 
 ### PRO Anomalies
-- **[medium] `sentiment_price_divergence`:** CRDO sentiment reads bullish (0.33) while the share price fell 5.4% on Dec 9
-- **[medium] `analyst_reaction`:** After the Dec 1 print (after close), 3 of 20 covering firms moved in the five sessions that followed: 2 lowered their target (Mizuho's Vijay Rakesh to $200, Needham's Quinn Bolton to $200), 1 published a price target (B of A Securities's Vivek Arya to $140). 17 firms have not published since.
-- **[medium] `analyst_target_divergence`:** Analyst mean target $206.59 was 119% above CRDO's recorded price of $94.24 (19 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $206.59 was 138% above CRDO's recorded price of $86.78 (19 analysts)
+- **[medium] `options_pc_ratio_extreme`:** CRDO put/call volume ratio reached the 95th percentile of its 1-year range (1.43): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `analyst_called_it`:** CRDO fell 23.6% over the 5 sessions to Dec 10. Vijay Rakesh at Mizuho Securities cut its price target to $245 on Sep 21, 73 days before the move began. Of the 4 firms that published a price target on CRDO in the 90 days before the move, 3 had revised downward, 0 had revised upward and 1 left targets unchanged.
 <!-- STAGE5_END -->

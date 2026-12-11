@@ -3,8 +3,8 @@ ticker: TSEM
 name: "Tower Semiconductor Ltd."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 64.56
-quant_composite_score: 82.28
+net_score: 67.07
+quant_composite_score: 83.53
 market_cap: 15114877228.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -13.56
-s5_sv_pct: 58.07
+s5_d30: 2.83
+s5_sv_pct: 55.62
 s5_dtc: 2.22
-s5_pc_vol: 5.655
-s5_em_5d_pct: 12.37
+s5_pc_vol: 0.238
+s5_em_5d_pct: 12.1
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 5e6abea8b8dbb486d2687c40822c8410fc39bc245c5e3a76550ab0f55161e563
+wiki_state_hash: 4008ad6d0d17cf89942263e053eb58ecead1e5b4aaae86a30fa0de05e533a16d
 ---
 
 # Tower Semiconductor Ltd. (TSEM)
@@ -41,24 +41,24 @@ wiki_state_hash: 5e6abea8b8dbb486d2687c40822c8410fc39bc245c5e3a76550ab0f55161e56
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 64.56 / 82.28 |
+| Net Score / Quant Composite | 67.07 / 83.53 |
 | Market Cap | $15.11B (Sweet Spot $2B-$80B: Yes) |
 | Price | 133.15 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.825 / 0.172 |
+| Bull / Bear Edge | 0.904 / 0.214 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8754 / 1.1763 / 0.744 |
-| Primary 0.45d Spread / OI / DTE | 66.67% / 54 / 36 |
-| 25d Skew Norm / 5d Delta | 0.0756 / 0.0286 |
-| 25d Call Wing (Spread / OI) | 98.14% / 369.0 |
-| 25d Put Wing (Spread / OI) | 77.19% / 123.0 |
-| Risk Note |  | convexity_gate: spread 66.7%; OI 54 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.8204 / 1.1544 / 0.711 |
+| Primary 0.45d Spread / OI / DTE | 58.49% / 70 / 35 |
+| 25d Skew Norm / 5d Delta | 0.2087 / 0.1617 |
+| 25d Call Wing (Spread / OI) | 83.54% / 86.0 |
+| 25d Put Wing (Spread / OI) | 84.75% / 141.0 |
+| Risk Note |  | convexity_gate: spread 58.5%; OI 70 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -76,16 +76,16 @@ wiki_state_hash: 5e6abea8b8dbb486d2687c40822c8410fc39bc245c5e3a76550ab0f55161e56
 | Tribunal Summary | Bullish fundamentals (record rev, AI photonics) clash with structural options risk (thin short wing) and rising short interest (6.28M shares). Thin liquidity amplifies downside if short squeeze reverses. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
+## Stage 5: Live Signal Telemetry (2026-12-11)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[GFS]], [[INTC]], [[UMC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -13.56 | 58.07% | 2.22 | 5.6553 | 12.37% | None | None |
+| 2.83 | 55.62% | 2.22 | 0.2384 | 12.1% | None | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $267.31 was 106% above TSEM's recorded price of $129.74 (10 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on TSEM surged to 104% of volume, well above its 20-day avg of 17%
-- **[medium] `short_interest_spike`:** Short interest in TSEM rose 33% to 6.28M shares (5.6% of float, ~1.6 days to cover)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $267.31 was 120% above TSEM's recorded price of $121.44 (10 analysts)
+- **[medium] `price_sentiment_divergence`:** TSEM price down 6.4% with significantly lower volume (0 vs 2.68M average, 0.0x), weak move that may not be sustainable
+- **[medium] `sentiment_price_divergence`:** TSEM sentiment reads bearish (-0.40) while the share price rose 3.8% on Dec 9
 <!-- STAGE5_END -->

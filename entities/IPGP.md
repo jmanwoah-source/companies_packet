@@ -3,8 +3,8 @@ ticker: IPGP
 name: "IPG Photonics Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 66.27
-quant_composite_score: 83.14
+net_score: 71.03
+quant_composite_score: 85.52
 market_cap: 2883539677.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: c7116db839cfed9b204ac196c29c014d7d3242513b357f2311b23dd7e130437c
+wiki_state_hash: ed0685cf46dad31af96ac3644ea283b7a6fda7c1efa4eebceb0d18688496898e
 ---
 
 # IPG Photonics Corporation (IPGP)
@@ -33,24 +33,24 @@ wiki_state_hash: c7116db839cfed9b204ac196c29c014d7d3242513b357f2311b23dd7e130437
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 66.27 / 83.14 |
+| Net Score / Quant Composite | 71.03 / 85.52 |
 | Market Cap | $2.88B (Sweet Spot $2B-$80B: Yes) |
 | Price | 67.83 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.830 / 0.152 |
+| Bull / Bear Edge | 0.900 / 0.145 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5972 / 0.8398 / 0.711 |
-| Primary 0.45d Spread / OI / DTE | 109.33% / 16 / 36 |
-| 25d Skew Norm / 5d Delta | -0.2657 / N/A |
-| 25d Call Wing (Spread / OI) | 154.55% / 22.0 |
-| 25d Put Wing (Spread / OI) | 117.95% / 13.0 |
-| Risk Note |  | convexity_gate: spread 109.3%; OI 16 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5410 / 0.8398 / 0.644 |
+| Primary 0.45d Spread / OI / DTE | 98.80% / 16 / 35 |
+| 25d Skew Norm / 5d Delta | 0.1087 / N/A |
+| 25d Call Wing (Spread / OI) | 173.33% / 22.0 |
+| 25d Put Wing (Spread / OI) | 165.71% / 13.0 |
+| Risk Note |  | convexity_gate: spread 98.8%; OI 16 < 100 |
 
 ## Catalyst & Constituent ETFs
 

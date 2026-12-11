@@ -3,12 +3,12 @@ ticker: NRGV
 name: "Energy Vault Holdings, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -81.79
-quant_composite_score: 9.11
+net_score: -85.87
+quant_composite_score: 7.06
 market_cap: 651039898.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: dea7672b84da521d4c940d69a07b2a2448a0c7b404cb96473f46297a8ae3453c
+wiki_state_hash: 225fc9410ce0a5cc459f8f1f9059cd3ad6a186117134333411c1fb61052ac843
 ---
 
 # Energy Vault Holdings, Inc. (NRGV)
@@ -32,24 +32,24 @@ wiki_state_hash: dea7672b84da521d4c940d69a07b2a2448a0c7b404cb96473f46297a8ae3453
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -81.79 / 9.11 |
+| Net Score / Quant Composite | -85.87 / 7.06 |
 | Market Cap | $651.0M (Sweet Spot $2B-$80B: No) |
 | Price | 3.53 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.077 / 1.055 |
+| Bull / Bear Edge | 0.064 / 1.159 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 1.1374 / 1.1528 / 0.987 |
-| Primary 0.45d Spread / OI / DTE | 66.67% / 33311 / 36 |
-| 25d Skew Norm / 5d Delta | -0.1118 / N/A |
-| 25d Call Wing (Spread / OI) | 66.67% / 26748.0 |
-| 25d Put Wing (Spread / OI) | 150.00% / 1055.0 |
-| Risk Note |  | convexity_gate: spread 66.7% |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9449 / 1.1161 / 0.847 |
+| Primary 0.45d Spread / OI / DTE | 127.27% / 33311 / 35 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | 142.86% / 1056.0 |
+| Risk Note |  | convexity_gate: spread 127.3% |
 
 ## Catalyst & Constituent ETFs
 

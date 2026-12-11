@@ -3,8 +3,8 @@ ticker: AMT
 name: "American Tower Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -43.45
-quant_composite_score: 28.27
+net_score: -36.51
+quant_composite_score: 31.74
 market_cap: 87085603920.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -15,21 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -5.53
-s5_sv_pct: 48.92
+s5_d30: -7.01
+s5_sv_pct: 51.38
 s5_dtc: 2.4
-s5_pc_vol: 0.963
-s5_em_5d_pct: 3.65
-s5_div: 0.015
+s5_pc_vol: 0.629
+s5_em_5d_pct: 3.92
+s5_div: 0.112
 s5_wc_mat: 0.0
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/ai_infra
 - etf/dtcr
 - mcap/mega_corridor
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: dca863249bbfb7fa228844eed9ccdb413f380596f9c0550cf342ce7758e4f7e0
+wiki_state_hash: b51138cd39a103e4edbda4531c5a182a9bc0cb9c0090c1451a82aacf708d719f
 ---
 
 # American Tower Corporation (AMT)
@@ -40,24 +40,24 @@ wiki_state_hash: dca863249bbfb7fa228844eed9ccdb413f380596f9c0550cf342ce7758e4f7e
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -43.45 / 28.27 |
+| Net Score / Quant Composite | -36.51 / 31.74 |
 | Market Cap | $87.09B (Sweet Spot $2B-$80B: No) |
 | Price | 187.78 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.296 / 0.692 |
+| Bull / Bear Edge | 0.336 / 0.661 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.2598 / 0.2721 / 0.955 |
-| Primary 0.45d Spread / OI / DTE | 24.76% / 3837 / 36 |
-| 25d Skew Norm / 5d Delta | 0.1597 / N/A |
-| 25d Call Wing (Spread / OI) | 38.96% / 1656.0 |
-| 25d Put Wing (Spread / OI) | 17.28% / 221.0 |
-| Risk Note |  | convexity_gate: spread 24.8% |
+| IV 45d / RV 20d / Vol Ratio | 0.2687 / 0.2766 / 0.972 |
+| Primary 0.45d Spread / OI / DTE | 47.46% / 3834 / 35 |
+| 25d Skew Norm / 5d Delta | 0.1664 / N/A |
+| 25d Call Wing (Spread / OI) | 62.69% / 1662.0 |
+| 25d Put Wing (Spread / OI) | 46.15% / 244.0 |
+| Risk Note |  | convexity_gate: spread 47.5% |
 
 ## Catalyst & Constituent ETFs
 
@@ -65,16 +65,16 @@ wiki_state_hash: dca863249bbfb7fa228844eed9ccdb413f380596f9c0550cf342ce7758e4f7e
 - Constituent ETFs: DTCR (15.23%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
+## Stage 5: Live Signal Telemetry (2026-12-11)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CCI]], [[SBAC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -5.53 | 48.92% | 2.4 | 0.9626 | 3.65% | 0.0148 | 0.0 |
+| -7.01 | 51.38% | 2.4 | 0.6291 | 3.92% | 0.1123 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** AMT sentiment reads bullish (0.43) while the share price fell 1.4% on Dec 10
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on AMT surged to 206% of volume, well above its 20-day avg of 15%
 - **[medium] `sentiment_price_divergence`:** AMT sentiment reads bullish (0.71) while the share price fell 0.9% on Dec 9
-- **[medium] `price_sentiment_divergence`:** AMT price up 2.1% with significantly lower volume (0 vs 2.46M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

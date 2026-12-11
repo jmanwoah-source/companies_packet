@@ -3,12 +3,12 @@ ticker: VGNT
 name: "Versigent PLC"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 65.19
-quant_composite_score: 82.59
+net_score: 61.5
+quant_composite_score: 80.75
 market_cap: 3202886988.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -20,8 +20,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: 9967534a7c63bbbb2ecc04a4e44b87557fa6735a62ef8c7e8ac35e4c44d380b2
+- gate/note_convexity
+wiki_state_hash: 5864dd4ee15c8cf18acf75e881c1ddf9e888b63ad66eebd59d90fdde1e667af1
 ---
 
 # Versigent PLC (VGNT)
@@ -32,28 +32,28 @@ wiki_state_hash: 9967534a7c63bbbb2ecc04a4e44b87557fa6735a62ef8c7e8ac35e4c44d380b
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 65.19 / 82.59 |
+| Net Score / Quant Composite | 61.50 / 80.75 |
 | Market Cap | $3.20B (Sweet Spot $2B-$80B: Yes) |
 | Price | 45.21 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.824 / 0.162 |
+| Bull / Bear Edge | 0.744 / 0.134 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4664 / 0.5283 / 0.883 |
-| Primary 0.45d Spread / OI / DTE | 36.14% / 34 / 36 |
-| 25d Skew Norm / 5d Delta | 0.0041 / N/A |
-| 25d Call Wing (Spread / OI) | 110.20% / 210.0 |
-| 25d Put Wing (Spread / OI) | 193.44% / 0.0 |
-| Risk Note |  | convexity_gate: spread 36.1%; OI 34 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 35 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 94.34% / 211.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

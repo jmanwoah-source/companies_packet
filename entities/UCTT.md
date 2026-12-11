@@ -3,33 +3,33 @@ ticker: UCTT
 name: "Ultra Clean Holdings, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 26.94
-quant_composite_score: 63.47
+net_score: 39.99
+quant_composite_score: 70.0
 market_cap: 1772127875.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 1.48
-s5_sv_pct: 45.95
+s5_d30: 4.01
+s5_sv_pct: 46.43
 s5_dtc: 2.87
-s5_pc_vol: 0.689
-s5_em_5d_pct: 12.44
+s5_pc_vol: 0.709
+s5_em_5d_pct: 13.26
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/semi_subsystems
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 259bc68175f6385dab0bad495da4eccffddf9d5fd2dd268eff2c6b7f484abdbe
+wiki_state_hash: 8524f6992b25cc5bbe87c19ed3a2e57718550d76ec34a6657bcbebbe76210c42
 ---
 
 # Ultra Clean Holdings, Inc. (UCTT)
@@ -40,24 +40,24 @@ wiki_state_hash: 259bc68175f6385dab0bad495da4eccffddf9d5fd2dd268eff2c6b7f484abdb
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 26.94 / 63.47 |
+| Net Score / Quant Composite | 39.99 / 70.00 |
 | Market Cap | $1.77B (Sweet Spot $2B-$80B: No) |
 | Price | 36.95 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.466 / 0.231 |
+| Bull / Bear Edge | 0.615 / 0.255 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 1.0049 / 1.0376 / 0.969 |
-| Primary 0.45d Spread / OI / DTE | 34.59% / 119 / 36 |
-| 25d Skew Norm / 5d Delta | 0.0245 / N/A |
-| 25d Call Wing (Spread / OI) | 84.85% / 304.0 |
-| 25d Put Wing (Spread / OI) | 61.22% / 21.0 |
-| Risk Note |  | convexity_gate: spread 34.6% |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7287 / 1.0238 / 0.712 |
+| Primary 0.45d Spread / OI / DTE | 58.06% / 122 / 35 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | 148.94% / 82.0 |
+| Risk Note |  | convexity_gate: spread 58.1% |
 
 ## Catalyst & Constituent ETFs
 
@@ -65,16 +65,16 @@ wiki_state_hash: 259bc68175f6385dab0bad495da4eccffddf9d5fd2dd268eff2c6b7f484abdb
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
+## Stage 5: Live Signal Telemetry (2026-12-11)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 1.48 | 45.95% | 2.87 | 0.6885 | 12.44% | None | 0.0 |
+| 4.01 | 46.43% | 2.87 | 0.709 | 13.26% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `sentiment_price_divergence`:** UCTT sentiment reads bullish (0.20) while the share price fell 3.8% on Dec 9
-- **[medium] `analyst_target_divergence`:** Analyst mean target $97.43 was 173% above UCTT's recorded price of $35.64 (7 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on UCTT surged to 405% of volume, well above its 20-day avg of 20%
+- **[medium] `analyst_target_divergence`:** Analyst mean target $97.43 was 196% above UCTT's recorded price of $32.91 (7 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on UCTT surged to 51% of volume, well above its 20-day avg of 20%
+- **[medium] `price_sentiment_divergence`:** UCTT price down 7.7% with lower than average volume (949.33K vs 1.28M average, 0.7x), weak move that may not be sustainable
 <!-- STAGE5_END -->

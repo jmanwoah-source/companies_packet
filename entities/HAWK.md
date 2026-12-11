@@ -3,8 +3,8 @@ ticker: HAWK
 name: "HawkEye 360, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -8.06
-quant_composite_score: 45.97
+net_score: 7.76
+quant_composite_score: 53.88
 market_cap: 1959530921.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: d2f86719bb6dd922dc7fb2b8c538eec22605c73d3b009f422ff8fb8c534b51c3
+wiki_state_hash: 7f4a3478284fb751e89fa05da42066818bc2f19bbb2926a569d822c00f9c80d7
 ---
 
 # HawkEye 360, Inc. (HAWK)
@@ -31,24 +31,24 @@ wiki_state_hash: d2f86719bb6dd922dc7fb2b8c538eec22605c73d3b009f422ff8fb8c534b51c
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -8.06 / 45.97 |
+| Net Score / Quant Composite | 7.76 / 53.88 |
 | Market Cap | $1.96B (Sweet Spot $2B-$80B: No) |
 | Price | 19.73 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.528 / 0.597 |
+| Bull / Bear Edge | 0.621 / 0.555 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7792 / 1.0404 / 0.749 |
-| Primary 0.45d Spread / OI / DTE | 56.60% / 750 / 36 |
+| IV 45d / RV 20d / Vol Ratio | 0.7692 / 1.0435 / 0.737 |
+| Primary 0.45d Spread / OI / DTE | 71.70% / 750 / 35 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 103.45% / 41.0 |
+| 25d Call Wing (Spread / OI) | 160.00% / 41.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 56.6% |
+| Risk Note |  | convexity_gate: spread 71.7% |
 
 ## Catalyst & Constituent ETFs
 

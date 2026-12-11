@@ -3,8 +3,8 @@ ticker: MTSI
 name: "MACOM Technology Solutions Holdings, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 4.18
-quant_composite_score: 52.09
+net_score: 14.45
+quant_composite_score: 57.23
 market_cap: 17380864659.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -13.56
-s5_sv_pct: 41.98
+s5_d30: -8.03
+s5_sv_pct: 39.41
 s5_dtc: 1.71
-s5_pc_vol: 7.0
-s5_em_5d_pct: 10.65
+s5_pc_vol: 0.049
+s5_em_5d_pct: 11.0
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -31,7 +31,8 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - liquidity/thin_risk
-wiki_state_hash: f4ee49eb86c3a755e1d1f6a3264f38b73715d8e4048e8bd1f81da6c86d7b34a1
+- signal/sympathy_lag
+wiki_state_hash: ec1eface21b21689ea1f2591f85cb9ef74574f9534367e4a325db026eb44b1f4
 ---
 
 # MACOM Technology Solutions Holdings, Inc. (MTSI)
@@ -42,28 +43,28 @@ wiki_state_hash: f4ee49eb86c3a755e1d1f6a3264f38b73715d8e4048e8bd1f81da6c86d7b34a
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 4.18 / 52.09 |
+| Net Score / Quant Composite | 14.45 / 57.23 |
 | Market Cap | $17.38B (Sweet Spot $2B-$80B: Yes) |
 | Price | 226.35 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.457 / 0.421 |
+| Bull / Bear Edge | 0.527 / 0.403 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7820 / 1.1828 / 0.661 |
-| Primary 0.45d Spread / OI / DTE | 16.31% / 51 / 36 |
-| 25d Skew Norm / 5d Delta | 0.0786 / N/A |
-| 25d Call Wing (Spread / OI) | 30.07% / 17.0 |
-| 25d Put Wing (Spread / OI) | 30.05% / 2.0 |
-| Risk Note |  | convexity_gate: OI 51 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7752 / 1.1384 / 0.681 |
+| Primary 0.45d Spread / OI / DTE | 17.14% / 3 / 35 |
+| 25d Skew Norm / 5d Delta | 0.0980 / N/A |
+| 25d Call Wing (Spread / OI) | 39.47% / 21.0 |
+| 25d Put Wing (Spread / OI) | 40.84% / 9.0 |
+| Risk Note |  | convexity_gate: OI 3 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 56, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 55, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.45%)
 
 ## Adversarial Red Team
@@ -79,16 +80,17 @@ wiki_state_hash: f4ee49eb86c3a755e1d1f6a3264f38b73715d8e4048e8bd1f81da6c86d7b34a
 | Tribunal Summary | A=73 B=58 C=95 fin=78 mc=16112732482 kill=0% MODERATE_BULL |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-11)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[CRDO]], [[MXL]], [[SMTC]], [[SWKS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -13.56 | 41.98% | 1.71 | 7.0 | 10.65% | None | None |
+| -8.03 | 39.41% | 1.71 | 0.0487 | 11.0% | None | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[MXL]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $322.63 was 40% above MTSI's recorded price of $229.32 (16 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on MTSI surged to 88% of volume, well above its 20-day avg of 12%
-- **[medium] `price_sentiment_divergence`:** MTSI price up 4.2% with significantly lower volume (732.70K vs 1.54M average, 0.5x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $322.63 was 48% above MTSI's recorded price of $217.40 (16 analysts)
+- **[medium] `sentiment_price_divergence`:** MTSI sentiment reads bearish (-1.00) while the share price rose 4.2% on Dec 9
+- **[medium] `price_sentiment_divergence`:** MTSI price down 5.2% with significantly lower volume (0 vs 1.55M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

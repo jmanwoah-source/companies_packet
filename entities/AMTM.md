@@ -3,14 +3,14 @@ ticker: AMTM
 name: "Amentum Holdings, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 76.2
-quant_composite_score: 88.1
+net_score: 83.5
+quant_composite_score: 91.75
 market_cap: 6284356210.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -21,9 +21,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/normal
-wiki_state_hash: a4a9f2e0decf4810ddb46d6e8b35566fb72f2c669ab44227be2b18c560c6f094
+- gate/note_low_liq
+wiki_state_hash: 9c33c68e103644725749f3271064750522ec2da9d74d13f0bc8cb0e811ef979d
 ---
 
 # Amentum Holdings, Inc. (AMTM)
@@ -34,27 +33,28 @@ wiki_state_hash: a4a9f2e0decf4810ddb46d6e8b35566fb72f2c669ab44227be2b18c560c6f09
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 76.20 / 88.10 |
+| Net Score / Quant Composite | 83.50 / 91.75 |
 | Market Cap | $6.28B (Sweet Spot $2B-$80B: Yes) |
 | Price | 25.70 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.944 / 0.093 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.110 / 0.086 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3904 / 0.7280 / 0.536 |
-| Primary 0.45d Spread / OI / DTE | 8.33% / 2370 / 36 |
-| 25d Skew Norm / 5d Delta | 0.0643 / N/A |
-| 25d Call Wing (Spread / OI) | 25.00% / 2039.0 |
-| 25d Put Wing (Spread / OI) | 40.00% / 370.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.3409 / 0.7249 / 0.470 |
+| Primary 0.45d Spread / OI / DTE | 57.78% / 2372 / 35 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 35.29% / 2037.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 57.8% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (0.84%)
 
 ## Adversarial Red Team

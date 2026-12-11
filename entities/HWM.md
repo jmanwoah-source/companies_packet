@@ -3,33 +3,32 @@ ticker: HWM
 name: "Howmet Aerospace Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 79.69
-quant_composite_score: 89.84
+net_score: 80.67
+quant_composite_score: 90.34
 market_cap: 90921094434.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -40.54
-s5_sv_pct: 58.82
+s5_d30: -1.63
+s5_sv_pct: 41.64
 s5_dtc: 3.11
-s5_pc_vol: 0.234
-s5_em_5d_pct: 5.16
-s5_div: 0.201
+s5_pc_vol: 1.814
+s5_em_5d_pct: 5.43
+s5_div: 0.221
 s5_wc_mat: 0.0
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/defense
 - mcap/mega_corridor
 - tier/neutral
-- gate/approved
-- liquidity/thin_risk
-wiki_state_hash: 83606a9699089d070bff7a909c63e5a961552a55e99be7daa4c9cfe384ff6f67
+- gate/note_low_liq
+wiki_state_hash: f92dc3ec25f7a8108c974fffd844f9a1bd9ad87d8a885e95115c72556ef52314
 ---
 
 # Howmet Aerospace Inc. (HWM)
@@ -40,23 +39,24 @@ wiki_state_hash: 83606a9699089d070bff7a909c63e5a961552a55e99be7daa4c9cfe384ff6f6
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 79.69 / 89.84 |
+| Net Score / Quant Composite | 80.67 / 90.34 |
 | Market Cap | $90.92B (Sweet Spot $2B-$80B: No) |
 | Price | 228.64 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.926 / 0.000 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.000 / 0.050 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.4001 / 0.3522 / 1.136 |
-| Primary 0.45d Spread / OI / DTE | 18.63% / 717 / 36 |
-| 25d Skew Norm / 5d Delta | 0.0440 / -0.0538 |
-| 25d Call Wing (Spread / OI) | 13.33% / 634.0 |
-| 25d Put Wing (Spread / OI) | 19.82% / 465.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3735 / 0.3897 / 0.959 |
+| Primary 0.45d Spread / OI / DTE | 34.88% / 634 / 35 |
+| 25d Skew Norm / 5d Delta | 0.0795 / 0.0677 |
+| 25d Call Wing (Spread / OI) | 19.47% / 892.0 |
+| 25d Put Wing (Spread / OI) | 74.51% / 1634.0 |
+| Risk Note |  | convexity_gate: spread 34.9% |
 
 ## Catalyst & Constituent ETFs
 
@@ -74,18 +74,18 @@ wiki_state_hash: 83606a9699089d070bff7a909c63e5a961552a55e99be7daa4c9cfe384ff6f6
 | Tribunal Summary | Risk: Labor disputes, environmental compliance, climate regulation costs. Sentiment anomaly (-0.50) and short vol positioning (41.95%) suggest short-term volatility, but fundamentals (29% rev growth, 32.5% margin) and fortress balance sheet support the long call thesis. No dilution or churn. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
+## Stage 5: Live Signal Telemetry (2026-12-11)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ARXS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -40.54 | 58.82% | 3.11 | 0.2344 | 5.16% | 0.2014 | 0.0 |
+| -1.63 | 41.64% | 3.11 | 1.8138 | 5.43% | 0.2213 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $295.81 was 26% above HWM's recorded price of $233.17 (21 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on HWM surged to 257% of volume, well above its 20-day avg of 15%
-- **[medium] `sentiment_price_divergence`:** HWM sentiment reads bullish (1.00) while the share price fell 2.2% on Dec 9
+- **[medium] `analyst_target_divergence`:** Analyst mean target $295.81 was 33% above HWM's recorded price of $222.01 (21 analysts)
+- **[medium] `price_sentiment_divergence`:** HWM price down 4.8% with significantly lower volume (0 vs 2.60M average, 0.0x), weak move that may not be sustainable
+- **[medium] `sentiment_price_divergence`:** HWM sentiment reads bullish (1.00) while the share price fell 4.8% on Dec 9
 
 ### Active Narratives
 - Howmet Aerospace Exceeds Q2 2026 Earnings Expectations *(sent=0.5)*

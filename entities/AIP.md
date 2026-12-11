@@ -3,12 +3,12 @@ ticker: AIP
 name: "Arteris, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -36.74
-quant_composite_score: 31.63
+net_score: -26.34
+quant_composite_score: 36.83
 market_cap: 895728485.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -19,8 +19,8 @@ tags:
 - pillar/semi_subsystems
 - mcap/small
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: 5ef06a2821601c953d409d23e1407916cb09fb82594d61ff94ff5faecda61e30
+- gate/note_convexity
+wiki_state_hash: ec81417fb9b7d2b5cc4e4a5837fc4bedafe9905d5eb8ba361a84ee8fd8ea5000
 ---
 
 # Arteris, Inc. (AIP)
@@ -31,24 +31,24 @@ wiki_state_hash: 5ef06a2821601c953d409d23e1407916cb09fb82594d61ff94ff5faecda61e3
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -36.74 / 31.63 |
+| Net Score / Quant Composite | -26.34 / 36.83 |
 | Market Cap | $895.7M (Sweet Spot $2B-$80B: No) |
 | Price | 18.01 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.337 / 0.664 |
+| Bull / Bear Edge | 0.324 / 0.553 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8541 / 1.1075 / 0.771 |
-| Primary 0.45d Spread / OI / DTE | 78.26% / 672 / 36 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 35 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 136.84% / 246.0 |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 78.3% |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | 127.27% / 32.0 |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 

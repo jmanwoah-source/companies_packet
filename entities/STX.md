@@ -3,35 +3,36 @@ ticker: STX
 name: "Seagate Technology Holdings plc"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 57.84
-quant_composite_score: 78.92
+net_score: 75.14
+quant_composite_score: 87.57
 market_cap: 124679170320.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
-short_wing_warning: "OK"
+liquidity_tier: "THIN_RISK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -60.06
-s5_sv_pct: 42.35
+s5_d30: -3.87
+s5_sv_pct: 31.7
 s5_dtc: 1.79
-s5_pc_vol: 0.746
-s5_em_5d_pct: 11.41
-s5_div: 0.241
+s5_pc_vol: 1.218
+s5_em_5d_pct: 12.1
+s5_div: 0.233
 s5_wc_mat: 0.492
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
-- liquidity/normal
+- liquidity/thin_risk
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 5eb0b6776dc656b6831f82e1c8c899be984a12a49b46e873ad700ebd5eaecb66
+- signal/sympathy_lag
+wiki_state_hash: ecf8cd2d7027c35f54a6d5b1e4d7431d9d992bbc1542cc672179102e4b1364f5
 ---
 
 # Seagate Technology Holdings plc (STX)
@@ -42,27 +43,27 @@ wiki_state_hash: 5eb0b6776dc656b6831f82e1c8c899be984a12a49b46e873ad700ebd5eaecb6
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 57.84 / 78.92 |
+| Net Score / Quant Composite | 75.14 / 87.57 |
 | Market Cap | $124.68B (Sweet Spot $2B-$80B: No) |
 | Price | 543.12 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.787 / 0.226 |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.984 / 0.154 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8430 / 1.0588 / 0.796 |
-| Primary 0.45d Spread / OI / DTE | 11.02% / 473 / 36 |
-| 25d Skew Norm / 5d Delta | 0.0834 / 0.0288 |
-| 25d Call Wing (Spread / OI) | 8.65% / 756.0 |
-| 25d Put Wing (Spread / OI) | 9.46% / 906.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8040 / 1.0261 / 0.783 |
+| Primary 0.45d Spread / OI / DTE | 17.43% / 140 / 35 |
+| 25d Skew Norm / 5d Delta | 0.0437 / -0.0481 |
+| 25d Call Wing (Spread / OI) | 57.06% / 713.0 |
+| 25d Put Wing (Spread / OI) | 31.33% / 163.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 48, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 47, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -76,18 +77,19 @@ wiki_state_hash: 5eb0b6776dc656b6831f82e1c8c899be984a12a49b46e873ad700ebd5eaecb6
 | Tribunal Summary | Strong momentum (+60% rev growth, record margins) and fortress balance sheet (AltmanZ 14.19) support CALL thesis. However, explicit 10-K warning regarding high customer concentration creates a binary risk if top cloud providers cut capex or shift suppliers, potentially invalidating the growth trajectory within the 30-60 DTE window. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-11)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[SNDK]], [[WDC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -60.06 | 42.35% | 1.79 | 0.7459 | 11.41% | 0.2414 | 0.492 |
+| -3.87 | 31.7% | 1.79 | 1.218 | 12.1% | 0.2326 | 0.492 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[SNDK]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $975.88 was 81% above STX's recorded price of $537.92 (24 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $975.88 was 93% above STX's recorded price of $504.57 (24 analysts)
+- **[medium] `price_sentiment_divergence`:** STX price down 6.2% with significantly lower volume (0 vs 3.95M average, 0.0x), weak move that may not be sustainable
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on STX surged to 86% of volume, well above its 20-day avg of 21%
-- **[medium] `options_skew_extreme`:** STX 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
 
 ### SEC Item 1A Risk Diff (10-Q 2026-10-29, mat=0.492)
 - [MODIFIED] •A limited number of our key customers account for a significant portion of our revenue, and we have been, and may in the future be, adversely affected by reduced, delayed, loss of or canceled purchas

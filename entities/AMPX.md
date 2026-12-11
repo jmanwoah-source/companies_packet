@@ -3,14 +3,14 @@ ticker: AMPX
 name: "Amprius Technologies, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -84.92
-quant_composite_score: 7.54
+net_score: -81.1
+quant_composite_score: 9.45
 market_cap: 1074897683.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -19,9 +19,8 @@ tags:
 - pillar/energy_materials
 - mcap/small
 - tier/neutral
-- gate/approved
-- liquidity/tight
-wiki_state_hash: e4664841802dbed8a8cd9331224e4ce54bb0c32bcc764d53014de22ddf953d49
+- gate/note_low_liq
+wiki_state_hash: 81c8473724a76bd097850031139fb3304dfb5e975de4b8bd66782f8a77721bed
 ---
 
 # Amprius Technologies, Inc. (AMPX)
@@ -32,23 +31,24 @@ wiki_state_hash: e4664841802dbed8a8cd9331224e4ce54bb0c32bcc764d53014de22ddf953d4
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -84.92 / 7.54 |
+| Net Score / Quant Composite | -81.10 / 9.45 |
 | Market Cap | $1.07B (Sweet Spot $2B-$80B: No) |
 | Price | 7.33 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.094 / 1.159 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.147 / 1.107 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8748 / 1.1459 / 0.763 |
-| Primary 0.45d Spread / OI / DTE | 8.00% / 758 / 36 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 22.22% / 3292.0 |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9127 / 1.1246 / 0.812 |
+| Primary 0.45d Spread / OI / DTE | 36.36% / 783 / 35 |
+| 25d Skew Norm / 5d Delta | 0.0032 / -0.0192 |
+| 25d Call Wing (Spread / OI) | 40.00% / 683.0 |
+| 25d Put Wing (Spread / OI) | 155.56% / 765.0 |
+| Risk Note |  | convexity_gate: spread 36.4% |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,8 +3,8 @@ ticker: QMCO
 name: "Quantum Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -82.04
-quant_composite_score: 8.98
+net_score: -79.86
+quant_composite_score: 10.07
 market_cap: 545892023.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -15,20 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -7.11
-s5_sv_pct: 41.88
+s5_d30: -14.44
+s5_sv_pct: 41.56
 s5_dtc: 5.18
-s5_pc_vol: 0.134
-s5_em_5d_pct: 14.64
+s5_pc_vol: 0.08
+s5_em_5d_pct: 16.7
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/ai_infra
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 0fa85a7df2e709a04bda5a481e49ce01e822daea3f5687594e31a2221ce3fe36
+- signal/sympathy_lag
+wiki_state_hash: 07e59c600ca03970007686bbdb169ae6086fea3a0a2f4e89818bb355379300b8
 ---
 
 # Quantum Corporation (QMCO)
@@ -39,24 +40,24 @@ wiki_state_hash: 0fa85a7df2e709a04bda5a481e49ce01e822daea3f5687594e31a2221ce3fe3
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -82.04 / 8.98 |
+| Net Score / Quant Composite | -79.86 / 10.07 |
 | Market Cap | $545.9M (Sweet Spot $2B-$80B: No) |
 | Price | 13.80 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.056 / 1.041 |
+| Bull / Bear Edge | 0.064 / 0.994 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 1.2156 / 1.2121 / 1.003 |
-| Primary 0.45d Spread / OI / DTE | 125.00% / 2 / 36 |
+| IV 45d / RV 20d / Vol Ratio | 1.3161 / 1.2069 / 1.091 |
+| Primary 0.45d Spread / OI / DTE | 149.30% / 1 / 35 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 173.77% / 0.0 |
-| Risk Note |  | convexity_gate: spread 125.0%; OI 2 < 100 |
+| 25d Call Wing (Spread / OI) | 186.67% / 46.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 149.3%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -74,18 +75,19 @@ wiki_state_hash: 0fa85a7df2e709a04bda5a481e49ce01e822daea3f5687594e31a2221ce3fe3
 | Tribunal Summary | High mention anomaly (92 mentions) and analyst target divergence ($29.33 vs $13.96) suggest potential short squeeze or retail frenzy. However, fundamental distress (Z=-9.19) outweighs sentiment for 30-60 DTE. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-11)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[NTAP]], [[P]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -7.11 | 41.88% | 5.18 | 0.1343 | 14.64% | None | None |
+| -14.44 | 41.56% | 5.18 | 0.0802 | 16.7% | None | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[P]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $29.33 was 89% above QMCO's recorded price of $15.47 (3 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $29.33 was 86% above QMCO's recorded price of $15.71 (3 analysts)
+- **[medium] `volume_spike_anomaly`:** QMCO shows unusual volume spike: 3.31M vs 1.44M average (2.3x normal), indicating increased interest or potential news catalyst
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on QMCO surged to 71% of volume, well above its 20-day avg of 16%
-- **[medium] `price_sentiment_divergence`:** QMCO price up 4.8% with significantly lower volume (0 vs 1.29M average, 0.0x), weak move that may not be sustainable
 
 ### Active Narratives
 - Eight Tech Firms Back US Push to Speed Post-Quantum Encryption After NSA Warning on AI Findings *(sent=0.25)*

@@ -3,8 +3,8 @@ ticker: PSN
 name: "Parsons Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -1.91
-quant_composite_score: 49.04
+net_score: 11.71
+quant_composite_score: 55.86
 market_cap: 6183530010.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -16,13 +16,13 @@ pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: 0.0
-s5_sv_pct: 77.09
+s5_sv_pct: 77.85
 s5_dtc: 5.77
-s5_pc_vol: 0.162
-s5_em_5d_pct: 5.57
-s5_div: -0.086
+s5_pc_vol: 0.026
+s5_em_5d_pct: 6.39
+s5_div: -0.103
 s5_wc_mat: null
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/defense
 - etf/jedi
@@ -31,8 +31,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-- signal/sympathy_lag
-wiki_state_hash: 6b79d04a7d6c35ad93271b336fad74e88c1869b86c2d0484d2bb930d71223fcc
+wiki_state_hash: 385a935fac4cf577260738e0feafb9ab6b799dac6684b83495506338bb6ce857
 ---
 
 # Parsons Corporation (PSN)
@@ -43,12 +42,12 @@ wiki_state_hash: 6b79d04a7d6c35ad93271b336fad74e88c1869b86c2d0484d2bb930d71223fc
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -1.91 / 49.04 |
+| Net Score / Quant Composite | 11.71 / 55.86 |
 | Market Cap | $6.18B (Sweet Spot $2B-$80B: Yes) |
 | Price | 58.59 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.468 / 0.484 |
+| Bull / Bear Edge | 0.550 / 0.450 |
 
 ## 45-DTE Options Surface
 
@@ -56,10 +55,10 @@ wiki_state_hash: 6b79d04a7d6c35ad93271b336fad74e88c1869b86c2d0484d2bb930d71223fc
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 36 |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 35 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 66.67% / 1.0 |
-| 25d Put Wing (Spread / OI) | 110.45% / 0.0 |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | 157.45% / 0.0 |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
@@ -68,14 +67,13 @@ wiki_state_hash: 6b79d04a7d6c35ad93271b336fad74e88c1869b86c2d0484d2bb930d71223fc
 - Constituent ETFs: JEDI (1.66%), SHLD (1.03%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-11)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[LDOS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 77.09% | 5.77 | 0.1619 | 5.57% | -0.0857 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[LDOS]]
+| 0.0 | 77.85% | 5.77 | 0.0263 | 6.39% | -0.1029 | None |
 
 ### PRO Anomalies
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on PSN surged to 508% of volume, well above its 20-day avg of 25%

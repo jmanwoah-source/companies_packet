@@ -3,14 +3,14 @@ ticker: AI
 name: "C3.ai, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -70.98
-quant_composite_score: 14.51
+net_score: -72.22
+quant_composite_score: 13.89
 market_cap: 1046173634.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "TIGHT"
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -20,8 +20,9 @@ tags:
 - etf/jedi
 - mcap/small
 - tier/neutral
-- gate/note_convexity
-wiki_state_hash: 7d8142604643a533d44dbfddb53741d2f7bfa8ca4a3ac9d8beb75c8174f6b0dc
+- gate/approved
+- liquidity/tight
+wiki_state_hash: 0b9593506c213ee143f101e3b5a2ab21469347b6dbd940b88336d721a0e788fd
 ---
 
 # C3.ai, Inc. (AI)
@@ -32,28 +33,27 @@ wiki_state_hash: 7d8142604643a533d44dbfddb53741d2f7bfa8ca4a3ac9d8beb75c8174f6b0d
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -70.98 / 14.51 |
+| Net Score / Quant Composite | -72.22 / 13.89 |
 | Market Cap | $1.05B (Sweet Spot $2B-$80B: No) |
 | Price | 6.73 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.203 / 0.956 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / UNKNOWN |
+| Bull / Bear Edge | 0.275 / 1.051 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7927 / 1.6291 / 0.487 |
+| Primary 0.45d Spread / OI / DTE | 4.17% / 1174 / 35 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: -8, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-02 (days: -9, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: JEDI (2.35%)
 
 <!-- STAGE5_START -->

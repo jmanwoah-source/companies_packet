@@ -3,8 +3,8 @@ ticker: HIMX
 name: "Himax Technologies, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 24.53
-quant_composite_score: 62.26
+net_score: 30.71
+quant_composite_score: 65.36
 market_cap: 1370987684.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -16,19 +16,19 @@ pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: -4.01
-s5_sv_pct: 52.71
+s5_sv_pct: 66.15
 s5_dtc: 2.56
-s5_pc_vol: 0.038
-s5_em_5d_pct: 10.52
+s5_pc_vol: 0.232
+s5_em_5d_pct: 12.37
 s5_div: 0.7
 s5_wc_mat: null
-s5_updated: "2026-12-10"
+s5_updated: "2026-12-11"
 tags:
 - pillar/semi_subsystems
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 7713dc09c60758e6b7c75296f97e6bf3383b8aad9aaeb3f24cca6d1c1fa5a1e0
+wiki_state_hash: 1aa0156af34c769a5c5f7ce82991afc37f49d32585e7d32fdf60e5238abf7001
 ---
 
 # Himax Technologies, Inc. (HIMX)
@@ -39,24 +39,24 @@ wiki_state_hash: 7713dc09c60758e6b7c75296f97e6bf3383b8aad9aaeb3f24cca6d1c1fa5a1e
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 24.53 / 62.26 |
+| Net Score / Quant Composite | 30.71 / 65.36 |
 | Market Cap | $1.37B (Sweet Spot $2B-$80B: No) |
 | Price | 7.86 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.336 / 0.123 |
+| Bull / Bear Edge | 0.388 / 0.118 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 1.1590 / 0.8988 / 1.290 |
-| Primary 0.45d Spread / OI / DTE | 174.19% / 242 / 36 |
+| IV 45d / RV 20d / Vol Ratio | 1.2590 / 0.8733 / 1.442 |
+| Primary 0.45d Spread / OI / DTE | 167.57% / 242 / 35 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 174.2% |
+| Risk Note |  | convexity_gate: spread 167.6% |
 
 ## Catalyst & Constituent ETFs
 
@@ -64,16 +64,16 @@ wiki_state_hash: 7713dc09c60758e6b7c75296f97e6bf3383b8aad9aaeb3f24cca6d1c1fa5a1e
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-10)
+## Stage 5: Live Signal Telemetry (2026-12-11)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 52.71% | 2.56 | 0.0378 | 10.52% | 0.7 | None |
+| -4.01 | 66.15% | 2.56 | 0.2323 | 12.37% | 0.7 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $19.60 was 156% above HIMX's recorded price of $7.64 (2 analysts)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on HIMX surged to 149% of volume, well above its 20-day avg of 18%
-- **[medium] `price_sentiment_divergence`:** HIMX price up 3.2% with lower than average volume (916.36K vs 1.22M average, 0.7x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $19.60 was 169% above HIMX's recorded price of $7.26 (2 analysts)
+- **[medium] `options_oi_wall_concentration`:** HIMX has a large call open-interest wall at the $10 strike for 2027-01-15: 13,567 contracts, 15% of all call open interest. Large walls often act as reference levels into expiry.
+- **[medium] `price_sentiment_divergence`:** HIMX price down 5.0% with significantly lower volume (0 vs 1.27M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->
