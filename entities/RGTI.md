@@ -3,9 +3,9 @@ ticker: RGTI
 name: "Rigetti Computing, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -67.26
-quant_composite_score: 16.37
-market_cap: 3659208525.0
+net_score: -53.31
+quant_composite_score: 23.35
+market_cap: 3520381410.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -36,7 +36,7 @@ tags:
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: f15edeb78b95fc547c4657c83a049ddf5172305920c092d1dbdfe601c29a54be
+wiki_state_hash: 57e4324d6c69796816cc8bb5a2c3cf3f210601c5e96409a93b4bcb266ace9f96
 ---
 
 # Rigetti Computing, Inc. (RGTI)
@@ -47,12 +47,12 @@ wiki_state_hash: f15edeb78b95fc547c4657c83a049ddf5172305920c092d1dbdfe601c29a54b
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -67.26 / 16.37 |
-| Market Cap | $3.66B (Sweet Spot $2B-$80B: Yes) |
-| Price | 10.68 |
+| Net Score / Quant Composite | -53.31 / 23.35 |
+| Market Cap | $3.52B (Sweet Spot $2B-$80B: Yes) |
+| Price | 10.27 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.296 / 0.989 |
+| Bull / Bear Edge | 0.381 / 0.886 |
 
 ## 45-DTE Options Surface
 
@@ -69,7 +69,7 @@ wiki_state_hash: f15edeb78b95fc547c4657c83a049ddf5172305920c092d1dbdfe601c29a54b
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (2.24%), QTUM (0.81%)
+- Constituent ETFs: XSD (2.24%), QTUM (0.78%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

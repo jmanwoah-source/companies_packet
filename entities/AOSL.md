@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: -31.93
 quant_composite_score: 34.03
-market_cap: 767257464.0
+market_cap: 737549352.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 3d93a87b41a9b5c5b3c3ccdf36efd172f8ff429dcb941f80e716243a0596b8df
+wiki_state_hash: c04ee3b7f4aa5a79da55c4bfc7e78aa579785d6f95445d5a472de2737894a27c
 ---
 
 # Alpha and Omega Semiconductor Limited (AOSL)
@@ -33,8 +33,8 @@ wiki_state_hash: 3d93a87b41a9b5c5b3c3ccdf36efd172f8ff429dcb941f80e716243a0596b8d
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -31.93 / 34.03 |
-| Market Cap | $767.3M (Sweet Spot $2B-$80B: No) |
-| Price | 25.31 |
+| Market Cap | $737.5M (Sweet Spot $2B-$80B: No) |
+| Price | 24.33 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.376 / 0.657 |
@@ -53,8 +53,8 @@ wiki_state_hash: 3d93a87b41a9b5c5b3c3ccdf36efd172f8ff429dcb941f80e716243a0596b8d
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 59, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (0.69%)
+- Earnings: 2027-02-08 (days: 58, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (0.67%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

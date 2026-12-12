@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: -84.01
 quant_composite_score: 8.0
-market_cap: 2420538816.0
+market_cap: 2352673241.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -29,7 +29,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 35d5d82cd1133ff330ef16f9b48533e9ad8e41289460085403db7d6913251371
+wiki_state_hash: 93bb9ad1d20fdcc69bbf083efd7a286843e99ebdfd8471b3e3c210c6d0f91be7
 ---
 
 # Veeco Instruments Inc. (VECO)
@@ -41,8 +41,8 @@ wiki_state_hash: 35d5d82cd1133ff330ef16f9b48533e9ad8e41289460085403db7d691325137
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -84.01 / 8.00 |
-| Market Cap | $2.42B (Sweet Spot $2B-$80B: Yes) |
-| Price | 39.59 |
+| Market Cap | $2.35B (Sweet Spot $2B-$80B: Yes) |
+| Price | 38.48 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.031 / 1.070 |

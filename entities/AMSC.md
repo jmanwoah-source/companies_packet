@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: -74.6
 quant_composite_score: 12.7
-market_cap: 1223974740.0
+market_cap: 1161709992.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -29,7 +29,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: b2b867d3458738936843facfbd2b7aeba2448f6c90e1802a59c4c34bcde95f57
+wiki_state_hash: 309fba8a39c0fefe2ceefcda1d04130261d478d5f36b49f7e6b2bf1bb7f931dc
 ---
 
 # American Superconductor Corporation (AMSC)
@@ -41,8 +41,8 @@ wiki_state_hash: b2b867d3458738936843facfbd2b7aeba2448f6c90e1802a59c4c34bcde95f5
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -74.60 / 12.70 |
-| Market Cap | $1.22B (Sweet Spot $2B-$80B: No) |
-| Price | 25.26 |
+| Market Cap | $1.16B (Sweet Spot $2B-$80B: No) |
+| Price | 23.98 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.211 / 1.030 |
@@ -61,8 +61,8 @@ wiki_state_hash: b2b867d3458738936843facfbd2b7aeba2448f6c90e1802a59c4c34bcde95f5
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 54, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (0.16%)
+- Earnings: 2027-02-03 (days: 53, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (0.15%)
 
 ## Adversarial Red Team
 

@@ -3,9 +3,9 @@ ticker: ENTG
 name: "Entegris, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -68.95
-quant_composite_score: 15.52
-market_cap: 24348680000.0
+net_score: -54.34
+quant_composite_score: 22.83
+market_cap: 21604392000.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 37186e0d4a9f16005ccc5f68c310363fed17387211068e0d2afeab49314cf214
+wiki_state_hash: d9bdaa17867525998888dea7de6c6cda338ceedf18c8ae734a4df7f1fb6770cf
 ---
 
 # Entegris, Inc. (ENTG)
@@ -43,12 +43,12 @@ wiki_state_hash: 37186e0d4a9f16005ccc5f68c310363fed17387211068e0d2afeab49314cf21
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -68.95 / 15.52 |
-| Market Cap | $24.35B (Sweet Spot $2B-$80B: Yes) |
-| Price | 159.35 |
+| Net Score / Quant Composite | -54.34 / 22.83 |
+| Market Cap | $21.60B (Sweet Spot $2B-$80B: Yes) |
+| Price | 141.39 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.213 / 0.933 |
+| Bull / Bear Edge | 0.288 / 0.806 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: 37186e0d4a9f16005ccc5f68c310363fed17387211068e0d2afeab49314cf21
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

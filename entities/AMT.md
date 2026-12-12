@@ -3,9 +3,9 @@ ticker: AMT
 name: "American Tower Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -36.51
-quant_composite_score: 31.74
-market_cap: 87085603920.0
+net_score: -26.32
+quant_composite_score: 36.84
+market_cap: 87744148800.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -29,7 +29,7 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: b51138cd39a103e4edbda4531c5a182a9bc0cb9c0090c1451a82aacf708d719f
+wiki_state_hash: ddee6db3f3f5026701fbe9ccf7d3333f31d5920b5cead8102441e146b490a952
 ---
 
 # American Tower Corporation (AMT)
@@ -40,12 +40,12 @@ wiki_state_hash: b51138cd39a103e4edbda4531c5a182a9bc0cb9c0090c1451a82aacf708d719
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -36.51 / 31.74 |
-| Market Cap | $87.09B (Sweet Spot $2B-$80B: No) |
-| Price | 187.78 |
+| Net Score / Quant Composite | -26.32 / 36.84 |
+| Market Cap | $87.74B (Sweet Spot $2B-$80B: No) |
+| Price | 189.20 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.336 / 0.661 |
+| Bull / Bear Edge | 0.378 / 0.607 |
 
 ## 45-DTE Options Surface
 
@@ -62,7 +62,7 @@ wiki_state_hash: b51138cd39a103e4edbda4531c5a182a9bc0cb9c0090c1451a82aacf708d719
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: DTCR (15.23%)
+- Constituent ETFs: DTCR (16.26%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

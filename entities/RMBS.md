@@ -3,9 +3,9 @@ ticker: RMBS
 name: "Rambus Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 73.34
-quant_composite_score: 86.67
-market_cap: 8312791520.0
+net_score: 71.45
+quant_composite_score: 85.72
+market_cap: 8857910160.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 00cdb6156232b65c9b4598d1558b1a1243ddd7ae038f1164337ba2d6b7afe4cd
+wiki_state_hash: 79b43f9fd13be3dcbf66eec0e67c2cf2a3167129116e6548a4be041c9aa80cac
 ---
 
 # Rambus Inc. (RMBS)
@@ -42,12 +42,12 @@ wiki_state_hash: 00cdb6156232b65c9b4598d1558b1a1243ddd7ae038f1164337ba2d6b7afe4c
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 73.34 / 86.67 |
-| Market Cap | $8.31B (Sweet Spot $2B-$80B: Yes) |
-| Price | 77.62 |
+| Net Score / Quant Composite | 71.45 / 85.72 |
+| Market Cap | $8.86B (Sweet Spot $2B-$80B: Yes) |
+| Price | 82.71 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.796 / 0.000 |
+| Bull / Bear Edge | 0.783 / 0.021 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: 00cdb6156232b65c9b4598d1558b1a1243ddd7ae038f1164337ba2d6b7afe4c
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-01 (days: 52, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.72%)
+- Earnings: 2027-02-01 (days: 51, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.84%)
 
 ## Adversarial Red Team
 

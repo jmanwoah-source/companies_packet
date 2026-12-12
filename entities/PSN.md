@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: 11.71
 quant_composite_score: 55.86
-market_cap: 6183530010.0
+market_cap: 6371389430.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -31,7 +31,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 385a935fac4cf577260738e0feafb9ab6b799dac6684b83495506338bb6ce857
+wiki_state_hash: 4e628a8796691c4ad0a0a7ee491fa959c4988599aa1d83d292dc69505ce07f04
 ---
 
 # Parsons Corporation (PSN)
@@ -43,8 +43,8 @@ wiki_state_hash: 385a935fac4cf577260738e0feafb9ab6b799dac6684b83495506338bb6ce85
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 11.71 / 55.86 |
-| Market Cap | $6.18B (Sweet Spot $2B-$80B: Yes) |
-| Price | 58.59 |
+| Market Cap | $6.37B (Sweet Spot $2B-$80B: Yes) |
+| Price | 60.37 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.550 / 0.450 |
@@ -63,8 +63,8 @@ wiki_state_hash: 385a935fac4cf577260738e0feafb9ab6b799dac6684b83495506338bb6ce85
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
-- Constituent ETFs: JEDI (1.66%), SHLD (1.03%)
+- Earnings: 2027-02-10 (days: 60, tag: CLEAN_WINDOW)
+- Constituent ETFs: JEDI (1.81%), SHLD (1.05%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

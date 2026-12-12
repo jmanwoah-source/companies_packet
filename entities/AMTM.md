@@ -3,9 +3,9 @@ ticker: AMTM
 name: "Amentum Holdings, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 83.5
-quant_composite_score: 91.75
-market_cap: 6284356210.0
+net_score: 81.28
+quant_composite_score: 90.64
+market_cap: 6127858624.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 9c33c68e103644725749f3271064750522ec2da9d74d13f0bc8cb0e811ef979d
+wiki_state_hash: 0c4498f2288b66aa7e3f21ac266556bb6fe783a2feba5a488d0cf4e687344de7
 ---
 
 # Amentum Holdings, Inc. (AMTM)
@@ -33,12 +33,12 @@ wiki_state_hash: 9c33c68e103644725749f3271064750522ec2da9d74d13f0bc8cb0e811ef979
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 83.50 / 91.75 |
-| Market Cap | $6.28B (Sweet Spot $2B-$80B: Yes) |
-| Price | 25.70 |
+| Net Score / Quant Composite | 81.28 / 90.64 |
+| Market Cap | $6.13B (Sweet Spot $2B-$80B: Yes) |
+| Price | 25.06 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.110 / 0.086 |
+| Bull / Bear Edge | 1.080 / 0.115 |
 
 ## 45-DTE Options Surface
 
@@ -54,8 +54,8 @@ wiki_state_hash: 9c33c68e103644725749f3271064750522ec2da9d74d13f0bc8cb0e811ef979
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 59, tag: CLEAN_WINDOW)
-- Constituent ETFs: SHLD (0.84%)
+- Earnings: 2027-02-08 (days: 58, tag: CLEAN_WINDOW)
+- Constituent ETFs: SHLD (0.82%)
 
 ## Adversarial Red Team
 

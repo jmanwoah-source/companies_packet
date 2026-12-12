@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: -86.86
 quant_composite_score: 6.57
-market_cap: 756277685.0
+market_cap: 665412528.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 2cb34218a9e525a729e6aa567d0a49691b45ed25dfb0fc9715e6a8a91e4e04af
+wiki_state_hash: bf5974e3e811741941d35b3a64da183f37e3883c57cbdc1fe13b1b2b1d8f4c55
 ---
 
 # Aeva Technologies, Inc. (AEVA)
@@ -32,8 +32,8 @@ wiki_state_hash: 2cb34218a9e525a729e6aa567d0a49691b45ed25dfb0fc9715e6a8a91e4e04a
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -86.86 / 6.57 |
-| Market Cap | $756.3M (Sweet Spot $2B-$80B: No) |
-| Price | 10.82 |
+| Market Cap | $665.4M (Sweet Spot $2B-$80B: No) |
+| Price | 9.52 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.081 / 1.209 |

@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: NEUTRAL
 net_score: -52.65
 quant_composite_score: 23.67
-market_cap: 12470819254.0
+market_cap: 12126954753.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -33,7 +33,7 @@ tags:
 - gate/note_convexity
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 2f1c148d1e9e82c09f9878ee404630951a20b299127776d9a60a699de426642b
+wiki_state_hash: 840a27261cec908e254d38ea2c5d6e78193f27a8e0b3152711097c30465ebd17
 ---
 
 # Trimble Inc. (TRMB)
@@ -45,8 +45,8 @@ wiki_state_hash: 2f1c148d1e9e82c09f9878ee404630951a20b299127776d9a60a699de426642
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -52.65 / 23.67 |
-| Market Cap | $12.47B (Sweet Spot $2B-$80B: Yes) |
-| Price | 54.40 |
+| Market Cap | $12.13B (Sweet Spot $2B-$80B: Yes) |
+| Price | 52.90 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.255 / 0.752 |
@@ -65,8 +65,8 @@ wiki_state_hash: 2f1c148d1e9e82c09f9878ee404630951a20b299127776d9a60a699de426642
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 60, tag: CLEAN_WINDOW)
-- Constituent ETFs: ROBO (1.26%), GRID (0.05%)
+- Earnings: 2027-02-09 (days: 59, tag: CLEAN_WINDOW)
+- Constituent ETFs: ROBO (1.31%), GRID (0.06%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

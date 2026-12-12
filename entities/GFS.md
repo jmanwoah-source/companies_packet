@@ -3,9 +3,9 @@ ticker: GFS
 name: "GLOBALFOUNDRIES Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 13.72
-quant_composite_score: 56.86
-market_cap: 21176304949.0
+net_score: 3.61
+quant_composite_score: 51.8
+market_cap: 20254403101.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -29,7 +29,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 949695035d993ad2382bda9e101c863399631885f29212e2cd4701f1cc01d4fd
+wiki_state_hash: c2085bea06602d336a069ac06689429633ab3823561c89fd514261b0432c7a68
 ---
 
 # GLOBALFOUNDRIES Inc. (GFS)
@@ -40,12 +40,12 @@ wiki_state_hash: 949695035d993ad2382bda9e101c863399631885f29212e2cd4701f1cc01d4f
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 13.72 / 56.86 |
-| Market Cap | $21.18B (Sweet Spot $2B-$80B: Yes) |
-| Price | 38.59 |
+| Net Score / Quant Composite | 3.61 / 51.80 |
+| Market Cap | $20.25B (Sweet Spot $2B-$80B: Yes) |
+| Price | 36.91 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.449 / 0.332 |
+| Bull / Bear Edge | 0.418 / 0.387 |
 
 ## 45-DTE Options Surface
 
@@ -61,7 +61,7 @@ wiki_state_hash: 949695035d993ad2382bda9e101c863399631885f29212e2cd4701f1cc01d4f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-10 (days: 60, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

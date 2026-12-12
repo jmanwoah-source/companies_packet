@@ -5,7 +5,7 @@ pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
 net_score: -1.33
 quant_composite_score: 49.34
-market_cap: 278335494400.0
+market_cap: 278038617600.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -34,7 +34,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: e1baba7b03ce534ec11eff358813453da0f55954b842a88b5ad3930a34060990
+wiki_state_hash: 45f431de7bbfec11c37a582bf14b892eb1be6797d8ecfda077cde6cae71e126a
 ---
 
 # RTX Corporation (RTX)
@@ -46,8 +46,8 @@ wiki_state_hash: e1baba7b03ce534ec11eff358813453da0f55954b842a88b5ad3930a3406099
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -1.33 / 49.34 |
-| Market Cap | $278.34B (Sweet Spot $2B-$80B: No) |
-| Price | 206.26 |
+| Market Cap | $278.04B (Sweet Spot $2B-$80B: No) |
+| Price | 206.04 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.347 / 0.358 |
@@ -66,8 +66,8 @@ wiki_state_hash: e1baba7b03ce534ec11eff358813453da0f55954b842a88b5ad3930a3406099
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 46, tag: CLEAN_WINDOW)
-- Constituent ETFs: SHLD (7.58%), QTUM (1.52%), JEDI (0.67%)
+- Earnings: 2027-01-26 (days: 45, tag: CLEAN_WINDOW)
+- Constituent ETFs: SHLD (7.46%), QTUM (1.64%), JEDI (0.70%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

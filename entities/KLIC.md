@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: -76.76
 quant_composite_score: 11.62
-market_cap: 3193586132.0
+market_cap: 3059792906.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 5767ac04ce229b78ac5fef628c032f6f26e9e5d4af01e364d67e3de278bad68a
+wiki_state_hash: 545cd8495608c2ce6c4b70e98a62684019369b2fc38e809ee86f65b3318a342b
 ---
 
 # Kulicke and Soffa Industries, Inc. (KLIC)
@@ -45,8 +45,8 @@ wiki_state_hash: 5767ac04ce229b78ac5fef628c032f6f26e9e5d4af01e364d67e3de278bad68
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -76.76 / 11.62 |
-| Market Cap | $3.19B (Sweet Spot $2B-$80B: Yes) |
-| Price | 60.39 |
+| Market Cap | $3.06B (Sweet Spot $2B-$80B: Yes) |
+| Price | 57.86 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.165 / 1.027 |
@@ -65,7 +65,7 @@ wiki_state_hash: 5767ac04ce229b78ac5fef628c032f6f26e9e5d4af01e364d67e3de278bad68
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

@@ -3,9 +3,9 @@ ticker: ONTO
 name: "Onto Innovation Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -50.29
-quant_composite_score: 24.85
-market_cap: 9268588369.0
+net_score: -41.57
+quant_composite_score: 29.21
+market_cap: 8458697419.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 2693a3fe2022fbd84e9d9f2098a81262b2866e7557277095f682bb19ead337ac
+wiki_state_hash: 9dbbadef151c4fb5673b0df3f35c3dca16e4f8aa23a7b479b3956ef669517cd9
 ---
 
 # Onto Innovation Inc. (ONTO)
@@ -41,12 +41,12 @@ wiki_state_hash: 2693a3fe2022fbd84e9d9f2098a81262b2866e7557277095f682bb19ead337a
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -50.29 / 24.85 |
-| Market Cap | $9.27B (Sweet Spot $2B-$80B: Yes) |
-| Price | 188.83 |
+| Net Score / Quant Composite | -41.57 / 29.21 |
+| Market Cap | $8.46B (Sweet Spot $2B-$80B: Yes) |
+| Price | 172.33 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.352 / 0.822 |
+| Bull / Bear Edge | 0.394 / 0.771 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: 2693a3fe2022fbd84e9d9f2098a81262b2866e7557277095f682bb19ead337a
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.99%)
+- Constituent ETFs: QTUM (0.89%)
 
 ## Adversarial Red Team
 

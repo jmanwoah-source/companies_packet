@@ -3,9 +3,9 @@ ticker: GEV
 name: "GE Vernova Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -42.54
-quant_composite_score: 28.73
-market_cap: 207816491911.0
+net_score: -17.6
+quant_composite_score: 41.2
+market_cap: 181285262815.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/approved
 - liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: f4d961f3091f663c629aed2dc8286c47620948fe0920789506076adde34314b0
+wiki_state_hash: 5f9727cc5674222e4d27e7fad2485524b72812a9f038cb6e48525dfeb1c1eabe
 ---
 
 # GE Vernova Inc. (GEV)
@@ -42,12 +42,12 @@ wiki_state_hash: f4d961f3091f663c629aed2dc8286c47620948fe0920789506076adde34314b
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -42.54 / 28.73 |
-| Market Cap | $207.82B (Sweet Spot $2B-$80B: No) |
-| Price | 785.17 |
+| Net Score / Quant Composite | -17.60 / 41.20 |
+| Market Cap | $181.29B (Sweet Spot $2B-$80B: No) |
+| Price | 684.93 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.412 / 0.798 |
+| Bull / Bear Edge | 0.518 / 0.670 |
 
 ## 45-DTE Options Surface
 
@@ -62,8 +62,8 @@ wiki_state_hash: f4d961f3091f663c629aed2dc8286c47620948fe0920789506076adde34314b
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 47, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (0.97%)
+- Earnings: 2027-01-27 (days: 46, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (0.87%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

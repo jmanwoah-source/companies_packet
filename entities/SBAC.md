@@ -3,9 +3,9 @@ ticker: SBAC
 name: "SBA Communications Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 11.93
-quant_composite_score: 55.97
-market_cap: 18974567600.0
+net_score: 24.74
+quant_composite_score: 62.37
+market_cap: 18828368400.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 55ab0f1c1b3268062860f675b5b5d64671ba8a6555a60cb79b913afa319c32cd
+wiki_state_hash: 6ef526df387bbfbf9573fbb86766f0d5b68b5fdb671a692c63836091e5f7fb69
 ---
 
 # SBA Communications Corporation (SBAC)
@@ -43,12 +43,12 @@ wiki_state_hash: 55ab0f1c1b3268062860f675b5b5d64671ba8a6555a60cb79b913afa319c32c
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 11.93 / 55.97 |
-| Market Cap | $18.97B (Sweet Spot $2B-$80B: Yes) |
-| Price | 181.70 |
+| Net Score / Quant Composite | 24.74 / 62.37 |
+| Market Cap | $18.83B (Sweet Spot $2B-$80B: Yes) |
+| Price | 180.30 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.627 / 0.525 |
+| Bull / Bear Edge | 0.678 / 0.464 |
 
 ## 45-DTE Options Surface
 
@@ -65,7 +65,7 @@ wiki_state_hash: 55ab0f1c1b3268062860f675b5b5d64671ba8a6555a60cb79b913afa319c32c
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: DTCR (4.92%)
+- Constituent ETFs: DTCR (5.26%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

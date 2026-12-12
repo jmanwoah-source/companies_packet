@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: NEUTRAL
 net_score: 50.96
 quant_composite_score: 75.48
-market_cap: 25192734715.0
+market_cap: 23921971521.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "RICH_VOL"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/thin_risk
-wiki_state_hash: 169bad4a6c57e76a312622ab4c9a61f0c9a0bdbaea8930a1802916e18c6661a5
+wiki_state_hash: 002d996dc9687684187884fab4ce9e3868ece1ba3dc5795b98d9124022e30af2
 ---
 
 # Samsara Inc. (IOT)
@@ -43,8 +43,8 @@ wiki_state_hash: 169bad4a6c57e76a312622ab4c9a61f0c9a0bdbaea8930a1802916e18c6661a
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 50.96 / 75.48 |
-| Market Cap | $25.19B (Sweet Spot $2B-$80B: Yes) |
-| Price | 43.02 |
+| Market Cap | $23.92B (Sweet Spot $2B-$80B: Yes) |
+| Price | 40.85 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.607 / 0.129 |
@@ -62,8 +62,8 @@ wiki_state_hash: 169bad4a6c57e76a312622ab4c9a61f0c9a0bdbaea8930a1802916e18c6661a
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: -8, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: ROBO (1.53%)
+- Earnings: 2026-12-03 (days: -9, tag: POST_EARNINGS_DRIFT)
+- Constituent ETFs: ROBO (1.59%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

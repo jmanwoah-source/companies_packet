@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: -81.89
 quant_composite_score: 9.05
-market_cap: 4578709625.0
+market_cap: 4629164820.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/filing_risk
-wiki_state_hash: e038811aec01d11280541a6d25c0066c134c8c0835b8a7625428376b761a7b1b
+wiki_state_hash: f2b5c49710813aebf6ebbfe8bcdcd1afa3c140845ac3c72bb4904009408acfd9
 ---
 
 # Synaptics Incorporated (SYNA)
@@ -43,8 +43,8 @@ wiki_state_hash: e038811aec01d11280541a6d25c0066c134c8c0835b8a7625428376b761a7b1
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -81.89 / 9.05 |
-| Market Cap | $4.58B (Sweet Spot $2B-$80B: Yes) |
-| Price | 115.25 |
+| Market Cap | $4.63B (Sweet Spot $2B-$80B: Yes) |
+| Price | 116.52 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.052 / 1.033 |
@@ -63,8 +63,8 @@ wiki_state_hash: e038811aec01d11280541a6d25c0066c134c8c0835b8a7625428376b761a7b1
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 55, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (3.50%)
+- Earnings: 2027-02-04 (days: 54, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (3.93%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

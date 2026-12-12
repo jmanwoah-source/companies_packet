@@ -3,9 +3,9 @@ ticker: BKSY
 name: "BlackSky Technology Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -57.95
-quant_composite_score: 21.02
-market_cap: 660915465.0
+net_score: -70.09
+quant_composite_score: 14.95
+market_cap: 678178182.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -23,7 +23,7 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/thin_risk
-wiki_state_hash: 5e94ab6c0da432a0431b0594df5fe5f10933a1797ca39e7dc0802bfbe59119f3
+wiki_state_hash: 8af28a39bf7412a98478f17de0e69e635a520b346ec2820c794f9798a773f3ae
 ---
 
 # BlackSky Technology Inc. (BKSY)
@@ -34,12 +34,12 @@ wiki_state_hash: 5e94ab6c0da432a0431b0594df5fe5f10933a1797ca39e7dc0802bfbe59119f
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -57.95 / 21.02 |
-| Market Cap | $660.9M (Sweet Spot $2B-$80B: No) |
-| Price | 16.08 |
+| Net Score / Quant Composite | -70.09 / 14.95 |
+| Market Cap | $678.2M (Sweet Spot $2B-$80B: No) |
+| Price | 16.50 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.300 / 0.863 |
+| Bull / Bear Edge | 0.210 / 0.949 |
 
 ## 45-DTE Options Surface
 
@@ -55,7 +55,7 @@ wiki_state_hash: 5e94ab6c0da432a0431b0594df5fe5f10933a1797ca39e7dc0802bfbe59119f
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (3.87%), SHLD (0.11%)
+- Constituent ETFs: JEDI (3.87%), SHLD (0.10%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

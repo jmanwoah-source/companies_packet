@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: -6.7
 quant_composite_score: 46.65
-market_cap: 34400728413.0
+market_cap: 37107705585.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 2ac6bb9679a3c6523bcb203bd087d13f39439e6422a9c9e337e4eaa83c7613ec
+wiki_state_hash: 394e6eb7e703500e2f0b2d92b27256bb2f37179ebd66e0301193aa914efc84f1
 ---
 
 # Elbit Systems Ltd. (ESLT)
@@ -34,8 +34,8 @@ wiki_state_hash: 2ac6bb9679a3c6523bcb203bd087d13f39439e6422a9c9e337e4eaa83c7613e
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -6.70 / 46.65 |
-| Market Cap | $34.40B (Sweet Spot $2B-$80B: Yes) |
-| Price | 733.77 |
+| Market Cap | $37.11B (Sweet Spot $2B-$80B: Yes) |
+| Price | 791.51 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.564 / 0.621 |
@@ -55,7 +55,7 @@ wiki_state_hash: 2ac6bb9679a3c6523bcb203bd087d13f39439e6422a9c9e337e4eaa83c7613e
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (0.68%)
+- Constituent ETFs: JEDI (0.75%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

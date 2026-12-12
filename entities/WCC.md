@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: -71.7
 quant_composite_score: 14.15
-market_cap: 15723274311.0
+market_cap: 14473919852.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 5423839ac17eee5279da86e7a925b4217fe44759ac1bf53e4792779833543ccb
+wiki_state_hash: d5fd27f4f497f85b666cc1f087a7c5ed0a4ee7c1373a52aaf4888c331eae993c
 ---
 
 # WESCO International, Inc. (WCC)
@@ -42,8 +42,8 @@ wiki_state_hash: 5423839ac17eee5279da86e7a925b4217fe44759ac1bf53e4792779833543cc
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -71.70 / 14.15 |
-| Market Cap | $15.72B (Sweet Spot $2B-$80B: Yes) |
-| Price | 323.06 |
+| Market Cap | $14.47B (Sweet Spot $2B-$80B: Yes) |
+| Price | 297.39 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.212 / 0.979 |
@@ -62,8 +62,8 @@ wiki_state_hash: 5423839ac17eee5279da86e7a925b4217fe44759ac1bf53e4792779833543cc
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 60, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (0.08%)
+- Earnings: 2027-02-09 (days: 59, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (0.07%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

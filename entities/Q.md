@@ -3,9 +3,9 @@ ticker: Q
 name: "Qnity Electronics, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -21.22
-quant_composite_score: 39.39
-market_cap: 24138236202.0
+net_score: -9.6
+quant_composite_score: 45.2
+market_cap: 22206675602.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: a890a6df413bf9cc55c1fa78e1464d2375e0f1ff03e307b4b419756fdfa5ff53
+wiki_state_hash: c389cdac1627578d2340ead3316d3407e09eba85908641c1135670e789d9acc6
 ---
 
 # Qnity Electronics, Inc. (Q)
@@ -42,12 +42,12 @@ wiki_state_hash: a890a6df413bf9cc55c1fa78e1464d2375e0f1ff03e307b4b419756fdfa5ff5
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -21.22 / 39.39 |
-| Market Cap | $24.14B (Sweet Spot $2B-$80B: Yes) |
-| Price | 115.47 |
+| Net Score / Quant Composite | -9.60 / 45.20 |
+| Market Cap | $22.21B (Sweet Spot $2B-$80B: Yes) |
+| Price | 106.23 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.432 / 0.615 |
+| Bull / Bear Edge | 0.470 / 0.551 |
 
 ## 45-DTE Options Surface
 

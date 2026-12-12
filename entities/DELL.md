@@ -3,9 +3,9 @@ ticker: DELL
 name: "Dell Technologies Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 48.54
-quant_composite_score: 74.27
-market_cap: 225198513672.0
+net_score: 62.25
+quant_composite_score: 81.13
+market_cap: 188287425530.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - liquidity/tight
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 5668484691cd10dbd3fdf09f0d8cf8205e8c81f1cdeb52586dd03dcee0452531
+wiki_state_hash: 36d3fbbd928f99c8a6e18e7cf922385331baf57b6b7b1df9847f5059301c031f
 ---
 
 # Dell Technologies Inc. (DELL)
@@ -42,12 +42,12 @@ wiki_state_hash: 5668484691cd10dbd3fdf09f0d8cf8205e8c81f1cdeb52586dd03dcee045253
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 48.54 / 74.27 |
-| Market Cap | $225.20B (Sweet Spot $2B-$80B: No) |
-| Price | 354.19 |
+| Net Score / Quant Composite | 62.25 / 81.13 |
+| Market Cap | $188.29B (Sweet Spot $2B-$80B: No) |
+| Price | 300.80 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.790 / 0.340 |
+| Bull / Bear Edge | 0.867 / 0.247 |
 
 ## 45-DTE Options Surface
 
@@ -62,7 +62,7 @@ wiki_state_hash: 5668484691cd10dbd3fdf09f0d8cf8205e8c81f1cdeb52586dd03dcee045253
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-24 (days: -17, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-24 (days: -18, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

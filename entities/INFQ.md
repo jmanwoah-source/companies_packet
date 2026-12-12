@@ -5,8 +5,8 @@ pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
 net_score: -60.74
 quant_composite_score: 19.63
-market_cap: 2079209425.0
-execution_sweet_spot: true
+market_cap: 1904999277.0
+execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
@@ -26,13 +26,12 @@ s5_updated: "2026-12-11"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
-- mcap/mid
-- mcap/sweet_spot_2b_80b
+- mcap/small
 - tier/neutral
 - gate/approved
 - liquidity/thin_risk
 - signal/sympathy_lag
-wiki_state_hash: 11fa42b46b1b8b30e678c289762d4e5f54f3a75e3455b494843180ff49f0d68c
+wiki_state_hash: eed49d85f69fbc86d9cefb59e326a6f0fb128af9921fe3e1f23b2a0043243d28
 ---
 
 # Infleqtion Inc (INFQ)
@@ -44,8 +43,8 @@ wiki_state_hash: 11fa42b46b1b8b30e678c289762d4e5f54f3a75e3455b494843180ff49f0d68
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -60.74 / 19.63 |
-| Market Cap | $2.08B (Sweet Spot $2B-$80B: Yes) |
-| Price | 9.19 |
+| Market Cap | $1.90B (Sweet Spot $2B-$80B: No) |
+| Price | 8.42 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.338 / 0.937 |
@@ -64,7 +63,7 @@ wiki_state_hash: 11fa42b46b1b8b30e678c289762d4e5f54f3a75e3455b494843180ff49f0d68
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.98%)
+- Constituent ETFs: QTUM (0.90%)
 
 ## Adversarial Red Team
 

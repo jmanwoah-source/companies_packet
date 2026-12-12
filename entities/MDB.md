@@ -5,7 +5,7 @@ pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
 net_score: 82.12
 quant_composite_score: 91.06
-market_cap: 20939573846.0
+market_cap: 20310798915.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/filing_risk
-wiki_state_hash: 4dfdc7b3f7141ecbeb26f076d696979fea2d6dfc089e295bb54740e4250ad19c
+wiki_state_hash: 7a4470171ed6895dda5a4ec05764fb4a99dbdc4770c035c64d909cdb47920100
 ---
 
 # MongoDB, Inc. (MDB)
@@ -46,8 +46,8 @@ wiki_state_hash: 4dfdc7b3f7141ecbeb26f076d696979fea2d6dfc089e295bb54740e4250ad19
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 82.12 / 91.06 |
-| Market Cap | $20.94B (Sweet Spot $2B-$80B: Yes) |
-| Price | 260.09 |
+| Market Cap | $20.31B (Sweet Spot $2B-$80B: Yes) |
+| Price | 252.28 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
 | Bull / Bear Edge | 1.100 / 0.113 |
@@ -65,8 +65,8 @@ wiki_state_hash: 4dfdc7b3f7141ecbeb26f076d696979fea2d6dfc089e295bb54740e4250ad19
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: -10, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: QTUM (0.98%)
+- Earnings: 2026-12-01 (days: -11, tag: POST_EARNINGS_DRIFT)
+- Constituent ETFs: QTUM (1.06%)
 
 ## Adversarial Red Team
 

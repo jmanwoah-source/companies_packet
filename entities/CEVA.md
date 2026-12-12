@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: -70.49
 quant_composite_score: 14.75
-market_cap: 718602032.0
+market_cap: 727160214.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: f695e4e537a9b09336945c0a020c645cc39558b998e947c27285b20b8e711e88
+wiki_state_hash: ad5905f601cbe74a4d40f13fc9b4fd08b4f75839aa46459c6cbe07c39166404f
 ---
 
 # CEVA, Inc. (CEVA)
@@ -33,8 +33,8 @@ wiki_state_hash: f695e4e537a9b09336945c0a020c645cc39558b998e947c27285b20b8e711e8
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -70.49 / 14.75 |
-| Market Cap | $718.6M (Sweet Spot $2B-$80B: No) |
-| Price | 25.19 |
+| Market Cap | $727.2M (Sweet Spot $2B-$80B: No) |
+| Price | 25.49 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.051 / 0.797 |
@@ -54,7 +54,7 @@ wiki_state_hash: f695e4e537a9b09336945c0a020c645cc39558b998e947c27285b20b8e711e8
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (0.75%)
+- Constituent ETFs: XSD (0.80%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

@@ -3,9 +3,9 @@ ticker: ITRI
 name: "Itron, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -27.38
-quant_composite_score: 36.31
-market_cap: 4577709948.0
+net_score: -22.97
+quant_composite_score: 38.51
+market_cap: 4422882736.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 22d76531b144d97fbd8a180f94b3637294662035638aba71561a5041fb307093
+wiki_state_hash: b748a2d886e8e36fed7088feeef20e85f274cb9b5bd47e6178e18f030da9f420
 ---
 
 # Itron, Inc. (ITRI)
@@ -42,12 +42,12 @@ wiki_state_hash: 22d76531b144d97fbd8a180f94b3637294662035638aba71561a5041fb30709
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -27.38 / 36.31 |
-| Market Cap | $4.58B (Sweet Spot $2B-$80B: Yes) |
-| Price | 104.37 |
+| Net Score / Quant Composite | -22.97 / 38.51 |
+| Market Cap | $4.42B (Sweet Spot $2B-$80B: Yes) |
+| Price | 100.84 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.388 / 0.627 |
+| Bull / Bear Edge | 0.406 / 0.605 |
 
 ## 45-DTE Options Surface
 

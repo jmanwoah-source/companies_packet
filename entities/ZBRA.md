@@ -5,7 +5,7 @@ pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
 net_score: -32.04
 quant_composite_score: 33.98
-market_cap: 15640113125.0
+market_cap: 14485056750.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: a3d33a8aa562fc0bb6005baaf12dbe3f99e7499ee0ebceca5ab258683077ea51
+wiki_state_hash: eac1acdc3aa6e897e1e1bf5dfc43531d958c9952b0a01a8a1287def15c365e01
 ---
 
 # Zebra Technologies Corporation (ZBRA)
@@ -43,8 +43,8 @@ wiki_state_hash: a3d33a8aa562fc0bb6005baaf12dbe3f99e7499ee0ebceca5ab258683077ea5
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -32.04 / 33.98 |
-| Market Cap | $15.64B (Sweet Spot $2B-$80B: Yes) |
-| Price | 332.15 |
+| Market Cap | $14.49B (Sweet Spot $2B-$80B: Yes) |
+| Price | 307.62 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.350 / 0.632 |
@@ -64,7 +64,7 @@ wiki_state_hash: a3d33a8aa562fc0bb6005baaf12dbe3f99e7499ee0ebceca5ab258683077ea5
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: ROBO (1.19%)
+- Constituent ETFs: ROBO (1.17%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

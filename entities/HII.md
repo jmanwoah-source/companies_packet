@@ -3,9 +3,9 @@ ticker: HII
 name: "Huntington Ingalls Industries, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 75.66
-quant_composite_score: 87.83
-market_cap: 12417637627.0
+net_score: 78.07
+quant_composite_score: 89.03
+market_cap: 12163468540.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: bfee131e48a4c8f470d0c7296d936b9791c048ddb2a21183f3fa47b02ff36229
+wiki_state_hash: 1011c92f29b2252e9cebcc97ec9cae93e98283620d8bec7b2834703cb10be105
 ---
 
 # Huntington Ingalls Industries, Inc. (HII)
@@ -42,12 +42,12 @@ wiki_state_hash: bfee131e48a4c8f470d0c7296d936b9791c048ddb2a21183f3fa47b02ff3622
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 75.66 / 87.83 |
-| Market Cap | $12.42B (Sweet Spot $2B-$80B: Yes) |
-| Price | 315.12 |
+| Net Score / Quant Composite | 78.07 / 89.03 |
+| Market Cap | $12.16B (Sweet Spot $2B-$80B: Yes) |
+| Price | 308.67 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.940 / 0.100 |
+| Bull / Bear Edge | 0.965 / 0.075 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: bfee131e48a4c8f470d0c7296d936b9791c048ddb2a21183f3fa47b02ff3622
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 55, tag: CLEAN_WINDOW)
-- Constituent ETFs: SHLD (2.05%)
+- Earnings: 2027-02-04 (days: 54, tag: CLEAN_WINDOW)
+- Constituent ETFs: SHLD (2.02%)
 
 ## Adversarial Red Team
 

@@ -3,9 +3,9 @@ ticker: TXN
 name: "Texas Instruments Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 6.6
-quant_composite_score: 53.3
-market_cap: 257856756300.0
+net_score: 10.54
+quant_composite_score: 55.27
+market_cap: 252063454500.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -37,7 +37,7 @@ tags:
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: d21cc2362da8a7e1119a0de5405a3877e0f58b0dafdfc694d84a95cc072270f7
+wiki_state_hash: 4f9289bd8a5fd20b6e6aad71feeebdd687c3c149648a485f78639265dff6ef5c
 ---
 
 # Texas Instruments Incorporated (TXN)
@@ -48,12 +48,12 @@ wiki_state_hash: d21cc2362da8a7e1119a0de5405a3877e0f58b0dafdfc694d84a95cc072270f
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 6.60 / 53.30 |
-| Market Cap | $257.86B (Sweet Spot $2B-$80B: No) |
-| Price | 282.19 |
+| Net Score / Quant Composite | 10.54 / 55.27 |
+| Market Cap | $252.06B (Sweet Spot $2B-$80B: No) |
+| Price | 275.85 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.502 / 0.445 |
+| Bull / Bear Edge | 0.514 / 0.424 |
 
 ## 45-DTE Options Surface
 
@@ -68,8 +68,8 @@ wiki_state_hash: d21cc2362da8a7e1119a0de5405a3877e0f58b0dafdfc694d84a95cc072270f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 46, tag: CLEAN_WINDOW)
-- Constituent ETFs: SMH (6.23%), XSD (3.19%), QTUM (1.37%), GRID (1.24%)
+- Earnings: 2027-01-26 (days: 45, tag: CLEAN_WINDOW)
+- Constituent ETFs: SMH (6.47%), XSD (3.30%), QTUM (1.36%), GRID (1.23%)
 
 ## Adversarial Red Team
 

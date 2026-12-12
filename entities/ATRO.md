@@ -3,9 +3,9 @@ ticker: ATRO
 name: "Astronics Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 63.69
-quant_composite_score: 81.85
-market_cap: 2855021099.0
+net_score: 67.06
+quant_composite_score: 83.53
+market_cap: 3112066227.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 18eba627d22774c4ff8806589798ba49668c8117ecc9279bb0244922741d90ee
+wiki_state_hash: d66a4d488804120fb3462631d5c51b31cc6f9e9cdac6e7e8ccc3fce9e3deae7d
 ---
 
 # Astronics Corporation (ATRO)
@@ -32,12 +32,12 @@ wiki_state_hash: 18eba627d22774c4ff8806589798ba49668c8117ecc9279bb0244922741d90e
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 63.69 / 81.85 |
-| Market Cap | $2.86B (Sweet Spot $2B-$80B: Yes) |
-| Price | 64.31 |
+| Net Score / Quant Composite | 67.06 / 83.53 |
+| Market Cap | $3.11B (Sweet Spot $2B-$80B: Yes) |
+| Price | 70.10 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.840 / 0.200 |
+| Bull / Bear Edge | 0.865 / 0.175 |
 
 ## 45-DTE Options Surface
 

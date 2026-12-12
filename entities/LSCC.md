@@ -3,9 +3,9 @@ ticker: LSCC
 name: "Lattice Semiconductor Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -33.49
-quant_composite_score: 33.26
-market_cap: 20484766275.0
+net_score: -12.65
+quant_composite_score: 43.67
+market_cap: 21195894730.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/thin_risk
-wiki_state_hash: 046f8af3bd0b90a8268b99802e9882430d68997aa15ad9b8ec09d0c82bfd8203
+wiki_state_hash: ea86b50dc0b9b04c850bca412fdf9ed027cb8e770875694d3ace4cbcf17dd59f
 ---
 
 # Lattice Semiconductor Corporation (LSCC)
@@ -43,12 +43,12 @@ wiki_state_hash: 046f8af3bd0b90a8268b99802e9882430d68997aa15ad9b8ec09d0c82bfd820
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -33.49 / 33.26 |
-| Market Cap | $20.48B (Sweet Spot $2B-$80B: Yes) |
-| Price | 144.03 |
+| Net Score / Quant Composite | -12.65 / 43.67 |
+| Market Cap | $21.20B (Sweet Spot $2B-$80B: Yes) |
+| Price | 149.03 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.425 / 0.721 |
+| Bull / Bear Edge | 0.510 / 0.618 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: 046f8af3bd0b90a8268b99802e9882430d68997aa15ad9b8ec09d0c82bfd820
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 60, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (3.53%), QTUM (1.43%)
+- Earnings: 2027-02-09 (days: 59, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (3.79%), QTUM (1.47%)
 
 ## Adversarial Red Team
 

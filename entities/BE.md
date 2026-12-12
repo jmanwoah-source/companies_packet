@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: 53.11
 quant_composite_score: 76.55
-market_cap: 63716973046.0
+market_cap: 52017837863.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 52265ea1e7fa72cb4596282ad626c80a9973a860f5c442e2cc1be0a9502d8aad
+wiki_state_hash: 311501aaae955cba4ca846b34bd7109cea2f8f29b02f1240e5f220835c72ac11
 ---
 
 # Bloom Energy Corporation (BE)
@@ -45,8 +45,8 @@ wiki_state_hash: 52265ea1e7fa72cb4596282ad626c80a9973a860f5c442e2cc1be0a9502d8aa
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 53.11 / 76.55 |
-| Market Cap | $63.72B (Sweet Spot $2B-$80B: Yes) |
-| Price | 215.51 |
+| Market Cap | $52.02B (Sweet Spot $2B-$80B: Yes) |
+| Price | 175.94 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
 | Bull / Bear Edge | 0.786 / 0.283 |
@@ -64,7 +64,7 @@ wiki_state_hash: 52265ea1e7fa72cb4596282ad626c80a9973a860f5c442e2cc1be0a9502d8aa
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

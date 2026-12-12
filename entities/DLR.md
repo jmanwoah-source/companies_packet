@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: NEUTRAL
 net_score: -73.05
 quant_composite_score: 13.47
-market_cap: 64095971267.0
+market_cap: 61534705033.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 272e17b25df3883a50806fe60949c07bf5d024414c979cf4054f2291fcf99bc4
+wiki_state_hash: 3f811b4f2ad26bf967f65815ce07443e7a2913565bf10e5785b577cd320012b6
 ---
 
 # Digital Realty Trust, Inc. (DLR)
@@ -43,8 +43,8 @@ wiki_state_hash: 272e17b25df3883a50806fe60949c07bf5d024414c979cf4054f2291fcf99bc
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -73.05 / 13.47 |
-| Market Cap | $64.10B (Sweet Spot $2B-$80B: Yes) |
-| Price | 169.42 |
+| Market Cap | $61.53B (Sweet Spot $2B-$80B: Yes) |
+| Price | 162.65 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.230 / 1.020 |
@@ -64,7 +64,7 @@ wiki_state_hash: 272e17b25df3883a50806fe60949c07bf5d024414c979cf4054f2291fcf99bc
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: DTCR (13.73%)
+- Constituent ETFs: DTCR (13.40%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

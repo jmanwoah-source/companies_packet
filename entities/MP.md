@@ -3,9 +3,9 @@ ticker: MP
 name: "MP Materials Corp."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -24.49
-quant_composite_score: 37.75
-market_cap: 7070107928.0
+net_score: -37.27
+quant_composite_score: 31.36
+market_cap: 6280380794.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/tight
-wiki_state_hash: b4beaf72c20fbf5e0a2c3f29247a6059cb544f918b1f11156db5cdad0e85ec62
+wiki_state_hash: c6ac3f0e7bea2ed90545f49a7788e5202851a168abc2fda116b951cceb8c7736
 ---
 
 # MP Materials Corp. (MP)
@@ -42,12 +42,12 @@ wiki_state_hash: b4beaf72c20fbf5e0a2c3f29247a6059cb544f918b1f11156db5cdad0e85ec6
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -24.49 / 37.75 |
-| Market Cap | $7.07B (Sweet Spot $2B-$80B: Yes) |
-| Price | 39.66 |
+| Net Score / Quant Composite | -37.27 / 31.36 |
+| Market Cap | $6.28B (Sweet Spot $2B-$80B: Yes) |
+| Price | 35.23 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.424 / 0.636 |
+| Bull / Bear Edge | 0.370 / 0.703 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: b4beaf72c20fbf5e0a2c3f29247a6059cb544f918b1f11156db5cdad0e85ec6
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: REMX (7.69%)
+- Constituent ETFs: REMX (7.33%)
 
 ## Adversarial Red Team
 

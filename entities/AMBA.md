@@ -5,7 +5,7 @@ pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
 net_score: -38.82
 quant_composite_score: 30.59
-market_cap: 1565680241.0
+market_cap: 1379544419.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 926db515f6a8e0232249e9388322017f7ce36bee308b51b5275656704b705bc5
+wiki_state_hash: e76d78b9a28ba47f29f0968625199585ce168561e3da2a6788ccf9229e2ff878
 ---
 
 # Ambarella, Inc. (AMBA)
@@ -43,8 +43,8 @@ wiki_state_hash: 926db515f6a8e0232249e9388322017f7ce36bee308b51b5275656704b705bc
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -38.82 / 30.59 |
-| Market Cap | $1.57B (Sweet Spot $2B-$80B: No) |
-| Price | 35.47 |
+| Market Cap | $1.38B (Sweet Spot $2B-$80B: No) |
+| Price | 30.98 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.452 / 0.800 |
@@ -63,8 +63,8 @@ wiki_state_hash: 926db515f6a8e0232249e9388322017f7ce36bee308b51b5275656704b705bc
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-24 (days: -17, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (1.57%), ROBO (1.00%)
+- Earnings: 2026-11-24 (days: -18, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (1.43%), ROBO (0.85%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

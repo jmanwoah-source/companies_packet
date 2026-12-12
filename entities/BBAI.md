@@ -3,9 +3,9 @@ ticker: BBAI
 name: "BigBear.ai Holdings, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -56.97
-quant_composite_score: 21.52
-market_cap: 909828909.0
+net_score: -48.49
+quant_composite_score: 25.75
+market_cap: 823178536.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 2cddd9b5eb07f61f40886989b778146fc00af349fc006482cf74e08cd6337f3b
+wiki_state_hash: 917d3b346b033abe61bdbe4ebc2416ceaad376312c08d9328b8522679384e2f7
 ---
 
 # BigBear.ai Holdings, Inc. (BBAI)
@@ -32,12 +32,12 @@ wiki_state_hash: 2cddd9b5eb07f61f40886989b778146fc00af349fc006482cf74e08cd6337f3
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -56.97 / 21.52 |
-| Market Cap | $909.8M (Sweet Spot $2B-$80B: No) |
-| Price | 1.89 |
+| Net Score / Quant Composite | -48.49 / 25.75 |
+| Market Cap | $823.2M (Sweet Spot $2B-$80B: No) |
+| Price | 1.71 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.225 / 0.775 |
+| Bull / Bear Edge | 0.275 / 0.725 |
 
 ## 45-DTE Options Surface
 
@@ -54,7 +54,7 @@ wiki_state_hash: 2cddd9b5eb07f61f40886989b778146fc00af349fc006482cf74e08cd6337f3
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SHLD (0.16%)
+- Constituent ETFs: SHLD (0.14%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

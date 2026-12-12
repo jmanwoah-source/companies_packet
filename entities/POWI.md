@@ -3,9 +3,9 @@ ticker: POWI
 name: "Power Integrations, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 54.69
-quant_composite_score: 77.35
-market_cap: 2400690720.0
+net_score: 38.86
+quant_composite_score: 69.43
+market_cap: 2255956340.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: dbc7e20386c474baae2baecd339132978705c941173ef80815270dea2ef2b235
+wiki_state_hash: 1f345724ab4052981113752fa0c5773f3785880516a1b945bcfc9048e6016b25
 ---
 
 # Power Integrations, Inc. (POWI)
@@ -43,12 +43,12 @@ wiki_state_hash: dbc7e20386c474baae2baecd339132978705c941173ef80815270dea2ef2b23
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 54.69 / 77.35 |
-| Market Cap | $2.40B (Sweet Spot $2B-$80B: Yes) |
-| Price | 42.96 |
+| Net Score / Quant Composite | 38.86 / 69.43 |
+| Market Cap | $2.26B (Sweet Spot $2B-$80B: Yes) |
+| Price | 40.37 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.596 / 0.074 |
+| Bull / Bear Edge | 0.533 / 0.184 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: dbc7e20386c474baae2baecd339132978705c941173ef80815270dea2ef2b23
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 55, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.55%)
+- Earnings: 2027-02-04 (days: 54, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.49%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: NEUTRAL
 net_score: -70.89
 quant_composite_score: 14.55
-market_cap: 36548834135.0
+market_cap: 36425444590.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: cb2791a95ba5d1c724b0abfaf26faf427c0205f663d9a41938a4eeb7b6d2380a
+wiki_state_hash: fc9707e0fcf703d087c5165fd1e481f2924bf52cea8bcd3e16f302f713f87cef
 ---
 
 # Crown Castle Inc. (CCI)
@@ -45,8 +45,8 @@ wiki_state_hash: cb2791a95ba5d1c724b0abfaf26faf427c0205f663d9a41938a4eeb7b6d2380
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -70.89 / 14.55 |
-| Market Cap | $36.55B (Sweet Spot $2B-$80B: Yes) |
-| Price | 85.90 |
+| Market Cap | $36.43B (Sweet Spot $2B-$80B: Yes) |
+| Price | 85.61 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.224 / 0.977 |
@@ -65,8 +65,8 @@ wiki_state_hash: cb2791a95ba5d1c724b0abfaf26faf427c0205f663d9a41938a4eeb7b6d2380
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 54, tag: CLEAN_WINDOW)
-- Constituent ETFs: DTCR (11.04%)
+- Earnings: 2027-02-03 (days: 53, tag: CLEAN_WINDOW)
+- Constituent ETFs: DTCR (11.86%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

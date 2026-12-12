@@ -3,9 +3,9 @@ ticker: NVT
 name: "nVent Electric plc"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 24.04
-quant_composite_score: 62.02
-market_cap: 18113526545.0
+net_score: 5.62
+quant_composite_score: 52.81
+market_cap: 17854969649.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: 670d2fcaeb4bd02448ec4c729116eb09714932eb781ba79ed3dbd40917c4e70e
+wiki_state_hash: 0048172310f8c0466de5b2b548402234ee0ac4fb7cbdb9004bfeece74bc37b9c
 ---
 
 # nVent Electric plc (NVT)
@@ -42,12 +42,12 @@ wiki_state_hash: 670d2fcaeb4bd02448ec4c729116eb09714932eb781ba79ed3dbd40917c4e70
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 24.04 / 62.02 |
-| Market Cap | $18.11B (Sweet Spot $2B-$80B: Yes) |
-| Price | 112.09 |
+| Net Score / Quant Composite | 5.62 / 52.81 |
+| Market Cap | $17.85B (Sweet Spot $2B-$80B: Yes) |
+| Price | 110.49 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.567 / 0.358 |
+| Bull / Bear Edge | 0.496 / 0.448 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: 670d2fcaeb4bd02448ec4c729116eb09714932eb781ba79ed3dbd40917c4e70
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-05 (days: 56, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (2.33%)
+- Earnings: 2027-02-05 (days: 55, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (2.32%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: NEUTRAL
 net_score: 83.37
 quant_composite_score: 91.68
-market_cap: 116631754900.0
+market_cap: 97428380850.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 07addb02646bb01c88c17217510bbe41158186192408a65e730c56f1ac3dec38
+wiki_state_hash: d95e72f4fb8d3b41f9033b71226e7ca5744ee9913966c7501fd1489c6eefc684
 ---
 
 # Sandisk Corporation (SNDK)
@@ -44,8 +44,8 @@ wiki_state_hash: 07addb02646bb01c88c17217510bbe41158186192408a65e730c56f1ac3dec3
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 83.37 / 91.68 |
-| Market Cap | $116.63B (Sweet Spot $2B-$80B: No) |
-| Price | 102.46 |
+| Market Cap | $97.43B (Sweet Spot $2B-$80B: No) |
+| Price | 85.59 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
 | Bull / Bear Edge | 1.020 / 0.000 |
@@ -63,7 +63,7 @@ wiki_state_hash: 07addb02646bb01c88c17217510bbe41158186192408a65e730c56f1ac3dec3
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

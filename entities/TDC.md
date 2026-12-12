@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: NEUTRAL
 net_score: 75.45
 quant_composite_score: 87.73
-market_cap: 3293142000.0
+market_cap: 2939424000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 9d69ca432cd186136018b262e4b01ad63093e7316a910a3a44ff613d2669259d
+wiki_state_hash: 2e19b26daf9d5ccb9f5cec80016c8359ed2dabd7d9cc0bc9b1ef293b98577086
 ---
 
 # Teradata Corporation (TDC)
@@ -34,8 +34,8 @@ wiki_state_hash: 9d69ca432cd186136018b262e4b01ad63093e7316a910a3a44ff613d2669259
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 75.45 / 87.73 |
-| Market Cap | $3.29B (Sweet Spot $2B-$80B: Yes) |
-| Price | 36.03 |
+| Market Cap | $2.94B (Sweet Spot $2B-$80B: Yes) |
+| Price | 32.16 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.863 / 0.027 |
@@ -54,7 +54,7 @@ wiki_state_hash: 9d69ca432cd186136018b262e4b01ad63093e7316a910a3a44ff613d2669259
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.43%)
 
 <!-- STAGE5_START -->

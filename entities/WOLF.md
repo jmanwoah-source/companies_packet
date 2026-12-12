@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: -90.85
 quant_composite_score: 4.58
-market_cap: 1098428499.0
+market_cap: 955364885.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -29,7 +29,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: df12a8af87ed5bb292ee6f3521be29660c3aa671f07706ddc7a74e2dd70a8229
+wiki_state_hash: 2a2ca339812ce2b21f2ee3bb767324398037ccfd0fc144bdcf169b7b5b412839
 ---
 
 # Wolfspeed Inc. (WOLF)
@@ -41,8 +41,8 @@ wiki_state_hash: df12a8af87ed5bb292ee6f3521be29660c3aa671f07706ddc7a74e2dd70a822
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -90.85 / 4.58 |
-| Market Cap | $1.10B (Sweet Spot $2B-$80B: No) |
-| Price | 20.50 |
+| Market Cap | $955.4M (Sweet Spot $2B-$80B: No) |
+| Price | 17.83 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.025 / 1.316 |
@@ -61,8 +61,8 @@ wiki_state_hash: df12a8af87ed5bb292ee6f3521be29660c3aa671f07706ddc7a74e2dd70a822
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 54, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (0.80%)
+- Earnings: 2027-02-03 (days: 53, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (0.75%)
 
 ## Adversarial Red Team
 

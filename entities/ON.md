@@ -3,9 +3,9 @@ ticker: ON
 name: "ON Semiconductor Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -69.22
-quant_composite_score: 15.39
-market_cap: 25844597225.0
+net_score: -76.62
+quant_composite_score: 11.69
+market_cap: 24824671864.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -35,7 +35,7 @@ tags:
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 48fbaa282f8aa8faea601a109c04e65f0dccd75f194032b8ecc58a2b496f720b
+wiki_state_hash: 2f0b27a1affa618d42fb3762ec349d03718675498bbc60de15667d13fe6c7d85
 ---
 
 # ON Semiconductor Corporation (ON)
@@ -46,12 +46,12 @@ wiki_state_hash: 48fbaa282f8aa8faea601a109c04e65f0dccd75f194032b8ecc58a2b496f720
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -69.22 / 15.39 |
-| Market Cap | $25.84B (Sweet Spot $2B-$80B: Yes) |
-| Price | 66.39 |
+| Net Score / Quant Composite | -76.62 / 11.69 |
+| Market Cap | $24.82B (Sweet Spot $2B-$80B: Yes) |
+| Price | 63.77 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.240 / 0.965 |
+| Bull / Bear Edge | 0.190 / 1.050 |
 
 ## 45-DTE Options Surface
 
@@ -67,8 +67,8 @@ wiki_state_hash: 48fbaa282f8aa8faea601a109c04e65f0dccd75f194032b8ecc58a2b496f720
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 59, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.85%), QTUM (0.85%), SMH (0.57%)
+- Earnings: 2027-02-08 (days: 58, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.78%), QTUM (0.79%), SMH (0.56%)
 
 ## Adversarial Red Team
 

@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: 55.71
 quant_composite_score: 77.86
-market_cap: 1133211834.0
+market_cap: 1133365095.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 0a99c66dcdf25aa5e554471f1bf844c379fe7ae173f0c69fde73954579993a10
+wiki_state_hash: 00c08295d317481f0f96e755617048dbed29d5c62f732d0b91e06386ea66ed78
 ---
 
 # Willdan Group, Inc. (WLDN)
@@ -34,7 +34,7 @@ wiki_state_hash: 0a99c66dcdf25aa5e554471f1bf844c379fe7ae173f0c69fde73954579993a1
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 55.71 / 77.86 |
 | Market Cap | $1.13B (Sweet Spot $2B-$80B: No) |
-| Price | 73.94 |
+| Price | 73.95 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.570 / 0.036 |
@@ -54,7 +54,7 @@ wiki_state_hash: 0a99c66dcdf25aa5e554471f1bf844c379fe7ae173f0c69fde73954579993a1
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: GRID (0.14%)
+- Constituent ETFs: GRID (0.15%)
 
 ## Adversarial Red Team
 

@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: -91.52
 quant_composite_score: 4.24
-market_cap: 23867471259.0
+market_cap: 23856144631.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - liquidity/thin_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 6389fe5fc074b06d6a279759ed3ab97736c152897066876cf29e07cd04082ca6
+wiki_state_hash: d93058b98b83ecdb6202d587edbd64e4dda4fcddd61f04e6e1c74c1f84d8ff5e
 ---
 
 # Cerebras Systems Inc. (CBRS)
@@ -45,8 +45,8 @@ wiki_state_hash: 6389fe5fc074b06d6a279759ed3ab97736c152897066876cf29e07cd04082ca
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -91.52 / 4.24 |
-| Market Cap | $23.87B (Sweet Spot $2B-$80B: Yes) |
-| Price | 105.36 |
+| Market Cap | $23.86B (Sweet Spot $2B-$80B: Yes) |
+| Price | 105.31 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.013 / 1.337 |
@@ -65,7 +65,7 @@ wiki_state_hash: 6389fe5fc074b06d6a279759ed3ab97736c152897066876cf29e07cd04082ca
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (1.85%)
+- Constituent ETFs: XSD (1.64%)
 
 ## Adversarial Red Team
 

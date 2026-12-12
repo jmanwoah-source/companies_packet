@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: 14.45
 quant_composite_score: 57.23
-market_cap: 17380864659.0
+market_cap: 17544422166.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - liquidity/thin_risk
 - signal/sympathy_lag
-wiki_state_hash: ec1eface21b21689ea1f2591f85cb9ef74574f9534367e4a325db026eb44b1f4
+wiki_state_hash: 2f0f980d1e91edf48b6827b28140c51ecf26ad88dae304d65a95126a55d33d58
 ---
 
 # MACOM Technology Solutions Holdings, Inc. (MTSI)
@@ -44,8 +44,8 @@ wiki_state_hash: ec1eface21b21689ea1f2591f85cb9ef74574f9534367e4a325db026eb44b1f
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 14.45 / 57.23 |
-| Market Cap | $17.38B (Sweet Spot $2B-$80B: Yes) |
-| Price | 226.35 |
+| Market Cap | $17.54B (Sweet Spot $2B-$80B: Yes) |
+| Price | 228.48 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.527 / 0.403 |
@@ -64,8 +64,8 @@ wiki_state_hash: ec1eface21b21689ea1f2591f85cb9ef74574f9534367e4a325db026eb44b1f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 55, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.45%)
+- Earnings: 2027-02-04 (days: 54, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.43%)
 
 ## Adversarial Red Team
 

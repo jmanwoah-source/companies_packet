@@ -3,9 +3,9 @@ ticker: FPS
 name: "Forgent Power Solutions, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 20.18
-quant_composite_score: 60.09
-market_cap: 6012143490.0
+net_score: 14.83
+quant_composite_score: 57.41
+market_cap: 5806248165.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/retail_crowded
-wiki_state_hash: 112512a17cd92f2591167f87f4e4e94cd92ea98102ecb69e3b399f379018761c
+wiki_state_hash: 3dc458b155e6b3e7d928a39b6e45216c8fb8cf1922029093fb25901f43415571
 ---
 
 # Forgent Power Solutions, Inc. (FPS)
@@ -45,12 +45,12 @@ wiki_state_hash: 112512a17cd92f2591167f87f4e4e94cd92ea98102ecb69e3b399f379018761
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 20.18 / 60.09 |
-| Market Cap | $6.01B (Sweet Spot $2B-$80B: Yes) |
-| Price | 21.90 |
+| Net Score / Quant Composite | 14.83 / 57.41 |
+| Market Cap | $5.81B (Sweet Spot $2B-$80B: Yes) |
+| Price | 21.15 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.637 / 0.464 |
+| Bull / Bear Edge | 0.616 / 0.489 |
 
 ## 45-DTE Options Surface
 
@@ -66,7 +66,7 @@ wiki_state_hash: 112512a17cd92f2591167f87f4e4e94cd92ea98102ecb69e3b399f379018761
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: GRID (0.62%)
+- Constituent ETFs: GRID (0.58%)
 
 ## Adversarial Red Team
 

@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: 70.76
 quant_composite_score: 85.38
-market_cap: 17161036650.0
+market_cap: 17272052100.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -32,7 +32,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 03f5c0f555b60a0d366603844990ec8945a6badea0a2de3f3c1a84ff7f71845e
+wiki_state_hash: b9fe9dcc76e5c98a41805839ad0eada50414f0690eb65dfc7f9b112b1b5d8cfe
 ---
 
 # Leidos Holdings, Inc. (LDOS)
@@ -44,8 +44,8 @@ wiki_state_hash: 03f5c0f555b60a0d366603844990ec8945a6badea0a2de3f3c1a84ff7f71845
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 70.76 / 85.38 |
-| Market Cap | $17.16B (Sweet Spot $2B-$80B: Yes) |
-| Price | 140.67 |
+| Market Cap | $17.27B (Sweet Spot $2B-$80B: Yes) |
+| Price | 141.58 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.875 / 0.125 |
@@ -65,7 +65,7 @@ wiki_state_hash: 03f5c0f555b60a0d366603844990ec8945a6badea0a2de3f3c1a84ff7f71845
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SHLD (2.89%), JEDI (1.24%)
+- Constituent ETFs: SHLD (2.91%), JEDI (1.33%)
 
 ## Adversarial Red Team
 

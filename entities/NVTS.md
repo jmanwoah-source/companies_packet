@@ -3,10 +3,10 @@ ticker: NVTS
 name: "Navitas Semiconductor Corp"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -68.98
-quant_composite_score: 15.51
-market_cap: 2180315902.0
-execution_sweet_spot: true
+net_score: -46.82
+quant_composite_score: 26.59
+market_cap: 1875772395.0
+execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
@@ -26,13 +26,12 @@ s5_updated: "2026-12-11"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
-- mcap/mid
-- mcap/sweet_spot_2b_80b
+- mcap/small
 - tier/neutral
 - gate/note_convexity
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: f033aaf4e8cb09d45ea282cc94f3a9af8b9352b95eb3d469c0a55d80e2728f3c
+wiki_state_hash: f2770d911d1a27f248871f641382da50eb0cdfb089ac9b132c7331a0e0c9a16c
 ---
 
 # Navitas Semiconductor Corp (NVTS)
@@ -43,12 +42,12 @@ wiki_state_hash: f033aaf4e8cb09d45ea282cc94f3a9af8b9352b95eb3d469c0a55d80e2728f3
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -68.98 / 15.51 |
-| Market Cap | $2.18B (Sweet Spot $2B-$80B: Yes) |
-| Price | 8.09 |
+| Net Score / Quant Composite | -46.82 / 26.59 |
+| Market Cap | $1.88B (Sweet Spot $2B-$80B: No) |
+| Price | 6.96 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / OK |
-| Bull / Bear Edge | 0.146 / 0.867 |
+| Bull / Bear Edge | 0.251 / 0.682 |
 
 ## 45-DTE Options Surface
 
@@ -65,7 +64,7 @@ wiki_state_hash: f033aaf4e8cb09d45ea282cc94f3a9af8b9352b95eb3d469c0a55d80e2728f3
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (2.13%)
+- Constituent ETFs: XSD (1.90%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

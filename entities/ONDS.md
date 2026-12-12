@@ -5,7 +5,7 @@ pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
 net_score: 19.81
 quant_composite_score: 59.91
-market_cap: 2566858280.0
+market_cap: 2365768000.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -31,7 +31,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 0d7af670bd989570fbd0769986392d2db5e21dfc0c91fb6c3a09ab7c933b2baa
+wiki_state_hash: 15ac4de63aba6742eddb5debbcc300b0b404b6cb40c06cb6fc8ac4a86ccefaf1
 ---
 
 # Ondas Holdings Inc. (ONDS)
@@ -43,8 +43,8 @@ wiki_state_hash: 0d7af670bd989570fbd0769986392d2db5e21dfc0c91fb6c3a09ab7c933b2ba
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 19.81 / 59.91 |
-| Market Cap | $2.57B (Sweet Spot $2B-$80B: Yes) |
-| Price | 4.34 |
+| Market Cap | $2.37B (Sweet Spot $2B-$80B: Yes) |
+| Price | 4.00 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.550 / 0.379 |
@@ -64,7 +64,7 @@ wiki_state_hash: 0d7af670bd989570fbd0769986392d2db5e21dfc0c91fb6c3a09ab7c933b2ba
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (7.40%), ROBO (0.99%)
+- Constituent ETFs: JEDI (7.20%), ROBO (0.97%)
 
 ## Adversarial Red Team
 

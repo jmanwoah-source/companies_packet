@@ -5,7 +5,7 @@ pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
 net_score: -22.3
 quant_composite_score: 38.85
-market_cap: 44818770102.0
+market_cap: 42272249074.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 7d06736e2265ae8dd9316f18cadfd33dc1e30f93461d20df38c3e67653684b55
+wiki_state_hash: b38743db224d52a406b4b8d3b985920e11bef3f4af187c1d3f25816ae4e8183a
 ---
 
 # Nokia Oyj (NOK)
@@ -42,8 +42,8 @@ wiki_state_hash: 7d06736e2265ae8dd9316f18cadfd33dc1e30f93461d20df38c3e67653684b5
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -22.30 / 38.85 |
-| Market Cap | $44.82B (Sweet Spot $2B-$80B: Yes) |
-| Price | 7.92 |
+| Market Cap | $42.27B (Sweet Spot $2B-$80B: Yes) |
+| Price | 7.47 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / OK |
 | Bull / Bear Edge | 0.390 / 0.582 |
@@ -62,8 +62,8 @@ wiki_state_hash: 7d06736e2265ae8dd9316f18cadfd33dc1e30f93461d20df38c3e67653684b5
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 48, tag: CLEAN_WINDOW)
-- Constituent ETFs: QTUM (0.81%)
+- Earnings: 2027-01-28 (days: 47, tag: CLEAN_WINDOW)
+- Constituent ETFs: QTUM (0.80%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

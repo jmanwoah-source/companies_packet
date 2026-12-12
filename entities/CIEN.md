@@ -3,9 +3,9 @@ ticker: CIEN
 name: "Ciena Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 3.77
-quant_composite_score: 51.88
-market_cap: 39424188035.0
+net_score: -22.39
+quant_composite_score: 38.81
+market_cap: 34460889660.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: ab0f004fa3c7cbbe36864ccbe7b54e6dfd07798173f0065c19ffb6357860f9fc
+wiki_state_hash: 925420b2049ebdbe9a98feb0f2efa189798813176af6b533fdd4f851ec0670ec
 ---
 
 # Ciena Corporation (CIEN)
@@ -41,12 +41,12 @@ wiki_state_hash: ab0f004fa3c7cbbe36864ccbe7b54e6dfd07798173f0065c19ffb6357860f9f
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 3.77 / 51.88 |
-| Market Cap | $39.42B (Sweet Spot $2B-$80B: Yes) |
-| Price | 278.01 |
+| Net Score / Quant Composite | -22.39 / 38.81 |
+| Market Cap | $34.46B (Sweet Spot $2B-$80B: Yes) |
+| Price | 243.01 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.607 / 0.575 |
+| Bull / Bear Edge | 0.505 / 0.699 |
 
 ## 45-DTE Options Surface
 
@@ -62,7 +62,7 @@ wiki_state_hash: ab0f004fa3c7cbbe36864ccbe7b54e6dfd07798173f0065c19ffb6357860f9f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: -1, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-10 (days: -2, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

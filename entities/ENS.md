@@ -3,9 +3,9 @@ ticker: ENS
 name: "EnerSys"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 83.37
-quant_composite_score: 91.68
-market_cap: 4882143352.0
+net_score: 81.6
+quant_composite_score: 90.8
+market_cap: 4721291336.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 75dd7e612c94144288a10f64e01e6aa071a68fafb434ee036ba0443779340be5
+wiki_state_hash: 775bbeafc64b9b914bd85b265f2a5336d1cab2e8a9b643503ab5e582f5d6223c
 ---
 
 # EnerSys (ENS)
@@ -43,12 +43,12 @@ wiki_state_hash: 75dd7e612c94144288a10f64e01e6aa071a68fafb434ee036ba0443779340be
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 83.37 / 91.68 |
-| Market Cap | $4.88B (Sweet Spot $2B-$80B: Yes) |
-| Price | 137.19 |
+| Net Score / Quant Composite | 81.60 / 90.80 |
+| Market Cap | $4.72B (Sweet Spot $2B-$80B: Yes) |
+| Price | 132.67 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.020 / 0.000 |
+| Bull / Bear Edge | 0.999 / 0.026 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,7 @@ wiki_state_hash: 75dd7e612c94144288a10f64e01e6aa071a68fafb434ee036ba0443779340be
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 53, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.02%)
 
 ## Adversarial Red Team

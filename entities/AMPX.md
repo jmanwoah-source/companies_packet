@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: -81.1
 quant_composite_score: 9.45
-market_cap: 1074897683.0
+market_cap: 1066099067.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 81c8473724a76bd097850031139fb3304dfb5e975de4b8bd66782f8a77721bed
+wiki_state_hash: d62ff43a39aa949751b7b522b5f2b9dee5636262ea7a1707564a3da808658a97
 ---
 
 # Amprius Technologies, Inc. (AMPX)
@@ -33,7 +33,7 @@ wiki_state_hash: 81c8473724a76bd097850031139fb3304dfb5e975de4b8bd66782f8a77721be
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -81.10 / 9.45 |
 | Market Cap | $1.07B (Sweet Spot $2B-$80B: No) |
-| Price | 7.33 |
+| Price | 7.27 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.147 / 1.107 |

@@ -3,9 +3,9 @@ ticker: TLS
 name: "Telos Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 35.84
-quant_composite_score: 67.92
-market_cap: 735330000.0
+net_score: 52.44
+quant_composite_score: 76.22
+market_cap: 736800660.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -29,7 +29,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 6cfd340389a0fe6d07eb5a282d7a3df45a7ce9d75b2fd3ef61090bf5ca47d3dd
+wiki_state_hash: ef92813703e1598c29dc4ca35e01974d7bef06272a2624da04603d6130eec1a7
 ---
 
 # Telos Corporation (TLS)
@@ -40,12 +40,12 @@ wiki_state_hash: 6cfd340389a0fe6d07eb5a282d7a3df45a7ce9d75b2fd3ef61090bf5ca47d3d
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 35.84 / 67.92 |
-| Market Cap | $735.3M (Sweet Spot $2B-$80B: No) |
-| Price | 10.00 |
+| Net Score / Quant Composite | 52.44 / 76.22 |
+| Market Cap | $736.8M (Sweet Spot $2B-$80B: No) |
+| Price | 10.02 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.750 / 0.431 |
+| Bull / Bear Edge | 0.840 / 0.345 |
 
 ## 45-DTE Options Surface
 
@@ -62,7 +62,7 @@ wiki_state_hash: 6cfd340389a0fe6d07eb5a282d7a3df45a7ce9d75b2fd3ef61090bf5ca47d3d
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (1.58%)
+- Constituent ETFs: JEDI (1.68%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

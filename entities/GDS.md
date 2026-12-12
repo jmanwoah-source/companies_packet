@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: NEUTRAL
 net_score: -71.54
 quant_composite_score: 14.23
-market_cap: 2431058888.0
+market_cap: 2475595125.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 083a817bdcd1928d3b6423501139e940524647264c09cb7606b07d298b39182b
+wiki_state_hash: bb912f9538c6cc4e5c9245363192c9d5ed4459b4124b3679daf0a07c7b88295b
 ---
 
 # GDS Holdings Limited (GDS)
@@ -42,8 +42,8 @@ wiki_state_hash: 083a817bdcd1928d3b6423501139e940524647264c09cb7606b07d298b39182
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -71.54 / 14.23 |
-| Market Cap | $2.43B (Sweet Spot $2B-$80B: Yes) |
-| Price | 12.63 |
+| Market Cap | $2.48B (Sweet Spot $2B-$80B: Yes) |
+| Price | 12.70 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.053 / 0.817 |
@@ -62,8 +62,8 @@ wiki_state_hash: 083a817bdcd1928d3b6423501139e940524647264c09cb7606b07d298b39182
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-25 (days: -16, tag: CLEAN_WINDOW)
-- Constituent ETFs: DTCR (2.14%)
+- Earnings: 2026-11-25 (days: -17, tag: CLEAN_WINDOW)
+- Constituent ETFs: DTCR (2.05%)
 
 ## Adversarial Red Team
 

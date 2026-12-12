@@ -3,9 +3,9 @@ ticker: AEIS
 name: "Advanced Energy Industries, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 3.87
-quant_composite_score: 51.93
-market_cap: 8972428485.0
+net_score: -1.65
+quant_composite_score: 49.17
+market_cap: 8499598830.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: b3d86338c723fd7304c8c3970e5cf7d48e518a29202c1dcfd101ca69fcec8fce
+wiki_state_hash: 9e830b1aa15a9393708d385899b6a0bede3ef2a6f9afe3a588e7a1f909920092
 ---
 
 # Advanced Energy Industries, Inc. (AEIS)
@@ -42,12 +42,12 @@ wiki_state_hash: b3d86338c723fd7304c8c3970e5cf7d48e518a29202c1dcfd101ca69fcec8fc
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 3.87 / 51.93 |
-| Market Cap | $8.97B (Sweet Spot $2B-$80B: Yes) |
-| Price | 221.64 |
+| Net Score / Quant Composite | -1.65 / 49.17 |
+| Market Cap | $8.50B (Sweet Spot $2B-$80B: Yes) |
+| Price | 209.96 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.574 / 0.541 |
+| Bull / Bear Edge | 0.552 / 0.567 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: b3d86338c723fd7304c8c3970e5cf7d48e518a29202c1dcfd101ca69fcec8fc
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-10 (days: 60, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.04%)
 
 ## Adversarial Red Team

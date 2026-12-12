@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: -84.57
 quant_composite_score: 7.71
-market_cap: 34013976688.0
+market_cap: 32381305807.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -35,7 +35,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: 7acfa807ffba5ca510e10afeb27e46e14a9931eb5192d42f7242a9045327b1e1
+wiki_state_hash: 3ab7502b9ec10783085f52e99cf1a417ebb71bbeb9e75451b065bb465ed01f5f
 ---
 
 # Microchip Technology Incorporated (MCHP)
@@ -47,8 +47,8 @@ wiki_state_hash: 7acfa807ffba5ca510e10afeb27e46e14a9931eb5192d42f7242a9045327b1e
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -84.57 / 7.71 |
-| Market Cap | $34.01B (Sweet Spot $2B-$80B: Yes) |
-| Price | 62.50 |
+| Market Cap | $32.38B (Sweet Spot $2B-$80B: Yes) |
+| Price | 59.50 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.113 / 1.168 |
@@ -67,8 +67,8 @@ wiki_state_hash: 7acfa807ffba5ca510e10afeb27e46e14a9931eb5192d42f7242a9045327b1e
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 55, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.59%), DTCR (1.82%), ROBO (1.35%), QTUM (1.00%), SMH (0.87%)
+- Earnings: 2027-02-04 (days: 54, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.51%), DTCR (1.61%), ROBO (1.22%), QTUM (0.92%), SMH (0.84%)
 
 ## Adversarial Red Team
 

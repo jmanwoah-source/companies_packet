@@ -3,9 +3,9 @@ ticker: HIMX
 name: "Himax Technologies, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 30.71
-quant_composite_score: 65.36
-market_cap: 1370987684.0
+net_score: 37.58
+quant_composite_score: 68.79
+market_cap: 1294240282.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -28,7 +28,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 1aa0156af34c769a5c5f7ce82991afc37f49d32585e7d32fdf60e5238abf7001
+wiki_state_hash: 4bc179d19d83a9e138b0f6d9d3af6f9d0996cad249f41eb9bbe0a788ef79b162
 ---
 
 # Himax Technologies, Inc. (HIMX)
@@ -39,12 +39,12 @@ wiki_state_hash: 1aa0156af34c769a5c5f7ce82991afc37f49d32585e7d32fdf60e5238abf700
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 30.71 / 65.36 |
-| Market Cap | $1.37B (Sweet Spot $2B-$80B: No) |
-| Price | 7.86 |
+| Net Score / Quant Composite | 37.58 / 68.79 |
+| Market Cap | $1.29B (Sweet Spot $2B-$80B: No) |
+| Price | 7.42 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.388 / 0.118 |
+| Bull / Bear Edge | 0.410 / 0.074 |
 
 ## 45-DTE Options Surface
 

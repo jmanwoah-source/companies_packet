@@ -3,9 +3,9 @@ ticker: SQM
 name: "Sociedad Química y Minera de Chile S.A."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 2.25
-quant_composite_score: 51.12
-market_cap: 13924843871.0
+net_score: 5.8
+quant_composite_score: 52.9
+market_cap: 13467824109.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: a0d45af4ca07d3fb73c9739da96c0c4241360a52dd68344d541d64471631b9cf
+wiki_state_hash: fd327a727457a0b89d798d5832ded98b0fa4f58e1d4243a883c62ef693444a6a
 ---
 
 # Sociedad Química y Minera de Chile S.A. (SQM)
@@ -33,12 +33,12 @@ wiki_state_hash: a0d45af4ca07d3fb73c9739da96c0c4241360a52dd68344d541d64471631b9c
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 2.25 / 51.12 |
-| Market Cap | $13.92B (Sweet Spot $2B-$80B: Yes) |
-| Price | 48.75 |
+| Net Score / Quant Composite | 5.80 / 52.90 |
+| Market Cap | $13.47B (Sweet Spot $2B-$80B: Yes) |
+| Price | 47.15 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.359 / 0.340 |
+| Bull / Bear Edge | 0.372 / 0.323 |
 
 ## 45-DTE Options Surface
 
@@ -55,7 +55,7 @@ wiki_state_hash: a0d45af4ca07d3fb73c9739da96c0c4241360a52dd68344d541d64471631b9c
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: REMX (7.84%)
+- Constituent ETFs: REMX (8.52%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

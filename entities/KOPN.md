@@ -3,9 +3,9 @@ ticker: KOPN
 name: "Kopin Corp."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -75.47
-quant_composite_score: 12.27
-market_cap: 584057628.0
+net_score: -72.38
+quant_composite_score: 13.81
+market_cap: 496634989.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 4e2650beceb40726a015eae2f49bbb6cd73675a235778a1506db23fff63401ec
+wiki_state_hash: 5b974da8deaf61f1b562293eb3573934ac1cb3a2ae9ede48bf519669003f93f4
 ---
 
 # Kopin Corp. (KOPN)
@@ -32,12 +32,12 @@ wiki_state_hash: 4e2650beceb40726a015eae2f49bbb6cd73675a235778a1506db23fff63401e
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -75.47 / 12.27 |
-| Market Cap | $584.1M (Sweet Spot $2B-$80B: No) |
-| Price | 3.14 |
+| Net Score / Quant Composite | -72.38 / 13.81 |
+| Market Cap | $496.6M (Sweet Spot $2B-$80B: No) |
+| Price | 2.67 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.104 / 0.941 |
+| Bull / Bear Edge | 0.125 / 0.904 |
 
 ## 45-DTE Options Surface
 
@@ -54,7 +54,7 @@ wiki_state_hash: 4e2650beceb40726a015eae2f49bbb6cd73675a235778a1506db23fff63401e
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (0.65%)
+- Constituent ETFs: XSD (0.63%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

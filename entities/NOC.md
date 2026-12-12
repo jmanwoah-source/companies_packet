@@ -3,9 +3,9 @@ ticker: NOC
 name: "Northrop Grumman Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 22.48
-quant_composite_score: 61.24
-market_cap: 83363155200.0
+net_score: 35.53
+quant_composite_score: 67.76
+market_cap: 80761963360.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: e76352e812439f98599267d35dce7be3b2cf21269b39e58cc32fb87b0da1a8a3
+wiki_state_hash: 9d9efdaf4e951ec4a1d9eeb502ba526853fc3daefaf5b214616a3c9f2726ef7a
 ---
 
 # Northrop Grumman Corporation (NOC)
@@ -43,12 +43,12 @@ wiki_state_hash: e76352e812439f98599267d35dce7be3b2cf21269b39e58cc32fb87b0da1a8a
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 22.48 / 61.24 |
-| Market Cap | $83.36B (Sweet Spot $2B-$80B: No) |
-| Price | 586.80 |
+| Net Score / Quant Composite | 35.53 / 67.76 |
+| Market Cap | $80.76B (Sweet Spot $2B-$80B: No) |
+| Price | 568.49 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.445 / 0.251 |
+| Bull / Bear Edge | 0.495 / 0.179 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: e76352e812439f98599267d35dce7be3b2cf21269b39e58cc32fb87b0da1a8a
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 46, tag: CLEAN_WINDOW)
-- Constituent ETFs: SHLD (7.75%), QTUM (1.42%)
+- Earnings: 2027-01-26 (days: 45, tag: CLEAN_WINDOW)
+- Constituent ETFs: SHLD (7.50%), QTUM (1.50%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

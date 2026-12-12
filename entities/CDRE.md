@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: -18.89
 quant_composite_score: 40.56
-market_cap: 1419821817.0
+market_cap: 1415100523.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: e7c77b66d6e1d91d375672296f6bac62a9084c216fab5cf3c50c51d36157ec06
+wiki_state_hash: ba2d2efc1ffc09f7a16a2b15e6e7276696d048463a23a92d5a3f9478d1b3caf4
 ---
 
 # Cadre Holdings, Inc. (CDRE)
@@ -33,7 +33,7 @@ wiki_state_hash: e7c77b66d6e1d91d375672296f6bac62a9084c216fab5cf3c50c51d36157ec0
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -18.89 / 40.56 |
 | Market Cap | $1.42B (Sweet Spot $2B-$80B: No) |
-| Price | 33.08 |
+| Price | 32.97 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.297 / 0.460 |

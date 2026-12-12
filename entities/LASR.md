@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: 54.89
 quant_composite_score: 77.45
-market_cap: 2323540590.0
+market_cap: 2294423540.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: c678f68820f87b1366e7c7326331f02b49dd7f0cb6f45c98e244963020cd1991
+wiki_state_hash: 22fdfc2f224d14534141c0de7d619e096ae735a9407da1e68b215f8169e194e7
 ---
 
 # nLIGHT, Inc. (LASR)
@@ -42,8 +42,8 @@ wiki_state_hash: c678f68820f87b1366e7c7326331f02b49dd7f0cb6f45c98e244963020cd199
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 54.89 / 77.45 |
-| Market Cap | $2.32B (Sweet Spot $2B-$80B: Yes) |
-| Price | 39.90 |
+| Market Cap | $2.29B (Sweet Spot $2B-$80B: Yes) |
+| Price | 39.40 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.704 / 0.180 |

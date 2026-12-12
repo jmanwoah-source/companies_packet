@@ -3,9 +3,9 @@ ticker: OLED
 name: "Universal Display Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -20.86
-quant_composite_score: 39.57
-market_cap: 3614061229.0
+net_score: -17.03
+quant_composite_score: 41.48
+market_cap: 3388491941.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: feb7fee544c483124cf01439eac9b95653d1053ba3ceced05dedee092c2549a3
+wiki_state_hash: d4dbfad20f0eb490364d27690b534bd880d9713b2646d44d2a55649d3f76f45e
 ---
 
 # Universal Display Corporation (OLED)
@@ -33,12 +33,12 @@ wiki_state_hash: feb7fee544c483124cf01439eac9b95653d1053ba3ceced05dedee092c2549a
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -20.86 / 39.57 |
-| Market Cap | $3.61B (Sweet Spot $2B-$80B: Yes) |
-| Price | 80.27 |
+| Net Score / Quant Composite | -17.03 / 41.48 |
+| Market Cap | $3.39B (Sweet Spot $2B-$80B: Yes) |
+| Price | 75.26 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.414 / 0.594 |
+| Bull / Bear Edge | 0.426 / 0.573 |
 
 ## 45-DTE Options Surface
 
@@ -55,7 +55,7 @@ wiki_state_hash: feb7fee544c483124cf01439eac9b95653d1053ba3ceced05dedee092c2549a
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (2.95%)
+- Constituent ETFs: XSD (2.90%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

@@ -3,9 +3,9 @@ ticker: IBM
 name: "International Business Machines Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -34.15
-quant_composite_score: 32.92
-market_cap: 255759141041.0
+net_score: -43.51
+quant_composite_score: 28.24
+market_cap: 260191757617.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/normal
-wiki_state_hash: f167c86c5ae472d7b23af0e6c007dc6e9442f9a424bd0174d28154e0ffc7dc6e
+wiki_state_hash: 8d0e7777d63f6296b35340a124c97048be7914ade989908f88d6d147b0370164
 ---
 
 # International Business Machines Corporation (IBM)
@@ -42,12 +42,12 @@ wiki_state_hash: f167c86c5ae472d7b23af0e6c007dc6e9442f9a424bd0174d28154e0ffc7dc6
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -34.15 / 32.92 |
-| Market Cap | $255.76B (Sweet Spot $2B-$80B: No) |
-| Price | 270.61 |
+| Net Score / Quant Composite | -43.51 / 28.24 |
+| Market Cap | $260.19B (Sweet Spot $2B-$80B: No) |
+| Price | 275.30 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.445 / 0.747 |
+| Bull / Bear Edge | 0.402 / 0.798 |
 
 ## 45-DTE Options Surface
 
@@ -62,8 +62,8 @@ wiki_state_hash: f167c86c5ae472d7b23af0e6c007dc6e9442f9a424bd0174d28154e0ffc7dc6
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 47, tag: CLEAN_WINDOW)
-- Constituent ETFs: QTUM (1.32%), GRID (1.19%)
+- Earnings: 2027-01-27 (days: 46, tag: CLEAN_WINDOW)
+- Constituent ETFs: QTUM (1.45%), GRID (1.31%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

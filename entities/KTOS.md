@@ -3,9 +3,9 @@ ticker: KTOS
 name: "Kratos Defense & Security Solutions, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 28.59
-quant_composite_score: 64.3
-market_cap: 5815768662.0
+net_score: 23.1
+quant_composite_score: 61.55
+market_cap: 6101944394.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -33,7 +33,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 1d10c6010a18d84208dd927076ae2c1d62b0c3fd09d388aa182f4987bda37069
+wiki_state_hash: 00a1c5fab7c1ffab105490924a6751c89ce31bb582bafeb3c95596d2a9b54b30
 ---
 
 # Kratos Defense & Security Solutions, Inc. (KTOS)
@@ -44,12 +44,12 @@ wiki_state_hash: 1d10c6010a18d84208dd927076ae2c1d62b0c3fd09d388aa182f4987bda3706
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 28.59 / 64.30 |
-| Market Cap | $5.82B (Sweet Spot $2B-$80B: Yes) |
-| Price | 30.89 |
+| Net Score / Quant Composite | 23.10 / 61.55 |
+| Market Cap | $6.10B (Sweet Spot $2B-$80B: Yes) |
+| Price | 32.41 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.650 / 0.400 |
+| Bull / Bear Edge | 0.625 / 0.425 |
 
 ## 45-DTE Options Surface
 
@@ -66,7 +66,7 @@ wiki_state_hash: 1d10c6010a18d84208dd927076ae2c1d62b0c3fd09d388aa182f4987bda3706
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (1.73%), SHLD (1.02%)
+- Constituent ETFs: JEDI (1.86%), SHLD (1.03%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: 39.99
 quant_composite_score: 70.0
-market_cap: 1772127875.0
+market_cap: 1669013533.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -29,7 +29,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 8524f6992b25cc5bbe87c19ed3a2e57718550d76ec34a6657bcbebbe76210c42
+wiki_state_hash: e72acf80e07c3f4c1931f43dbc38dceef16987972a4cad24a7cc9ddbab674052
 ---
 
 # Ultra Clean Holdings, Inc. (UCTT)
@@ -41,8 +41,8 @@ wiki_state_hash: 8524f6992b25cc5bbe87c19ed3a2e57718550d76ec34a6657bcbebbe76210c4
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 39.99 / 70.00 |
-| Market Cap | $1.77B (Sweet Spot $2B-$80B: No) |
-| Price | 36.95 |
+| Market Cap | $1.67B (Sweet Spot $2B-$80B: No) |
+| Price | 34.80 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.615 / 0.255 |

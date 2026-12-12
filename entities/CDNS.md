@@ -3,9 +3,9 @@ ticker: CDNS
 name: "Cadence Design Systems, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -42.19
-quant_composite_score: 28.9
-market_cap: 80288782980.0
+net_score: -62.18
+quant_composite_score: 18.91
+market_cap: 82393269910.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -36,7 +36,7 @@ tags:
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 3186142f1a5b651d7636e4b8493c5d0d221c575d7e4df6256a6b0bb804691a3b
+wiki_state_hash: 4109c1aa24e5ef94ba89662a8ba3e752c115b1e434ee1e20bd7fee96b2371517
 ---
 
 # Cadence Design Systems, Inc. (CDNS)
@@ -47,12 +47,12 @@ wiki_state_hash: 3186142f1a5b651d7636e4b8493c5d0d221c575d7e4df6256a6b0bb804691a3
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -42.19 / 28.90 |
-| Market Cap | $80.29B (Sweet Spot $2B-$80B: No) |
-| Price | 292.62 |
+| Net Score / Quant Composite | -62.18 / 18.91 |
+| Market Cap | $82.39B (Sweet Spot $2B-$80B: No) |
+| Price | 300.29 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.339 / 0.721 |
+| Bull / Bear Edge | 0.251 / 0.870 |
 
 ## 45-DTE Options Surface
 
@@ -68,7 +68,7 @@ wiki_state_hash: 3186142f1a5b651d7636e4b8493c5d0d221c575d7e4df6256a6b0bb804691a3
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SMH (2.31%), ROBO (1.46%), QTUM (1.04%)
+- Constituent ETFs: SMH (2.54%), ROBO (1.50%), QTUM (1.10%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

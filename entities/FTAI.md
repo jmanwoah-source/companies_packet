@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: -82.0
 quant_composite_score: 9.0
-market_cap: 18319214680.0
+market_cap: 18348870660.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -29,7 +29,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 2b44ab636b5a26370f6139b73bbf8f2453eb772f5a2b02cc2b67a738900c586c
+wiki_state_hash: b0db662189a48bbb32123997553efaccff07ff0f055762c0f0c42e1fd133a49c
 ---
 
 # FTAI Aviation Ltd. (FTAI)
@@ -41,8 +41,8 @@ wiki_state_hash: 2b44ab636b5a26370f6139b73bbf8f2453eb772f5a2b02cc2b67a738900c586
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -82.00 / 9.00 |
-| Market Cap | $18.32B (Sweet Spot $2B-$80B: Yes) |
-| Price | 179.14 |
+| Market Cap | $18.35B (Sweet Spot $2B-$80B: Yes) |
+| Price | 179.43 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.138 / 1.121 |

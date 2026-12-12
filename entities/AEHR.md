@@ -3,9 +3,9 @@ ticker: AEHR
 name: "Aehr Test Systems"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 71.45
-quant_composite_score: 85.72
-market_cap: 1686636101.0
+net_score: 73.34
+quant_composite_score: 86.67
+market_cap: 1468550741.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 6b21845d27e82cbb540a63394b28237dd27cb150bd9664f3587d0d9284943660
+wiki_state_hash: 3ad6893c4010acccaee71321866699f04c2daf0dbd07f639ce583baf83f75279
 ---
 
 # Aehr Test Systems (AEHR)
@@ -41,12 +41,12 @@ wiki_state_hash: 6b21845d27e82cbb540a63394b28237dd27cb150bd9664f3587d0d928494366
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 71.45 / 85.72 |
-| Market Cap | $1.69B (Sweet Spot $2B-$80B: No) |
-| Price | 51.43 |
+| Net Score / Quant Composite | 73.34 / 86.67 |
+| Market Cap | $1.47B (Sweet Spot $2B-$80B: No) |
+| Price | 44.78 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.783 / 0.021 |
+| Bull / Bear Edge | 0.796 / 0.000 |
 
 ## 45-DTE Options Surface
 
@@ -62,7 +62,7 @@ wiki_state_hash: 6b21845d27e82cbb540a63394b28237dd27cb150bd9664f3587d0d928494366
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: 61.5
 quant_composite_score: 80.75
-market_cap: 3202886988.0
+market_cap: 3209971454.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 5864dd4ee15c8cf18acf75e881c1ddf9e888b63ad66eebd59d90fdde1e667af1
+wiki_state_hash: 12428f4450d59a45a89873a7d7f83dc76f8ed7d26c921322b0b519983f18f80c
 ---
 
 # Versigent PLC (VGNT)
@@ -33,8 +33,8 @@ wiki_state_hash: 5864dd4ee15c8cf18acf75e881c1ddf9e888b63ad66eebd59d90fdde1e667af
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 61.50 / 80.75 |
-| Market Cap | $3.20B (Sweet Spot $2B-$80B: Yes) |
-| Price | 45.21 |
+| Market Cap | $3.21B (Sweet Spot $2B-$80B: Yes) |
+| Price | 45.31 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.744 / 0.134 |
@@ -53,7 +53,7 @@ wiki_state_hash: 5864dd4ee15c8cf18acf75e881c1ddf9e888b63ad66eebd59d90fdde1e667af
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 53, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: NEUTRAL
 net_score: -61.66
 quant_composite_score: 19.17
-market_cap: 4381589659.0
+market_cap: 3224958848.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/approved
 - liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: db0f3d01a3f923fc6adbdea0656c1dd71e3c7c45042085fa5716d7abfd236d9f
+wiki_state_hash: 7fbfbfdfae22eb99860f67c0d0dc060c816650376b7e5bd72446cf90abed885e
 ---
 
 # Applied Digital Corp. (APLD)
@@ -44,8 +44,8 @@ wiki_state_hash: db0f3d01a3f923fc6adbdea0656c1dd71e3c7c45042085fa5716d7abfd236d9
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -61.66 / 19.17 |
-| Market Cap | $4.38B (Sweet Spot $2B-$80B: Yes) |
-| Price | 14.49 |
+| Market Cap | $3.22B (Sweet Spot $2B-$80B: Yes) |
+| Price | 10.66 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.377 / 0.989 |
@@ -63,8 +63,8 @@ wiki_state_hash: db0f3d01a3f923fc6adbdea0656c1dd71e3c7c45042085fa5716d7abfd236d9
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-06 (days: 26, tag: PRE_EARNINGS_RUNUP)
-- Constituent ETFs: DTCR (2.95%)
+- Earnings: 2027-01-06 (days: 25, tag: PRE_EARNINGS_RUNUP)
+- Constituent ETFs: DTCR (2.19%)
 
 ## Adversarial Red Team
 

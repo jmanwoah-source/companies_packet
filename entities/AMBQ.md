@@ -3,9 +3,9 @@ ticker: AMBQ
 name: "Ambiq Micro, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 25.87
-quant_composite_score: 62.93
-market_cap: 1112921405.0
+net_score: 36.61
+quant_composite_score: 68.3
+market_cap: 1040269258.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 38cbb8591490a3b4abc90869375498e862ec597a0b64bb2c31aa23a5b6c55088
+wiki_state_hash: db69fa6227afe75994c3991056861e1b8c44be9b28e05786eb8629e8f56ea794
 ---
 
 # Ambiq Micro, Inc. (AMBQ)
@@ -32,12 +32,12 @@ wiki_state_hash: 38cbb8591490a3b4abc90869375498e862ec597a0b64bb2c31aa23a5b6c5508
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 25.87 / 62.93 |
-| Market Cap | $1.11B (Sweet Spot $2B-$80B: No) |
-| Price | 44.73 |
+| Net Score / Quant Composite | 36.61 / 68.30 |
+| Market Cap | $1.04B (Sweet Spot $2B-$80B: No) |
+| Price | 41.81 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.564 / 0.339 |
+| Bull / Bear Edge | 0.602 / 0.276 |
 
 ## 45-DTE Options Surface
 
@@ -54,7 +54,7 @@ wiki_state_hash: 38cbb8591490a3b4abc90869375498e862ec597a0b64bb2c31aa23a5b6c5508
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (0.98%)
+- Constituent ETFs: XSD (0.99%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

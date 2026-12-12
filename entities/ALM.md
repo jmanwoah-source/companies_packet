@@ -3,9 +3,9 @@ ticker: ALM
 name: "Almonty Industries Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 40.85
-quant_composite_score: 70.43
-market_cap: 2085503700.0
+net_score: 36.85
+quant_composite_score: 68.43
+market_cap: 2045779820.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/retail_crowded
-wiki_state_hash: 5669e30a5b7213388115c0724ff0aae4b08c0ec80d1546951ffb7f77fdd65736
+wiki_state_hash: fbb6c670fb4d4305d573e9b9d95e58b9eac7e579bfd6b5aeb563b4ebed11bc97
 ---
 
 # Almonty Industries Inc. (ALM)
@@ -44,12 +44,12 @@ wiki_state_hash: 5669e30a5b7213388115c0724ff0aae4b08c0ec80d1546951ffb7f77fdd6573
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 40.85 / 70.43 |
-| Market Cap | $2.09B (Sweet Spot $2B-$80B: Yes) |
-| Price | 7.35 |
+| Net Score / Quant Composite | 36.85 / 68.43 |
+| Market Cap | $2.05B (Sweet Spot $2B-$80B: Yes) |
+| Price | 7.21 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.637 / 0.269 |
+| Bull / Bear Edge | 0.620 / 0.291 |
 
 ## 45-DTE Options Surface
 
@@ -66,7 +66,7 @@ wiki_state_hash: 5669e30a5b7213388115c0724ff0aae4b08c0ec80d1546951ffb7f77fdd6573
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: REMX (3.42%)
+- Constituent ETFs: REMX (3.35%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

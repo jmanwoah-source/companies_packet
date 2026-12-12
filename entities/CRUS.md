@@ -5,7 +5,7 @@ pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
 net_score: 84.77
 quant_composite_score: 92.39
-market_cap: 5584056579.0
+market_cap: 5315798481.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 88551951355897e44e43339db84db17723ce6f05d06a5e4a527812015d2db1f1
+wiki_state_hash: 04a4ada7b21d261b720a7b713ccc8b61107b69e99006c75d22c883511c17adb0
 ---
 
 # Cirrus Logic, Inc. (CRUS)
@@ -43,8 +43,8 @@ wiki_state_hash: 88551951355897e44e43339db84db17723ce6f05d06a5e4a527812015d2db1f
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 84.77 / 92.39 |
-| Market Cap | $5.58B (Sweet Spot $2B-$80B: Yes) |
-| Price | 111.99 |
+| Market Cap | $5.32B (Sweet Spot $2B-$80B: Yes) |
+| Price | 106.61 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 1.061 / 0.000 |
@@ -63,8 +63,8 @@ wiki_state_hash: 88551951355897e44e43339db84db17723ce6f05d06a5e4a527812015d2db1f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 53, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.96%), QTUM (0.96%)
+- Earnings: 2027-02-02 (days: 52, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.98%), QTUM (0.93%)
 
 ## Adversarial Red Team
 

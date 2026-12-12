@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: -48.89
 quant_composite_score: 25.56
-market_cap: 8254557396.0
+market_cap: 7570601274.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - liquidity/thin_risk
-wiki_state_hash: 18952fd8d2a0b4f8710d76c27a8e48705773ca8cafbb2a87aa7b2fd01c236207
+wiki_state_hash: b3ea1c26e2bc20287086ea024bcebf805dfaa2c79ee17b5ddbf4937991b6bac7
 ---
 
 # Amkor Technology, Inc. (AMKR)
@@ -42,8 +42,8 @@ wiki_state_hash: 18952fd8d2a0b4f8710d76c27a8e48705773ca8cafbb2a87aa7b2fd01c23620
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -48.89 / 25.56 |
-| Market Cap | $8.25B (Sweet Spot $2B-$80B: Yes) |
-| Price | 33.31 |
+| Market Cap | $7.57B (Sweet Spot $2B-$80B: Yes) |
+| Price | 30.55 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.341 / 0.795 |
@@ -62,7 +62,7 @@ wiki_state_hash: 18952fd8d2a0b4f8710d76c27a8e48705773ca8cafbb2a87aa7b2fd01c23620
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

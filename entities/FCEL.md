@@ -3,11 +3,11 @@ ticker: FCEL
 name: "FuelCell Energy, Inc."
 pillar: ENERGY_MATERIALS
 tier: WATCHLIST
-net_score: -85.45
-quant_composite_score: 7.28
-market_cap: 822728677.0
+net_score: -87.83
+quant_composite_score: 6.08
+market_cap: 638834026.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_EARNINGS"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
@@ -27,10 +27,10 @@ tags:
 - pillar/energy_materials
 - mcap/small
 - tier/watchlist
-- gate/note_low_liq
+- gate/note_earnings
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: a154463233a8e92e0ec284b8b8e326375039b7309c56791e5f091284a883243a
+wiki_state_hash: 6d56c9dccd6fa2ed0202925fca342f08bbea6c0f5fafa139864c0543d52b12f5
 ---
 
 # FuelCell Energy, Inc. (FCEL)
@@ -41,12 +41,12 @@ wiki_state_hash: a154463233a8e92e0ec284b8b8e326375039b7309c56791e5f091284a883243
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -85.45 / 7.28 |
-| Market Cap | $822.7M (Sweet Spot $2B-$80B: No) |
-| Price | 10.29 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Net Score / Quant Composite | -87.83 / 6.08 |
+| Market Cap | $638.8M (Sweet Spot $2B-$80B: No) |
+| Price | 7.99 |
+| Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.165 / 1.246 |
+| Bull / Bear Edge | 0.083 / 1.246 |
 
 ## 45-DTE Options Surface
 
@@ -62,7 +62,7 @@ wiki_state_hash: a154463233a8e92e0ec284b8b8e326375039b7309c56791e5f091284a883243
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-17 (days: 6, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2026-12-17 (days: 5, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

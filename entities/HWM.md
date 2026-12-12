@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: 80.67
 quant_composite_score: 90.34
-market_cap: 90921094434.0
+market_cap: 93076414289.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -28,7 +28,7 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: f92dc3ec25f7a8108c974fffd844f9a1bd9ad87d8a885e95115c72556ef52314
+wiki_state_hash: c7f9fbda7cbb355442226a192f35e3ddd4920e9eacda5169d758e395aafec3df
 ---
 
 # Howmet Aerospace Inc. (HWM)
@@ -40,8 +40,8 @@ wiki_state_hash: f92dc3ec25f7a8108c974fffd844f9a1bd9ad87d8a885e95115c72556ef5231
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 80.67 / 90.34 |
-| Market Cap | $90.92B (Sweet Spot $2B-$80B: No) |
-| Price | 228.64 |
+| Market Cap | $93.08B (Sweet Spot $2B-$80B: No) |
+| Price | 234.06 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 1.000 / 0.050 |

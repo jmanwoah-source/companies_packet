@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: NEUTRAL
 net_score: -56.62
 quant_composite_score: 21.69
-market_cap: 100425610116.0
+market_cap: 97583656023.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NEUTRAL"
@@ -31,7 +31,7 @@ tags:
 - gate/note_convexity
 - liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: e07ee60da7bd6b5da5bbbe283c0166ca38fd895045f71b9c58003ee1f57815a4
+wiki_state_hash: ec2c6bb1ec9d7ef9dbad6f113c0ef009b414e1ce92e7e661d6e87e1a8adbd4b2
 ---
 
 # Equinix, Inc. (EQIX)
@@ -43,8 +43,8 @@ wiki_state_hash: e07ee60da7bd6b5da5bbbe283c0166ca38fd895045f71b9c58003ee1f57815a
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -56.62 / 21.69 |
-| Market Cap | $100.43B (Sweet Spot $2B-$80B: No) |
-| Price | 1014.52 |
+| Market Cap | $97.58B (Sweet Spot $2B-$80B: No) |
+| Price | 985.81 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.234 / 0.779 |
@@ -63,8 +63,8 @@ wiki_state_hash: e07ee60da7bd6b5da5bbbe283c0166ca38fd895045f71b9c58003ee1f57815a
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
-- Constituent ETFs: DTCR (14.04%)
+- Earnings: 2027-02-10 (days: 60, tag: CLEAN_WINDOW)
+- Constituent ETFs: DTCR (13.95%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

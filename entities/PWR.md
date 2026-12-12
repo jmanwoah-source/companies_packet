@@ -3,9 +3,9 @@ ticker: PWR
 name: "Quanta Services, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -28.5
-quant_composite_score: 35.75
-market_cap: 98670833450.0
+net_score: -18.04
+quant_composite_score: 40.98
+market_cap: 89814039390.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/approved
 - liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 901e6e239add0719ffaa54db0c1b77ae2fd35ec4f106f4f77ea83330818b1ec1
+wiki_state_hash: 75e5a05b11cba790bb2898e191953294217f91f4291413e897a350261ccc8726
 ---
 
 # Quanta Services, Inc. (PWR)
@@ -42,12 +42,12 @@ wiki_state_hash: 901e6e239add0719ffaa54db0c1b77ae2fd35ec4f106f4f77ea83330818b1ec
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -28.50 / 35.75 |
-| Market Cap | $98.67B (Sweet Spot $2B-$80B: No) |
-| Price | 654.85 |
+| Net Score / Quant Composite | -18.04 / 40.98 |
+| Market Cap | $89.81B (Sweet Spot $2B-$80B: No) |
+| Price | 596.07 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.446 / 0.695 |
+| Bull / Bear Edge | 0.489 / 0.644 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: 901e6e239add0719ffaa54db0c1b77ae2fd35ec4f106f4f77ea83330818b1ec
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: GRID (9.65%)
+- Constituent ETFs: GRID (9.18%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

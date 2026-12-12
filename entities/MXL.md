@@ -3,9 +3,9 @@ ticker: MXL
 name: "MaxLinear, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -10.07
-quant_composite_score: 44.97
-market_cap: 4222400000.0
+net_score: -13.98
+quant_composite_score: 43.01
+market_cap: 3967600000.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 19209557c867c3fe75f0ba68745e9fdf2c458fec42e275f6dd1c3c188ebd7224
+wiki_state_hash: 89c427bbd693147a642902c7d704857f2534d0fd20600edda38023d33ac1d1d9
 ---
 
 # MaxLinear, Inc. (MXL)
@@ -45,12 +45,12 @@ wiki_state_hash: 19209557c867c3fe75f0ba68745e9fdf2c458fec42e275f6dd1c3c188ebd722
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -10.07 / 44.97 |
-| Market Cap | $4.22B (Sweet Spot $2B-$80B: Yes) |
-| Price | 46.40 |
+| Net Score / Quant Composite | -13.98 / 43.01 |
+| Market Cap | $3.97B (Sweet Spot $2B-$80B: Yes) |
+| Price | 43.60 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.454 / 0.539 |
+| Bull / Bear Edge | 0.441 / 0.561 |
 
 ## 45-DTE Options Surface
 
@@ -66,8 +66,8 @@ wiki_state_hash: 19209557c867c3fe75f0ba68745e9fdf2c458fec42e275f6dd1c3c188ebd722
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 55, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.03%)
+- Earnings: 2027-02-04 (days: 54, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (1.90%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: 51.81
 quant_composite_score: 75.91
-market_cap: 1019445019.0
+market_cap: 971347355.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 7ddff5436ec60b0e603d31da4b03beb24525b3caa8650ba4199eb2107bee6049
+wiki_state_hash: 3fe209551287fdf0bc685069099ca46c378434a3d8c660735488fe9ae8adb789
 ---
 
 # Ichor Holdings, Ltd. (ICHR)
@@ -32,8 +32,8 @@ wiki_state_hash: 7ddff5436ec60b0e603d31da4b03beb24525b3caa8650ba4199eb2107bee604
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 51.81 / 75.91 |
-| Market Cap | $1.02B (Sweet Spot $2B-$80B: No) |
-| Price | 27.13 |
+| Market Cap | $971.3M (Sweet Spot $2B-$80B: No) |
+| Price | 25.85 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.667 / 0.179 |
@@ -52,7 +52,7 @@ wiki_state_hash: 7ddff5436ec60b0e603d31da4b03beb24525b3caa8650ba4199eb2107bee604
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

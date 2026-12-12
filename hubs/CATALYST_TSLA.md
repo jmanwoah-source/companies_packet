@@ -8,14 +8,14 @@ tags:
   - pillar/energy_materials
   - etf/grid
   - etf/robo
-wiki_state_hash: b652b26d8d2c8962248feb7c0ff602d8e48b7f83c419e9ee1c9ae897acab8cf8
+wiki_state_hash: ce0534f6a6615242301dcc7d56bb273e63bc6e41a65e893a9466e7a319dbc326
 ---
 
 # Mega-Cap Catalyst Hub: Tesla, Inc. (TSLA)
 
 - Role: Upstream / sector catalyst bellwether (not scored in $500M-$300B entity set)
 - Primary Pillar Hub: [[HUB_ENERGY_MATERIALS]]
-- ETF Benchmark Weights: GRID (2.48%), ROBO (1.46%)
+- ETF Benchmark Weights: GRID (2.20%), ROBO (1.27%)
 
 ## Linked Corridor Entities
 

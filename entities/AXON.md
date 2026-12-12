@@ -3,9 +3,9 @@ ticker: AXON
 name: "Axon Enterprise, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -44.81
-quant_composite_score: 27.59
-market_cap: 29897201478.0
+net_score: -49.39
+quant_composite_score: 25.31
+market_cap: 32090998416.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/thin_risk
-wiki_state_hash: d864fa4f6c9cd04c613f979c708917cf94421b437a9c00940d04334f5c8f2a43
+wiki_state_hash: 2d28759bb6f47b31de5ed61f72782ebf5ddfdfab92d1490b0da3944f0304e07c
 ---
 
 # Axon Enterprise, Inc. (AXON)
@@ -41,12 +41,12 @@ wiki_state_hash: d864fa4f6c9cd04c613f979c708917cf94421b437a9c00940d04334f5c8f2a4
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -44.81 / 27.59 |
-| Market Cap | $29.90B (Sweet Spot $2B-$80B: Yes) |
-| Price | 367.14 |
+| Net Score / Quant Composite | -49.39 / 25.31 |
+| Market Cap | $32.09B (Sweet Spot $2B-$80B: Yes) |
+| Price | 394.08 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.315 / 0.725 |
+| Bull / Bear Edge | 0.290 / 0.750 |
 
 ## 45-DTE Options Surface
 

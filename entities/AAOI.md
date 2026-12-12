@@ -3,9 +3,9 @@ ticker: AAOI
 name: "Applied Optoelectronics, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 26.45
-quant_composite_score: 63.23
-market_cap: 3562749975.0
+net_score: 13.74
+quant_composite_score: 56.87
+market_cap: 3176066793.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: f32721ec28ce817b869d9d3c61d0173ce2eef5cf4c1fea607a0516f8a132f8bc
+wiki_state_hash: 8b47fe23b0f05e7cefb7c03dc0dd23357198c3fc1c7b573edd16b02365d1c9d2
 ---
 
 # Applied Optoelectronics, Inc. (AAOI)
@@ -42,12 +42,12 @@ wiki_state_hash: f32721ec28ce817b869d9d3c61d0173ce2eef5cf4c1fea607a0516f8a132f8b
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 26.45 / 63.23 |
-| Market Cap | $3.56B (Sweet Spot $2B-$80B: Yes) |
-| Price | 39.25 |
+| Net Score / Quant Composite | 13.74 / 56.87 |
+| Market Cap | $3.18B (Sweet Spot $2B-$80B: Yes) |
+| Price | 34.99 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.663 / 0.433 |
+| Bull / Bear Edge | 0.612 / 0.494 |
 
 ## 45-DTE Options Surface
 

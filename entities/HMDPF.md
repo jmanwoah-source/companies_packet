@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: -79.17
 quant_composite_score: 10.41
-market_cap: 1614069596.0
+market_cap: 1448948300.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 34b8a57f6c0710e37ba428a97f4a4f96487442b04502a08c94e8954f183ac624
+wiki_state_hash: 3355dcf9bd73983d8faeff23a82ca6413dd136f435866eea5b8552bc12c4a9b6
 ---
 
 # Hammond Power Solutions Inc. (HMDPF)
@@ -33,8 +33,8 @@ wiki_state_hash: 34b8a57f6c0710e37ba428a97f4a4f96487442b04502a08c94e8954f183ac62
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -79.17 / 10.41 |
-| Market Cap | $1.61B (Sweet Spot $2B-$80B: No) |
-| Price | 135.58 |
+| Market Cap | $1.45B (Sweet Spot $2B-$80B: No) |
+| Price | 121.71 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.071 / 0.986 |
@@ -54,7 +54,7 @@ wiki_state_hash: 34b8a57f6c0710e37ba428a97f4a4f96487442b04502a08c94e8954f183ac62
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: GRID (0.18%)
+- Constituent ETFs: GRID (0.16%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

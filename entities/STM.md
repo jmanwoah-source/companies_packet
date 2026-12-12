@@ -3,9 +3,9 @@ ticker: STM
 name: "STMicroelectronics N.V."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -74.93
-quant_composite_score: 12.54
-market_cap: 37942098493.0
+net_score: -82.42
+quant_composite_score: 8.79
+market_cap: 36835861647.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - gate/approved
 - liquidity/normal
 - signal/sympathy_lag
-wiki_state_hash: 69ba28f0a77aa7809e00428da1408b3ac28afc1524fa8518b8b7e5c128b5ec24
+wiki_state_hash: 8c1acca45c47c7f6ad94c7e5e8fe33804b545481b64b04aebb62fe1867b7bde9
 ---
 
 # STMicroelectronics N.V. (STM)
@@ -45,12 +45,12 @@ wiki_state_hash: 69ba28f0a77aa7809e00428da1408b3ac28afc1524fa8518b8b7e5c128b5ec2
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -74.93 / 12.54 |
-| Market Cap | $37.94B (Sweet Spot $2B-$80B: Yes) |
-| Price | 42.53 |
+| Net Score / Quant Composite | -82.42 / 8.79 |
+| Market Cap | $36.84B (Sweet Spot $2B-$80B: Yes) |
+| Price | 41.29 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.203 / 1.028 |
+| Bull / Bear Edge | 0.140 / 1.135 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +65,8 @@ wiki_state_hash: 69ba28f0a77aa7809e00428da1408b3ac28afc1524fa8518b8b7e5c128b5ec2
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 48, tag: CLEAN_WINDOW)
-- Constituent ETFs: SMH (0.99%), QTUM (0.83%), GRID (0.04%)
+- Earnings: 2027-01-28 (days: 47, tag: CLEAN_WINDOW)
+- Constituent ETFs: SMH (1.00%), QTUM (0.80%), GRID (0.04%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

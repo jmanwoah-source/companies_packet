@@ -5,7 +5,7 @@ pillar: NEXTGEN_COMPUTE
 tier: WATCHLIST
 net_score: -87.26
 quant_composite_score: 6.37
-market_cap: 26660665866.0
+market_cap: 22662121664.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 6d8442c7c4349b528dae42bc1257d913f4d54408f7b3e18af5b1e1dc1823ec90
+wiki_state_hash: 90a58a5393042342e8ddf37d10312fd62907f6fbbbeea9d548a1d21d8dd39c7d
 ---
 
 # CoreWeave, Inc. Class A Common Stock (CRWV)
@@ -46,8 +46,8 @@ wiki_state_hash: 6d8442c7c4349b528dae42bc1257d913f4d54408f7b3e18af5b1e1dc1823ec9
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | WATCHLIST |
 | Net Score / Quant Composite | -87.26 / 6.37 |
-| Market Cap | $26.66B (Sweet Spot $2B-$80B: Yes) |
-| Price | 47.94 |
+| Market Cap | $22.66B (Sweet Spot $2B-$80B: Yes) |
+| Price | 40.75 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
 | Bull / Bear Edge | 0.043 / 1.185 |
@@ -66,7 +66,7 @@ wiki_state_hash: 6d8442c7c4349b528dae42bc1257d913f4d54408f7b3e18af5b1e1dc1823ec9
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.75%)
+- Constituent ETFs: QTUM (0.65%)
 
 ## Adversarial Red Team
 

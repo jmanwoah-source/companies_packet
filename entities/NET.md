@@ -5,7 +5,7 @@ pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
 net_score: -75.06
 quant_composite_score: 12.47
-market_cap: 124839338876.0
+market_cap: 100593829922.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/approved
 - liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 3bb496e3ba3574d8d4fe934a4e78e0b30b40bcc5c92a18851e028dfb5e630d67
+wiki_state_hash: bd931330f6f22cb55740d6359d5926d2d4eb9a96b49314c8c31c3f82713470ac
 ---
 
 # Cloudflare, Inc. (NET)
@@ -43,8 +43,8 @@ wiki_state_hash: 3bb496e3ba3574d8d4fe934a4e78e0b30b40bcc5c92a18851e028dfb5e630d6
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -75.06 / 12.47 |
-| Market Cap | $124.84B (Sweet Spot $2B-$80B: No) |
-| Price | 384.01 |
+| Market Cap | $100.59B (Sweet Spot $2B-$80B: No) |
+| Price | 309.43 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
 | Bull / Bear Edge | 0.212 / 1.041 |
@@ -62,8 +62,8 @@ wiki_state_hash: 3bb496e3ba3574d8d4fe934a4e78e0b30b40bcc5c92a18851e028dfb5e630d6
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 60, tag: CLEAN_WINDOW)
-- Constituent ETFs: QTUM (2.23%)
+- Earnings: 2027-02-09 (days: 59, tag: CLEAN_WINDOW)
+- Constituent ETFs: QTUM (2.14%)
 
 ## Adversarial Red Team
 

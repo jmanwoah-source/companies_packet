@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: 69.32
 quant_composite_score: 84.66
-market_cap: 3858922358.0
+market_cap: 3540600321.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
@@ -34,7 +34,7 @@ tags:
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: ac9ef4c39d0346ab7559a4c3e335139fbd04019a0fad5d4b661a9ce7b07954ee
+wiki_state_hash: ab281e3012c0399bd9f63d5db79a2e4cc49c3063e55421206b7aa360e94816d1
 ---
 
 # Oklo Inc. (OKLO)
@@ -46,8 +46,8 @@ wiki_state_hash: ac9ef4c39d0346ab7559a4c3e335139fbd04019a0fad5d4b661a9ce7b07954e
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 69.32 / 84.66 |
-| Market Cap | $3.86B (Sweet Spot $2B-$80B: Yes) |
-| Price | 19.76 |
+| Market Cap | $3.54B (Sweet Spot $2B-$80B: Yes) |
+| Price | 18.13 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
 | Bull / Bear Edge | 0.838 / 0.112 |
@@ -66,7 +66,7 @@ wiki_state_hash: ac9ef4c39d0346ab7559a4c3e335139fbd04019a0fad5d4b661a9ce7b07954e
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: URA (4.49%)
+- Constituent ETFs: URA (3.93%)
 
 ## Adversarial Red Team
 

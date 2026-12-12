@@ -3,9 +3,9 @@ ticker: GD
 name: "General Dynamics Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 84.07
-quant_composite_score: 92.03
-market_cap: 101904172640.0
+net_score: 82.26
+quant_composite_score: 91.13
+market_cap: 100588181760.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 12d45935746033479b68a5a2cb44481617efea1c7a44f91da26504809d94f693
+wiki_state_hash: f8f9cc1077fa2372bcd1b45b423a73b67127e8d82beae673023b06c75d15d3a1
 ---
 
 # General Dynamics Corporation (GD)
@@ -43,12 +43,12 @@ wiki_state_hash: 12d45935746033479b68a5a2cb44481617efea1c7a44f91da26504809d94f69
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 84.07 / 92.03 |
-| Market Cap | $101.90B (Sweet Spot $2B-$80B: No) |
-| Price | 377.11 |
+| Net Score / Quant Composite | 82.26 / 91.13 |
+| Market Cap | $100.59B (Sweet Spot $2B-$80B: No) |
+| Price | 372.24 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.065 / 0.025 |
+| Bull / Bear Edge | 1.040 / 0.050 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: 12d45935746033479b68a5a2cb44481617efea1c7a44f91da26504809d94f69
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 47, tag: CLEAN_WINDOW)
-- Constituent ETFs: SHLD (7.73%), JEDI (0.68%)
+- Earnings: 2027-01-27 (days: 46, tag: CLEAN_WINDOW)
+- Constituent ETFs: SHLD (7.70%), JEDI (0.72%)
 
 ## Adversarial Red Team
 

@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: 54.28
 quant_composite_score: 77.14
-market_cap: 8272656655.0
+market_cap: 7685826677.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: aaf9a39edce4523df5d81734dc719455de27deb20bf85c6cf6e17b3287b73c04
+wiki_state_hash: 4e5744f2e17363210e77341fe68f744ba6068072053a95e90a8d4817752b90dd
 ---
 
 # Valmont Industries, Inc. (VMI)
@@ -34,8 +34,8 @@ wiki_state_hash: aaf9a39edce4523df5d81734dc719455de27deb20bf85c6cf6e17b3287b73c0
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 54.28 / 77.14 |
-| Market Cap | $8.27B (Sweet Spot $2B-$80B: Yes) |
-| Price | 432.22 |
+| Market Cap | $7.69B (Sweet Spot $2B-$80B: Yes) |
+| Price | 401.56 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.798 / 0.281 |

@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: -65.85
 quant_composite_score: 17.08
-market_cap: 10002514801.0
+market_cap: 9276754230.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -26,12 +26,12 @@ s5_updated: "2026-12-11"
 tags:
 - pillar/energy_materials
 - etf/remx
-- mcap/large
+- mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 57f9fe9cf9db698b3b751394d85f8097c73d289a99e1a83975ef7c4e80dd4af6
+wiki_state_hash: 8ecb44f148f5cfe823e720c8fd156834200897493ef46eb4f583b143057f34b0
 ---
 
 # Albemarle Corporation (ALB)
@@ -43,8 +43,8 @@ wiki_state_hash: 57f9fe9cf9db698b3b751394d85f8097c73d289a99e1a83975ef7c4e80dd4af
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -65.85 / 17.08 |
-| Market Cap | $10.00B (Sweet Spot $2B-$80B: Yes) |
-| Price | 84.76 |
+| Market Cap | $9.28B (Sweet Spot $2B-$80B: Yes) |
+| Price | 78.61 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.202 / 0.873 |
@@ -63,8 +63,8 @@ wiki_state_hash: 57f9fe9cf9db698b3b751394d85f8097c73d289a99e1a83975ef7c4e80dd4af
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
-- Constituent ETFs: REMX (8.37%)
+- Earnings: 2027-02-10 (days: 60, tag: CLEAN_WINDOW)
+- Constituent ETFs: REMX (8.39%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

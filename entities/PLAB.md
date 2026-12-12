@@ -3,9 +3,9 @@ ticker: PLAB
 name: "Photronics, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 62.3
-quant_composite_score: 81.15
-market_cap: 1553395407.0
+net_score: 51.63
+quant_composite_score: 75.82
+market_cap: 1158114388.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -29,7 +29,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 0eb3fa545140e78ff236bc0b440d56ab3cf28e4a20e0d0bceb1e64985d8e0e04
+wiki_state_hash: 664eab7556ebf1b15db3218417013b07da2041c334c9fb85df4cd90533c7dad3
 ---
 
 # Photronics, Inc. (PLAB)
@@ -40,12 +40,12 @@ wiki_state_hash: 0eb3fa545140e78ff236bc0b440d56ab3cf28e4a20e0d0bceb1e64985d8e0e0
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 62.30 / 81.15 |
-| Market Cap | $1.55B (Sweet Spot $2B-$80B: No) |
-| Price | 26.33 |
+| Net Score / Quant Composite | 51.63 / 75.82 |
+| Market Cap | $1.16B (Sweet Spot $2B-$80B: No) |
+| Price | 19.63 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.769 / 0.148 |
+| Bull / Bear Edge | 0.719 / 0.233 |
 
 ## 45-DTE Options Surface
 
@@ -61,7 +61,7 @@ wiki_state_hash: 0eb3fa545140e78ff236bc0b440d56ab3cf28e4a20e0d0bceb1e64985d8e0e0
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-09 (days: -2, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-09 (days: -3, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

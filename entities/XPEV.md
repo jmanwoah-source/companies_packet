@@ -5,7 +5,7 @@ pillar: PHYSICAL_AI_ROBOTICS
 tier: WATCHLIST
 net_score: -86.99
 quant_composite_score: 6.51
-market_cap: 7666559621.0
+market_cap: 8464565827.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/watchlist
 - gate/note_low_liq
-wiki_state_hash: f06c692fb36d11ae853ce3ced4b171128e20dcd83ee6bf8308140a2291c3a6ec
+wiki_state_hash: 31076db78a555ac761dce9a6c66aee8335cbc0660620392d24871e6182f5bcb5
 ---
 
 # XPeng Inc. (XPEV)
@@ -42,8 +42,8 @@ wiki_state_hash: f06c692fb36d11ae853ce3ced4b171128e20dcd83ee6bf8308140a2291c3a6e
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | WATCHLIST |
 | Net Score / Quant Composite | -86.99 / 6.51 |
-| Market Cap | $7.67B (Sweet Spot $2B-$80B: Yes) |
-| Price | 8.07 |
+| Market Cap | $8.46B (Sweet Spot $2B-$80B: Yes) |
+| Price | 8.91 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.080 / 1.213 |
@@ -63,17 +63,17 @@ wiki_state_hash: f06c692fb36d11ae853ce3ced4b171128e20dcd83ee6bf8308140a2291c3a6e
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: ROBO (1.27%)
+- Constituent ETFs: ROBO (1.40%)
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-12-09 / PUT |
-| Triage / Kill Risk / Score Adj | PASS / 23% / +2.0 |
-| 10-K Corpus / Degraded | 10290 chars / No |
-| Primary Risk | No fortress balance sheet or backlog inflection. High short interest and weak fundamentals support PUT thesis. No severe bear trap risks identified. |
-| Tribunal Summary | AltmanZ 0.47 and PiotroskiF 2 confirm distress. Short volume spike (164%) and price decline contradict bullish sentiment. Management highlights margin improvement but lacks fortress liquidity. No major buyout or turnaround inflection detected. |
+| As-Of / Direction | 2026-12-12 / PUT |
+| Triage / Kill Risk / Score Adj | CAUTION / 37% / -2.0 |
+| 10-K Corpus / Degraded | 10330 chars / No |
+| Primary Risk | No fortress cash/FCF balance sheet. High short interest (33%) and negative analyst grades (-1.0) confirm fragility, not a floor. Weak fundamentals (PiotroskiF=2) support PUT thesis. |
+| Tribunal Summary | XPeng shows distress (AltmanZ 0.51, PiotroskiF 2). While Q3 margins improved, the balance sheet is weak. Bear trap risks are low; no fortress cash or major buyout floor exists. Short squeeze risk is present but driven by technicals, not fundamentals. PUT thesis supported by weak fundamentals and negative sentiment. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

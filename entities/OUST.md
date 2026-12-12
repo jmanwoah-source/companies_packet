@@ -5,7 +5,7 @@ pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
 net_score: -77.56
 quant_composite_score: 11.22
-market_cap: 2298680852.0
+market_cap: 2032241185.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 35e574c2af964bf582f05f82b47e873ab91037cbf0a80805c19361c61d0b4389
+wiki_state_hash: 7814f53ca5ddfc82a0c75005cd92ab46b414eb7dc4b6507d12153fe03787478d
 ---
 
 # Ouster, Inc. (OUST)
@@ -44,8 +44,8 @@ wiki_state_hash: 35e574c2af964bf582f05f82b47e873ab91037cbf0a80805c19361c61d0b438
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -77.56 / 11.22 |
-| Market Cap | $2.30B (Sweet Spot $2B-$80B: Yes) |
-| Price | 31.49 |
+| Market Cap | $2.03B (Sweet Spot $2B-$80B: Yes) |
+| Price | 27.84 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.212 / 1.091 |
@@ -65,7 +65,7 @@ wiki_state_hash: 35e574c2af964bf582f05f82b47e873ab91037cbf0a80805c19361c61d0b438
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: ROBO (1.30%)
+- Constituent ETFs: ROBO (1.12%)
 
 ## Adversarial Red Team
 

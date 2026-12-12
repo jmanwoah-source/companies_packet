@@ -3,9 +3,9 @@ ticker: LMT
 name: "Lockheed Martin Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 32.31
-quant_composite_score: 66.15
-market_cap: 144865319790.0
+net_score: 44.44
+quant_composite_score: 72.22
+market_cap: 140991371978.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "RICH_VOL"
@@ -33,7 +33,7 @@ tags:
 - liquidity/thin_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 231e8060f5dd510e456c3f7f51e7f8d84723bea8441da9054055f57999f75782
+wiki_state_hash: 655fe5eab583092abb6ad33897cb89855999618b44a3616a6fd0bc27580395d7
 ---
 
 # Lockheed Martin Corporation (LMT)
@@ -44,12 +44,12 @@ wiki_state_hash: 231e8060f5dd510e456c3f7f51e7f8d84723bea8441da9054055f57999f7578
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 32.31 / 66.15 |
-| Market Cap | $144.87B (Sweet Spot $2B-$80B: No) |
-| Price | 627.11 |
+| Net Score / Quant Composite | 44.44 / 72.22 |
+| Market Cap | $140.99B (Sweet Spot $2B-$80B: No) |
+| Price | 610.34 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.500 / 0.215 |
+| Bull / Bear Edge | 0.549 / 0.143 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: 231e8060f5dd510e456c3f7f51e7f8d84723bea8441da9054055f57999f7578
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 46, tag: CLEAN_WINDOW)
-- Constituent ETFs: SHLD (7.77%), QTUM (1.54%)
+- Earnings: 2027-01-26 (days: 45, tag: CLEAN_WINDOW)
+- Constituent ETFs: SHLD (7.68%), QTUM (1.67%)
 
 ## Adversarial Red Team
 

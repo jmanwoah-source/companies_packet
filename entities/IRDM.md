@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: 48.49
 quant_composite_score: 74.25
-market_cap: 4845476557.0
+market_cap: 4841237295.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 30983270ec6a527c6ab1f5c5f2d9ed53029930c9d9192a82504bd736b220c9ab
+wiki_state_hash: 4eb8e7593ec81dee2478c3d002b0d8497c1b663506aee72976cc5dd006344b99
 ---
 
 # Iridium Communications Inc. (IRDM)
@@ -42,8 +42,8 @@ wiki_state_hash: 30983270ec6a527c6ab1f5c5f2d9ed53029930c9d9192a82504bd736b220c9a
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 48.49 / 74.25 |
-| Market Cap | $4.85B (Sweet Spot $2B-$80B: Yes) |
-| Price | 45.72 |
+| Market Cap | $4.84B (Sweet Spot $2B-$80B: Yes) |
+| Price | 45.68 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.725 / 0.275 |
@@ -63,7 +63,7 @@ wiki_state_hash: 30983270ec6a527c6ab1f5c5f2d9ed53029930c9d9192a82504bd736b220c9a
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (1.97%)
+- Constituent ETFs: JEDI (2.04%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

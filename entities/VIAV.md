@@ -3,9 +3,9 @@ ticker: VIAV
 name: "Viavi Solutions Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -48.18
-quant_composite_score: 25.91
-market_cap: 7611289676.0
+net_score: -53.11
+quant_composite_score: 23.44
+market_cap: 7717036188.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 6983561d5ff89867ab88313d6468c10f32e95135a51a59fc50e8b191454693bf
+wiki_state_hash: 9263d6d7f5e709616bdb2bb0ced9e6a48d143f9caa325cb2498723cb46747afc
 ---
 
 # Viavi Solutions Inc. (VIAV)
@@ -42,12 +42,12 @@ wiki_state_hash: 6983561d5ff89867ab88313d6468c10f32e95135a51a59fc50e8b191454693b
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -48.18 / 25.91 |
-| Market Cap | $7.61B (Sweet Spot $2B-$80B: Yes) |
-| Price | 30.95 |
+| Net Score / Quant Composite | -53.11 / 23.44 |
+| Market Cap | $7.72B (Sweet Spot $2B-$80B: Yes) |
+| Price | 31.38 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.357 / 0.804 |
+| Bull / Bear Edge | 0.332 / 0.835 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: 6983561d5ff89867ab88313d6468c10f32e95135a51a59fc50e8b191454693b
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 53, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

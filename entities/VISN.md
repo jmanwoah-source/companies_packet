@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: NEUTRAL
 net_score: -69.48
 quant_composite_score: 15.26
-market_cap: 857090922.0
+market_cap: 816374013.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -29,7 +29,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 213b2345fb52d9451417466fdb20d609e1c3aae4d73f1bca3877339e9784ecb5
+wiki_state_hash: 2f0d8e01f58e8b0211f224aa2e230e471a9a4d019aed5ae67115892f37edb88f
 ---
 
 # Vistance Networks, Inc. (VISN)
@@ -41,8 +41,8 @@ wiki_state_hash: 213b2345fb52d9451417466fdb20d609e1c3aae4d73f1bca3877339e9784ecb
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -69.48 / 15.26 |
-| Market Cap | $857.1M (Sweet Spot $2B-$80B: No) |
-| Price | 4.21 |
+| Market Cap | $816.4M (Sweet Spot $2B-$80B: No) |
+| Price | 4.01 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.230 / 0.958 |

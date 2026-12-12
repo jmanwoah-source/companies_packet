@@ -5,7 +5,7 @@ pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
 net_score: 1.27
 quant_composite_score: 50.64
-market_cap: 44191168580.0
+market_cap: 42384535440.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: f92af2b040a3fa20fb9b48f74fc03cf3d51f591c5bf0aa634eeef36e4b196c04
+wiki_state_hash: ca5aeb70034a8d3e29bea4b25c3d22f5ddfaa873a812c851e93c83ed76f6370e
 ---
 
 # Rockwell Automation, Inc. (ROK)
@@ -43,8 +43,8 @@ wiki_state_hash: f92af2b040a3fa20fb9b48f74fc03cf3d51f591c5bf0aa634eeef36e4b196c0
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 1.27 / 50.64 |
-| Market Cap | $44.19B (Sweet Spot $2B-$80B: Yes) |
-| Price | 402.62 |
+| Market Cap | $42.38B (Sweet Spot $2B-$80B: Yes) |
+| Price | 386.16 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.569 / 0.558 |
@@ -63,8 +63,8 @@ wiki_state_hash: f92af2b040a3fa20fb9b48f74fc03cf3d51f591c5bf0aa634eeef36e4b196c0
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 55, tag: CLEAN_WINDOW)
-- Constituent ETFs: ROBO (1.76%)
+- Earnings: 2027-02-04 (days: 54, tag: CLEAN_WINDOW)
+- Constituent ETFs: ROBO (1.77%)
 
 ## Adversarial Red Team
 

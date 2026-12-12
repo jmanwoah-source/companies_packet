@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: NEUTRAL
 net_score: 68.06
 quant_composite_score: 84.03
-market_cap: 1517265161.0
+market_cap: 1503286106.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 18a1b32f7c6963e3cbd62f3a600709764eb339b06189ff6ce2895d28b92a63a9
+wiki_state_hash: 5ebad58b6d92487dbb6c6151ec902187b8ad65622eeea37f3d130da04466eae2
 ---
 
 # Arlo Technologies, Inc. (ARLO)
@@ -32,8 +32,8 @@ wiki_state_hash: 18a1b32f7c6963e3cbd62f3a600709764eb339b06189ff6ce2895d28b92a63a
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 68.06 / 84.03 |
-| Market Cap | $1.52B (Sweet Spot $2B-$80B: No) |
-| Price | 14.11 |
+| Market Cap | $1.50B (Sweet Spot $2B-$80B: No) |
+| Price | 13.98 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.786 / 0.081 |

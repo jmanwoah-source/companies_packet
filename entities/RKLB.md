@@ -3,9 +3,9 @@ ticker: RKLB
 name: "Rocket Lab USA, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -36.73
-quant_composite_score: 31.64
-market_cap: 35348929776.0
+net_score: -30.6
+quant_composite_score: 34.7
+market_cap: 35292047894.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/filing_risk
-wiki_state_hash: e8d2f0af69367a91306babffd147aa4480583949e8388cb830cbd05c8b522990
+wiki_state_hash: 69cf7ce0f227e4a1f1438a526cc4081953fbce67fd164f3f80eea8ab59f4ee28
 ---
 
 # Rocket Lab USA, Inc. (RKLB)
@@ -43,12 +43,12 @@ wiki_state_hash: e8d2f0af69367a91306babffd147aa4480583949e8388cb830cbd05c8b52299
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -36.73 / 31.64 |
-| Market Cap | $35.35B (Sweet Spot $2B-$80B: Yes) |
-| Price | 55.93 |
+| Net Score / Quant Composite | -30.60 / 34.70 |
+| Market Cap | $35.29B (Sweet Spot $2B-$80B: Yes) |
+| Price | 55.84 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.420 / 0.748 |
+| Bull / Bear Edge | 0.450 / 0.719 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,7 @@ wiki_state_hash: e8d2f0af69367a91306babffd147aa4480583949e8388cb830cbd05c8b52299
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (4.60%)
+- Constituent ETFs: JEDI (4.56%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

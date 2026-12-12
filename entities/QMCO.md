@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: NEUTRAL
 net_score: -79.86
 quant_composite_score: 10.07
-market_cap: 545892023.0
+market_cap: 598898930.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -29,7 +29,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: 07e59c600ca03970007686bbdb169ae6086fea3a0a2f4e89818bb355379300b8
+wiki_state_hash: ef9bb4c9820080d47a86ad18e112323137c91f83b7988354e3c4714650e93801
 ---
 
 # Quantum Corporation (QMCO)
@@ -41,8 +41,8 @@ wiki_state_hash: 07e59c600ca03970007686bbdb169ae6086fea3a0a2f4e89818bb355379300b
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -79.86 / 10.07 |
-| Market Cap | $545.9M (Sweet Spot $2B-$80B: No) |
-| Price | 13.80 |
+| Market Cap | $598.9M (Sweet Spot $2B-$80B: No) |
+| Price | 15.14 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.064 / 0.994 |

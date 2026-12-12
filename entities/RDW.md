@@ -3,9 +3,9 @@ ticker: RDW
 name: "Redwire Corp"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -67.02
-quant_composite_score: 16.49
-market_cap: 1716502340.0
+net_score: -63.04
+quant_composite_score: 18.48
+market_cap: 1673965110.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/approved
 - liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 1c883f1be4bb99ea8801507d66ee8123f47d3ecf64c52172ba4c5f1b9d33d94b
+wiki_state_hash: 92952f674bb0481b0d079e92e90b02b364b78d6e1a89470d30e8eb34ea119e1c
 ---
 
 # Redwire Corp (RDW)
@@ -42,12 +42,12 @@ wiki_state_hash: 1c883f1be4bb99ea8801507d66ee8123f47d3ecf64c52172ba4c5f1b9d33d94
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -67.02 / 16.49 |
-| Market Cap | $1.72B (Sweet Spot $2B-$80B: No) |
-| Price | 6.86 |
+| Net Score / Quant Composite | -63.04 / 18.48 |
+| Market Cap | $1.67B (Sweet Spot $2B-$80B: No) |
+| Price | 6.69 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.288 / 0.978 |
+| Bull / Bear Edge | 0.318 / 0.949 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: 1c883f1be4bb99ea8801507d66ee8123f47d3ecf64c52172ba4c5f1b9d33d94
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (7.42%)
+- Constituent ETFs: JEDI (7.21%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

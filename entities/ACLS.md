@@ -3,9 +3,9 @@ ticker: ACLS
 name: "Axcelis Technologies, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -51.48
-quant_composite_score: 24.26
-market_cap: 3261936394.0
+net_score: -57.06
+quant_composite_score: 21.47
+market_cap: 3100105806.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: cbf05efe81d28355c62d842547e1951a8d3e2583ea957078fd278963493d36bc
+wiki_state_hash: 2df7c3e4505ec400c06c7b2be1900c99fb9677af3692d0d013bfffdd7cfcb0a7
 ---
 
 # Axcelis Technologies, Inc. (ACLS)
@@ -41,12 +41,12 @@ wiki_state_hash: cbf05efe81d28355c62d842547e1951a8d3e2583ea957078fd278963493d36b
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -51.48 / 24.26 |
-| Market Cap | $3.26B (Sweet Spot $2B-$80B: Yes) |
-| Price | 105.62 |
+| Net Score / Quant Composite | -57.06 / 21.47 |
+| Market Cap | $3.10B (Sweet Spot $2B-$80B: Yes) |
+| Price | 100.38 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.301 / 0.785 |
+| Bull / Bear Edge | 0.276 / 0.827 |
 
 ## 45-DTE Options Surface
 

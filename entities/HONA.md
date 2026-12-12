@@ -3,9 +3,9 @@ ticker: HONA
 name: "Honeywell Aerospace Inc"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 60.06
-quant_composite_score: 80.03
-market_cap: 52284889404.0
+net_score: 63.69
+quant_composite_score: 81.85
+market_cap: 51362326778.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 03e3e0c7cd05020222567ecdf5b41cebccf914582593b06c44b85792e0466a94
+wiki_state_hash: 435b7ebb88ba99bbf7b592ccadb9300e03e8d57d691f7a60e6d90692e4c80093
 ---
 
 # Honeywell Aerospace Inc (HONA)
@@ -44,12 +44,12 @@ wiki_state_hash: 03e3e0c7cd05020222567ecdf5b41cebccf914582593b06c44b85792e0466a9
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 60.06 / 80.03 |
-| Market Cap | $52.28B (Sweet Spot $2B-$80B: Yes) |
-| Price | 164.92 |
+| Net Score / Quant Composite | 63.69 / 81.85 |
+| Market Cap | $51.36B (Sweet Spot $2B-$80B: Yes) |
+| Price | 162.01 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.815 / 0.225 |
+| Bull / Bear Edge | 0.840 / 0.200 |
 
 ## 45-DTE Options Surface
 
@@ -66,7 +66,7 @@ wiki_state_hash: 03e3e0c7cd05020222567ecdf5b41cebccf914582593b06c44b85792e0466a9
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.55%)
+- Constituent ETFs: QTUM (0.56%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

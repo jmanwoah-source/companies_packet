@@ -10,14 +10,14 @@ tags:
   - etf/qtum
   - etf/smh
   - etf/xsd
-wiki_state_hash: ac7b997c5a657f42038c305ddd5114213810824792770a4f31108b0964e6151d
+wiki_state_hash: f12c94226743d7a673f1509f667ba28417c6166553f16923c3e0ad5ebd70e7d4
 ---
 
 # Mega-Cap Catalyst Hub: Micron Technology Inc (MU)
 
 - Role: Upstream / sector catalyst bellwether (not scored in $500M-$300B entity set)
 - Primary Pillar Hub: [[HUB_SEMI_SUBSYSTEMS]]
-- ETF Benchmark Weights: SMH (4.55%), XSD (2.10%), DTCR (1.99%), QTUM (1.12%)
+- ETF Benchmark Weights: SMH (4.81%), XSD (2.21%), DTCR (1.92%), QTUM (1.13%)
 
 ## Linked Corridor Entities
 

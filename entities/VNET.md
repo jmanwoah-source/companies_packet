@@ -3,9 +3,9 @@ ticker: VNET
 name: "VNET Group, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -7.56
-quant_composite_score: 46.22
-market_cap: 598554090.0
+net_score: -24.08
+quant_composite_score: 37.96
+market_cap: 570584273.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 6a4d3686159aafd4ee7bdc7c0509a8cc36f87792d1f325ff31404636535e8fb4
+wiki_state_hash: 8278a66b568c6545e04754fe529eec05864cb4a7415a3cd5fb8e1d259835b024
 ---
 
 # VNET Group, Inc. (VNET)
@@ -32,12 +32,12 @@ wiki_state_hash: 6a4d3686159aafd4ee7bdc7c0509a8cc36f87792d1f325ff31404636535e8fb
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -7.56 / 46.22 |
-| Market Cap | $598.6M (Sweet Spot $2B-$80B: No) |
-| Price | 2.14 |
+| Net Score / Quant Composite | -24.08 / 37.96 |
+| Market Cap | $570.6M (Sweet Spot $2B-$80B: No) |
+| Price | 2.04 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.446 / 0.511 |
+| Bull / Bear Edge | 0.383 / 0.591 |
 
 ## 45-DTE Options Surface
 
@@ -53,8 +53,8 @@ wiki_state_hash: 6a4d3686159aafd4ee7bdc7c0509a8cc36f87792d1f325ff31404636535e8fb
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -18, tag: CLEAN_WINDOW)
-- Constituent ETFs: DTCR (1.13%)
+- Earnings: 2026-11-23 (days: -19, tag: CLEAN_WINDOW)
+- Constituent ETFs: DTCR (0.99%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

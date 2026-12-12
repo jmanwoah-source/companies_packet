@@ -3,9 +3,9 @@ ticker: BDC
 name: "Belden Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -63.08
-quant_composite_score: 18.46
-market_cap: 4385847000.0
+net_score: -52.04
+quant_composite_score: 23.98
+market_cap: 3963958000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: c4eb157d8f33676d519ccef26d271ca603de4f51118ad063321914b92fe22f7c
+wiki_state_hash: 392e738f548f501f22fd4a7172dfcc113596c3e4330e039c9d95752c0e90d2f4
 ---
 
 # Belden Inc. (BDC)
@@ -43,12 +43,12 @@ wiki_state_hash: c4eb157d8f33676d519ccef26d271ca603de4f51118ad063321914b92fe22f7
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -63.08 / 18.46 |
-| Market Cap | $4.39B (Sweet Spot $2B-$80B: Yes) |
-| Price | 112.17 |
+| Net Score / Quant Composite | -52.04 / 23.98 |
+| Market Cap | $3.96B (Sweet Spot $2B-$80B: Yes) |
+| Price | 101.38 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.296 / 0.927 |
+| Bull / Bear Edge | 0.359 / 0.850 |
 
 ## 45-DTE Options Surface
 

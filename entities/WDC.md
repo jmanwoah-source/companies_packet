@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: NEUTRAL
 net_score: 69.72
 quant_composite_score: 84.86
-market_cap: 118151311720.0
+market_cap: 113753016470.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: a4c35b5291b8de8363827db5f6b7f7f6b5d9e8206df5a74658de3b704ca0f5b8
+wiki_state_hash: 57ed57afd961bb463052617a6d1a35f7c19c818a007fc4838174a343fdbb044b
 ---
 
 # Western Digital Corporation (WDC)
@@ -42,8 +42,8 @@ wiki_state_hash: a4c35b5291b8de8363827db5f6b7f7f6b5d9e8206df5a74658de3b704ca0f5b
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 69.72 / 84.86 |
-| Market Cap | $118.15B (Sweet Spot $2B-$80B: No) |
-| Price | 315.64 |
+| Market Cap | $113.75B (Sweet Spot $2B-$80B: No) |
+| Price | 303.89 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.918 / 0.185 |
@@ -62,7 +62,7 @@ wiki_state_hash: a4c35b5291b8de8363827db5f6b7f7f6b5d9e8206df5a74658de3b704ca0f5b
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

@@ -3,9 +3,9 @@ ticker: NBIS
 name: "Nebius Group N.V."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 51.86
-quant_composite_score: 75.93
-market_cap: 24396000000.0
+net_score: 66.15
+quant_composite_score: 83.08
+market_cap: 20229600000.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 09070d3823705390442d656652d9472f57a255e4c04cb104c499acde92f8d8ae
+wiki_state_hash: ec6576751235552e266835eadd4f5022f06e93dfe2251aa643917d418e91ebe9
 ---
 
 # Nebius Group N.V. (NBIS)
@@ -45,12 +45,12 @@ wiki_state_hash: 09070d3823705390442d656652d9472f57a255e4c04cb104c499acde92f8d8a
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 51.86 / 75.93 |
-| Market Cap | $24.40B (Sweet Spot $2B-$80B: Yes) |
-| Price | 101.65 |
+| Net Score / Quant Composite | 66.15 / 83.08 |
+| Market Cap | $20.23B (Sweet Spot $2B-$80B: Yes) |
+| Price | 84.29 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.807 / 0.319 |
+| Bull / Bear Edge | 0.892 / 0.216 |
 
 ## 45-DTE Options Surface
 
@@ -66,7 +66,7 @@ wiki_state_hash: 09070d3823705390442d656652d9472f57a255e4c04cb104c499acde92f8d8a
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.71%)
+- Constituent ETFs: QTUM (0.61%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

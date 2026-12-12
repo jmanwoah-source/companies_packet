@@ -3,9 +3,9 @@ ticker: NNE
 name: "Nano Nuclear Energy Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 79.05
-quant_composite_score: 89.53
-market_cap: 462618961.0
+net_score: 80.76
+quant_composite_score: 90.38
+market_cap: 373549966.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: e98de7e60a685e92ecf4df32b1a6e8078144510b5a9eba2abb697a5127923a76
+wiki_state_hash: 8e63223e7a28eed211e78d557c19d779479f768b8cbbd19ffb26836b49652dc6
 ---
 
 # Nano Nuclear Energy Inc. (NNE)
@@ -32,12 +32,12 @@ wiki_state_hash: e98de7e60a685e92ecf4df32b1a6e8078144510b5a9eba2abb697a5127923a7
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 79.05 / 89.53 |
-| Market Cap | $462.6M (Sweet Spot $2B-$80B: No) |
-| Price | 8.57 |
+| Net Score / Quant Composite | 80.76 / 90.38 |
+| Market Cap | $373.5M (Sweet Spot $2B-$80B: No) |
+| Price | 6.92 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.934 / 0.022 |
+| Bull / Bear Edge | 0.952 / 0.000 |
 
 ## 45-DTE Options Surface
 
@@ -53,8 +53,8 @@ wiki_state_hash: e98de7e60a685e92ecf4df32b1a6e8078144510b5a9eba2abb697a5127923a7
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-30 (days: -11, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: URA (0.58%)
+- Earnings: 2026-11-30 (days: -12, tag: POST_EARNINGS_DRIFT)
+- Constituent ETFs: URA (0.44%)
 
 ## Adversarial Red Team
 

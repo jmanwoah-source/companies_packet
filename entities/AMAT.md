@@ -3,9 +3,9 @@ ticker: AMAT
 name: "Applied Materials, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 46.45
-quant_composite_score: 73.22
-market_cap: 255220937669.0
+net_score: 52.45
+quant_composite_score: 76.22
+market_cap: 245912039662.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: fa34739b7b44e73e5e7dd60ae5ac903d90af5c312c6d6f9fa432b9c2c1e27e53
+wiki_state_hash: 661bf0101c7e3d7156954667d6805d6d0c87ad3b5a9bd46f878a343a614c52d8
 ---
 
 # Applied Materials, Inc. (AMAT)
@@ -42,12 +42,12 @@ wiki_state_hash: fa34739b7b44e73e5e7dd60ae5ac903d90af5c312c6d6f9fa432b9c2c1e27e5
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 46.45 / 73.22 |
-| Market Cap | $255.22B (Sweet Spot $2B-$80B: No) |
-| Price | 321.60 |
+| Net Score / Quant Composite | 52.45 / 76.22 |
+| Market Cap | $245.91B (Sweet Spot $2B-$80B: No) |
+| Price | 309.87 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.640 / 0.212 |
+| Bull / Bear Edge | 0.665 / 0.170 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,7 @@ wiki_state_hash: fa34739b7b44e73e5e7dd60ae5ac903d90af5c312c6d6f9fa432b9c2c1e27e5
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SMH (4.06%), QTUM (0.91%)
+- Constituent ETFs: SMH (3.97%), QTUM (0.85%)
 
 ## Adversarial Red Team
 

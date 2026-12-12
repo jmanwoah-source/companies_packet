@@ -3,9 +3,9 @@ ticker: LRCX
 name: "Lam Research Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 49.51
-quant_composite_score: 74.75
-market_cap: 245462101500.0
+net_score: 55.25
+quant_composite_score: 77.62
+market_cap: 227536497650.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - liquidity/normal
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: a8362bc8b59688e498041a026e4648cf8f583956bdd142b21737cf95562e8f7b
+wiki_state_hash: 99537d87a62b0a4482aae738e83bc6a9383cbdf8ab8011e8c23f6e982d3d6e81
 ---
 
 # Lam Research Corporation (LRCX)
@@ -44,12 +44,12 @@ wiki_state_hash: a8362bc8b59688e498041a026e4648cf8f583956bdd142b21737cf95562e8f7
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 49.51 / 74.75 |
-| Market Cap | $245.46B (Sweet Spot $2B-$80B: No) |
-| Price | 196.50 |
+| Net Score / Quant Composite | 55.25 / 77.62 |
+| Market Cap | $227.54B (Sweet Spot $2B-$80B: No) |
+| Price | 182.15 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.652 / 0.191 |
+| Bull / Bear Edge | 0.677 / 0.148 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: a8362bc8b59688e498041a026e4648cf8f583956bdd142b21737cf95562e8f7
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 47, tag: CLEAN_WINDOW)
-- Constituent ETFs: SMH (3.69%), QTUM (0.86%)
+- Earnings: 2027-01-27 (days: 46, tag: CLEAN_WINDOW)
+- Constituent ETFs: SMH (3.53%), QTUM (0.78%)
 
 ## Adversarial Red Team
 

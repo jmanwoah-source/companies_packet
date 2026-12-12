@@ -3,10 +3,10 @@ ticker: COHU
 name: "Cohu, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -49.72
-quant_composite_score: 25.14
-market_cap: 2098957719.0
-execution_sweet_spot: true
+net_score: -32.91
+quant_composite_score: 33.55
+market_cap: 1854166124.0
+execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
@@ -25,12 +25,11 @@ s5_wc_mat: null
 s5_updated: "2026-12-11"
 tags:
 - pillar/semi_subsystems
-- mcap/mid
-- mcap/sweet_spot_2b_80b
+- mcap/small
 - tier/neutral
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: bf51a5aba514fb5979544bebfb6f630763b74a848d8d094715174c8cdf4beb40
+wiki_state_hash: 6bd059c11ab9291a5ebaf01d0cf3c91faf33f7455cf70aaebd2045827bc34ab3
 ---
 
 # Cohu, Inc. (COHU)
@@ -41,12 +40,12 @@ wiki_state_hash: bf51a5aba514fb5979544bebfb6f630763b74a848d8d094715174c8cdf4beb4
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -49.72 / 25.14 |
-| Market Cap | $2.10B (Sweet Spot $2B-$80B: Yes) |
-| Price | 44.33 |
+| Net Score / Quant Composite | -32.91 / 33.55 |
+| Market Cap | $1.85B (Sweet Spot $2B-$80B: No) |
+| Price | 39.16 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.255 / 0.719 |
+| Bull / Bear Edge | 0.318 / 0.609 |
 
 ## 45-DTE Options Surface
 

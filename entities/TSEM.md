@@ -5,7 +5,7 @@ pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
 net_score: 67.07
 quant_composite_score: 83.53
-market_cap: 15114877228.0
+market_cap: 14626751264.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 4008ad6d0d17cf89942263e053eb58ecead1e5b4aaae86a30fa0de05e533a16d
+wiki_state_hash: 2b9cc603b4d6e1d62f731341f07b808f15ccec3874bb6c24b3ac84ff8141c6d0
 ---
 
 # Tower Semiconductor Ltd. (TSEM)
@@ -42,8 +42,8 @@ wiki_state_hash: 4008ad6d0d17cf89942263e053eb58ecead1e5b4aaae86a30fa0de05e533a16
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 67.07 / 83.53 |
-| Market Cap | $15.11B (Sweet Spot $2B-$80B: Yes) |
-| Price | 133.15 |
+| Market Cap | $14.63B (Sweet Spot $2B-$80B: Yes) |
+| Price | 128.85 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.904 / 0.214 |
@@ -62,8 +62,8 @@ wiki_state_hash: 4008ad6d0d17cf89942263e053eb58ecead1e5b4aaae86a30fa0de05e533a16
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.82%)
+- Earnings: 2027-02-10 (days: 60, tag: CLEAN_WINDOW)
+- Constituent ETFs: QTUM (0.74%)
 
 ## Adversarial Red Team
 

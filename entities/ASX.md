@@ -3,9 +3,9 @@ ticker: ASX
 name: "ASE Technology Holding Co., Ltd."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -54.34
-quant_composite_score: 22.83
-market_cap: 75432792885.0
+net_score: -66.81
+quant_composite_score: 16.59
+market_cap: 68876299596.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - action/a_plus_long
 - signal/early_inst_bull
-wiki_state_hash: 6d6a639352af501b4ee082ed8d7ac8c286e28e16a1312d000ffbb3464aba37ff
+wiki_state_hash: b609a2e30f77173c028553dd9540fd4dabb1a773c6ad1fc09bb9ea3187e3deab
 ---
 
 # ASE Technology Holding Co., Ltd. (ASX)
@@ -42,12 +42,12 @@ wiki_state_hash: 6d6a639352af501b4ee082ed8d7ac8c286e28e16a1312d000ffbb3464aba37f
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -54.34 / 22.83 |
-| Market Cap | $75.43B (Sweet Spot $2B-$80B: Yes) |
-| Price | 34.17 |
+| Net Score / Quant Composite | -66.81 / 16.59 |
+| Market Cap | $68.88B (Sweet Spot $2B-$80B: Yes) |
+| Price | 31.20 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.288 / 0.806 |
+| Bull / Bear Edge | 0.226 / 0.912 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: 6d6a639352af501b4ee082ed8d7ac8c286e28e16a1312d000ffbb3464aba37f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

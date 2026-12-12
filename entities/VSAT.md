@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: NEUTRAL
 net_score: -76.09
 quant_composite_score: 11.96
-market_cap: 9936744045.0
+market_cap: 8947106138.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 6b25e12e9c4a7583b68999aa3bbc0b4a94a7d10b4bb99f551f88c66f037a0c11
+wiki_state_hash: e90b1cc5513c6876f7348fbf284998fadfb6a1a74f8298f0e85dfc0d2353b9cb
 ---
 
 # Viasat, Inc. (VSAT)
@@ -42,8 +42,8 @@ wiki_state_hash: 6b25e12e9c4a7583b68999aa3bbc0b4a94a7d10b4bb99f551f88c66f037a0c1
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -76.09 / 11.96 |
-| Market Cap | $9.94B (Sweet Spot $2B-$80B: Yes) |
-| Price | 71.39 |
+| Market Cap | $8.95B (Sweet Spot $2B-$80B: Yes) |
+| Price | 64.28 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.119 / 0.968 |
@@ -62,7 +62,7 @@ wiki_state_hash: 6b25e12e9c4a7583b68999aa3bbc0b4a94a7d10b4bb99f551f88c66f037a0c1
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

@@ -3,9 +3,9 @@ ticker: SMTC
 name: "Semtech Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -8.71
-quant_composite_score: 45.65
-market_cap: 9880624560.0
+net_score: -20.36
+quant_composite_score: 39.82
+market_cap: 9770912775.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 46ec0ccd1f8bd297054c9e49c8c2e2d9ff7dceff628b5aa50f7d0989ad2ad78c
+wiki_state_hash: 35e97f9cd872eea526c3a3b5c700470a74fa4cb1657a515b95bfaff3a234e77e
 ---
 
 # Semtech Corporation (SMTC)
@@ -43,12 +43,12 @@ wiki_state_hash: 46ec0ccd1f8bd297054c9e49c8c2e2d9ff7dceff628b5aa50f7d0989ad2ad78
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -8.71 / 45.65 |
-| Market Cap | $9.88B (Sweet Spot $2B-$80B: Yes) |
-| Price | 105.37 |
+| Net Score / Quant Composite | -20.36 / 39.82 |
+| Market Cap | $9.77B (Sweet Spot $2B-$80B: Yes) |
+| Price | 104.20 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.477 / 0.551 |
+| Bull / Bear Edge | 0.440 / 0.615 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: 46ec0ccd1f8bd297054c9e49c8c2e2d9ff7dceff628b5aa50f7d0989ad2ad78
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -18, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (1.96%)
+- Earnings: 2026-11-23 (days: -19, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (1.94%)
 
 ## Adversarial Red Team
 

@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: 15.38
 quant_composite_score: 57.69
-market_cap: 12005649563.0
+market_cap: 11531031042.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 87d048e80d025606a298f8f1e29633708e10e203f97a95a5584e05646d85a6fe
+wiki_state_hash: 78fede90efa9ac7a91d0191cae2554e40940df768e5cdcc374ef8f8bf9a1aec8
 ---
 
 # BWX Technologies, Inc. (BWXT)
@@ -42,8 +42,8 @@ wiki_state_hash: 87d048e80d025606a298f8f1e29633708e10e203f97a95a5584e05646d85a6f
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 15.38 / 57.69 |
-| Market Cap | $12.01B (Sweet Spot $2B-$80B: Yes) |
-| Price | 131.03 |
+| Market Cap | $11.53B (Sweet Spot $2B-$80B: Yes) |
+| Price | 125.85 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.678 / 0.546 |
@@ -63,7 +63,7 @@ wiki_state_hash: 87d048e80d025606a298f8f1e29633708e10e203f97a95a5584e05646d85a6f
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SHLD (2.05%)
+- Constituent ETFs: SHLD (1.94%)
 
 ## Adversarial Red Team
 

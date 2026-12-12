@@ -5,7 +5,7 @@ pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
 net_score: -68.43
 quant_composite_score: 15.78
-market_cap: 103437432000.0
+market_cap: 94393000000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
@@ -32,7 +32,7 @@ tags:
 - liquidity/thin_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 142eb0aac86546a91e111847996b9c8daa7430fe6319cbedc44bedfdcebfb556
+wiki_state_hash: f00b2e700b2140db0e235f25da2b651efcb7a526253b3393d119812fe173ea88
 ---
 
 # Snowflake Inc. (SNOW)
@@ -44,8 +44,8 @@ wiki_state_hash: 142eb0aac86546a91e111847996b9c8daa7430fe6319cbedc44bedfdcebfb55
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -68.43 / 15.78 |
-| Market Cap | $103.44B (Sweet Spot $2B-$80B: No) |
-| Price | 293.19 |
+| Market Cap | $94.39B (Sweet Spot $2B-$80B: No) |
+| Price | 265.00 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.184 / 0.896 |
@@ -63,8 +63,8 @@ wiki_state_hash: 142eb0aac86546a91e111847996b9c8daa7430fe6319cbedc44bedfdcebfb55
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: -9, tag: CLEAN_WINDOW)
-- Constituent ETFs: QTUM (1.55%)
+- Earnings: 2026-12-02 (days: -10, tag: CLEAN_WINDOW)
+- Constituent ETFs: QTUM (1.65%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

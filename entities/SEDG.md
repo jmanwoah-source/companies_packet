@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: -62.6
 quant_composite_score: 18.7
-market_cap: 1310108704.0
+market_cap: 1180707608.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -32,7 +32,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/filing_risk
-wiki_state_hash: da1d3a6167befc6d964fb563f3b417c1edf742e1094d1c564286a23b50cadf07
+wiki_state_hash: 469c47aec060d38590566f4367fa6f5aea9567457ae2d03fd00af204ed065243
 ---
 
 # SolarEdge Technologies, Inc. (SEDG)
@@ -44,8 +44,8 @@ wiki_state_hash: da1d3a6167befc6d964fb563f3b417c1edf742e1094d1c564286a23b50cadf0
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -62.60 / 18.70 |
-| Market Cap | $1.31B (Sweet Spot $2B-$80B: No) |
-| Price | 21.16 |
+| Market Cap | $1.18B (Sweet Spot $2B-$80B: No) |
+| Price | 19.07 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.128 / 0.752 |
@@ -65,7 +65,7 @@ wiki_state_hash: da1d3a6167befc6d964fb563f3b417c1edf742e1094d1c564286a23b50cadf0
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: GRID (0.16%)
+- Constituent ETFs: GRID (0.15%)
 
 ## Adversarial Red Team
 

@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: -85.75
 quant_composite_score: 7.13
-market_cap: 34521913474.0
+market_cap: 32775862937.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/thin_risk
-wiki_state_hash: addf16a81c5e0a62da1646ffe659955d222e3f2e6846c87fe608c0650b2698cc
+wiki_state_hash: 0b125eb63ab227e6f0911a2c2210eae6cf89f36512be5d8c08e617b00e541f91
 ---
 
 # United Microelectronics Corporation (UMC)
@@ -42,8 +42,8 @@ wiki_state_hash: addf16a81c5e0a62da1646ffe659955d222e3f2e6846c87fe608c0650b2698c
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -85.75 / 7.13 |
-| Market Cap | $34.52B (Sweet Spot $2B-$80B: Yes) |
-| Price | 13.84 |
+| Market Cap | $32.78B (Sweet Spot $2B-$80B: Yes) |
+| Price | 13.14 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.075 / 1.166 |
@@ -61,7 +61,7 @@ wiki_state_hash: addf16a81c5e0a62da1646ffe659955d222e3f2e6846c87fe608c0650b2698c
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 46, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

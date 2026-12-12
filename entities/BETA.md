@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: -39.0
 quant_composite_score: 30.5
-market_cap: 4137453578.0
+market_cap: 3725293452.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -29,7 +29,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 8e55b8e22829000e9b98dcec685e6c247dbe2c2c1e64549d656ad85fbaeb94a2
+wiki_state_hash: a917b4fb52fa969b7f48e3eb3f95efa1fcbb3b37ea962b6b2bfd8f630acdc964
 ---
 
 # BETA Technologies, Inc. (BETA)
@@ -41,8 +41,8 @@ wiki_state_hash: 8e55b8e22829000e9b98dcec685e6c247dbe2c2c1e64549d656ad85fbaeb94a
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -39.00 / 30.50 |
-| Market Cap | $4.14B (Sweet Spot $2B-$80B: Yes) |
-| Price | 18.27 |
+| Market Cap | $3.73B (Sweet Spot $2B-$80B: Yes) |
+| Price | 16.45 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.325 / 0.675 |

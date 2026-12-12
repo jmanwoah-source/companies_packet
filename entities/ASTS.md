@@ -3,9 +3,9 @@ ticker: ASTS
 name: "AST SpaceMobile, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -24.22
-quant_composite_score: 37.89
-market_cap: 11444101679.0
+net_score: -18.6
+quant_composite_score: 40.7
+market_cap: 9793431322.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -26,12 +26,12 @@ s5_updated: "2026-12-11"
 tags:
 - pillar/defense
 - etf/jedi
-- mcap/large
+- mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 9bc040b2ba580dd617692d19b48d299b4c609641c9da140ae916b52ee2e78d79
+wiki_state_hash: a6096f1ba51f0237fffec013e1f627486c4994cf2af491d63cc59781b0d0b280
 ---
 
 # AST SpaceMobile, Inc. (ASTS)
@@ -42,12 +42,12 @@ wiki_state_hash: 9bc040b2ba580dd617692d19b48d299b4c609641c9da140ae916b52ee2e78d7
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -24.22 / 37.89 |
-| Market Cap | $11.44B (Sweet Spot $2B-$80B: Yes) |
-| Price | 27.94 |
+| Net Score / Quant Composite | -18.60 / 40.70 |
+| Market Cap | $9.79B (Sweet Spot $2B-$80B: Yes) |
+| Price | 23.91 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / OK |
-| Bull / Bear Edge | 0.415 / 0.625 |
+| Bull / Bear Edge | 0.440 / 0.600 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,7 @@ wiki_state_hash: 9bc040b2ba580dd617692d19b48d299b4c609641c9da140ae916b52ee2e78d7
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (3.17%)
+- Constituent ETFs: JEDI (2.74%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

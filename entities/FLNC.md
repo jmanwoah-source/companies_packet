@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: WATCHLIST
 net_score: -83.89
 quant_composite_score: 8.05
-market_cap: 1043951793.0
+market_cap: 1005733905.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -31,7 +31,7 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 4b8980980d75799c3b206ad1df1324c43dd4a224450aca6334ec4ec400dd0bda
+wiki_state_hash: 9c64078eea53f63cdd6c766b45d1f8c661a5f30b1a91444131fc537f52e5c65e
 ---
 
 # Fluence Energy, Inc. (FLNC)
@@ -43,8 +43,8 @@ wiki_state_hash: 4b8980980d75799c3b206ad1df1324c43dd4a224450aca6334ec4ec400dd0bd
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
 | Net Score / Quant Composite | -83.89 / 8.05 |
-| Market Cap | $1.04B (Sweet Spot $2B-$80B: No) |
-| Price | 5.19 |
+| Market Cap | $1.01B (Sweet Spot $2B-$80B: No) |
+| Price | 5.00 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.018 / 1.053 |
@@ -63,7 +63,7 @@ wiki_state_hash: 4b8980980d75799c3b206ad1df1324c43dd4a224450aca6334ec4ec400dd0bd
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 53, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.07%)
 
 ## Adversarial Red Team

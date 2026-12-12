@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: NEUTRAL
 net_score: -83.61
 quant_composite_score: 8.19
-market_cap: 949452854.0
+market_cap: 990733413.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: d662ebaf68a6a1a372fd048eab122b7c8d73de41f77ca698cab233fa3a5959a0
+wiki_state_hash: 233ca29ab8f5f3587e4b358c70dd615ac531b7daf727e71beb3a10f4ece2426f
 ---
 
 # Uniti Group Inc. (UNIT)
@@ -33,8 +33,8 @@ wiki_state_hash: d662ebaf68a6a1a372fd048eab122b7c8d73de41f77ca698cab233fa3a5959a
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -83.61 / 8.19 |
-| Market Cap | $949.5M (Sweet Spot $2B-$80B: No) |
-| Price | 3.91 |
+| Market Cap | $990.7M (Sweet Spot $2B-$80B: No) |
+| Price | 4.08 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.021 / 1.048 |
@@ -54,7 +54,7 @@ wiki_state_hash: d662ebaf68a6a1a372fd048eab122b7c8d73de41f77ca698cab233fa3a5959a
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: DTCR (1.71%)
+- Constituent ETFs: DTCR (1.72%)
 
 ## Adversarial Red Team
 

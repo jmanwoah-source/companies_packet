@@ -3,9 +3,9 @@ ticker: VRT
 name: "Vertiv Holdings Co"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 30.93
-quant_composite_score: 65.47
-market_cap: 73754392400.0
+net_score: 35.86
+quant_composite_score: 67.93
+market_cap: 66341987400.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - liquidity/thin_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 6aecf45515b740976f177bad1413265e5e54341f2522cabeb21ff623357ab47f
+wiki_state_hash: a00729770a044f0264f65bc763031d374ccbeafd170b24351bafa4d7b14289bf
 ---
 
 # Vertiv Holdings Co (VRT)
@@ -43,12 +43,12 @@ wiki_state_hash: 6aecf45515b740976f177bad1413265e5e54341f2522cabeb21ff623357ab47
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 30.93 / 65.47 |
-| Market Cap | $73.75B (Sweet Spot $2B-$80B: Yes) |
-| Price | 191.54 |
+| Net Score / Quant Composite | 35.86 / 67.93 |
+| Market Cap | $66.34B (Sweet Spot $2B-$80B: Yes) |
+| Price | 172.29 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 0.710 / 0.438 |
+| Bull / Bear Edge | 0.731 / 0.412 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: 6aecf45515b740976f177bad1413265e5e54341f2522cabeb21ff623357ab47
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-10 (days: 60, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

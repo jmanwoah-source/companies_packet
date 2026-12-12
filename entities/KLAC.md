@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: 17.82
 quant_composite_score: 58.91
-market_cap: 189776478658.0
+market_cap: 185150962014.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 1ea6fb61e9e8e85622d966664300d3d9327287521c64960635616d7ad220bc75
+wiki_state_hash: 55f884eb6da91bd4e7a1db175ea1ccc4d633a8c19adf05ff647ac83e354a7db7
 ---
 
 # KLA Corporation (KLAC)
@@ -46,8 +46,8 @@ wiki_state_hash: 1ea6fb61e9e8e85622d966664300d3d9327287521c64960635616d7ad220bc7
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 17.82 / 58.91 |
-| Market Cap | $189.78B (Sweet Spot $2B-$80B: No) |
-| Price | 145.65 |
+| Market Cap | $185.15B (Sweet Spot $2B-$80B: No) |
+| Price | 142.10 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.567 / 0.413 |
@@ -65,8 +65,8 @@ wiki_state_hash: 1ea6fb61e9e8e85622d966664300d3d9327287521c64960635616d7ad220bc7
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 55, tag: CLEAN_WINDOW)
-- Constituent ETFs: SMH (4.66%), QTUM (0.95%)
+- Earnings: 2027-02-04 (days: 54, tag: CLEAN_WINDOW)
+- Constituent ETFs: SMH (4.67%), QTUM (0.91%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-11)

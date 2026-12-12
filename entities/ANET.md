@@ -3,9 +3,9 @@ ticker: ANET
 name: "Arista Networks, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 43.31
-quant_composite_score: 71.65
-market_cap: 247689570000.0
+net_score: 31.94
+quant_composite_score: 65.97
+market_cap: 239490104000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - liquidity/thin_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: cc759de523f17b8cc0e06ab5f8553c8ed260795febb5c4ee419f93b97f347876
+wiki_state_hash: e36d4179c5d059fa166099a0ec564facf8120c80b9a4afbf2d2028f1680a7e31
 ---
 
 # Arista Networks, Inc. (ANET)
@@ -42,12 +42,12 @@ wiki_state_hash: cc759de523f17b8cc0e06ab5f8553c8ed260795febb5c4ee419f93b97f34787
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 43.31 / 71.65 |
-| Market Cap | $247.69B (Sweet Spot $2B-$80B: No) |
-| Price | 196.05 |
+| Net Score / Quant Composite | 31.94 / 65.97 |
+| Market Cap | $239.49B (Sweet Spot $2B-$80B: No) |
+| Price | 189.56 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.765 / 0.371 |
+| Bull / Bear Edge | 0.714 / 0.433 |
 
 ## 45-DTE Options Surface
 

@@ -3,9 +3,9 @@ ticker: HLIT
 name: "Harmonic Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -24.08
-quant_composite_score: 37.96
-market_cap: 1133600549.0
+net_score: -29.33
+quant_composite_score: 35.33
+market_cap: 1120706514.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 62d1c10c7d7a67a80ca222be4af58636a416acf7fbff5c1d436ae3b56a4b7073
+wiki_state_hash: c27f9d6d4f3fba0257e9bb542f35128e949335a1c14d079b4cc64b6e1352290c
 ---
 
 # Harmonic Inc. (HLIT)
@@ -31,12 +31,12 @@ wiki_state_hash: 62d1c10c7d7a67a80ca222be4af58636a416acf7fbff5c1d436ae3b56a4b707
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -24.08 / 37.96 |
-| Market Cap | $1.13B (Sweet Spot $2B-$80B: No) |
-| Price | 10.55 |
+| Net Score / Quant Composite | -29.33 / 35.33 |
+| Market Cap | $1.12B (Sweet Spot $2B-$80B: No) |
+| Price | 10.43 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.383 / 0.591 |
+| Bull / Bear Edge | 0.361 / 0.618 |
 
 ## 45-DTE Options Surface
 
@@ -52,7 +52,7 @@ wiki_state_hash: 62d1c10c7d7a67a80ca222be4af58636a416acf7fbff5c1d436ae3b56a4b707
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

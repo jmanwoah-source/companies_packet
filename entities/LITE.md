@@ -3,9 +3,9 @@ ticker: LITE
 name: "Lumentum Holdings Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 31.94
-quant_composite_score: 65.97
-market_cap: 52404091253.0
+net_score: 25.86
+quant_composite_score: 62.93
+market_cap: 52123874869.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 9f223634874b3c736eec66acc70a9af8122a7e7d3ca544798325f93be945a06f
+wiki_state_hash: 674ce3cb52928b64b9635f3c0bbd7cf2ad688d08f92a16c7070a1a6c95446df0
 ---
 
 # Lumentum Holdings Inc. (LITE)
@@ -44,12 +44,12 @@ wiki_state_hash: 9f223634874b3c736eec66acc70a9af8122a7e7d3ca544798325f93be945a06
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 31.94 / 65.97 |
-| Market Cap | $52.40B (Sweet Spot $2B-$80B: Yes) |
-| Price | 577.87 |
+| Net Score / Quant Composite | 25.86 / 62.93 |
+| Market Cap | $52.12B (Sweet Spot $2B-$80B: Yes) |
+| Price | 574.78 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.714 / 0.433 |
+| Bull / Bear Edge | 0.689 / 0.464 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,7 @@ wiki_state_hash: 9f223634874b3c736eec66acc70a9af8122a7e7d3ca544798325f93be945a06
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 53, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 52, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

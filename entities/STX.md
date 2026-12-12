@@ -3,9 +3,9 @@ ticker: STX
 name: "Seagate Technology Holdings plc"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 75.14
-quant_composite_score: 87.57
-market_cap: 124679170320.0
+net_score: 82.6
+quant_composite_score: 91.3
+market_cap: 116970511940.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: ecf8cd2d7027c35f54a6d5b1e4d7431d9d992bbc1542cc672179102e4b1364f5
+wiki_state_hash: 679d30ea7b8eb0610613d4c8b1bf70112cefa5d7d5af2edfc98c87728b09459f
 ---
 
 # Seagate Technology Holdings plc (STX)
@@ -43,12 +43,12 @@ wiki_state_hash: ecf8cd2d7027c35f54a6d5b1e4d7431d9d992bbc1542cc672179102e4b1364f
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 75.14 / 87.57 |
-| Market Cap | $124.68B (Sweet Spot $2B-$80B: No) |
-| Price | 543.12 |
+| Net Score / Quant Composite | 82.60 / 91.30 |
+| Market Cap | $116.97B (Sweet Spot $2B-$80B: No) |
+| Price | 509.54 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.984 / 0.154 |
+| Bull / Bear Edge | 1.061 / 0.062 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: ecf8cd2d7027c35f54a6d5b1e4d7431d9d992bbc1542cc672179102e4b1364f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 46, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

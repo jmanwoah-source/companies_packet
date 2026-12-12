@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: -51.51
 quant_composite_score: 24.24
-market_cap: 13423536840.0
+market_cap: 12125778840.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 998088baa5a574dce972cab9a5cd7b68de4ff9b3e5f6a38024909a473c59abc4
+wiki_state_hash: 5f4d03450d2858e55d20416e2d735a0b1841732db135bcb20d6b14ffe21b051d
 ---
 
 # Generac Holdings Inc. (GNRC)
@@ -43,8 +43,8 @@ wiki_state_hash: 998088baa5a574dce972cab9a5cd7b68de4ff9b3e5f6a38024909a473c59abc
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -51.51 / 24.24 |
-| Market Cap | $13.42B (Sweet Spot $2B-$80B: Yes) |
-| Price | 227.56 |
+| Market Cap | $12.13B (Sweet Spot $2B-$80B: Yes) |
+| Price | 205.56 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.340 / 0.824 |
@@ -63,7 +63,7 @@ wiki_state_hash: 998088baa5a574dce972cab9a5cd7b68de4ff9b3e5f6a38024909a473c59abc
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-10 (days: 60, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.06%)
 
 <!-- STAGE5_START -->

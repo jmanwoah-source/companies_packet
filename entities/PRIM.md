@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: 70.88
 quant_composite_score: 85.44
-market_cap: 3535181645.0
+market_cap: 3374969104.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 272e58c975cf786dcc69713a7ccc054c3d6cb211b2e6f73c0957acf39024b7e5
+wiki_state_hash: 862e3452c6e8a584c99d557c4d06004115dbbc34d6d645105cb304986b6bd8b9
 ---
 
 # Primoris Services Corporation (PRIM)
@@ -43,8 +43,8 @@ wiki_state_hash: 272e58c975cf786dcc69713a7ccc054c3d6cb211b2e6f73c0957acf39024b7e
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 70.88 / 85.44 |
-| Market Cap | $3.54B (Sweet Spot $2B-$80B: Yes) |
-| Price | 67.30 |
+| Market Cap | $3.37B (Sweet Spot $2B-$80B: Yes) |
+| Price | 64.25 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.904 / 0.152 |

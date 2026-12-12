@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: 26.36
 quant_composite_score: 63.18
-market_cap: 35206352360.0
+market_cap: 32696481835.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - gate/approved
 - liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 44e356a77ec36740b0ce919298bc573178e38081a1724e45b937975c0e501232
+wiki_state_hash: 1b9def8ff144e9807fec4f548058f33f45cb3c8bb7a6a8aa52d154411438088c
 ---
 
 # Astera Labs, Inc. Common Stock (ALAB)
@@ -46,8 +46,8 @@ wiki_state_hash: 44e356a77ec36740b0ce919298bc573178e38081a1724e45b937975c0e50123
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 26.36 / 63.18 |
-| Market Cap | $35.21B (Sweet Spot $2B-$80B: Yes) |
-| Price | 201.43 |
+| Market Cap | $32.70B (Sweet Spot $2B-$80B: Yes) |
+| Price | 187.07 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.590 / 0.361 |
@@ -65,8 +65,8 @@ wiki_state_hash: 44e356a77ec36740b0ce919298bc573178e38081a1724e45b937975c0e50123
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 60, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.05%), SMH (0.89%), QTUM (0.86%)
+- Earnings: 2027-02-09 (days: 59, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (1.91%), SMH (0.83%), QTUM (0.77%)
 
 ## Adversarial Red Team
 

@@ -3,9 +3,9 @@ ticker: QUBT
 name: "Quantum Computing, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 66.71
-quant_composite_score: 83.36
-market_cap: 1277625798.0
+net_score: 52.59
+quant_composite_score: 76.29
+market_cap: 1239047399.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: 598c36b11ac15d2b57d5e8d5611f795f2573c2353d1ed673d0c4232e2aff3d05
+wiki_state_hash: 5e4ff134d0c22564c05ab031f83eea51fa05ef44140e0f90df9a93e83a9b21e8
 ---
 
 # Quantum Computing, Inc. (QUBT)
@@ -41,12 +41,12 @@ wiki_state_hash: 598c36b11ac15d2b57d5e8d5611f795f2573c2353d1ed673d0c4232e2aff3d0
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 66.71 / 83.36 |
-| Market Cap | $1.28B (Sweet Spot $2B-$80B: No) |
-| Price | 5.63 |
+| Net Score / Quant Composite | 52.59 / 76.29 |
+| Market Cap | $1.24B (Sweet Spot $2B-$80B: No) |
+| Price | 5.46 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.891 / 0.206 |
+| Bull / Bear Edge | 0.806 / 0.309 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: 598c36b11ac15d2b57d5e8d5611f795f2573c2353d1ed673d0c4232e2aff3d0
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.85%)
+- Constituent ETFs: QTUM (0.82%)
 
 ## Adversarial Red Team
 

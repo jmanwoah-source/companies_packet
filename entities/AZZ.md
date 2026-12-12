@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: 75.24
 quant_composite_score: 87.62
-market_cap: 3911807644.0
+market_cap: 3696961940.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: f44b31f34b99e01142501a0be913d6806c3b07a96d0ee20cada8c87e066fb046
+wiki_state_hash: 9b4a26ca9652fba9d657048994fecdcdbc2e95173d84e0bdc9be656d986fc0bc
 ---
 
 # AZZ Inc. (AZZ)
@@ -43,8 +43,8 @@ wiki_state_hash: f44b31f34b99e01142501a0be913d6806c3b07a96d0ee20cada8c87e066fb04
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 75.24 / 87.62 |
-| Market Cap | $3.91B (Sweet Spot $2B-$80B: Yes) |
-| Price | 130.73 |
+| Market Cap | $3.70B (Sweet Spot $2B-$80B: Yes) |
+| Price | 123.55 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.899 / 0.067 |
@@ -63,7 +63,7 @@ wiki_state_hash: f44b31f34b99e01142501a0be913d6806c3b07a96d0ee20cada8c87e066fb04
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-06 (days: 26, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-06 (days: 25, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: GRID (0.02%)
 
 ## Adversarial Red Team

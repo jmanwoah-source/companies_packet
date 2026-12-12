@@ -3,9 +3,9 @@ ticker: SYM
 name: "Symbotic Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 76.95
-quant_composite_score: 88.48
-market_cap: 23958740545.0
+net_score: 82.6
+quant_composite_score: 91.3
+market_cap: 19191377923.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: d5fce2af05b05f206cc05a260df16c2fc87a1753d8ade00b4135dfe619b6761e
+wiki_state_hash: 99f22a0e7af606ee46c52c5ea3bd6ac60b29e8b1a757e105dfb7a101c7347f1a
 ---
 
 # Symbotic Inc. (SYM)
@@ -41,12 +41,12 @@ wiki_state_hash: d5fce2af05b05f206cc05a260df16c2fc87a1753d8ade00b4135dfe619b6761
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 76.95 / 88.48 |
-| Market Cap | $23.96B (Sweet Spot $2B-$80B: Yes) |
-| Price | 39.30 |
+| Net Score / Quant Composite | 82.60 / 91.30 |
+| Market Cap | $19.19B (Sweet Spot $2B-$80B: Yes) |
+| Price | 31.48 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.001 / 0.135 |
+| Bull / Bear Edge | 1.061 / 0.062 |
 
 ## 45-DTE Options Surface
 
@@ -62,8 +62,8 @@ wiki_state_hash: d5fce2af05b05f206cc05a260df16c2fc87a1753d8ade00b4135dfe619b6761
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 54, tag: CLEAN_WINDOW)
-- Constituent ETFs: ROBO (1.56%)
+- Earnings: 2027-02-03 (days: 53, tag: CLEAN_WINDOW)
+- Constituent ETFs: ROBO (1.31%)
 
 ## Adversarial Red Team
 
