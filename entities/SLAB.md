@@ -16,13 +16,13 @@ pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: 0.0
-s5_sv_pct: 45.68
+s5_sv_pct: 46.54
 s5_dtc: 4.86
-s5_pc_vol: 1.348
+s5_pc_vol: 0.2
 s5_em_5d_pct: 1.52
-s5_div: -0.06
+s5_div: -0.092
 s5_wc_mat: 0.0
-s5_updated: "2026-12-11"
+s5_updated: "2026-12-14"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: c975c7aa1f1a3792eca7df6bf22a65b3e7b18d918328600fef04e8210663825e
+wiki_state_hash: 998ea2c3f8c95c9987516db0deb43b3b21153abe8ff4dcd03bb656d49edfe72f
 ---
 
 # Silicon Laboratories Inc. (SLAB)
@@ -63,20 +63,20 @@ wiki_state_hash: c975c7aa1f1a3792eca7df6bf22a65b3e7b18d918328600fef04e8210663825
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 53, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (3.28%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
+## Stage 5: Live Signal Telemetry (2026-12-14)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MCHP]], [[ON]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 45.68% | 4.86 | 1.3478 | 1.52% | -0.0605 | 0.0 |
+| 0.0 | 46.54% | 4.86 | 0.2 | 1.52% | -0.0918 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `options_skew_extreme`:** SLAB 25-delta skew flattened to the 4th percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
+- **[medium] `options_skew_extreme`:** SLAB 25-delta skew flattened to the 4th percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on SLAB surged to 46% of volume, well above its 20-day avg of 19%
-- **[medium] `short_interest_spike`:** Short interest in SLAB rose 30% to 2.22M shares (6.8% of float, ~4.4 days to cover)
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on SLAB surged to 764% of volume, well above its 20-day avg of 19%
 <!-- STAGE5_END -->

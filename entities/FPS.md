@@ -3,8 +3,8 @@ ticker: FPS
 name: "Forgent Power Solutions, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 14.83
-quant_composite_score: 57.41
+net_score: 7.65
+quant_composite_score: 53.83
 market_cap: 5806248165.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -14,15 +14,15 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 15.7
-s5_sv_pct: 45.08
+s5_action: "MONITOR"
+s5_d30: -18.22
+s5_sv_pct: 49.98
 s5_dtc: 2.01
-s5_pc_vol: 0.284
-s5_em_5d_pct: 12.44
-s5_div: 0.336
-s5_wc_mat: null
-s5_updated: "2026-12-11"
+s5_pc_vol: 1.911
+s5_em_5d_pct: 11.0
+s5_div: 0.215
+s5_wc_mat: 0.0
+s5_updated: "2026-12-14"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,10 +31,7 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/thin_risk
-- action/veto_squeeze
-- signal/squeeze_veto
-- signal/retail_crowded
-wiki_state_hash: 3dc458b155e6b3e7d928a39b6e45216c8fb8cf1922029093fb25901f43415571
+wiki_state_hash: 092678af3c116317c913a1c35518d42bda5739dbfc1acaa964142afdd73b95c1
 ---
 
 # Forgent Power Solutions, Inc. (FPS)
@@ -45,23 +42,23 @@ wiki_state_hash: 3dc458b155e6b3e7d928a39b6e45216c8fb8cf1922029093fb25901f4341557
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 14.83 / 57.41 |
+| Net Score / Quant Composite | 7.65 / 53.83 |
 | Market Cap | $5.81B (Sweet Spot $2B-$80B: Yes) |
 | Price | 21.15 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.616 / 0.489 |
+| Bull / Bear Edge | 0.616 / 0.551 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8783 / 1.2012 / 0.731 |
-| Primary 0.45d Spread / OI / DTE | 14.08% / 486 / 35 |
-| 25d Skew Norm / 5d Delta | 0.1205 / 0.0173 |
-| 25d Call Wing (Spread / OI) | 66.67% / 595.0 |
-| 25d Put Wing (Spread / OI) | 23.53% / 380.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8615 / 1.1465 / 0.751 |
+| Primary 0.45d Spread / OI / DTE | 18.18% / 506 / 32 |
+| 25d Skew Norm / 5d Delta | 0.1207 / 0.0784 |
+| 25d Call Wing (Spread / OI) | 22.22% / 3357.0 |
+| 25d Put Wing (Spread / OI) | 32.26% / 381.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -79,16 +76,16 @@ wiki_state_hash: 3dc458b155e6b3e7d928a39b6e45216c8fb8cf1922029093fb25901f4341557
 | Tribunal Summary | The long thesis relies on a narrative of AI-driven demand, but the financial signals reveal a company in distress. A 31.88% year-over-year increase in share count is a massive dilution event that erodes equity value, while the -100% quarter-over-quarter change in deferred revenue suggests a complete collapse in future revenue visibility or a significant accounting restatement. Although backlog grew 256%, the lack of evidence for inventory management combined with the extreme dilution and revenue recognition red flags creates a high probability of structural failure. The 'fortress' financial me |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-14)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[HUBB]], [[NVT]], [[VRT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 15.7 | 45.08% | 2.01 | 0.2839 | 12.44% | 0.3359 | None |
+| -18.22 | 49.98% | 2.01 | 1.9111 | 11.0% | 0.2149 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $38.77 was 84% above FPS's recorded price of $21.04 (13 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $38.77 was 83% above FPS's recorded price of $21.15 (13 analysts)
 - **[medium] `price_sentiment_divergence`:** FPS price down 6.7% with significantly lower volume (0 vs 8.70M average, 0.0x), weak move that may not be sustainable
 - **[medium] `sentiment_price_divergence`:** FPS sentiment reads bullish (0.50) while the share price fell 6.7% on Dec 9
 <!-- STAGE5_END -->

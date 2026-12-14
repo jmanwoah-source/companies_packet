@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -0.72
-s5_sv_pct: 64.48
+s5_d30: 7.86
+s5_sv_pct: 65.31
 s5_dtc: 3.96
-s5_pc_vol: 3.078
-s5_em_5d_pct: 7.7
-s5_div: 0.041
+s5_pc_vol: 0.251
+s5_em_5d_pct: 7.22
+s5_div: -0.241
 s5_wc_mat: 0.337
-s5_updated: "2026-12-11"
+s5_updated: "2026-12-14"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -32,7 +32,7 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 317068f74b4d6611a0ca6be5630e4dfada98f47e554904eb2fe5da19ee6181f2
+wiki_state_hash: 28399a8713b92de692565e96e323719510b02a5bd13351925088f198906ff81b
 ---
 
 # First Solar, Inc. (FSLR)
@@ -55,11 +55,11 @@ wiki_state_hash: 317068f74b4d6611a0ca6be5630e4dfada98f47e554904eb2fe5da19ee6181f
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.5284 / 0.5782 / 0.914 |
-| Primary 0.45d Spread / OI / DTE | 7.51% / 2538 / 35 |
-| 25d Skew Norm / 5d Delta | 0.0579 / 0.0012 |
-| 25d Call Wing (Spread / OI) | 25.40% / 1470.0 |
-| 25d Put Wing (Spread / OI) | 26.74% / 4443.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.5444 / 0.5875 / 0.927 |
+| Primary 0.45d Spread / OI / DTE | 7.49% / 814 / 32 |
+| 25d Skew Norm / 5d Delta | 0.0615 / -0.0061 |
+| 25d Call Wing (Spread / OI) | 42.33% / 6151.0 |
+| 25d Put Wing (Spread / OI) | 37.74% / 4444.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,16 +67,16 @@ wiki_state_hash: 317068f74b4d6611a0ca6be5630e4dfada98f47e554904eb2fe5da19ee6181f
 - Constituent ETFs: XSD (2.22%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
+## Stage 5: Live Signal Telemetry (2026-12-14)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -0.72 | 64.48% | 3.96 | 3.0779 | 7.7% | 0.0408 | 0.337 |
+| 7.86 | 65.31% | 3.96 | 0.2512 | 7.22% | -0.241 | 0.337 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $244.20 was 73% above FSLR's recorded price of $140.74 (30 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $244.20 was 68% above FSLR's recorded price of $144.56 (30 analysts)
 - **[medium] `sentiment_price_divergence`:** FSLR sentiment reads bullish (0.60) while the share price fell 3.8% on Dec 10
 - **[medium] `options_pc_ratio_extreme`:** FSLR put/call volume ratio reached the 98th percentile of its 1-year range (3.08): put activity is unusually heavy relative to this stock's own history.
 <!-- STAGE5_END -->

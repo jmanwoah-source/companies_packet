@@ -7,32 +7,34 @@ net_score: -20.36
 quant_composite_score: 39.82
 market_cap: 9770912775.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 5.55
-s5_sv_pct: 38.16
+s5_action: "VETO_SQUEEZE"
+s5_d30: 14.64
+s5_sv_pct: 53.61
 s5_dtc: 2.3
-s5_pc_vol: 0.647
-s5_em_5d_pct: 12.51
-s5_div: null
+s5_pc_vol: 1.252
+s5_em_5d_pct: 11.96
+s5_div: -0.004
 s5_wc_mat: 0.0
-s5_updated: "2026-12-11"
+s5_updated: "2026-12-14"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 35e97f9cd872eea526c3a3b5c700470a74fa4cb1657a515b95bfaff3a234e77e
+wiki_state_hash: fff14e463da81d7d13ad8f2114558915401cddb562e7766785031315e7dc2a8d
 ---
 
 # Semtech Corporation (SMTC)
@@ -46,25 +48,24 @@ wiki_state_hash: 35e97f9cd872eea526c3a3b5c700470a74fa4cb1657a515b95bfaff3a234e77
 | Net Score / Quant Composite | -20.36 / 39.82 |
 | Market Cap | $9.77B (Sweet Spot $2B-$80B: Yes) |
 | Price | 104.20 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.440 / 0.615 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8381 / 1.2784 / 0.656 |
-| Primary 0.45d Spread / OI / DTE | 42.35% / 80 / 35 |
-| 25d Skew Norm / 5d Delta | 0.1077 / -0.0239 |
-| 25d Call Wing (Spread / OI) | 75.41% / 1123.0 |
-| 25d Put Wing (Spread / OI) | 58.59% / 714.0 |
-| Risk Note |  | convexity_gate: spread 42.4%; OI 80 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9088 / 1.2871 / 0.706 |
+| Primary 0.45d Spread / OI / DTE | 16.43% / 106 / 32 |
+| 25d Skew Norm / 5d Delta | 0.0743 / -0.0528 |
+| 25d Call Wing (Spread / OI) | 58.99% / 1127.0 |
+| 25d Put Wing (Spread / OI) | 29.63% / 335.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-23 (days: -19, tag: CLEAN_WINDOW)
+- Earnings: None scheduled in window
 - Constituent ETFs: XSD (1.94%)
 
 ## Adversarial Red Team
@@ -78,17 +79,16 @@ wiki_state_hash: 35e97f9cd872eea526c3a3b5c700470a74fa4cb1657a515b95bfaff3a234e77
 | Tribunal Summary | Semtech is executing a capital structure transformation that heavily favors debt and equity issuance over organic cash generation, evidenced by the $402.5M 0% Convertible Note issuance and the induced conversion of prior notes which resulted in the issuance of over 5 million new shares. The MD&A highlights a 'growing concentration of demand in AI-related semiconductors,' which the Risk Factors explicitly flags as increasing exposure to cyclical industry trends and competitive pressures, suggesting the company is betting its survival on a volatile, high-beta segment. With no evidence of backlog |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-14)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[CRDO]], [[MTSI]], [[MXL]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.55 | 38.16% | 2.3 | 0.6474 | 12.51% | None | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[MXL]]
+| 14.64 | 53.61% | 2.3 | 1.252 | 11.96% | -0.0036 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $192.53 was 93% above SMTC's recorded price of $99.38 (15 analysts)
-- **[medium] `sentiment_price_divergence`:** SMTC sentiment reads bullish (1.00) while the share price fell 4.5% on Dec 10
-- **[medium] `price_sentiment_divergence`:** SMTC price down 4.5% with significantly lower volume (1.35M vs 2.92M average, 0.5x), weak move that may not be sustainable
+- **[medium] `options_skew_extreme`:** SMTC 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $192.53 was 84% above SMTC's recorded price of $104.20 (15 analysts)
+- **[medium] `options_skew_extreme`:** SMTC 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
 <!-- STAGE5_END -->

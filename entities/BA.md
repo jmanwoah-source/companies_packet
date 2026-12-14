@@ -10,26 +10,27 @@ execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 8.28
-s5_sv_pct: 30.25
+s5_d30: 2.79
+s5_sv_pct: 30.41
 s5_dtc: 2.82
-s5_pc_vol: 2.731
-s5_em_5d_pct: 4.95
-s5_div: 0.208
+s5_pc_vol: 1.233
+s5_em_5d_pct: 4.68
+s5_div: 0.191
 s5_wc_mat: 0.0
-s5_updated: "2026-12-11"
+s5_updated: "2026-12-14"
 tags:
 - pillar/defense
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
-wiki_state_hash: a5fd2453bdebc8256179244308f4eca04a8c76a909703d32716f7ab132942cb5
+- liquidity/tight
+- signal/skew_extreme
+wiki_state_hash: 602ad69c1897b98f2adbd22f00f977f553ab8cfc8d1794686459a223388632c2
 ---
 
 # The Boeing Company (BA)
@@ -44,7 +45,7 @@ wiki_state_hash: a5fd2453bdebc8256179244308f4eca04a8c76a909703d32716f7ab132942cb
 | Market Cap | $126.69B (Sweet Spot $2B-$80B: No) |
 | Price | 159.87 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / OK |
+| Liquidity Tier / Short Wing | TIGHT / OK |
 | Bull / Bear Edge | 0.125 / 0.925 |
 
 ## 45-DTE Options Surface
@@ -52,28 +53,28 @@ wiki_state_hash: a5fd2453bdebc8256179244308f4eca04a8c76a909703d32716f7ab132942cb
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3532 / 0.3113 / 1.135 |
-| Primary 0.45d Spread / OI / DTE | 16.67% / 3639 / 35 |
-| 25d Skew Norm / 5d Delta | 0.1070 / -0.0267 |
-| 25d Call Wing (Spread / OI) | 18.31% / 4234.0 |
-| 25d Put Wing (Spread / OI) | 15.93% / 12671.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.3566 / 0.3126 / 1.141 |
+| Primary 0.45d Spread / OI / DTE | 5.08% / 669 / 32 |
+| 25d Skew Norm / 5d Delta | 0.0760 / -0.0238 |
+| 25d Call Wing (Spread / OI) | 6.38% / 2078.0 |
+| 25d Put Wing (Spread / OI) | 7.37% / 3794.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-26 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
+## Stage 5: Live Signal Telemetry (2026-12-14)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[RTX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 8.28 | 30.25% | 2.82 | 2.7305 | 4.95% | 0.2077 | 0.0 |
+| 2.79 | 30.41% | 2.82 | 1.2327 | 4.68% | 0.1905 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $233.07 was 47% above BA's recorded price of $158.04 (27 analysts)
-- **[medium] `options_pc_ratio_extreme`:** BA put/call volume ratio reached the 98th percentile of its 1-year range (2.73): put activity is unusually heavy relative to this stock's own history.
-- **[medium] `price_sentiment_divergence`:** BA price down 2.7% with significantly lower volume (0 vs 6.74M average, 0.0x), weak move that may not be sustainable
+- **[medium] `options_skew_extreme`:** BA 25-delta skew flattened to the 0th percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $233.07 was 45% above BA's recorded price of $159.87 (27 analysts)
+- **[medium] `options_skew_extreme`:** BA 25-delta skew flattened to the 0th percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
 <!-- STAGE5_END -->

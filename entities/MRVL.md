@@ -14,15 +14,15 @@ liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "A_PLUS_LONG"
-s5_d30: 27.24
-s5_sv_pct: 43.9
+s5_action: "MONITOR"
+s5_d30: -19.04
+s5_sv_pct: 40.87
 s5_dtc: 1.28
-s5_pc_vol: 0.95
-s5_em_5d_pct: 11.2
-s5_div: -0.262
+s5_pc_vol: 0.477
+s5_em_5d_pct: 10.72
+s5_div: -0.235
 s5_wc_mat: 0.714
-s5_updated: "2026-12-11"
+s5_updated: "2026-12-14"
 tags:
 - pillar/semi_subsystems
 - etf/dtcr
@@ -33,11 +33,9 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/tight
-- action/a_plus_long
-- signal/early_inst_bull
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 246a26fa65c752f9dfcaf875fee12532165a88e10fac3d2f5d7e4dce18b8cc66
+wiki_state_hash: 3e79faf30ab2f89be80c93e30cc0eeb434373c3e582c236d3e259fd7628ec5a0
 ---
 
 # Marvell Technology, Inc. (MRVL)
@@ -60,28 +58,28 @@ wiki_state_hash: 246a26fa65c752f9dfcaf875fee12532165a88e10fac3d2f5d7e4dce18b8cc6
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7452 / 1.0695 / 0.697 |
-| Primary 0.45d Spread / OI / DTE | 6.28% / 4404 / 35 |
-| 25d Skew Norm / 5d Delta | 0.0996 / -0.0101 |
-| 25d Call Wing (Spread / OI) | 1.18% / 6070.0 |
-| 25d Put Wing (Spread / OI) | 9.05% / 9767.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7928 / 1.0736 / 0.739 |
+| Primary 0.45d Spread / OI / DTE | 7.37% / 3171 / 32 |
+| 25d Skew Norm / 5d Delta | 0.0940 / 0.0032 |
+| 25d Call Wing (Spread / OI) | 8.42% / 4678.0 |
+| 25d Put Wing (Spread / OI) | 9.23% / 6903.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: -11, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-01 (days: -13, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: SMH (3.61%), XSD (1.98%), DTCR (1.71%), QTUM (0.82%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
-- **Action:** `A_PLUS_LONG` | **Signal Hubs:** [[HUB_SIGNAL_A_PLUS_LONG]] | [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-14)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[CBRS]], [[CRDO]], [[LITE]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 27.24 | 43.9% | 1.28 | 0.95 | 11.2% | -0.2621 | 0.714 |
+| -19.04 | 40.87% | 1.28 | 0.477 | 10.72% | -0.2355 | 0.714 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $254.33 was 75% above MRVL's recorded price of $145.17 (38 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $254.33 was 70% above MRVL's recorded price of $148.86 (38 analysts)
 - **[medium] `sentiment_price_divergence`:** MRVL sentiment reads bullish (0.26) while the share price fell 5.7% on Dec 10
 - **[medium] `analyst_reaction`:** After the Dec 1 print (after close), 8 of 34 covering firms moved in the five sessions that followed: 7 lowered their target (Keybanc's John Vinh to $350, Needham's Quinn Bolton to $215, 5 others), 1 published a price target (B of A Securities's Vivek Arya to $180). 26 firms have not published since.
 

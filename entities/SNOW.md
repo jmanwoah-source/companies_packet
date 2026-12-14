@@ -3,36 +3,35 @@ ticker: SNOW
 name: "Snowflake Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -68.43
-quant_composite_score: 15.78
+net_score: -66.25
+quant_composite_score: 16.88
 market_cap: 94393000000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -14.45
-s5_sv_pct: 54.32
+s5_d30: 5.35
+s5_sv_pct: 42.68
 s5_dtc: 3.64
-s5_pc_vol: 0.579
+s5_pc_vol: 0.544
 s5_em_5d_pct: 8.18
-s5_div: -0.003
+s5_div: -0.046
 s5_wc_mat: 0.024
-s5_updated: "2026-12-11"
+s5_updated: "2026-12-14"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
+- liquidity/normal
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: f00b2e700b2140db0e235f25da2b651efcb7a526253b3393d119812fe173ea88
+wiki_state_hash: 83677950cb49c688e492daf81f4bbdf518c2afb1023088d904e02d4d0253ff12
 ---
 
 # Snowflake Inc. (SNOW)
@@ -43,41 +42,40 @@ wiki_state_hash: f00b2e700b2140db0e235f25da2b651efcb7a526253b3393d119812fe173ea8
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -68.43 / 15.78 |
+| Net Score / Quant Composite | -66.25 / 16.88 |
 | Market Cap | $94.39B (Sweet Spot $2B-$80B: No) |
 | Price | 265.00 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.184 / 0.896 |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.218 / 0.896 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.5896 / 0.5959 / 0.990 |
-| Primary 0.45d Spread / OI / DTE | 13.08% / 1596 / 35 |
-| 25d Skew Norm / 5d Delta | 0.0541 / -0.0546 |
-| 25d Call Wing (Spread / OI) | 20.55% / 5676.0 |
-| 25d Put Wing (Spread / OI) | 63.22% / 3156.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.5977 / 0.6222 / 0.961 |
+| Primary 0.45d Spread / OI / DTE | 11.37% / 1253 / 32 |
+| 25d Skew Norm / 5d Delta | 0.0392 / -0.0333 |
+| 25d Call Wing (Spread / OI) | 10.91% / 2154.0 |
+| 25d Put Wing (Spread / OI) | 10.46% / 5854.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: -10, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-02 (days: -12, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.65%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-14)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ESTC]], [[MDB]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -14.45 | 54.32% | 3.64 | 0.5787 | 8.18% | -0.003 | 0.024 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[MDB]]
+| 5.35 | 42.68% | 3.64 | 0.5438 | 8.18% | -0.0461 | 0.024 |
 
 ### PRO Anomalies
-- **[high] `trending_stock_bearish`:** SNOW is trending bearish with a -5.9% price move and negative sentiment shift
-- **[medium] `analyst_target_divergence`:** Analyst mean target $433.41 was 55% above SNOW's recorded price of $279.39 (46 analysts)
-- **[medium] `sentiment_price_divergence`:** SNOW sentiment reads bullish (0.45) while the share price fell 4.4% on Dec 10
+- **[high] `trending_stock_bullish`:** SNOW is trending bullish with a 6.0% price move and positive sentiment shift
+- **[medium] `volume_spike_anomaly`:** SNOW shows unusual volume spike: 22.62M vs 8.13M average (2.8x normal), indicating increased interest or potential news catalyst
+- **[medium] `analyst_target_divergence`:** Analyst mean target $433.41 was 63% above SNOW's recorded price of $265.00 (46 analysts)
 <!-- STAGE5_END -->

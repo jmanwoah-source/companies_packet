@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 13.62
-s5_sv_pct: 52.27
+s5_d30: 9.54
+s5_sv_pct: 44.0
 s5_dtc: 4.16
-s5_pc_vol: 0.842
-s5_em_5d_pct: 11.55
-s5_div: 0.213
+s5_pc_vol: 0.589
+s5_em_5d_pct: 18.97
+s5_div: 0.306
 s5_wc_mat: null
-s5_updated: "2026-12-11"
+s5_updated: "2026-12-14"
 tags:
 - pillar/energy_materials
 - etf/remx
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/retail_crowded
-wiki_state_hash: fbb6c670fb4d4305d573e9b9d95e58b9eac7e579bfd6b5aeb563b4ebed11bc97
+wiki_state_hash: 56d3dc149413ef20d8b3fe3af90c62ab3d9b5dbe29e8be4c91f46b61cbfeb359
 ---
 
 # Almonty Industries Inc. (ALM)
@@ -57,7 +57,7 @@ wiki_state_hash: fbb6c670fb4d4305d573e9b9d95e58b9eac7e579bfd6b5aeb563b4ebed11bc9
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 35 |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 32 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
@@ -69,16 +69,16 @@ wiki_state_hash: fbb6c670fb4d4305d573e9b9d95e58b9eac7e579bfd6b5aeb563b4ebed11bc9
 - Constituent ETFs: REMX (3.35%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
+## Stage 5: Live Signal Telemetry (2026-12-14)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 13.62 | 52.27% | 4.16 | 0.8424 | 11.55% | 0.2126 | None |
+| 9.54 | 44.0% | 4.16 | 0.5893 | 18.97% | 0.306 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $20.43 was 181% above ALM's recorded price of $7.27 (13 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $20.35 was 182% above ALM's recorded price of $7.21 (13 analysts)
+- **[high] `volume_spike_anomaly`:** ALM shows unusual volume spike: 33.31M vs 7.58M average (4.4x normal), indicating increased interest or potential news catalyst
 - **[medium] `sentiment_price_divergence`:** ALM sentiment reads bullish (1.00) while the share price fell 6.1% on Dec 10
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on ALM surged to 31% of volume, well above its 20-day avg of 19%
 <!-- STAGE5_END -->

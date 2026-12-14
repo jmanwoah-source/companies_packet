@@ -15,21 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -0.92
-s5_sv_pct: 55.37
+s5_d30: -4.01
+s5_sv_pct: 36.49
 s5_dtc: 4.79
-s5_pc_vol: 0.908
-s5_em_5d_pct: 7.97
-s5_div: 0.22
+s5_pc_vol: 0.274
+s5_em_5d_pct: 7.84
+s5_div: 0.157
 s5_wc_mat: 0.0
-s5_updated: "2026-12-11"
+s5_updated: "2026-12-14"
 tags:
 - pillar/semi_subsystems
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 664eab7556ebf1b15db3218417013b07da2041c334c9fb85df4cd90533c7dad3
+wiki_state_hash: 507ea8dbb229562d19e873f9e6acae8b70e3b3266ac23c4d6a21799149dc3cf5
 ---
 
 # Photronics, Inc. (PLAB)
@@ -52,29 +52,29 @@ wiki_state_hash: 664eab7556ebf1b15db3218417013b07da2041c334c9fb85df4cd90533c7dad
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5157 / 1.1760 / 0.439 |
-| Primary 0.45d Spread / OI / DTE | 22.22% / 303 / 35 |
-| 25d Skew Norm / 5d Delta | 0.1373 / N/A |
-| 25d Call Wing (Spread / OI) | 35.29% / 6195.0 |
-| 25d Put Wing (Spread / OI) | 54.55% / 55.0 |
-| Risk Note |  | convexity_gate: spread 22.2% |
+| IV 45d / RV 20d / Vol Ratio | 0.5722 / 1.1770 / 0.486 |
+| Primary 0.45d Spread / OI / DTE | 50.00% / 297 / 32 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | 66.67% / 64.0 |
+| Risk Note |  | convexity_gate: spread 50.0% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-09 (days: -3, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-09 (days: -5, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
+## Stage 5: Live Signal Telemetry (2026-12-14)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -0.92 | 55.37% | 4.79 | 0.9081 | 7.97% | 0.2196 | 0.0 |
+| -4.01 | 36.49% | 4.79 | 0.2741 | 7.84% | 0.1572 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $36.00 was 84% above PLAB's recorded price of $19.56 (3 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $28.00 was 42% above PLAB's recorded price of $19.63 (3 analysts)
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on PLAB surged to 82% of volume, well above its 20-day avg of 21%
 - **[high] `mentions_3std_deviation`:** PLAB Mentions is significantly above, 22.4 standard deviations above baseline (current: 96.00, baseline: 4.29)
 <!-- STAGE5_END -->

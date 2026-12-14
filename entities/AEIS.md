@@ -3,8 +3,8 @@ ticker: AEIS
 name: "Advanced Energy Industries, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -1.65
-quant_composite_score: 49.17
+net_score: 4.35
+quant_composite_score: 52.17
 market_cap: 8499598830.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 5.53
-s5_sv_pct: 48.25
+s5_d30: 4.01
+s5_sv_pct: 46.07
 s5_dtc: 2.8
-s5_pc_vol: 0.41
-s5_em_5d_pct: 9.69
-s5_div: 0.006
+s5_pc_vol: 0.009
+s5_em_5d_pct: 9.35
+s5_div: 0.058
 s5_wc_mat: 0.0
-s5_updated: "2026-12-11"
+s5_updated: "2026-12-14"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 9e830b1aa15a9393708d385899b6a0bede3ef2a6f9afe3a588e7a1f909920092
+wiki_state_hash: a8afbd366ba0448a130b70604b3e8b049615d0fa12efaf736e44f3d33b432056
 ---
 
 # Advanced Energy Industries, Inc. (AEIS)
@@ -42,28 +42,28 @@ wiki_state_hash: 9e830b1aa15a9393708d385899b6a0bede3ef2a6f9afe3a588e7a1f90992009
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -1.65 / 49.17 |
+| Net Score / Quant Composite | 4.35 / 52.17 |
 | Market Cap | $8.50B (Sweet Spot $2B-$80B: Yes) |
 | Price | 209.96 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.552 / 0.567 |
+| Bull / Bear Edge | 0.604 / 0.567 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6620 / 0.8469 / 0.782 |
-| Primary 0.45d Spread / OI / DTE | 27.07% / 28 / 35 |
-| 25d Skew Norm / 5d Delta | 0.0789 / N/A |
-| 25d Call Wing (Spread / OI) | 84.88% / 51.0 |
-| 25d Put Wing (Spread / OI) | 56.55% / 23.0 |
-| Risk Note |  | convexity_gate: spread 27.1%; OI 28 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6749 / 0.8503 / 0.794 |
+| Primary 0.45d Spread / OI / DTE | 27.35% / 28 / 32 |
+| 25d Skew Norm / 5d Delta | 0.0530 / -0.0470 |
+| 25d Call Wing (Spread / OI) | 59.83% / 32.0 |
+| 25d Put Wing (Spread / OI) | 43.97% / 23.0 |
+| Risk Note |  | convexity_gate: spread 27.4%; OI 28 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.04%)
 
 ## Adversarial Red Team
@@ -78,16 +78,16 @@ wiki_state_hash: 9e830b1aa15a9393708d385899b6a0bede3ef2a6f9afe3a588e7a1f90992009
 | Tribunal Summary | The bear case relies on the opacity of the customer base, as the sliced 10-K contains no Item 8 notes on major customers or concentration, forcing a default assumption of low concentration that may mask hidden dependencies. While the engine signals show a robust financial fortress with an Altman Z of 4.88 and positive gross margin momentum (+38.83 bps QoQ), the lack of backlog or deferred revenue growth evidence (only +6.43% QoQ) in the text prevents confirming the S-curve ramp narrative. The 4.76% YoY share count growth is manageable and not flagged as a dilution kill, but without visible RPO |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
+## Stage 5: Live Signal Telemetry (2026-12-14)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MKSI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.53 | 48.25% | 2.8 | 0.4101 | 9.69% | 0.0065 | 0.0 |
+| 4.01 | 46.07% | 2.8 | 0.0087 | 9.35% | 0.0583 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $380.67 was 84% above AEIS's recorded price of $206.33 (12 analysts)
-- **[medium] `sentiment_price_divergence`:** AEIS sentiment reads bullish (0.67) while the share price fell 2.2% on Dec 10
-- **[medium] `price_sentiment_divergence`:** AEIS price down 2.2% with significantly lower volume (0 vs 592.76K average, 0.0x), weak move that may not be sustainable
+- **[high] `options_pc_ratio_extreme`:** AEIS put/call volume ratio fell to the 1st percentile of its 1-year range (0.01): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $380.67 was 81% above AEIS's recorded price of $209.96 (12 analysts)
+- **[high] `options_pc_ratio_extreme`:** AEIS put/call volume ratio fell to the 1st percentile of its 1-year range (0.01): call activity is unusually dominant relative to this stock's own history.
 <!-- STAGE5_END -->

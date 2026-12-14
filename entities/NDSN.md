@@ -3,8 +3,8 @@ ticker: NDSN
 name: "Nordson Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 53.72
-quant_composite_score: 76.86
+net_score: 57.19
+quant_composite_score: 78.59
 market_cap: 18157447406.0
 execution_sweet_spot: true
 options_gate: "NOTE_EARNINGS"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 10.44
-s5_sv_pct: 71.69
+s5_d30: -4.01
+s5_sv_pct: 58.08
 s5_dtc: 4.81
-s5_pc_vol: 0.1
+s5_pc_vol: 1.705
 s5_em_5d_pct: 4.33
-s5_div: 0.054
+s5_div: 0.058
 s5_wc_mat: 0.0
-s5_updated: "2026-12-11"
+s5_updated: "2026-12-14"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_earnings
 - signal/skew_extreme
-wiki_state_hash: 3b1d262647c0333beb4e22875061371b9bd0994d9a66e3920d888d1e991a56f4
+wiki_state_hash: 635261b453b75b108d18a1942147b442650be117a7dba560243d3656f5086e85
 ---
 
 # Nordson Corporation (NDSN)
@@ -42,28 +42,28 @@ wiki_state_hash: 3b1d262647c0333beb4e22875061371b9bd0994d9a66e3920d888d1e991a56f
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 53.72 / 76.86 |
+| Net Score / Quant Composite | 57.19 / 78.59 |
 | Market Cap | $18.16B (Sweet Spot $2B-$80B: Yes) |
 | Price | 325.99 |
 | Options Gate / Structure | NOTE_EARNINGS / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.700 / 0.190 |
+| Bull / Bear Edge | 0.743 / 0.190 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3025 / 0.3232 / 0.936 |
-| Primary 0.45d Spread / OI / DTE | 33.64% / 2 / 35 |
-| 25d Skew Norm / 5d Delta | 0.0965 / N/A |
-| 25d Call Wing (Spread / OI) | 98.73% / 2.0 |
-| 25d Put Wing (Spread / OI) | 67.80% / 0.0 |
-| Risk Note |  | convexity_gate: spread 33.6%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3121 / 0.3385 / 0.922 |
+| Primary 0.45d Spread / OI / DTE | 39.20% / 2 / 32 |
+| 25d Skew Norm / 5d Delta | 0.0660 / -0.1106 |
+| 25d Call Wing (Spread / OI) | 114.29% / 3.0 |
+| 25d Put Wing (Spread / OI) | 57.39% / 0.0 |
+| Risk Note |  | convexity_gate: spread 39.2%; OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-15 (days: 3, tag: EARNINGS_BINARY_AVOID)
+- Earnings: 2026-12-15 (days: 1, tag: EARNINGS_BINARY_AVOID)
 - Constituent ETFs: ROBO (1.67%)
 
 ## Adversarial Red Team
@@ -77,13 +77,13 @@ wiki_state_hash: 3b1d262647c0333beb4e22875061371b9bd0994d9a66e3920d888d1e991a56f
 | Tribunal Summary | Low risk. Strong balance sheet, positive earnings momentum, no dilution, no customer concentration, no inventory stall. Thin short wing is the only structural risk. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
+## Stage 5: Live Signal Telemetry (2026-12-14)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 10.44 | 71.69% | 4.81 | 0.1 | 4.33% | 0.0538 | 0.0 |
+| -4.01 | 58.08% | 4.81 | 1.7051 | 4.33% | 0.0583 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `price_sentiment_divergence`:** NDSN price down 4.3% with significantly lower volume (0 vs 332.41K average, 0.0x), weak move that may not be sustainable

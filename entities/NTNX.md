@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -1.18
-s5_sv_pct: 64.26
+s5_d30: 0.0
+s5_sv_pct: 67.04
 s5_dtc: 2.28
-s5_pc_vol: 0.081
-s5_em_5d_pct: 5.98
+s5_pc_vol: 0.294
+s5_em_5d_pct: 6.32
 s5_div: null
-s5_wc_mat: null
-s5_updated: "2026-12-11"
+s5_wc_mat: 0.0
+s5_updated: "2026-12-14"
 tags:
 - pillar/ai_infra
 - etf/qtum
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: 57544573b8b11a0769bfbe31ab44228c7f8a98fc6f5f711e3a28813c61eb8be1
+wiki_state_hash: 151889c1f22e56119f303a023f2f1e175d37b071c2369d5e1444aaa8ba8da53e
 ---
 
 # Nutanix, Inc. (NTNX)
@@ -54,16 +54,16 @@ wiki_state_hash: 57544573b8b11a0769bfbe31ab44228c7f8a98fc6f5f711e3a28813c61eb8be
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4571 / 0.7329 / 0.624 |
-| Primary 0.45d Spread / OI / DTE | 45.54% / 662 / 35 |
-| 25d Skew Norm / 5d Delta | 0.1468 / N/A |
-| 25d Call Wing (Spread / OI) | 76.92% / 2203.0 |
-| 25d Put Wing (Spread / OI) | 117.24% / 599.0 |
-| Risk Note |  | convexity_gate: spread 45.5% |
+| IV 45d / RV 20d / Vol Ratio | 0.4718 / 0.7297 / 0.647 |
+| Primary 0.45d Spread / OI / DTE | 27.96% / 662 / 32 |
+| 25d Skew Norm / 5d Delta | 0.1068 / -0.0136 |
+| 25d Call Wing (Spread / OI) | 30.77% / 2209.0 |
+| 25d Put Wing (Spread / OI) | 45.16% / 601.0 |
+| Risk Note |  | convexity_gate: spread 28.0% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-24 (days: -18, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-24 (days: -20, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.32%)
 
 ## Adversarial Red Team
@@ -77,17 +77,17 @@ wiki_state_hash: 57544573b8b11a0769bfbe31ab44228c7f8a98fc6f5f711e3a28813c61eb8be
 | Tribunal Summary | CEO departure is a major governance red flag coinciding with borderline AltmanZ (1.83). While MFI14 is oversold, the leadership transition introduces significant execution uncertainty for a short-dated call. Thin liquidity exacerbates slippage risk. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
+## Stage 5: Live Signal Telemetry (2026-12-14)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[NTAP]], [[P]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -1.18 | 64.26% | 2.28 | 0.0814 | 5.98% | None | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[P]]
+| 0.0 | 67.04% | 2.28 | 0.2944 | 6.32% | None | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[NTAP]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $70.27 was 51% above NTNX's recorded price of $46.25 (15 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $70.27 was 56% above NTNX's recorded price of $44.78 (15 analysts)
 - **[medium] `price_sentiment_divergence`:** NTNX price down 3.0% with lower than average volume (2.29M vs 4.51M average, 0.5x), weak move that may not be sustainable
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on NTNX surged to 267% of volume, well above its 20-day avg of 17%
 

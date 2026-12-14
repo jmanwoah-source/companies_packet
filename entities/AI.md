@@ -3,14 +3,14 @@ ticker: AI
 name: "C3.ai, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -72.22
-quant_composite_score: 13.89
+net_score: -68.89
+quant_composite_score: 15.55
 market_cap: 774137399.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
+liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -20,9 +20,8 @@ tags:
 - etf/jedi
 - mcap/small
 - tier/neutral
-- gate/approved
-- liquidity/tight
-wiki_state_hash: 7b3003e97e999b9417273c28ed9cac1eb51eb2d4c55b92d74dcdc27458f35a03
+- gate/note_low_liq
+wiki_state_hash: 9f601505e40e2bdcfc9826dc78d343c1c2f12bf9701e9e6c9eb774bf60bc8aa9
 ---
 
 # C3.ai, Inc. (AI)
@@ -33,27 +32,28 @@ wiki_state_hash: 7b3003e97e999b9417273c28ed9cac1eb51eb2d4c55b92d74dcdc27458f35a0
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -72.22 / 13.89 |
+| Net Score / Quant Composite | -68.89 / 15.55 |
 | Market Cap | $774.1M (Sweet Spot $2B-$80B: No) |
 | Price | 4.98 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / UNKNOWN |
-| Bull / Bear Edge | 0.275 / 1.051 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.301 / 1.020 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7927 / 1.6291 / 0.487 |
-| Primary 0.45d Spread / OI / DTE | 4.17% / 1174 / 35 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8440 / 1.6263 / 0.519 |
+| Primary 0.45d Spread / OI / DTE | 26.67% / 1224 / 32 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 26.7% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: -10, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-02 (days: -12, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: JEDI (1.81%)
 
 <!-- STAGE5_START -->

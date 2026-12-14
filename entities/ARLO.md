@@ -3,12 +3,12 @@ ticker: ARLO
 name: "Arlo Technologies, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 68.06
-quant_composite_score: 84.03
+net_score: 49.98
+quant_composite_score: 74.99
 market_cap: 1503286106.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -19,8 +19,8 @@ tags:
 - pillar/ai_infra
 - mcap/small
 - tier/neutral
-- gate/note_convexity
-wiki_state_hash: 5ebad58b6d92487dbb6c6151ec902187b8ad65622eeea37f3d130da04466eae2
+- gate/note_low_liq
+wiki_state_hash: a1ff7d950941391751ecc195deb785aeb69818243f6151857cc65b57d7ff78fb
 ---
 
 # Arlo Technologies, Inc. (ARLO)
@@ -31,24 +31,24 @@ wiki_state_hash: 5ebad58b6d92487dbb6c6151ec902187b8ad65622eeea37f3d130da04466eae
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 68.06 / 84.03 |
+| Net Score / Quant Composite | 49.98 / 74.99 |
 | Market Cap | $1.50B (Sweet Spot $2B-$80B: No) |
 | Price | 13.98 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.786 / 0.081 |
+| Bull / Bear Edge | 0.574 / 0.107 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 35 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 180.95% / 2.0 |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.5157 / 0.4454 / 1.158 |
+| Primary 0.45d Spread / OI / DTE | 36.36% / 168 / 32 |
+| 25d Skew Norm / 5d Delta | -0.0246 / 0.0424 |
+| 25d Call Wing (Spread / OI) | 176.47% / 166.0 |
+| 25d Put Wing (Spread / OI) | 157.89% / 2.0 |
+| Risk Note |  | convexity_gate: spread 36.4% |
 
 ## Catalyst & Constituent ETFs
 

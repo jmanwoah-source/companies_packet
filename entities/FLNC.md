@@ -11,27 +11,26 @@ options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 10.44
-s5_sv_pct: 51.17
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 45.33
 s5_dtc: 3.62
-s5_pc_vol: 0.251
-s5_em_5d_pct: 14.91
-s5_div: 0.224
-s5_wc_mat: null
-s5_updated: "2026-12-11"
+s5_pc_vol: 0.987
+s5_em_5d_pct: 13.4
+s5_div: 0.0
+s5_wc_mat: 0.707
+s5_updated: "2026-12-14"
 tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/small
 - tier/watchlist
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
-wiki_state_hash: 9c64078eea53f63cdd6c766b45d1f8c661a5f30b1a91444131fc537f52e5c65e
+- signal/filing_risk
+wiki_state_hash: 17515e58d5a276f24bd03c1cb067538a691084a59052da7a53460d08583fb24f
 ---
 
 # Fluence Energy, Inc. (FLNC)
@@ -46,7 +45,7 @@ wiki_state_hash: 9c64078eea53f63cdd6c766b45d1f8c661a5f30b1a91444131fc537f52e5c65
 | Market Cap | $1.01B (Sweet Spot $2B-$80B: No) |
 | Price | 5.00 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.018 / 1.053 |
 
 ## 45-DTE Options Surface
@@ -55,38 +54,42 @@ wiki_state_hash: 9c64078eea53f63cdd6c766b45d1f8c661a5f30b1a91444131fc537f52e5c65
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 35 |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 32 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 142.86% / 6995.0 |
-| 25d Put Wing (Spread / OI) | 150.00% / 1648.0 |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 53, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.07%)
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-11-28 / PUT |
-| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
-| 10-K Corpus / Degraded | 7220 chars / No |
-| Primary Risk | No fortress balance sheet, interim management, weak fundamentals confirm distress. No bear trap signals. |
-| Tribunal Summary | Interim leadership and zero Piotroski score indicate severe operational fragility. No evidence of turnaround or cash fortress. High distress supports PUT thesis. |
+| As-Of / Direction | 2026-12-14 / PUT |
+| Triage / Kill Risk / Score Adj | PASS / 10% / +5.0 |
+| 10-K Corpus / Degraded | 8684 chars / No |
+| Primary Risk | No fortress cash, no backlog inflection, no buyout floor. Severe distress (Z=1.0) and short interest confirm PUT thesis. |
+| Tribunal Summary | No bear trap signals. AltmanZ 1.00 and Piotroski 0/9 confirm fragility. 10-K cites manufacturing delays and supply chain disruptions. Short volume spike (154%) and weak fundamentals support bearish outlook. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-14)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 10.44 | 51.17% | 3.62 | 0.251 | 14.91% | 0.224 | None |
+| 0.0 | 45.33% | 3.62 | 0.9868 | 13.4% | 0.0 | 0.707 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $6.46 was 28% above FLNC's recorded price of $5.04 (20 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $6.46 was 29% above FLNC's recorded price of $5.00 (20 analysts)
 - **[medium] `price_sentiment_divergence`:** FLNC price down 7.9% with lower than average volume (6.63M vs 12.13M average, 0.5x), weak move that may not be sustainable
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on FLNC surged to 154% of volume, well above its 20-day avg of 20%
+
+### SEC Item 1A Risk Diff (10-K 2026-11-23, mat=0.707)
+- [MODIFIED] We have experienced, and may continue to experience, manufacturing delays, supply chain disruptions, quality issues, and production constraints that have adversely affected, and may continue to advers
+- [MODIFIED] •the imposition of additional trade legislation or regulations and additional duties, tariffs, and other charges on imports and exports; •changes to the interpretation or enforcement priorities of exi
 <!-- STAGE5_END -->

@@ -10,29 +10,27 @@ execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 17.35
-s5_sv_pct: 60.28
+s5_action: "MONITOR"
+s5_d30: -41.55
+s5_sv_pct: 43.46
 s5_dtc: 1.0
-s5_pc_vol: 0.841
-s5_em_5d_pct: 14.71
-s5_div: 0.109
+s5_pc_vol: 0.772
+s5_em_5d_pct: 14.36
+s5_div: 0.004
 s5_wc_mat: 0.0
-s5_updated: "2026-12-11"
+s5_updated: "2026-12-14"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
-- liquidity/normal
-- action/veto_squeeze
-- signal/squeeze_veto
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: d95e72f4fb8d3b41f9033b71226e7ca5744ee9913966c7501fd1489c6eefc684
+wiki_state_hash: ae82ac77ea7ef9fc4dcdcfa8d380a8f86e4ea988cde4d7e43e9ee5cfeef1d7a5
 ---
 
 # Sandisk Corporation (SNDK)
@@ -47,7 +45,7 @@ wiki_state_hash: d95e72f4fb8d3b41f9033b71226e7ca5744ee9913966c7501fd1489c6eefc68
 | Market Cap | $97.43B (Sweet Spot $2B-$80B: No) |
 | Price | 85.59 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
+| Liquidity Tier / Short Wing | TIGHT / OK |
 | Bull / Bear Edge | 1.020 / 0.000 |
 
 ## 45-DTE Options Surface
@@ -55,15 +53,15 @@ wiki_state_hash: d95e72f4fb8d3b41f9033b71226e7ca5744ee9913966c7501fd1489c6eefc68
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.0226 / 1.3266 / 0.771 |
-| Primary 0.45d Spread / OI / DTE | 11.61% / 7308 / 35 |
-| 25d Skew Norm / 5d Delta | 0.0608 / 0.0105 |
-| 25d Call Wing (Spread / OI) | 8.70% / 17119.0 |
-| 25d Put Wing (Spread / OI) | 4.17% / 5628.0 |
+| IV 45d / RV 20d / Vol Ratio | 1.0193 / 1.3252 / 0.769 |
+| Primary 0.45d Spread / OI / DTE | 8.00% / 7305 / 32 |
+| 25d Skew Norm / 5d Delta | 0.0674 / -0.0187 |
+| 25d Call Wing (Spread / OI) | 9.23% / 17946.0 |
+| 25d Put Wing (Spread / OI) | 8.33% / 2296.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 52, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -77,16 +75,16 @@ wiki_state_hash: d95e72f4fb8d3b41f9033b71226e7ca5744ee9913966c7501fd1489c6eefc68
 | Tribunal Summary | Bullish transcript contradicted by technicals: 23% short volume, extreme call skew, and 10.9% price drop. While fundamentals are strong (AltmanZ 14.43, above guidance), the disconnect suggests a potential liquidity trap or short-squeeze reversal risk rather than organic demand surge. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-14)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[STX]], [[WDC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 17.35 | 60.28% | 1.0 | 0.8407 | 14.71% | 0.1094 | 0.0 |
+| -41.55 | 43.46% | 1.0 | 0.7723 | 14.36% | 0.0044 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $235.99 was 176% above SNDK's recorded price of $85.43 (24 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $235.99 was 175% above SNDK's recorded price of $85.59 (24 analysts)
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on SNDK surged to 30% of volume, well above its 20-day avg of 16%
 - **[medium] `price_sentiment_divergence`:** SNDK price down 8.6% with lower than average volume (95.88M vs 121.11M average, 0.8x), weak move that may not be sustainable
 

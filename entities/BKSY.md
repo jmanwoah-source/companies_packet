@@ -3,14 +3,14 @@ ticker: BKSY
 name: "BlackSky Technology Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -70.09
-quant_composite_score: 14.95
+net_score: -57.76
+quant_composite_score: 21.12
 market_cap: 678178182.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -21,9 +21,8 @@ tags:
 - etf/shld
 - mcap/small
 - tier/neutral
-- gate/approved
-- liquidity/thin_risk
-wiki_state_hash: 8af28a39bf7412a98478f17de0e69e635a520b346ec2820c794f9798a773f3ae
+- gate/note_low_liq
+wiki_state_hash: 0dae7472a1911a25c4601a394564517eff89dfb060bf9909a8b33bdbbe837427
 ---
 
 # BlackSky Technology Inc. (BKSY)
@@ -34,23 +33,24 @@ wiki_state_hash: 8af28a39bf7412a98478f17de0e69e635a520b346ec2820c794f9798a773f3a
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -70.09 / 14.95 |
+| Net Score / Quant Composite | -57.76 / 21.12 |
 | Market Cap | $678.2M (Sweet Spot $2B-$80B: No) |
 | Price | 16.50 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.210 / 0.949 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.265 / 0.825 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8734 / 0.9706 / 0.900 |
-| Primary 0.45d Spread / OI / DTE | 14.29% / 236 / 35 |
-| 25d Skew Norm / 5d Delta | 0.0613 / N/A |
-| 25d Call Wing (Spread / OI) | 40.00% / 623.0 |
-| 25d Put Wing (Spread / OI) | 96.30% / 50.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.9318 / 0.9701 / 0.961 |
+| Primary 0.45d Spread / OI / DTE | 25.00% / 250 / 32 |
+| 25d Skew Norm / 5d Delta | -0.1427 / -0.3291 |
+| 25d Call Wing (Spread / OI) | 72.73% / 588.0 |
+| 25d Put Wing (Spread / OI) | 147.83% / 51.0 |
+| Risk Note |  | convexity_gate: spread 25.0% |
 
 ## Catalyst & Constituent ETFs
 

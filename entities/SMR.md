@@ -11,27 +11,25 @@ options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 26.49
-s5_sv_pct: 42.77
+s5_action: "MONITOR"
+s5_d30: 6.17
+s5_sv_pct: 42.58
 s5_dtc: 3.44
-s5_pc_vol: 0.295
-s5_em_5d_pct: 15.46
-s5_div: 0.118
+s5_pc_vol: 0.494
+s5_em_5d_pct: 13.81
+s5_div: 0.311
 s5_wc_mat: 0.0
-s5_updated: "2026-12-11"
+s5_updated: "2026-12-14"
 tags:
 - pillar/energy_materials
 - etf/ura
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
-wiki_state_hash: 305f2cbf8e73ffaa6ccfa71273dac7ba152fa9066a100d86ca09f57e2d361943
+wiki_state_hash: dd8989409a7675ecf78037e01cff8d9ced444ee82353254a9a6f0ae1c3243653
 ---
 
 # NuScale Power Corporation (SMR)
@@ -46,7 +44,7 @@ wiki_state_hash: 305f2cbf8e73ffaa6ccfa71273dac7ba152fa9066a100d86ca09f57e2d36194
 | Market Cap | $817.0M (Sweet Spot $2B-$80B: No) |
 | Price | 2.74 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.421 / 0.251 |
 
 ## 45-DTE Options Surface
@@ -54,12 +52,12 @@ wiki_state_hash: 305f2cbf8e73ffaa6ccfa71273dac7ba152fa9066a100d86ca09f57e2d36194
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 1.0867 / 0.9195 / 1.182 |
-| Primary 0.45d Spread / OI / DTE | 29.63% / 798 / 35 |
+| IV 45d / RV 20d / Vol Ratio | 1.0551 / 0.9003 / 1.172 |
+| Primary 0.45d Spread / OI / DTE | 30.77% / 1386 / 32 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 52.63% / 4304.0 |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 29.6% |
+| Risk Note |  | convexity_gate: spread 30.8% |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,16 +65,16 @@ wiki_state_hash: 305f2cbf8e73ffaa6ccfa71273dac7ba152fa9066a100d86ca09f57e2d36194
 - Constituent ETFs: URA (1.37%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-14)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[OKLO]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 26.49 | 42.77% | 3.44 | 0.2955 | 15.46% | 0.1182 | 0.0 |
+| 6.17 | 42.58% | 3.44 | 0.494 | 13.81% | 0.3107 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $7.83 was 181% above SMR's recorded price of $2.78 (16 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $7.68 was 180% above SMR's recorded price of $2.74 (16 analysts)
 - **[medium] `mentions_3std_deviation`:** SMR Mentions is significantly above, 3.1 standard deviations above baseline (current: 33.00, baseline: 12.48)
 - **[medium] `mention_anomaly`:** SMR experiencing significant mention volume spike: 33 mentions (2.6σ above its recent baseline)
 <!-- STAGE5_END -->

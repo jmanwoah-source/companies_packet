@@ -3,37 +3,35 @@ ticker: KLIC
 name: "Kulicke and Soffa Industries, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -76.76
-quant_composite_score: 11.62
+net_score: -67.16
+quant_composite_score: 16.42
 market_cap: 3059792906.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 12.27
-s5_sv_pct: 33.91
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 50.82
 s5_dtc: 2.6
-s5_pc_vol: 1.932
-s5_em_5d_pct: 8.94
-s5_div: null
+s5_pc_vol: 0.179
+s5_em_5d_pct: 8.52
+s5_div: -0.039
 s5_wc_mat: 0.721
-s5_updated: "2026-12-11"
+s5_updated: "2026-12-14"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
+- gate/note_convexity
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 545cd8495608c2ce6c4b70e98a62684019369b2fc38e809ee86f65b3318a342b
+wiki_state_hash: 3b797f853d3446b56b64b6743f766875d694f0ca8d085ce9aaf09931a027be55
 ---
 
 # Kulicke and Soffa Industries, Inc. (KLIC)
@@ -44,43 +42,43 @@ wiki_state_hash: 545cd8495608c2ce6c4b70e98a62684019369b2fc38e809ee86f65b3318a342
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -76.76 / 11.62 |
+| Net Score / Quant Composite | -67.16 / 16.42 |
 | Market Cap | $3.06B (Sweet Spot $2B-$80B: Yes) |
 | Price | 57.86 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.165 / 1.027 |
+| Bull / Bear Edge | 0.157 / 0.848 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5180 / 0.8729 / 0.593 |
-| Primary 0.45d Spread / OI / DTE | 101.75% / 20 / 35 |
-| 25d Skew Norm / 5d Delta | 0.4566 / N/A |
-| 25d Call Wing (Spread / OI) | 172.41% / 36.0 |
-| 25d Put Wing (Spread / OI) | 141.46% / 20.0 |
-| Risk Note |  | convexity_gate: spread 101.8%; OI 20 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 32 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 141.82% / 36.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 52, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-14)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[COHU]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 12.27 | 33.91% | 2.6 | 1.9322 | 8.94% | None | 0.721 |
+| 0.0 | 50.82% | 2.6 | 0.1786 | 8.52% | -0.0386 | 0.721 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $73.67 was 33% above KLIC's recorded price of $55.21 (3 analysts)
-- **[medium] `price_sentiment_divergence`:** KLIC price down 6.9% with lower than average volume (427.48K vs 691.11K average, 0.6x), weak move that may not be sustainable
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on KLIC surged to 154% of volume, well above its 20-day avg of 14%
+- **[medium] `options_skew_extreme`:** KLIC 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $73.67 was 27% above KLIC's recorded price of $57.86 (3 analysts)
+- **[medium] `options_skew_extreme`:** KLIC 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
 
 ### SEC Item 1A Risk Diff (10-K 2026-11-19, mat=0.721)
 - [MODIFIED] The threat of terrorism or acts of war, risks and rumors of war, escalation and civil disturbances, including the geopolitical tensions in the Middle East and Eastern Europe, increases the uncertainty

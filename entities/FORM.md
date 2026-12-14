@@ -3,8 +3,8 @@ ticker: FORM
 name: "FormFactor, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 42.59
-quant_composite_score: 71.29
+net_score: 55.37
+quant_composite_score: 77.69
 market_cap: 6011165677.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -14,25 +14,25 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 12.27
-s5_sv_pct: 46.26
+s5_action: "MONITOR"
+s5_d30: 5.35
+s5_sv_pct: 43.91
 s5_dtc: 2.08
-s5_pc_vol: 0.933
-s5_em_5d_pct: 12.23
-s5_div: null
+s5_pc_vol: 0.377
+s5_em_5d_pct: 11.27
+s5_div: -0.058
 s5_wc_mat: 0.0
-s5_updated: "2026-12-11"
+s5_updated: "2026-12-14"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
+- signal/retail_crowded
 - signal/skew_extreme
-wiki_state_hash: 79c1c65f7f518933a36a657e7d3c126b2c1805431b022c3a7eb490d9718ed8ce
+- signal/sympathy_lag
+wiki_state_hash: 45dd6905faa7d8fa7b3135b5d93793391ab6050f9b6c7c203cbdcc07f0118684
 ---
 
 # FormFactor, Inc. (FORM)
@@ -43,41 +43,42 @@ wiki_state_hash: 79c1c65f7f518933a36a657e7d3c126b2c1805431b022c3a7eb490d9718ed8c
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 42.59 / 71.29 |
+| Net Score / Quant Composite | 55.37 / 77.69 |
 | Market Cap | $6.01B (Sweet Spot $2B-$80B: Yes) |
 | Price | 76.67 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.629 / 0.243 |
+| Bull / Bear Edge | 0.721 / 0.191 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8004 / 0.9573 / 0.836 |
-| Primary 0.45d Spread / OI / DTE | 40.00% / 228 / 35 |
-| 25d Skew Norm / 5d Delta | 0.2485 / N/A |
-| 25d Call Wing (Spread / OI) | 69.39% / 196.0 |
-| 25d Put Wing (Spread / OI) | 89.23% / 388.0 |
-| Risk Note |  | convexity_gate: spread 40.0% |
+| IV 45d / RV 20d / Vol Ratio | 0.8265 / 0.9804 / 0.843 |
+| Primary 0.45d Spread / OI / DTE | 35.56% / 229 / 32 |
+| 25d Skew Norm / 5d Delta | 0.0081 / -0.1948 |
+| 25d Call Wing (Spread / OI) | 52.87% / 192.0 |
+| 25d Put Wing (Spread / OI) | 45.26% / 388.0 |
+| Risk Note |  | convexity_gate: spread 35.6% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 53, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-14)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[AEHR]], [[COHU]], [[KLAC]], [[TER]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 12.27 | 46.26% | 2.08 | 0.9326 | 12.23% | None | 0.0 |
+| 5.35 | 43.91% | 2.08 | 0.3769 | 11.27% | -0.0581 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[TER]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $137.70 was 89% above FORM's recorded price of $72.80 (10 analysts)
-- **[medium] `price_sentiment_divergence`:** FORM price down 6.7% with lower than average volume (745.00K vs 1.25M average, 0.6x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** FORM sentiment reads bullish (0.50) while the share price fell 6.7% on Dec 9
+- **[medium] `options_skew_extreme`:** FORM 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $137.70 was 79% above FORM's recorded price of $76.67 (10 analysts)
+- **[medium] `options_skew_extreme`:** FORM 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
 <!-- STAGE5_END -->

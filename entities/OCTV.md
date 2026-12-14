@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 2fe656f5fca618d9034f1857438af5072645ee0d242bcb5276147883667e94e1
+wiki_state_hash: c38ceb55e15e4065fd9800bd892d2dda967201b2699f15ce45e2a0df1b568f8b
 ---
 
 # Octave Intelligence plc (OCTV)
@@ -46,10 +46,10 @@ wiki_state_hash: 2fe656f5fca618d9034f1857438af5072645ee0d242bcb5276147883667e94e
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 35 |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 32 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 46.15% / 6.0 |
-| 25d Put Wing (Spread / OI) | 183.10% / 9.0 |
+| 25d Call Wing (Spread / OI) | 54.55% / 6.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs

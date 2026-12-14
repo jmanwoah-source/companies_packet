@@ -3,8 +3,8 @@ ticker: SQM
 name: "Sociedad Química y Minera de Chile S.A."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 5.8
-quant_composite_score: 52.9
+net_score: 12.05
+quant_composite_score: 56.02
 market_cap: 13467824109.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: fd327a727457a0b89d798d5832ded98b0fa4f58e1d4243a883c62ef693444a6a
+wiki_state_hash: 27b9755635b02af388387976e5c2d47fc276aa08e2e9e135fa53f8975c2c3a32
 ---
 
 # Sociedad Química y Minera de Chile S.A. (SQM)
@@ -33,24 +33,24 @@ wiki_state_hash: fd327a727457a0b89d798d5832ded98b0fa4f58e1d4243a883c62ef693444a6
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 5.80 / 52.90 |
+| Net Score / Quant Composite | 12.05 / 56.02 |
 | Market Cap | $13.47B (Sweet Spot $2B-$80B: Yes) |
 | Price | 47.15 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.372 / 0.323 |
+| Bull / Bear Edge | 0.425 / 0.323 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4887 / 0.4048 / 1.207 |
-| Primary 0.45d Spread / OI / DTE | 162.96% / 11 / 35 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 136.23% / 75.0 |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 163.0%; OI 11 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5607 / 0.4037 / 1.389 |
+| Primary 0.45d Spread / OI / DTE | 195.29% / 35 / 32 |
+| 25d Skew Norm / 5d Delta | -0.1459 / -0.0716 |
+| 25d Call Wing (Spread / OI) | 74.29% / 247.0 |
+| 25d Put Wing (Spread / OI) | 140.00% / 129.0 |
+| Risk Note |  | convexity_gate: spread 195.3%; OI 35 < 100 |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,12 +3,12 @@ ticker: CEVA
 name: "CEVA, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -70.49
-quant_composite_score: 14.75
+net_score: -85.76
+quant_composite_score: 7.12
 market_cap: 727160214.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "RICH_VOL"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: ad5905f601cbe74a4d40f13fc9b4fd08b4f75839aa46459c6cbe07c39166404f
+wiki_state_hash: ec0d7d799f08e896226a3a7f334a53f0bc6680444d282c3bb918eed8e28a35a4
 ---
 
 # CEVA, Inc. (CEVA)
@@ -32,24 +32,24 @@ wiki_state_hash: ad5905f601cbe74a4d40f13fc9b4fd08b4f75839aa46459c6cbe07c39166404
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -70.49 / 14.75 |
+| Net Score / Quant Composite | -85.76 / 7.12 |
 | Market Cap | $727.2M (Sweet Spot $2B-$80B: No) |
 | Price | 25.49 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.051 / 0.797 |
+| Bull / Bear Edge | 0.118 / 1.210 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 1.2249 / 0.9318 / 1.315 |
-| Primary 0.45d Spread / OI / DTE | 152.69% / 60 / 35 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 107.69% / 15.0 |
-| Risk Note |  | convexity_gate: spread 152.7%; OI 60 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8029 / 0.9289 / 0.864 |
+| Primary 0.45d Spread / OI / DTE | 65.12% / 15 / 32 |
+| 25d Skew Norm / 5d Delta | -0.0021 / 0.0311 |
+| 25d Call Wing (Spread / OI) | 180.00% / 60.0 |
+| 25d Put Wing (Spread / OI) | 85.71% / 15.0 |
+| Risk Note |  | convexity_gate: spread 65.1%; OI 15 < 100 |
 
 ## Catalyst & Constituent ETFs
 

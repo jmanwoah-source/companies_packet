@@ -10,29 +10,28 @@ execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: "NORMAL"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -31.79
-s5_sv_pct: 41.0
+s5_d30: -3.12
+s5_sv_pct: 38.1
 s5_dtc: 2.04
-s5_pc_vol: 1.309
-s5_em_5d_pct: 10.24
-s5_div: 0.092
+s5_pc_vol: 1.28
+s5_em_5d_pct: 9.97
+s5_div: -0.063
 s5_wc_mat: 0.0
-s5_updated: "2026-12-11"
+s5_updated: "2026-12-14"
 tags:
 - pillar/energy_materials
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
+- liquidity/normal
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: a00729770a044f0264f65bc763031d374ccbeafd170b24351bafa4d7b14289bf
+wiki_state_hash: 0224dcf82b12a56a655ac5381da495ede41c50e597965c4101e49b88ecb32c36
 ---
 
 # Vertiv Holdings Co (VRT)
@@ -47,7 +46,7 @@ wiki_state_hash: a00729770a044f0264f65bc763031d374ccbeafd170b24351bafa4d7b14289b
 | Market Cap | $66.34B (Sweet Spot $2B-$80B: Yes) |
 | Price | 172.29 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / OK |
+| Liquidity Tier / Short Wing | NORMAL / OK |
 | Bull / Bear Edge | 0.731 / 0.412 |
 
 ## 45-DTE Options Surface
@@ -55,29 +54,28 @@ wiki_state_hash: a00729770a044f0264f65bc763031d374ccbeafd170b24351bafa4d7b14289b
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6913 / 0.9490 / 0.729 |
-| Primary 0.45d Spread / OI / DTE | 16.70% / 888 / 35 |
-| 25d Skew Norm / 5d Delta | 0.1011 / -0.0707 |
-| 25d Call Wing (Spread / OI) | 16.51% / 1535.0 |
-| 25d Put Wing (Spread / OI) | 18.49% / 6294.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7140 / 0.9474 / 0.754 |
+| Primary 0.45d Spread / OI / DTE | 11.63% / 402 / 32 |
+| 25d Skew Norm / 5d Delta | 0.0849 / -0.0327 |
+| 25d Call Wing (Spread / OI) | 15.38% / 1545.0 |
+| 25d Put Wing (Spread / OI) | 7.12% / 1203.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-14)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ETN]], [[FPS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -31.79 | 41.0% | 2.04 | 1.3088 | 10.24% | 0.0919 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[FPS]]
+| -3.12 | 38.1% | 2.04 | 1.2795 | 9.97% | -0.0629 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $321.05 was 88% above VRT's recorded price of $170.46 (30 analysts)
-- **[medium] `price_sentiment_divergence`:** VRT price down 7.9% with significantly lower volume (0 vs 6.39M average, 0.0x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** VRT sentiment reads bullish (0.11) while the share price fell 7.9% on Dec 9
+- **[medium] `options_skew_extreme`:** VRT 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $321.05 was 86% above VRT's recorded price of $172.29 (30 analysts)
+- **[medium] `options_skew_extreme`:** VRT 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
 <!-- STAGE5_END -->

@@ -3,8 +3,8 @@ ticker: CRSR
 name: "Corsair Gaming, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -40.7
-quant_composite_score: 29.65
+net_score: -48.94
+quant_composite_score: 25.53
 market_cap: 1212696701.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: ce3fa7d3d2b6093c0d54129013439e8457b157d423c21fed2a7a7ac064c177dc
+wiki_state_hash: a0b772292dbe08e21c417eb627d61711d3b0aecb5bb6ee854f3bbb49fd8e7558
 ---
 
 # Corsair Gaming, Inc. (CRSR)
@@ -31,28 +31,28 @@ wiki_state_hash: ce3fa7d3d2b6093c0d54129013439e8457b157d423c21fed2a7a7ac064c177d
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -40.70 / 29.65 |
+| Net Score / Quant Composite | -48.94 / 25.53 |
 | Market Cap | $1.21B (Sweet Spot $2B-$80B: No) |
 | Price | 11.10 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.332 / 0.699 |
+| Bull / Bear Edge | 0.297 / 0.752 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.6479 / 0.6631 / 0.977 |
-| Primary 0.45d Spread / OI / DTE | 109.09% / 21 / 35 |
-| 25d Skew Norm / 5d Delta | -0.0571 / N/A |
-| 25d Call Wing (Spread / OI) | 138.46% / 35.0 |
-| 25d Put Wing (Spread / OI) | 40.00% / 4.0 |
-| Risk Note |  | convexity_gate: spread 109.1%; OI 21 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7491 / 0.6554 / 1.143 |
+| Primary 0.45d Spread / OI / DTE | 47.06% / 1 / 32 |
+| 25d Skew Norm / 5d Delta | 0.0952 / 0.3391 |
+| 25d Call Wing (Spread / OI) | 163.64% / 52.0 |
+| 25d Put Wing (Spread / OI) | 35.29% / 3.0 |
+| Risk Note |  | convexity_gate: spread 47.1%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-11 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

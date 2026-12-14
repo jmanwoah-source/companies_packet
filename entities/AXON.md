@@ -3,34 +3,33 @@ ticker: AXON
 name: "Axon Enterprise, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -49.39
-quant_composite_score: 25.31
+net_score: -44.81
+quant_composite_score: 27.59
 market_cap: 32090998416.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.88
-s5_sv_pct: 66.51
+s5_d30: -14.11
+s5_sv_pct: 62.65
 s5_dtc: 3.43
-s5_pc_vol: 8.05
-s5_em_5d_pct: 8.73
-s5_div: 0.245
+s5_pc_vol: 1.518
+s5_em_5d_pct: 8.25
+s5_div: 0.206
 s5_wc_mat: 0.0
-s5_updated: "2026-12-11"
+s5_updated: "2026-12-14"
 tags:
 - pillar/defense
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/thin_risk
-wiki_state_hash: 2d28759bb6f47b31de5ed61f72782ebf5ddfdfab92d1490b0da3944f0304e07c
+- gate/note_low_liq
+wiki_state_hash: a31ba1c67afaeb0731c94166640d6efefc023c68dfab238c1b01153b2c488b34
 ---
 
 # Axon Enterprise, Inc. (AXON)
@@ -41,23 +40,24 @@ wiki_state_hash: 2d28759bb6f47b31de5ed61f72782ebf5ddfdfab92d1490b0da3944f0304e07
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -49.39 / 25.31 |
+| Net Score / Quant Composite | -44.81 / 27.59 |
 | Market Cap | $32.09B (Sweet Spot $2B-$80B: Yes) |
 | Price | 394.08 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.290 / 0.750 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.340 / 0.750 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.5881 / 0.6054 / 0.971 |
-| Primary 0.45d Spread / OI / DTE | 16.14% / 588 / 35 |
-| 25d Skew Norm / 5d Delta | 0.0434 / -0.0148 |
-| 25d Call Wing (Spread / OI) | 81.69% / 285.0 |
-| 25d Put Wing (Spread / OI) | 66.19% / 133.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.6010 / 0.5903 / 1.018 |
+| Primary 0.45d Spread / OI / DTE | 32.13% / 125 / 32 |
+| 25d Skew Norm / 5d Delta | -0.0233 / -0.0746 |
+| 25d Call Wing (Spread / OI) | 62.43% / 273.0 |
+| 25d Put Wing (Spread / OI) | 47.31% / 585.0 |
+| Risk Note |  | convexity_gate: spread 32.1% |
 
 ## Catalyst & Constituent ETFs
 
@@ -77,16 +77,16 @@ wiki_state_hash: 2d28759bb6f47b31de5ed61f72782ebf5ddfdfab92d1490b0da3944f0304e07
 | Tribunal Summary | A=67 B=53 C=65 fin={'total': 56, 'adjusted': 56, 'data_coverage': 1.0, 'sub_scores': {'revenue_growth_20': 20, 'margin_profile_20': 0, 'balance_sheet_20': 20, 'cash_liquidity_20': 8, 'profitability_20': 8}, 'gap_bands': []} mc=24485998563 kill=10% MODERATE_BULL |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
+## Stage 5: Live Signal Telemetry (2026-12-14)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.88 | 66.51% | 3.43 | 8.0497 | 8.73% | 0.2448 | 0.0 |
+| -14.11 | 62.65% | 3.43 | 1.5177 | 8.25% | 0.2065 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $521.85 was 32% above AXON's recorded price of $394.08 (20 analysts)
+- **[medium] `options_oi_wall_concentration`:** AXON has a large call open-interest wall at the $470 strike for 2027-01-15: 10,232 contracts, 18% of all call open interest. Large walls often act as reference levels into expiry.
 - **[medium] `sentiment_price_divergence`:** AXON sentiment reads bullish (0.24) while the share price fell 6.0% on Dec 10
-- **[medium] `analyst_target_divergence`:** Analyst mean target $527.21 was 36% above AXON's recorded price of $385.31 (19 analysts)
-- **[medium] `options_pc_ratio_extreme`:** AXON put/call volume ratio reached the 97th percentile of its 1-year range (8.05): put activity is unusually heavy relative to this stock's own history.
 <!-- STAGE5_END -->

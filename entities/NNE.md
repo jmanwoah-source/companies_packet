@@ -3,12 +3,12 @@ ticker: NNE
 name: "Nano Nuclear Energy Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 80.76
-quant_composite_score: 90.38
+net_score: 83.67
+quant_composite_score: 91.83
 market_cap: 373549966.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -20,8 +20,8 @@ tags:
 - etf/ura
 - mcap/small
 - tier/neutral
-- gate/note_convexity
-wiki_state_hash: 8e63223e7a28eed211e78d557c19d779479f768b8cbbd19ffb26836b49652dc6
+- gate/note_low_liq
+wiki_state_hash: 4e583437d6e5f2a799ff19c1636a0f30cb7809665b76d62d7e62d97763a17816
 ---
 
 # Nano Nuclear Energy Inc. (NNE)
@@ -32,28 +32,28 @@ wiki_state_hash: 8e63223e7a28eed211e78d557c19d779479f768b8cbbd19ffb26836b49652dc
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 80.76 / 90.38 |
+| Net Score / Quant Composite | 83.67 / 91.83 |
 | Market Cap | $373.5M (Sweet Spot $2B-$80B: No) |
 | Price | 6.92 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.952 / 0.000 |
+| Bull / Bear Edge | 1.028 / 0.000 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 35 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 66.67% / 42.0 |
-| 25d Put Wing (Spread / OI) | 46.15% / 14.0 |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 1.0134 / 0.8979 / 1.129 |
+| Primary 0.45d Spread / OI / DTE | 73.68% / 480 / 32 |
+| 25d Skew Norm / 5d Delta | -0.1674 / -0.2641 |
+| 25d Call Wing (Spread / OI) | 127.27% / 54.0 |
+| 25d Put Wing (Spread / OI) | 90.91% / 14.0 |
+| Risk Note |  | convexity_gate: spread 73.7% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-30 (days: -12, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-11-30 (days: -14, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: URA (0.44%)
 
 ## Adversarial Red Team

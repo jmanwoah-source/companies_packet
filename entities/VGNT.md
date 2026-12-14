@@ -11,7 +11,7 @@ options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 12428f4450d59a45a89873a7d7f83dc76f8ed7d26c921322b0b519983f18f80c
+wiki_state_hash: 9e1f22519d02df9e36f9fe92f02c8a544e458a6492cd0a58be94583461e2c623
 ---
 
 # Versigent PLC (VGNT)
@@ -36,7 +36,7 @@ wiki_state_hash: 12428f4450d59a45a89873a7d7f83dc76f8ed7d26c921322b0b519983f18f80
 | Market Cap | $3.21B (Sweet Spot $2B-$80B: Yes) |
 | Price | 45.31 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.744 / 0.134 |
 
 ## 45-DTE Options Surface
@@ -45,15 +45,15 @@ wiki_state_hash: 12428f4450d59a45a89873a7d7f83dc76f8ed7d26c921322b0b519983f18f80
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 35 |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 94.34% / 211.0 |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 53, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

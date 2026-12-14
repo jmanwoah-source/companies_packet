@@ -3,8 +3,8 @@ ticker: STX
 name: "Seagate Technology Holdings plc"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 82.6
-quant_composite_score: 91.3
+net_score: 81.01
+quant_composite_score: 90.5
 market_cap: 116970511940.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -3.87
-s5_sv_pct: 31.7
+s5_d30: 0.98
+s5_sv_pct: 24.07
 s5_dtc: 1.79
-s5_pc_vol: 1.218
-s5_em_5d_pct: 12.1
-s5_div: 0.233
+s5_pc_vol: 1.18
+s5_em_5d_pct: 11.82
+s5_div: 0.095
 s5_wc_mat: 0.492
-s5_updated: "2026-12-11"
+s5_updated: "2026-12-14"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
@@ -31,8 +31,7 @@ tags:
 - liquidity/thin_risk
 - signal/filing_risk
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 679d30ea7b8eb0610613d4c8b1bf70112cefa5d7d5af2edfc98c87728b09459f
+wiki_state_hash: c6385fdee2e22d012f0e66762b61d0928e032362285454c8581bc7927fe69aa9
 ---
 
 # Seagate Technology Holdings plc (STX)
@@ -43,27 +42,27 @@ wiki_state_hash: 679d30ea7b8eb0610613d4c8b1bf70112cefa5d7d5af2edfc98c87728b09459
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 82.60 / 91.30 |
+| Net Score / Quant Composite | 81.01 / 90.50 |
 | Market Cap | $116.97B (Sweet Spot $2B-$80B: No) |
 | Price | 509.54 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.061 / 0.062 |
+| Bull / Bear Edge | 1.020 / 0.062 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8040 / 1.0261 / 0.783 |
-| Primary 0.45d Spread / OI / DTE | 17.43% / 140 / 35 |
-| 25d Skew Norm / 5d Delta | 0.0437 / -0.0481 |
-| 25d Call Wing (Spread / OI) | 57.06% / 713.0 |
-| 25d Put Wing (Spread / OI) | 31.33% / 163.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7966 / 1.0267 / 0.776 |
+| Primary 0.45d Spread / OI / DTE | 16.39% / 480 / 32 |
+| 25d Skew Norm / 5d Delta | 0.0670 / -0.1571 |
+| 25d Call Wing (Spread / OI) | 37.50% / 238.0 |
+| 25d Put Wing (Spread / OI) | 47.29% / 141.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 46, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -77,17 +76,16 @@ wiki_state_hash: 679d30ea7b8eb0610613d4c8b1bf70112cefa5d7d5af2edfc98c87728b09459
 | Tribunal Summary | Strong momentum (+60% rev growth, record margins) and fortress balance sheet (AltmanZ 14.19) support CALL thesis. However, explicit 10-K warning regarding high customer concentration creates a binary risk if top cloud providers cut capex or shift suppliers, potentially invalidating the growth trajectory within the 30-60 DTE window. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-14)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[SNDK]], [[WDC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -3.87 | 31.7% | 1.79 | 1.218 | 12.1% | 0.2326 | 0.492 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[SNDK]]
+| 0.98 | 24.07% | 1.79 | 1.1798 | 11.82% | 0.0947 | 0.492 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $975.88 was 93% above STX's recorded price of $504.57 (24 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $975.88 was 91% above STX's recorded price of $509.54 (24 analysts)
 - **[medium] `price_sentiment_divergence`:** STX price down 6.2% with significantly lower volume (0 vs 3.95M average, 0.0x), weak move that may not be sustainable
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on STX surged to 86% of volume, well above its 20-day avg of 21%
 

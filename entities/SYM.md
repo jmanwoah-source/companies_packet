@@ -3,8 +3,8 @@ ticker: SYM
 name: "Symbotic Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 82.6
-quant_composite_score: 91.3
+net_score: 84.77
+quant_composite_score: 92.39
 market_cap: 19191377923.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -26.25
-s5_sv_pct: 48.55
+s5_d30: 5.53
+s5_sv_pct: 48.69
 s5_dtc: 6.14
-s5_pc_vol: 3.002
-s5_em_5d_pct: 9.14
-s5_div: 0.053
-s5_wc_mat: null
-s5_updated: "2026-12-11"
+s5_pc_vol: 0.45
+s5_em_5d_pct: 9.07
+s5_div: 0.414
+s5_wc_mat: 0.619
+s5_updated: "2026-12-14"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -30,7 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 99f22a0e7af606ee46c52c5ea3bd6ac60b29e8b1a757e105dfb7a101c7347f1a
+- signal/filing_risk
+wiki_state_hash: a135eb3c556dc4691a0ce34a76fb5511ae29298b047b8b7d6d35c6107ab0d19b
 ---
 
 # Symbotic Inc. (SYM)
@@ -41,28 +42,28 @@ wiki_state_hash: 99f22a0e7af606ee46c52c5ea3bd6ac60b29e8b1a757e105dfb7a101c7347f1
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 82.60 / 91.30 |
+| Net Score / Quant Composite | 84.77 / 92.39 |
 | Market Cap | $19.19B (Sweet Spot $2B-$80B: Yes) |
 | Price | 31.48 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.061 / 0.062 |
+| Bull / Bear Edge | 1.061 / 0.000 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6368 / 0.8070 / 0.789 |
-| Primary 0.45d Spread / OI / DTE | 127.71% / 122 / 35 |
-| 25d Skew Norm / 5d Delta | -0.0308 / 0.3024 |
-| 25d Call Wing (Spread / OI) | 88.00% / 150.0 |
-| 25d Put Wing (Spread / OI) | 96.30% / 609.0 |
-| Risk Note |  | convexity_gate: spread 127.7% |
+| IV 45d / RV 20d / Vol Ratio | 0.6512 / 0.7946 / 0.820 |
+| Primary 0.45d Spread / OI / DTE | 74.63% / 171 / 32 |
+| 25d Skew Norm / 5d Delta | 0.0299 / -0.0106 |
+| 25d Call Wing (Spread / OI) | 42.42% / 362.0 |
+| 25d Put Wing (Spread / OI) | 62.86% / 612.0 |
+| Risk Note |  | convexity_gate: spread 74.6% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 53, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.31%)
 
 ## Adversarial Red Team
@@ -76,16 +77,20 @@ wiki_state_hash: 99f22a0e7af606ee46c52c5ea3bd6ac60b29e8b1a757e105dfb7a101c7347f1
 | Tribunal Summary | Bull trap risk stems from extreme customer concentration. Walmart represents ~31% of total backlog. A churn or delay in this single relationship creates severe downside risk for a long call setup. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-11)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-14)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -26.25 | 48.55% | 6.14 | 3.0019 | 9.14% | 0.0534 | None |
+| 5.53 | 48.69% | 6.14 | 0.4498 | 9.07% | 0.4142 | 0.619 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $56.59 was 77% above SYM's recorded price of $31.97 (16 analysts)
+- **[medium] `volume_spike_anomaly`:** SYM shows unusual volume spike: 8.51M vs 3.20M average (2.7x normal), indicating increased interest or potential news catalyst
+- **[medium] `analyst_target_divergence`:** Analyst mean target $56.59 was 79% above SYM's recorded price of $31.48 (16 analysts)
 - **[medium] `analyst_called_it`:** SYM fell 21.2% over the 5 sessions to Dec 10. Robert Jamieson at Needham cut its price target to $60 on Sep 15, 79 days before the move began. Of the 5 firms that published a price target on SYM in the 90 days before the move, 2 had revised downward, 1 had revised upward and 2 left targets unchanged.
-- **[medium] `price_sentiment_divergence`:** SYM price down 10.2% with significantly lower volume (0 vs 2.80M average, 0.0x), weak move that may not be sustainable
+
+### SEC Item 1A Risk Diff (10-K 2026-11-23, mat=0.619)
+- [MODIFIED] •We have achieved profitability, but we have not always been profitable in the past and we may not be able to sustain or increase our profitability in the future.
+- [MODIFIED] •We depend heavily on our largest customer, and therefore, our success is heavily dependent on its ability to grow its business and its adoption of our systems.
 <!-- STAGE5_END -->
