@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 14.64
-s5_sv_pct: 50.94
+s5_d30: 14.85
+s5_sv_pct: 47.27
 s5_dtc: 3.14
-s5_pc_vol: 0.465
-s5_em_5d_pct: 5.84
+s5_pc_vol: 0.422
+s5_em_5d_pct: 5.78
 s5_div: 0.624
 s5_wc_mat: 0.0
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/defense
 - etf/qtum
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 7d39cff55e891b14c7599a61f54d3ce0c3930e5ed189fb667f5cb69226a70365
+wiki_state_hash: 9820b7000c7ae03f849b2141d8549dd14a3c01a49d9115f80b7bd4f91e59da9b
 ---
 
 # Honeywell Aerospace Inc (HONA)
@@ -56,12 +56,12 @@ wiki_state_hash: 7d39cff55e891b14c7599a61f54d3ce0c3930e5ed189fb667f5cb69226a7036
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.4277 / 0.4538 / 0.943 |
-| Primary 0.45d Spread / OI / DTE | 34.97% / 66 / 32 |
-| 25d Skew Norm / 5d Delta | 0.0414 / -0.1087 |
-| 25d Call Wing (Spread / OI) | 66.67% / 362.0 |
-| 25d Put Wing (Spread / OI) | 81.60% / 223.0 |
-| Risk Note |  | convexity_gate: spread 35.0%; OI 66 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4314 / 0.4533 / 0.952 |
+| Primary 0.45d Spread / OI / DTE | 30.63% / 241 / 31 |
+| 25d Skew Norm / 5d Delta | -0.0466 / -0.1700 |
+| 25d Call Wing (Spread / OI) | 59.05% / 365.0 |
+| 25d Put Wing (Spread / OI) | 52.63% / 228.0 |
+| Risk Note |  | convexity_gate: spread 30.6% |
 
 ## Catalyst & Constituent ETFs
 
@@ -69,13 +69,13 @@ wiki_state_hash: 7d39cff55e891b14c7599a61f54d3ce0c3930e5ed189fb667f5cb69226a7036
 - Constituent ETFs: QTUM (0.56%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
+## Stage 5: Live Signal Telemetry (2026-12-15)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 14.64 | 50.94% | 3.14 | 0.4652 | 5.84% | 0.6238 | 0.0 |
+| 14.85 | 47.27% | 3.14 | 0.422 | 5.78% | 0.6238 | 0.0 |
 
 ### PRO Anomalies
 - **[high] `volume_spike_anomaly`:** HONA shows unusual volume spike: 14.71M vs 3.68M average (4.0x normal), indicating increased interest or potential news catalyst

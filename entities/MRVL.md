@@ -3,26 +3,26 @@ ticker: MRVL
 name: "Marvell Technology, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 1.54
-quant_composite_score: 50.77
+net_score: 6.04
+quant_composite_score: 53.02
 market_cap: 130366589728.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
+liquidity_tier: "NORMAL"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -19.04
-s5_sv_pct: 40.87
+s5_action: "A_PLUS_LONG"
+s5_d30: 38.7
+s5_sv_pct: 30.63
 s5_dtc: 1.28
-s5_pc_vol: 0.477
-s5_em_5d_pct: 10.72
-s5_div: -0.235
+s5_pc_vol: 0.393
+s5_em_5d_pct: 11.07
+s5_div: -0.107
 s5_wc_mat: 0.714
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/semi_subsystems
 - etf/dtcr
@@ -32,10 +32,12 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
-- liquidity/tight
+- liquidity/normal
+- action/a_plus_long
+- signal/early_inst_bull
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 3e79faf30ab2f89be80c93e30cc0eeb434373c3e582c236d3e259fd7628ec5a0
+wiki_state_hash: dbffdb787f263c9b0ad4ae6762d8be1c49b0e3e16243c1a718b1788e3defadb8
 ---
 
 # Marvell Technology, Inc. (MRVL)
@@ -46,42 +48,42 @@ wiki_state_hash: 3e79faf30ab2f89be80c93e30cc0eeb434373c3e582c236d3e259fd7628ec5a
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 1.54 / 50.77 |
+| Net Score / Quant Composite | 6.04 / 53.02 |
 | Market Cap | $130.37B (Sweet Spot $2B-$80B: No) |
 | Price | 148.86 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.543 / 0.530 |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.582 / 0.530 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7928 / 1.0736 / 0.739 |
-| Primary 0.45d Spread / OI / DTE | 7.37% / 3171 / 32 |
-| 25d Skew Norm / 5d Delta | 0.0940 / 0.0032 |
-| 25d Call Wing (Spread / OI) | 8.42% / 4678.0 |
-| 25d Put Wing (Spread / OI) | 9.23% / 6903.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7821 / 1.0614 / 0.737 |
+| Primary 0.45d Spread / OI / DTE | 9.52% / 4626 / 31 |
+| 25d Skew Norm / 5d Delta | 0.0713 / -0.0312 |
+| 25d Call Wing (Spread / OI) | 10.53% / 7810.0 |
+| 25d Put Wing (Spread / OI) | 10.07% / 11642.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: -13, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-01 (days: -14, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: SMH (3.61%), XSD (1.98%), DTCR (1.71%), QTUM (0.82%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-15)
+- **Action:** `A_PLUS_LONG` | **Signal Hubs:** [[HUB_SIGNAL_A_PLUS_LONG]] | [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[CBRS]], [[CRDO]], [[LITE]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -19.04 | 40.87% | 1.28 | 0.477 | 10.72% | -0.2355 | 0.714 |
+| 38.7 | 30.63% | 1.28 | 0.3927 | 11.07% | -0.1067 | 0.714 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $254.33 was 70% above MRVL's recorded price of $148.86 (38 analysts)
-- **[medium] `sentiment_price_divergence`:** MRVL sentiment reads bullish (0.26) while the share price fell 5.7% on Dec 10
-- **[medium] `analyst_reaction`:** After the Dec 1 print (after close), 8 of 34 covering firms moved in the five sessions that followed: 7 lowered their target (Keybanc's John Vinh to $350, Needham's Quinn Bolton to $215, 5 others), 1 published a price target (B of A Securities's Vivek Arya to $180). 26 firms have not published since.
+- **[medium] `politician_buy_cluster`:** 3 members of Congress disclosed purchases of $MRVL in the past 30 days (1 Dem, 2 Reps); trades dated 2026-09-16 to 2026-11-11
+- **[medium] `sentiment_price_divergence`:** MRVL sentiment reads bullish (0.62) while the share price fell 0.9% on Dec 14
+- **[medium] `options_pc_ratio_extreme`:** MRVL put/call volume ratio fell to the 5th percentile of its 1-year range (0.39): call activity is unusually dominant relative to this stock's own history.
 
 ### SEC Item 1A Risk Diff (10-Q 2026-12-01, mat=0.714)
 - [MODIFIED] •risks related to our ability to successfully integrate and to realize anticipated benefits or synergies, on a timely basis or at all, in connection with our past, current, or any future acquisitions,

@@ -3,34 +3,35 @@ ticker: ARXS
 name: "Arxis, Inc. Class A Common Stock"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -11.41
-quant_composite_score: 44.3
+net_score: -12.29
+quant_composite_score: 43.85
 market_cap: 23242441212.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 39.24
+s5_action: "VETO_SQUEEZE"
+s5_d30: 4.01
+s5_sv_pct: 34.56
 s5_dtc: 8.8
-s5_pc_vol: 0.933
-s5_em_5d_pct: 7.84
-s5_div: null
+s5_pc_vol: 2.067
+s5_em_5d_pct: 7.36
+s5_div: 0.542
 s5_wc_mat: 0.027
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/defense
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- signal/sympathy_lag
-wiki_state_hash: c6af7a319b712eb5c76805a1c5720d479804a63f07d76ba75e1e4fc617d79e95
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: 07d5b2c3d5957bb14bb454b640510a4f193551c88a813f6e8bbb61e0b310fec1
 ---
 
 # Arxis, Inc. Class A Common Stock (ARXS)
@@ -41,39 +42,38 @@ wiki_state_hash: c6af7a319b712eb5c76805a1c5720d479804a63f07d76ba75e1e4fc617d79e9
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -11.41 / 44.30 |
+| Net Score / Quant Composite | -12.29 / 43.85 |
 | Market Cap | $23.24B (Sweet Spot $2B-$80B: Yes) |
 | Price | 54.00 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.561 / 0.658 |
+| Bull / Bear Edge | 0.468 / 0.573 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4864 / 0.5825 / 0.835 |
-| Primary 0.45d Spread / OI / DTE | 82.76% / 21 / 32 |
-| 25d Skew Norm / 5d Delta | -0.0524 / N/A |
-| 25d Call Wing (Spread / OI) | 183.10% / 3.0 |
-| 25d Put Wing (Spread / OI) | 83.08% / 27.0 |
-| Risk Note |  | convexity_gate: spread 82.8%; OI 21 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.5892 / 0.5817 / 1.013 |
+| Primary 0.45d Spread / OI / DTE | 103.23% / 21 / 31 |
+| 25d Skew Norm / 5d Delta | -0.1943 / N/A |
+| 25d Call Wing (Spread / OI) | 72.73% / 3.0 |
+| 25d Put Wing (Spread / OI) | 33.33% / 27.0 |
+| Risk Note |  | convexity_gate: spread 103.2%; OI 21 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-15)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[HWM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 39.24% | 8.8 | 0.9333 | 7.84% | None | 0.027 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[HWM]]
+| 4.01 | 34.56% | 8.8 | 2.0667 | 7.36% | 0.5416 | 0.027 |
 
 ### PRO Anomalies
 - **[medium] `insider_sell_signal`:** Insiders at Arxis, Inc. (ARXS) sold $989.0M worth of shares across 8 trades in the past 30 days

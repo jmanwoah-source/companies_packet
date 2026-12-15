@@ -15,21 +15,21 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 6.17
-s5_sv_pct: 42.58
+s5_d30: -8.11
+s5_sv_pct: 58.56
 s5_dtc: 3.44
-s5_pc_vol: 0.494
-s5_em_5d_pct: 13.81
-s5_div: 0.311
+s5_pc_vol: 0.448
+s5_em_5d_pct: 14.98
+s5_div: 0.647
 s5_wc_mat: 0.0
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/energy_materials
 - etf/ura
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: dd8989409a7675ecf78037e01cff8d9ced444ee82353254a9a6f0ae1c3243653
+wiki_state_hash: e407be17ac3819616f846951ac135b124af45464a711c5c072635b49209b15b0
 ---
 
 # NuScale Power Corporation (SMR)
@@ -52,12 +52,12 @@ wiki_state_hash: dd8989409a7675ecf78037e01cff8d9ced444ee82353254a9a6f0ae1c324365
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 1.0551 / 0.9003 / 1.172 |
-| Primary 0.45d Spread / OI / DTE | 30.77% / 1386 / 32 |
+| IV 45d / RV 20d / Vol Ratio | 1.0778 / 0.9122 / 1.182 |
+| Primary 0.45d Spread / OI / DTE | 21.28% / 1410 / 31 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 30.8% |
+| Risk Note |  | convexity_gate: spread 21.3% |
 
 ## Catalyst & Constituent ETFs
 
@@ -65,16 +65,16 @@ wiki_state_hash: dd8989409a7675ecf78037e01cff8d9ced444ee82353254a9a6f0ae1c324365
 - Constituent ETFs: URA (1.37%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
+## Stage 5: Live Signal Telemetry (2026-12-15)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[OKLO]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 6.17 | 42.58% | 3.44 | 0.494 | 13.81% | 0.3107 | 0.0 |
+| -8.11 | 58.56% | 3.44 | 0.4484 | 14.98% | 0.6472 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $7.68 was 180% above SMR's recorded price of $2.74 (16 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $7.68 was 176% above SMR's recorded price of $2.78 (16 analysts)
+- **[medium] `sentiment_price_divergence`:** SMR sentiment reads bearish (-0.54) while the share price rose 1.5% on Dec 14
 - **[medium] `mentions_3std_deviation`:** SMR Mentions is significantly above, 3.1 standard deviations above baseline (current: 33.00, baseline: 12.48)
-- **[medium] `mention_anomaly`:** SMR experiencing significant mention volume spike: 33 mentions (2.6σ above its recent baseline)
 <!-- STAGE5_END -->

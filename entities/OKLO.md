@@ -10,19 +10,19 @@ execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 8.01
-s5_sv_pct: 44.95
+s5_d30: 2.15
+s5_sv_pct: 50.86
 s5_dtc: 4.32
-s5_pc_vol: 0.398
-s5_em_5d_pct: 12.92
-s5_div: 0.004
+s5_pc_vol: 0.234
+s5_em_5d_pct: 12.44
+s5_div: 0.116
 s5_wc_mat: 0.727
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/energy_materials
 - etf/ura
@@ -30,10 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
+- liquidity/normal
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 19fe8e9f6cd3843b3cee44b485755312cee18c2efd6622ee9aa2e236575f37b1
+wiki_state_hash: 09bc9dadeea339c9dbaa7f1eae1b884615704c47245840b421932618dc3d1d5c
 ---
 
 # Oklo Inc. (OKLO)
@@ -48,7 +48,7 @@ wiki_state_hash: 19fe8e9f6cd3843b3cee44b485755312cee18c2efd6622ee9aa2e236575f37b
 | Market Cap | $3.54B (Sweet Spot $2B-$80B: Yes) |
 | Price | 18.13 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.838 / 0.112 |
 
 ## 45-DTE Options Surface
@@ -56,11 +56,11 @@ wiki_state_hash: 19fe8e9f6cd3843b3cee44b485755312cee18c2efd6622ee9aa2e236575f37b
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.9111 / 0.8356 / 1.090 |
-| Primary 0.45d Spread / OI / DTE | 15.27% / 2824 / 32 |
-| 25d Skew Norm / 5d Delta | 0.0311 / -0.0262 |
-| 25d Call Wing (Spread / OI) | 24.52% / 3176.0 |
-| 25d Put Wing (Spread / OI) | 20.47% / 4546.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.9092 / 0.8414 / 1.081 |
+| Primary 0.45d Spread / OI / DTE | 10.20% / 3239 / 31 |
+| 25d Skew Norm / 5d Delta | 0.0462 / -0.0334 |
+| 25d Call Wing (Spread / OI) | 32.84% / 3244.0 |
+| 25d Put Wing (Spread / OI) | 22.22% / 4597.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -78,18 +78,18 @@ wiki_state_hash: 19fe8e9f6cd3843b3cee44b485755312cee18c2efd6622ee9aa2e236575f37b
 | Tribunal Summary | Strong balance sheet (AltmanZ 20.76) and clear path to commercialization (Groves-1 op, fuel control). However, zero revenue history and extreme options skew (99th percentile) suggest high volatility risk for a 30-60 DTE call. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
+## Stage 5: Live Signal Telemetry (2026-12-15)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[SMR]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 8.01 | 44.95% | 4.32 | 0.3978 | 12.92% | 0.0041 | 0.727 |
+| 2.15 | 50.86% | 4.32 | 0.234 | 12.44% | 0.1155 | 0.727 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $48.36 was 166% above OKLO's recorded price of $18.13 (22 analysts)
-- **[medium] `sentiment_price_divergence`:** OKLO sentiment reads bullish (0.08) while the share price fell 6.6% on Dec 10
-- **[high] `options_pc_ratio_extreme`:** OKLO put/call volume ratio reached the 99th percentile of its 1-year range (1.57): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $46.78 was 154% above OKLO's recorded price of $18.41 (23 analysts)
+- **[medium] `sentiment_price_divergence`:** OKLO sentiment reads bearish (-0.36) while the share price rose 1.5% on Dec 14
+- **[medium] `options_pc_ratio_extreme`:** OKLO put/call volume ratio fell to the 3rd percentile of its 1-year range (0.23): call activity is unusually dominant relative to this stock's own history.
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-06, mat=0.727)
 - [MODIFIED] There are numerous factors that affect our business and operating results, many of which are beyond our control. Except as provided below, there are no material changes to the risk factors previously 

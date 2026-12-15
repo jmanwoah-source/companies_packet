@@ -15,21 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -2.68
-s5_sv_pct: 47.66
+s5_d30: 8.03
+s5_sv_pct: 63.69
 s5_dtc: 1.22
-s5_pc_vol: 0.368
-s5_em_5d_pct: 11.62
-s5_div: 0.339
+s5_pc_vol: 0.705
+s5_em_5d_pct: 11.48
+s5_div: 0.184
 s5_wc_mat: null
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: cfd58d0f5aede933c99ea0ea635fe9d4be4f319eb58fddbaf29558b8f21e531b
+wiki_state_hash: ba1250aff8dfee1629294a4b438bcfaf9db4fa9a02ac744586154b95032b638f
 ---
 
 # Silicon Motion Technology Corporation (SIMO)
@@ -52,16 +52,16 @@ wiki_state_hash: cfd58d0f5aede933c99ea0ea635fe9d4be4f319eb58fddbaf29558b8f21e531
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8676 / 1.1509 / 0.754 |
-| Primary 0.45d Spread / OI / DTE | 31.39% / 61 / 32 |
-| 25d Skew Norm / 5d Delta | 0.0188 / -0.1636 |
-| 25d Call Wing (Spread / OI) | 96.59% / 216.0 |
-| 25d Put Wing (Spread / OI) | 47.27% / 26.0 |
-| Risk Note |  | convexity_gate: spread 31.4%; OI 61 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7367 / 1.1391 / 0.647 |
+| Primary 0.45d Spread / OI / DTE | 41.27% / 76 / 31 |
+| 25d Skew Norm / 5d Delta | -0.0136 / -0.0514 |
+| 25d Call Wing (Spread / OI) | 97.01% / 216.0 |
+| 25d Put Wing (Spread / OI) | 77.78% / 36.0 |
+| Risk Note |  | convexity_gate: spread 41.3%; OI 76 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 50, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 49, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -75,16 +75,16 @@ wiki_state_hash: cfd58d0f5aede933c99ea0ea635fe9d4be4f319eb58fddbaf29558b8f21e531
 | Tribunal Summary | Transcript is empty of substance (no Q&A/guidance). Bullish thesis relies on external analyst divergence (+128% target) rather than internal fundamentals. High risk of mean reversion if no catalyst emerges. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
+## Stage 5: Live Signal Telemetry (2026-12-15)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -2.68 | 47.66% | 1.22 | 0.3684 | 11.62% | 0.3394 | None |
+| 8.03 | 63.69% | 1.22 | 0.7054 | 11.48% | 0.1838 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $361.27 was 141% above SIMO's recorded price of $149.35 (11 analysts)
-- **[medium] `price_sentiment_divergence`:** SIMO price down 5.5% with significantly lower volume (463.90K vs 991.37K average, 0.5x), weak move that may not be sustainable
-- **[medium] `volume_drop_anomaly`:** SIMO shows unusual volume drop: 463.90K vs 991.37K average (0.5x normal), indicating decreased interest or consolidation phase
+- **[medium] `analyst_target_divergence`:** Analyst mean target $361.27 was 148% above SIMO's recorded price of $145.41 (11 analysts)
+- **[medium] `sentiment_price_divergence`:** SIMO sentiment reads bullish (1.00) while the share price fell 2.6% on Dec 14
+- **[medium] `price_sentiment_divergence`:** SIMO price down 2.6% with lower than average volume (464.58K vs 832.85K average, 0.6x), weak move that may not be sustainable
 <!-- STAGE5_END -->

@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 4.01
-s5_sv_pct: 44.32
+s5_action: "VETO_SQUEEZE"
+s5_d30: 22.65
+s5_sv_pct: 46.97
 s5_dtc: 4.43
-s5_pc_vol: 0.917
-s5_em_5d_pct: 10.1
+s5_pc_vol: 0.984
+s5_em_5d_pct: 10.45
 s5_div: 0.02
 s5_wc_mat: 0.0
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,8 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 4f5c217c09bf5d2bb7a4136baad1648a9a1d085db00707baff060870f29c3058
+wiki_state_hash: e804d1df36c08072bd8b3f2567854fa9abc4adafdd984a126205a0502d0b0232
 ---
 
 # Diodes Incorporated (DIOD)
@@ -54,29 +56,29 @@ wiki_state_hash: 4f5c217c09bf5d2bb7a4136baad1648a9a1d085db00707baff060870f29c305
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7036 / 1.0157 / 0.693 |
-| Primary 0.45d Spread / OI / DTE | 85.71% / 401 / 32 |
-| 25d Skew Norm / 5d Delta | -0.0026 / -0.1835 |
-| 25d Call Wing (Spread / OI) | 160.44% / 5.0 |
-| 25d Put Wing (Spread / OI) | 68.18% / 0.0 |
-| Risk Note |  | convexity_gate: spread 85.7% |
+| IV 45d / RV 20d / Vol Ratio | 0.7465 / 1.0089 / 0.740 |
+| Primary 0.45d Spread / OI / DTE | 44.90% / 504 / 31 |
+| 25d Skew Norm / 5d Delta | -0.1428 / -0.1635 |
+| 25d Call Wing (Spread / OI) | 129.41% / 9.0 |
+| 25d Put Wing (Spread / OI) | 78.79% / 8.0 |
+| Risk Note |  | convexity_gate: spread 44.9% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 57, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.68%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-15)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[ALGM]], [[LFUS]], [[ON]], [[POWI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 44.32% | 4.43 | 0.9174 | 10.1% | 0.0197 | 0.0 |
+| 22.65 | 46.97% | 4.43 | 0.9844 | 10.45% | 0.0197 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $115.17 was 47% above DIOD's recorded price of $77.87 (6 analysts)
-- **[medium] `price_sentiment_divergence`:** DIOD price down 5.5% with significantly lower volume (0 vs 501.25K average, 0.0x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** DIOD sentiment reads bullish (1.00) while the share price fell 5.5% on Dec 9
+- **[medium] `analyst_target_divergence`:** Analyst mean target $115.17 was 52% above DIOD's recorded price of $75.35 (6 analysts)
+- **[medium] `sentiment_price_divergence`:** DIOD sentiment reads bullish (1.00) while the share price fell 3.2% on Dec 14
+- **[medium] `price_sentiment_divergence`:** DIOD price down 3.2% with significantly lower volume (0 vs 484.87K average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

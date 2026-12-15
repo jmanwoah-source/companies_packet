@@ -16,13 +16,13 @@ pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: 0.0
-s5_sv_pct: 47.7
+s5_sv_pct: 52.03
 s5_dtc: 4.86
-s5_pc_vol: 0.41
-s5_em_5d_pct: 10.17
-s5_div: -0.136
+s5_pc_vol: 0.17
+s5_em_5d_pct: 9.83
+s5_div: -0.097
 s5_wc_mat: 0.0
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,7 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: f1b99560f8ab166386aa984f8c57a69d084afe6265ea82c1d319d633c900a682
+- signal/sympathy_lag
+wiki_state_hash: 9dc87ec535b87e082c7ecefb8a814bf12cba6da507d15340d723efd2940bdf2a
 ---
 
 # Allegro MicroSystems, Inc. (ALGM)
@@ -53,16 +54,16 @@ wiki_state_hash: f1b99560f8ab166386aa984f8c57a69d084afe6265ea82c1d319d633c900a68
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7186 / 0.9711 / 0.740 |
-| Primary 0.45d Spread / OI / DTE | 37.68% / 659 / 32 |
-| 25d Skew Norm / 5d Delta | 0.0099 / -0.0879 |
-| 25d Call Wing (Spread / OI) | 80.00% / 882.0 |
-| 25d Put Wing (Spread / OI) | 76.92% / 125.0 |
-| Risk Note |  | convexity_gate: spread 37.7% |
+| IV 45d / RV 20d / Vol Ratio | 0.7220 / 0.9741 / 0.741 |
+| Primary 0.45d Spread / OI / DTE | 29.51% / 662 / 31 |
+| 25d Skew Norm / 5d Delta | -0.0148 / -0.0214 |
+| 25d Call Wing (Spread / OI) | 35.29% / 882.0 |
+| 25d Put Wing (Spread / OI) | 60.00% / 130.0 |
+| Risk Note |  | convexity_gate: spread 29.5% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.59%)
 
 ## Adversarial Red Team
@@ -78,16 +79,17 @@ wiki_state_hash: f1b99560f8ab166386aa984f8c57a69d084afe6265ea82c1d319d633c900a68
 | Tribunal Summary | A=65 B=52 C=85 fin=67 mc=5253226110 kill=5% MODERATE_BULL |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-15)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[DIOD]], [[MCHP]], [[ON]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 47.7% | 4.86 | 0.4105 | 10.17% | -0.1359 | 0.0 |
+| 0.0 | 52.03% | 4.86 | 0.17 | 9.83% | -0.097 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[DIOD]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $47.64 was 59% above ALGM's recorded price of $29.83 (14 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $47.14 was 66% above ALGM's recorded price of $28.26 (14 analysts)
+- **[medium] `price_sentiment_divergence`:** ALGM price down 5.3% with lower than average volume (1.31M vs 2.40M average, 0.5x), weak move that may not be sustainable
 - **[medium] `sentiment_price_divergence`:** ALGM sentiment reads bullish (0.33) while the share price fell 3.3% on Dec 10
-- **[medium] `price_sentiment_divergence`:** ALGM price down 3.3% with lower than average volume (2.01M vs 2.54M average, 0.8x), weak move that may not be sustainable
 <!-- STAGE5_END -->

@@ -1,7 +1,7 @@
 ---
 list_type: golden
-generated: "2026-12-14 16:42 EST"
-count: 0
+generated: "2026-12-15 16:42 EST"
+count: 1
 tags:
   - hub/tier_list
   - tier/golden
@@ -9,6 +9,8 @@ tags:
 
 # Golden Tier List — Top Call Dislocations
 
-**Generated:** 2026-12-14 16:42 EST · **Tickers:** 0
+**Generated:** 2026-12-15 16:42 EST · **Tickers:** 1
 
-_No tickers currently qualify._
+| # | Ticker | Pillar | Net Score | Quant | Gate | Structure | Liquidity | Short Wing | Sweet Spot | Mcap |
+|---:|---|---|---:|---:|---|---|---|---|---|---|
+| 1 | [[SNDK]] | [[HUB_AI_INFRA]] | 87.20 | 93.60 | APPROVED | DEBIT_SPREAD_45D | NORMAL | OK | No | $97.43B |

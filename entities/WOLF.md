@@ -3,8 +3,8 @@ ticker: WOLF
 name: "Wolfspeed Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -89.42
-quant_composite_score: 5.29
+net_score: -90.85
+quant_composite_score: 4.58
 market_cap: 955364885.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -14,27 +14,26 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
+s5_action: "A_PLUS_LONG"
 s5_d30: 10.88
-s5_sv_pct: 46.39
+s5_sv_pct: 51.53
 s5_dtc: 10.6
-s5_pc_vol: 0.451
-s5_em_5d_pct: 13.68
-s5_div: -0.058
+s5_pc_vol: 1.032
+s5_em_5d_pct: 13.95
+s5_div: -0.214
 s5_wc_mat: 0.751
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
-- signal/retail_crowded
+- action/a_plus_long
+- signal/early_inst_bull
 - signal/filing_risk
 - signal/sympathy_lag
-wiki_state_hash: 3b61e907d9eb84b3f299199489967501d3436f635e20596e3db327dc65915afe
+wiki_state_hash: 23fad537bfa25e9f99d6ae95ba51bfd188771e9c4808d6502652ce012a19f790
 ---
 
 # Wolfspeed Inc. (WOLF)
@@ -45,28 +44,28 @@ wiki_state_hash: 3b61e907d9eb84b3f299199489967501d3436f635e20596e3db327dc65915af
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -89.42 / 5.29 |
+| Net Score / Quant Composite | -90.85 / 4.58 |
 | Market Cap | $955.4M (Sweet Spot $2B-$80B: No) |
 | Price | 17.83 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.025 / 1.251 |
+| Bull / Bear Edge | 0.025 / 1.316 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9887 / 1.1338 / 0.872 |
-| Primary 0.45d Spread / OI / DTE | 23.19% / 630 / 32 |
-| 25d Skew Norm / 5d Delta | 0.0812 / -0.0194 |
-| 25d Call Wing (Spread / OI) | 34.48% / 1140.0 |
-| 25d Put Wing (Spread / OI) | 34.73% / 1685.0 |
-| Risk Note |  | convexity_gate: spread 23.2% |
+| IV 45d / RV 20d / Vol Ratio | 0.9992 / 1.1252 / 0.888 |
+| Primary 0.45d Spread / OI / DTE | 20.25% / 1140 / 31 |
+| 25d Skew Norm / 5d Delta | 0.0940 / 0.0888 |
+| 25d Call Wing (Spread / OI) | 32.56% / 1458.0 |
+| 25d Put Wing (Spread / OI) | 22.42% / 849.0 |
+| Risk Note |  | convexity_gate: spread 20.3% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (0.75%)
 
 ## Adversarial Red Team
@@ -80,17 +79,17 @@ wiki_state_hash: 3b61e907d9eb84b3f299199489967501d3436f635e20596e3db327dc65915af
 | Tribunal Summary | PUT thesis challenged by Ch11 restructuring completion and massive $1.5B government loan commitment. Management cites AI data center demand absorbing capacity. Short squeeze risk elevated (113% short vol). |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-15)
+- **Action:** `A_PLUS_LONG` | **Signal Hubs:** [[HUB_SIGNAL_A_PLUS_LONG]] | [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[NVTS]], [[ON]], [[STM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 10.88 | 46.39% | 10.6 | 0.451 | 13.68% | -0.0581 | 0.751 |
+| 10.88 | 51.53% | 10.6 | 1.0324 | 13.95% | -0.2136 | 0.751 |
 - **Sympathy Lag Alert:** Trailing surging peer(s): [[NVTS]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $24.00 was 34% above WOLF's recorded price of $17.83 (2 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $24.00 was 33% above WOLF's recorded price of $18.04 (2 analysts)
 - **[medium] `price_sentiment_divergence`:** WOLF price down 5.7% with lower than average volume (1.57M vs 2.64M average, 0.6x), weak move that may not be sustainable
 - **[medium] `sentiment_price_divergence`:** WOLF sentiment reads bearish (-1.00) while the share price rose 6.8% on Dec 8
 

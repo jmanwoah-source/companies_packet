@@ -3,8 +3,8 @@ ticker: NRGV
 name: "Energy Vault Holdings, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -80.87
-quant_composite_score: 9.57
+net_score: -77.52
+quant_composite_score: 11.24
 market_cap: 529315724.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 1eedbdb58860b156443eb2bc964e9856ee37f7d6848c263acf128d4170dcf460
+wiki_state_hash: 11ed198c146e0048f5afe08b3977d76f23088d0ae52a5087b01fb5dcc9eff088
 ---
 
 # Energy Vault Holdings, Inc. (NRGV)
@@ -32,24 +32,24 @@ wiki_state_hash: 1eedbdb58860b156443eb2bc964e9856ee37f7d6848c263acf128d4170dcf46
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -80.87 / 9.57 |
+| Net Score / Quant Composite | -77.52 / 11.24 |
 | Market Cap | $529.3M (Sweet Spot $2B-$80B: No) |
 | Price | 2.87 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.053 / 1.008 |
+| Bull / Bear Edge | 0.130 / 1.008 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 1.1210 / 1.0982 / 1.021 |
-| Primary 0.45d Spread / OI / DTE | 80.00% / 33311 / 32 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 66.67% / 9145.0 |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 80.0% |
+| IV 45d / RV 20d / Vol Ratio | 1.1239 / 1.0723 / 1.048 |
+| Primary 0.45d Spread / OI / DTE | 54.55% / 33313 / 31 |
+| 25d Skew Norm / 5d Delta | -0.2541 / -0.1423 |
+| 25d Call Wing (Spread / OI) | 100.00% / 26745.0 |
+| 25d Put Wing (Spread / OI) | 142.86% / 1061.0 |
+| Risk Note |  | convexity_gate: spread 54.5% |
 
 ## Catalyst & Constituent ETFs
 

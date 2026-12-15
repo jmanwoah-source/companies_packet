@@ -3,26 +3,26 @@ ticker: NVTS
 name: "Navitas Semiconductor Corp"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -45.28
-quant_composite_score: 27.36
+net_score: -51.48
+quant_composite_score: 24.26
 market_cap: 1875772395.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 26.52
-s5_sv_pct: 34.11
+s5_d30: 52.77
+s5_sv_pct: 35.66
 s5_dtc: 3.47
-s5_pc_vol: 0.148
-s5_em_5d_pct: 13.47
+s5_pc_vol: 0.191
+s5_em_5d_pct: 13.26
 s5_div: 0.01
 s5_wc_mat: 0.876
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -32,9 +32,10 @@ tags:
 - liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
+- signal/retail_crowded
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 2f9f14db328e840a12e6d4d35534e285895c47e82ba91dd284ed57d2cd6e19c8
+wiki_state_hash: 3c362acabd2570aca1a281aff2621d8654272a1a61205f9584246c76ef7e56da
 ---
 
 # Navitas Semiconductor Corp (NVTS)
@@ -45,23 +46,23 @@ wiki_state_hash: 2f9f14db328e840a12e6d4d35534e285895c47e82ba91dd284ed57d2cd6e19c
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -45.28 / 27.36 |
+| Net Score / Quant Composite | -51.48 / 24.26 |
 | Market Cap | $1.88B (Sweet Spot $2B-$80B: No) |
 | Price | 6.96 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.370 / 0.785 |
+| Liquidity Tier / Short Wing | THIN_RISK / OK |
+| Bull / Bear Edge | 0.301 / 0.785 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9896 / 1.3562 / 0.730 |
-| Primary 0.45d Spread / OI / DTE | 17.32% / 6588 / 32 |
-| 25d Skew Norm / 5d Delta | 0.0077 / -0.0615 |
-| 25d Call Wing (Spread / OI) | 20.69% / 1331.0 |
-| 25d Put Wing (Spread / OI) | 43.48% / 3196.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.9679 / 1.3492 / 0.717 |
+| Primary 0.45d Spread / OI / DTE | 12.90% / 6589 / 31 |
+| 25d Skew Norm / 5d Delta | 0.0518 / N/A |
+| 25d Call Wing (Spread / OI) | 3.39% / 1356.0 |
+| 25d Put Wing (Spread / OI) | 4.08% / 3196.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -69,18 +70,18 @@ wiki_state_hash: 2f9f14db328e840a12e6d4d35534e285895c47e82ba91dd284ed57d2cd6e19c
 - Constituent ETFs: XSD (1.90%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
+## Stage 5: Live Signal Telemetry (2026-12-15)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[POWI]], [[WOLF]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 26.52 | 34.11% | 3.47 | 0.1483 | 13.47% | 0.0099 | 0.876 |
+| 52.77 | 35.66% | 3.47 | 0.191 | 13.26% | 0.0099 | 0.876 |
 
 ### PRO Anomalies
-- **[medium] `options_pc_ratio_extreme`:** NVTS put/call volume ratio fell to the 4th percentile of its 1-year range (0.15): call activity is unusually dominant relative to this stock's own history.
-- **[medium] `analyst_target_divergence`:** Analyst mean target $13.10 was 88% above NVTS's recorded price of $6.96 (7 analysts)
-- **[medium] `options_pc_ratio_extreme`:** NVTS put/call volume ratio fell to the 4th percentile of its 1-year range (0.15): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $13.10 was 96% above NVTS's recorded price of $6.66 (7 analysts)
+- **[medium] `sentiment_price_divergence`:** NVTS sentiment reads bullish (0.50) while the share price fell 4.3% on Dec 14
+- **[medium] `options_skew_extreme`:** NVTS 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-03, mat=0.876)
 - [ADDED] We may experience difficulties integrating Claros, Inc. (“Claros”) and other future acquired businesses into our existing operations, and we may not realize the anticipated benefits of our acquisition

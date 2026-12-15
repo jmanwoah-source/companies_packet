@@ -16,13 +16,13 @@ pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: -36.53
-s5_sv_pct: 49.25
+s5_sv_pct: 53.35
 s5_dtc: 4.03
-s5_pc_vol: 0.13
-s5_em_5d_pct: 4.4
-s5_div: 0.061
+s5_pc_vol: 1.11
+s5_em_5d_pct: 4.26
+s5_div: -0.048
 s5_wc_mat: 0.0
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/defense
 - etf/shld
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: 7b5145ec228e337b7c58b01ffe3199d9c8d8c7c3fc8974ba0c043030835b1ad7
+wiki_state_hash: c1e9e6e8b319450a7494596b3da2a1f841a310b55491701f62f60461e22da1e1
 ---
 
 # Huntington Ingalls Industries, Inc. (HII)
@@ -54,16 +54,16 @@ wiki_state_hash: 7b5145ec228e337b7c58b01ffe3199d9c8d8c7c3fc8974ba0c043030835b1ad
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.3229 / 0.2662 / 1.213 |
-| Primary 0.45d Spread / OI / DTE | 28.86% / 19 / 32 |
-| 25d Skew Norm / 5d Delta | -0.0019 / -0.0377 |
-| 25d Call Wing (Spread / OI) | 75.00% / 9.0 |
-| 25d Put Wing (Spread / OI) | 69.82% / 3.0 |
-| Risk Note |  | convexity_gate: spread 28.9%; OI 19 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3294 / 0.2672 / 1.233 |
+| Primary 0.45d Spread / OI / DTE | 29.38% / 3 / 31 |
+| 25d Skew Norm / 5d Delta | -0.0434 / -0.1797 |
+| 25d Call Wing (Spread / OI) | 97.30% / 16.0 |
+| 25d Put Wing (Spread / OI) | 59.15% / 5.0 |
+| Risk Note |  | convexity_gate: spread 29.4%; OI 3 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (2.02%)
 
 ## Adversarial Red Team
@@ -78,13 +78,13 @@ wiki_state_hash: 7b5145ec228e337b7c58b01ffe3199d9c8d8c7c3fc8974ba0c043030835b1ad
 | Tribunal Summary | Thesis holds. Defense prime with 100% gov revenue is standard. Key risk is political budget cuts, not operational. Q3 results beat, guidance raised, margins improving. AltmanZ 2.94 is safe. Thin short wing is a liquidity risk, not a fundamental kill. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
+## Stage 5: Live Signal Telemetry (2026-12-15)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[GD]], [[LMT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -36.53 | 49.25% | 4.03 | 0.13 | 4.4% | 0.0607 | 0.0 |
+| -36.53 | 53.35% | 4.03 | 1.1099 | 4.26% | -0.048 | 0.0 |
 - **Sympathy Lag Alert:** Trailing surging peer(s): [[LMT]]
 
 ### PRO Anomalies

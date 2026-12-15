@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 5.53
-s5_sv_pct: 33.13
+s5_d30: -4.01
+s5_sv_pct: 40.66
 s5_dtc: 1.02
-s5_pc_vol: 0.139
-s5_em_5d_pct: 9.28
-s5_div: -0.136
+s5_pc_vol: 0.036
+s5_em_5d_pct: 9.55
+s5_div: -0.148
 s5_wc_mat: null
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/semi_subsystems
 - mcap/large
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/thin_risk
-wiki_state_hash: fa8ca859309aaa215965358d128d5bc5ad758203a8193d9f1e04db22d116e261
+wiki_state_hash: d1349a7ef6c5786d0fe6743df0720671555ef9e3bb3b282e0ff3bb50a58e0951
 ---
 
 # ASE Technology Holding Co., Ltd. (ASX)
@@ -53,28 +53,28 @@ wiki_state_hash: fa8ca859309aaa215965358d128d5bc5ad758203a8193d9f1e04db22d116e26
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7211 / 1.1642 / 0.619 |
-| Primary 0.45d Spread / OI / DTE | 17.48% / 1476 / 32 |
-| 25d Skew Norm / 5d Delta | 0.0405 / -0.1255 |
-| 25d Call Wing (Spread / OI) | 32.26% / 1675.0 |
-| 25d Put Wing (Spread / OI) | 24.00% / 3288.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6968 / 1.1689 / 0.596 |
+| Primary 0.45d Spread / OI / DTE | 16.22% / 1540 / 31 |
+| 25d Skew Norm / 5d Delta | -0.0235 / -0.0928 |
+| 25d Call Wing (Spread / OI) | 34.15% / 15595.0 |
+| 25d Put Wing (Spread / OI) | 57.14% / 915.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
+## Stage 5: Live Signal Telemetry (2026-12-15)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[AMKR]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.53 | 33.13% | 1.02 | 0.1386 | 9.28% | -0.1364 | None |
+| -4.01 | 40.66% | 1.02 | 0.0364 | 9.55% | -0.1479 | None |
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $52.99 was 76% above ASX's recorded price of $30.02 (3 analysts)
 - **[medium] `short_interest_spike`:** Short interest in ASX rose 33% to 14.06M shares (~1.0 days to cover)
-- **[medium] `sentiment_price_divergence`:** ASX sentiment reads bullish (1.00) while the share price fell 5.3% on Dec 10
-- **[medium] `analyst_target_divergence`:** Analyst mean target $52.99 was 69% above ASX's recorded price of $31.20 (3 analysts)
+- **[medium] `sentiment_price_divergence`:** ASX sentiment reads bullish (0.50) while the share price fell 3.8% on Dec 14
 <!-- STAGE5_END -->

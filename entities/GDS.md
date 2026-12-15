@@ -3,8 +3,8 @@ ticker: GDS
 name: "GDS Holdings Limited"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -86.72
-quant_composite_score: 6.64
+net_score: -85.27
+quant_composite_score: 7.36
 market_cap: 2475595125.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 4.01
-s5_sv_pct: 44.51
+s5_action: "VETO_SQUEEZE"
+s5_d30: 14.64
+s5_sv_pct: 60.16
 s5_dtc: 3.03
-s5_pc_vol: 2.428
-s5_em_5d_pct: 16.29
+s5_pc_vol: 31.161
+s5_em_5d_pct: 10.65
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/ai_infra
 - etf/dtcr
@@ -30,7 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 4d1d94a1edb61aa49eb5c18466f1f14aa5ecf368d32e05fd413c7f8bf650bce4
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: d6d0836f11cd182f391b3a8c78ead9650df8d890b7a92872350680431739df8d
 ---
 
 # GDS Holdings Limited (GDS)
@@ -41,28 +43,28 @@ wiki_state_hash: 4d1d94a1edb61aa49eb5c18466f1f14aa5ecf368d32e05fd413c7f8bf650bce
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -86.72 / 6.64 |
+| Net Score / Quant Composite | -85.27 / 7.36 |
 | Market Cap | $2.48B (Sweet Spot $2B-$80B: Yes) |
 | Price | 12.70 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.051 / 1.174 |
+| Bull / Bear Edge | 0.103 / 1.179 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7763 / 0.9438 / 0.823 |
-| Primary 0.45d Spread / OI / DTE | 84.21% / 123 / 32 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
+| IV 45d / RV 20d / Vol Ratio | 0.6716 / 0.9436 / 0.712 |
+| Primary 0.45d Spread / OI / DTE | 83.87% / 185 / 31 |
+| 25d Skew Norm / 5d Delta | -0.0896 / 0.0272 |
+| 25d Call Wing (Spread / OI) | 163.64% / 139.0 |
 | 25d Put Wing (Spread / OI) | 120.00% / 382.0 |
-| Risk Note |  | convexity_gate: spread 84.2% |
+| Risk Note |  | convexity_gate: spread 83.9% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-25 (days: -19, tag: CLEAN_WINDOW)
+- Earnings: 2026-11-25 (days: -20, tag: CLEAN_WINDOW)
 - Constituent ETFs: DTCR (2.05%)
 
 ## Adversarial Red Team
@@ -76,16 +78,16 @@ wiki_state_hash: 4d1d94a1edb61aa49eb5c18466f1f14aa5ecf368d32e05fd413c7f8bf650bce
 | Tribunal Summary | GDS shows severe distress (Z=0.45) with no liquidity cushion. CapEx cut reflects caution, not strength. Customer concentration is severe (top 3). Short interest spike (102% vol) confirms bearish sentiment. No evidence of a rebound floor or hidden backlog inflection. PUT thesis remains valid. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-15)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[DLR]], [[EQIX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 44.51% | 3.03 | 2.428 | 16.29% | None | None |
+| 14.64 | 60.16% | 3.03 | 31.1613 | 10.65% | None | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $38.52 was 203% above GDS's recorded price of $12.70 (16 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $38.47 was 207% above GDS's recorded price of $12.50 (16 analysts)
 - **[medium] `short_interest_spike`:** Short interest in GDS rose 32% to 19.22M shares (~3.0 days to cover)
-- **[medium] `price_sentiment_divergence`:** GDS price down 5.1% with significantly lower volume (1.95M vs 4.41M average, 0.4x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** GDS shows unusual volume drop: 1.55M vs 3.77M average (0.4x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

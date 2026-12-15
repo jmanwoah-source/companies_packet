@@ -3,8 +3,8 @@ ticker: AI
 name: "C3.ai, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -68.89
-quant_composite_score: 15.55
+net_score: -63.42
+quant_composite_score: 18.29
 market_cap: 774137399.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 9f601505e40e2bdcfc9826dc78d343c1c2f12bf9701e9e6c9eb774bf60bc8aa9
+wiki_state_hash: 7af66726f487dd7ddc6e85230b642c2aa3bb83ab26277b38abfafea22c96385f
 ---
 
 # C3.ai, Inc. (AI)
@@ -32,28 +32,28 @@ wiki_state_hash: 9f601505e40e2bdcfc9826dc78d343c1c2f12bf9701e9e6c9eb774bf60bc8aa
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -68.89 / 15.55 |
+| Net Score / Quant Composite | -63.42 / 18.29 |
 | Market Cap | $774.1M (Sweet Spot $2B-$80B: No) |
 | Price | 4.98 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.301 / 1.020 |
+| Bull / Bear Edge | 0.336 / 0.973 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8440 / 1.6263 / 0.519 |
-| Primary 0.45d Spread / OI / DTE | 26.67% / 1224 / 32 |
+| IV 45d / RV 20d / Vol Ratio | 0.7363 / 1.6293 / 0.452 |
+| Primary 0.45d Spread / OI / DTE | 29.79% / 1267 / 31 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 26.7% |
+| Risk Note |  | convexity_gate: spread 29.8% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: -12, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-02 (days: -13, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: JEDI (1.81%)
 
 <!-- STAGE5_START -->

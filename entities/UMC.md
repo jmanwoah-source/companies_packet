@@ -14,22 +14,24 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -4.01
-s5_sv_pct: 56.21
+s5_action: "VETO_SQUEEZE"
+s5_d30: 28.18
+s5_sv_pct: 56.75
 s5_dtc: 2.64
-s5_pc_vol: 0.003
-s5_em_5d_pct: 8.52
-s5_div: 0.003
+s5_pc_vol: 1.413
+s5_em_5d_pct: 8.11
+s5_div: -0.019
 s5_wc_mat: null
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/semi_subsystems
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 63cca6e5c2391b84e49751d004afaac1de5f0d0fd756a391b07c8cd0f2e9a6cb
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: b3013f915829032265449d34e7fa85f7008a7941a04047fae4c8bf3e9f8e2597
 ---
 
 # United Microelectronics Corporation (UMC)
@@ -52,29 +54,29 @@ wiki_state_hash: 63cca6e5c2391b84e49751d004afaac1de5f0d0fd756a391b07c8cd0f2e9a6c
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5939 / 0.9529 / 0.623 |
-| Primary 0.45d Spread / OI / DTE | 40.00% / 109 / 32 |
-| 25d Skew Norm / 5d Delta | -0.0232 / -0.2093 |
-| 25d Call Wing (Spread / OI) | 66.67% / 29662.0 |
-| 25d Put Wing (Spread / OI) | 120.00% / 5312.0 |
-| Risk Note |  | convexity_gate: spread 40.0% |
+| IV 45d / RV 20d / Vol Ratio | 0.6326 / 0.9675 / 0.654 |
+| Primary 0.45d Spread / OI / DTE | 22.22% / 2689 / 31 |
+| 25d Skew Norm / 5d Delta | -0.0628 / -0.1702 |
+| 25d Call Wing (Spread / OI) | 54.55% / 29722.0 |
+| 25d Put Wing (Spread / OI) | 120.00% / 5318.0 |
+| Risk Note |  | convexity_gate: spread 22.2% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-15)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[GFS]], [[TSEM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 56.21% | 2.64 | 0.0028 | 8.52% | 0.0026 | None |
+| 28.18 | 56.75% | 2.64 | 1.4134 | 8.11% | -0.0194 | None |
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $16.87 was 35% above UMC's recorded price of $12.41 (5 analysts)
 - **[medium] `short_interest_spike`:** Short interest in UMC rose 33% to 44.61M shares (~2.6 days to cover)
-- **[medium] `analyst_target_divergence`:** Analyst mean target $16.87 was 28% above UMC's recorded price of $13.14 (5 analysts)
-- **[medium] `price_sentiment_divergence`:** UMC price down 4.2% with lower than average volume (11.45M vs 14.89M average, 0.8x), weak move that may not be sustainable
+- **[medium] `sentiment_price_divergence`:** UMC sentiment reads bullish (0.33) while the share price fell 5.6% on Dec 14
 <!-- STAGE5_END -->

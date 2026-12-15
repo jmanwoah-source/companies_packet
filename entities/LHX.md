@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 47.99
-s5_sv_pct: 45.68
+s5_d30: 95.91
+s5_sv_pct: 51.56
 s5_dtc: 3.01
-s5_pc_vol: 0.085
-s5_em_5d_pct: 3.78
-s5_div: -0.167
+s5_pc_vol: 1.77
+s5_em_5d_pct: 3.71
+s5_div: -0.4
 s5_wc_mat: 0.981
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/defense
 - etf/jedi
@@ -35,7 +35,7 @@ tags:
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: d4d1a221176237754cb5977beece7f634f86a50b7e139a5a483054bd2733c31e
+wiki_state_hash: 8d5f81b45d71c0833eca928a6fa6fb955a6f7ca66e603b5ac7dbf61eee1a933c
 ---
 
 # L3Harris Technologies, Inc. (LHX)
@@ -58,29 +58,29 @@ wiki_state_hash: d4d1a221176237754cb5977beece7f634f86a50b7e139a5a483054bd2733c31
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.2866 / 0.2432 / 1.179 |
-| Primary 0.45d Spread / OI / DTE | 26.67% / 238 / 32 |
-| 25d Skew Norm / 5d Delta | 0.0429 / -0.0073 |
-| 25d Call Wing (Spread / OI) | 35.62% / 825.0 |
-| 25d Put Wing (Spread / OI) | 51.85% / 210.0 |
-| Risk Note |  | convexity_gate: spread 26.7% |
+| IV 45d / RV 20d / Vol Ratio | 0.2813 / 0.2432 / 1.157 |
+| Primary 0.45d Spread / OI / DTE | 47.27% / 236 / 31 |
+| 25d Skew Norm / 5d Delta | 0.0224 / -0.0114 |
+| 25d Call Wing (Spread / OI) | 41.67% / 825.0 |
+| 25d Put Wing (Spread / OI) | 33.85% / 211.0 |
+| Risk Note |  | convexity_gate: spread 47.3% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-28 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (4.15%), JEDI (1.04%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
+## Stage 5: Live Signal Telemetry (2026-12-15)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[GD]], [[LDOS]], [[LMT]], [[NOC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 47.99 | 45.68% | 3.01 | 0.0847 | 3.78% | -0.1668 | 0.981 |
+| 95.91 | 51.56% | 3.01 | 1.7696 | 3.71% | -0.4 | 0.981 |
 
 ### PRO Anomalies
-- **[high] `options_pc_ratio_extreme`:** LHX put/call volume ratio fell to the 1st percentile of its 1-year range (0.08): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `options_pc_ratio_extreme`:** LHX put/call volume ratio reached the 97th percentile of its 1-year range (1.77): put activity is unusually heavy relative to this stock's own history.
 - **[high] `options_pc_ratio_extreme`:** LHX put/call volume ratio fell to the 1st percentile of its 1-year range (0.08): call activity is unusually dominant relative to this stock's own history.
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on LHX surged to 60% of volume, well above its 20-day avg of 16%
 

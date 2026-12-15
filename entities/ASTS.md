@@ -14,15 +14,15 @@ liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 29.43
-s5_sv_pct: 53.06
+s5_action: "MONITOR"
+s5_d30: -6.87
+s5_sv_pct: 57.61
 s5_dtc: 3.74
-s5_pc_vol: 0.612
-s5_em_5d_pct: 14.43
-s5_div: 0.12
+s5_pc_vol: 0.594
+s5_em_5d_pct: 14.64
+s5_div: 0.191
 s5_wc_mat: 0.742
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/defense
 - etf/jedi
@@ -31,11 +31,9 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/normal
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: ac95aec1da1bcb00f1e633eb8c4cc89157f5cef92fc13f522af79e3a44282690
+wiki_state_hash: 8e6a4ab40e57a1812d3b24e441b3b191ac03a7d966917d6b236935427b06ec13
 ---
 
 # AST SpaceMobile, Inc. (ASTS)
@@ -58,11 +56,11 @@ wiki_state_hash: ac95aec1da1bcb00f1e633eb8c4cc89157f5cef92fc13f522af79e3a4428269
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 1.0476 / 1.0244 / 1.023 |
-| Primary 0.45d Spread / OI / DTE | 11.45% / 5088 / 32 |
-| 25d Skew Norm / 5d Delta | -0.0221 / -0.0844 |
-| 25d Call Wing (Spread / OI) | 8.33% / 4762.0 |
-| 25d Put Wing (Spread / OI) | 32.64% / 7476.0 |
+| IV 45d / RV 20d / Vol Ratio | 1.0276 / 1.0147 / 1.013 |
+| Primary 0.45d Spread / OI / DTE | 11.65% / 5391 / 31 |
+| 25d Skew Norm / 5d Delta | 0.0084 / -0.0387 |
+| 25d Call Wing (Spread / OI) | 20.86% / 4982.0 |
+| 25d Put Wing (Spread / OI) | 26.99% / 7345.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -70,18 +68,18 @@ wiki_state_hash: ac95aec1da1bcb00f1e633eb8c4cc89157f5cef92fc13f522af79e3a4428269
 - Constituent ETFs: JEDI (2.74%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-15)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[IRDM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 29.43 | 53.06% | 3.74 | 0.6121 | 14.43% | 0.1202 | 0.742 |
+| -6.87 | 57.61% | 3.74 | 0.594 | 14.64% | 0.1908 | 0.742 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $55.68 was 132% above ASTS's recorded price of $23.91 (12 analysts)
-- **[medium] `price_sentiment_divergence`:** ASTS price down 7.4% with lower than average volume (12.29M vs 16.47M average, 0.7x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** ASTS sentiment reads bullish (0.20) while the share price fell 6.3% on Dec 9
+- **[medium] `analyst_target_divergence`:** Analyst mean target $55.68 was 137% above ASTS's recorded price of $23.43 (12 analysts)
+- **[medium] `sentiment_price_divergence`:** ASTS sentiment reads bullish (0.33) while the share price fell 2.0% on Dec 14
+- **[medium] `price_sentiment_divergence`:** ASTS price down 2.0% with significantly lower volume (0 vs 15.05M average, 0.0x), weak move that may not be sustainable
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-09, mat=0.742)
 - [MODIFIED] Item 1A. Risk Factors. For a detailed discussion of the risks and uncertainties related to our business, please refer to the section titled “Risk Factors” in our Annual Report on Form 10-K for the yea

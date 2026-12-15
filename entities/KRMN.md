@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 52.88
+s5_action: "VETO_SQUEEZE"
+s5_d30: 18.64
+s5_sv_pct: 67.77
 s5_dtc: 6.11
-s5_pc_vol: 1.049
-s5_em_5d_pct: 11.55
-s5_div: -0.117
+s5_pc_vol: 0.18
+s5_em_5d_pct: 11.82
+s5_div: -0.133
 s5_wc_mat: 0.0
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/defense
 - etf/shld
@@ -30,7 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: ebcfa3370954c2d83b81b0b8d84594c59398d78de3b65df3fb34b71fad33cebe
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: ff09313028952a67c925fd52017a7cc7b9884bb80ffd650db0d34766a833848e
 ---
 
 # Karman Holdings Inc. (KRMN)
@@ -54,10 +56,10 @@ wiki_state_hash: ebcfa3370954c2d83b81b0b8d84594c59398d78de3b65df3fb34b71fad33ceb
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 32 |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 31 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 106.67% / 161.0 |
-| 25d Put Wing (Spread / OI) | 73.17% / 438.0 |
+| 25d Call Wing (Spread / OI) | 40.00% / 161.0 |
+| 25d Put Wing (Spread / OI) | 57.78% / 418.0 |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
@@ -66,16 +68,16 @@ wiki_state_hash: ebcfa3370954c2d83b81b0b8d84594c59398d78de3b65df3fb34b71fad33ceb
 - Constituent ETFs: SHLD (0.71%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-15)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[KTOS]], [[MRCY]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 52.88% | 6.11 | 1.0488 | 11.55% | -0.1167 | 0.0 |
+| 18.64 | 67.77% | 6.11 | 0.1797 | 11.82% | -0.1327 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `mention_anomaly`:** KRMN experiencing significant mention volume spike: 9 mentions (2.2σ above its recent baseline)
-- **[medium] `analyst_target_divergence`:** Analyst mean target $65.23 was 89% above KRMN's recorded price of $34.37 (13 analysts)
-- **[medium] `mention_anomaly`:** KRMN experiencing significant mention volume spike: 9 mentions (2.3σ above its recent baseline)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $66.00 was 84% above KRMN's recorded price of $35.75 (13 analysts)
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on KRMN surged to 38% of volume, well above its 20-day avg of 24%
+- **[medium] `price_sentiment_divergence`:** KRMN price up 4.0% with significantly lower volume (0 vs 3.00M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

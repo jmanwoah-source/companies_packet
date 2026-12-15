@@ -3,37 +3,37 @@ ticker: ALM
 name: "Almonty Industries Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 36.85
-quant_composite_score: 68.43
+net_score: 44.72
+quant_composite_score: 72.36
 market_cap: 2045779820.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
 s5_d30: 9.54
-s5_sv_pct: 44.0
+s5_sv_pct: 46.37
 s5_dtc: 4.16
-s5_pc_vol: 0.589
-s5_em_5d_pct: 18.97
-s5_div: 0.306
+s5_pc_vol: 0.685
+s5_em_5d_pct: 13.88
+s5_div: 0.327
 s5_wc_mat: null
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/energy_materials
 - etf/remx
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/retail_crowded
-wiki_state_hash: 56d3dc149413ef20d8b3fe3af90c62ab3d9b5dbe29e8be4c91f46b61cbfeb359
+wiki_state_hash: 5f3f9bf51a07a41d9d637d4763a83e113cf438ce0f2e3a47429ad5c01c792c80
 ---
 
 # Almonty Industries Inc. (ALM)
@@ -44,24 +44,24 @@ wiki_state_hash: 56d3dc149413ef20d8b3fe3af90c62ab3d9b5dbe29e8be4c91f46b61cbfeb35
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 36.85 / 68.43 |
+| Net Score / Quant Composite | 44.72 / 72.36 |
 | Market Cap | $2.05B (Sweet Spot $2B-$80B: Yes) |
 | Price | 7.21 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.620 / 0.291 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.744 / 0.335 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 32 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8928 / 1.0672 / 0.837 |
+| Primary 0.45d Spread / OI / DTE | 26.67% / 133 / 31 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 160.00% / 560.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Risk Note |  | convexity_gate: spread 26.7% |
 
 ## Catalyst & Constituent ETFs
 
@@ -69,16 +69,16 @@ wiki_state_hash: 56d3dc149413ef20d8b3fe3af90c62ab3d9b5dbe29e8be4c91f46b61cbfeb35
 - Constituent ETFs: REMX (3.35%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
+## Stage 5: Live Signal Telemetry (2026-12-15)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 9.54 | 44.0% | 4.16 | 0.5893 | 18.97% | 0.306 | None |
+| 9.54 | 46.37% | 4.16 | 0.6846 | 13.88% | 0.3267 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $20.35 was 182% above ALM's recorded price of $7.21 (13 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $20.33 was 172% above ALM's recorded price of $7.47 (13 analysts)
+- **[medium] `price_sentiment_divergence`:** ALM price up 3.6% with lower than average volume (5.36M vs 7.28M average, 0.7x), weak move that may not be sustainable
 - **[high] `volume_spike_anomaly`:** ALM shows unusual volume spike: 33.31M vs 7.58M average (4.4x normal), indicating increased interest or potential news catalyst
-- **[medium] `sentiment_price_divergence`:** ALM sentiment reads bullish (1.00) while the share price fell 6.1% on Dec 10
 <!-- STAGE5_END -->

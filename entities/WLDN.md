@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 95219f87932891978b90ebed465c494b7b066684d3cf81cdde6f598f958c0178
+wiki_state_hash: 6068ea57868d97fdd8e2f1a4af24e35d6ae3a785d7983b880361b2236f8921e2
 ---
 
 # Willdan Group, Inc. (WLDN)
@@ -44,12 +44,12 @@ wiki_state_hash: 95219f87932891978b90ebed465c494b7b066684d3cf81cdde6f598f958c017
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.5017 / 0.4076 / 1.231 |
-| Primary 0.45d Spread / OI / DTE | 137.93% / 54 / 32 |
+| IV 45d / RV 20d / Vol Ratio | 0.5029 / 0.4144 / 1.214 |
+| Primary 0.45d Spread / OI / DTE | 155.56% / 54 / 31 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 150.00% / 6.0 |
-| Risk Note |  | convexity_gate: spread 137.9%; OI 54 < 100 |
+| 25d Put Wing (Spread / OI) | 124.32% / 9.0 |
+| Risk Note |  | convexity_gate: spread 155.6%; OI 54 < 100 |
 
 ## Catalyst & Constituent ETFs
 

@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 5.35
-s5_sv_pct: 55.58
+s5_d30: 5.47
+s5_sv_pct: 52.51
 s5_dtc: 3.15
-s5_pc_vol: 0.646
-s5_em_5d_pct: 11.48
+s5_pc_vol: 1.036
+s5_em_5d_pct: 12.16
 s5_div: -0.537
 s5_wc_mat: 0.722
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,8 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/filing_risk
-- signal/sympathy_lag
-wiki_state_hash: 24694956c321f86cbd5afb1e739c7bac5cdb3b506bc228f4d6a809cf6f4931eb
+wiki_state_hash: bd4bd019abe959a44017f749d5278c046c861f72de8286e2e188b1307da1bd5d
 ---
 
 # SolarEdge Technologies, Inc. (SEDG)
@@ -54,12 +53,12 @@ wiki_state_hash: 24694956c321f86cbd5afb1e739c7bac5cdb3b506bc228f4d6a809cf6f4931e
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.8853 / 0.6847 / 1.293 |
-| Primary 0.45d Spread / OI / DTE | 41.99% / 734 / 32 |
+| IV 45d / RV 20d / Vol Ratio | 0.7938 / 0.6859 / 1.157 |
+| Primary 0.45d Spread / OI / DTE | 73.89% / 733 / 31 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 52.78% / 1039.0 |
+| 25d Call Wing (Spread / OI) | 108.57% / 1095.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 42.0% |
+| Risk Note |  | convexity_gate: spread 73.9% |
 
 ## Catalyst & Constituent ETFs
 
@@ -78,19 +77,18 @@ wiki_state_hash: 24694956c321f86cbd5afb1e739c7bac5cdb3b506bc228f4d6a809cf6f4931e
 | Tribunal Summary | Short squeeze risk exists (20.6% float, 3.5 days to cover) and sentiment divergence, but fundamental fragility (distress, losses, tariffs) overwhelmingly supports PUT thesis over 30-60 DTE. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-15)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ENPH]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.35 | 55.58% | 3.15 | 0.6465 | 11.48% | -0.5374 | 0.722 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[ENPH]]
+| 5.47 | 52.51% | 3.15 | 1.0358 | 12.16% | -0.5374 | 0.722 |
 
 ### PRO Anomalies
-- **[medium] `sentiment_price_divergence`:** SEDG sentiment reads bullish (0.50) while the share price fell 4.1% on Dec 10
-- **[medium] `analyst_target_divergence`:** Analyst mean target $29.17 was 52% above SEDG's recorded price of $19.07 (18 analysts)
-- **[medium] `price_sentiment_divergence`:** SEDG price down 4.1% with lower than average volume (1.65M vs 3.27M average, 0.5x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $29.17 was 56% above SEDG's recorded price of $18.60 (18 analysts)
+- **[medium] `sentiment_price_divergence`:** SEDG sentiment reads bullish (1.00) while the share price fell 2.5% on Dec 14
+- **[medium] `options_oi_wall_concentration`:** SEDG has a large put open-interest wall at the $22.50 strike for 2026-12-18: 10,614 contracts, 15% of all put open interest. Large walls often act as reference levels into expiry.
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-05, mat=0.722)
 - [MODIFIED] In addition to the other information set forth in this report, you should carefully consider the risks set forth below and the risk factors as described in Part I, Item 1A, “Risk Factors”, in our Annu

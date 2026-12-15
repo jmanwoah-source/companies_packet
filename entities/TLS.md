@@ -11,25 +11,25 @@ options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: 0.0
-s5_sv_pct: 42.33
+s5_sv_pct: 54.68
 s5_dtc: 1.64
-s5_pc_vol: 0.023
-s5_em_5d_pct: 10.24
+s5_pc_vol: 2.901
+s5_em_5d_pct: 14.64
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/defense
 - etf/jedi
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 054df232b1220b0c6cb6fb7d74ac6b5a54801c082207ea1b05f83f8b3f6dbae9
+wiki_state_hash: ddb3c9486ed83d5ff4442bbb0bc3c9d1aec821319115e5b81b7608d3f6212e89
 ---
 
 # Telos Corporation (TLS)
@@ -44,7 +44,7 @@ wiki_state_hash: 054df232b1220b0c6cb6fb7d74ac6b5a54801c082207ea1b05f83f8b3f6dbae
 | Market Cap | $736.8M (Sweet Spot $2B-$80B: No) |
 | Price | 10.02 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.700 / 0.300 |
 
 ## 45-DTE Options Surface
@@ -53,9 +53,9 @@ wiki_state_hash: 054df232b1220b0c6cb6fb7d74ac6b5a54801c082207ea1b05f83f8b3f6dbae
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 32 |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 107.69% / 19.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
@@ -65,16 +65,16 @@ wiki_state_hash: 054df232b1220b0c6cb6fb7d74ac6b5a54801c082207ea1b05f83f8b3f6dbae
 - Constituent ETFs: JEDI (1.68%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
+## Stage 5: Live Signal Telemetry (2026-12-15)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CACI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 42.33% | 1.64 | 0.0233 | 10.24% | None | 0.0 |
+| 0.0 | 54.68% | 1.64 | 2.9007 | 14.64% | None | 0.0 |
 
 ### PRO Anomalies
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on TLS surged to 27% of volume, well above its 20-day avg of 12%
 - **[medium] `volume_spike_anomaly`:** TLS shows unusual volume spike: 2.76M vs 1.34M average (2.1x normal), indicating increased interest or potential news catalyst
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on TLS surged to 111% of volume, well above its 20-day avg of 12%
-- **[medium] `price_sentiment_divergence`:** TLS price down 3.2% with lower than average volume (792.34K vs 1.23M average, 0.6x), weak move that may not be sustainable
 <!-- STAGE5_END -->

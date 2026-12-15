@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 37bb5eed797c8e39d5464318932a873c3ab469a4a331678909436561e98801e3
+wiki_state_hash: 684bd927bca70b73600fcb332117396c67109be4407f4f07d3b0d6fdd44cc9ba
 ---
 
 # Science Applications International Corporation (SAIC)
@@ -45,16 +45,16 @@ wiki_state_hash: 37bb5eed797c8e39d5464318932a873c3ab469a4a331678909436561e98801e
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3779 / 0.5174 / 0.730 |
-| Primary 0.45d Spread / OI / DTE | 51.85% / 1 / 32 |
-| 25d Skew Norm / 5d Delta | -0.1641 / -0.2017 |
-| 25d Call Wing (Spread / OI) | 120.00% / 13.0 |
-| 25d Put Wing (Spread / OI) | 169.23% / 5.0 |
-| Risk Note |  | convexity_gate: spread 51.9%; OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3588 / 0.5261 / 0.682 |
+| Primary 0.45d Spread / OI / DTE | 38.66% / 10 / 31 |
+| 25d Skew Norm / 5d Delta | -0.2581 / -0.3388 |
+| 25d Call Wing (Spread / OI) | 153.49% / 5.0 |
+| 25d Put Wing (Spread / OI) | 136.84% / 1.0 |
+| Risk Note |  | convexity_gate: spread 38.7%; OI 10 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: -11, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-03 (days: -12, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: JEDI (1.59%)
 
 ## Adversarial Red Team

@@ -3,33 +3,35 @@ ticker: AEHR
 name: "Aehr Test Systems"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 78.3
-quant_composite_score: 89.15
+net_score: 71.43
+quant_composite_score: 85.71
 market_cap: 1468550741.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: 0.0
-s5_sv_pct: 49.33
+s5_sv_pct: 51.07
 s5_dtc: 2.16
-s5_pc_vol: 0.978
-s5_em_5d_pct: 15.26
-s5_div: 0.09
+s5_pc_vol: 0.342
+s5_em_5d_pct: 15.87
+s5_div: -0.34
 s5_wc_mat: 0.0
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/semi_subsystems
 - mcap/small
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: af4c62c4884f2e4c37fa84c85699158b35ff3f06458ca597954f0cd3a1a6b519
+- signal/sympathy_lag
+wiki_state_hash: b58d0402c5ca7e5e86523fc537d9a76678c2a1c69e2f4c739fffc382ff8fcda3
 ---
 
 # Aehr Test Systems (AEHR)
@@ -40,28 +42,27 @@ wiki_state_hash: af4c62c4884f2e4c37fa84c85699158b35ff3f06458ca597954f0cd3a1a6b51
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 78.30 / 89.15 |
+| Net Score / Quant Composite | 71.43 / 85.71 |
 | Market Cap | $1.47B (Sweet Spot $2B-$80B: No) |
 | Price | 44.78 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.895 / 0.000 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.826 / 0.065 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.1375 / 1.5361 / 0.741 |
-| Primary 0.45d Spread / OI / DTE | 31.88% / 354 / 32 |
-| 25d Skew Norm / 5d Delta | -0.0140 / -0.1507 |
-| 25d Call Wing (Spread / OI) | 51.61% / 748.0 |
-| 25d Put Wing (Spread / OI) | 27.16% / 1417.0 |
-| Risk Note |  | convexity_gate: spread 31.9% |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.1378 / 1.5255 / 0.746 |
+| Primary 0.45d Spread / OI / DTE | 15.69% / 259 / 31 |
+| 25d Skew Norm / 5d Delta | 0.0856 / 0.0795 |
+| 25d Call Wing (Spread / OI) | 37.97% / 405.0 |
+| 25d Put Wing (Spread / OI) | 19.51% / 1421.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-14 (days: 31, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-14 (days: 30, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -75,18 +76,19 @@ wiki_state_hash: af4c62c4884f2e4c37fa84c85699158b35ff3f06458ca597954f0cd3a1a6b51
 | Tribunal Summary | Thesis holds. Record revenue, B2B 1.4, AltmanZ 28.51. Risks: Thin short wing (liquidity), insider selling (EVP), sector cyclicality. No dilution/churn/inventory issues found. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-15)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ACLS]], [[ACMR]], [[COHU]], [[FORM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 49.33% | 2.16 | 0.9779 | 15.26% | 0.0903 | 0.0 |
+| 0.0 | 51.07% | 2.16 | 0.3424 | 15.87% | -0.3401 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ACMR]], [[FORM]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $117.00 was 161% above AEHR's recorded price of $44.78 (5 analysts)
-- **[medium] `price_sentiment_divergence`:** AEHR price down 5.0% with lower than average volume (1.54M vs 2.31M average, 0.7x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** AEHR sentiment reads bullish (0.29) while the share price fell 2.2% on Dec 9
+- **[medium] `analyst_target_divergence`:** Analyst mean target $117.00 was 170% above AEHR's recorded price of $43.27 (5 analysts)
+- **[medium] `options_skew_extreme`:** AEHR 25-delta skew steepened to the 96th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** AEHR price down 3.4% with significantly lower volume (968.23K vs 1.98M average, 0.5x), weak move that may not be sustainable
 
 ### Active Narratives
 - Sandisk Extends Slide as TrendForce Flags Softer NAND Prices, Leaving Shares About 74% Below June Peak *(sent=-0.9)*

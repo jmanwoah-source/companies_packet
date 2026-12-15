@@ -11,7 +11,7 @@ options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: ee0fdcd1e47fc8506716dc139f1ec75f8a2a9f11ec99f65130383f96967d30cf
+wiki_state_hash: 128485e25eaaf9f9b713b589692e358f243c187e7177212c1229cb4d784a21a2
 ---
 
 # Digi International Inc. (DGII)
@@ -37,7 +37,7 @@ wiki_state_hash: ee0fdcd1e47fc8506716dc139f1ec75f8a2a9f11ec99f65130383f96967d30c
 | Market Cap | $2.20B (Sweet Spot $2B-$80B: Yes) |
 | Price | 57.89 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.765 / 0.309 |
 
 ## 45-DTE Options Surface
@@ -45,16 +45,16 @@ wiki_state_hash: ee0fdcd1e47fc8506716dc139f1ec75f8a2a9f11ec99f65130383f96967d30c
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4521 / 0.6657 / 0.679 |
-| Primary 0.45d Spread / OI / DTE | 138.46% / 9 / 32 |
+| IV 45d / RV 20d / Vol Ratio | 0.5790 / 0.6462 / 0.896 |
+| Primary 0.45d Spread / OI / DTE | 192.16% / 0 / 31 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 184.31% / 1.0 |
-| Risk Note |  | convexity_gate: spread 138.5%; OI 9 < 100 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 192.2%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.01%)
 
 <!-- STAGE5_START -->

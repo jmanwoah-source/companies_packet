@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 17fbbb672238e4ed1bc84bdf30db5d931b4fd0a001ed1d617392120f408b273e
+wiki_state_hash: dcb6b75b06aff6ee2200caf86cf8fd750aab473c31a0e60f079b4b1f49ab2d4b
 ---
 
 # BigBear.ai Holdings, Inc. (BBAI)
@@ -45,9 +45,9 @@ wiki_state_hash: 17fbbb672238e4ed1bc84bdf30db5d931b4fd0a001ed1d617392120f408b273
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 31 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 13.33% / 13334.0 |
+| 25d Call Wing (Spread / OI) | 18.18% / 13328.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 

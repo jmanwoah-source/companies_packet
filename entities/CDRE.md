@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 1a7509c5069fd31ce5042a3c25eea0670966ac7dbddca7aaaf3328de8864f1de
+wiki_state_hash: f5f5b7b552105dc95a7b6e115df783b34982059fce8bbdaba7f28e28538b092e
 ---
 
 # Cadre Holdings, Inc. (CDRE)
@@ -44,7 +44,7 @@ wiki_state_hash: 1a7509c5069fd31ce5042a3c25eea0670966ac7dbddca7aaaf3328de8864f1d
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 31 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |

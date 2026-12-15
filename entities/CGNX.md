@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -13.56
-s5_sv_pct: 43.22
+s5_d30: 11.57
+s5_sv_pct: 29.85
 s5_dtc: 3.15
-s5_pc_vol: 0.198
-s5_em_5d_pct: 6.67
+s5_pc_vol: 0.233
+s5_em_5d_pct: 6.6
 s5_div: null
 s5_wc_mat: 0.996
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/filing_risk
-wiki_state_hash: 5eb19b4404fdf3f54b00e3ec03bcc564436ce744545d7eed6b2319012df54cf8
+wiki_state_hash: 96809967523704f78a4b560d763c5c9cfa5d73d65cba1b2ee26b4d59f36918d6
 ---
 
 # Cognex Corporation (CGNX)
@@ -55,15 +55,15 @@ wiki_state_hash: 5eb19b4404fdf3f54b00e3ec03bcc564436ce744545d7eed6b2319012df54cf
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 32 |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 31 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 51.85% / 235.0 |
+| 25d Call Wing (Spread / OI) | 51.85% / 239.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 58, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.09%)
 
 ## Adversarial Red Team
@@ -77,18 +77,18 @@ wiki_state_hash: 5eb19b4404fdf3f54b00e3ec03bcc564436ce744545d7eed6b2319012df54cf
 | Tribunal Summary | Clean CALL setup. Fortress balance sheet (AltmanZ 10.5) and strong fundamentals (Piotroski 7/9) support thesis. No customer concentration, inventory stall, or dilution risks identified in the 10-K excerpt. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
+## Stage 5: Live Signal Telemetry (2026-12-15)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ZBRA]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -13.56 | 43.22% | 3.15 | 0.1975 | 6.67% | None | 0.996 |
+| 11.57 | 29.85% | 3.15 | 0.2326 | 6.6% | None | 0.996 |
 
 ### PRO Anomalies
-- **[medium] `sentiment_price_divergence`:** CGNX sentiment reads bearish (-0.50) while the share price rose 0.9% on Dec 11
-- **[medium] `analyst_target_divergence`:** Analyst mean target $69.80 was 49% above CGNX's recorded price of $46.76 (20 analysts)
-- **[medium] `price_sentiment_divergence`:** CGNX price down 5.1% with lower than average volume (1.54M vs 2.01M average, 0.8x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $68.30 was 49% above CGNX's recorded price of $45.79 (20 analysts)
+- **[medium] `sentiment_price_divergence`:** CGNX sentiment reads bullish (0.67) while the share price fell 2.1% on Dec 14
+- **[medium] `price_sentiment_divergence`:** CGNX price down 2.1% with significantly lower volume (0 vs 1.74M average, 0.0x), weak move that may not be sustainable
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-05, mat=0.996)
 - [MODIFIED] ITEM 1A. RISK FACTORS For a list of factors that could affect the Company’s business, results of operations, and financial condition, see the risk factors discussion provided in Part I—Item 1A of the 

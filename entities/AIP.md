@@ -11,7 +11,7 @@ options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: e087798937332c5e03dd37dc6cd077724cc3831a807a303dcd6b8d4277c20cb3
+wiki_state_hash: c747b5301ea8509ce29686e991fa82fb3e1dbb15442e0ece1a5cde28c6d31e9e
 ---
 
 # Arteris, Inc. (AIP)
@@ -35,7 +35,7 @@ wiki_state_hash: e087798937332c5e03dd37dc6cd077724cc3831a807a303dcd6b8d4277c20cb
 | Market Cap | $897.7M (Sweet Spot $2B-$80B: No) |
 | Price | 18.05 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.326 / 0.742 |
 
 ## 45-DTE Options Surface
@@ -43,16 +43,16 @@ wiki_state_hash: e087798937332c5e03dd37dc6cd077724cc3831a807a303dcd6b8d4277c20cb
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8722 / 1.0928 / 0.798 |
-| Primary 0.45d Spread / OI / DTE | 79.07% / 684 / 32 |
+| IV 45d / RV 20d / Vol Ratio | 0.8515 / 1.0840 / 0.785 |
+| Primary 0.45d Spread / OI / DTE | 53.85% / 694 / 31 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 60.00% / 246.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 79.1% |
+| Risk Note |  | convexity_gate: spread 53.8% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

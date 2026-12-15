@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 96a54a5ca07d182172a1c4481d3a7f52292a13d90f713905bfe5c98f01756cdc
+wiki_state_hash: 0f6c7d3943e9342c309ba64e0ab3f4516294f7c74e1595133c8b5bed4afb3c65
 ---
 
 # Frequency Electronics, Inc. (FEIM)
@@ -44,16 +44,16 @@ wiki_state_hash: 96a54a5ca07d182172a1c4481d3a7f52292a13d90f713905bfe5c98f01756cd
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7946 / 1.2011 / 0.662 |
-| Primary 0.45d Spread / OI / DTE | 54.55% / 146 / 32 |
-| 25d Skew Norm / 5d Delta | -0.0174 / -0.1538 |
-| 25d Call Wing (Spread / OI) | 101.75% / 0.0 |
-| 25d Put Wing (Spread / OI) | 81.38% / 32.0 |
-| Risk Note |  | convexity_gate: spread 54.5% |
+| IV 45d / RV 20d / Vol Ratio | 0.8018 / 1.1832 / 0.678 |
+| Primary 0.45d Spread / OI / DTE | 52.80% / 151 / 31 |
+| 25d Skew Norm / 5d Delta | 0.0010 / -0.1006 |
+| 25d Call Wing (Spread / OI) | 140.23% / 2.0 |
+| 25d Put Wing (Spread / OI) | 95.08% / 32.0 |
+| Risk Note |  | convexity_gate: spread 52.8% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-09 (days: -5, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-09 (days: -6, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: JEDI (3.96%)
 
 <!-- STAGE5_START -->

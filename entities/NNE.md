@@ -3,8 +3,8 @@ ticker: NNE
 name: "Nano Nuclear Energy Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 83.67
-quant_composite_score: 91.83
+net_score: 79.93
+quant_composite_score: 89.97
 market_cap: 373549966.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 4e583437d6e5f2a799ff19c1636a0f30cb7809665b76d62d7e62d97763a17816
+wiki_state_hash: 59ac37a3d158e0b4ee45f57c98d4d392e2a736fa4818441a86cd68e9db806503
 ---
 
 # Nano Nuclear Energy Inc. (NNE)
@@ -32,28 +32,28 @@ wiki_state_hash: 4e583437d6e5f2a799ff19c1636a0f30cb7809665b76d62d7e62d97763a1781
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 83.67 / 91.83 |
+| Net Score / Quant Composite | 79.93 / 89.97 |
 | Market Cap | $373.5M (Sweet Spot $2B-$80B: No) |
 | Price | 6.92 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.028 / 0.000 |
+| Bull / Bear Edge | 0.986 / 0.054 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 1.0134 / 0.8979 / 1.129 |
-| Primary 0.45d Spread / OI / DTE | 73.68% / 480 / 32 |
-| 25d Skew Norm / 5d Delta | -0.1674 / -0.2641 |
-| 25d Call Wing (Spread / OI) | 127.27% / 54.0 |
-| 25d Put Wing (Spread / OI) | 90.91% / 14.0 |
-| Risk Note |  | convexity_gate: spread 73.7% |
+| IV 45d / RV 20d / Vol Ratio | 0.9367 / 0.8995 / 1.041 |
+| Primary 0.45d Spread / OI / DTE | 90.91% / 89 / 31 |
+| 25d Skew Norm / 5d Delta | 0.0481 / 0.0592 |
+| 25d Call Wing (Spread / OI) | 40.00% / 481.0 |
+| 25d Put Wing (Spread / OI) | 105.88% / 16.0 |
+| Risk Note |  | convexity_gate: spread 90.9%; OI 89 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-30 (days: -14, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-11-30 (days: -15, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: URA (0.44%)
 
 ## Adversarial Red Team

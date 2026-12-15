@@ -2,35 +2,36 @@
 ticker: SNDK
 name: "Sandisk Corporation"
 pillar: AI_INFRA
-tier: NEUTRAL
-net_score: 83.37
-quant_composite_score: 91.68
+tier: GOLDEN
+net_score: 87.2
+quant_composite_score: 93.6
 market_cap: 97428380850.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
+liquidity_tier: "NORMAL"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -41.55
-s5_sv_pct: 43.46
+s5_d30: 15.63
+s5_sv_pct: 41.44
 s5_dtc: 1.0
-s5_pc_vol: 0.772
+s5_pc_vol: 0.905
 s5_em_5d_pct: 14.36
-s5_div: 0.004
+s5_div: 0.09
 s5_wc_mat: 0.0
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
-- tier/neutral
+- tier/golden
 - gate/approved
-- liquidity/tight
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: ae82ac77ea7ef9fc4dcdcfa8d380a8f86e4ea988cde4d7e43e9ee5cfeef1d7a5
+- signal/sympathy_lag
+wiki_state_hash: 673c1a0bfb110ae5123add7640c2c6dbaa856fedb891964fede8d11c30f7706e
 ---
 
 # Sandisk Corporation (SNDK)
@@ -40,51 +41,52 @@ wiki_state_hash: ae82ac77ea7ef9fc4dcdcfa8d380a8f86e4ea988cde4d7e43e9ee5cfeef1d7a
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | 83.37 / 91.68 |
+| Tier | GOLDEN |
+| Net Score / Quant Composite | 87.20 / 93.60 |
 | Market Cap | $97.43B (Sweet Spot $2B-$80B: No) |
 | Price | 85.59 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 1.020 / 0.000 |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 1.140 / 0.000 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.0193 / 1.3252 / 0.769 |
-| Primary 0.45d Spread / OI / DTE | 8.00% / 7305 / 32 |
-| 25d Skew Norm / 5d Delta | 0.0674 / -0.0187 |
-| 25d Call Wing (Spread / OI) | 9.23% / 17946.0 |
-| 25d Put Wing (Spread / OI) | 8.33% / 2296.0 |
+| IV 45d / RV 20d / Vol Ratio | 1.0260 / 1.3181 / 0.778 |
+| Primary 0.45d Spread / OI / DTE | 10.96% / 22245 / 31 |
+| 25d Skew Norm / 5d Delta | 0.0937 / -0.0085 |
+| 25d Call Wing (Spread / OI) | 3.39% / 685.0 |
+| 25d Put Wing (Spread / OI) | 4.65% / 18343.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-12-07 / CALL |
-| Triage / Kill Risk / Score Adj | PASS / 30% / +2.0 |
-| 10-K Corpus / Degraded | 9096 chars / No |
-| Primary Risk | Short volume spike (23%) and put/call ratio anomaly (3rd percentile) suggest institutional hedging or short interest despite bullish transcript. Sentiment-price divergence (-10.9% drop) indicates potential trap. |
-| Tribunal Summary | Bullish transcript contradicted by technicals: 23% short volume, extreme call skew, and 10.9% price drop. While fundamentals are strong (AltmanZ 14.43, above guidance), the disconnect suggests a potential liquidity trap or short-squeeze reversal risk rather than organic demand surge. |
+| As-Of / Direction | 2026-12-15 / CALL |
+| Triage / Kill Risk / Score Adj | PASS / 10% / +5.0 |
+| 10-K Corpus / Degraded | 9077 chars / No |
+| Primary Risk | No material red flags found. Strong execution, fortress balance sheet, and positive guidance override minor short-volume noise. |
+| Tribunal Summary | Transcript shows strong execution, margin expansion, and buybacks. No dilution, churn, or WIP issues. Short volume spike is manageable against fortress balance sheet and raised guidance. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-15)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[STX]], [[WDC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -41.55 | 43.46% | 1.0 | 0.7723 | 14.36% | 0.0044 | 0.0 |
+| 15.63 | 41.44% | 1.0 | 0.9052 | 14.36% | 0.0902 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[WDC]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $235.99 was 175% above SNDK's recorded price of $85.59 (24 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $233.28 was 170% above SNDK's recorded price of $86.20 (24 analysts)
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on SNDK surged to 30% of volume, well above its 20-day avg of 16%
 - **[medium] `price_sentiment_divergence`:** SNDK price down 8.6% with lower than average volume (95.88M vs 121.11M average, 0.8x), weak move that may not be sustainable
 

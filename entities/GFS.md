@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.01
-s5_sv_pct: 36.89
+s5_d30: -13.56
+s5_sv_pct: 37.34
 s5_dtc: 2.22
-s5_pc_vol: 0.478
-s5_em_5d_pct: 7.84
-s5_div: -0.022
+s5_pc_vol: 0.064
+s5_em_5d_pct: 8.04
+s5_div: -0.0
 s5_wc_mat: null
-s5_updated: "2026-12-14"
+s5_updated: "2026-12-15"
 tags:
 - pillar/semi_subsystems
 - mcap/large
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/sympathy_lag
-wiki_state_hash: 02e8f8056524f1dfbeda65d1c8d41cd69f80ee5d4231f2caa7561c470a810488
+wiki_state_hash: 3ddc7604285f05a69c81bfbfddce7e6a263fe9715b1261775be390812dd61749
 ---
 
 # GLOBALFOUNDRIES Inc. (GFS)
@@ -54,29 +54,29 @@ wiki_state_hash: 02e8f8056524f1dfbeda65d1c8d41cd69f80ee5d4231f2caa7561c470a81048
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 32 |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 31 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 31.58% / 1130.0 |
+| 25d Call Wing (Spread / OI) | 63.16% / 1168.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 58, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-14)
+## Stage 5: Live Signal Telemetry (2026-12-15)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[INTC]], [[TSEM]], [[UMC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 36.89% | 2.22 | 0.4781 | 7.84% | -0.0219 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[INTC]]
+| -13.56 | 37.34% | 2.22 | 0.0641 | 8.04% | -0.0004 | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[INTC]], [[UMC]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $64.32 was 74% above GFS's recorded price of $36.91 (22 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $64.09 was 79% above GFS's recorded price of $35.77 (22 analysts)
+- **[medium] `price_sentiment_divergence`:** GFS price down 3.1% with lower than average volume (2.50M vs 3.24M average, 0.8x), weak move that may not be sustainable
 - **[medium] `sentiment_price_divergence`:** GFS sentiment reads bullish (0.43) while the share price fell 5.9% on Dec 10
-- **[medium] `price_sentiment_divergence`:** GFS price down 5.9% with lower than average volume (2.22M vs 3.66M average, 0.6x), weak move that may not be sustainable
 <!-- STAGE5_END -->
