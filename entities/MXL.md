@@ -3,38 +3,35 @@ ticker: MXL
 name: "MaxLinear, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -0.78
-quant_composite_score: 49.61
+net_score: 9.61
+quant_composite_score: 54.81
 market_cap: 3967600000.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 22.65
-s5_sv_pct: 46.98
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 57.01
 s5_dtc: 2.21
-s5_pc_vol: 104.138
-s5_em_5d_pct: 14.16
-s5_div: -0.337
+s5_pc_vol: 0.947
+s5_em_5d_pct: 13.54
+s5_div: -0.227
 s5_wc_mat: 0.0
-s5_updated: "2026-12-15"
+s5_updated: "2026-12-16"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/tight
-- action/veto_squeeze
-- signal/squeeze_veto
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: c22176bc7e36049df205eb232491af60e79719b2aadabda0133df94c18d21934
+wiki_state_hash: c7dcd27ee58387e8fd31cbf235a196ab2b9bbda0a0e6aad143c804d2a3232b8c
 ---
 
 # MaxLinear, Inc. (MXL)
@@ -45,40 +42,41 @@ wiki_state_hash: c22176bc7e36049df205eb232491af60e79719b2aadabda0133df94c18d2193
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -0.78 / 49.61 |
+| Net Score / Quant Composite | 9.61 / 54.81 |
 | Market Cap | $3.97B (Sweet Spot $2B-$80B: Yes) |
 | Price | 43.60 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.502 / 0.509 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.591 / 0.509 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9865 / 1.3474 / 0.732 |
-| Primary 0.45d Spread / OI / DTE | 7.23% / 159 / 31 |
-| 25d Skew Norm / 5d Delta | 0.0649 / -0.0487 |
-| 25d Call Wing (Spread / OI) | 44.07% / 814.0 |
-| 25d Put Wing (Spread / OI) | 39.13% / 128.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 1.0190 / 1.3324 / 0.765 |
+| Primary 0.45d Spread / OI / DTE | 44.90% / 114 / 30 |
+| 25d Skew Norm / 5d Delta | 0.1158 / -0.0919 |
+| 25d Call Wing (Spread / OI) | 75.86% / 301.0 |
+| 25d Put Wing (Spread / OI) | 61.39% / 148.0 |
+| Risk Note |  | convexity_gate: spread 44.9% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (1.90%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-15)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-16)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CRDO]], [[MTSI]], [[SMTC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 22.65 | 46.98% | 2.21 | 104.1383 | 14.16% | -0.3371 | 0.0 |
+| 0.0 | 57.01% | 2.21 | 0.9473 | 13.54% | -0.2268 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $90.91 was 113% above MXL's recorded price of $42.60 (11 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $90.91 was 111% above MXL's recorded price of $43.07 (11 analysts)
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on MXL surged to 24% of volume, well above its 20-day avg of 15%
 - **[medium] `sentiment_price_divergence`:** MXL sentiment reads bullish (0.50) while the share price fell 2.3% on Dec 14
-- **[high] `options_pc_ratio_extreme`:** MXL put/call volume ratio reached the 100th percentile of its 1-year range (104.14): put activity is unusually heavy relative to this stock's own history.
 <!-- STAGE5_END -->

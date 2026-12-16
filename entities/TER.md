@@ -3,8 +3,8 @@ ticker: TER
 name: "Teradyne, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 71.71
-quant_composite_score: 85.85
+net_score: 75.51
+quant_composite_score: 87.76
 market_cap: 35248341250.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 31.38
-s5_sv_pct: 53.26
+s5_d30: 23.54
+s5_sv_pct: 58.22
 s5_dtc: 2.23
-s5_pc_vol: 0.583
-s5_em_5d_pct: 11.27
-s5_div: 0.024
+s5_pc_vol: 1.026
+s5_em_5d_pct: 11.2
+s5_div: 0.05
 s5_wc_mat: 0.0
-s5_updated: "2026-12-15"
+s5_updated: "2026-12-16"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -36,7 +36,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 4edfae89c7ae357695d25590b5fa9f7e9225e3e3aabf38097459611795d07804
+wiki_state_hash: 501be74cb149c8ca5c75997d3e465769d4cb7cd5224b545d3ec8fa36754cbda2
 ---
 
 # Teradyne, Inc. (TER)
@@ -47,27 +47,27 @@ wiki_state_hash: 4edfae89c7ae357695d25590b5fa9f7e9225e3e3aabf38097459611795d0780
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 71.71 / 85.85 |
+| Net Score / Quant Composite | 75.51 / 87.76 |
 | Market Cap | $35.25B (Sweet Spot $2B-$80B: Yes) |
 | Price | 225.77 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.809 / 0.042 |
+| Bull / Bear Edge | 0.901 / 0.064 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8209 / 1.0115 / 0.812 |
-| Primary 0.45d Spread / OI / DTE | 13.08% / 257 / 31 |
-| 25d Skew Norm / 5d Delta | -0.0097 / -0.0777 |
-| 25d Call Wing (Spread / OI) | 49.01% / 141.0 |
-| 25d Put Wing (Spread / OI) | 38.99% / 196.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8207 / 0.9802 / 0.837 |
+| Primary 0.45d Spread / OI / DTE | 17.33% / 184 / 30 |
+| 25d Skew Norm / 5d Delta | 0.0554 / -0.1201 |
+| 25d Call Wing (Spread / OI) | 75.68% / 431.0 |
+| 25d Put Wing (Spread / OI) | 68.09% / 386.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.09%), SMH (0.97%), QTUM (0.86%)
 
 ## Adversarial Red Team
@@ -81,16 +81,16 @@ wiki_state_hash: 4edfae89c7ae357695d25590b5fa9f7e9225e3e3aabf38097459611795d0780
 | Tribunal Summary | Strong AI-driven growth (70% YoY) and >60% AI revenue mix support bullish thesis. Customer concentration is acknowledged but stable. Inventory build is balanced (50/50). No dilution or churn risks identified in transcript or 10-K. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-15)
+## Stage 5: Live Signal Telemetry (2026-12-16)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[COHU]], [[FORM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 31.38 | 53.26% | 2.23 | 0.5834 | 11.27% | 0.0243 | 0.0 |
+| 23.54 | 58.22% | 2.23 | 1.0259 | 11.2% | 0.0498 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $383.06 was 74% above TER's recorded price of $220.03 (16 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $383.06 was 75% above TER's recorded price of $217.92 (16 analysts)
 - **[medium] `sentiment_price_divergence`:** TER sentiment reads bullish (0.38) while the share price fell 2.5% on Dec 14
 - **[medium] `price_sentiment_divergence`:** TER price down 2.5% with significantly lower volume (0 vs 3.23M average, 0.0x), weak move that may not be sustainable
 

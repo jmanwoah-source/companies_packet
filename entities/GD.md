@@ -3,26 +3,26 @@ ticker: GD
 name: "General Dynamics Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 64.59
-quant_composite_score: 82.3
+net_score: 69.57
+quant_composite_score: 84.78
 market_cap: 100588181760.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "RICH_VOL"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -13.56
-s5_sv_pct: 46.93
+s5_d30: -8.24
+s5_sv_pct: 55.13
 s5_dtc: 2.55
-s5_pc_vol: 0.281
+s5_pc_vol: 1.949
 s5_em_5d_pct: 3.16
-s5_div: -0.321
+s5_div: 0.028
 s5_wc_mat: 0.0
-s5_updated: "2026-12-15"
+s5_updated: "2026-12-16"
 tags:
 - pillar/defense
 - etf/jedi
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: fc0b4e3ace9fee0e145868bb79fab6c89d46e20a0ee1783b35072488f771ac79
+wiki_state_hash: 363e2f2e759a2f30e21807623d95c7623f211f64b66d94b8bb681ba69c650350
 ---
 
 # General Dynamics Corporation (GD)
@@ -42,28 +42,28 @@ wiki_state_hash: fc0b4e3ace9fee0e145868bb79fab6c89d46e20a0ee1783b35072488f771ac7
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 64.59 / 82.30 |
+| Net Score / Quant Composite | 69.57 / 84.78 |
 | Market Cap | $100.59B (Sweet Spot $2B-$80B: No) |
 | Price | 372.24 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.693 / 0.040 |
+| Bull / Bear Edge | 0.895 / 0.165 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.2343 / 0.1968 / 1.190 |
-| Primary 0.45d Spread / OI / DTE | 29.73% / 92 / 31 |
-| 25d Skew Norm / 5d Delta | 0.0030 / 0.0132 |
-| 25d Call Wing (Spread / OI) | 37.97% / 314.0 |
-| 25d Put Wing (Spread / OI) | 27.85% / 906.0 |
-| Risk Note |  | convexity_gate: spread 29.7%; OI 92 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.2124 / 0.2144 / 0.991 |
+| Primary 0.45d Spread / OI / DTE | 36.26% / 315 / 30 |
+| 25d Skew Norm / 5d Delta | 0.2001 / 0.1589 |
+| 25d Call Wing (Spread / OI) | 49.41% / 319.0 |
+| 25d Put Wing (Spread / OI) | 34.15% / 285.0 |
+| Risk Note |  | convexity_gate: spread 36.3% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (7.70%), JEDI (0.72%)
 
 ## Adversarial Red Team
@@ -77,19 +77,19 @@ wiki_state_hash: fc0b4e3ace9fee0e145868bb79fab6c89d46e20a0ee1783b35072488f771ac7
 | Tribunal Summary | Despite strong Q3 earnings beat and raised guidance, the setup faces severe risk from extreme short volume (149% of avg) and put/call ratio at 1st percentile (0.10). This indicates a crowded long trade susceptible to sharp reversal, contradicting the bullish call thesis. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-15)
+## Stage 5: Live Signal Telemetry (2026-12-16)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[HII]], [[LHX]], [[LMT]], [[NOC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -13.56 | 46.93% | 2.55 | 0.2814 | 3.16% | -0.3208 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[LHX]], [[LMT]]
+| -8.24 | 55.13% | 2.55 | 1.9489 | 3.16% | 0.0277 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[LHX]]
 
 ### PRO Anomalies
+- **[medium] `price_sentiment_divergence`:** GD price down 2.5% with significantly lower volume (0 vs 955.33K average, 0.0x), weak move that may not be sustainable
 - **[medium] `sentiment_price_divergence`:** GD sentiment reads bullish (0.86) while the share price fell 0.6% on Dec 10
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on GD surged to 149% of volume, well above its 20-day avg of 17%
-- **[high] `options_pc_ratio_extreme`:** GD put/call volume ratio fell to the 1st percentile of its 1-year range (0.10): call activity is unusually dominant relative to this stock's own history.
 
 ### Active Narratives
 - General Dynamics Posts Q2 Earnings Beat, Revenue Increase *(sent=0.3888888888888889)*

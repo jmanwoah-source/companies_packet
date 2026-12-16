@@ -3,26 +3,26 @@ ticker: UEC
 name: "Uranium Energy Corp."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -54.0
-quant_composite_score: 23.0
+net_score: -44.61
+quant_composite_score: 27.7
 market_cap: 2557218600.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "OK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 22.65
-s5_sv_pct: 44.88
+s5_action: "MONITOR"
+s5_d30: 8.75
+s5_sv_pct: 48.72
 s5_dtc: 6.78
-s5_pc_vol: 0.302
-s5_em_5d_pct: 10.79
-s5_div: -0.004
+s5_pc_vol: 0.652
+s5_em_5d_pct: 10.72
+s5_div: -0.023
 s5_wc_mat: 0.0
-s5_updated: "2026-12-15"
+s5_updated: "2026-12-16"
 tags:
 - pillar/energy_materials
 - etf/ura
@@ -30,10 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 712f7578922d2c8e2128c41c6c695ebc58ab08bbe1a923f36485d13a5495b8d9
+wiki_state_hash: 073bf7097a5378cfb8c4ecfdfb752dab04935b793214970a7cc5e65e9f0de4df
 ---
 
 # Uranium Energy Corp. (UEC)
@@ -44,12 +42,12 @@ wiki_state_hash: 712f7578922d2c8e2128c41c6c695ebc58ab08bbe1a923f36485d13a5495b8d
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -54.00 / 23.00 |
+| Net Score / Quant Composite | -44.61 / 27.70 |
 | Market Cap | $2.56B (Sweet Spot $2B-$80B: Yes) |
 | Price | 5.16 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / OK |
-| Bull / Bear Edge | 0.248 / 0.761 |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.297 / 0.705 |
 
 ## 45-DTE Options Surface
 
@@ -57,28 +55,28 @@ wiki_state_hash: 712f7578922d2c8e2128c41c6c695ebc58ab08bbe1a923f36485d13a5495b8d
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 31 |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 30 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 16.22% / 1878.0 |
+| 25d Call Wing (Spread / OI) | 63.64% / 1963.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: -5, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-10 (days: -6, tag: CLEAN_WINDOW)
 - Constituent ETFs: URA (3.45%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-15)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-16)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 22.65 | 44.88% | 6.78 | 0.3016 | 10.79% | -0.0041 | 0.0 |
+| 8.75 | 48.72% | 6.78 | 0.6521 | 10.72% | -0.0228 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $13.60 was 153% above UEC's recorded price of $5.37 (11 analysts)
-- **[medium] `price_sentiment_divergence`:** UEC price up 4.1% with significantly lower volume (0 vs 13.07M average, 0.0x), weak move that may not be sustainable
-- **[medium] `insider_cluster_buy`:** UEC: 3 insiders, including 3 officers, reported $252,255 in purchases from 2026-12-11 to 2026-12-11.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $13.14 was 154% above UEC's recorded price of $5.17 (11 analysts)
+- **[medium] `options_skew_extreme`:** UEC 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** UEC price down 3.7% with lower than average volume (9.31M vs 13.00M average, 0.7x), weak move that may not be sustainable
 <!-- STAGE5_END -->

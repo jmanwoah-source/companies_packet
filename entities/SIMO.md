@@ -3,8 +3,8 @@ ticker: SIMO
 name: "Silicon Motion Technology Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 67.62
-quant_composite_score: 83.81
+net_score: 59.05
+quant_composite_score: 79.53
 market_cap: 5011487490.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -16,20 +16,20 @@ pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: 8.03
-s5_sv_pct: 63.69
+s5_sv_pct: 44.4
 s5_dtc: 1.22
-s5_pc_vol: 0.705
-s5_em_5d_pct: 11.48
+s5_pc_vol: 1.413
+s5_em_5d_pct: 11.62
 s5_div: 0.184
 s5_wc_mat: null
-s5_updated: "2026-12-15"
+s5_updated: "2026-12-16"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: ba1250aff8dfee1629294a4b438bcfaf9db4fa9a02ac744586154b95032b638f
+wiki_state_hash: 1958ffb5814dd19693fc3cb83a83047cff339a7806bd06f386c8d4ceeca37f08
 ---
 
 # Silicon Motion Technology Corporation (SIMO)
@@ -40,28 +40,28 @@ wiki_state_hash: ba1250aff8dfee1629294a4b438bcfaf9db4fa9a02ac744586154b95032b638
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 67.62 / 83.81 |
+| Net Score / Quant Composite | 59.05 / 79.53 |
 | Market Cap | $5.01B (Sweet Spot $2B-$80B: Yes) |
 | Price | 149.35 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.784 / 0.085 |
+| Bull / Bear Edge | 0.799 / 0.223 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7367 / 1.1391 / 0.647 |
-| Primary 0.45d Spread / OI / DTE | 41.27% / 76 / 31 |
-| 25d Skew Norm / 5d Delta | -0.0136 / -0.0514 |
-| 25d Call Wing (Spread / OI) | 97.01% / 216.0 |
-| 25d Put Wing (Spread / OI) | 77.78% / 36.0 |
-| Risk Note |  | convexity_gate: spread 41.3%; OI 76 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7563 / 1.1140 / 0.679 |
+| Primary 0.45d Spread / OI / DTE | 40.00% / 96 / 30 |
+| 25d Skew Norm / 5d Delta | 0.1681 / 0.1715 |
+| 25d Call Wing (Spread / OI) | 53.33% / 12.0 |
+| 25d Put Wing (Spread / OI) | 30.77% / 73.0 |
+| Risk Note |  | convexity_gate: spread 40.0%; OI 96 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 49, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 48, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -75,16 +75,16 @@ wiki_state_hash: ba1250aff8dfee1629294a4b438bcfaf9db4fa9a02ac744586154b95032b638
 | Tribunal Summary | Transcript is empty of substance (no Q&A/guidance). Bullish thesis relies on external analyst divergence (+128% target) rather than internal fundamentals. High risk of mean reversion if no catalyst emerges. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-15)
+## Stage 5: Live Signal Telemetry (2026-12-16)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 8.03 | 63.69% | 1.22 | 0.7054 | 11.48% | 0.1838 | None |
+| 8.03 | 44.4% | 1.22 | 1.4131 | 11.62% | 0.1838 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $361.27 was 148% above SIMO's recorded price of $145.41 (11 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $361.27 was 153% above SIMO's recorded price of $142.69 (11 analysts)
 - **[medium] `sentiment_price_divergence`:** SIMO sentiment reads bullish (1.00) while the share price fell 2.6% on Dec 14
 - **[medium] `price_sentiment_divergence`:** SIMO price down 2.6% with lower than average volume (464.58K vs 832.85K average, 0.6x), weak move that may not be sustainable
 <!-- STAGE5_END -->

@@ -3,8 +3,8 @@ ticker: BKSY
 name: "BlackSky Technology Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -61.54
-quant_composite_score: 19.23
+net_score: -64.38
+quant_composite_score: 17.81
 market_cap: 678178182.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -22,7 +22,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 9b13db9c0ab1a9b20d5b0b2dd0bb85f9b2ca0cdf222aa024a7fad6838bf0409e
+wiki_state_hash: a3780e89da2fe6b3e9fdb74414990e63fa779e23d09037f916833e90df2e3002
 ---
 
 # BlackSky Technology Inc. (BKSY)
@@ -33,24 +33,24 @@ wiki_state_hash: 9b13db9c0ab1a9b20d5b0b2dd0bb85f9b2ca0cdf222aa024a7fad6838bf0409
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -61.54 / 19.23 |
+| Net Score / Quant Composite | -64.38 / 17.81 |
 | Market Cap | $678.2M (Sweet Spot $2B-$80B: No) |
 | Price | 16.50 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.215 / 0.825 |
+| Bull / Bear Edge | 0.175 / 0.825 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.9539 / 0.9592 / 0.995 |
-| Primary 0.45d Spread / OI / DTE | 26.67% / 528 / 31 |
-| 25d Skew Norm / 5d Delta | -0.1258 / -0.0081 |
-| 25d Call Wing (Spread / OI) | 72.73% / 180.0 |
-| 25d Put Wing (Spread / OI) | 100.00% / 51.0 |
-| Risk Note |  | convexity_gate: spread 26.7% |
+| IV 45d / RV 20d / Vol Ratio | 0.8944 / 0.9599 / 0.932 |
+| Primary 0.45d Spread / OI / DTE | 28.57% / 530 / 30 |
+| 25d Skew Norm / 5d Delta | 0.0809 / 0.0196 |
+| 25d Call Wing (Spread / OI) | 35.29% / 179.0 |
+| 25d Put Wing (Spread / OI) | 120.00% / 362.0 |
+| Risk Note |  | convexity_gate: spread 28.6% |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,36 +3,35 @@ ticker: AAOI
 name: "Applied Optoelectronics, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 17.87
-quant_composite_score: 58.94
+net_score: 28.11
+quant_composite_score: 64.05
 market_cap: 3176066793.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "TIGHT"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 12.68
-s5_sv_pct: 23.35
+s5_d30: 24.32
+s5_sv_pct: 26.04
 s5_dtc: 1.47
-s5_pc_vol: 0.576
-s5_em_5d_pct: 15.26
-s5_div: 0.271
+s5_pc_vol: 0.742
+s5_em_5d_pct: 15.6
+s5_div: 0.23
 s5_wc_mat: 0.0
-s5_updated: "2026-12-15"
+s5_updated: "2026-12-16"
 tags:
 - pillar/ai_infra
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/normal
+- liquidity/tight
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: c5c6803bda003f4900d02b2b2f933b44005c6dd037711f676ec610a9b1198fcf
+wiki_state_hash: a0f2e689feb9e4b15726a11e05b70460bcf5037c49bd0137716fd6f52bcd9007
 ---
 
 # Applied Optoelectronics, Inc. (AAOI)
@@ -43,23 +42,23 @@ wiki_state_hash: c5c6803bda003f4900d02b2b2f933b44005c6dd037711f676ec610a9b1198fc
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 17.87 / 58.94 |
+| Net Score / Quant Composite | 28.11 / 64.05 |
 | Market Cap | $3.18B (Sweet Spot $2B-$80B: Yes) |
 | Price | 34.99 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.684 / 0.530 |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.655 / 0.410 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.1338 / 1.2603 / 0.900 |
-| Primary 0.45d Spread / OI / DTE | 10.17% / 596 / 31 |
-| 25d Skew Norm / 5d Delta | 0.0709 / 0.0269 |
-| 25d Call Wing (Spread / OI) | 24.00% / 262.0 |
-| 25d Put Wing (Spread / OI) | 10.91% / 3218.0 |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 1.1313 / 1.2276 / 0.922 |
+| Primary 0.45d Spread / OI / DTE | 5.56% / 594 / 30 |
+| 25d Skew Norm / 5d Delta | 0.0015 / -0.0572 |
+| 25d Call Wing (Spread / OI) | 12.50% / 289.0 |
+| 25d Put Wing (Spread / OI) | 9.90% / 1190.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,17 +66,16 @@ wiki_state_hash: c5c6803bda003f4900d02b2b2f933b44005c6dd037711f676ec610a9b1198fc
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-15)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-16)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[COHR]], [[LITE]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 12.68 | 23.35% | 1.47 | 0.5762 | 15.26% | 0.271 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[COHR]], [[LITE]]
+| 24.32 | 26.04% | 1.47 | 0.7423 | 15.6% | 0.2302 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $98.33 was 198% above AAOI's recorded price of $32.97 (6 analysts)
-- **[medium] `options_skew_extreme`:** AAOI 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `price_sentiment_divergence`:** AAOI price down 5.8% with significantly lower volume (0 vs 9.69M average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $97.00 was 205% above AAOI's recorded price of $31.72 (6 analysts)
+- **[medium] `sentiment_price_divergence`:** AAOI sentiment reads bullish (0.30) while the share price fell 3.8% on Dec 15
+- **[medium] `price_sentiment_divergence`:** AAOI price down 3.8% with significantly lower volume (0 vs 9.36M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

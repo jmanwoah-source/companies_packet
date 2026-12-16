@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -6.95
-s5_sv_pct: 54.26
+s5_d30: 0.0
+s5_sv_pct: 56.76
 s5_dtc: 2.22
-s5_pc_vol: 1.358
-s5_em_5d_pct: 11.62
+s5_pc_vol: 1.181
+s5_em_5d_pct: 11.41
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-15"
+s5_updated: "2026-12-16"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: 4cd9045b793e5c3e7b4f796d0a06e51b805acfd756203917d9c7bb5bb031903e
+wiki_state_hash: 0413e799fae39fc79eba5851d7c3353cb242d11289384c3826847b78d327e7d1
 ---
 
 # Tower Semiconductor Ltd. (TSEM)
@@ -54,16 +54,16 @@ wiki_state_hash: 4cd9045b793e5c3e7b4f796d0a06e51b805acfd756203917d9c7bb5bb031903
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8287 / 1.1619 / 0.713 |
-| Primary 0.45d Spread / OI / DTE | 27.03% / 53 / 31 |
-| 25d Skew Norm / 5d Delta | -0.0810 / -0.1566 |
-| 25d Call Wing (Spread / OI) | 127.71% / 386.0 |
-| 25d Put Wing (Spread / OI) | 51.85% / 141.0 |
-| Risk Note |  | convexity_gate: spread 27.0%; OI 53 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.8317 / 1.1155 / 0.746 |
+| Primary 0.45d Spread / OI / DTE | 22.22% / 349 / 30 |
+| 25d Skew Norm / 5d Delta | 0.0030 / -0.2057 |
+| 25d Call Wing (Spread / OI) | 66.67% / 78.0 |
+| 25d Put Wing (Spread / OI) | 39.25% / 2215.0 |
+| Risk Note |  | convexity_gate: spread 22.2% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 57, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (0.74%)
 
 ## Adversarial Red Team
@@ -77,17 +77,17 @@ wiki_state_hash: 4cd9045b793e5c3e7b4f796d0a06e51b805acfd756203917d9c7bb5bb031903
 | Tribunal Summary | Bullish fundamentals (record rev, AI photonics) clash with structural options risk (thin short wing) and rising short interest (6.28M shares). Thin liquidity amplifies downside if short squeeze reverses. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-15)
+## Stage 5: Live Signal Telemetry (2026-12-16)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[GFS]], [[INTC]], [[UMC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -6.95 | 54.26% | 2.22 | 1.3579 | 11.62% | None | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[INTC]], [[UMC]]
+| 0.0 | 56.76% | 2.22 | 1.1811 | 11.41% | None | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[INTC]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $261.90 was 108% above TSEM's recorded price of $125.53 (10 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $261.90 was 112% above TSEM's recorded price of $123.18 (10 analysts)
 - **[medium] `price_sentiment_divergence`:** TSEM price down 2.6% with significantly lower volume (0 vs 2.33M average, 0.0x), weak move that may not be sustainable
 - **[medium] `price_sentiment_divergence`:** TSEM price down 6.4% with significantly lower volume (0 vs 2.68M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 14.79
-s5_sv_pct: 46.62
+s5_d30: 10.44
+s5_sv_pct: 51.54
 s5_dtc: 1.82
-s5_pc_vol: 1.229
+s5_pc_vol: 0.594
 s5_em_5d_pct: 14.57
-s5_div: -0.042
+s5_div: 0.03
 s5_wc_mat: 0.256
-s5_updated: "2026-12-15"
+s5_updated: "2026-12-16"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -34,7 +34,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/sympathy_lag
-wiki_state_hash: bf45cb469ba738b8599e3df9cef173138f91a6a250530c4188049c97c450a0d1
+wiki_state_hash: 45277e6bf307dd6b1f45aef34797e18ef65fe36b2058140216c72d84afe9cf64
 ---
 
 # Quantinuum Inc. Class A Common Stock (QNT)
@@ -57,29 +57,29 @@ wiki_state_hash: bf45cb469ba738b8599e3df9cef173138f91a6a250530c4188049c97c450a0d
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.0604 / 1.3547 / 0.783 |
-| Primary 0.45d Spread / OI / DTE | 13.04% / 804 / 31 |
-| 25d Skew Norm / 5d Delta | -0.0743 / -0.0437 |
-| 25d Call Wing (Spread / OI) | 27.96% / 416.0 |
-| 25d Put Wing (Spread / OI) | 42.86% / 286.0 |
+| IV 45d / RV 20d / Vol Ratio | 1.0268 / 1.2785 / 0.803 |
+| Primary 0.45d Spread / OI / DTE | 16.87% / 816 / 30 |
+| 25d Skew Norm / 5d Delta | -0.1144 / -0.1831 |
+| 25d Call Wing (Spread / OI) | 82.35% / 503.0 |
+| 25d Put Wing (Spread / OI) | 59.26% / 80.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.48%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-15)
+## Stage 5: Live Signal Telemetry (2026-12-16)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[IONQ]], [[QBTS]], [[QUBT]], [[RGTI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 14.79 | 46.62% | 1.82 | 1.2286 | 14.57% | -0.0423 | 0.256 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[QBTS]]
+| 10.44 | 51.54% | 1.82 | 0.594 | 14.57% | 0.0305 | 0.256 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[IONQ]], [[QBTS]], [[RGTI]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $72.31 was 42% above QNT's recorded price of $50.79 (13 analysts)
-- **[medium] `volume_drop_anomaly`:** QNT shows unusual volume drop: 1.88M vs 4.24M average (0.4x normal), indicating decreased interest or consolidation phase
-- **[medium] `sentiment_price_divergence`:** QNT sentiment reads bullish (0.43) while the share price fell 5.9% on Dec 10
+- **[medium] `analyst_target_divergence`:** Analyst mean target $72.31 was 32% above QNT's recorded price of $54.40 (13 analysts)
+- **[medium] `sentisense_score_3std_deviation`:** QNT SentiSense Score is significantly above, 3.3 standard deviations above baseline (current: 44.93, baseline: 7.03)
+- **[medium] `mention_anomaly`:** QNT experiencing significant mention volume spike: 26 mentions (2.2σ above its recent baseline)
 <!-- STAGE5_END -->

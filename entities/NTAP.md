@@ -14,25 +14,24 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 18.05
-s5_sv_pct: 53.64
+s5_action: "MONITOR"
+s5_d30: -9.54
+s5_sv_pct: 49.22
 s5_dtc: 4.35
-s5_pc_vol: 1.221
-s5_em_5d_pct: 7.36
-s5_div: -0.413
+s5_pc_vol: 0.793
+s5_em_5d_pct: 7.56
+s5_div: -0.434
 s5_wc_mat: 0.0
-s5_updated: "2026-12-15"
+s5_updated: "2026-12-16"
 tags:
 - pillar/ai_infra
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: b47e5584573de047539202b6c87ba3c4dff7780b4c383878158bcbe0cb5baafa
+- signal/sympathy_lag
+wiki_state_hash: ac6d4cb6e24bcb895dbb81b3dfd27c998a162a58eeaa491bb324beee35d9372a
 ---
 
 # NetApp, Inc. (NTAP)
@@ -55,16 +54,16 @@ wiki_state_hash: b47e5584573de047539202b6c87ba3c4dff7780b4c383878158bcbe0cb5baaf
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4997 / 0.6898 / 0.724 |
-| Primary 0.45d Spread / OI / DTE | 41.56% / 163 / 31 |
-| 25d Skew Norm / 5d Delta | 0.0863 / 0.0434 |
-| 25d Call Wing (Spread / OI) | 74.45% / 449.0 |
-| 25d Put Wing (Spread / OI) | 65.17% / 57.0 |
-| Risk Note |  | convexity_gate: spread 41.6% |
+| IV 45d / RV 20d / Vol Ratio | 0.4693 / 0.6973 / 0.673 |
+| Primary 0.45d Spread / OI / DTE | 33.33% / 643 / 30 |
+| 25d Skew Norm / 5d Delta | 0.1462 / 0.1375 |
+| 25d Call Wing (Spread / OI) | 138.74% / 680.0 |
+| 25d Put Wing (Spread / OI) | 42.11% / 322.0 |
+| Risk Note |  | convexity_gate: spread 33.3% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: -14, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-01 (days: -15, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -79,16 +78,17 @@ wiki_state_hash: b47e5584573de047539202b6c87ba3c4dff7780b4c383878158bcbe0cb5baaf
 | Tribunal Summary | NetApp is facing a direct margin squeeze from rising memory and component costs, which management admits has already impacted gross margins and is expected to persist. While the company has raised prices, the lag in customer acceptance and the tight supply environment for specific products create a risk of lost revenue if demand cannot be met. The lack of disclosed customer concentration suggests a diversified base, but the operational friction from supply chain issues poses a significant threat to the execution of the long thesis. The negative share count growth is a positive signal, but it d |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-15)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-16)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[DELL]], [[NTNX]], [[P]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 18.05 | 53.64% | 4.35 | 1.2209 | 7.36% | -0.4129 | 0.0 |
+| -9.54 | 49.22% | 4.35 | 0.7934 | 7.56% | -0.4343 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[DELL]], [[QMCO]]
 
 ### PRO Anomalies
+- **[medium] `price_sentiment_divergence`:** NTAP price up 2.9% with lower than average volume (1.49M vs 2.20M average, 0.7x), weak move that may not be sustainable
 - **[medium] `analyst_target_divergence`:** Analyst mean target $205.80 was 25% above NTAP's recorded price of $164.13 (15 analysts)
 - **[medium] `price_sentiment_divergence`:** NTAP price down 4.5% with significantly lower volume (0 vs 2.35M average, 0.0x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** NTAP sentiment reads bullish (0.67) while the share price fell 4.5% on Dec 9
 <!-- STAGE5_END -->

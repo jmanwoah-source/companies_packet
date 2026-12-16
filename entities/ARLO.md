@@ -11,7 +11,7 @@ options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 6505a8d013da78d62f6c17dd71d7063bc87df1bf68b4b98e9eb54190d7a893ae
+wiki_state_hash: 5f92ec4c753248ea0475657c40d48002b2838967bbd4929df698d8499f57d5d9
 ---
 
 # Arlo Technologies, Inc. (ARLO)
@@ -35,7 +35,7 @@ wiki_state_hash: 6505a8d013da78d62f6c17dd71d7063bc87df1bf68b4b98e9eb54190d7a893a
 | Market Cap | $1.50B (Sweet Spot $2B-$80B: No) |
 | Price | 13.98 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.615 / 0.061 |
 
 ## 45-DTE Options Surface
@@ -43,12 +43,12 @@ wiki_state_hash: 6505a8d013da78d62f6c17dd71d7063bc87df1bf68b4b98e9eb54190d7a893a
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.6737 / 0.4451 / 1.514 |
-| Primary 0.45d Spread / OI / DTE | 106.98% / 198 / 31 |
+| IV 45d / RV 20d / Vol Ratio | 0.5376 / 0.4405 / 1.220 |
+| Primary 0.45d Spread / OI / DTE | 90.91% / 198 / 30 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 125.00% / 831.0 |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 107.0% |
+| Risk Note |  | convexity_gate: spread 90.9% |
 
 ## Catalyst & Constituent ETFs
 

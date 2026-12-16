@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: cfefbc18ea8872c006e066f280416977892d2dda5f1b8bd488de37ced68f8705
+wiki_state_hash: 6173b02d90f355565b3701e71bdbcceee74fe9099d5cb04f353ef08669af07f9
 ---
 
 # VNET Group, Inc. (VNET)
@@ -44,8 +44,8 @@ wiki_state_hash: cfefbc18ea8872c006e066f280416977892d2dda5f1b8bd488de37ced68f870
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9663 / 1.4430 / 0.670 |
-| Primary 0.45d Spread / OI / DTE | 150.00% / 1458 / 31 |
+| IV 45d / RV 20d / Vol Ratio | 0.9111 / 1.3941 / 0.653 |
+| Primary 0.45d Spread / OI / DTE | 150.00% / 1328 / 30 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |

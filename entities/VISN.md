@@ -11,27 +11,25 @@ options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 15.86
-s5_sv_pct: 48.03
+s5_action: "MONITOR"
+s5_d30: -14.41
+s5_sv_pct: 45.58
 s5_dtc: 5.81
-s5_pc_vol: 0.043
-s5_em_5d_pct: 5.57
+s5_pc_vol: 5.0
+s5_em_5d_pct: 5.78
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-15"
+s5_updated: "2026-12-16"
 tags:
 - pillar/ai_infra
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: d7a72e4dcb361c2a658a58a8b4804d0dc85c1dcd97ed7185c8deffa82e5dd627
+wiki_state_hash: 30e227e9f3571d8f8f6c602208f9006dec5d3df0edc0bdb599871adb104446d1
 ---
 
 # Vistance Networks, Inc. (VISN)
@@ -46,7 +44,7 @@ wiki_state_hash: d7a72e4dcb361c2a658a58a8b4804d0dc85c1dcd97ed7185c8deffa82e5dd62
 | Market Cap | $816.4M (Sweet Spot $2B-$80B: No) |
 | Price | 4.01 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.171 / 1.002 |
 
 ## 45-DTE Options Surface
@@ -54,12 +52,12 @@ wiki_state_hash: d7a72e4dcb361c2a658a58a8b4804d0dc85c1dcd97ed7185c8deffa82e5dd62
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.0717 / 0.5837 / 0.123 |
-| Primary 0.45d Spread / OI / DTE | 43.48% / 0 / 31 |
+| IV 45d / RV 20d / Vol Ratio | 0.0653 / 0.5237 / 0.125 |
+| Primary 0.45d Spread / OI / DTE | 103.03% / 0 / 30 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 95.65% / 12.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 43.5%; OI 0 < 100 |
+| Risk Note |  | convexity_gate: spread 103.0%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,16 +65,16 @@ wiki_state_hash: d7a72e4dcb361c2a658a58a8b4804d0dc85c1dcd97ed7185c8deffa82e5dd62
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-15)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-16)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 15.86 | 48.03% | 5.81 | 0.0431 | 5.57% | None | 0.0 |
+| -14.41 | 45.58% | 5.81 | 5.0 | 5.78% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $5.67 was 36% above VISN's recorded price of $4.15 (3 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $5.67 was 38% above VISN's recorded price of $4.10 (3 analysts)
 - **[medium] `price_sentiment_divergence`:** VISN price up 3.5% with significantly lower volume (0 vs 5.18M average, 0.0x), weak move that may not be sustainable
 - **[medium] `options_skew_extreme`:** VISN 25-delta skew flattened to the 3rd percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
 <!-- STAGE5_END -->

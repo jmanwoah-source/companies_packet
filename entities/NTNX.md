@@ -3,35 +3,34 @@ ticker: NTNX
 name: "Nutanix, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 73.1
-quant_composite_score: 86.55
+net_score: 67.9
+quant_composite_score: 83.95
 market_cap: 12206624980.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -9.54
-s5_sv_pct: 57.62
+s5_d30: 3.47
+s5_sv_pct: 47.81
 s5_dtc: 2.28
-s5_pc_vol: 0.912
-s5_em_5d_pct: 6.32
+s5_pc_vol: 0.52
+s5_em_5d_pct: 5.71
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-15"
+s5_updated: "2026-12-16"
 tags:
 - pillar/ai_infra
 - etf/qtum
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
-- signal/sympathy_lag
-wiki_state_hash: 092d3ba85ce77af45e79f06d995f5e3de79941fa0382f68c8d0c6f318789ce1f
+- gate/note_convexity
+wiki_state_hash: 35f86d6a3b2c22764b37e44d319fda6579d6e88f9a05be71573e1daf94a0bf6b
 ---
 
 # Nutanix, Inc. (NTNX)
@@ -42,24 +41,24 @@ wiki_state_hash: 092d3ba85ce77af45e79f06d995f5e3de79941fa0382f68c8d0c6f318789ce1
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 73.10 / 86.55 |
+| Net Score / Quant Composite | 67.90 / 83.95 |
 | Market Cap | $12.21B (Sweet Spot $2B-$80B: Yes) |
 | Price | 44.78 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.998 / 0.206 |
+| Bull / Bear Edge | 0.831 / 0.128 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4202 / 0.7300 / 0.576 |
-| Primary 0.45d Spread / OI / DTE | 20.90% / 1312 / 31 |
-| 25d Skew Norm / 5d Delta | 0.1054 / 0.1226 |
-| 25d Call Wing (Spread / OI) | 66.67% / 2219.0 |
-| 25d Put Wing (Spread / OI) | 88.89% / 85.0 |
-| Risk Note |  | convexity_gate: spread 20.9% |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 30 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 120.00% / 345.0 |
+| 25d Put Wing (Spread / OI) | 58.33% / 197.0 |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
@@ -77,19 +76,18 @@ wiki_state_hash: 092d3ba85ce77af45e79f06d995f5e3de79941fa0382f68c8d0c6f318789ce1
 | Tribunal Summary | CEO departure is a major governance red flag coinciding with borderline AltmanZ (1.83). While MFI14 is oversold, the leadership transition introduces significant execution uncertainty for a short-dated call. Thin liquidity exacerbates slippage risk. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-15)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-16)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[NTAP]], [[P]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -9.54 | 57.62% | 2.28 | 0.9118 | 6.32% | None | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[NTAP]]
+| 3.47 | 47.81% | 2.28 | 0.5198 | 5.71% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $70.27 was 57% above NTNX's recorded price of $44.52 (15 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $70.27 was 52% above NTNX's recorded price of $46.02 (15 analysts)
+- **[medium] `price_sentiment_divergence`:** NTNX price up 3.4% with significantly lower volume (0 vs 4.31M average, 0.0x), weak move that may not be sustainable
 - **[medium] `price_sentiment_divergence`:** NTNX price down 3.0% with lower than average volume (2.29M vs 4.51M average, 0.5x), weak move that may not be sustainable
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on NTNX surged to 267% of volume, well above its 20-day avg of 17%
 
 ### Active Narratives
 - Nutanix Shares Fall 15% as CEO Rajiv Ramaswami Plans Exit Alongside Fiscal Q1 Beat *(sent=-0.3333333333333333)*

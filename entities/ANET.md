@@ -3,35 +3,35 @@ ticker: ANET
 name: "Arista Networks, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 47.99
-quant_composite_score: 73.99
+net_score: 52.98
+quant_composite_score: 76.49
 market_cap: 239490104000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 14.23
-s5_sv_pct: 39.2
+s5_d30: -13.52
+s5_sv_pct: 29.27
 s5_dtc: 1.7
-s5_pc_vol: 0.966
-s5_em_5d_pct: 8.59
-s5_div: -0.052
+s5_pc_vol: 1.237
+s5_em_5d_pct: 8.45
+s5_div: -0.249
 s5_wc_mat: 0.112
-s5_updated: "2026-12-15"
+s5_updated: "2026-12-16"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
+- liquidity/tight
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 5ebb49e4692451801f0266d0e446db428ed90b72717ce41678d929243af217db
+wiki_state_hash: 6ea631fb7ad0281eea0777bb8680f593198271922658eda9fac1e08f07480ea9
 ---
 
 # Arista Networks, Inc. (ANET)
@@ -42,41 +42,41 @@ wiki_state_hash: 5ebb49e4692451801f0266d0e446db428ed90b72717ce41678d929243af217d
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 47.99 / 73.99 |
+| Net Score / Quant Composite | 52.98 / 76.49 |
 | Market Cap | $239.49B (Sweet Spot $2B-$80B: No) |
 | Price | 189.56 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 0.798 / 0.354 |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.855 / 0.354 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6167 / 0.7458 / 0.827 |
-| Primary 0.45d Spread / OI / DTE | 12.59% / 3401 / 31 |
-| 25d Skew Norm / 5d Delta | 0.0931 / -0.0191 |
-| 25d Call Wing (Spread / OI) | 11.32% / 3845.0 |
-| 25d Put Wing (Spread / OI) | 12.96% / 1759.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6003 / 0.7210 / 0.833 |
+| Primary 0.45d Spread / OI / DTE | 7.28% / 2688 / 30 |
+| 25d Skew Norm / 5d Delta | 0.0665 / -0.0450 |
+| 25d Call Wing (Spread / OI) | 15.69% / 3253.0 |
+| 25d Put Wing (Spread / OI) | 12.45% / 988.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 58, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-15)
+## Stage 5: Live Signal Telemetry (2026-12-16)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[CIEN]], [[HPE]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 14.23 | 39.2% | 1.7 | 0.9656 | 8.59% | -0.0522 | 0.112 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[CIEN]]
+| -13.52 | 29.27% | 1.7 | 1.2374 | 8.45% | -0.2489 | 0.112 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[CIEN]], [[HPE]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $249.30 was 31% above ANET's recorded price of $189.23 (29 analysts)
-- **[medium] `sentiment_price_divergence`:** ANET sentiment reads bullish (0.11) while the share price fell 3.6% on Dec 10
-- **[medium] `price_sentiment_divergence`:** ANET price down 3.6% with lower than average volume (6.35M vs 8.09M average, 0.8x), weak move that may not be sustainable
+- **[medium] `insider_sell_signal`:** Insiders at Arista Networks, Inc. (ANET) sold $454.5M worth of shares across 124 trades in the past 30 days
+- **[medium] `analyst_target_divergence`:** Analyst mean target $249.30 was 30% above ANET's recorded price of $190.48 (29 analysts)
+- **[medium] `options_pc_ratio_extreme`:** ANET put/call volume ratio reached the 95th percentile of its 1-year range (1.24): put activity is unusually heavy relative to this stock's own history.
 <!-- STAGE5_END -->

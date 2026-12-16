@@ -3,8 +3,8 @@ ticker: WLDN
 name: "Willdan Group, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 55.71
-quant_composite_score: 77.86
+net_score: 61.04
+quant_composite_score: 80.52
 market_cap: 1133365095.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 6068ea57868d97fdd8e2f1a4af24e35d6ae3a785d7983b880361b2236f8921e2
+wiki_state_hash: 037edb216285aa70c2c0891eba88732d210ebb981da4f255a4e016925326df8d
 ---
 
 # Willdan Group, Inc. (WLDN)
@@ -32,24 +32,24 @@ wiki_state_hash: 6068ea57868d97fdd8e2f1a4af24e35d6ae3a785d7983b880361b2236f8921e
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 55.71 / 77.86 |
+| Net Score / Quant Composite | 61.04 / 80.52 |
 | Market Cap | $1.13B (Sweet Spot $2B-$80B: No) |
 | Price | 73.95 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.570 / 0.036 |
+| Bull / Bear Edge | 0.637 / 0.034 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.5029 / 0.4144 / 1.214 |
-| Primary 0.45d Spread / OI / DTE | 155.56% / 54 / 31 |
+| IV 45d / RV 20d / Vol Ratio | 0.5134 / 0.4136 / 1.241 |
+| Primary 0.45d Spread / OI / DTE | 87.06% / 18 / 30 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 124.32% / 9.0 |
-| Risk Note |  | convexity_gate: spread 155.6%; OI 54 < 100 |
+| 25d Put Wing (Spread / OI) | 177.53% / 10.0 |
+| Risk Note |  | convexity_gate: spread 87.1%; OI 18 < 100 |
 
 ## Catalyst & Constituent ETFs
 

@@ -11,7 +11,7 @@ options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: dc98f17b2ec66fd529ae7aa1b592b1dcb5887180b93e6dea68482d78fa1e1725
+wiki_state_hash: 709682748575aa78020abd411244c60b4609f32b0d4383bd692b3a5b0ef8e11c
 ---
 
 # Harmonic Inc. (HLIT)
@@ -35,7 +35,7 @@ wiki_state_hash: dc98f17b2ec66fd529ae7aa1b592b1dcb5887180b93e6dea68482d78fa1e172
 | Market Cap | $1.12B (Sweet Spot $2B-$80B: No) |
 | Price | 10.43 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.380 / 0.615 |
 
 ## 45-DTE Options Surface
@@ -44,15 +44,15 @@ wiki_state_hash: dc98f17b2ec66fd529ae7aa1b592b1dcb5887180b93e6dea68482d78fa1e172
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 31 |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 142.86% / 642.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

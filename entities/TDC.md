@@ -3,12 +3,12 @@ ticker: TDC
 name: "Teradata Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 78.55
-quant_composite_score: 89.27
+net_score: 85.46
+quant_composite_score: 92.73
 market_cap: 2939424000.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
@@ -21,8 +21,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-wiki_state_hash: 61e15ed50a2c406a69ef85f90b23a60e73f198b4443642dc5c6937eb8c396216
+- gate/note_low_liq
+wiki_state_hash: bf94b8d2550edaf2cc37e39d1a24e4ece661733bf60f05cee23a5aa11ab75d30
 ---
 
 # Teradata Corporation (TDC)
@@ -33,28 +33,28 @@ wiki_state_hash: 61e15ed50a2c406a69ef85f90b23a60e73f198b4443642dc5c6937eb8c39621
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 78.55 / 89.27 |
+| Net Score / Quant Composite | 85.46 / 92.73 |
 | Market Cap | $2.94B (Sweet Spot $2B-$80B: Yes) |
 | Price | 32.16 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.926 / 0.026 |
+| Bull / Bear Edge | 1.111 / 0.029 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 31 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.3109 / 0.4213 / 0.738 |
+| Primary 0.45d Spread / OI / DTE | 189.19% / 165 / 30 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Risk Note |  | convexity_gate: spread 189.2% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 56, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 55, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.43%)
 
 <!-- STAGE5_START -->

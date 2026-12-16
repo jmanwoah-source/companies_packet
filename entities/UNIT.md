@@ -11,7 +11,7 @@ options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 3416fa3780ae53172bb32abf7eaed3923818660ae26b565f5f22f40eb66397ce
+wiki_state_hash: 03b64cf77a4783b5280862264da505d1728a987f8c44b63875f9d02405ae782a
 ---
 
 # Uniti Group Inc. (UNIT)
@@ -36,7 +36,7 @@ wiki_state_hash: 3416fa3780ae53172bb32abf7eaed3923818660ae26b565f5f22f40eb66397c
 | Market Cap | $990.7M (Sweet Spot $2B-$80B: No) |
 | Price | 4.08 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.024 / 0.999 |
 
 ## 45-DTE Options Surface
@@ -48,7 +48,7 @@ wiki_state_hash: 3416fa3780ae53172bb32abf7eaed3923818660ae26b565f5f22f40eb66397c
 | Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | 100.00% / 2.0 |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs

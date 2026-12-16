@@ -3,8 +3,8 @@ ticker: NNE
 name: "Nano Nuclear Energy Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 79.93
-quant_composite_score: 89.97
+net_score: 80.67
+quant_composite_score: 90.34
 market_cap: 373549966.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 59ac37a3d158e0b4ee45f57c98d4d392e2a736fa4818441a86cd68e9db806503
+wiki_state_hash: 6223668a8d83a06df62a21751a6eda52ca26354e7de0a0a4c495f93c054997a9
 ---
 
 # Nano Nuclear Energy Inc. (NNE)
@@ -32,28 +32,28 @@ wiki_state_hash: 59ac37a3d158e0b4ee45f57c98d4d392e2a736fa4818441a86cd68e9db80650
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 79.93 / 89.97 |
+| Net Score / Quant Composite | 80.67 / 90.34 |
 | Market Cap | $373.5M (Sweet Spot $2B-$80B: No) |
 | Price | 6.92 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.986 / 0.054 |
+| Bull / Bear Edge | 0.950 / 0.000 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.9367 / 0.8995 / 1.041 |
-| Primary 0.45d Spread / OI / DTE | 90.91% / 89 / 31 |
-| 25d Skew Norm / 5d Delta | 0.0481 / 0.0592 |
-| 25d Call Wing (Spread / OI) | 40.00% / 481.0 |
-| 25d Put Wing (Spread / OI) | 105.88% / 16.0 |
-| Risk Note |  | convexity_gate: spread 90.9%; OI 89 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.9376 / 0.9078 / 1.033 |
+| Primary 0.45d Spread / OI / DTE | 40.00% / 176 / 30 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 107.69% / 501.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 40.0% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-11-30 (days: -15, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-11-30 (days: -16, tag: CLEAN_WINDOW)
 - Constituent ETFs: URA (0.44%)
 
 ## Adversarial Red Team

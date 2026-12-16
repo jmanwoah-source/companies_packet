@@ -11,7 +11,7 @@ options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "OK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: dcb6b75b06aff6ee2200caf86cf8fd750aab473c31a0e60f079b4b1f49ab2d4b
+wiki_state_hash: 73b5fe88626d74c44268cdd66c705cf1f87ae31cf18097613b2aff38184c715f
 ---
 
 # BigBear.ai Holdings, Inc. (BBAI)
@@ -36,7 +36,7 @@ wiki_state_hash: dcb6b75b06aff6ee2200caf86cf8fd750aab473c31a0e60f079b4b1f49ab2d4
 | Market Cap | $823.2M (Sweet Spot $2B-$80B: No) |
 | Price | 1.71 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / OK |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.275 / 0.725 |
 
 ## 45-DTE Options Surface
@@ -45,9 +45,9 @@ wiki_state_hash: dcb6b75b06aff6ee2200caf86cf8fd750aab473c31a0e60f079b4b1f49ab2d4
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 31 |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 30 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 18.18% / 13328.0 |
+| 25d Call Wing (Spread / OI) | 40.00% / 15067.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 

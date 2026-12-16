@@ -3,12 +3,12 @@ ticker: SQM
 name: "Sociedad Química y Minera de Chile S.A."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 5.04
-quant_composite_score: 52.52
+net_score: 14.83
+quant_composite_score: 57.42
 market_cap: 13467824109.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "RICH_VOL"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 793dab2161b42cde71d0c8bb97fba965ec03c9b31c11021aa6d34dd34493c3b4
+wiki_state_hash: 5c506226bc1096fec876b8fecefc58b2add52b3eec7a1199b87a31fa04b2f015
 ---
 
 # Sociedad Química y Minera de Chile S.A. (SQM)
@@ -33,24 +33,24 @@ wiki_state_hash: 793dab2161b42cde71d0c8bb97fba965ec03c9b31c11021aa6d34dd34493c3b
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 5.04 / 52.52 |
+| Net Score / Quant Composite | 14.83 / 57.42 |
 | Market Cap | $13.47B (Sweet Spot $2B-$80B: Yes) |
 | Price | 47.15 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.383 / 0.340 |
+| Bull / Bear Edge | 0.554 / 0.427 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4795 / 0.4066 / 1.179 |
-| Primary 0.45d Spread / OI / DTE | 183.10% / 49 / 31 |
-| 25d Skew Norm / 5d Delta | -0.1502 / N/A |
-| 25d Call Wing (Spread / OI) | 115.79% / 249.0 |
-| 25d Put Wing (Spread / OI) | 157.89% / 129.0 |
-| Risk Note |  | convexity_gate: spread 183.1%; OI 49 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.4297 / 0.3781 / 1.137 |
+| Primary 0.45d Spread / OI / DTE | 149.21% / 49 / 30 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | 109.09% / 129.0 |
+| Risk Note |  | convexity_gate: spread 149.2%; OI 49 < 100 |
 
 ## Catalyst & Constituent ETFs
 

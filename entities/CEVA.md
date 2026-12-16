@@ -3,12 +3,12 @@ ticker: CEVA
 name: "CEVA, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -83.61
-quant_composite_score: 8.2
+net_score: -78.96
+quant_composite_score: 10.52
 market_cap: 727160214.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -20,8 +20,8 @@ tags:
 - etf/xsd
 - mcap/small
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: bc88afdf262a6a0d73c2f5f790a9d73258efb06540c64d2a47e9dae2f3fe4591
+- gate/note_convexity
+wiki_state_hash: 8c4a3d69b0a33ccf746cd477e81d75b3d8b5af82a513b801e1dc748584c122b0
 ---
 
 # CEVA, Inc. (CEVA)
@@ -32,24 +32,24 @@ wiki_state_hash: bc88afdf262a6a0d73c2f5f790a9d73258efb06540c64d2a47e9dae2f3fe459
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -83.61 / 8.20 |
+| Net Score / Quant Composite | -78.96 / 10.52 |
 | Market Cap | $727.2M (Sweet Spot $2B-$80B: No) |
 | Price | 25.49 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.118 / 1.145 |
+| Bull / Bear Edge | 0.086 / 0.996 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7762 / 0.9344 / 0.831 |
-| Primary 0.45d Spread / OI / DTE | 21.69% / 15 / 31 |
-| 25d Skew Norm / 5d Delta | -0.0600 / N/A |
-| 25d Call Wing (Spread / OI) | 88.00% / 61.0 |
-| 25d Put Wing (Spread / OI) | 47.62% / 15.0 |
-| Risk Note |  | convexity_gate: spread 21.7%; OI 15 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 30 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 58.82% / 63.0 |
+| 25d Put Wing (Spread / OI) | 96.77% / 16.0 |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 

@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 20.15
-s5_sv_pct: 40.46
+s5_d30: -1.27
+s5_sv_pct: 40.63
 s5_dtc: 1.79
-s5_pc_vol: 0.895
-s5_em_5d_pct: 11.75
-s5_div: -0.069
+s5_pc_vol: 0.525
+s5_em_5d_pct: 11.41
+s5_div: -0.044
 s5_wc_mat: 0.492
-s5_updated: "2026-12-15"
+s5_updated: "2026-12-16"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
@@ -32,7 +32,7 @@ tags:
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 402650c7798da578051399d1cb623efe71c9535ba88f72f66b86dd3e2782329c
+wiki_state_hash: b4dbad283022ecedea7be7dd0a7b0a8cb34d511969e7b7c1f36b16d524b599cb
 ---
 
 # Seagate Technology Holdings plc (STX)
@@ -55,15 +55,15 @@ wiki_state_hash: 402650c7798da578051399d1cb623efe71c9535ba88f72f66b86dd3e2782329
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8089 / 1.0280 / 0.787 |
-| Primary 0.45d Spread / OI / DTE | 2.47% / 185 / 31 |
-| 25d Skew Norm / 5d Delta | 0.1038 / 0.0204 |
-| 25d Call Wing (Spread / OI) | 3.77% / 332.0 |
-| 25d Put Wing (Spread / OI) | 4.35% / 877.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7768 / 1.0123 / 0.767 |
+| Primary 0.45d Spread / OI / DTE | 5.55% / 766 / 30 |
+| 25d Skew Norm / 5d Delta | 0.1247 / 0.0810 |
+| 25d Call Wing (Spread / OI) | 16.44% / 415.0 |
+| 25d Put Wing (Spread / OI) | 17.68% / 172.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -77,25 +77,25 @@ wiki_state_hash: 402650c7798da578051399d1cb623efe71c9535ba88f72f66b86dd3e2782329
 | Tribunal Summary | Strong momentum (+60% rev growth, record margins) and fortress balance sheet (AltmanZ 14.19) support CALL thesis. However, explicit 10-K warning regarding high customer concentration creates a binary risk if top cloud providers cut capex or shift suppliers, potentially invalidating the growth trajectory within the 30-60 DTE window. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-15)
+## Stage 5: Live Signal Telemetry (2026-12-16)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[SNDK]], [[WDC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 20.15 | 40.46% | 1.79 | 0.8949 | 11.75% | -0.0685 | 0.492 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[WDC]]
+| -1.27 | 40.63% | 1.79 | 0.5254 | 11.41% | -0.0439 | 0.492 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[SNDK]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $975.88 was 85% above STX's recorded price of $525.71 (24 analysts)
-- **[medium] `options_skew_extreme`:** STX 25-delta skew flattened to the 0th percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
-- **[medium] `price_sentiment_divergence`:** STX price up 3.2% with significantly lower volume (0 vs 3.66M average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $975.88 was 91% above STX's recorded price of $510.69 (24 analysts)
+- **[medium] `options_pc_ratio_extreme`:** STX put/call volume ratio fell to the 4th percentile of its 1-year range (0.53): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `price_sentiment_divergence`:** STX price down 2.9% with significantly lower volume (0 vs 3.69M average, 0.0x), weak move that may not be sustainable
 
 ### SEC Item 1A Risk Diff (10-Q 2026-10-29, mat=0.492)
 - [MODIFIED] •A limited number of our key customers account for a significant portion of our revenue, and we have been, and may in the future be, adversely affected by reduced, delayed, loss of or canceled purchas
 - [ADDED] •Cybersecurity threats, vulnerabilities, and other security events affecting our systems, products, or data, or those of our vendors, suppliers, customers, or other third parties, could have a materia
 
 ### Active Narratives
-- DOJ Subpoenas Nvidia in China Chip-Smuggling Probes; SanDisk, Micron and Seagate Slip *(sent=-1.0)*
 - Nasdaq Closes in Correction Territory With Biggest One-Day Drop Since April 2025 as Chip and AI Stocks Crater *(sent=-0.8813559322033898)*
+- Sandisk stock split: 8-for-1 changes the share count, not the business. The 378% quarter was price, not volume *(sent=0.0)*
 <!-- STAGE5_END -->

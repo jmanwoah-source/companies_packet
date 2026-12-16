@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.24
-s5_sv_pct: 70.03
+s5_d30: -13.31
+s5_sv_pct: 58.13
 s5_dtc: 11.11
 s5_pc_vol: 0.0
-s5_em_5d_pct: 16.49
-s5_div: -0.022
+s5_em_5d_pct: 9.42
+s5_div: 0.188
 s5_wc_mat: null
-s5_updated: "2026-12-15"
+s5_updated: "2026-12-16"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 60372df23008330c82acd2c0840f68df7654049891de3d7873fe1399b0f5c21d
+wiki_state_hash: 3d84ab307afa82687952067f69f72d502e5177da100a7c6c110d8bc7e2d90e36
 ---
 
 # Wipro Limited (WIT)
@@ -54,7 +54,7 @@ wiki_state_hash: 60372df23008330c82acd2c0840f68df7654049891de3d7873fe1399b0f5c21
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 30 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
@@ -62,17 +62,17 @@ wiki_state_hash: 60372df23008330c82acd2c0840f68df7654049891de3d7873fe1399b0f5c21
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-15 (days: 31, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-15 (days: 30, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: QTUM (1.47%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-15)
+## Stage 5: Live Signal Telemetry (2026-12-16)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.24 | 70.03% | 11.11 | 0.0 | 16.49% | -0.0219 | None |
+| -13.31 | 58.13% | 11.11 | 0.0 | 9.42% | 0.1881 | None |
 
 ### PRO Anomalies
 - **[medium] `sentiment_price_divergence`:** WIT sentiment reads bullish (0.63) while the share price fell 0.9% on Dec 14

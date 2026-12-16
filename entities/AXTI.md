@@ -3,8 +3,8 @@ ticker: AXTI
 name: "AXT, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 10.87
-quant_composite_score: 55.44
+net_score: 21.76
+quant_composite_score: 60.88
 market_cap: 2212214335.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 40.1
+s5_d30: 14.45
+s5_sv_pct: 38.67
 s5_dtc: 1.61
-s5_pc_vol: 0.461
-s5_em_5d_pct: 15.39
-s5_div: 0.078
+s5_pc_vol: 0.361
+s5_em_5d_pct: 14.5
+s5_div: 0.163
 s5_wc_mat: 0.293
-s5_updated: "2026-12-15"
+s5_updated: "2026-12-16"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
@@ -31,7 +31,7 @@ tags:
 - gate/approved
 - liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 441d513d7305d4b5954a57191b804cc8261e52f8750993b0ca3a87ca18ade085
+wiki_state_hash: 7173b979fa6ec854a39bd20cd0dbc693e054fa608dee463c2c47ae5f090fd667
 ---
 
 # AXT, Inc. (AXTI)
@@ -42,23 +42,23 @@ wiki_state_hash: 441d513d7305d4b5954a57191b804cc8261e52f8750993b0ca3a87ca18ade08
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 10.87 / 55.44 |
+| Net Score / Quant Composite | 21.76 / 60.88 |
 | Market Cap | $2.21B (Sweet Spot $2B-$80B: Yes) |
 | Price | 33.66 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.539 / 0.447 |
+| Bull / Bear Edge | 0.634 / 0.447 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.0356 / 1.4738 / 0.703 |
-| Primary 0.45d Spread / OI / DTE | 13.59% / 958 / 31 |
-| 25d Skew Norm / 5d Delta | 0.0905 / 0.0268 |
-| 25d Call Wing (Spread / OI) | 10.91% / 723.0 |
-| 25d Put Wing (Spread / OI) | 40.00% / 559.0 |
+| IV 45d / RV 20d / Vol Ratio | 1.0280 / 1.4501 / 0.709 |
+| Primary 0.45d Spread / OI / DTE | 12.24% / 779 / 30 |
+| 25d Skew Norm / 5d Delta | 0.0889 / 0.0270 |
+| 25d Call Wing (Spread / OI) | 59.26% / 959.0 |
+| 25d Put Wing (Spread / OI) | 20.00% / 4806.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -77,16 +77,16 @@ wiki_state_hash: 441d513d7305d4b5954a57191b804cc8261e52f8750993b0ca3a87ca18ade08
 | Tribunal Summary | The long thesis relies on the company's ability to convert aggressive capital raises into revenue growth, evidenced by a 45.58% increase in share count. While the engine signals confirm this dilution is currently accretive (PSFV 0.748) and margins are expanding (GM +1108 bps QoQ), the business model is heavily exposed to PRC regulatory and trade risks, including the uncertainty of the Tongmei IPO and potential export restrictions. The lack of disclosed customer concentration data suggests a diversified but potentially fragmented customer base, where no single anchor client provides a safety ne |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-15)
+## Stage 5: Live Signal Telemetry (2026-12-16)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 40.1% | 1.61 | 0.461 | 15.39% | 0.0778 | 0.293 |
+| 14.45 | 38.67% | 1.61 | 0.3613 | 14.5% | 0.1626 | 0.293 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $82.77 was 155% above AXTI's recorded price of $32.41 (7 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $82.77 was 161% above AXTI's recorded price of $31.68 (7 analysts)
 - **[medium] `short_interest_spike`:** Short interest in AXTI rose 24% to 17.93M shares (29.2% of float, ~1.6 days to cover)
-- **[medium] `options_skew_extreme`:** AXTI 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `sentisense_score_3std_deviation`:** AXTI SentiSense Score is significantly below, 3.1 standard deviations below baseline (current: -34.71, baseline: 2.00)
 <!-- STAGE5_END -->

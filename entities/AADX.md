@@ -11,7 +11,7 @@ options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 016b20a23b8adc47a3ac30a182f44993b7f803a187596d00e75da2661a7390ca
+wiki_state_hash: f7b2058dd0ce8af002514deeae0bd0753f30719c08b653e7f5ea90761ffbb1d6
 ---
 
 # Applied Aerospace & Defense, Inc. (AADX)
@@ -36,7 +36,7 @@ wiki_state_hash: 016b20a23b8adc47a3ac30a182f44993b7f803a187596d00e75da2661a7390c
 | Market Cap | $1.45B (Sweet Spot $2B-$80B: No) |
 | Price | 8.42 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.350 / 0.650 |
 
 ## 45-DTE Options Surface
@@ -47,7 +47,7 @@ wiki_state_hash: 016b20a23b8adc47a3ac30a182f44993b7f803a187596d00e75da2661a7390c
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 50.00% / 150.0 |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 

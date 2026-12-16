@@ -3,8 +3,8 @@ ticker: OLED
 name: "Universal Display Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -17.03
-quant_composite_score: 41.48
+net_score: -8.33
+quant_composite_score: 45.84
 market_cap: 3388491941.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: c7b1dba900b3c3c1d7d560ffd4bdea82467f11dd55ae9f2aaf7c83e909178b90
+wiki_state_hash: aba54218e43f54ce3e013be64c910606be0c570a8161c4056e2e30feea6dfea0
 ---
 
 # Universal Display Corporation (OLED)
@@ -33,24 +33,24 @@ wiki_state_hash: c7b1dba900b3c3c1d7d560ffd4bdea82467f11dd55ae9f2aaf7c83e909178b9
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -17.03 / 41.48 |
+| Net Score / Quant Composite | -8.33 / 45.84 |
 | Market Cap | $3.39B (Sweet Spot $2B-$80B: Yes) |
 | Price | 75.26 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.426 / 0.573 |
+| Bull / Bear Edge | 0.502 / 0.573 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5514 / 0.6145 / 0.897 |
-| Primary 0.45d Spread / OI / DTE | 68.91% / 3 / 31 |
+| IV 45d / RV 20d / Vol Ratio | 0.4697 / 0.6162 / 0.762 |
+| Primary 0.45d Spread / OI / DTE | 66.67% / 6 / 30 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 132.39% / 19.0 |
+| 25d Call Wing (Spread / OI) | 192.00% / 20.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 68.9%; OI 3 < 100 |
+| Risk Note |  | convexity_gate: spread 66.7%; OI 6 < 100 |
 
 ## Catalyst & Constituent ETFs
 
