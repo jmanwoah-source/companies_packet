@@ -3,37 +3,35 @@ ticker: NET
 name: "Cloudflare, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -67.43
-quant_composite_score: 16.29
+net_score: -77.83
+quant_composite_score: 11.08
 market_cap: 100593829922.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: "NORMAL"
-short_wing_warning: "OK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 76.02
-s5_sv_pct: 46.54
+s5_action: "MONITOR"
+s5_d30: -20.08
+s5_sv_pct: 37.88
 s5_dtc: 2.46
-s5_pc_vol: 0.824
-s5_em_5d_pct: 10.24
-s5_div: -0.212
+s5_pc_vol: 1.135
+s5_em_5d_pct: 9.76
+s5_div: -0.145
 s5_wc_mat: 0.216
-s5_updated: "2026-12-16"
+s5_updated: "2026-12-17"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
 - mcap/mega_corridor
 - tier/neutral
-- gate/approved
+- gate/note_convexity
 - liquidity/normal
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 44d96379cc69d833f9ac60ed9509a8544512108da490d152f9396cd2d334c6f9
+wiki_state_hash: 79706bd4d3ee5f61b92952395ed7c14ea142a4f346cfe5fa991ac1306f5dae8b
 ---
 
 # Cloudflare, Inc. (NET)
@@ -44,27 +42,28 @@ wiki_state_hash: 44d96379cc69d833f9ac60ed9509a8544512108da490d152f9396cd2d334c6f
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -67.43 / 16.29 |
+| Net Score / Quant Composite | -77.83 / 11.08 |
 | Market Cap | $100.59B (Sweet Spot $2B-$80B: No) |
 | Price | 309.43 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.237 / 0.933 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.170 / 1.055 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6837 / 0.9928 / 0.689 |
-| Primary 0.45d Spread / OI / DTE | 10.53% / 1077 / 30 |
-| 25d Skew Norm / 5d Delta | 0.0840 / 0.0120 |
-| 25d Call Wing (Spread / OI) | 16.22% / 3969.0 |
-| 25d Put Wing (Spread / OI) | 11.76% / 1372.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6328 / 0.9826 / 0.644 |
+| Primary 0.45d Spread / OI / DTE | 11.00% / 2 / 43 |
+| 25d Skew Norm / 5d Delta | 0.0613 / -0.0107 |
+| 25d Call Wing (Spread / OI) | 18.09% / 6.0 |
+| 25d Put Wing (Spread / OI) | 13.94% / 6.0 |
+| Risk Note |  | convexity_gate: OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (2.14%)
 
 ## Adversarial Red Team
@@ -78,16 +77,16 @@ wiki_state_hash: 44d96379cc69d833f9ac60ed9509a8544512108da490d152f9396cd2d334c6f
 | Tribunal Summary | Strong balance sheet (Z=10.91) and SaaS model provide downside cushion. High cash reserves prevent distress-driven collapse, risking short squeeze despite profitability issues. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-16)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-17)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 76.02 | 46.54% | 2.46 | 0.8237 | 10.24% | -0.212 | 0.216 |
+| -20.08 | 37.88% | 2.46 | 1.1352 | 9.76% | -0.1454 | 0.216 |
 
 ### PRO Anomalies
-- **[high] `analyst_rating_acceleration`:** 9 analyst rating actions on NET in the last 7 days (1 upgrade, 0 downgrades)
-- **[medium] `sentisense_score_3std_deviation`:** NET SentiSense Score is significantly above, 3.1 standard deviations above baseline (current: 70.53, baseline: 3.79)
-- **[medium] `mention_anomaly`:** NET experiencing significant mention volume spike: 186 mentions (2.3σ above its recent baseline)
+- **[high] `analyst_rating_acceleration`:** 10 analyst rating actions on NET in the last 7 days (1 upgrade, 0 downgrades)
+- **[medium] `sentisense_score_3std_deviation`:** NET SentiSense Score is significantly above, 3.2 standard deviations above baseline (current: 72.50, baseline: 3.80)
+- **[medium] `mention_anomaly`:** NET experiencing significant mention volume spike: 203 mentions (2.5σ above its recent baseline)
 <!-- STAGE5_END -->

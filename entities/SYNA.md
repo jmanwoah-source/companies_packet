@@ -3,26 +3,26 @@ ticker: SYNA
 name: "Synaptics Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -81.53
-quant_composite_score: 9.23
+net_score: -83.9
+quant_composite_score: 8.05
 market_cap: 4629164820.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "DEBIT_SPREAD_45D"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -14.63
-s5_sv_pct: 80.22
+s5_d30: -35.72
+s5_sv_pct: 61.47
 s5_dtc: 2.78
 s5_pc_vol: 0.0
-s5_em_5d_pct: 1.03
-s5_div: 0.104
+s5_em_5d_pct: 1.1
+s5_div: 0.02
 s5_wc_mat: 0.814
-s5_updated: "2026-12-16"
+s5_updated: "2026-12-17"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/filing_risk
-wiki_state_hash: bbf6423cd775142a24f07253b28b0487c918ffdaf3cf4f7445a1fa4277fcb245
+wiki_state_hash: 44e417a1d7f784604e75528db64915032748698290d75cda27dbaa4b7115a5f0
 ---
 
 # Synaptics Incorporated (SYNA)
@@ -42,12 +42,12 @@ wiki_state_hash: bbf6423cd775142a24f07253b28b0487c918ffdaf3cf4f7445a1fa4277fcb24
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -81.53 / 9.23 |
+| Net Score / Quant Composite | -83.90 / 8.05 |
 | Market Cap | $4.63B (Sweet Spot $2B-$80B: Yes) |
 | Price | 116.52 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.061 / 1.033 |
+| Bull / Bear Edge | 0.052 / 1.087 |
 
 ## 45-DTE Options Surface
 
@@ -63,17 +63,17 @@ wiki_state_hash: bbf6423cd775142a24f07253b28b0487c918ffdaf3cf4f7445a1fa4277fcb24
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 50, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 49, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (3.93%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-16)
+## Stage 5: Live Signal Telemetry (2026-12-17)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -14.63 | 80.22% | 2.78 | 0.0 | 1.03% | 0.1045 | 0.814 |
+| -35.72 | 61.47% | 2.78 | 0.0 | 1.1% | 0.0197 | 0.814 |
 
 ### PRO Anomalies
 - **[high] `short_interest_spike`:** Short interest in SYNA rose 77% to 4.95M shares (12.6% of float, ~2.8 days to cover)

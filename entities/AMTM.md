@@ -3,14 +3,14 @@ ticker: AMTM
 name: "Amentum Holdings, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 81.28
-quant_composite_score: 90.64
+net_score: 68.75
+quant_composite_score: 84.37
 market_cap: 6127858624.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -21,8 +21,9 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: 1c1f9a8b0affb3cea7afddd359b1ff5a8cfc0de024579d175e7fe3fb52937273
+- gate/approved
+- liquidity/thin_risk
+wiki_state_hash: 4773d7f8f1dd1785f61147575964d8c56b26b5396ef480ff5005f0ce4ef826b0
 ---
 
 # Amentum Holdings, Inc. (AMTM)
@@ -33,28 +34,27 @@ wiki_state_hash: 1c1f9a8b0affb3cea7afddd359b1ff5a8cfc0de024579d175e7fe3fb5293727
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 81.28 / 90.64 |
+| Net Score / Quant Composite | 68.75 / 84.37 |
 | Market Cap | $6.13B (Sweet Spot $2B-$80B: Yes) |
 | Price | 25.06 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.080 / 0.115 |
+| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.844 / 0.128 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3261 / 0.7121 / 0.458 |
-| Primary 0.45d Spread / OI / DTE | 83.33% / 2397 / 30 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.3701 / 0.7121 / 0.520 |
+| Primary 0.45d Spread / OI / DTE | 14.29% / 2382 / 29 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 133.33% / 379.0 |
-| Risk Note |  | convexity_gate: spread 83.3% |
+| 25d Put Wing (Spread / OI) | 28.57% / 390.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 53, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (0.82%)
 
 ## Adversarial Red Team

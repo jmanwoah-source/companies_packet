@@ -3,13 +3,13 @@ ticker: SAIC
 name: "Science Applications International Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 91.68
-quant_composite_score: 95.84
+net_score: 85.39
+quant_composite_score: 92.69
 market_cap: 6712365919.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 0960e1bac54c086ee36f314ae721ea15d57c1a5f7aa1c8729ee5805bfb8d4fac
+wiki_state_hash: 7885bf1b25f40978693beda53d13bd149168d222dda8b251a5834f72aa5e3b67
 ---
 
 # Science Applications International Corporation (SAIC)
@@ -33,28 +33,28 @@ wiki_state_hash: 0960e1bac54c086ee36f314ae721ea15d57c1a5f7aa1c8729ee5805bfb8d4fa
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 91.68 / 95.84 |
+| Net Score / Quant Composite | 85.39 / 92.69 |
 | Market Cap | $6.71B (Sweet Spot $2B-$80B: Yes) |
 | Price | 159.94 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.362 / 0.029 |
+| Bull / Bear Edge | 1.112 / 0.032 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3792 / 0.5457 / 0.695 |
-| Primary 0.45d Spread / OI / DTE | 80.00% / 10 / 30 |
-| 25d Skew Norm / 5d Delta | 0.0047 / -0.0028 |
-| 25d Call Wing (Spread / OI) | 187.10% / 1.0 |
-| 25d Put Wing (Spread / OI) | 127.27% / 1.0 |
-| Risk Note |  | convexity_gate: spread 80.0%; OI 10 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3345 / 0.5460 / 0.613 |
+| Primary 0.45d Spread / OI / DTE | 85.35% / 10 / 29 |
+| 25d Skew Norm / 5d Delta | -0.0712 / -0.0787 |
+| 25d Call Wing (Spread / OI) | 160.98% / 1.0 |
+| 25d Put Wing (Spread / OI) | 121.21% / 4.0 |
+| Risk Note |  | convexity_gate: spread 85.4%; OI 10 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: -13, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-03 (days: -14, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: JEDI (1.59%)
 
 ## Adversarial Red Team

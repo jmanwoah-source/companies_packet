@@ -3,15 +3,15 @@ ticker: BBAI
 name: "BigBear.ai Holdings, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -48.49
-quant_composite_score: 25.75
+net_score: -60.0
+quant_composite_score: 20.0
 market_cap: 823178536.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "DEBIT_SPREAD_45D"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 73b5fe88626d74c44268cdd66c705cf1f87ae31cf18097613b2aff38184c715f
+wiki_state_hash: a742e6a4264412d02a034c2ce9755be52901495bf174bf2a36d65267a667f953
 ---
 
 # BigBear.ai Holdings, Inc. (BBAI)
@@ -32,12 +32,12 @@ wiki_state_hash: 73b5fe88626d74c44268cdd66c705cf1f87ae31cf18097613b2aff38184c715
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -48.49 / 25.75 |
+| Net Score / Quant Composite | -60.00 / 20.00 |
 | Market Cap | $823.2M (Sweet Spot $2B-$80B: No) |
 | Price | 1.71 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.275 / 0.725 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / OK |
+| Bull / Bear Edge | 0.215 / 0.804 |
 
 ## 45-DTE Options Surface
 
@@ -45,9 +45,9 @@ wiki_state_hash: 73b5fe88626d74c44268cdd66c705cf1f87ae31cf18097613b2aff38184c715
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 30 |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 43 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 40.00% / 15067.0 |
+| 25d Call Wing (Spread / OI) | 10.53% / 244.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 

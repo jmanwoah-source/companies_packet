@@ -3,12 +3,12 @@ ticker: AVEX
 name: "Aevex Corp."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -80.26
-quant_composite_score: 9.87
+net_score: -88.0
+quant_composite_score: 6.0
 market_cap: 959995661.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 44bffd005451a79bff3273a05cf5937b684dbd094589cde0ecd44b51aee98b75
+wiki_state_hash: c865c91c828c10907b331900d6f8e4e3087c14a1c6f51492dc826984e89981cd
 ---
 
 # Aevex Corp. (AVEX)
@@ -31,24 +31,24 @@ wiki_state_hash: 44bffd005451a79bff3273a05cf5937b684dbd094589cde0ecd44b51aee98b7
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -80.26 / 9.87 |
+| Net Score / Quant Composite | -88.00 / 6.00 |
 | Market Cap | $960.0M (Sweet Spot $2B-$80B: No) |
 | Price | 17.00 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.060 / 1.000 |
+| Bull / Bear Edge | 0.077 / 1.247 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.9234 / 1.0241 / 0.902 |
-| Primary 0.45d Spread / OI / DTE | 78.26% / 1009 / 30 |
-| 25d Skew Norm / 5d Delta | 0.1515 / 0.0968 |
-| 25d Call Wing (Spread / OI) | 173.33% / 295.0 |
-| 25d Put Wing (Spread / OI) | 116.67% / 51.0 |
-| Risk Note |  | convexity_gate: spread 78.3% |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7116 / 1.0449 / 0.681 |
+| Primary 0.45d Spread / OI / DTE | 58.82% / 297 / 29 |
+| 25d Skew Norm / 5d Delta | 0.1713 / 0.1166 |
+| 25d Call Wing (Spread / OI) | 115.79% / 169.0 |
+| 25d Put Wing (Spread / OI) | 107.69% / 344.0 |
+| Risk Note |  | convexity_gate: spread 58.8% |
 
 ## Catalyst & Constituent ETFs
 

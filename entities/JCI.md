@@ -3,26 +3,26 @@ ticker: JCI
 name: "Johnson Controls International plc"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -52.34
-quant_composite_score: 23.83
+net_score: -76.5
+quant_composite_score: 11.75
 market_cap: 80540838000.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "A_PLUS_LONG"
-s5_d30: 20.41
-s5_sv_pct: 32.05
+s5_d30: 19.11
+s5_sv_pct: 42.57
 s5_dtc: 2.45
-s5_pc_vol: 0.192
-s5_em_5d_pct: 4.81
-s5_div: -0.132
+s5_pc_vol: 0.377
+s5_em_5d_pct: 4.68
+s5_div: -0.102
 s5_wc_mat: 0.713
-s5_updated: "2026-12-16"
+s5_updated: "2026-12-17"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -33,7 +33,7 @@ tags:
 - signal/early_inst_bull
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: a28d573f74ec62033ccb9894ee9d8eb4a1782b47f7f781a6c58fcf9dbb952608
+wiki_state_hash: 20b46ae11ca65d99f38eabc5971815d39d8ac86f12777265127e2cf90e38a631
 ---
 
 # Johnson Controls International plc (JCI)
@@ -44,28 +44,28 @@ wiki_state_hash: a28d573f74ec62033ccb9894ee9d8eb4a1782b47f7f781a6c58fcf9dbb95260
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -52.34 / 23.83 |
+| Net Score / Quant Composite | -76.50 / 11.75 |
 | Market Cap | $80.54B (Sweet Spot $2B-$80B: No) |
 | Price | 134.19 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.366 / 0.860 |
+| Bull / Bear Edge | 0.211 / 1.069 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3325 / 0.4126 / 0.806 |
-| Primary 0.45d Spread / OI / DTE | 27.85% / 481 / 30 |
-| 25d Skew Norm / 5d Delta | 0.1125 / -0.0591 |
-| 25d Call Wing (Spread / OI) | 38.20% / 741.0 |
-| 25d Put Wing (Spread / OI) | 26.42% / 370.0 |
-| Risk Note |  | convexity_gate: spread 27.8% |
+| IV 45d / RV 20d / Vol Ratio | 0.3171 / 0.4315 / 0.735 |
+| Primary 0.45d Spread / OI / DTE | 31.58% / 1 / 43 |
+| 25d Skew Norm / 5d Delta | 0.2513 / 0.0797 |
+| 25d Call Wing (Spread / OI) | 51.28% / 0.0 |
+| 25d Put Wing (Spread / OI) | 36.52% / 0.0 |
+| Risk Note |  | convexity_gate: spread 31.6%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 49, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 48, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (8.72%)
 
 ## Adversarial Red Team
@@ -80,18 +80,18 @@ wiki_state_hash: a28d573f74ec62033ccb9894ee9d8eb4a1782b47f7f781a6c58fcf9dbb95260
 | Tribunal Summary | The corpus provides no evidence of customer concentration, WIP inventory stalls, or dilution spirals. The engine signals confirm negative share count growth and improving gross margins, which de-risk the thesis against typical structural failure modes. While the Altman Z-score (3.765) is below the 4.5 waiver threshold, the absence of negative FCF or backlog deterioration in the provided slice prevents a fortress erosion argument. The long thesis survives on reported facts of margin expansion and share count contraction. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-16)
+## Stage 5: Live Signal Telemetry (2026-12-17)
 - **Action:** `A_PLUS_LONG` | **Signal Hubs:** [[HUB_SIGNAL_A_PLUS_LONG]] | [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 20.41 | 32.05% | 2.45 | 0.1924 | 4.81% | -0.1322 | 0.713 |
+| 19.11 | 42.57% | 2.45 | 0.3774 | 4.68% | -0.1023 | 0.713 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $171.57 was 29% above JCI's recorded price of $132.22 (21 analysts)
 - **[medium] `short_interest_spike`:** Short interest in JCI rose 25% to 10.66M shares (1.8% of float, ~2.5 days to cover)
-- **[medium] `options_skew_extreme`:** JCI 25-delta skew flattened to the 0th percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
+- **[medium] `price_sentiment_divergence`:** JCI price up 3.5% with significantly lower volume (0 vs 4.43M average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $171.57 was 29% above JCI's recorded price of $132.22 (21 analysts)
 
 ### SEC Item 1A Risk Diff (10-K 2026-11-12, mat=0.713)
 - [MODIFIED] Our future success depends on our ability to develop or acquire, manufacture and bring competitive, and increasingly complex, products and services to market quickly and cost-effectively. Our ability 

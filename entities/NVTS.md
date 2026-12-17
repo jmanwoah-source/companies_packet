@@ -3,36 +3,37 @@ ticker: NVTS
 name: "Navitas Semiconductor Corp"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -46.74
-quant_composite_score: 26.63
+net_score: -57.96
+quant_composite_score: 21.02
 market_cap: 1875772395.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 7.16
-s5_sv_pct: 35.91
+s5_d30: 9.54
+s5_sv_pct: 38.35
 s5_dtc: 3.47
-s5_pc_vol: 0.39
-s5_em_5d_pct: 13.2
-s5_div: 0.084
+s5_pc_vol: 0.223
+s5_em_5d_pct: 13.47
+s5_div: 0.059
 s5_wc_mat: 0.876
-s5_updated: "2026-12-16"
+s5_updated: "2026-12-17"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
 - mcap/small
 - tier/neutral
-- gate/approved
-- liquidity/normal
+- gate/note_convexity
+- liquidity/thin_risk
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 8f47047cf57f598c9726cf05f572de6e4bb2da979c077676a477e5ef310e87e3
+- signal/sympathy_lag
+wiki_state_hash: e4b3eb1fa0717e269091f9206dc4a80131fe247cd499e92b7c112500d4f3b073
 ---
 
 # Navitas Semiconductor Corp (NVTS)
@@ -43,23 +44,24 @@ wiki_state_hash: 8f47047cf57f598c9726cf05f572de6e4bb2da979c077676a477e5ef310e87e
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -46.74 / 26.63 |
+| Net Score / Quant Composite | -57.96 / 21.02 |
 | Market Cap | $1.88B (Sweet Spot $2B-$80B: No) |
 | Price | 6.96 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.354 / 0.785 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.286 / 0.848 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9754 / 1.2817 / 0.761 |
-| Primary 0.45d Spread / OI / DTE | 9.52% / 6618 / 30 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 62.86% / 2304.0 |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8829 / 1.2862 / 0.686 |
+| Primary 0.45d Spread / OI / DTE | 17.60% / 28 / 43 |
+| 25d Skew Norm / 5d Delta | 0.0684 / N/A |
+| 25d Call Wing (Spread / OI) | 34.48% / 28.0 |
+| 25d Put Wing (Spread / OI) | 34.48% / 36.0 |
+| Risk Note |  | convexity_gate: OI 28 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,18 +69,19 @@ wiki_state_hash: 8f47047cf57f598c9726cf05f572de6e4bb2da979c077676a477e5ef310e87e
 - Constituent ETFs: XSD (1.90%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-16)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-17)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[POWI]], [[WOLF]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 7.16 | 35.91% | 3.47 | 0.3901 | 13.2% | 0.0836 | 0.876 |
+| 9.54 | 38.35% | 3.47 | 0.2227 | 13.47% | 0.0592 | 0.876 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[WOLF]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $13.10 was 96% above NVTS's recorded price of $6.68 (7 analysts)
-- **[medium] `options_skew_extreme`:** NVTS 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `sentiment_price_divergence`:** NVTS sentiment reads bullish (0.60) while the share price fell 4.3% on Dec 14
+- **[medium] `analyst_target_divergence`:** Analyst mean target $11.96 was 72% above NVTS's recorded price of $6.92 (8 analysts)
+- **[medium] `mentions_3std_deviation`:** NVTS Mentions is significantly above, 3.1 standard deviations above baseline (current: 29.00, baseline: 6.88)
+- **[medium] `mention_anomaly`:** NVTS experiencing significant mention volume spike: 29 mentions (2.6σ above its recent baseline)
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-03, mat=0.876)
 - [ADDED] We may experience difficulties integrating Claros, Inc. (“Claros”) and other future acquired businesses into our existing operations, and we may not realize the anticipated benefits of our acquisition

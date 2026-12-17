@@ -3,8 +3,8 @@ ticker: AOSL
 name: "Alpha and Omega Semiconductor Limited"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -20.74
-quant_composite_score: 39.63
+net_score: -35.89
+quant_composite_score: 32.06
 market_cap: 737549352.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 15985add88a9ddc5f64522741833f35165d7341bbe6cc6b61f163f18c926f3e6
+wiki_state_hash: b98cc4192759d1a2a1c60123dfbd5a3a472b722af009c91c40e4afd9e95145a4
 ---
 
 # Alpha and Omega Semiconductor Limited (AOSL)
@@ -32,28 +32,28 @@ wiki_state_hash: 15985add88a9ddc5f64522741833f35165d7341bbe6cc6b61f163f18c926f3e
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -20.74 / 39.63 |
+| Net Score / Quant Composite | -35.89 / 32.06 |
 | Market Cap | $737.5M (Sweet Spot $2B-$80B: No) |
 | Price | 24.33 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.479 / 0.657 |
+| Bull / Bear Edge | 0.373 / 0.692 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7698 / 1.2301 / 0.626 |
-| Primary 0.45d Spread / OI / DTE | 84.34% / 76 / 30 |
-| 25d Skew Norm / 5d Delta | -0.2742 / N/A |
-| 25d Call Wing (Spread / OI) | 121.74% / 34.0 |
-| 25d Put Wing (Spread / OI) | 191.30% / 2.0 |
-| Risk Note |  | convexity_gate: spread 84.3%; OI 76 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7482 / 1.2643 / 0.592 |
+| Primary 0.45d Spread / OI / DTE | 20.69% / 34 / 29 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | 166.67% / 4.0 |
+| Risk Note |  | convexity_gate: spread 20.7%; OI 34 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 53, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (0.67%)
 
 <!-- STAGE5_START -->

@@ -3,13 +3,13 @@ ticker: KOPN
 name: "Kopin Corp."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -71.12
-quant_composite_score: 14.44
+net_score: -75.0
+quant_composite_score: 12.5
 market_cap: 496634989.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "DEBIT_SPREAD_45D"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: e07ec77b753f4c69973d5361fb8e0b53e2a5e363b8600c8898d363d5825d8829
+wiki_state_hash: 61cecd5f089a1b69ba51b5bb513341407c363e5c563f6192dae243b88bd191b4
 ---
 
 # Kopin Corp. (KOPN)
@@ -32,12 +32,12 @@ wiki_state_hash: e07ec77b753f4c69973d5361fb8e0b53e2a5e363b8600c8898d363d5825d882
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -71.12 / 14.44 |
+| Net Score / Quant Composite | -75.00 / 12.50 |
 | Market Cap | $496.6M (Sweet Spot $2B-$80B: No) |
 | Price | 2.67 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.147 / 0.904 |
+| Bull / Bear Edge | 0.124 / 0.951 |
 
 ## 45-DTE Options Surface
 

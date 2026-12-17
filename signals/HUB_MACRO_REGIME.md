@@ -1,11 +1,11 @@
 ---
 tags:
 - hub/macro_regime
-asof: 2026-12-16
+asof: 2026-12-17
 ---
-# Macro Regime & Tape Filter (2026-12-16)
-- **Market Mood:** `21.8` (**Fear**) | **Fed:** `-0.103` | **AI:** `0.162`
-- **Breadth:** Net `29.67` | Bullish Mentions `64.87%` | Dispersion `0.3736`
+# Macro Regime & Tape Filter (2026-12-17)
+- **Market Mood:** `38.1` (**Anxiety**) | **Fed:** `-0.086` | **AI:** `0.174`
+- **Breadth:** Net `35.43` | Bullish Mentions `63.16%` | Dispersion `0.3418`
 
 ## Signal Hubs
 - [[HUB_SIGNAL_A_PLUS_LONG]] | [[HUB_SIGNAL_CLEAN_SHORT]] | [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
@@ -13,35 +13,35 @@ asof: 2026-12-16
 ## GICS Sector Tone vs. Market
 | Sector | Consensus vs Market |
 |---|---:|
-| Health Care | +0.17 |
-| Real Estate | +0.17 |
-| Communication Services | +0.02 |
-| Industrials | +0.00 |
-| Energy | -0.00 |
-| Consumer Staples | -0.01 |
-| Information Technology | -0.02 |
-| Consumer Discretionary | -0.04 |
-| Financials | -0.05 |
-| Materials | -0.06 |
-| Utilities | -0.10 |
+| Health Care | +0.15 |
+| Real Estate | +0.11 |
+| Information Technology | +0.02 |
+| Industrials | +0.01 |
+| Communication Services | -0.00 |
+| Consumer Staples | -0.03 |
+| Energy | -0.04 |
+| Consumer Discretionary | -0.06 |
+| Utilities | -0.06 |
+| Financials | -0.07 |
+| Materials | -0.10 |
 
-## 7-Layer Macro Friction (2026-12-16)
-- **Regime:** `MIXED_TRANSITION` | **Friction Score:** `-17.0`
-- **30-60 DTE Directive:** `DEBIT_SPREAD_45D_ONLY (cap vega / event-vol guard)`
-- **Fast Referees:** `VIX/VIX3M=0.9682` | `HYG-IEF=0.425%` | `IWM-SPY=-0.357%` | `UUP=0.793%`
-- **Plumbing & Credit Tail:** `CCC OAS=13.7%` (20d `0.41`) | `SOFR-IORB=5.0 bps` | `NetLiq=$5865.72B` (4w `21.57B`) | `Real10Y=2.77%` | `DGS2=4.67%`
+## 7-Layer Macro Friction (2026-12-17)
+- **Regime:** `CREDIT_STRESS_DENIAL` | **Friction Score:** `-3.67`
+- **30-60 DTE Directive:** `DEBIT_SPREAD_45D_PREF (CCC tail / repo tightness — limit outright convexity to A+)`
+- **Fast Referees:** `VIX/VIX3M=0.9231` | `HYG-IEF=0.912%` | `IWM-SPY=-0.839%` | `UUP=-0.525%`
+- **Plumbing & Credit Tail:** `CCC OAS=13.7%` (20d `0.17`) | `SOFR-IORB=3.0 bps` | `NetLiq=$5856.09B` (4w `11.92B`) | `Real10Y=2.81%` | `DGS2=4.71%`
 
 ### Qwen 3.8 Contradiction Brief
-- **Regime vs Referees:** MIXED_TRANSITION (-17.0) clashes with 21.8 [FEAR_HIGH_ANXIETY] and 3.91% [HY_ELEVATED] OAS.
-- **Plumbing vs Narrative:** $5865.7B [EXPANDING] liquidity and +0.083 [BULLISH] sentiment contradict 13.70% [SEVERE_TAIL_STRESS] CCC spreads.
-- **Event & Structure Risk:** No 2026-12-16 events, yet DEBIT_SPREAD_45D_ONLY cap vega against 0.9682 [FLATTENING_CONTANGO] VIX.
+- **Regime vs Referees:** The CREDIT_STRESS_DENIAL regime clashes with severe CCC_OAS stress at 13.70% and elevated HY_OAS of 3.89%.
+- **Plumbing vs Narrative:** NetLiq expanded by $11.9B over 4 weeks, yet MarketMood remains at 38.1/100 indicating elevated anxiety.
+- **Event & Structure Risk:** With no events in the next 48 hours, the VIX/VIX3M ratio of 0.9231 suggests calm contango despite smallcap lag.
 
 ### Per-Pillar Friction
 | Pillar | Covered | Avg d30 | Squeeze Vetoes | Crowded |
 |---|---:|---:|---:|---:|
-| AI_INFRA | 33 | 5.78 | 9 | 0 |
-| DEFENSE | 27 | 3.38 | 8 | 0 |
-| ENERGY_MATERIALS | 36 | -4.66 | 5 | 2 |
-| NEXTGEN_COMPUTE | 23 | 10.97 | 10 | 2 |
-| PHYSICAL_AI_ROBOTICS | 14 | 0.39 | 5 | 1 |
-| SEMI_SUBSYSTEMS | 53 | 3.97 | 7 | 3 |
+| AI_INFRA | 33 | -2.12 | 7 | 0 |
+| DEFENSE | 27 | 5.82 | 13 | 2 |
+| ENERGY_MATERIALS | 36 | -3.02 | 9 | 6 |
+| NEXTGEN_COMPUTE | 23 | 0.09 | 5 | 0 |
+| PHYSICAL_AI_ROBOTICS | 14 | -18.21 | 0 | 2 |
+| SEMI_SUBSYSTEMS | 53 | 1.04 | 13 | 4 |

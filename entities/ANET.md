@@ -3,35 +3,35 @@ ticker: ANET
 name: "Arista Networks, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 52.98
-quant_composite_score: 76.49
+net_score: 25.69
+quant_composite_score: 62.84
 market_cap: 239490104000.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
-short_wing_warning: "OK"
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: "THIN_RISK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -13.52
-s5_sv_pct: 29.27
+s5_d30: -35.21
+s5_sv_pct: 49.39
 s5_dtc: 1.7
-s5_pc_vol: 1.237
-s5_em_5d_pct: 8.45
-s5_div: -0.249
+s5_pc_vol: 0.684
+s5_em_5d_pct: 8.18
+s5_div: -0.179
 s5_wc_mat: 0.112
-s5_updated: "2026-12-16"
+s5_updated: "2026-12-17"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
 - tier/neutral
-- gate/approved
-- liquidity/tight
+- gate/note_convexity
+- liquidity/thin_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 6ea631fb7ad0281eea0777bb8680f593198271922658eda9fac1e08f07480ea9
+wiki_state_hash: de4bc974e54a573d6eb5f4a1490b825eb0a71c2c0cf6a87898fa3fe53f9cac32
 ---
 
 # Arista Networks, Inc. (ANET)
@@ -42,41 +42,42 @@ wiki_state_hash: 6ea631fb7ad0281eea0777bb8680f593198271922658eda9fac1e08f07480ea
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 52.98 / 76.49 |
+| Net Score / Quant Composite | 25.69 / 62.84 |
 | Market Cap | $239.49B (Sweet Spot $2B-$80B: No) |
 | Price | 189.56 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.855 / 0.354 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.615 / 0.391 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6003 / 0.7210 / 0.833 |
-| Primary 0.45d Spread / OI / DTE | 7.28% / 2688 / 30 |
-| 25d Skew Norm / 5d Delta | 0.0665 / -0.0450 |
-| 25d Call Wing (Spread / OI) | 15.69% / 3253.0 |
-| 25d Put Wing (Spread / OI) | 12.45% / 988.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5124 / 0.7602 / 0.674 |
+| Primary 0.45d Spread / OI / DTE | 13.04% / 33 / 43 |
+| 25d Skew Norm / 5d Delta | 0.1265 / 0.0150 |
+| 25d Call Wing (Spread / OI) | 16.59% / 10.0 |
+| 25d Put Wing (Spread / OI) | 16.09% / 2.0 |
+| Risk Note |  | convexity_gate: OI 33 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 57, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-16)
+## Stage 5: Live Signal Telemetry (2026-12-17)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[CIEN]], [[HPE]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -13.52 | 29.27% | 1.7 | 1.2374 | 8.45% | -0.2489 | 0.112 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[CIEN]], [[HPE]]
+| -35.21 | 49.39% | 1.7 | 0.6843 | 8.18% | -0.1791 | 0.112 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[HPE]]
 
 ### PRO Anomalies
-- **[medium] `insider_sell_signal`:** Insiders at Arista Networks, Inc. (ANET) sold $454.5M worth of shares across 124 trades in the past 30 days
+- **[medium] `insider_sell_signal`:** Insiders at Arista Networks, Inc. (ANET) sold $454.7M worth of shares across 125 trades in the past 30 days
+- **[medium] `price_sentiment_divergence`:** ANET price up 7.2% with significantly lower volume (0 vs 7.34M average, 0.0x), weak move that may not be sustainable
 - **[medium] `analyst_target_divergence`:** Analyst mean target $249.30 was 30% above ANET's recorded price of $190.48 (29 analysts)
-- **[medium] `options_pc_ratio_extreme`:** ANET put/call volume ratio reached the 95th percentile of its 1-year range (1.24): put activity is unusually heavy relative to this stock's own history.
 <!-- STAGE5_END -->

@@ -3,26 +3,26 @@ ticker: HPE
 name: "Hewlett Packard Enterprise Company"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 66.09
-quant_composite_score: 83.05
+net_score: 46.76
+quant_composite_score: 73.38
 market_cap: 55456240000.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
-short_wing_warning: "OK"
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: null
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 28.61
-s5_sv_pct: 38.88
+s5_d30: 14.36
+s5_sv_pct: 32.33
 s5_dtc: 2.14
-s5_pc_vol: 0.859
-s5_em_5d_pct: 8.87
-s5_div: 0.122
+s5_pc_vol: 0.335
+s5_em_5d_pct: 8.73
+s5_div: 0.131
 s5_wc_mat: 0.401
-s5_updated: "2026-12-16"
+s5_updated: "2026-12-17"
 tags:
 - pillar/ai_infra
 - etf/dtcr
@@ -30,11 +30,10 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/tight
+- gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 9d8abf0cdc40dd93aab3e0bc4e126fbd7d5f498db971e423669340dc3d7208de
+wiki_state_hash: c3c8acf2c7cc1de0b2fdf2fa69714b273ed5701520a55aa485f360561b01486b
 ---
 
 # Hewlett Packard Enterprise Company (HPE)
@@ -45,23 +44,24 @@ wiki_state_hash: 9d8abf0cdc40dd93aab3e0bc4e126fbd7d5f498db971e423669340dc3d7208d
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 66.09 / 83.05 |
+| Net Score / Quant Composite | 46.76 / 73.38 |
 | Market Cap | $55.46B (Sweet Spot $2B-$80B: Yes) |
 | Price | 42.14 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.941 / 0.265 |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.724 / 0.293 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6337 / 1.1131 / 0.569 |
-| Primary 0.45d Spread / OI / DTE | 7.48% / 2503 / 30 |
-| 25d Skew Norm / 5d Delta | 0.0773 / 0.0506 |
-| 25d Call Wing (Spread / OI) | 17.81% / 874.0 |
-| 25d Put Wing (Spread / OI) | 9.79% / 4615.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5933 / 1.1236 / 0.528 |
+| Primary 0.45d Spread / OI / DTE | 25.44% / 236 / 43 |
+| 25d Skew Norm / 5d Delta | 0.0871 / 0.0604 |
+| 25d Call Wing (Spread / OI) | 25.68% / 9.0 |
+| 25d Put Wing (Spread / OI) | 19.77% / 3.0 |
+| Risk Note |  | convexity_gate: spread 25.4% |
 
 ## Catalyst & Constituent ETFs
 
@@ -69,18 +69,18 @@ wiki_state_hash: 9d8abf0cdc40dd93aab3e0bc4e126fbd7d5f498db971e423669340dc3d7208d
 - Constituent ETFs: DTCR (2.24%), QTUM (1.37%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-16)
+## Stage 5: Live Signal Telemetry (2026-12-17)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ANET]], [[DELL]], [[SMCI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 28.61 | 38.88% | 2.14 | 0.8592 | 8.87% | 0.1222 | 0.401 |
+| 14.36 | 32.33% | 2.14 | 0.3347 | 8.73% | 0.1309 | 0.401 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $64.39 was 51% above HPE's recorded price of $42.64 (21 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $64.39 was 45% above HPE's recorded price of $44.36 (21 analysts)
+- **[medium] `price_sentiment_divergence`:** HPE price up 4.0% with significantly lower volume (0 vs 19.36M average, 0.0x), weak move that may not be sustainable
 - **[medium] `price_sentiment_divergence`:** HPE price up 2.9% with significantly lower volume (0 vs 19.72M average, 0.0x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** HPE sentiment reads bullish (0.35) while the share price fell 1.6% on Dec 14
 
 ### SEC Item 1A Risk Diff (10-K 2026-12-14, mat=0.401)
 - [MODIFIED] •System security risks, data protection incidents, cyberattacks, systems integration issues, or other events could disrupt our internal operations or IT services provided to customers, and any such di

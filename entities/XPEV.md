@@ -3,36 +3,35 @@ ticker: XPEV
 name: "XPeng Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: WATCHLIST
-net_score: -80.25
-quant_composite_score: 9.87
+net_score: -91.42
+quant_composite_score: 4.29
 market_cap: 8464565827.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 1.58
-s5_sv_pct: 31.0
+s5_action: "MONITOR"
+s5_d30: -12.15
+s5_sv_pct: 36.89
 s5_dtc: 4.09
-s5_pc_vol: 0.188
-s5_em_5d_pct: 7.97
-s5_div: 0.072
+s5_pc_vol: 0.207
+s5_em_5d_pct: 7.49
+s5_div: 0.076
 s5_wc_mat: null
-s5_updated: "2026-12-16"
+s5_updated: "2026-12-17"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/watchlist
-- gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
-wiki_state_hash: f470bed67af4b9745ce851a0606788350f44ad049bf88ae4bd1c1cef0a73696a
+- gate/note_convexity
+- liquidity/thin_risk
+wiki_state_hash: a590ef5245a20bc6f97e73165b01012d64c3ef3314f3077fdaabae6f263f6cad
 ---
 
 # XPeng Inc. (XPEV)
@@ -43,24 +42,24 @@ wiki_state_hash: f470bed67af4b9745ce851a0606788350f44ad049bf88ae4bd1c1cef0a73696
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -80.25 / 9.87 |
+| Net Score / Quant Composite | -91.42 / 4.29 |
 | Market Cap | $8.46B (Sweet Spot $2B-$80B: Yes) |
 | Price | 8.91 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.170 / 1.109 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.025 / 1.345 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5302 / 0.7935 / 0.668 |
-| Primary 0.45d Spread / OI / DTE | 24.00% / 6681 / 30 |
-| 25d Skew Norm / 5d Delta | -0.0562 / -0.2725 |
-| 25d Call Wing (Spread / OI) | 13.33% / 9164.0 |
-| 25d Put Wing (Spread / OI) | 53.06% / 5649.0 |
-| Risk Note |  | convexity_gate: spread 24.0% |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5279 / 0.7875 / 0.670 |
+| Primary 0.45d Spread / OI / DTE | 14.04% / 14 / 43 |
+| 25d Skew Norm / 5d Delta | 0.2711 / 0.0548 |
+| 25d Call Wing (Spread / OI) | 158.97% / 5.0 |
+| 25d Put Wing (Spread / OI) | 98.59% / 2.0 |
+| Risk Note |  | convexity_gate: OI 14 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -71,25 +70,25 @@ wiki_state_hash: f470bed67af4b9745ce851a0606788350f44ad049bf88ae4bd1c1cef0a73696
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-12-15 / PUT |
-| Triage / Kill Risk / Score Adj | CAUTION / 37% / -2.0 |
-| 10-K Corpus / Degraded | 10361 chars / No |
-| Primary Risk | No severe bear trap floor. Margin improvement and VW partnership provide moderate support, but high distress metrics (Z=0.51) confirm fragility. |
-| Tribunal Summary | XPeng shows operational improvement (13% veh margin, >2B RMB OCF) and strategic VW partnership, creating a MODERATE bear trap floor. However, AltmanZ=0.51 and PiotroskiF=2 signal severe financial distress. No fortress cash or backlog inflection to offset fundamental weakness. PUT thesis supported by distress, not short squeeze. |
+| As-Of / Direction | 2026-12-17 / PUT |
+| Triage / Kill Risk / Score Adj | PASS / 23% / +2.0 |
+| 10-K Corpus / Degraded | 10325 chars / No |
+| Primary Risk | No immediate bear trap floor. High sentiment divergence (bullish crowd vs falling price) is a short-term risk, but fundamental distress (Z=0.51) dominates 30-60 DTE thesis. |
+| Tribunal Summary | XPeng shows operational improvement (margin expansion, record deliveries) and strategic partnerships (VW, AI tech licensing). However, AltmanZ=0.51 and PiotroskiF=2 confirm severe financial fragility. The 'bullish' social sentiment is a potential short-term squeeze risk, but lacks the fortress balance sheet or cash flow inflection to sustain a rally against macro headwinds. No buyout floor or guid |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-16)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-17)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 1.58 | 31.0% | 4.09 | 0.1881 | 7.97% | 0.0719 | None |
+| -12.15 | 36.89% | 4.09 | 0.2068 | 7.49% | 0.0757 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $15.00 was 68% above XPEV's recorded price of $8.91 (25 analysts)
-- **[medium] `price_sentiment_divergence`:** XPEV price down 3.4% with significantly lower volume (0 vs 9.52M average, 0.0x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** XPEV price up 3.5% with significantly lower volume (0 vs 9.44M average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $15.01 was 74% above XPEV's recorded price of $8.62 (25 analysts)
+- **[medium] `sentiment_price_divergence`:** XPEV sentiment reads bullish (0.54) while the share price fell 3.3% on Dec 16
+- **[medium] `price_sentiment_divergence`:** XPEV price down 3.3% with significantly lower volume (0 vs 9.45M average, 0.0x), weak move that may not be sustainable
 
 ### Active Narratives
 - Tesla Shareholder Meeting: Musk Eyes EU and China FSD Approval This Month, Floats a Cybercab Every 5 Seconds *(sent=0.1904761904761905)*

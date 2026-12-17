@@ -3,26 +3,26 @@ ticker: INTC
 name: "Intel Corp."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -52.3
-quant_composite_score: 23.85
+net_score: -62.9
+quant_composite_score: 18.55
 market_cap: 290464750000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "TIGHT"
-short_wing_warning: "OK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 43.27
-s5_sv_pct: 35.4
+s5_d30: -13.57
+s5_sv_pct: 37.83
 s5_dtc: 1.44
-s5_pc_vol: 0.64
-s5_em_5d_pct: 10.1
-s5_div: 0.037
+s5_pc_vol: 0.542
+s5_em_5d_pct: 10.24
+s5_div: 0.043
 s5_wc_mat: 0.0
-s5_updated: "2026-12-16"
+s5_updated: "2026-12-17"
 tags:
 - pillar/semi_subsystems
 - etf/dtcr
@@ -34,7 +34,7 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 11a3ae839abadb0b57befa1e985b52886aa12a9ac2092d443ebf04f0a431c7cc
+wiki_state_hash: 2babff3e833305e3ab44932a4071d337e2a7759fa754347172696bbcbae2c25c
 ---
 
 # Intel Corp. (INTC)
@@ -45,40 +45,40 @@ wiki_state_hash: 11a3ae839abadb0b57befa1e985b52886aa12a9ac2092d443ebf04f0a431c7c
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -52.30 / 23.85 |
+| Net Score / Quant Composite | -62.90 / 18.55 |
 | Market Cap | $290.46B (Sweet Spot $2B-$80B: No) |
 | Price | 54.65 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.355 / 0.848 |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.286 / 0.915 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7375 / 0.9348 / 0.789 |
-| Primary 0.45d Spread / OI / DTE | 3.00% / 14572 / 30 |
-| 25d Skew Norm / 5d Delta | 0.0754 / -0.0463 |
-| 25d Call Wing (Spread / OI) | 5.79% / 12586.0 |
-| 25d Put Wing (Spread / OI) | 5.49% / 10116.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7060 / 0.9503 / 0.743 |
+| Primary 0.45d Spread / OI / DTE | 4.44% / 358 / 43 |
+| 25d Skew Norm / 5d Delta | 0.0737 / -0.0480 |
+| 25d Call Wing (Spread / OI) | 48.24% / 237.0 |
+| 25d Put Wing (Spread / OI) | 15.96% / 105.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-28 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (3.14%), XSD (1.60%), DTCR (1.26%), QTUM (0.71%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-16)
+## Stage 5: Live Signal Telemetry (2026-12-17)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[GFS]], [[TSEM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 43.27 | 35.4% | 1.44 | 0.6402 | 10.1% | 0.0374 | 0.0 |
+| -13.57 | 37.83% | 1.44 | 0.5416 | 10.24% | 0.0426 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $88.24 was 71% above INTC's recorded price of $51.32 (42 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $88.24 was 64% above INTC's recorded price of $53.65 (42 analysts)
+- **[medium] `price_sentiment_divergence`:** INTC price up 4.5% with significantly lower volume (0 vs 93.20M average, 0.0x), weak move that may not be sustainable
 - **[medium] `options_skew_extreme`:** INTC 25-delta skew steepened to the 99th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `price_sentiment_divergence`:** INTC price down 5.1% with significantly lower volume (0 vs 97.89M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

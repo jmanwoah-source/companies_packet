@@ -3,36 +3,36 @@ ticker: ETN
 name: "Eaton Corporation plc"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -75.46
-quant_composite_score: 12.27
+net_score: -79.18
+quant_composite_score: 10.41
 market_cap: 124463745000.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 15.51
-s5_sv_pct: 28.02
+s5_action: "MONITOR"
+s5_d30: -34.86
+s5_sv_pct: 28.18
 s5_dtc: 2.67
-s5_pc_vol: 0.892
-s5_em_5d_pct: 6.6
-s5_div: -0.003
+s5_pc_vol: 3.864
+s5_em_5d_pct: 6.26
+s5_div: 0.065
 s5_wc_mat: 0.0
-s5_updated: "2026-12-16"
+s5_updated: "2026-12-17"
 tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
+- gate/note_convexity
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 27ab6b389b27c49f2f36771134e70fc9d792797edd80352494edc94a3f1677fe
+- signal/sympathy_lag
+wiki_state_hash: 15eab5bfbbb7790738e1bb8280bd3872a4934d59a7908bd63a168dbf807938a7
 ---
 
 # Eaton Corporation plc (ETN)
@@ -43,41 +43,42 @@ wiki_state_hash: 27ab6b389b27c49f2f36771134e70fc9d792797edd80352494edc94a3f1677f
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -75.46 / 12.27 |
+| Net Score / Quant Composite | -79.18 / 10.41 |
 | Market Cap | $124.46B (Sweet Spot $2B-$80B: No) |
 | Price | 320.37 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.203 / 1.039 |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.183 / 1.098 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4476 / 0.5744 / 0.779 |
-| Primary 0.45d Spread / OI / DTE | 19.72% / 253 / 30 |
-| 25d Skew Norm / 5d Delta | 0.2051 / 0.1216 |
-| 25d Call Wing (Spread / OI) | 48.06% / 261.0 |
-| 25d Put Wing (Spread / OI) | 10.10% / 356.0 |
-| Risk Note |  | convexity_gate: spread 19.7% |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.4259 / 0.5864 / 0.726 |
+| Primary 0.45d Spread / OI / DTE | 16.15% / 0 / 43 |
+| 25d Skew Norm / 5d Delta | 0.1296 / 0.0461 |
+| 25d Call Wing (Spread / OI) | 33.60% / 2.0 |
+| 25d Put Wing (Spread / OI) | 19.78% / 2.0 |
+| Risk Note |  | convexity_gate: OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 48, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 47, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (7.41%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-16)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-17)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[EMR]], [[HUBB]], [[ROK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 15.51 | 28.02% | 2.67 | 0.8925 | 6.6% | -0.0032 | 0.0 |
+| -34.86 | 28.18% | 2.67 | 3.8643 | 6.26% | 0.0648 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[EMR]]
 
 ### PRO Anomalies
-- **[medium] `politician_sell_cluster`:** 3 members of Congress disclosed sales of $ETN in the past 30 days (2 Dems, 1 Rep); trades dated 2026-11-02 to 2026-12-01
-- **[medium] `analyst_target_divergence`:** Analyst mean target $452.65 was 47% above ETN's recorded price of $306.34 (26 analysts)
-- **[medium] `price_sentiment_divergence`:** ETN price down 3.5% with significantly lower volume (0 vs 2.73M average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $444.77 was 41% above ETN's recorded price of $315.24 (26 analysts)
+- **[medium] `sentisense_score_3std_deviation`:** ETN SentiSense Score is significantly above, 3.0 standard deviations above baseline (current: 47.08, baseline: 7.98)
+- **[medium] `price_sentiment_divergence`:** ETN price up 2.9% with significantly lower volume (0 vs 2.74M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

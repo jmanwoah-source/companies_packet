@@ -3,37 +3,39 @@ ticker: OKLO
 name: "Oklo Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 70.42
-quant_composite_score: 85.21
+net_score: 51.2
+quant_composite_score: 75.6
 market_cap: 3540600321.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "THIN_RISK"
-short_wing_warning: "OK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -25.61
-s5_sv_pct: 48.07
+s5_action: "VETO_SQUEEZE"
+s5_d30: 51.9
+s5_sv_pct: 50.1
 s5_dtc: 4.32
-s5_pc_vol: 0.342
-s5_em_5d_pct: 12.92
-s5_div: 0.183
+s5_pc_vol: 0.498
+s5_em_5d_pct: 12.58
+s5_div: 0.154
 s5_wc_mat: 0.727
-s5_updated: "2026-12-16"
+s5_updated: "2026-12-17"
 tags:
 - pillar/energy_materials
 - etf/ura
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
+- gate/note_convexity
 - liquidity/thin_risk
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 7736ba328b4be4be3179f0322f2aeaa388260f3075978c6db4838bb24896826a
+wiki_state_hash: ce60238075c4c2cfe2c6a1c003c57df731177fa3984617b047540c17fdc2e5e5
 ---
 
 # Oklo Inc. (OKLO)
@@ -44,23 +46,24 @@ wiki_state_hash: 7736ba328b4be4be3179f0322f2aeaa388260f3075978c6db4838bb24896826
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 70.42 / 85.21 |
+| Net Score / Quant Composite | 51.20 / 75.60 |
 | Market Cap | $3.54B (Sweet Spot $2B-$80B: Yes) |
 | Price | 18.13 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 0.851 / 0.107 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.655 / 0.175 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.9137 / 0.8368 / 1.092 |
-| Primary 0.45d Spread / OI / DTE | 16.37% / 3204 / 30 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 12.24% / 3259.0 |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | NOTE_CONVEXITY / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.8376 / 0.8415 / 0.995 |
+| Primary 0.45d Spread / OI / DTE | 16.77% / 50 / 43 |
+| 25d Skew Norm / 5d Delta | 0.0529 / 0.0444 |
+| 25d Call Wing (Spread / OI) | 62.07% / 36.0 |
+| 25d Put Wing (Spread / OI) | 30.37% / 32.0 |
+| Risk Note |  | convexity_gate: OI 50 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -78,18 +81,18 @@ wiki_state_hash: 7736ba328b4be4be3179f0322f2aeaa388260f3075978c6db4838bb24896826
 | Tribunal Summary | Strong balance sheet (AltmanZ 20.76) and clear path to commercialization (Groves-1 op, fuel control). However, zero revenue history and extreme options skew (99th percentile) suggest high volatility risk for a 30-60 DTE call. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-16)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-17)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[SMR]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -25.61 | 48.07% | 4.32 | 0.3421 | 12.92% | 0.1832 | 0.727 |
+| 51.9 | 50.1% | 4.32 | 0.4979 | 12.58% | 0.1538 | 0.727 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $46.78 was 156% above OKLO's recorded price of $18.23 (23 analysts)
-- **[medium] `sentiment_price_divergence`:** OKLO sentiment reads bearish (-0.36) while the share price rose 1.5% on Dec 14
-- **[medium] `options_pc_ratio_extreme`:** OKLO put/call volume ratio fell to the 3rd percentile of its 1-year range (0.23): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $46.78 was 151% above OKLO's recorded price of $18.60 (23 analysts)
+- **[medium] `sentiment_price_divergence`:** OKLO sentiment reads bearish (-0.55) while the share price rose 2.0% on Dec 16
+- **[medium] `price_sentiment_divergence`:** OKLO price up 2.0% with significantly lower volume (0 vs 7.77M average, 0.0x), weak move that may not be sustainable
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-06, mat=0.727)
 - [MODIFIED] There are numerous factors that affect our business and operating results, many of which are beyond our control. Except as provided below, there are no material changes to the risk factors previously 
