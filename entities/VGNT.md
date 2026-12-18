@@ -3,8 +3,8 @@ ticker: VGNT
 name: "Versigent PLC"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 61.2
-quant_composite_score: 80.6
+net_score: 66.08
+quant_composite_score: 83.04
 market_cap: 3209971454.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 11ae6db750ea7ffa084297acd14091cf8a0736a585030a10ff3341c77fd5bd34
+wiki_state_hash: 428f7ffdbd91b645b2cda9441ef838898c4ae091920f96c3174fb7624066318b
 ---
 
 # Versigent PLC (VGNT)
@@ -32,28 +32,28 @@ wiki_state_hash: 11ae6db750ea7ffa084297acd14091cf8a0736a585030a10ff3341c77fd5bd3
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 61.20 / 80.60 |
+| Net Score / Quant Composite | 66.08 / 83.04 |
 | Market Cap | $3.21B (Sweet Spot $2B-$80B: Yes) |
 | Price | 45.31 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.768 / 0.163 |
+| Bull / Bear Edge | 0.834 / 0.159 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4556 / 0.5986 / 0.761 |
-| Primary 0.45d Spread / OI / DTE | 48.28% / 31 / 29 |
+| IV 45d / RV 20d / Vol Ratio | 0.4850 / 0.5905 / 0.821 |
+| Primary 0.45d Spread / OI / DTE | 62.07% / 31 / 28 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 194.03% / 0.0 |
-| Risk Note |  | convexity_gate: spread 48.3%; OI 31 < 100 |
+| 25d Call Wing (Spread / OI) | 133.33% / 279.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 62.1%; OI 31 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 48, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 47, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

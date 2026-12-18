@@ -3,8 +3,8 @@ ticker: PWR
 name: "Quanta Services, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -29.51
-quant_composite_score: 35.25
+net_score: -23.55
+quant_composite_score: 38.22
 market_cap: 89814039390.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -14,15 +14,15 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -17.45
-s5_sv_pct: 47.59
+s5_action: "VETO_SQUEEZE"
+s5_d30: 25.58
+s5_sv_pct: 54.47
 s5_dtc: 2.53
-s5_pc_vol: 0.78
-s5_em_5d_pct: 7.15
-s5_div: -0.068
+s5_pc_vol: 0.25
+s5_em_5d_pct: 6.67
+s5_div: -0.112
 s5_wc_mat: 0.0
-s5_updated: "2026-12-17"
+s5_updated: "2026-12-18"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,9 +30,11 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/thin_risk
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 2ebf56bcf3fb7d31ef0d5d346af14040b199c67f6885af04d43f3310767c6ddd
+wiki_state_hash: 8a646b7b3d7d6cf06ccfdf9fe0b2bfb7c900aa852149af1fc78ec479f7f87715
 ---
 
 # Quanta Services, Inc. (PWR)
@@ -43,23 +45,23 @@ wiki_state_hash: 2ebf56bcf3fb7d31ef0d5d346af14040b199c67f6885af04d43f3310767c6dd
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -29.51 / 35.25 |
+| Net Score / Quant Composite | -23.55 / 38.22 |
 | Market Cap | $89.81B (Sweet Spot $2B-$80B: No) |
 | Price | 596.07 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.421 / 0.679 |
+| Bull / Bear Edge | 0.457 / 0.661 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4653 / 0.6910 / 0.673 |
-| Primary 0.45d Spread / OI / DTE | 15.25% / 111 / 29 |
-| 25d Skew Norm / 5d Delta | 0.1283 / -0.0039 |
-| 25d Call Wing (Spread / OI) | 27.31% / 135.0 |
-| 25d Put Wing (Spread / OI) | 19.66% / 370.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.4391 / 0.7384 / 0.595 |
+| Primary 0.45d Spread / OI / DTE | 18.42% / 115 / 28 |
+| 25d Skew Norm / 5d Delta | 0.0872 / N/A |
+| 25d Call Wing (Spread / OI) | 28.04% / 387.0 |
+| 25d Put Wing (Spread / OI) | 20.53% / 82.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,17 +69,17 @@ wiki_state_hash: 2ebf56bcf3fb7d31ef0d5d346af14040b199c67f6885af04d43f3310767c6dd
 - Constituent ETFs: GRID (9.18%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-17)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-18)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ETN]], [[MYRG]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -17.45 | 47.59% | 2.53 | 0.7802 | 7.15% | -0.0675 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[MYRG]]
+| 25.58 | 54.47% | 2.53 | 0.2502 | 6.67% | -0.1117 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[MTZ]]
 
 ### PRO Anomalies
+- **[medium] `options_pc_ratio_extreme`:** PWR put/call volume ratio fell to the 2nd percentile of its 1-year range (0.25): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `price_sentiment_divergence`:** PWR price up 7.7% with significantly lower volume (0 vs 1.49M average, 0.0x), weak move that may not be sustainable
 - **[medium] `analyst_target_divergence`:** Analyst mean target $763.02 was 25% above PWR's recorded price of $606.01 (31 analysts)
-- **[medium] `price_sentiment_divergence`:** PWR price up 4.2% with significantly lower volume (0 vs 1.46M average, 0.0x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** PWR sentiment reads bullish (0.43) while the share price fell 1.3% on Dec 15
 <!-- STAGE5_END -->

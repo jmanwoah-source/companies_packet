@@ -3,35 +3,35 @@ ticker: FORM
 name: "FormFactor, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 44.44
-quant_composite_score: 72.22
+net_score: 54.07
+quant_composite_score: 77.04
 market_cap: 6011165677.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -6.2
-s5_sv_pct: 44.59
+s5_d30: -14.45
+s5_sv_pct: 40.33
 s5_dtc: 2.08
-s5_pc_vol: 0.275
-s5_em_5d_pct: 12.23
-s5_div: -0.085
+s5_pc_vol: 0.351
+s5_em_5d_pct: 10.52
+s5_div: 0.035
 s5_wc_mat: 0.0
-s5_updated: "2026-12-17"
+s5_updated: "2026-12-18"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/thin_risk
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: c3aea0b5f64152cdf1a709718d715a6f4ab321f5aa3849bcfd77a85f0beebb10
+- signal/sympathy_lag
+wiki_state_hash: 0331ba303d2d69d2a5bf0a2cb30c64b86ca8cac03373ad591766984023e88768
 ---
 
 # FormFactor, Inc. (FORM)
@@ -42,40 +42,42 @@ wiki_state_hash: c3aea0b5f64152cdf1a709718d715a6f4ab321f5aa3849bcfd77a85f0beebb1
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 44.44 / 72.22 |
+| Net Score / Quant Composite | 54.07 / 77.04 |
 | Market Cap | $6.01B (Sweet Spot $2B-$80B: Yes) |
 | Price | 76.67 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.661 / 0.255 |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.710 / 0.196 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7240 / 0.9675 / 0.748 |
-| Primary 0.45d Spread / OI / DTE | 17.02% / 206 / 29 |
-| 25d Skew Norm / 5d Delta | 0.1764 / -0.0721 |
-| 25d Call Wing (Spread / OI) | 55.56% / 310.0 |
-| 25d Put Wing (Spread / OI) | 20.90% / 229.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6927 / 1.0162 / 0.682 |
+| Primary 0.45d Spread / OI / DTE | 25.88% / 221 / 28 |
+| 25d Skew Norm / 5d Delta | 0.1331 / N/A |
+| 25d Call Wing (Spread / OI) | 53.97% / 311.0 |
+| 25d Put Wing (Spread / OI) | 36.52% / 228.0 |
+| Risk Note |  | convexity_gate: spread 25.9% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 48, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 47, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-17)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-18)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[AEHR]], [[COHU]], [[KLAC]], [[TER]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -6.2 | 44.59% | 2.08 | 0.2747 | 12.23% | -0.0853 | 0.0 |
+| -14.45 | 40.33% | 2.08 | 0.3511 | 10.52% | 0.0345 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[TER]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $137.70 was 77% above FORM's recorded price of $77.47 (10 analysts)
-- **[medium] `price_sentiment_divergence`:** FORM price up 5.9% with significantly lower volume (0 vs 1.00M average, 0.0x), weak move that may not be sustainable
-- **[medium] `options_skew_extreme`:** FORM 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $135.20 was 60% above FORM's recorded price of $84.26 (10 analysts)
+- **[medium] `options_skew_extreme`:** FORM 25-delta skew steepened to the 96th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** FORM price up 8.8% with significantly lower volume (0 vs 1.00M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

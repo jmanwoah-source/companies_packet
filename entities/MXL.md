@@ -3,8 +3,8 @@ ticker: MXL
 name: "MaxLinear, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -4.47
-quant_composite_score: 47.77
+net_score: -1.94
+quant_composite_score: 49.03
 market_cap: 3967600000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -4.16
-s5_sv_pct: 55.94
+s5_action: "VETO_SQUEEZE"
+s5_d30: 18.64
+s5_sv_pct: 57.65
 s5_dtc: 2.21
-s5_pc_vol: 0.263
-s5_em_5d_pct: 14.91
-s5_div: -0.143
+s5_pc_vol: 0.674
+s5_em_5d_pct: 13.06
+s5_div: -0.051
 s5_wc_mat: 0.0
-s5_updated: "2026-12-17"
+s5_updated: "2026-12-18"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,9 +30,11 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: c1c758c5eb525cef184b887010c11356b9a74ba13ef733d4d854bb4ca1229fd7
+wiki_state_hash: dff28bc47eacad08a0aea7439f1864b8a9f3ecc00f58ccd39bb1afa35825b6a4
 ---
 
 # MaxLinear, Inc. (MXL)
@@ -43,42 +45,42 @@ wiki_state_hash: c1c758c5eb525cef184b887010c11356b9a74ba13ef733d4d854bb4ca1229fd
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -4.47 / 47.77 |
+| Net Score / Quant Composite | -1.94 / 49.03 |
 | Market Cap | $3.97B (Sweet Spot $2B-$80B: Yes) |
 | Price | 43.60 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.498 / 0.536 |
+| Bull / Bear Edge | 0.505 / 0.522 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8874 / 1.4020 / 0.633 |
-| Primary 0.45d Spread / OI / DTE | 25.35% / 526 / 29 |
-| 25d Skew Norm / 5d Delta | 0.1153 / -0.0924 |
-| 25d Call Wing (Spread / OI) | 37.21% / 989.0 |
-| 25d Put Wing (Spread / OI) | 17.60% / 241.0 |
-| Risk Note |  | convexity_gate: spread 25.4% |
+| IV 45d / RV 20d / Vol Ratio | 0.8652 / 1.4694 / 0.589 |
+| Primary 0.45d Spread / OI / DTE | 22.73% / 696 / 28 |
+| 25d Skew Norm / 5d Delta | 0.1026 / N/A |
+| 25d Call Wing (Spread / OI) | 45.61% / 1120.0 |
+| 25d Put Wing (Spread / OI) | 35.05% / 141.0 |
+| Risk Note |  | convexity_gate: spread 22.7% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 49, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 48, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (1.90%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-17)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-18)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[CRDO]], [[MTSI]], [[SMTC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.16 | 55.94% | 2.21 | 0.2626 | 14.91% | -0.1433 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[MTSI]], [[SMTC]]
+| 18.64 | 57.65% | 2.21 | 0.6739 | 13.06% | -0.0505 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[CRDO]], [[SMTC]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $90.91 was 88% above MXL's recorded price of $48.25 (11 analysts)
-- **[medium] `price_sentiment_divergence`:** MXL price up 12.0% with significantly lower volume (0 vs 1.58M average, 0.0x), weak move that may not be sustainable
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on MXL surged to 24% of volume, well above its 20-day avg of 15%
+- **[medium] `analyst_called_it`:** MXL rose 29.2% over the 5 sessions to Dec 17. Wells Fargo raised its price target to $78 on Oct 20, 51 days before the move began. Of the 4 firms that published a price target on MXL in the 90 days before the move, 1 had revised upward, 1 had revised downward and 2 left targets unchanged.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $90.91 was 65% above MXL's recorded price of $54.82 (11 analysts)
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on MXL surged to 26% of volume, well above its 20-day avg of 17%
 <!-- STAGE5_END -->

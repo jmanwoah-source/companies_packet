@@ -3,14 +3,14 @@ ticker: BKSY
 name: "BlackSky Technology Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -73.78
-quant_composite_score: 13.11
+net_score: -77.59
+quant_composite_score: 11.21
 market_cap: 678178182.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -22,8 +22,8 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
-wiki_state_hash: a56f55f59d41b0a4bfd16672794cfff05bb1f3931acb8bdd150892e421a92d98
+- liquidity/normal
+wiki_state_hash: 7a4e81e6c43eb88ea648c1ec3ee342419d43cbb691e0413dbd7b873f733b6907
 ---
 
 # BlackSky Technology Inc. (BKSY)
@@ -34,23 +34,23 @@ wiki_state_hash: a56f55f59d41b0a4bfd16672794cfff05bb1f3931acb8bdd150892e421a92d9
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -73.78 / 13.11 |
+| Net Score / Quant Composite | -77.59 / 11.21 |
 | Market Cap | $678.2M (Sweet Spot $2B-$80B: No) |
 | Price | 16.50 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.249 / 1.052 |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.167 / 1.046 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8404 / 0.9508 / 0.884 |
-| Primary 0.45d Spread / OI / DTE | 15.38% / 282 / 29 |
-| 25d Skew Norm / 5d Delta | -0.0193 / -0.0806 |
-| 25d Call Wing (Spread / OI) | 18.18% / 175.0 |
-| 25d Put Wing (Spread / OI) | 72.73% / 65.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8211 / 0.9754 / 0.842 |
+| Primary 0.45d Spread / OI / DTE | 10.53% / 184 / 28 |
+| 25d Skew Norm / 5d Delta | 0.0616 / N/A |
+| 25d Call Wing (Spread / OI) | 60.00% / 697.0 |
+| 25d Put Wing (Spread / OI) | 48.28% / 726.0 |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,35 +3,36 @@ ticker: BE
 name: "Bloom Energy Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 41.74
-quant_composite_score: 70.87
+net_score: 47.92
+quant_composite_score: 73.96
 market_cap: 52017837863.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -12.86
-s5_sv_pct: 54.45
+s5_d30: -36.71
+s5_sv_pct: 46.08
 s5_dtc: 1.4
-s5_pc_vol: 0.822
-s5_em_5d_pct: 12.16
-s5_div: 0.092
+s5_pc_vol: 0.662
+s5_em_5d_pct: 11.07
+s5_div: 0.175
 s5_wc_mat: 0.0
-s5_updated: "2026-12-17"
+s5_updated: "2026-12-18"
 tags:
 - pillar/energy_materials
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/approved
 - liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 6f41ae406a59be24219bf7806776dccbf4108492c193e9f2f803e56196092bce
+- signal/sympathy_lag
+wiki_state_hash: eb762f97d758f5314bd9acf2f091e4eb9e38d5a09570eceb4020cdab83925d83
 ---
 
 # Bloom Energy Corporation (BE)
@@ -42,41 +43,41 @@ wiki_state_hash: 6f41ae406a59be24219bf7806776dccbf4108492c193e9f2f803e56196092bc
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 41.74 / 70.87 |
+| Net Score / Quant Composite | 47.92 / 73.96 |
 | Market Cap | $52.02B (Sweet Spot $2B-$80B: Yes) |
 | Price | 175.94 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.677 / 0.299 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / OK |
+| Bull / Bear Edge | 0.734 / 0.291 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7668 / 1.3913 / 0.551 |
-| Primary 0.45d Spread / OI / DTE | 12.44% / 82 / 43 |
-| 25d Skew Norm / 5d Delta | 0.0999 / 0.0050 |
-| 25d Call Wing (Spread / OI) | 18.18% / 11.0 |
-| 25d Put Wing (Spread / OI) | 16.67% / 31.0 |
-| Risk Note |  | convexity_gate: OI 82 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7392 / 1.4288 / 0.517 |
+| Primary 0.45d Spread / OI / DTE | 14.09% / 139 / 42 |
+| 25d Skew Norm / 5d Delta | 0.0561 / -0.0052 |
+| 25d Call Wing (Spread / OI) | 12.32% / 108.0 |
+| 25d Put Wing (Spread / OI) | 12.13% / 102.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 49, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 48, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-17)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-18)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ENPH]], [[FCEL]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -12.86 | 54.45% | 1.4 | 0.8217 | 12.16% | 0.0919 | 0.0 |
+| -36.71 | 46.08% | 1.4 | 0.6616 | 11.07% | 0.1749 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ENPH]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $278.73 was 45% above BE's recorded price of $192.02 (26 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $278.73 was 31% above BE's recorded price of $212.21 (26 analysts)
+- **[medium] `price_sentiment_divergence`:** BE price up 10.5% with significantly lower volume (0 vs 15.26M average, 0.0x), weak move that may not be sustainable
 - **[medium] `price_sentiment_divergence`:** BE price up 7.8% with significantly lower volume (0 vs 15.21M average, 0.0x), weak move that may not be sustainable
-- **[medium] `volume_drop_anomaly`:** BE shows unusual volume drop: 6.79M vs 15.64M average (0.4x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

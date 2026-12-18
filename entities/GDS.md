@@ -3,26 +3,26 @@ ticker: GDS
 name: "GDS Holdings Limited"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -85.02
-quant_composite_score: 7.49
+net_score: -87.68
+quant_composite_score: 6.16
 market_cap: 2475595125.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 13.56
-s5_sv_pct: 58.76
+s5_action: "MONITOR"
+s5_d30: -3.44
+s5_sv_pct: 54.95
 s5_dtc: 3.03
-s5_pc_vol: 10.153
-s5_em_5d_pct: 10.38
+s5_pc_vol: 15.194
+s5_em_5d_pct: 10.93
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-17"
+s5_updated: "2026-12-18"
 tags:
 - pillar/ai_infra
 - etf/dtcr
@@ -30,9 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
-wiki_state_hash: c029057ffa6839120795f5bd6393e92d29e65e30bdca580c8bb9d11dcd358bbe
+wiki_state_hash: 9fe0528e81fd2ebdf8ea0af7c74289e717e58cb09813f803f422d15cd77bbe1b
 ---
 
 # GDS Holdings Limited (GDS)
@@ -43,23 +41,23 @@ wiki_state_hash: c029057ffa6839120795f5bd6393e92d29e65e30bdca580c8bb9d11dcd358bb
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -85.02 / 7.49 |
+| Net Score / Quant Composite | -87.68 / 6.16 |
 | Market Cap | $2.48B (Sweet Spot $2B-$80B: Yes) |
 | Price | 12.70 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.066 / 1.134 |
+| Bull / Bear Edge | 0.048 / 1.205 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.7749 / 0.8206 / 0.944 |
-| Primary 0.45d Spread / OI / DTE | 34.15% / 360 / 29 |
-| 25d Skew Norm / 5d Delta | -0.0454 / 0.0640 |
-| 25d Call Wing (Spread / OI) | 145.45% / 178.0 |
-| 25d Put Wing (Spread / OI) | 76.92% / 4020.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7725 / 0.8986 / 0.860 |
+| Primary 0.45d Spread / OI / DTE | 34.15% / 132 / 28 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | 25.00% / 1120.0 |
 | Risk Note |  | convexity_gate: spread 34.1% |
 
 ## Catalyst & Constituent ETFs
@@ -78,16 +76,16 @@ wiki_state_hash: c029057ffa6839120795f5bd6393e92d29e65e30bdca580c8bb9d11dcd358bb
 | Tribunal Summary | GDS shows severe distress (Z=0.45) with no liquidity cushion. CapEx cut reflects caution, not strength. Customer concentration is severe (top 3). Short interest spike (102% vol) confirms bearish sentiment. No evidence of a rebound floor or hidden backlog inflection. PUT thesis remains valid. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-17)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-18)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[DLR]], [[EQIX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 13.56 | 58.76% | 3.03 | 10.1529 | 10.38% | None | None |
+| -3.44 | 54.95% | 3.03 | 15.1937 | 10.93% | None | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $38.43 was 194% above GDS's recorded price of $13.03 (16 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $38.45 was 166% above GDS's recorded price of $14.40 (16 analysts)
 - **[medium] `short_interest_spike`:** Short interest in GDS rose 32% to 19.22M shares (~3.0 days to cover)
-- **[medium] `price_sentiment_divergence`:** GDS price up 4.3% with lower than average volume (2.32M vs 3.03M average, 0.8x), weak move that may not be sustainable
+- **[medium] `price_sentiment_divergence`:** GDS price up 10.5% with significantly lower volume (0 vs 3.14M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

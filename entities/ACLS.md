@@ -3,8 +3,8 @@ ticker: ACLS
 name: "Axcelis Technologies, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -60.93
-quant_composite_score: 19.54
+net_score: -61.96
+quant_composite_score: 19.02
 market_cap: 3100105806.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.19
-s5_sv_pct: 67.87
+s5_d30: -4.01
+s5_sv_pct: 60.12
 s5_dtc: 5.08
-s5_pc_vol: 0.234
-s5_em_5d_pct: 8.73
-s5_div: 0.01
+s5_pc_vol: 0.418
+s5_em_5d_pct: 8.32
+s5_div: 0.049
 s5_wc_mat: 0.0
-s5_updated: "2026-12-17"
+s5_updated: "2026-12-18"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: bee7ac354dc7171d3f113257d0adf3a96ddd1a20ff7bf9bb09abd95429415145
+wiki_state_hash: 34adf7bbf84de6e25d4f8c3f0e1400810c8601f0a063357c01fc4d6b3df90890
 ---
 
 # Axcelis Technologies, Inc. (ACLS)
@@ -41,41 +41,41 @@ wiki_state_hash: bee7ac354dc7171d3f113257d0adf3a96ddd1a20ff7bf9bb09abd9542941514
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -60.93 / 19.54 |
+| Net Score / Quant Composite | -61.96 / 19.02 |
 | Market Cap | $3.10B (Sweet Spot $2B-$80B: Yes) |
 | Price | 100.38 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.291 / 0.893 |
+| Bull / Bear Edge | 0.320 / 0.936 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5699 / 0.8247 / 0.691 |
-| Primary 0.45d Spread / OI / DTE | 53.66% / 108 / 29 |
-| 25d Skew Norm / 5d Delta | 0.0451 / -0.0096 |
-| 25d Call Wing (Spread / OI) | 75.86% / 4.0 |
-| 25d Put Wing (Spread / OI) | 120.00% / 12.0 |
-| Risk Note |  | convexity_gate: spread 53.7% |
+| IV 45d / RV 20d / Vol Ratio | 0.5817 / 0.8478 / 0.686 |
+| Primary 0.45d Spread / OI / DTE | 66.67% / 108 / 28 |
+| 25d Skew Norm / 5d Delta | 0.0096 / 0.0407 |
+| 25d Call Wing (Spread / OI) | 158.33% / 8.0 |
+| 25d Put Wing (Spread / OI) | 170.53% / 12.0 |
+| Risk Note |  | convexity_gate: spread 66.7% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-16 (days: 60, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-17)
+## Stage 5: Live Signal Telemetry (2026-12-18)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ACMR]], [[AEHR]], [[AMAT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.19 | 67.87% | 5.08 | 0.2338 | 8.73% | 0.0099 | 0.0 |
+| -4.01 | 60.12% | 5.08 | 0.4183 | 8.32% | 0.0488 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $128.33 was 26% above ACLS's recorded price of $101.22 (3 analysts)
 - **[medium] `short_interest_spike`:** Short interest in ACLS rose 32% to 1.76M shares (5.8% of float, ~5.1 days to cover)
-- **[medium] `price_sentiment_divergence`:** ACLS price up 6.4% with significantly lower volume (0 vs 372.13K average, 0.0x), weak move that may not be sustainable
+- **[medium] `sentiment_price_divergence`:** ACLS sentiment reads bearish (-0.33) while the share price rose 6.5% on Dec 17
+- **[medium] `price_sentiment_divergence`:** ACLS price up 6.5% with significantly lower volume (0 vs 368.15K average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

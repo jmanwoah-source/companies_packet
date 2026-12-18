@@ -3,8 +3,8 @@ ticker: SEDG
 name: "SolarEdge Technologies, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -79.77
-quant_composite_score: 10.12
+net_score: -75.36
+quant_composite_score: 12.32
 market_cap: 1180707608.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -15,23 +15,23 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -17.68
-s5_sv_pct: 50.71
+s5_d30: -17.66
+s5_sv_pct: 48.54
 s5_dtc: 3.15
-s5_pc_vol: 0.252
-s5_em_5d_pct: 10.72
-s5_div: 0.011
+s5_pc_vol: 0.279
+s5_em_5d_pct: 10.45
+s5_div: -0.085
 s5_wc_mat: 0.722
-s5_updated: "2026-12-17"
+s5_updated: "2026-12-18"
 tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-- signal/retail_crowded
 - signal/filing_risk
-wiki_state_hash: 6511fdf5925bafc2675ad71096ddc20cbd645f57588795a0b3482cc16a544b01
+- signal/sympathy_lag
+wiki_state_hash: c754e679653abca037b4a50cd53854c547c4703f951da89f53d56c6a5035d8f6
 ---
 
 # SolarEdge Technologies, Inc. (SEDG)
@@ -42,24 +42,24 @@ wiki_state_hash: 6511fdf5925bafc2675ad71096ddc20cbd645f57588795a0b3482cc16a544b0
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -79.77 / 10.12 |
+| Net Score / Quant Composite | -75.36 / 12.32 |
 | Market Cap | $1.18B (Sweet Spot $2B-$80B: No) |
 | Price | 19.07 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.121 / 1.049 |
+| Bull / Bear Edge | 0.131 / 0.965 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.7196 / 0.6927 / 1.039 |
-| Primary 0.45d Spread / OI / DTE | 43.59% / 16 / 43 |
-| 25d Skew Norm / 5d Delta | 0.0361 / 0.0358 |
-| 25d Call Wing (Spread / OI) | 57.14% / 2.0 |
-| 25d Put Wing (Spread / OI) | 61.73% / 0.0 |
-| Risk Note |  | convexity_gate: spread 43.6%; OI 16 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7337 / 0.6998 / 1.048 |
+| Primary 0.45d Spread / OI / DTE | 38.37% / 0 / 42 |
+| 25d Skew Norm / 5d Delta | 0.0254 / N/A |
+| 25d Call Wing (Spread / OI) | 86.61% / 4.0 |
+| 25d Put Wing (Spread / OI) | 59.09% / 2.0 |
+| Risk Note |  | convexity_gate: spread 38.4%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -78,18 +78,19 @@ wiki_state_hash: 6511fdf5925bafc2675ad71096ddc20cbd645f57588795a0b3482cc16a544b0
 | Tribunal Summary | Short squeeze risk exists (20.6% float, 3.5 days to cover) and sentiment divergence, but fundamental fragility (distress, losses, tariffs) overwhelmingly supports PUT thesis over 30-60 DTE. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-17)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-18)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ENPH]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -17.68 | 50.71% | 3.15 | 0.2523 | 10.72% | 0.0111 | 0.722 |
+| -17.66 | 48.54% | 3.15 | 0.279 | 10.45% | -0.0848 | 0.722 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ENPH]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $29.00 was 50% above SEDG's recorded price of $19.28 (18 analysts)
-- **[medium] `price_sentiment_divergence`:** SEDG price up 5.9% with lower than average volume (1.69M vs 2.36M average, 0.7x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** SEDG price down 2.1% with lower than average volume (1.35M vs 2.68M average, 0.5x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $27.78 was 39% above SEDG's recorded price of $19.98 (18 analysts)
+- **[high] `mentions_3std_deviation`:** SEDG Mentions is significantly above, 4.2 standard deviations above baseline (current: 17.00, baseline: 4.33)
+- **[medium] `sentisense_score_3std_deviation`:** SEDG SentiSense Score is significantly below, 3.5 standard deviations below baseline (current: -32.49, baseline: -2.58)
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-05, mat=0.722)
 - [MODIFIED] In addition to the other information set forth in this report, you should carefully consider the risks set forth below and the risk factors as described in Part I, Item 1A, “Risk Factors”, in our Annu

@@ -3,34 +3,35 @@ ticker: Q
 name: "Qnity Electronics, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -32.93
-quant_composite_score: 33.54
+net_score: -19.2
+quant_composite_score: 40.4
 market_cap: 22206675602.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -10.44
-s5_sv_pct: 35.1
+s5_d30: 1.27
+s5_sv_pct: 27.81
 s5_dtc: 2.42
-s5_pc_vol: 4.343
-s5_em_5d_pct: 7.29
-s5_div: -0.19
+s5_pc_vol: 4.773
+s5_em_5d_pct: 7.15
+s5_div: -0.061
 s5_wc_mat: 0.0
-s5_updated: "2026-12-17"
+s5_updated: "2026-12-18"
 tags:
 - pillar/semi_subsystems
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 203dcd482d7e08260618eb11d187734c82f666f27a3f47088acfdeb03e7ad1aa
+wiki_state_hash: 7471ebeed9775b1288ebfa7c2903a576f298c30dea6f4168bea0c5cbbdf7e577
 ---
 
 # Qnity Electronics, Inc. (Q)
@@ -41,24 +42,23 @@ wiki_state_hash: 203dcd482d7e08260618eb11d187734c82f666f27a3f47088acfdeb03e7ad1a
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -32.93 / 33.54 |
+| Net Score / Quant Composite | -19.20 / 40.40 |
 | Market Cap | $22.21B (Sweet Spot $2B-$80B: Yes) |
 | Price | 106.23 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.412 / 0.703 |
+| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.453 / 0.618 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4898 / 0.7663 / 0.639 |
-| Primary 0.45d Spread / OI / DTE | 32.65% / 96 / 29 |
-| 25d Skew Norm / 5d Delta | 0.2025 / 0.1536 |
-| 25d Call Wing (Spread / OI) | 31.25% / 318.0 |
-| 25d Put Wing (Spread / OI) | 28.57% / 40.0 |
-| Risk Note |  | convexity_gate: spread 32.7%; OI 96 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.4647 / 0.7905 / 0.588 |
+| Primary 0.45d Spread / OI / DTE | 7.06% / 100 / 28 |
+| 25d Skew Norm / 5d Delta | 0.1737 / N/A |
+| 25d Call Wing (Spread / OI) | 24.18% / 577.0 |
+| 25d Put Wing (Spread / OI) | 23.26% / 43.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -66,16 +66,16 @@ wiki_state_hash: 203dcd482d7e08260618eb11d187734c82f666f27a3f47088acfdeb03e7ad1a
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-17)
+## Stage 5: Live Signal Telemetry (2026-12-18)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ENTG]], [[MKSI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -10.44 | 35.1% | 2.42 | 4.3427 | 7.29% | -0.1903 | 0.0 |
+| 1.27 | 27.81% | 2.42 | 4.7729 | 7.15% | -0.0613 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $168.10 was 52% above Q's recorded price of $110.11 (10 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $168.10 was 44% above Q's recorded price of $116.21 (10 analysts)
+- **[medium] `price_sentiment_divergence`:** Q price up 5.5% with significantly lower volume (0 vs 1.81M average, 0.0x), weak move that may not be sustainable
 - **[medium] `price_sentiment_divergence`:** Q price up 7.2% with significantly lower volume (0 vs 1.83M average, 0.0x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** Q price down 3.3% with lower than average volume (1.45M vs 1.95M average, 0.7x), weak move that may not be sustainable
 <!-- STAGE5_END -->

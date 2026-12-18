@@ -3,8 +3,8 @@ ticker: HPE
 name: "Hewlett Packard Enterprise Company"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 46.76
-quant_composite_score: 73.38
+net_score: 58.08
+quant_composite_score: 79.04
 market_cap: 55456240000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 14.36
-s5_sv_pct: 32.33
+s5_d30: -26.5
+s5_sv_pct: 29.06
 s5_dtc: 2.14
-s5_pc_vol: 0.335
-s5_em_5d_pct: 8.73
-s5_div: 0.131
+s5_pc_vol: 0.377
+s5_em_5d_pct: 8.32
+s5_div: 0.133
 s5_wc_mat: 0.401
-s5_updated: "2026-12-17"
+s5_updated: "2026-12-18"
 tags:
 - pillar/ai_infra
 - etf/dtcr
@@ -33,7 +33,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: c3c8acf2c7cc1de0b2fdf2fa69714b273ed5701520a55aa485f360561b01486b
+wiki_state_hash: f2489ff5bf7ecbd3dfa87a4b5e059e49ffea9429d5e9a6fad6f5632dcd581fd3
 ---
 
 # Hewlett Packard Enterprise Company (HPE)
@@ -44,24 +44,24 @@ wiki_state_hash: c3c8acf2c7cc1de0b2fdf2fa69714b273ed5701520a55aa485f360561b01486
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 46.76 / 73.38 |
+| Net Score / Quant Composite | 58.08 / 79.04 |
 | Market Cap | $55.46B (Sweet Spot $2B-$80B: Yes) |
 | Price | 42.14 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.724 / 0.293 |
+| Bull / Bear Edge | 0.786 / 0.222 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5933 / 1.1236 / 0.528 |
-| Primary 0.45d Spread / OI / DTE | 25.44% / 236 / 43 |
-| 25d Skew Norm / 5d Delta | 0.0871 / 0.0604 |
-| 25d Call Wing (Spread / OI) | 25.68% / 9.0 |
-| 25d Put Wing (Spread / OI) | 19.77% / 3.0 |
-| Risk Note |  | convexity_gate: spread 25.4% |
+| IV 45d / RV 20d / Vol Ratio | 0.5341 / 1.1449 / 0.467 |
+| Primary 0.45d Spread / OI / DTE | 26.55% / 8 / 42 |
+| 25d Skew Norm / 5d Delta | 0.1073 / N/A |
+| 25d Call Wing (Spread / OI) | 13.68% / 9.0 |
+| 25d Put Wing (Spread / OI) | 42.04% / 4.0 |
+| Risk Note |  | convexity_gate: spread 26.5%; OI 8 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -69,18 +69,18 @@ wiki_state_hash: c3c8acf2c7cc1de0b2fdf2fa69714b273ed5701520a55aa485f360561b01486
 - Constituent ETFs: DTCR (2.24%), QTUM (1.37%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-17)
+## Stage 5: Live Signal Telemetry (2026-12-18)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ANET]], [[DELL]], [[SMCI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 14.36 | 32.33% | 2.14 | 0.3347 | 8.73% | 0.1309 | 0.401 |
+| -26.5 | 29.06% | 2.14 | 0.3773 | 8.32% | 0.1333 | 0.401 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $64.39 was 45% above HPE's recorded price of $44.36 (21 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $64.39 was 36% above HPE's recorded price of $47.15 (21 analysts)
+- **[medium] `price_sentiment_divergence`:** HPE price up 6.3% with significantly lower volume (0 vs 19.23M average, 0.0x), weak move that may not be sustainable
 - **[medium] `price_sentiment_divergence`:** HPE price up 4.0% with significantly lower volume (0 vs 19.36M average, 0.0x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** HPE price up 2.9% with significantly lower volume (0 vs 19.72M average, 0.0x), weak move that may not be sustainable
 
 ### SEC Item 1A Risk Diff (10-K 2026-12-14, mat=0.401)
 - [MODIFIED] •System security risks, data protection incidents, cyberattacks, systems integration issues, or other events could disrupt our internal operations or IT services provided to customers, and any such di

@@ -3,8 +3,8 @@ ticker: VNET
 name: "VNET Group, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -38.11
-quant_composite_score: 30.94
+net_score: -33.56
+quant_composite_score: 33.22
 market_cap: 570584273.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 421000bc631de3d8c0a9560067d71378d9094cf9e95bc4ebf3568c44bd5f380c
+wiki_state_hash: fa9168b98ce30b665f1c2fd46de3b6c3955213e30acfc75d99730d9a4b8c441e
 ---
 
 # VNET Group, Inc. (VNET)
@@ -32,12 +32,12 @@ wiki_state_hash: 421000bc631de3d8c0a9560067d71378d9094cf9e95bc4ebf3568c44bd5f380
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -38.11 / 30.94 |
+| Net Score / Quant Composite | -33.56 / 33.22 |
 | Market Cap | $570.6M (Sweet Spot $2B-$80B: No) |
 | Price | 2.04 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.311 / 0.652 |
+| Bull / Bear Edge | 0.338 / 0.634 |
 
 ## 45-DTE Options Surface
 

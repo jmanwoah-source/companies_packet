@@ -3,8 +3,8 @@ ticker: OCTV
 name: "Octave Intelligence plc"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 48.17
-quant_composite_score: 74.08
+net_score: 53.2
+quant_composite_score: 76.6
 market_cap: 5414390043.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: aa5a5834e17548d53a5dc717a5718c102005c52b24904a61568dea49cda7a2b3
+wiki_state_hash: 6a142cba292862cd103ea5b06eab27a142b26dff8926e64eb4fe5ebbd70d9311
 ---
 
 # Octave Intelligence plc (OCTV)
@@ -33,12 +33,12 @@ wiki_state_hash: aa5a5834e17548d53a5dc717a5718c102005c52b24904a61568dea49cda7a2b
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 48.17 / 74.08 |
+| Net Score / Quant Composite | 53.20 / 76.60 |
 | Market Cap | $5.41B (Sweet Spot $2B-$80B: Yes) |
 | Price | 20.17 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.620 / 0.173 |
+| Bull / Bear Edge | 0.673 / 0.169 |
 
 ## 45-DTE Options Surface
 
@@ -49,7 +49,7 @@ wiki_state_hash: aa5a5834e17548d53a5dc717a5718c102005c52b24904a61568dea49cda7a2b
 | Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 52.63% / 60.0 |
+| 25d Put Wing (Spread / OI) | 58.82% / 59.0 |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs

@@ -3,8 +3,8 @@ ticker: CRUS
 name: "Cirrus Logic, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 66.52
-quant_composite_score: 83.26
+net_score: 73.25
+quant_composite_score: 86.63
 market_cap: 5315798481.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.01
-s5_sv_pct: 63.98
+s5_d30: -9.54
+s5_sv_pct: 69.01
 s5_dtc: 4.8
-s5_pc_vol: 1.083
-s5_em_5d_pct: 5.64
-s5_div: -0.082
+s5_pc_vol: 0.343
+s5_em_5d_pct: 4.74
+s5_div: -0.164
 s5_wc_mat: 0.745
-s5_updated: "2026-12-17"
+s5_updated: "2026-12-18"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -32,7 +32,8 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/filing_risk
-wiki_state_hash: 95113b1cd1db073f6d5a210cb3ce90b245d6f238acb087cdc50cc3ffcbb89e7e
+- signal/sympathy_lag
+wiki_state_hash: 9d34a3df92558e891fc6eee12eb76c7cd8d691b4c067df25399d4005732bf162
 ---
 
 # Cirrus Logic, Inc. (CRUS)
@@ -43,12 +44,12 @@ wiki_state_hash: 95113b1cd1db073f6d5a210cb3ce90b245d6f238acb087cdc50cc3ffcbb89e7
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 66.52 / 83.26 |
+| Net Score / Quant Composite | 73.25 / 86.63 |
 | Market Cap | $5.32B (Sweet Spot $2B-$80B: Yes) |
 | Price | 106.61 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.682 / 0.000 |
+| Bull / Bear Edge | 0.794 / 0.000 |
 
 ## 45-DTE Options Surface
 
@@ -56,15 +57,15 @@ wiki_state_hash: 95113b1cd1db073f6d5a210cb3ce90b245d6f238acb087cdc50cc3ffcbb89e7
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 29 |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 28 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 103.03% / 47.0 |
-| 25d Put Wing (Spread / OI) | 136.36% / 15.0 |
+| 25d Call Wing (Spread / OI) | 72.73% / 47.0 |
+| 25d Put Wing (Spread / OI) | 70.97% / 15.0 |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 46, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.98%), QTUM (0.93%)
 
 ## Adversarial Red Team
@@ -78,18 +79,19 @@ wiki_state_hash: 95113b1cd1db073f6d5a210cb3ce90b245d6f238acb087cdc50cc3ffcbb89e7
 | Tribunal Summary | Bull trap risk: Management acknowledges 'severe' margin pressure and wafer cost headwinds from RF providers. Gross margins expected to decline from 51-53% peak. While backlog is strong, margin compression threatens EPS growth for 30-60 DTE call holders. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-17)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-18)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[SWKS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 63.98% | 4.8 | 1.0833 | 5.64% | -0.0824 | 0.745 |
+| -9.54 | 69.01% | 4.8 | 0.3425 | 4.74% | -0.164 | 0.745 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[SWKS]]
 
 ### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** CRUS sentiment reads bearish (-0.50) while the share price rose 1.5% on Dec 17
 - **[medium] `analyst_target_divergence`:** Analyst mean target $136.67 was 25% above CRUS's recorded price of $108.81 (3 analysts)
 - **[medium] `price_sentiment_divergence`:** CRUS price up 3.4% with lower than average volume (476.81K vs 718.29K average, 0.7x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** CRUS sentiment reads bullish (0.80) while the share price fell 1.1% on Dec 15
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-04, mat=0.745)
 - [MODIFIED] second quarters of fiscal years 2027 and 2026, our ten largest end customers represented approximately 97 percent of our net sales. For the first six months of fiscal years 2027 and 2026, our ten larg

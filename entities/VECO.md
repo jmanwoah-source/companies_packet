@@ -3,8 +3,8 @@ ticker: VECO
 name: "Veeco Instruments Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -90.14
-quant_composite_score: 4.93
+net_score: -89.27
+quant_composite_score: 5.37
 market_cap: 2352673241.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,21 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 50.95
+s5_d30: 8.03
+s5_sv_pct: 54.64
 s5_dtc: 6.93
-s5_pc_vol: 0.143
-s5_em_5d_pct: 10.38
+s5_pc_vol: 0.412
+s5_em_5d_pct: 10.45
 s5_div: 0.02
 s5_wc_mat: 0.0
-s5_updated: "2026-12-17"
+s5_updated: "2026-12-18"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 5bab30e07969e77b2ae78a68f0f7d68d6a230df21e44b0639b2f4a26c55f37c3
+wiki_state_hash: a98cd75305101a4d8f7459f457b712fd80b07b13f7ce156d67c7a4b92f00d957
 ---
 
 # Veeco Instruments Inc. (VECO)
@@ -40,24 +40,24 @@ wiki_state_hash: 5bab30e07969e77b2ae78a68f0f7d68d6a230df21e44b0639b2f4a26c55f37c
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -90.14 / 4.93 |
+| Net Score / Quant Composite | -89.27 / 5.37 |
 | Market Cap | $2.35B (Sweet Spot $2B-$80B: Yes) |
 | Price | 38.48 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.037 / 1.295 |
+| Bull / Bear Edge | 0.041 / 1.261 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6751 / 0.7572 / 0.891 |
-| Primary 0.45d Spread / OI / DTE | 94.25% / 1 / 29 |
-| 25d Skew Norm / 5d Delta | 0.0664 / N/A |
-| 25d Call Wing (Spread / OI) | 194.81% / 0.0 |
-| 25d Put Wing (Spread / OI) | 160.44% / 0.0 |
-| Risk Note |  | convexity_gate: spread 94.3%; OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6206 / 0.7788 / 0.797 |
+| Primary 0.45d Spread / OI / DTE | 144.19% / 2 / 28 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | 103.03% / 7.0 |
+| Risk Note |  | convexity_gate: spread 144.2%; OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -75,18 +75,18 @@ wiki_state_hash: 5bab30e07969e77b2ae78a68f0f7d68d6a230df21e44b0639b2f4a26c55f37c
 | Tribunal Summary | PUT thesis faces severe headwinds: Fortress balance sheet, strong AI-driven demand, growing backlog, and merger support. High probability of upside surprise or stability. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-17)
+## Stage 5: Live Signal Telemetry (2026-12-18)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 50.95% | 6.93 | 0.1429 | 10.38% | 0.0197 | 0.0 |
+| 8.03 | 54.64% | 6.93 | 0.4118 | 10.45% | 0.0197 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $58.67 was 52% above VECO's recorded price of $38.40 (3 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $58.67 was 44% above VECO's recorded price of $40.63 (3 analysts)
+- **[medium] `price_sentiment_divergence`:** VECO price up 5.8% with significantly lower volume (0 vs 542.14K average, 0.0x), weak move that may not be sustainable
 - **[medium] `price_sentiment_divergence`:** VECO price up 4.7% with significantly lower volume (0 vs 544.95K average, 0.0x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** VECO price down 3.4% with lower than average volume (407.77K vs 551.93K average, 0.7x), weak move that may not be sustainable
 
 ### Active Narratives
 - Vicor Executives Sell Shares Amid Market Turbulence *(sent=-0.7272727272727273)*

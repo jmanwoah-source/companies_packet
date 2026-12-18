@@ -1,6 +1,6 @@
 ---
 list_type: mirage_short
-generated: "2026-12-17 16:42 EST"
+generated: "2026-12-18 16:41 EST"
 count: 0
 tags:
   - hub/tier_list
@@ -9,6 +9,6 @@ tags:
 
 # Mirage Short List — Top Put Breakdowns
 
-**Generated:** 2026-12-17 16:42 EST · **Tickers:** 0
+**Generated:** 2026-12-18 16:41 EST · **Tickers:** 0
 
 _No tickers currently qualify._

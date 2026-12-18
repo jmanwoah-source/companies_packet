@@ -3,8 +3,8 @@ ticker: LAR
 name: "Lithium Argentina AG"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -76.75
-quant_composite_score: 11.62
+net_score: -74.97
+quant_composite_score: 12.52
 market_cap: 550070000.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 5d47547e3218875451b1831fe35c1e2fc31c7e0e7dd95d4bc8db5b9b8671feb0
+wiki_state_hash: a964953964e4072c5a8be72e7093bec9ae797781bfd49c0a2306e6b56fa4ceb6
 ---
 
 # Lithium Argentina AG (LAR)
@@ -32,12 +32,12 @@ wiki_state_hash: 5d47547e3218875451b1831fe35c1e2fc31c7e0e7dd95d4bc8db5b9b8671feb
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -76.75 / 11.62 |
+| Net Score / Quant Composite | -74.97 / 12.52 |
 | Market Cap | $550.1M (Sweet Spot $2B-$80B: No) |
 | Price | 3.35 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.107 / 0.969 |
+| Bull / Bear Edge | 0.116 / 0.942 |
 
 ## 45-DTE Options Surface
 

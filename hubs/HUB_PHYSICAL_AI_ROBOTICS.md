@@ -7,7 +7,7 @@ entity_count: 17
 tags:
   - hub/pillar
   - pillar/physical_ai_robotics
-wiki_state_hash: d56e750aca08923a88de7c3a53dea1b764896dc5d924381dc099ba9139a06b67
+wiki_state_hash: 42a2d5dcebf4da7fcc4815f7999a5687a20d2f2430739ea8b155fd8165dcb947
 ---
 
 # Physical AI & Robotics (HUB_PHYSICAL_AI_ROBOTICS)
@@ -16,7 +16,7 @@ wiki_state_hash: d56e750aca08923a88de7c3a53dea1b764896dc5d924381dc099ba9139a06b6
 
 | Benchmark | Price | 20d RS (%) | 20d RV | Verdict | Regime Mult | US10Y |
 |---|---|---|---|---|---|---|
-| ROBO | 70.75 | 3.25 | 0.4854 | CAUTIOUS_FRICTION | 0.73 | 4.99 |
+| ROBO | 71.23 | 6.17 | 0.4782 | CAUTIOUS_FRICTION | 0.79 | 4.98 |
 
 ## GOLDEN Setups
 
@@ -28,20 +28,20 @@ wiki_state_hash: d56e750aca08923a88de7c3a53dea1b764896dc5d924381dc099ba9139a06b6
 
 ## All Entities (17)
 
-- [[AMBA]] — NEUTRAL (net -48.95, NOTE_LOW_LIQ)
-- [[CGNX]] — NEUTRAL (net 27.10, NOTE_LOW_LIQ)
-- [[COHR]] — NEUTRAL (net -65.23, NOTE_CONVEXITY)
-- [[DE]] — NEUTRAL (net -82.04, NOTE_LOW_LIQ)
-- [[GXO]] — NEUTRAL (net -12.84, APPROVED)
-- [[IPGP]] — NEUTRAL (net 62.37, NOTE_LOW_LIQ)
-- [[JBTM]] — NEUTRAL (net 24.21, NOTE_LOW_LIQ)
-- [[JOBY]] — NEUTRAL (net -36.31, NOTE_LOW_LIQ)
-- [[NDSN]] — NEUTRAL (net 56.88, NOTE_LOW_LIQ)
-- [[NOVT]] — NEUTRAL (net -68.44, NOTE_LOW_LIQ)
-- [[OCTV]] — NEUTRAL (net 48.17, NOTE_CONVEXITY)
-- [[ONDS]] — NEUTRAL (net 12.00, NOTE_LOW_LIQ)
-- [[OUST]] — NEUTRAL (net -86.41, NOTE_LOW_LIQ)
-- [[ROK]] — NEUTRAL (net -19.10, NOTE_LOW_LIQ)
-- [[SYM]] — NEUTRAL (net 79.11, NOTE_LOW_LIQ)
-- [[XPEV]] — WATCHLIST (net -91.42, NOTE_CONVEXITY)
-- [[ZBRA]] — NEUTRAL (net -44.40, NOTE_LOW_LIQ)
+- [[AMBA]] — NEUTRAL (net -51.54, NOTE_LOW_LIQ)
+- [[CGNX]] — NEUTRAL (net 33.85, NOTE_LOW_LIQ)
+- [[COHR]] — NEUTRAL (net -61.92, NOTE_CONVEXITY)
+- [[DE]] — NEUTRAL (net -80.25, NOTE_LOW_LIQ)
+- [[GXO]] — NEUTRAL (net -18.14, NOTE_LOW_LIQ)
+- [[IPGP]] — NEUTRAL (net 61.71, NOTE_LOW_LIQ)
+- [[JBTM]] — NEUTRAL (net 23.76, NOTE_LOW_LIQ)
+- [[JOBY]] — NEUTRAL (net -24.25, NOTE_LOW_LIQ)
+- [[NDSN]] — NEUTRAL (net 51.24, NOTE_LOW_LIQ)
+- [[NOVT]] — NEUTRAL (net -70.51, NOTE_LOW_LIQ)
+- [[OCTV]] — NEUTRAL (net 53.20, NOTE_CONVEXITY)
+- [[ONDS]] — NEUTRAL (net 14.55, APPROVED)
+- [[OUST]] — NEUTRAL (net -82.90, NOTE_LOW_LIQ)
+- [[ROK]] — NEUTRAL (net -2.98, NOTE_LOW_LIQ)
+- [[SYM]] — NEUTRAL (net 78.04, NOTE_LOW_LIQ)
+- [[XPEV]] — WATCHLIST (net -86.01, NOTE_LOW_LIQ)
+- [[ZBRA]] — NEUTRAL (net -46.95, NOTE_LOW_LIQ)

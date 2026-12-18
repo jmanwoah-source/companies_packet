@@ -3,8 +3,8 @@ ticker: AZZ
 name: "AZZ Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 62.05
-quant_composite_score: 81.02
+net_score: 70.1
+quant_composite_score: 85.05
 market_cap: 3696961940.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -18.64
-s5_sv_pct: 44.24
+s5_action: "VETO_SQUEEZE"
+s5_d30: 18.46
+s5_sv_pct: 56.05
 s5_dtc: 3.26
-s5_pc_vol: 0.0
-s5_em_5d_pct: 6.53
+s5_pc_vol: 6.0
+s5_em_5d_pct: 6.26
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-17"
+s5_updated: "2026-12-18"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,8 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: f1f6e224f8b281f9be370132163f701edf6ac8a8771111e1d1bc555a9ab45a28
+wiki_state_hash: 69c8c6c1907766960dbd2d2a64fb19e66de2add23ec94e8acd4fe1f20e680250
 ---
 
 # AZZ Inc. (AZZ)
@@ -42,28 +44,28 @@ wiki_state_hash: f1f6e224f8b281f9be370132163f701edf6ac8a8771111e1d1bc555a9ab45a2
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 62.05 / 81.02 |
+| Net Score / Quant Composite | 70.10 / 85.05 |
 | Market Cap | $3.70B (Sweet Spot $2B-$80B: Yes) |
 | Price | 123.55 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.745 / 0.128 |
+| Bull / Bear Edge | 0.808 / 0.069 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.4286 / 0.4306 / 0.995 |
-| Primary 0.45d Spread / OI / DTE | 77.46% / 2 / 29 |
-| 25d Skew Norm / 5d Delta | 0.1377 / 0.1348 |
-| 25d Call Wing (Spread / OI) | 166.67% / 2.0 |
-| 25d Put Wing (Spread / OI) | 94.34% / 0.0 |
-| Risk Note |  | convexity_gate: spread 77.5%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4178 / 0.4380 / 0.954 |
+| Primary 0.45d Spread / OI / DTE | 56.18% / 2 / 28 |
+| 25d Skew Norm / 5d Delta | 0.0644 / N/A |
+| 25d Call Wing (Spread / OI) | 160.78% / 6.0 |
+| 25d Put Wing (Spread / OI) | 93.33% / 0.0 |
+| Risk Note |  | convexity_gate: spread 56.2%; OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-06 (days: 20, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-06 (days: 19, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: GRID (0.02%)
 
 ## Adversarial Red Team
@@ -77,16 +79,16 @@ wiki_state_hash: f1f6e224f8b281f9be370132163f701edf6ac8a8771111e1d1bc555a9ab45a2
 | Tribunal Summary | Transcript shows strong Q2 execution (+16.7% sales) and steady backlog with no churn. Acquisition impact minimal (1 month). Winter risk noted but managed. No dilution or margin compression evident. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-17)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-18)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -18.64 | 44.24% | 3.26 | 0.0 | 6.53% | None | 0.0 |
+| 18.46 | 56.05% | 3.26 | 6.0 | 6.26% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $162.30 was 32% above AZZ's recorded price of $122.90 (10 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $162.30 was 29% above AZZ's recorded price of $125.52 (10 analysts)
+- **[medium] `price_sentiment_divergence`:** AZZ price up 2.1% with lower than average volume (127.07K vs 174.41K average, 0.7x), weak move that may not be sustainable
 - **[medium] `mention_anomaly`:** AZZ experiencing significant mention volume spike: 9 mentions (2.0σ above its recent baseline)
-- **[medium] `price_sentiment_divergence`:** AZZ price down 2.6% with significantly lower volume (0 vs 178.28K average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

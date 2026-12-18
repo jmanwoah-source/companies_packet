@@ -1,74 +1,63 @@
 ---
 tags:
 - hub/sympathy_radar
-asof: 2026-12-17
+asof: 2026-12-18
 ---
-# Sympathy-Lag Contagion Radar (2026-12-17)
+# Sympathy-Lag Contagion Radar (2026-12-18)
 Back to [[SIGNAL_COCKPIT]] | [[HUB_MACRO_REGIME]]
 
 | Surging Leader | Leader d30 | Lagging Peer | Peer d30 | Peer Net | Peer Conv |
 |---|---:|---|---:|---:|---|
-| [[OKLO]] | +51.9 | [[SMR]] | -2.88 | 21.7 | NEUTRAL |
-| [[LHX]] | +50.4 | [[GD]] | -14.58 | 54.3 | NEUTRAL |
-| [[LHX]] | +50.4 | [[LDOS]] | -18.15 | 68.2 | CHEAP_CONVEXITY |
-| [[LHX]] | +50.4 | [[LMT]] | 2.53 | 29.2 | RICH_VOL |
-| [[LHX]] | +50.4 | [[NOC]] | -35.04 | 24.9 | RICH_VOL |
-| [[PSN]] | +43.8 | [[LDOS]] | -18.15 | 68.2 | CHEAP_CONVEXITY |
-| [[ASTS]] | +40.0 | [[IRDM]] | 7.66 | 29.9 | NO_DATA |
-| [[AAOI]] | +38.9 | [[COHR]] | -43.75 | -65.2 | CHEAP_CONVEXITY |
-| [[AAOI]] | +38.9 | [[LITE]] | -0.7 | 19.6 | CHEAP_CONVEXITY |
-| [[BETA]] | +38.8 | [[ACHR]] | 22.0 | 9.5 | RICH_VOL |
-| [[BETA]] | +38.8 | [[JOBY]] | -19.23 | -36.3 | NEUTRAL |
-| [[BIDU]] | +34.2 | [[BABA]] | 4.64 | -65.8 | NEUTRAL |
-| [[WDC]] | +32.2 | [[SNDK]] | 13.78 | 77.5 | CHEAP_CONVEXITY |
-| [[WDC]] | +32.2 | [[STX]] | 17.6 | 67.9 | CHEAP_CONVEXITY |
-| [[ADI]] | +30.6 | [[MCHP]] | 2.83 | -83.0 | CHEAP_CONVEXITY |
-| [[ADI]] | +30.6 | [[NXPI]] | 5.88 | -85.5 | CHEAP_CONVEXITY |
-| [[ADI]] | +30.6 | [[ON]] | 0.0 | -80.7 | CHEAP_CONVEXITY |
-| [[ADI]] | +30.6 | [[STM]] | -8.72 | -77.2 | CHEAP_CONVEXITY |
-| [[ADI]] | +30.6 | [[TXN]] | -23.91 | 7.4 | CHEAP_CONVEXITY |
-| [[QCOM]] | +28.4 | [[NXPI]] | 5.88 | -85.5 | CHEAP_CONVEXITY |
-| [[QCOM]] | +28.4 | [[TXN]] | -23.91 | 7.4 | CHEAP_CONVEXITY |
-| [[CDNS]] | +26.4 | [[SNPS]] | 11.73 | -29.8 | CHEAP_CONVEXITY |
-| [[MRVL]] | +25.6 | [[CBRS]] | 5.04 | -91.6 | CHEAP_CONVEXITY |
-| [[MRVL]] | +25.6 | [[CRDO]] | -18.0 | 30.4 | CHEAP_CONVEXITY |
-| [[MRVL]] | +25.6 | [[LITE]] | -0.7 | 19.6 | CHEAP_CONVEXITY |
-| [[BA]] | +25.5 | [[RTX]] | 3.34 | -24.5 | RICH_VOL |
-| [[RKLB]] | +25.1 | [[LUNR]] | -6.65 | -85.6 | CHEAP_CONVEXITY |
-| [[RKLB]] | +25.1 | [[RDW]] | -15.56 | -67.2 | CHEAP_CONVEXITY |
-| [[SMTC]] | +24.1 | [[CRDO]] | -18.0 | 30.4 | CHEAP_CONVEXITY |
-| [[SMTC]] | +24.1 | [[MXL]] | -4.16 | -4.5 | CHEAP_CONVEXITY |
-| [[ONTO]] | +24.0 | [[KLAC]] | -22.94 | 22.5 | CHEAP_CONVEXITY |
-| [[MYRG]] | +22.2 | [[MTZ]] | -5.53 | -69.7 | CHEAP_CONVEXITY |
-| [[MYRG]] | +22.2 | [[PRIM]] | 4.01 | 72.2 | CHEAP_CONVEXITY |
-| [[MYRG]] | +22.2 | [[PWR]] | -17.45 | -29.5 | CHEAP_CONVEXITY |
-| [[ACHR]] | +22.0 | [[JOBY]] | -19.23 | -36.3 | NEUTRAL |
-| [[IONQ]] | +21.7 | [[QNT]] | -5.53 | -55.1 | CHEAP_CONVEXITY |
-| [[IONQ]] | +21.7 | [[QUBT]] | 5.53 | 15.8 | CHEAP_CONVEXITY |
-| [[WOLF]] | +21.0 | [[NVTS]] | 9.54 | -58.0 | CHEAP_CONVEXITY |
-| [[WOLF]] | +21.0 | [[ON]] | 0.0 | -80.7 | CHEAP_CONVEXITY |
-| [[WOLF]] | +21.0 | [[STM]] | -8.72 | -77.2 | CHEAP_CONVEXITY |
-| [[ALAB]] | +20.7 | [[CRDO]] | -18.0 | 30.4 | CHEAP_CONVEXITY |
-| [[ALAB]] | +20.7 | [[RMBS]] | -13.56 | 64.7 | CHEAP_CONVEXITY |
-| [[NTAP]] | +20.1 | [[DELL]] | -20.67 | 51.6 | CHEAP_CONVEXITY |
-| [[NTAP]] | +20.1 | [[NTNX]] | 4.01 | 66.7 | CHEAP_CONVEXITY |
-| [[NTAP]] | +20.1 | [[P]] | -32.51 | -24.6 | CHEAP_CONVEXITY |
-| [[HII]] | +18.6 | [[GD]] | -14.58 | 54.3 | NEUTRAL |
-| [[HII]] | +18.6 | [[LMT]] | 2.53 | 29.2 | RICH_VOL |
-| [[QBTS]] | +17.3 | [[QNT]] | -5.53 | -55.1 | CHEAP_CONVEXITY |
-| [[QBTS]] | +17.3 | [[QUBT]] | 5.53 | 15.8 | CHEAP_CONVEXITY |
-| [[RGTI]] | +16.0 | [[QNT]] | -5.53 | -55.1 | CHEAP_CONVEXITY |
-| [[RGTI]] | +16.0 | [[QUBT]] | 5.53 | 15.8 | CHEAP_CONVEXITY |
-| [[INFQ]] | +15.7 | [[QUBT]] | 5.53 | 15.8 | CHEAP_CONVEXITY |
-| [[SITM]] | +14.7 | [[MCHP]] | 2.83 | -83.0 | CHEAP_CONVEXITY |
-| [[EMR]] | +14.7 | [[ETN]] | -34.86 | -79.2 | CHEAP_CONVEXITY |
-| [[EMR]] | +14.7 | [[HON]] | -5.85 | -9.9 | NEUTRAL |
-| [[EMR]] | +14.7 | [[ROK]] | -64.88 | -19.1 | CHEAP_CONVEXITY |
-| [[MTSI]] | +14.4 | [[CRDO]] | -18.0 | 30.4 | CHEAP_CONVEXITY |
-| [[MTSI]] | +14.4 | [[MXL]] | -4.16 | -4.5 | CHEAP_CONVEXITY |
-| [[HPE]] | +14.4 | [[ANET]] | -35.21 | 25.7 | CHEAP_CONVEXITY |
-| [[HPE]] | +14.4 | [[DELL]] | -20.67 | 51.6 | CHEAP_CONVEXITY |
-| [[GDS]] | +13.6 | [[DLR]] | -21.34 | -81.0 | CHEAP_CONVEXITY |
-| [[GDS]] | +13.6 | [[EQIX]] | -22.23 | -64.4 | CHEAP_CONVEXITY |
-| [[KRMN]] | +13.6 | [[KTOS]] | -1.19 | 6.7 | NEUTRAL |
-| [[KRMN]] | +13.6 | [[MRCY]] | -8.03 | 45.2 | CHEAP_CONVEXITY |
+| [[CRDO]] | +49.1 | [[ALAB]] | 30.74 | 26.5 | CHEAP_CONVEXITY |
+| [[CRDO]] | +49.1 | [[MRVL]] | 33.9 | 2.7 | CHEAP_CONVEXITY |
+| [[CRDO]] | +49.1 | [[MTSI]] | -4.01 | 22.4 | CHEAP_CONVEXITY |
+| [[CRDO]] | +49.1 | [[MXL]] | 18.64 | -1.9 | CHEAP_CONVEXITY |
+| [[SMTC]] | +46.1 | [[MTSI]] | -4.01 | 22.4 | CHEAP_CONVEXITY |
+| [[SMTC]] | +46.1 | [[MXL]] | 18.64 | -1.9 | CHEAP_CONVEXITY |
+| [[MTZ]] | +45.1 | [[MYRG]] | 18.22 | 56.9 | CHEAP_CONVEXITY |
+| [[MTZ]] | +45.1 | [[PRIM]] | 3.5 | 73.9 | CHEAP_CONVEXITY |
+| [[MTZ]] | +45.1 | [[PWR]] | 25.58 | -23.6 | CHEAP_CONVEXITY |
+| [[BA]] | +44.4 | [[RTX]] | -11.28 | -23.0 | RICH_VOL |
+| [[QBTS]] | +41.1 | [[INFQ]] | -30.7 | -59.5 | CHEAP_CONVEXITY |
+| [[QBTS]] | +41.1 | [[IONQ]] | 4.4 | -85.5 | CHEAP_CONVEXITY |
+| [[QBTS]] | +41.1 | [[QNT]] | 0.0 | -43.6 | CHEAP_CONVEXITY |
+| [[QBTS]] | +41.1 | [[QUBT]] | 10.11 | 39.1 | NEUTRAL |
+| [[QBTS]] | +41.1 | [[RGTI]] | 5.29 | -61.4 | CHEAP_CONVEXITY |
+| [[ENPH]] | +36.0 | [[BE]] | -36.71 | 47.9 | CHEAP_CONVEXITY |
+| [[ENPH]] | +36.0 | [[SEDG]] | -17.66 | -75.4 | NEUTRAL |
+| [[MRVL]] | +33.9 | [[CBRS]] | 17.52 | -90.1 | CHEAP_CONVEXITY |
+| [[MRVL]] | +33.9 | [[LITE]] | 12.79 | 19.4 | CHEAP_CONVEXITY |
+| [[ALAB]] | +30.7 | [[RMBS]] | 0.0 | 75.2 | CHEAP_CONVEXITY |
+| [[WOLF]] | +28.6 | [[NVTS]] | 0.0 | -53.9 | CHEAP_CONVEXITY |
+| [[WOLF]] | +28.6 | [[ON]] | -5.82 | -75.5 | CHEAP_CONVEXITY |
+| [[WOLF]] | +28.6 | [[STM]] | -4.01 | -83.0 | CHEAP_CONVEXITY |
+| [[LSCC]] | +26.6 | [[MCHP]] | -26.51 | -85.6 | CHEAP_CONVEXITY |
+| [[TER]] | +26.3 | [[COHU]] | -4.01 | -37.5 | CHEAP_CONVEXITY |
+| [[TER]] | +26.3 | [[FORM]] | -14.45 | 54.1 | CHEAP_CONVEXITY |
+| [[PWR]] | +25.6 | [[ETN]] | 12.69 | -73.9 | CHEAP_CONVEXITY |
+| [[HON]] | +24.0 | [[EMR]] | -2.44 | -38.3 | CHEAP_CONVEXITY |
+| [[HON]] | +24.0 | [[ROK]] | -21.61 | -3.0 | CHEAP_CONVEXITY |
+| [[HWM]] | +23.4 | [[ARXS]] | 1.93 | -28.5 | NO_DATA |
+| [[ONTO]] | +22.6 | [[KLAC]] | -12.6 | 37.7 | CHEAP_CONVEXITY |
+| [[BIDU]] | +19.4 | [[BABA]] | -5.42 | -60.6 | NEUTRAL |
+| [[KRMN]] | +18.6 | [[MRCY]] | -4.01 | 48.8 | CHEAP_CONVEXITY |
+| [[MXL]] | +18.6 | [[MTSI]] | -4.01 | 22.4 | CHEAP_CONVEXITY |
+| [[SLAB]] | +18.6 | [[MCHP]] | -26.51 | -85.6 | CHEAP_CONVEXITY |
+| [[SLAB]] | +18.6 | [[ON]] | -5.82 | -75.5 | CHEAP_CONVEXITY |
+| [[MYRG]] | +18.2 | [[PRIM]] | 3.5 | 73.9 | CHEAP_CONVEXITY |
+| [[CIEN]] | +15.0 | [[ANET]] | -24.79 | 32.5 | CHEAP_CONVEXITY |
+| [[CIEN]] | +15.0 | [[NOK]] | -8.37 | -37.0 | CHEAP_CONVEXITY |
+| [[RKLB]] | +14.6 | [[RDW]] | -53.04 | -71.8 | CHEAP_CONVEXITY |
+| [[IRDM]] | +14.5 | [[ASTS]] | -35.16 | -41.9 | CHEAP_CONVEXITY |
+| [[IRDM]] | +14.5 | [[VSAT]] | 3.21 | -82.9 | CHEAP_CONVEXITY |
+| [[CCI]] | +14.4 | [[AMT]] | 0.1 | -24.6 | CHEAP_CONVEXITY |
+| [[CCI]] | +14.4 | [[SBAC]] | -4.01 | 17.9 | NEUTRAL |
+| [[SWKS]] | +13.6 | [[CRUS]] | -9.54 | 73.2 | NO_DATA |
+| [[SWKS]] | +13.6 | [[MTSI]] | -4.01 | 22.4 | CHEAP_CONVEXITY |
+| [[SWKS]] | +13.6 | [[QCOM]] | -29.28 | -81.5 | CHEAP_CONVEXITY |
+| [[KTOS]] | +13.3 | [[MRCY]] | -4.01 | 48.8 | CHEAP_CONVEXITY |
+| [[KTOS]] | +13.3 | [[RDW]] | -53.04 | -71.8 | CHEAP_CONVEXITY |
+| [[LITE]] | +12.8 | [[COHR]] | -40.09 | -61.9 | CHEAP_CONVEXITY |
+| [[ETN]] | +12.7 | [[EMR]] | -2.44 | -38.3 | CHEAP_CONVEXITY |
+| [[ETN]] | +12.7 | [[HUBB]] | -8.03 | 15.5 | CHEAP_CONVEXITY |
+| [[ETN]] | +12.7 | [[ROK]] | -21.61 | -3.0 | CHEAP_CONVEXITY |

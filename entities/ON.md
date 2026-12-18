@@ -3,8 +3,8 @@ ticker: ON
 name: "ON Semiconductor Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -80.72
-quant_composite_score: 9.64
+net_score: -75.55
+quant_composite_score: 12.23
 market_cap: 24824671864.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 39.82
+s5_d30: -5.82
+s5_sv_pct: 43.77
 s5_dtc: 2.87
-s5_pc_vol: 1.85
-s5_em_5d_pct: 9.01
+s5_pc_vol: 0.353
+s5_em_5d_pct: 8.18
 s5_div: null
 s5_wc_mat: 0.582
-s5_updated: "2026-12-17"
+s5_updated: "2026-12-18"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -35,7 +35,7 @@ tags:
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 72624c8736b69da810946d885062e7ca337c3d1afe963f4f57e932b2da2a3d60
+wiki_state_hash: 1c5d088513a6f852dbb3dad8fc480c2a82f46abed07132d16331650b0a19c2df
 ---
 
 # ON Semiconductor Corporation (ON)
@@ -46,28 +46,28 @@ wiki_state_hash: 72624c8736b69da810946d885062e7ca337c3d1afe963f4f57e932b2da2a3d6
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -80.72 / 9.64 |
+| Net Score / Quant Composite | -75.55 / 12.23 |
 | Market Cap | $24.82B (Sweet Spot $2B-$80B: Yes) |
 | Price | 63.77 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.176 / 1.127 |
+| Bull / Bear Edge | 0.194 / 1.031 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5461 / 0.8170 / 0.668 |
-| Primary 0.45d Spread / OI / DTE | 59.80% / 0 / 43 |
-| 25d Skew Norm / 5d Delta | 0.2375 / 0.0563 |
-| 25d Call Wing (Spread / OI) | 70.65% / 148.0 |
-| 25d Put Wing (Spread / OI) | 56.41% / 20.0 |
-| Risk Note |  | convexity_gate: spread 59.8%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5775 / 0.8803 / 0.656 |
+| Primary 0.45d Spread / OI / DTE | 40.91% / 7 / 42 |
+| 25d Skew Norm / 5d Delta | 0.1988 / N/A |
+| 25d Call Wing (Spread / OI) | 140.00% / 1.0 |
+| 25d Put Wing (Spread / OI) | 92.40% / 5.0 |
+| Risk Note |  | convexity_gate: spread 40.9%; OI 7 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 53, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 52, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.78%), QTUM (0.79%), SMH (0.56%)
 
 ## Adversarial Red Team
@@ -83,19 +83,19 @@ wiki_state_hash: 72624c8736b69da810946d885062e7ca337c3d1afe963f4f57e932b2da2a3d6
 | Tribunal Summary | A=65 B=52 C=95 fin=50 mc=24645600999 kill=50% HIGH_RISK |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-17)
+## Stage 5: Live Signal Telemetry (2026-12-18)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ALGM]], [[MCHP]], [[MPWR]], [[SLAB]], [[TXN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 39.82% | 2.87 | 1.85 | 9.01% | None | 0.582 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[ADI]], [[WOLF]]
+| -5.82 | 43.77% | 2.87 | 0.3527 | 8.18% | None | 0.582 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[SLAB]], [[WOLF]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $93.68 was 44% above ON's recorded price of $64.65 (25 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $93.68 was 32% above ON's recorded price of $70.80 (25 analysts)
+- **[medium] `price_sentiment_divergence`:** ON price up 9.5% with significantly lower volume (0 vs 8.93M average, 0.0x), weak move that may not be sustainable
 - **[medium] `price_sentiment_divergence`:** ON price up 6.7% with significantly lower volume (0 vs 8.72M average, 0.0x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** ON sentiment reads bullish (0.67) while the share price fell 4.3% on Dec 14
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-02, mat=0.582)
 - [MODIFIED] On October 1, 2026, we entered into the Amended Merger Agreement with Synaptics, pursuant to which Synaptics will become a wholly owned subsidiary of onsemi. Completion of the Merger is subject to cus

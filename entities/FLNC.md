@@ -3,8 +3,8 @@ ticker: FLNC
 name: "Fluence Energy, Inc."
 pillar: ENERGY_MATERIALS
 tier: WATCHLIST
-net_score: -89.36
-quant_composite_score: 5.32
+net_score: -88.39
+quant_composite_score: 5.81
 market_cap: 1005733905.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 26.52
-s5_sv_pct: 44.31
+s5_d30: 10.51
+s5_sv_pct: 35.09
 s5_dtc: 3.62
-s5_pc_vol: 0.204
-s5_em_5d_pct: 15.05
-s5_div: 0.678
+s5_pc_vol: 0.228
+s5_em_5d_pct: 15.19
+s5_div: 0.7
 s5_wc_mat: 0.707
-s5_updated: "2026-12-17"
+s5_updated: "2026-12-18"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -32,7 +32,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/filing_risk
-wiki_state_hash: 3c6740c5c3685ccd3ac4c7d493e03750dac6233850428336c0136690c1c2aae6
+wiki_state_hash: f956c6f7c1ff5830e6b427b8467046ba1f63d41f9e72803c25b8084cf7c155a8
 ---
 
 # Fluence Energy, Inc. (FLNC)
@@ -43,28 +43,28 @@ wiki_state_hash: 3c6740c5c3685ccd3ac4c7d493e03750dac6233850428336c0136690c1c2aae
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -89.36 / 5.32 |
+| Net Score / Quant Composite | -88.39 / 5.81 |
 | Market Cap | $1.01B (Sweet Spot $2B-$80B: No) |
 | Price | 5.00 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.053 / 1.277 |
+| Bull / Bear Edge | 0.058 / 1.242 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.0405 / 1.1748 / 0.886 |
-| Primary 0.45d Spread / OI / DTE | 22.22% / 6910 / 29 |
-| 25d Skew Norm / 5d Delta | 0.0472 / N/A |
-| 25d Call Wing (Spread / OI) | 40.00% / 7518.0 |
-| 25d Put Wing (Spread / OI) | 80.00% / 6783.0 |
-| Risk Note |  | convexity_gate: spread 22.2% |
+| IV 45d / RV 20d / Vol Ratio | 0.9928 / 1.1723 / 0.847 |
+| Primary 0.45d Spread / OI / DTE | 36.36% / 7115 / 28 |
+| 25d Skew Norm / 5d Delta | 0.0298 / N/A |
+| 25d Call Wing (Spread / OI) | 54.55% / 7683.0 |
+| 25d Put Wing (Spread / OI) | 22.22% / 1354.0 |
+| Risk Note |  | convexity_gate: spread 36.4% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 48, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 47, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.07%)
 
 ## Adversarial Red Team
@@ -78,13 +78,13 @@ wiki_state_hash: 3c6740c5c3685ccd3ac4c7d493e03750dac6233850428336c0136690c1c2aae
 | Tribunal Summary | No bear trap signals. AltmanZ 1.00 and Piotroski 0/9 confirm fragility. 10-K cites manufacturing delays and supply chain disruptions. Short volume spike (154%) and weak fundamentals support bearish outlook. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-17)
+## Stage 5: Live Signal Telemetry (2026-12-18)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 26.52 | 44.31% | 3.62 | 0.2045 | 15.05% | 0.6781 | 0.707 |
+| 10.51 | 35.09% | 3.62 | 0.2281 | 15.19% | 0.7 | 0.707 |
 
 ### PRO Anomalies
 - **[medium] `price_sentiment_divergence`:** FLNC price up 16.1% with significantly lower volume (0 vs 8.65M average, 0.0x), weak move that may not be sustainable
