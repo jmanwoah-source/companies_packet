@@ -3,9 +3,9 @@ ticker: POWI
 name: "Power Integrations, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 51.06
-quant_composite_score: 75.53
-market_cap: 2255956340.0
+net_score: 60.28
+quant_composite_score: 80.14
+market_cap: 2526984040.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 36f99837b5a97ed589e53a75b70d581da4a7b41749c966d582ab55c9b6280d12
+wiki_state_hash: d0aaa006fd7ef793bd95438590bfcc8a34baefaa4e14f0bbf32287c2e25261fb
 ---
 
 # Power Integrations, Inc. (POWI)
@@ -42,12 +42,12 @@ wiki_state_hash: 36f99837b5a97ed589e53a75b70d581da4a7b41749c966d582ab55c9b6280d1
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 51.06 / 75.53 |
-| Market Cap | $2.26B (Sweet Spot $2B-$80B: Yes) |
-| Price | 40.37 |
+| Net Score / Quant Composite | 60.28 / 80.14 |
+| Market Cap | $2.53B (Sweet Spot $2B-$80B: Yes) |
+| Price | 45.22 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.696 / 0.217 |
+| Bull / Bear Edge | 0.740 / 0.147 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: 36f99837b5a97ed589e53a75b70d581da4a7b41749c966d582ab55c9b6280d1
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 48, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.49%)
+- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.58%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

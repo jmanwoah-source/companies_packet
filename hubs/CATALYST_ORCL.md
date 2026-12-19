@@ -8,14 +8,14 @@ tags:
   - pillar/ai_infra
   - etf/grid
   - etf/qtum
-wiki_state_hash: 90c218e4b3cde2cedca6216af1c83532a6240eaed7bdd8215489f59d6bfe9f7d
+wiki_state_hash: 36bd958b77d503f6d37e5f59ad4ee0494dbb2fb54684fdc64cb7bed1d42fc4d4
 ---
 
 # Mega-Cap Catalyst Hub: ORACLE (ORCL)
 
 - Role: Upstream / sector catalyst bellwether (not scored in $500M-$300B entity set)
 - Primary Pillar Hub: [[HUB_AI_INFRA]]
-- ETF Benchmark Weights: GRID (0.95%), QTUM (0.68%)
+- ETF Benchmark Weights: GRID (1.13%), QTUM (0.80%)
 
 ## Linked Corridor Entities
 

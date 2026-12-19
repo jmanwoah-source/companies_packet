@@ -3,9 +3,9 @@ ticker: GDS
 name: "GDS Holdings Limited"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -87.68
-quant_composite_score: 6.16
-market_cap: 2475595125.0
+net_score: -87.75
+quant_composite_score: 6.13
+market_cap: 2662726725.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 9fe0528e81fd2ebdf8ea0af7c74289e717e58cb09813f803f422d15cd77bbe1b
+wiki_state_hash: e41bee292eb31e0bb9dc54830202b4e8b393386e445a603bb00d1dc9cbaf0fff
 ---
 
 # GDS Holdings Limited (GDS)
@@ -41,12 +41,12 @@ wiki_state_hash: 9fe0528e81fd2ebdf8ea0af7c74289e717e58cb09813f803f422d15cd77bbe1
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -87.68 / 6.16 |
-| Market Cap | $2.48B (Sweet Spot $2B-$80B: Yes) |
-| Price | 12.70 |
+| Net Score / Quant Composite | -87.75 / 6.13 |
+| Market Cap | $2.66B (Sweet Spot $2B-$80B: Yes) |
+| Price | 13.66 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.048 / 1.205 |
+| Bull / Bear Edge | 0.046 / 1.206 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: 9fe0528e81fd2ebdf8ea0af7c74289e717e58cb09813f803f422d15cd77bbe1
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: DTCR (2.05%)
+- Constituent ETFs: DTCR (2.23%)
 
 ## Adversarial Red Team
 

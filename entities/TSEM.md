@@ -3,9 +3,9 @@ ticker: TSEM
 name: "Tower Semiconductor Ltd."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 67.97
-quant_composite_score: 83.99
-market_cap: 14626751264.0
+net_score: 54.46
+quant_composite_score: 77.23
+market_cap: 16667798899.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 7ecaf99793ff709aafec691d87b51b3d4891b3678f2adaf3809c4b2eddcf20db
+wiki_state_hash: d588a0993aadbbf02e72b982092ca193e242cd592d228d7d7f7c624858819fdd
 ---
 
 # Tower Semiconductor Ltd. (TSEM)
@@ -43,12 +43,12 @@ wiki_state_hash: 7ecaf99793ff709aafec691d87b51b3d4891b3678f2adaf3809c4b2eddcf20d
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 67.97 / 83.99 |
-| Market Cap | $14.63B (Sweet Spot $2B-$80B: Yes) |
-| Price | 128.85 |
+| Net Score / Quant Composite | 54.46 / 77.23 |
+| Market Cap | $16.67B (Sweet Spot $2B-$80B: Yes) |
+| Price | 146.83 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.873 / 0.169 |
+| Bull / Bear Edge | 0.794 / 0.275 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: 7ecaf99793ff709aafec691d87b51b3d4891b3678f2adaf3809c4b2eddcf20d
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 54, tag: CLEAN_WINDOW)
-- Constituent ETFs: QTUM (0.74%)
+- Earnings: 2027-02-10 (days: 53, tag: CLEAN_WINDOW)
+- Constituent ETFs: QTUM (0.86%)
 
 ## Adversarial Red Team
 

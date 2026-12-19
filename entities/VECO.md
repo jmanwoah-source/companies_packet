@@ -3,9 +3,9 @@ ticker: VECO
 name: "Veeco Instruments Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -89.27
-quant_composite_score: 5.37
-market_cap: 2352673241.0
+net_score: -89.35
+quant_composite_score: 5.32
+market_cap: 2419316012.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -29,7 +29,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: a98cd75305101a4d8f7459f457b712fd80b07b13f7ce156d67c7a4b92f00d957
+wiki_state_hash: 77de288272dd5a1f723962aa5612fe4018a0595e30f31f4de5de208f605457af
 ---
 
 # Veeco Instruments Inc. (VECO)
@@ -40,12 +40,12 @@ wiki_state_hash: a98cd75305101a4d8f7459f457b712fd80b07b13f7ce156d67c7a4b92f00d95
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -89.27 / 5.37 |
-| Market Cap | $2.35B (Sweet Spot $2B-$80B: Yes) |
-| Price | 38.48 |
+| Net Score / Quant Composite | -89.35 / 5.32 |
+| Market Cap | $2.42B (Sweet Spot $2B-$80B: Yes) |
+| Price | 39.57 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.041 / 1.261 |
+| Bull / Bear Edge | 0.040 / 1.263 |
 
 ## 45-DTE Options Surface
 

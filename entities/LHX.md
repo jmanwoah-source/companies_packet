@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: 33.48
 quant_composite_score: 66.74
-market_cap: 49508983890.0
+market_cap: 49158926010.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -33,7 +33,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 0eab22487920c23ce2ac604eacd988ca53e10285d4a6e7f1a2745fea1b3e25d8
+wiki_state_hash: 458522f8d3fd25f3497cb1ae079a120f9ca916ef308597fc24fbcfc88d62cb41
 ---
 
 # L3Harris Technologies, Inc. (LHX)
@@ -45,8 +45,8 @@ wiki_state_hash: 0eab22487920c23ce2ac604eacd988ca53e10285d4a6e7f1a2745fea1b3e25d
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 33.48 / 66.74 |
-| Market Cap | $49.51B (Sweet Spot $2B-$80B: Yes) |
-| Price | 265.89 |
+| Market Cap | $49.16B (Sweet Spot $2B-$80B: Yes) |
+| Price | 264.01 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.472 / 0.176 |
@@ -65,8 +65,8 @@ wiki_state_hash: 0eab22487920c23ce2ac604eacd988ca53e10285d4a6e7f1a2745fea1b3e25d
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 41, tag: CLEAN_WINDOW)
-- Constituent ETFs: SHLD (4.15%), JEDI (1.04%)
+- Earnings: 2027-01-28 (days: 40, tag: CLEAN_WINDOW)
+- Constituent ETFs: SHLD (4.17%), JEDI (1.02%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

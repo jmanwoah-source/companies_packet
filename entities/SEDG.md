@@ -3,9 +3,9 @@ ticker: SEDG
 name: "SolarEdge Technologies, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -75.36
-quant_composite_score: 12.32
-market_cap: 1180707608.0
+net_score: -79.11
+quant_composite_score: 10.44
+market_cap: 1351591352.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/sympathy_lag
-wiki_state_hash: c754e679653abca037b4a50cd53854c547c4703f951da89f53d56c6a5035d8f6
+wiki_state_hash: 034245b097ee2a0c33b1d682ef7fa22b32fc72517c5e1383a825ff21aed6f8d3
 ---
 
 # SolarEdge Technologies, Inc. (SEDG)
@@ -42,12 +42,12 @@ wiki_state_hash: c754e679653abca037b4a50cd53854c547c4703f951da89f53d56c6a5035d8f
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -75.36 / 12.32 |
-| Market Cap | $1.18B (Sweet Spot $2B-$80B: No) |
-| Price | 19.07 |
+| Net Score / Quant Composite | -79.11 / 10.44 |
+| Market Cap | $1.35B (Sweet Spot $2B-$80B: No) |
+| Price | 21.83 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.131 / 0.965 |
+| Bull / Bear Edge | 0.098 / 1.011 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: c754e679653abca037b4a50cd53854c547c4703f951da89f53d56c6a5035d8f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-17 (days: 60, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.15%)
 
 ## Adversarial Red Team

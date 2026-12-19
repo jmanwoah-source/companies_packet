@@ -3,9 +3,9 @@ ticker: HIMX
 name: "Himax Technologies, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 53.89
-quant_composite_score: 76.95
-market_cap: 1294240282.0
+net_score: 54.39
+quant_composite_score: 77.19
+market_cap: 1388430267.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -28,7 +28,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: e1e662759caad5a3c505c54af2c4ad7161ada14b261edf249b844cf3f20da6e1
+wiki_state_hash: 62112f3a76267ffe033ab2c819b68367998715dd9976eddfc69065cdd893b59d
 ---
 
 # Himax Technologies, Inc. (HIMX)
@@ -39,12 +39,12 @@ wiki_state_hash: e1e662759caad5a3c505c54af2c4ad7161ada14b261edf249b844cf3f20da6e
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 53.89 / 76.95 |
-| Market Cap | $1.29B (Sweet Spot $2B-$80B: No) |
-| Price | 7.42 |
+| Net Score / Quant Composite | 54.39 / 77.19 |
+| Market Cap | $1.39B (Sweet Spot $2B-$80B: No) |
+| Price | 7.96 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.626 / 0.114 |
+| Bull / Bear Edge | 0.628 / 0.110 |
 
 ## 45-DTE Options Surface
 
@@ -60,7 +60,7 @@ wiki_state_hash: e1e662759caad5a3c505c54af2c4ad7161ada14b261edf249b844cf3f20da6e
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

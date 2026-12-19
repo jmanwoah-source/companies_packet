@@ -3,9 +3,9 @@ ticker: YSS
 name: "York Space Systems, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -70.08
-quant_composite_score: 14.96
-market_cap: 502962474.0
+net_score: -67.87
+quant_composite_score: 16.07
+market_cap: 558545928.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 643dcd5bd7c791b344a62839ac114aedf790e95b404e142030e4eb8b57e493e6
+wiki_state_hash: 1a7a6c8d048f6a12b25ad9cb65c93c288f8d2c8360db167ce727a336f6b42090
 ---
 
 # York Space Systems, Inc. (YSS)
@@ -32,12 +32,12 @@ wiki_state_hash: 643dcd5bd7c791b344a62839ac114aedf790e95b404e142030e4eb8b57e493e
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -70.08 / 14.96 |
-| Market Cap | $503.0M (Sweet Spot $2B-$80B: No) |
-| Price | 3.71 |
+| Net Score / Quant Composite | -67.87 / 16.07 |
+| Market Cap | $558.5M (Sweet Spot $2B-$80B: No) |
+| Price | 4.12 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.056 / 0.794 |
+| Bull / Bear Edge | 0.070 / 0.772 |
 
 ## 45-DTE Options Surface
 
@@ -54,7 +54,7 @@ wiki_state_hash: 643dcd5bd7c791b344a62839ac114aedf790e95b404e142030e4eb8b57e493e
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SHLD (0.06%)
+- Constituent ETFs: SHLD (0.05%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

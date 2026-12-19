@@ -3,9 +3,9 @@ ticker: KRMN
 name: "Karman Holdings Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -38.82
-quant_composite_score: 30.59
-market_cap: 4555183269.0
+net_score: -44.22
+quant_composite_score: 27.89
+market_cap: 5094595428.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: a7ec4f6d4ea2409c1820529000087bd2fbfdd2f4dab50bf75c581099a9c17858
+wiki_state_hash: 65b830d72763f593296abcccc13b3293896d5c71456ea303520d8d5fa29016a8
 ---
 
 # Karman Holdings Inc. (KRMN)
@@ -43,12 +43,12 @@ wiki_state_hash: a7ec4f6d4ea2409c1820529000087bd2fbfdd2f4dab50bf75c581099a9c1785
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -38.82 / 30.59 |
-| Market Cap | $4.56B (Sweet Spot $2B-$80B: Yes) |
-| Price | 34.37 |
+| Net Score / Quant Composite | -44.22 / 27.89 |
+| Market Cap | $5.09B (Sweet Spot $2B-$80B: Yes) |
+| Price | 38.44 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.400 / 0.748 |
+| Bull / Bear Edge | 0.376 / 0.780 |
 
 ## 45-DTE Options Surface
 
@@ -65,7 +65,7 @@ wiki_state_hash: a7ec4f6d4ea2409c1820529000087bd2fbfdd2f4dab50bf75c581099a9c1785
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SHLD (0.71%)
+- Constituent ETFs: SHLD (0.74%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

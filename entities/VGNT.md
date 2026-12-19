@@ -3,9 +3,9 @@ ticker: VGNT
 name: "Versigent PLC"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 66.08
-quant_composite_score: 83.04
-market_cap: 3209971454.0
+net_score: 74.32
+quant_composite_score: 87.16
+market_cap: 3145502815.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 428f7ffdbd91b645b2cda9441ef838898c4ae091920f96c3174fb7624066318b
+wiki_state_hash: fde3af32d8dcb20422dae92bcd096247085760d3cd30593af9c4f3ed41478812
 ---
 
 # Versigent PLC (VGNT)
@@ -32,12 +32,12 @@ wiki_state_hash: 428f7ffdbd91b645b2cda9441ef838898c4ae091920f96c3174fb7624066318
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 66.08 / 83.04 |
-| Market Cap | $3.21B (Sweet Spot $2B-$80B: Yes) |
-| Price | 45.31 |
+| Net Score / Quant Composite | 74.32 / 87.16 |
+| Market Cap | $3.15B (Sweet Spot $2B-$80B: Yes) |
+| Price | 44.40 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.834 / 0.159 |
+| Bull / Bear Edge | 0.893 / 0.079 |
 
 ## 45-DTE Options Surface
 
@@ -53,7 +53,7 @@ wiki_state_hash: 428f7ffdbd91b645b2cda9441ef838898c4ae091920f96c3174fb7624066318
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

@@ -3,9 +3,9 @@ ticker: SIMO
 name: "Silicon Motion Technology Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 67.0
-quant_composite_score: 83.5
-market_cap: 5011487490.0
+net_score: 51.94
+quant_composite_score: 75.97
+market_cap: 5449384455.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 9b3c821f2828f4d72ca81d744033097463e93bf640b5564457a9084f06ab597b
+wiki_state_hash: 9f99e9d7a460128cddf0d036a962c9607c274ba90437b59cc650a63ba25f8b78
 ---
 
 # Silicon Motion Technology Corporation (SIMO)
@@ -42,12 +42,12 @@ wiki_state_hash: 9b3c821f2828f4d72ca81d744033097463e93bf640b5564457a9084f06ab597
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 67.00 / 83.50 |
-| Market Cap | $5.01B (Sweet Spot $2B-$80B: Yes) |
-| Price | 149.35 |
+| Net Score / Quant Composite | 51.94 / 75.97 |
+| Market Cap | $5.45B (Sweet Spot $2B-$80B: Yes) |
+| Price | 162.40 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.798 / 0.109 |
+| Bull / Bear Edge | 0.721 / 0.232 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: 9b3c821f2828f4d72ca81d744033097463e93bf640b5564457a9084f06ab597
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 46, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 45, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

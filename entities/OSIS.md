@@ -3,9 +3,9 @@ ticker: OSIS
 name: "OSI Systems, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 20.34
-quant_composite_score: 60.17
-market_cap: 3240952892.0
+net_score: 26.51
+quant_composite_score: 63.26
+market_cap: 3051113518.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: efd80c3c2b5a22fc8e02b16e3a0a420f05d980bc9cd070d7f72d1fc79d09f8f7
+wiki_state_hash: 88bd08fcd92393d0b7aee9bab2bfb3d9b2381514a6fd858d89b967bfe9c333eb
 ---
 
 # OSI Systems, Inc. (OSIS)
@@ -42,12 +42,12 @@ wiki_state_hash: efd80c3c2b5a22fc8e02b16e3a0a420f05d980bc9cd070d7f72d1fc79d09f8f
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 20.34 / 60.17 |
-| Market Cap | $3.24B (Sweet Spot $2B-$80B: Yes) |
-| Price | 206.06 |
+| Net Score / Quant Composite | 26.51 / 63.26 |
+| Market Cap | $3.05B (Sweet Spot $2B-$80B: Yes) |
+| Price | 193.99 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.619 / 0.444 |
+| Bull / Bear Edge | 0.643 / 0.412 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: efd80c3c2b5a22fc8e02b16e3a0a420f05d980bc9cd070d7f72d1fc79d09f8f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 41, tag: CLEAN_WINDOW)
-- Constituent ETFs: SHLD (0.51%)
+- Earnings: 2027-01-28 (days: 40, tag: CLEAN_WINDOW)
+- Constituent ETFs: SHLD (0.50%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

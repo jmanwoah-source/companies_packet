@@ -3,9 +3,9 @@ ticker: MCHP
 name: "Microchip Technology Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -85.57
-quant_composite_score: 7.21
-market_cap: 32381305807.0
+net_score: -83.62
+quant_composite_score: 8.19
+market_cap: 35107866178.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -36,7 +36,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: e068d57d52a692e26e929067776cac30fa3a68df76e8ae8b1ee0f3e7614055ce
+wiki_state_hash: 1600d3361d3f845d9279c3ccbc8f82840a1c99e99ff9d818df93c90eba0220cf
 ---
 
 # Microchip Technology Incorporated (MCHP)
@@ -47,12 +47,12 @@ wiki_state_hash: e068d57d52a692e26e929067776cac30fa3a68df76e8ae8b1ee0f3e7614055c
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -85.57 / 7.21 |
-| Market Cap | $32.38B (Sweet Spot $2B-$80B: Yes) |
-| Price | 59.50 |
+| Net Score / Quant Composite | -83.62 / 8.19 |
+| Market Cap | $35.11B (Sweet Spot $2B-$80B: Yes) |
+| Price | 64.51 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.098 / 1.183 |
+| Bull / Bear Edge | 0.120 / 1.147 |
 
 ## 45-DTE Options Surface
 
@@ -68,8 +68,8 @@ wiki_state_hash: e068d57d52a692e26e929067776cac30fa3a68df76e8ae8b1ee0f3e7614055c
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 48, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.51%), DTCR (1.61%), ROBO (1.22%), QTUM (0.92%), SMH (0.84%)
+- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.43%), DTCR (1.69%), ROBO (1.30%), QTUM (0.97%), SMH (0.83%)
 
 ## Adversarial Red Team
 

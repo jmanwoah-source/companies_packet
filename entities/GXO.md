@@ -3,9 +3,9 @@ ticker: GXO
 name: "GXO Logistics, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -18.14
-quant_composite_score: 40.93
-market_cap: 6395190608.0
+net_score: -2.98
+quant_composite_score: 48.51
+market_cap: 6329633688.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 53e5ab25c9456f6ca938bf338a3d13af547573f3fa93243ff5631c0bdd4f2743
+wiki_state_hash: 2d033622c68a3b42af633211e125e8e900c1a8840145d94a543d6f144832433a
 ---
 
 # GXO Logistics, Inc. (GXO)
@@ -33,12 +33,12 @@ wiki_state_hash: 53e5ab25c9456f6ca938bf338a3d13af547573f3fa93243ff5631c0bdd4f274
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -18.14 / 40.93 |
-| Market Cap | $6.40B (Sweet Spot $2B-$80B: Yes) |
-| Price | 56.58 |
+| Net Score / Quant Composite | -2.98 / 48.51 |
+| Market Cap | $6.33B (Sweet Spot $2B-$80B: Yes) |
+| Price | 56.00 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.504 / 0.660 |
+| Bull / Bear Edge | 0.560 / 0.586 |
 
 ## 45-DTE Options Surface
 
@@ -54,8 +54,8 @@ wiki_state_hash: 53e5ab25c9456f6ca938bf338a3d13af547573f3fa93243ff5631c0bdd4f274
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 53, tag: CLEAN_WINDOW)
-- Constituent ETFs: ROBO (1.37%)
+- Earnings: 2027-02-09 (days: 52, tag: CLEAN_WINDOW)
+- Constituent ETFs: ROBO (1.29%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

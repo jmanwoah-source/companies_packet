@@ -3,9 +3,9 @@ ticker: CBRS
 name: "Cerebras Systems Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -90.13
-quant_composite_score: 4.94
-market_cap: 23856144631.0
+net_score: -90.15
+quant_composite_score: 4.92
+market_cap: 32285421449.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 4ad8c6eaf5820f9ea11587311e573b6596ef039c8d97a83b84e4785d707bc46e
+wiki_state_hash: 790b3416836e6e4343532cad71f8e656cbdeb4d3542390d5d341e0af16481120
 ---
 
 # Cerebras Systems Inc. (CBRS)
@@ -45,12 +45,12 @@ wiki_state_hash: 4ad8c6eaf5820f9ea11587311e573b6596ef039c8d97a83b84e4785d707bc46
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -90.13 / 4.94 |
-| Market Cap | $23.86B (Sweet Spot $2B-$80B: Yes) |
-| Price | 105.31 |
+| Net Score / Quant Composite | -90.15 / 4.92 |
+| Market Cap | $32.29B (Sweet Spot $2B-$80B: Yes) |
+| Price | 142.52 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.047 / 1.304 |
+| Bull / Bear Edge | 0.047 / 1.305 |
 
 ## 45-DTE Options Surface
 
@@ -66,8 +66,8 @@ wiki_state_hash: 4ad8c6eaf5820f9ea11587311e573b6596ef039c8d97a83b84e4785d707bc46
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 55, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (1.64%)
+- Earnings: 2027-02-11 (days: 54, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.01%)
 
 ## Adversarial Red Team
 

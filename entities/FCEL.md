@@ -3,9 +3,9 @@ ticker: FCEL
 name: "FuelCell Energy, Inc."
 pillar: ENERGY_MATERIALS
 tier: WATCHLIST
-net_score: -87.13
-quant_composite_score: 6.43
-market_cap: 638834026.0
+net_score: -80.78
+quant_composite_score: 9.61
+market_cap: 560079171.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -28,7 +28,7 @@ tags:
 - mcap/small
 - tier/watchlist
 - gate/note_low_liq
-wiki_state_hash: 64116c274f6506c0332d419a636eca3b5dcc93d52ac4a60fea9591808e6dbbc2
+wiki_state_hash: c879d1f2251129686c05c45a8e32847804519d9436ae398991afbcef27f9660c
 ---
 
 # FuelCell Energy, Inc. (FCEL)
@@ -39,12 +39,12 @@ wiki_state_hash: 64116c274f6506c0332d419a636eca3b5dcc93d52ac4a60fea9591808e6dbbc
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -87.13 / 6.43 |
-| Market Cap | $638.8M (Sweet Spot $2B-$80B: No) |
-| Price | 7.99 |
+| Net Score / Quant Composite | -80.78 / 9.61 |
+| Market Cap | $560.1M (Sweet Spot $2B-$80B: No) |
+| Price | 7.00 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.078 / 1.216 |
+| Bull / Bear Edge | 0.157 / 1.110 |
 
 ## 45-DTE Options Surface
 
@@ -60,18 +60,18 @@ wiki_state_hash: 64116c274f6506c0332d419a636eca3b5dcc93d52ac4a60fea9591808e6dbbc
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-17 (days: -1, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-17 (days: -2, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-12-18 / PUT |
-| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
+| As-Of / Direction | 2026-12-19 / PUT |
+| Triage / Kill Risk / Score Adj | PASS / 34% / -2.0 |
 | 10-K Corpus / Degraded | 14053 chars / No |
-| Primary Risk | No fortress balance sheet (Z=-0.58); no cash/FCF cushion; no backlog inflection; management spin contradicted by 10-K risk rewrite and consistent post-earnings sell-offs. |
-| Tribunal Summary | PUT thesis confirmed by severe distress (Z=-0.58, F=3). No bear trap risks: no fortress cash, no backlog surge, no guidance raise. 10-K risk rewrite and 4 consecutive post-earnings drops confirm fragility. High IV supports premium decay. |
+| Primary Risk | No fortress balance sheet (Z=-0.92). Management spin on AI demand contradicts 10-K risk factor rewrite and consistent post-earnings price drops. No short-squeeze floor evidence. |
+| Tribunal Summary | PUT thesis supported by severe distress (Z=-0.92, F=2) and weak fundamentals. Bear trap risk is MODERATE due to potential oversold bounce, but no fortress cash or turnaround inflection exists. 10-K risk rewrite and 4 consecutive post-earnings drops confirm fragility. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

@@ -7,7 +7,7 @@ entity_count: 24
 tags:
   - hub/pillar
   - pillar/nextgen_compute
-wiki_state_hash: 30103a5f353fa55601e7b06ae976190b61400412ece5df3118aa4a90b12f00b8
+wiki_state_hash: 8567db2e6108851e16ab0e3f78200b04b59e26a57f0100ca7fe203bf6e4921bb
 ---
 
 # Next-Gen Compute & Quantum (HUB_NEXTGEN_COMPUTE)
@@ -28,27 +28,27 @@ wiki_state_hash: 30103a5f353fa55601e7b06ae976190b61400412ece5df3118aa4a90b12f00b
 
 ## All Entities (24)
 
-- [[BABA]] — NEUTRAL (net -60.59, NOTE_CONVEXITY)
-- [[BIDU]] — NEUTRAL (net 4.76, NOTE_LOW_LIQ)
+- [[BABA]] — NEUTRAL (net -14.34, NOTE_CONVEXITY)
+- [[BIDU]] — NEUTRAL (net 25.93, NOTE_LOW_LIQ)
 - [[CRUS]] — NEUTRAL (net 73.25, NOTE_CONVEXITY)
 - [[CRWV]] — WATCHLIST (net -90.08, NOTE_LOW_LIQ)
-- [[HQ]] — NEUTRAL (net 27.58, NOTE_CONVEXITY)
-- [[INFQ]] — NEUTRAL (net -59.49, NOTE_LOW_LIQ)
+- [[HQ]] — NEUTRAL (net 0.41, NOTE_CONVEXITY)
+- [[INFQ]] — NEUTRAL (net -71.78, NOTE_LOW_LIQ)
 - [[IONQ]] — NEUTRAL (net -85.50, APPROVED)
-- [[LMT]] — NEUTRAL (net 44.23, NOTE_LOW_LIQ)
-- [[LSCC]] — NEUTRAL (net 7.67, NOTE_LOW_LIQ)
+- [[LMT]] — NEUTRAL (net 49.72, NOTE_LOW_LIQ)
+- [[LSCC]] — NEUTRAL (net -3.19, NOTE_LOW_LIQ)
 - [[MDB]] — NEUTRAL (net 78.44, NOTE_LOW_LIQ)
-- [[MKSI]] — NEUTRAL (net 24.49, NOTE_LOW_LIQ)
-- [[NBIS]] — NEUTRAL (net 58.99, APPROVED)
-- [[NET]] — NEUTRAL (net -75.21, NOTE_CONVEXITY)
-- [[NOC]] — NEUTRAL (net 35.56, NOTE_LOW_LIQ)
-- [[NOK]] — NEUTRAL (net -36.96, APPROVED)
+- [[MKSI]] — NEUTRAL (net 43.63, NOTE_LOW_LIQ)
+- [[NBIS]] — NEUTRAL (net 23.73, APPROVED)
+- [[NET]] — NEUTRAL (net -70.07, NOTE_CONVEXITY)
+- [[NOC]] — NEUTRAL (net 41.56, NOTE_LOW_LIQ)
+- [[NOK]] — NEUTRAL (net -54.11, APPROVED)
 - [[ONTO]] — NEUTRAL (net -38.28, APPROVED)
-- [[QNT]] — NEUTRAL (net -43.62, APPROVED)
-- [[QUBT]] — NEUTRAL (net 39.15, NOTE_LOW_LIQ)
+- [[QNT]] — NEUTRAL (net -76.65, APPROVED)
+- [[QUBT]] — NEUTRAL (net -23.31, NOTE_LOW_LIQ)
 - [[RDNT]] — NEUTRAL (net -75.36, NOTE_LOW_LIQ)
 - [[RGTI]] — NEUTRAL (net -61.36, NOTE_LOW_LIQ)
-- [[RTX]] — NEUTRAL (net -23.04, NOTE_LOW_LIQ)
-- [[SNOW]] — NEUTRAL (net -78.44, NOTE_CONVEXITY)
-- [[TSEM]] — NEUTRAL (net 67.97, NOTE_LOW_LIQ)
-- [[WIT]] — NEUTRAL (net -10.66, NOTE_CONVEXITY)
+- [[RTX]] — NEUTRAL (net 18.62, NOTE_LOW_LIQ)
+- [[SNOW]] — NEUTRAL (net -62.31, NOTE_CONVEXITY)
+- [[TSEM]] — NEUTRAL (net 54.46, NOTE_LOW_LIQ)
+- [[WIT]] — NEUTRAL (net 25.90, NOTE_CONVEXITY)

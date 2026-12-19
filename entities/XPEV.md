@@ -5,7 +5,7 @@ pillar: PHYSICAL_AI_ROBOTICS
 tier: WATCHLIST
 net_score: -86.01
 quant_composite_score: 6.99
-market_cap: 8464565827.0
+market_cap: 8887319115.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 5072f759046b5cd93b8f2e442f9852667c529dcc35ca8a47e69f50dbf1c02a2b
+wiki_state_hash: 9ba2b7ca50c31d54c3e04071c0f847542701ffab6424cfd79f0bc6556009bf2b
 ---
 
 # XPeng Inc. (XPEV)
@@ -44,8 +44,8 @@ wiki_state_hash: 5072f759046b5cd93b8f2e442f9852667c529dcc35ca8a47e69f50dbf1c02a2
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | WATCHLIST |
 | Net Score / Quant Composite | -86.01 / 6.99 |
-| Market Cap | $8.46B (Sweet Spot $2B-$80B: Yes) |
-| Price | 8.91 |
+| Market Cap | $8.89B (Sweet Spot $2B-$80B: Yes) |
+| Price | 9.36 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.094 / 1.194 |
@@ -65,7 +65,7 @@ wiki_state_hash: 5072f759046b5cd93b8f2e442f9852667c529dcc35ca8a47e69f50dbf1c02a2
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: ROBO (1.40%)
+- Constituent ETFs: ROBO (1.38%)
 
 ## Adversarial Red Team
 

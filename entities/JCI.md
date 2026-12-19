@@ -3,9 +3,9 @@ ticker: JCI
 name: "Johnson Controls International plc"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -65.54
-quant_composite_score: 17.23
-market_cap: 80540838000.0
+net_score: -42.84
+quant_composite_score: 28.58
+market_cap: 85462478000.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 6a1c2e7e7c85fcb4e8c7c154ac4a3dcfca83432b85f24f2aa72310c14adae200
+wiki_state_hash: 259286ac8d6517e8fee76ee18bc99f16ee2608eb39cf334862f1148f4804778b
 ---
 
 # Johnson Controls International plc (JCI)
@@ -42,12 +42,12 @@ wiki_state_hash: 6a1c2e7e7c85fcb4e8c7c154ac4a3dcfca83432b85f24f2aa72310c14adae20
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -65.54 / 17.23 |
-| Market Cap | $80.54B (Sweet Spot $2B-$80B: No) |
-| Price | 134.19 |
+| Net Score / Quant Composite | -42.84 / 28.58 |
+| Market Cap | $85.46B (Sweet Spot $2B-$80B: No) |
+| Price | 142.39 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.258 / 0.925 |
+| Bull / Bear Edge | 0.377 / 0.766 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: 6a1c2e7e7c85fcb4e8c7c154ac4a3dcfca83432b85f24f2aa72310c14adae20
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 47, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (8.72%)
+- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (8.83%)
 
 ## Adversarial Red Team
 

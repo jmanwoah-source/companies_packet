@@ -3,9 +3,9 @@ ticker: EMR
 name: "Emerson Electric Co."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -38.28
-quant_composite_score: 30.86
-market_cap: 84692868000.0
+net_score: -7.66
+quant_composite_score: 46.17
+market_cap: 89169444000.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 879f02a4fa8aa9f03a92f024fc2d8d1187cdaa8d0068ec8f6aa1750139460451
+wiki_state_hash: 6c01fc3964c659181940b815a315f15fd76fd5c9d32ba1f865a06f4c5e351ce3
 ---
 
 # Emerson Electric Co. (EMR)
@@ -43,12 +43,12 @@ wiki_state_hash: 879f02a4fa8aa9f03a92f024fc2d8d1187cdaa8d0068ec8f6aa175013946045
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -38.28 / 30.86 |
-| Market Cap | $84.69B (Sweet Spot $2B-$80B: No) |
-| Price | 154.38 |
+| Net Score / Quant Composite | -7.66 / 46.17 |
+| Market Cap | $89.17B (Sweet Spot $2B-$80B: No) |
+| Price | 162.54 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.397 / 0.740 |
+| Bull / Bear Edge | 0.516 / 0.581 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,7 @@ wiki_state_hash: 879f02a4fa8aa9f03a92f024fc2d8d1187cdaa8d0068ec8f6aa175013946045
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 46, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 45, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.73%), GRID (0.45%)
 
 <!-- STAGE5_START -->

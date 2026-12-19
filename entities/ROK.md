@@ -3,9 +3,9 @@ ticker: ROK
 name: "Rockwell Automation, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -2.98
-quant_composite_score: 48.51
-market_cap: 42384535440.0
+net_score: 12.35
+quant_composite_score: 56.17
+market_cap: 43715912110.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 58d8269dacc0e5cda1bbb6bc6ca23c03f1d263663bc0463f3a96722257f59633
+wiki_state_hash: 79d77896c6323235d522a11bcf5cc712aaa6d81d19fad56b03cb526052ef0a08
 ---
 
 # Rockwell Automation, Inc. (ROK)
@@ -43,12 +43,12 @@ wiki_state_hash: 58d8269dacc0e5cda1bbb6bc6ca23c03f1d263663bc0463f3a96722257f5963
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -2.98 / 48.51 |
-| Market Cap | $42.38B (Sweet Spot $2B-$80B: Yes) |
-| Price | 386.16 |
+| Net Score / Quant Composite | 12.35 / 56.17 |
+| Market Cap | $43.72B (Sweet Spot $2B-$80B: Yes) |
+| Price | 398.29 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.560 / 0.586 |
+| Bull / Bear Edge | 0.617 / 0.511 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: 58d8269dacc0e5cda1bbb6bc6ca23c03f1d263663bc0463f3a96722257f5963
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 48, tag: CLEAN_WINDOW)
-- Constituent ETFs: ROBO (1.77%)
+- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Constituent ETFs: ROBO (1.72%)
 
 ## Adversarial Red Team
 

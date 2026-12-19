@@ -3,9 +3,9 @@ ticker: RTX
 name: "RTX Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -23.04
-quant_composite_score: 38.48
-market_cap: 278038617600.0
+net_score: 18.62
+quant_composite_score: 59.31
+market_cap: 272182048000.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -33,7 +33,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: cff0d68cdc59f97dcd330d11f20eff53cd235d3b19d22a76a1ae6ad4484bc0e6
+wiki_state_hash: e360dff67def7be37d565e028d9d6196863d6fb08621fa4b1ba19abf9fbdf493
 ---
 
 # RTX Corporation (RTX)
@@ -44,12 +44,12 @@ wiki_state_hash: cff0d68cdc59f97dcd330d11f20eff53cd235d3b19d22a76a1ae6ad4484bc0e
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -23.04 / 38.48 |
-| Market Cap | $278.04B (Sweet Spot $2B-$80B: No) |
-| Price | 206.04 |
+| Net Score / Quant Composite | 18.62 / 59.31 |
+| Market Cap | $272.18B (Sweet Spot $2B-$80B: No) |
+| Price | 201.70 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.284 / 0.484 |
+| Bull / Bear Edge | 0.423 / 0.263 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +65,8 @@ wiki_state_hash: cff0d68cdc59f97dcd330d11f20eff53cd235d3b19d22a76a1ae6ad4484bc0e
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 39, tag: CLEAN_WINDOW)
-- Constituent ETFs: SHLD (7.46%), QTUM (1.64%), JEDI (0.70%)
+- Earnings: 2027-01-26 (days: 38, tag: CLEAN_WINDOW)
+- Constituent ETFs: SHLD (7.40%), QTUM (1.48%), JEDI (0.68%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

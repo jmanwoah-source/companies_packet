@@ -3,9 +3,9 @@ ticker: SLAB
 name: "Silicon Laboratories Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -61.39
-quant_composite_score: 19.3
-market_cap: 7503444030.0
+net_score: -27.95
+quant_composite_score: 36.02
+market_cap: 7539499020.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 32eea1eebd5cbb18881bb37084b1d84ca9a356b83806dec5559d7468a8358dd6
+wiki_state_hash: 3ba9b9af868aa435acecc397e05b4bf4d1f74e4ef676606a1c222e04a4dee225
 ---
 
 # Silicon Laboratories Inc. (SLAB)
@@ -44,12 +44,12 @@ wiki_state_hash: 32eea1eebd5cbb18881bb37084b1d84ca9a356b83806dec5559d7468a8358dd
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -61.39 / 19.30 |
-| Market Cap | $7.50B (Sweet Spot $2B-$80B: Yes) |
-| Price | 224.76 |
+| Net Score / Quant Composite | -27.95 / 36.02 |
+| Market Cap | $7.54B (Sweet Spot $2B-$80B: Yes) |
+| Price | 225.84 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.205 / 0.813 |
+| Bull / Bear Edge | 0.342 / 0.586 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +65,8 @@ wiki_state_hash: 32eea1eebd5cbb18881bb37084b1d84ca9a356b83806dec5559d7468a8358dd
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 47, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (3.28%)
+- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.86%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

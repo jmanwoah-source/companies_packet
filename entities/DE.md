@@ -3,9 +3,9 @@ ticker: DE
 name: "Deere & Company"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -80.25
-quant_composite_score: 9.87
-market_cap: 169653701739.0
+net_score: -74.07
+quant_composite_score: 12.97
+market_cap: 167903832815.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: ae24c8f3abe87d3e89a050ed19b2d1be4a895a53d153cbd1f4411b23b49455af
+wiki_state_hash: d150cb6499fbc63e1d50d38dcd6698d5b8e9b8c66f4d3f4c2847e1e3fd4d45eb
 ---
 
 # Deere & Company (DE)
@@ -42,12 +42,12 @@ wiki_state_hash: ae24c8f3abe87d3e89a050ed19b2d1be4a895a53d153cbd1f4411b23b49455a
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -80.25 / 9.87 |
-| Market Cap | $169.65B (Sweet Spot $2B-$80B: No) |
-| Price | 629.22 |
+| Net Score / Quant Composite | -74.07 / 12.97 |
+| Market Cap | $167.90B (Sweet Spot $2B-$80B: No) |
+| Price | 622.73 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.168 / 1.108 |
+| Bull / Bear Edge | 0.224 / 1.033 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,7 @@ wiki_state_hash: ae24c8f3abe87d3e89a050ed19b2d1be4a895a53d153cbd1f4411b23b49455a
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: ROBO (1.41%)
+- Constituent ETFs: ROBO (1.31%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: -66.08
 quant_composite_score: 16.96
-market_cap: 32090998416.0
+market_cap: 35896348487.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -29,7 +29,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 582f6cbd9de0227e5a35e99fc4a6278e3d1f29429865b8e66b4c0d855d7f899f
+wiki_state_hash: e02f131a69833d978ecd2bd5b54fbcbf2e7a188c035457ee82d5ccc735c21b77
 ---
 
 # Axon Enterprise, Inc. (AXON)
@@ -41,8 +41,8 @@ wiki_state_hash: 582f6cbd9de0227e5a35e99fc4a6278e3d1f29429865b8e66b4c0d855d7f899
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -66.08 / 16.96 |
-| Market Cap | $32.09B (Sweet Spot $2B-$80B: Yes) |
-| Price | 394.08 |
+| Market Cap | $35.90B (Sweet Spot $2B-$80B: Yes) |
+| Price | 440.81 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.276 / 0.951 |

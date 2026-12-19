@@ -3,9 +3,9 @@ ticker: SYNA
 name: "Synaptics Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -82.69
-quant_composite_score: 8.65
-market_cap: 4629164820.0
+net_score: -81.76
+quant_composite_score: 9.12
+market_cap: 4680017300.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/filing_risk
-wiki_state_hash: 037d927f8f40be20ad2c48c9b5a7206bcf903e3e4ab77e70f0f68391d4863110
+wiki_state_hash: 2f6a0adb741fa52921fc55bdfd481ae497ad23d37fb6816c20b35d0938bc9c62
 ---
 
 # Synaptics Incorporated (SYNA)
@@ -42,12 +42,12 @@ wiki_state_hash: 037d927f8f40be20ad2c48c9b5a7206bcf903e3e4ab77e70f0f68391d486311
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -82.69 / 8.65 |
-| Market Cap | $4.63B (Sweet Spot $2B-$80B: Yes) |
-| Price | 116.52 |
+| Net Score / Quant Composite | -81.76 / 9.12 |
+| Market Cap | $4.68B (Sweet Spot $2B-$80B: Yes) |
+| Price | 117.80 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.057 / 1.058 |
+| Bull / Bear Edge | 0.066 / 1.043 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: 037d927f8f40be20ad2c48c9b5a7206bcf903e3e4ab77e70f0f68391d486311
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 48, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (3.93%)
+- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (3.50%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

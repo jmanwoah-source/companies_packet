@@ -3,9 +3,9 @@ ticker: AIP
 name: "Arteris, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -44.43
-quant_composite_score: 27.79
-market_cap: 897717887.0
+net_score: -68.28
+quant_composite_score: 15.86
+market_cap: 1057367461.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 21d895c2ce4bbae1b5386c36a55e1fc0be9df2f97c43c0d87777dd5b6cb66d6d
+wiki_state_hash: eca938bf911ad9795aa854beff9e68c347fc0d40d806182833045a560fd10fd7
 ---
 
 # Arteris, Inc. (AIP)
@@ -31,12 +31,12 @@ wiki_state_hash: 21d895c2ce4bbae1b5386c36a55e1fc0be9df2f97c43c0d87777dd5b6cb66d6
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -44.43 / 27.79 |
-| Market Cap | $897.7M (Sweet Spot $2B-$80B: No) |
-| Price | 18.05 |
+| Net Score / Quant Composite | -68.28 / 15.86 |
+| Market Cap | $1.06B (Sweet Spot $2B-$80B: No) |
+| Price | 21.26 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.355 / 0.761 |
+| Bull / Bear Edge | 0.238 / 0.947 |
 
 ## 45-DTE Options Surface
 
@@ -52,7 +52,7 @@ wiki_state_hash: 21d895c2ce4bbae1b5386c36a55e1fc0be9df2f97c43c0d87777dd5b6cb66d6
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

@@ -1,6 +1,6 @@
 ---
 list_type: emerging_edge
-generated: "2026-12-18 16:41 EST"
+generated: "2026-12-19 07:12 EST"
 count: 0
 tags:
   - hub/tier_list
@@ -9,6 +9,6 @@ tags:
 
 # Emerging Edge List — Secondary Bull Setups
 
-**Generated:** 2026-12-18 16:41 EST · **Tickers:** 0
+**Generated:** 2026-12-19 07:12 EST · **Tickers:** 0
 
 _No tickers currently qualify._

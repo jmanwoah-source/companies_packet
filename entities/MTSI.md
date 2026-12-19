@@ -3,9 +3,9 @@ ticker: MTSI
 name: "MACOM Technology Solutions Holdings, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 22.4
-quant_composite_score: 61.2
-market_cap: 17544422166.0
+net_score: 32.19
+quant_composite_score: 66.09
+market_cap: 20871627227.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - liquidity/thin_risk
 - signal/filing_risk
 - signal/sympathy_lag
-wiki_state_hash: b445ddff441fcd0f73bcaa4eee740c4bb0cb6d9c23d7dbdf272f6e0329158c54
+wiki_state_hash: e698b425852825aded82be109e3c717b83af9cc4132d245fc8ec9e2c7fd061e2
 ---
 
 # MACOM Technology Solutions Holdings, Inc. (MTSI)
@@ -44,12 +44,12 @@ wiki_state_hash: b445ddff441fcd0f73bcaa4eee740c4bb0cb6d9c23d7dbdf272f6e0329158c5
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 22.40 / 61.20 |
-| Market Cap | $17.54B (Sweet Spot $2B-$80B: Yes) |
-| Price | 228.48 |
+| Net Score / Quant Composite | 32.19 / 66.09 |
+| Market Cap | $20.87B (Sweet Spot $2B-$80B: Yes) |
+| Price | 271.81 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.607 / 0.413 |
+| Bull / Bear Edge | 0.641 / 0.358 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: b445ddff441fcd0f73bcaa4eee740c4bb0cb6d9c23d7dbdf272f6e0329158c5
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 48, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.43%)
+- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.64%)
 
 ## Adversarial Red Team
 

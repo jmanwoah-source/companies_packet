@@ -3,9 +3,9 @@ ticker: WOLF
 name: "Wolfspeed Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -89.32
-quant_composite_score: 5.34
-market_cap: 955364885.0
+net_score: -89.37
+quant_composite_score: 5.31
+market_cap: 1626209997.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/filing_risk
-wiki_state_hash: 0ea8550fafa1e5d9df5344ee90e2163729f6b531a0eb653db6879c2e2efa0c3d
+wiki_state_hash: df8c6ce289fb3fd5f7e008b90bc739e9975f1148a77d03597bcd0a92b39970a3
 ---
 
 # Wolfspeed Inc. (WOLF)
@@ -43,12 +43,12 @@ wiki_state_hash: 0ea8550fafa1e5d9df5344ee90e2163729f6b531a0eb653db6879c2e2efa0c3
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -89.32 / 5.34 |
-| Market Cap | $955.4M (Sweet Spot $2B-$80B: No) |
-| Price | 17.83 |
+| Net Score / Quant Composite | -89.37 / 5.31 |
+| Market Cap | $1.63B (Sweet Spot $2B-$80B: No) |
+| Price | 30.35 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.061 / 1.282 |
+| Bull / Bear Edge | 0.060 / 1.284 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: 0ea8550fafa1e5d9df5344ee90e2163729f6b531a0eb653db6879c2e2efa0c3
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 47, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (0.75%)
+- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (1.05%)
 
 ## Adversarial Red Team
 

@@ -3,9 +3,9 @@ ticker: NTNX
 name: "Nutanix, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 68.53
-quant_composite_score: 84.27
-market_cap: 12206624980.0
+net_score: 72.15
+quant_composite_score: 86.07
+market_cap: 13580483620.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 02ccddab4e43c033e1a9690b99ce00ef88d078ed33f8ca55347c1e51fe5b96d6
+wiki_state_hash: a4c8cf4191049bcdb88cf21b5098192b023aad009235e75a24e8d9d7686711fe
 ---
 
 # Nutanix, Inc. (NTNX)
@@ -41,12 +41,12 @@ wiki_state_hash: 02ccddab4e43c033e1a9690b99ce00ef88d078ed33f8ca55347c1e51fe5b96d
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 68.53 / 84.27 |
-| Market Cap | $12.21B (Sweet Spot $2B-$80B: Yes) |
-| Price | 44.78 |
+| Net Score / Quant Composite | 72.15 / 86.07 |
+| Market Cap | $13.58B (Sweet Spot $2B-$80B: Yes) |
+| Price | 49.82 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.872 / 0.159 |
+| Bull / Bear Edge | 0.898 / 0.124 |
 
 ## 45-DTE Options Surface
 

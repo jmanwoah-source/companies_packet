@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: -47.5
 quant_composite_score: 26.25
-market_cap: 1451553422.0
+market_cap: 1453277357.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 51a4447869df5605ccd2f235c4f09608db3158a94f7a8c0a672f5577cd45d8ef
+wiki_state_hash: 48e7954f906640006667a746ea59dc5b18ed5a6b45e5f9fb5b3f50d4ee42f0af
 ---
 
 # Applied Aerospace & Defense, Inc. (AADX)
@@ -34,7 +34,7 @@ wiki_state_hash: 51a4447869df5605ccd2f235c4f09608db3158a94f7a8c0a672f5577cd45d8e
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -47.50 / 26.25 |
 | Market Cap | $1.45B (Sweet Spot $2B-$80B: No) |
-| Price | 8.42 |
+| Price | 8.43 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.278 / 0.717 |
@@ -54,7 +54,7 @@ wiki_state_hash: 51a4447869df5605ccd2f235c4f09608db3158a94f7a8c0a672f5577cd45d8e
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SHLD (0.07%)
+- Constituent ETFs: SHLD (0.06%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

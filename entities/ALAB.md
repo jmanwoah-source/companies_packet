@@ -3,9 +3,9 @@ ticker: ALAB
 name: "Astera Labs, Inc. Common Stock"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 26.54
-quant_composite_score: 63.27
-market_cap: 32696481835.0
+net_score: 5.25
+quant_composite_score: 52.62
+market_cap: 42056061683.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -36,7 +36,7 @@ tags:
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 3098c12d7757e13b2d39803c79cfcf18a326027fdb2c28f89af6c6236a908840
+wiki_state_hash: 25662c38714c485a1ca7229e4308cbcc2f7b5f2c1c99e067b786396f1b43bf8b
 ---
 
 # Astera Labs, Inc. Common Stock (ALAB)
@@ -47,12 +47,12 @@ wiki_state_hash: 3098c12d7757e13b2d39803c79cfcf18a326027fdb2c28f89af6c6236a90884
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 26.54 / 63.27 |
-| Market Cap | $32.70B (Sweet Spot $2B-$80B: Yes) |
-| Price | 187.07 |
+| Net Score / Quant Composite | 5.25 / 52.62 |
+| Market Cap | $42.06B (Sweet Spot $2B-$80B: Yes) |
+| Price | 240.62 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.601 / 0.369 |
+| Bull / Bear Edge | 0.529 / 0.484 |
 
 ## 45-DTE Options Surface
 
@@ -68,8 +68,8 @@ wiki_state_hash: 3098c12d7757e13b2d39803c79cfcf18a326027fdb2c28f89af6c6236a90884
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 53, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (1.91%), SMH (0.83%), QTUM (0.77%)
+- Earnings: 2027-02-09 (days: 52, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.20%), SMH (0.98%), QTUM (0.96%)
 
 ## Adversarial Red Team
 

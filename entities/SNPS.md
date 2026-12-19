@@ -3,9 +3,9 @@ ticker: SNPS
 name: "Synopsys, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -15.05
-quant_composite_score: 42.47
-market_cap: 83362095000.0
+net_score: -40.92
+quant_composite_score: 29.54
+market_cap: 91619662000.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 5a05f1274262cc0fd3ae904f65fe11758635e3107bf337c2b67cc5936cd18e44
+wiki_state_hash: 8d2cac816005489b85c756328d510273fc0de8b28a8c53860a4803c7bc9beee0
 ---
 
 # Synopsys, Inc. (SNPS)
@@ -42,12 +42,12 @@ wiki_state_hash: 5a05f1274262cc0fd3ae904f65fe11758635e3107bf337c2b67cc5936cd18e4
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -15.05 / 42.47 |
-| Market Cap | $83.36B (Sweet Spot $2B-$80B: No) |
-| Price | 435.00 |
+| Net Score / Quant Composite | -40.92 / 29.54 |
+| Market Cap | $91.62B (Sweet Spot $2B-$80B: No) |
+| Price | 480.88 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.523 / 0.652 |
+| Bull / Bear Edge | 0.430 / 0.800 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: 5a05f1274262cc0fd3ae904f65fe11758635e3107bf337c2b67cc5936cd18e4
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-08 (days: -10, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: SMH (2.66%), QTUM (1.36%)
+- Earnings: 2026-12-08 (days: -11, tag: POST_EARNINGS_DRIFT)
+- Constituent ETFs: SMH (2.52%), QTUM (1.38%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

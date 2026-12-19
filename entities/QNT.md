@@ -3,9 +3,9 @@ ticker: QNT
 name: "Quantinuum Inc. Class A Common Stock"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -43.62
-quant_composite_score: 28.19
-market_cap: 13328657490.0
+net_score: -76.65
+quant_composite_score: 11.67
+market_cap: 17825960333.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/sympathy_lag
-wiki_state_hash: 1d539a55813062e065961d8cf4e4ec210f3fb837b0da5c34ca505d14df1ed108
+wiki_state_hash: d72d771c58c438e13a96c82711c62e96b6c1608c41cc67c393f9f13f62f0b073
 ---
 
 # Quantinuum Inc. Class A Common Stock (QNT)
@@ -45,12 +45,12 @@ wiki_state_hash: 1d539a55813062e065961d8cf4e4ec210f3fb837b0da5c34ca505d14df1ed10
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -43.62 / 28.19 |
-| Market Cap | $13.33B (Sweet Spot $2B-$80B: Yes) |
-| Price | 50.62 |
+| Net Score / Quant Composite | -76.65 / 11.67 |
+| Market Cap | $17.83B (Sweet Spot $2B-$80B: Yes) |
+| Price | 67.70 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.395 / 0.793 |
+| Bull / Bear Edge | 0.197 / 1.057 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +65,8 @@ wiki_state_hash: 1d539a55813062e065961d8cf4e4ec210f3fb837b0da5c34ca505d14df1ed10
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 48, tag: CLEAN_WINDOW)
-- Constituent ETFs: QTUM (1.48%)
+- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Constituent ETFs: QTUM (1.56%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

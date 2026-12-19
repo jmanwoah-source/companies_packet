@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: -71.84
 quant_composite_score: 14.08
-market_cap: 1673965110.0
+market_cap: 1666458540.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: eaf88762d9ade163d7396b57f98d156e9ea90013fc372fa9282304a885857c40
+wiki_state_hash: 0b5f6bef1b289089f2503d26f6d4dc0dabac072d023ab7a49fab916f9434fdac
 ---
 
 # Redwire Corp (RDW)
@@ -44,7 +44,7 @@ wiki_state_hash: eaf88762d9ade163d7396b57f98d156e9ea90013fc372fa9282304a885857c4
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -71.84 / 14.08 |
 | Market Cap | $1.67B (Sweet Spot $2B-$80B: No) |
-| Price | 6.69 |
+| Price | 6.66 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.214 / 0.983 |
@@ -64,7 +64,7 @@ wiki_state_hash: eaf88762d9ade163d7396b57f98d156e9ea90013fc372fa9282304a885857c4
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (7.21%)
+- Constituent ETFs: JEDI (6.60%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

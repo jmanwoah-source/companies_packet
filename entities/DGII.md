@@ -3,9 +3,9 @@ ticker: DGII
 name: "Digi International Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 35.94
-quant_composite_score: 67.97
-market_cap: 2203784655.0
+net_score: 47.43
+quant_composite_score: 73.72
+market_cap: 2380686621.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 75e976f829bb00b12a06ece0a86585b62b05511c6700140f050b70555281b771
+wiki_state_hash: 2d2ac2005b804a8d5e53554ef5171a0ff7890e32cf38853608bb67d47d00ed29
 ---
 
 # Digi International Inc. (DGII)
@@ -33,12 +33,12 @@ wiki_state_hash: 75e976f829bb00b12a06ece0a86585b62b05511c6700140f050b70555281b77
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 35.94 / 67.97 |
-| Market Cap | $2.20B (Sweet Spot $2B-$80B: Yes) |
-| Price | 57.89 |
+| Net Score / Quant Composite | 47.43 / 73.72 |
+| Market Cap | $2.38B (Sweet Spot $2B-$80B: Yes) |
+| Price | 62.19 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.596 / 0.276 |
+| Bull / Bear Edge | 0.645 / 0.207 |
 
 ## 45-DTE Options Surface
 
@@ -54,7 +54,7 @@ wiki_state_hash: 75e976f829bb00b12a06ece0a86585b62b05511c6700140f050b70555281b77
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.01%)
 
 <!-- STAGE5_START -->

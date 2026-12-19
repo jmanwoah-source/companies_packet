@@ -3,9 +3,9 @@ ticker: HPE
 name: "Hewlett Packard Enterprise Company"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 58.08
-quant_composite_score: 79.04
-market_cap: 55456240000.0
+net_score: 49.85
+quant_composite_score: 74.93
+market_cap: 63472185600.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: f2489ff5bf7ecbd3dfa87a4b5e059e49ffea9429d5e9a6fad6f5632dcd581fd3
+wiki_state_hash: e989d796e17124dd83d0c09664b03869e06be0c1bc0bdbef8de350b598db531a
 ---
 
 # Hewlett Packard Enterprise Company (HPE)
@@ -44,12 +44,12 @@ wiki_state_hash: f2489ff5bf7ecbd3dfa87a4b5e059e49ffea9429d5e9a6fad6f5632dcd581fd
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 58.08 / 79.04 |
-| Market Cap | $55.46B (Sweet Spot $2B-$80B: Yes) |
-| Price | 42.14 |
+| Net Score / Quant Composite | 49.85 / 74.93 |
+| Market Cap | $63.47B (Sweet Spot $2B-$80B: Yes) |
+| Price | 48.32 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.786 / 0.222 |
+| Bull / Bear Edge | 0.744 / 0.278 |
 
 ## 45-DTE Options Surface
 
@@ -66,7 +66,7 @@ wiki_state_hash: f2489ff5bf7ecbd3dfa87a4b5e059e49ffea9429d5e9a6fad6f5632dcd581fd
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: DTCR (2.24%), QTUM (1.37%)
+- Constituent ETFs: DTCR (2.28%), QTUM (1.39%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

@@ -3,10 +3,10 @@ ticker: HAWK
 name: "HawkEye 360, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -33.07
-quant_composite_score: 33.47
-market_cap: 1866172631.0
-execution_sweet_spot: false
+net_score: -23.85
+quant_composite_score: 38.08
+market_cap: 2027066705.0
+execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "SINGLE_LEG_45D"
@@ -17,10 +17,11 @@ related_links: []
 s5_action: "UNCOVERED"
 tags:
 - pillar/defense
-- mcap/small
+- mcap/mid
+- mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 5975afdf4d4f68295a781c3727610268266be3a2362fbcd3dd09397b654582d8
+wiki_state_hash: 1a71fc00ef4580e15e6a3a48f27b893ff837f032be4653447ca1b78d2503e8e4
 ---
 
 # HawkEye 360, Inc. (HAWK)
@@ -31,12 +32,12 @@ wiki_state_hash: 5975afdf4d4f68295a781c3727610268266be3a2362fbcd3dd09397b654582d
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -33.07 / 33.47 |
-| Market Cap | $1.87B (Sweet Spot $2B-$80B: No) |
-| Price | 18.79 |
+| Net Score / Quant Composite | -23.85 / 38.08 |
+| Market Cap | $2.03B (Sweet Spot $2B-$80B: Yes) |
+| Price | 20.41 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.339 / 0.631 |
+| Bull / Bear Edge | 0.375 / 0.582 |
 
 ## 45-DTE Options Surface
 
@@ -52,7 +53,7 @@ wiki_state_hash: 5975afdf4d4f68295a781c3727610268266be3a2362fbcd3dd09397b654582d
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

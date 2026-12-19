@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: -47.46
 quant_composite_score: 26.27
-market_cap: 4033194900.0
+market_cap: 4545960300.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -32,7 +32,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 5d4decb3230a1a05a44b1e477c8e5435ec73a95c4b48e68328cb163dbc380b9c
+wiki_state_hash: 41526d80e51a4a3bf2abee58c1ef4fe0bdb6c05a7e758efd6a5ece963d128a83
 ---
 
 # Planet Labs PBC (PL)
@@ -44,8 +44,8 @@ wiki_state_hash: 5d4decb3230a1a05a44b1e477c8e5435ec73a95c4b48e68328cb163dbc380b9
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -47.46 / 26.27 |
-| Market Cap | $4.03B (Sweet Spot $2B-$80B: Yes) |
-| Price | 11.85 |
+| Market Cap | $4.55B (Sweet Spot $2B-$80B: Yes) |
+| Price | 13.23 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.334 / 0.772 |
@@ -64,8 +64,8 @@ wiki_state_hash: 5d4decb3230a1a05a44b1e477c8e5435ec73a95c4b48e68328cb163dbc380b9
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: -8, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: JEDI (3.19%), SHLD (0.59%)
+- Earnings: 2026-12-10 (days: -9, tag: POST_EARNINGS_DRIFT)
+- Constituent ETFs: JEDI (3.22%), SHLD (0.61%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

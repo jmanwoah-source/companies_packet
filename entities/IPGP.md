@@ -5,7 +5,7 @@ pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
 net_score: 61.71
 quant_composite_score: 80.85
-market_cap: 2922434625.0
+market_cap: 2933061660.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: cddf0fc87a3d434a0a39e8da3dc35e9e736108419699b51aa9007aa077857bda
+wiki_state_hash: 539bc6e92a83f5c0c8f10f1a5c430f7847cbddfcc53c4d1971be0fd4c10e7d51
 ---
 
 # IPG Photonics Corporation (IPGP)
@@ -34,8 +34,8 @@ wiki_state_hash: cddf0fc87a3d434a0a39e8da3dc35e9e736108419699b51aa9007aa077857bd
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 61.71 / 80.85 |
-| Market Cap | $2.92B (Sweet Spot $2B-$80B: Yes) |
-| Price | 68.75 |
+| Market Cap | $2.93B (Sweet Spot $2B-$80B: Yes) |
+| Price | 69.00 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.812 / 0.200 |
@@ -54,8 +54,8 @@ wiki_state_hash: cddf0fc87a3d434a0a39e8da3dc35e9e736108419699b51aa9007aa077857bd
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 55, tag: CLEAN_WINDOW)
-- Constituent ETFs: ROBO (1.62%)
+- Earnings: 2027-02-11 (days: 54, tag: CLEAN_WINDOW)
+- Constituent ETFs: ROBO (1.61%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

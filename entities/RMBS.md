@@ -3,9 +3,9 @@ ticker: RMBS
 name: "Rambus Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 75.19
-quant_composite_score: 87.59
-market_cap: 8857910160.0
+net_score: 71.54
+quant_composite_score: 85.77
+market_cap: 10438647120.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -26,14 +26,14 @@ s5_updated: "2026-12-18"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
-- mcap/mid
+- mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
 - liquidity/tight
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 4b30d3ce36ec6482cfa4f51827a41c0e699dc31ec6d70dac04a7607a63bedfc4
+wiki_state_hash: a49e3ee65236fc71e6b06a60c33eea755a5f72451243832d6f6e6e5b615ca690
 ---
 
 # Rambus Inc. (RMBS)
@@ -44,12 +44,12 @@ wiki_state_hash: 4b30d3ce36ec6482cfa4f51827a41c0e699dc31ec6d70dac04a7607a63bedfc
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 75.19 / 87.59 |
-| Market Cap | $8.86B (Sweet Spot $2B-$80B: Yes) |
-| Price | 82.71 |
+| Net Score / Quant Composite | 71.54 / 85.77 |
+| Market Cap | $10.44B (Sweet Spot $2B-$80B: Yes) |
+| Price | 97.47 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.853 / 0.022 |
+| Bull / Bear Edge | 0.827 / 0.063 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: 4b30d3ce36ec6482cfa4f51827a41c0e699dc31ec6d70dac04a7607a63bedfc
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-01 (days: 45, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.84%)
+- Earnings: 2027-02-01 (days: 44, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (3.04%)
 
 ## Adversarial Red Team
 

@@ -5,7 +5,7 @@ pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
 net_score: -61.36
 quant_composite_score: 19.32
-market_cap: 3520381410.0
+market_cap: 4528163430.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 83fa273387cf4523f241a89be5b3c46ce5441f65cc3b8097b3acef04c4d2deeb
+wiki_state_hash: c0cded7f2d1b8c95c8008b97e1f6a15936478a2441af173ad7d1c1c574553132
 ---
 
 # Rigetti Computing, Inc. (RGTI)
@@ -46,8 +46,8 @@ wiki_state_hash: 83fa273387cf4523f241a89be5b3c46ce5441f65cc3b8097b3acef04c4d2dee
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -61.36 / 19.32 |
-| Market Cap | $3.52B (Sweet Spot $2B-$80B: Yes) |
-| Price | 10.27 |
+| Market Cap | $4.53B (Sweet Spot $2B-$80B: Yes) |
+| Price | 13.21 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.289 / 0.896 |
@@ -67,7 +67,7 @@ wiki_state_hash: 83fa273387cf4523f241a89be5b3c46ce5441f65cc3b8097b3acef04c4d2dee
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (2.24%), QTUM (0.78%)
+- Constituent ETFs: XSD (2.06%), QTUM (0.77%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

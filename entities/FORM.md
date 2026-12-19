@@ -3,9 +3,9 @@ ticker: FORM
 name: "FormFactor, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 54.07
-quant_composite_score: 77.04
-market_cap: 6011165677.0
+net_score: 65.16
+quant_composite_score: 82.58
+market_cap: 6601541020.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 0331ba303d2d69d2a5bf0a2cb30c64b86ca8cac03373ad591766984023e88768
+wiki_state_hash: 949345cecf72351a1d28317f2395171aeb75b338e6982f3a2de5079ba2993a3d
 ---
 
 # FormFactor, Inc. (FORM)
@@ -42,12 +42,12 @@ wiki_state_hash: 0331ba303d2d69d2a5bf0a2cb30c64b86ca8cac03373ad591766984023e8876
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 54.07 / 77.04 |
-| Market Cap | $6.01B (Sweet Spot $2B-$80B: Yes) |
-| Price | 76.67 |
+| Net Score / Quant Composite | 65.16 / 82.58 |
+| Market Cap | $6.60B (Sweet Spot $2B-$80B: Yes) |
+| Price | 84.20 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.710 / 0.196 |
+| Bull / Bear Edge | 0.767 / 0.105 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: 0331ba303d2d69d2a5bf0a2cb30c64b86ca8cac03373ad591766984023e8876
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

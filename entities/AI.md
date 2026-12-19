@@ -3,9 +3,9 @@ ticker: AI
 name: "C3.ai, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -75.74
-quant_composite_score: 12.13
-market_cap: 774137399.0
+net_score: -73.41
+quant_composite_score: 13.29
+market_cap: 747711022.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: fefa2a7ca4cba8931a2affe08c3e66b32d7ea7993d718db2b39df5a1a1fdb7d6
+wiki_state_hash: 9966896704bb5d03cdae21e9c9d3c566b4871e44e50cb9be2bd156ce698e8eeb
 ---
 
 # C3.ai, Inc. (AI)
@@ -32,12 +32,12 @@ wiki_state_hash: fefa2a7ca4cba8931a2affe08c3e66b32d7ea7993d718db2b39df5a1a1fdb7d
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -75.74 / 12.13 |
-| Market Cap | $774.1M (Sweet Spot $2B-$80B: No) |
-| Price | 4.98 |
+| Net Score / Quant Composite | -73.41 / 13.29 |
+| Market Cap | $747.7M (Sweet Spot $2B-$80B: No) |
+| Price | 4.81 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.205 / 1.046 |
+| Bull / Bear Edge | 0.224 / 1.021 |
 
 ## 45-DTE Options Surface
 
@@ -53,8 +53,8 @@ wiki_state_hash: fefa2a7ca4cba8931a2affe08c3e66b32d7ea7993d718db2b39df5a1a1fdb7d
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: -16, tag: CLEAN_WINDOW)
-- Constituent ETFs: JEDI (1.81%)
+- Earnings: 2026-12-02 (days: -17, tag: CLEAN_WINDOW)
+- Constituent ETFs: JEDI (1.69%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

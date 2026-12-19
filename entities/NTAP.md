@@ -3,9 +3,9 @@ ticker: NTAP
 name: "NetApp, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 5.51
-quant_composite_score: 52.75
-market_cap: 32078774212.0
+net_score: 1.86
+quant_composite_score: 50.93
+market_cap: 38712257407.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: ae9631d82b1c6912ca08c49d216bc07925f9c19a34b7f5833cbbfe87522b0e7a
+wiki_state_hash: 9c4bab58e0368783075d56552154cdc7221f9bc985c8d22d9aff654b00b131ba
 ---
 
 # NetApp, Inc. (NTAP)
@@ -41,12 +41,12 @@ wiki_state_hash: ae9631d82b1c6912ca08c49d216bc07925f9c19a34b7f5833cbbfe87522b0e7
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 5.51 / 52.75 |
-| Market Cap | $32.08B (Sweet Spot $2B-$80B: Yes) |
-| Price | 164.13 |
+| Net Score / Quant Composite | 1.86 / 50.93 |
+| Market Cap | $38.71B (Sweet Spot $2B-$80B: Yes) |
+| Price | 198.07 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.586 / 0.539 |
+| Bull / Bear Edge | 0.573 / 0.557 |
 
 ## 45-DTE Options Surface
 
@@ -62,7 +62,7 @@ wiki_state_hash: ae9631d82b1c6912ca08c49d216bc07925f9c19a34b7f5833cbbfe87522b0e7
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: -17, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-01 (days: -18, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

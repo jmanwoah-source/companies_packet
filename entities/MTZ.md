@@ -3,9 +3,9 @@ ticker: MTZ
 name: "MasTec, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -59.49
-quant_composite_score: 20.26
-market_cap: 13541823381.0
+net_score: -52.01
+quant_composite_score: 24.0
+market_cap: 14890946508.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 58d4102732bde8e6ab76a17b00c9c6883763be2506024b556070ed7fc91bdf59
+wiki_state_hash: 1ee0c735b9055c8dd448bf9fa830c564bb793ec987c6cbb821baa6737dcb7400
 ---
 
 # MasTec, Inc. (MTZ)
@@ -44,12 +44,12 @@ wiki_state_hash: 58d4102732bde8e6ab76a17b00c9c6883763be2506024b556070ed7fc91bdf5
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -59.49 / 20.26 |
-| Market Cap | $13.54B (Sweet Spot $2B-$80B: Yes) |
-| Price | 168.63 |
+| Net Score / Quant Composite | -52.01 / 24.00 |
+| Market Cap | $14.89B (Sweet Spot $2B-$80B: Yes) |
+| Price | 185.43 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.316 / 0.898 |
+| Bull / Bear Edge | 0.356 / 0.846 |
 
 ## 45-DTE Options Surface
 
@@ -65,7 +65,7 @@ wiki_state_hash: 58d4102732bde8e6ab76a17b00c9c6883763be2506024b556070ed7fc91bdf5
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: GRID (0.05%)
+- Constituent ETFs: GRID (0.06%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

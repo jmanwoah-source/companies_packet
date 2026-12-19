@@ -3,9 +3,9 @@ ticker: ONDS
 name: "Ondas Holdings Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 14.55
-quant_composite_score: 57.27
-market_cap: 2365768000.0
+net_score: -11.56
+quant_composite_score: 44.22
+market_cap: 2767948560.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
@@ -32,7 +32,7 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/thin_risk
-wiki_state_hash: 4ddad6d14b11295cbd4964395a33608d7c8d050675b26047d3e2ee6f9ac61da5
+wiki_state_hash: 95c3f47cb88586e5d9de24c3176b03d09e89f88ecfa9fde0f8b3a8cbc58f7d90
 ---
 
 # Ondas Holdings Inc. (ONDS)
@@ -43,12 +43,12 @@ wiki_state_hash: 4ddad6d14b11295cbd4964395a33608d7c8d050675b26047d3e2ee6f9ac61da
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 14.55 / 57.27 |
-| Market Cap | $2.37B (Sweet Spot $2B-$80B: Yes) |
-| Price | 4.00 |
+| Net Score / Quant Composite | -11.56 / 44.22 |
+| Market Cap | $2.77B (Sweet Spot $2B-$80B: Yes) |
+| Price | 4.68 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.514 / 0.389 |
+| Bull / Bear Edge | 0.420 / 0.519 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,7 @@ wiki_state_hash: 4ddad6d14b11295cbd4964395a33608d7c8d050675b26047d3e2ee6f9ac61da
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (7.20%), ROBO (0.97%)
+- Constituent ETFs: JEDI (7.50%), ROBO (0.95%)
 
 ## Adversarial Red Team
 

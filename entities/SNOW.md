@@ -3,9 +3,9 @@ ticker: SNOW
 name: "Snowflake Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -78.44
-quant_composite_score: 10.78
-market_cap: 94393000000.0
+net_score: -62.31
+quant_composite_score: 18.85
+market_cap: 105036256000.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/note_convexity
 - liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 317737326c62fcccb89bfa61cee6f2a19fd5c9469147d8caaa4248ac6b8c0000
+wiki_state_hash: 6cc527f7d3c817b1e8f7fbb97df28392ed54cd0ddcade94792aa3b6cdf938383
 ---
 
 # Snowflake Inc. (SNOW)
@@ -42,12 +42,12 @@ wiki_state_hash: 317737326c62fcccb89bfa61cee6f2a19fd5c9469147d8caaa4248ac6b8c000
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -78.44 / 10.78 |
-| Market Cap | $94.39B (Sweet Spot $2B-$80B: No) |
-| Price | 265.00 |
+| Net Score / Quant Composite | -62.31 / 18.85 |
+| Market Cap | $105.04B (Sweet Spot $2B-$80B: No) |
+| Price | 294.88 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.159 / 1.057 |
+| Bull / Bear Edge | 0.278 / 0.898 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: 317737326c62fcccb89bfa61cee6f2a19fd5c9469147d8caaa4248ac6b8c000
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: -16, tag: CLEAN_WINDOW)
-- Constituent ETFs: QTUM (1.65%)
+- Earnings: 2026-12-02 (days: -17, tag: CLEAN_WINDOW)
+- Constituent ETFs: QTUM (1.59%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

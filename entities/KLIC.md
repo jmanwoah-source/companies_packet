@@ -3,9 +3,9 @@ ticker: KLIC
 name: "Kulicke and Soffa Industries, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -77.28
-quant_composite_score: 11.36
-market_cap: 3059792906.0
+net_score: -76.44
+quant_composite_score: 11.78
+market_cap: 3263391294.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: d82e6426b11840cdbfb2c926316890e392a9703808b66bc61acf88ad0fc6b41b
+wiki_state_hash: 0e15389985f6b63cb1113b9b21653711c19f7782d2ad3f2f500464c9715227ec
 ---
 
 # Kulicke and Soffa Industries, Inc. (KLIC)
@@ -42,12 +42,12 @@ wiki_state_hash: d82e6426b11840cdbfb2c926316890e392a9703808b66bc61acf88ad0fc6b41
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -77.28 / 11.36 |
-| Market Cap | $3.06B (Sweet Spot $2B-$80B: Yes) |
-| Price | 57.86 |
+| Net Score / Quant Composite | -76.44 / 11.78 |
+| Market Cap | $3.26B (Sweet Spot $2B-$80B: Yes) |
+| Price | 61.71 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.180 / 1.053 |
+| Bull / Bear Edge | 0.186 / 1.042 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: d82e6426b11840cdbfb2c926316890e392a9703808b66bc61acf88ad0fc6b41
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 48, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

@@ -3,9 +3,9 @@ ticker: KLAC
 name: "KLA Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 37.73
-quant_composite_score: 68.86
-market_cap: 185150962014.0
+net_score: 52.03
+quant_composite_score: 76.01
+market_cap: 199118719317.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: d174d65cf32a888fc5b9713505439c50adb8f8b658582317f76634bc655aae47
+wiki_state_hash: 7316bf8a36b2bb1be86a8418de7b591109b3f73f5959cddc2b357b5d3f9aafa1
 ---
 
 # KLA Corporation (KLAC)
@@ -44,12 +44,12 @@ wiki_state_hash: d174d65cf32a888fc5b9713505439c50adb8f8b658582317f76634bc655aae4
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 37.73 / 68.86 |
-| Market Cap | $185.15B (Sweet Spot $2B-$80B: No) |
-| Price | 142.10 |
+| Net Score / Quant Composite | 52.03 / 76.01 |
+| Market Cap | $199.12B (Sweet Spot $2B-$80B: No) |
+| Price | 152.82 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.642 / 0.304 |
+| Bull / Bear Edge | 0.701 / 0.210 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +65,8 @@ wiki_state_hash: d174d65cf32a888fc5b9713505439c50adb8f8b658582317f76634bc655aae4
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 48, tag: CLEAN_WINDOW)
-- Constituent ETFs: SMH (4.67%), QTUM (0.91%)
+- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Constituent ETFs: SMH (4.58%), QTUM (0.95%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: -74.97
 quant_composite_score: 12.52
-market_cap: 550070000.0
+market_cap: 597688000.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: a964953964e4072c5a8be72e7093bec9ae797781bfd49c0a2306e6b56fa4ceb6
+wiki_state_hash: 727220c1b430ee016216fa9c15a00beedacfd2c6284668dcc79de0bbcacb9364
 ---
 
 # Lithium Argentina AG (LAR)
@@ -33,8 +33,8 @@ wiki_state_hash: a964953964e4072c5a8be72e7093bec9ae797781bfd49c0a2306e6b56fa4ceb
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -74.97 / 12.52 |
-| Market Cap | $550.1M (Sweet Spot $2B-$80B: No) |
-| Price | 3.35 |
+| Market Cap | $597.7M (Sweet Spot $2B-$80B: No) |
+| Price | 3.64 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.116 / 0.942 |
@@ -54,7 +54,7 @@ wiki_state_hash: a964953964e4072c5a8be72e7093bec9ae797781bfd49c0a2306e6b56fa4ceb
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: REMX (1.57%)
+- Constituent ETFs: REMX (1.66%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

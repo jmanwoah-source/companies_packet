@@ -3,9 +3,9 @@ ticker: SMR
 name: "NuScale Power Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 30.99
-quant_composite_score: 65.5
-market_cap: 817007550.0
+net_score: -0.49
+quant_composite_score: 49.75
+market_cap: 921369828.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -29,7 +29,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 0af2fb8be711436508bda25fbafbef31bcda33e31f02c01544282c0466d40780
+wiki_state_hash: 3916cabcd14ffd9f6082ac66ea20aabff967046de38d58ba2b79145110d19cf7
 ---
 
 # NuScale Power Corporation (SMR)
@@ -40,12 +40,12 @@ wiki_state_hash: 0af2fb8be711436508bda25fbafbef31bcda33e31f02c01544282c0466d4078
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 30.99 / 65.50 |
-| Market Cap | $817.0M (Sweet Spot $2B-$80B: No) |
-| Price | 2.74 |
+| Net Score / Quant Composite | -0.49 / 49.75 |
+| Market Cap | $921.4M (Sweet Spot $2B-$80B: No) |
+| Price | 3.09 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.594 / 0.322 |
+| Bull / Bear Edge | 0.478 / 0.483 |
 
 ## 45-DTE Options Surface
 
@@ -62,7 +62,7 @@ wiki_state_hash: 0af2fb8be711436508bda25fbafbef31bcda33e31f02c01544282c0466d4078
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: URA (1.37%)
+- Constituent ETFs: URA (1.29%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

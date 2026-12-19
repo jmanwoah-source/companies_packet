@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: -80.06
 quant_composite_score: 9.97
-market_cap: 2099230433.0
+market_cap: 2413780371.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: c06aaf5ff24fb4fba4e016502c43746f90263e2b8efc47b1f320ef167f83ec8c
+wiki_state_hash: 109d2c3334d5af0e9a4e1a46e44333e41bcf659a7c4723f05a2849a85c24d4a1
 ---
 
 # Intuitive Machines, Inc. (LUNR)
@@ -44,8 +44,8 @@ wiki_state_hash: c06aaf5ff24fb4fba4e016502c43746f90263e2b8efc47b1f320ef167f83ec8
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -80.06 / 9.97 |
-| Market Cap | $2.10B (Sweet Spot $2B-$80B: Yes) |
-| Price | 9.41 |
+| Market Cap | $2.41B (Sweet Spot $2B-$80B: Yes) |
+| Price | 10.82 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.143 / 1.078 |
@@ -65,7 +65,7 @@ wiki_state_hash: c06aaf5ff24fb4fba4e016502c43746f90263e2b8efc47b1f320ef167f83ec8
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (5.53%)
+- Constituent ETFs: JEDI (5.33%)
 
 ## Adversarial Red Team
 

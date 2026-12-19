@@ -3,9 +3,9 @@ ticker: UMC
 name: "United Microelectronics Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -88.57
-quant_composite_score: 5.71
-market_cap: 32775862937.0
+net_score: -86.91
+quant_composite_score: 6.55
+market_cap: 33374508836.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/thin_risk
-wiki_state_hash: df605a6d52f574d38c9885bff7a4071bb3c73507db206666c9cd9a3c2db4b283
+wiki_state_hash: 891ecadd979ea024b113986765f3470ad3dbc4af4e5662b18b5282b2b78ce8a6
 ---
 
 # United Microelectronics Corporation (UMC)
@@ -41,12 +41,12 @@ wiki_state_hash: df605a6d52f574d38c9885bff7a4071bb3c73507db206666c9cd9a3c2db4b28
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -88.57 / 5.71 |
-| Market Cap | $32.78B (Sweet Spot $2B-$80B: Yes) |
-| Price | 13.14 |
+| Net Score / Quant Composite | -86.91 / 6.55 |
+| Market Cap | $33.37B (Sweet Spot $2B-$80B: Yes) |
+| Price | 13.38 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.057 / 1.248 |
+| Bull / Bear Edge | 0.081 / 1.211 |
 
 ## 45-DTE Options Surface
 
@@ -61,7 +61,7 @@ wiki_state_hash: df605a6d52f574d38c9885bff7a4071bb3c73507db206666c9cd9a3c2db4b28
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 40, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 39, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: 56.94
 quant_composite_score: 78.47
-market_cap: 4265245800.0
+market_cap: 4736238300.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: ceb00b5f9e597841499555913a02fac23d6819f7e568bf26b24163661b1aad1d
+wiki_state_hash: 67a318aac1d3e8562e1e2a1799fa7158bc24ca1b4636668e52805a2857451bd0
 ---
 
 # MYR Group Inc. (MYRG)
@@ -46,8 +46,8 @@ wiki_state_hash: ceb00b5f9e597841499555913a02fac23d6819f7e568bf26b24163661b1aad1
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 56.94 / 78.47 |
-| Market Cap | $4.27B (Sweet Spot $2B-$80B: Yes) |
-| Price | 273.94 |
+| Market Cap | $4.74B (Sweet Spot $2B-$80B: Yes) |
+| Price | 304.19 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.785 / 0.236 |
@@ -67,7 +67,7 @@ wiki_state_hash: ceb00b5f9e597841499555913a02fac23d6819f7e568bf26b24163661b1aad1
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: GRID (0.49%)
+- Constituent ETFs: GRID (0.53%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

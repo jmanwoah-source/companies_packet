@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: 63.07
 quant_composite_score: 81.54
-market_cap: 12163468540.0
+market_cap: 12156769510.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 9d1039c886b2467d1a5b520431b82fa3a072c83c091814b9fa44548f46937a0d
+wiki_state_hash: bf6aa828c07b5a1c5b79c171bcae26726ef30b141a3398a3ea03ef6088565bd3
 ---
 
 # Huntington Ingalls Industries, Inc. (HII)
@@ -44,7 +44,7 @@ wiki_state_hash: 9d1039c886b2467d1a5b520431b82fa3a072c83c091814b9fa44548f46937a0
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 63.07 / 81.54 |
 | Market Cap | $12.16B (Sweet Spot $2B-$80B: Yes) |
-| Price | 308.67 |
+| Price | 308.50 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.731 / 0.099 |
@@ -63,8 +63,8 @@ wiki_state_hash: 9d1039c886b2467d1a5b520431b82fa3a072c83c091814b9fa44548f46937a0
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 48, tag: CLEAN_WINDOW)
-- Constituent ETFs: SHLD (2.02%)
+- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Constituent ETFs: SHLD (2.00%)
 
 ## Adversarial Red Team
 

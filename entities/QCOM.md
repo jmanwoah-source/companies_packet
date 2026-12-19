@@ -3,9 +3,9 @@ ticker: QCOM
 name: "QUALCOMM Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -81.47
-quant_composite_score: 9.27
-market_cap: 166545500000.0
+net_score: -79.13
+quant_composite_score: 10.44
+market_cap: 180669500000.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
@@ -36,7 +36,7 @@ tags:
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: af52bd4011b488da4fae2c6d49600988c39e68702b5b08e69bcad5aff64b808b
+wiki_state_hash: 0f32487b3e23187aa04c7fa9ea55ea6eb70d0cc00b5bc16933306c3f0f4828d0
 ---
 
 # QUALCOMM Incorporated (QCOM)
@@ -47,12 +47,12 @@ wiki_state_hash: af52bd4011b488da4fae2c6d49600988c39e68702b5b08e69bcad5aff64b808
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -81.47 / 9.27 |
-| Market Cap | $166.55B (Sweet Spot $2B-$80B: No) |
-| Price | 155.65 |
+| Net Score / Quant Composite | -79.13 / 10.44 |
+| Market Cap | $180.67B (Sweet Spot $2B-$80B: No) |
+| Price | 168.85 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.183 / 1.153 |
+| Bull / Bear Edge | 0.205 / 1.119 |
 
 ## 45-DTE Options Surface
 
@@ -68,8 +68,8 @@ wiki_state_hash: af52bd4011b488da4fae2c6d49600988c39e68702b5b08e69bcad5aff64b808
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 47, tag: CLEAN_WINDOW)
-- Constituent ETFs: SMH (4.52%), XSD (2.75%), ROBO (1.37%), QTUM (1.13%)
+- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
+- Constituent ETFs: SMH (4.42%), XSD (2.65%), ROBO (1.45%), QTUM (1.18%)
 
 ## Adversarial Red Team
 

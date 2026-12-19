@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: -82.94
 quant_composite_score: 8.53
-market_cap: 1202855136.0
+market_cap: 1291308651.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 8fcda9185ab78b5d9126721e36d4457637d06cb02552f7a2b997c2c158078f4e
+wiki_state_hash: cc514c4f6777c5e931b8e731f97cdfb65102b94114476eab0f46071430485b27
 ---
 
 # Voyager Technologies, Inc. (VOYG)
@@ -33,8 +33,8 @@ wiki_state_hash: 8fcda9185ab78b5d9126721e36d4457637d06cb02552f7a2b997c2c158078f4
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -82.94 / 8.53 |
-| Market Cap | $1.20B (Sweet Spot $2B-$80B: No) |
-| Price | 21.35 |
+| Market Cap | $1.29B (Sweet Spot $2B-$80B: No) |
+| Price | 22.92 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.040 / 1.048 |
@@ -54,7 +54,7 @@ wiki_state_hash: 8fcda9185ab78b5d9126721e36d4457637d06cb02552f7a2b997c2c158078f4
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SHLD (0.19%)
+- Constituent ETFs: SHLD (0.18%)
 
 ## Adversarial Red Team
 

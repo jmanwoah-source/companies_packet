@@ -3,9 +3,9 @@ ticker: TER
 name: "Teradyne, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 69.36
-quant_composite_score: 84.68
-market_cap: 35248341250.0
+net_score: 73.49
+quant_composite_score: 86.75
+market_cap: 38325565000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 67b05eb0c36852a616ca33e021bdc3e2407401ba75caf826d62175fb0cff7af6
+wiki_state_hash: 5fbfc59af02f0f36fc3acac7d8f29e47ea361bf148f929beaeb0aaaf7adf8526
 ---
 
 # Teradyne, Inc. (TER)
@@ -44,12 +44,12 @@ wiki_state_hash: 67b05eb0c36852a616ca33e021bdc3e2407401ba75caf826d62175fb0cff7af
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 69.36 / 84.68 |
-| Market Cap | $35.25B (Sweet Spot $2B-$80B: Yes) |
-| Price | 225.77 |
+| Net Score / Quant Composite | 73.49 / 86.75 |
+| Market Cap | $38.33B (Sweet Spot $2B-$80B: Yes) |
+| Price | 245.48 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.792 / 0.065 |
+| Bull / Bear Edge | 0.820 / 0.021 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +65,8 @@ wiki_state_hash: 67b05eb0c36852a616ca33e021bdc3e2407401ba75caf826d62175fb0cff7af
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 40, tag: CLEAN_WINDOW)
-- Constituent ETFs: ROBO (1.09%), SMH (0.97%), QTUM (0.86%)
+- Earnings: 2027-01-27 (days: 39, tag: CLEAN_WINDOW)
+- Constituent ETFs: ROBO (1.26%), SMH (1.04%), QTUM (0.98%)
 
 ## Adversarial Red Team
 

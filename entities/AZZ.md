@@ -3,9 +3,9 @@ ticker: AZZ
 name: "AZZ Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 70.1
-quant_composite_score: 85.05
-market_cap: 3696961940.0
+net_score: 72.39
+quant_composite_score: 86.19
+market_cap: 3790321076.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 69c8c6c1907766960dbd2d2a64fb19e66de2add23ec94e8acd4fe1f20e680250
+wiki_state_hash: 11e99f61347407309cff6e3f916e982d368743195c72b64f62f75741498ce67c
 ---
 
 # AZZ Inc. (AZZ)
@@ -44,12 +44,12 @@ wiki_state_hash: 69c8c6c1907766960dbd2d2a64fb19e66de2add23ec94e8acd4fe1f20e68025
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 70.10 / 85.05 |
-| Market Cap | $3.70B (Sweet Spot $2B-$80B: Yes) |
-| Price | 123.55 |
+| Net Score / Quant Composite | 72.39 / 86.19 |
+| Market Cap | $3.79B (Sweet Spot $2B-$80B: Yes) |
+| Price | 126.67 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.808 / 0.069 |
+| Bull / Bear Edge | 0.824 / 0.046 |
 
 ## 45-DTE Options Surface
 
@@ -65,7 +65,7 @@ wiki_state_hash: 69c8c6c1907766960dbd2d2a64fb19e66de2add23ec94e8acd4fe1f20e68025
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-06 (days: 19, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-06 (days: 18, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: GRID (0.02%)
 
 ## Adversarial Red Team

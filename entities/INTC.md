@@ -3,8 +3,8 @@ ticker: INTC
 name: "Intel Corp."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -62.13
-quant_composite_score: 18.93
+net_score: -43.93
+quant_composite_score: 28.03
 market_cap: 290464750000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -34,7 +34,7 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 8807df756cab8299a5250790f771498143fd2df340cb4235aadf2702a5c55ebc
+wiki_state_hash: 6165ec71a468423510c1f218967d3fc04f26ee10346d37d1c798344147bf1cf3
 ---
 
 # Intel Corp. (INTC)
@@ -45,12 +45,12 @@ wiki_state_hash: 8807df756cab8299a5250790f771498143fd2df340cb4235aadf2702a5c55eb
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -62.13 / 18.93 |
+| Net Score / Quant Composite | -43.93 / 28.03 |
 | Market Cap | $290.46B (Sweet Spot $2B-$80B: No) |
 | Price | 54.65 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.273 / 0.891 |
+| Bull / Bear Edge | 0.357 / 0.758 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +65,8 @@ wiki_state_hash: 8807df756cab8299a5250790f771498143fd2df340cb4235aadf2702a5c55eb
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 41, tag: CLEAN_WINDOW)
-- Constituent ETFs: SMH (3.14%), XSD (1.60%), DTCR (1.26%), QTUM (0.71%)
+- Earnings: 2027-01-28 (days: 40, tag: CLEAN_WINDOW)
+- Constituent ETFs: SMH (3.06%), XSD (1.54%), DTCR (1.30%), QTUM (0.73%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

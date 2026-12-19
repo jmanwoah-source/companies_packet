@@ -8,14 +8,14 @@ tags:
   - pillar/energy_materials
   - etf/grid
   - etf/qtum
-wiki_state_hash: 49b92e2e7447ce1fbf8934f6d9c51477d9747a4f0e0f0542769851aa2566d6e1
+wiki_state_hash: fb11fb208b554829400c9e5ab02113b6d620a4919ebbea850390226c7e762406
 ---
 
 # Mega-Cap Catalyst Hub: Cisco Systems, Inc. (CSCO)
 
 - Role: Upstream / sector catalyst bellwether (not scored in $500M-$300B entity set)
 - Primary Pillar Hub: [[HUB_ENERGY_MATERIALS]]
-- ETF Benchmark Weights: GRID (2.28%), QTUM (1.39%)
+- ETF Benchmark Weights: GRID (2.37%), QTUM (1.41%)
 
 ## Linked Corridor Entities
 

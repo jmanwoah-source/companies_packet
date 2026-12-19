@@ -8,14 +8,14 @@ tags:
   - pillar/semi_subsystems
   - etf/qtum
   - etf/smh
-wiki_state_hash: 4e10f834849ab12bffa15a9bd3964e58bdcf0570bc9e6c1c81404deeed82e529
+wiki_state_hash: 6c379ca51e53832b3163547adf88f628f03522a0cd8ce6ac0bd5f8c8408050aa
 ---
 
 # Mega-Cap Catalyst Hub: Taiwan Semiconductor Manufacturing Co L (TSM)
 
 - Role: Upstream / sector catalyst bellwether (not scored in $500M-$300B entity set)
 - Primary Pillar Hub: [[HUB_SEMI_SUBSYSTEMS]]
-- ETF Benchmark Weights: SMH (9.66%), QTUM (1.13%)
+- ETF Benchmark Weights: SMH (9.40%), QTUM (1.17%)
 
 ## Linked Corridor Entities
 

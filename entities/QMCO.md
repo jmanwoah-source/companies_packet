@@ -3,9 +3,9 @@ ticker: QMCO
 name: "Quantum Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -81.11
-quant_composite_score: 9.44
-market_cap: 598898930.0
+net_score: -77.2
+quant_composite_score: 11.4
+market_cap: 755546206.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -30,7 +30,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 3d865e31f45248b15252c72216efab8f61283dd4868eccdfff473a7c91003cdb
+wiki_state_hash: a30dee0c8e5883047d12d0a8e099376e2c7b8f70452c48c0100d4eea0007eafc
 ---
 
 # Quantum Corporation (QMCO)
@@ -41,12 +41,12 @@ wiki_state_hash: 3d865e31f45248b15252c72216efab8f61283dd4868eccdfff473a7c91003cd
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -81.11 / 9.44 |
-| Market Cap | $598.9M (Sweet Spot $2B-$80B: No) |
-| Price | 15.14 |
+| Net Score / Quant Composite | -77.20 / 11.40 |
+| Market Cap | $755.5M (Sweet Spot $2B-$80B: No) |
+| Price | 19.10 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.059 / 1.020 |
+| Bull / Bear Edge | 0.097 / 0.968 |
 
 ## 45-DTE Options Surface
 
@@ -62,7 +62,7 @@ wiki_state_hash: 3d865e31f45248b15252c72216efab8f61283dd4868eccdfff473a7c91003cd
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

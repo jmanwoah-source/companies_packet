@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: -47.91
 quant_composite_score: 26.04
-market_cap: 3963958000.0
+market_cap: 4046850000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 117f7c87f055258108a9e4f888a7e682b0a2ff8e2ac363b2d00b3096172cf719
+wiki_state_hash: d885bc08c55c3599d490aefa25f45d2c61bbaa67c8d5291852dd89859eeecd8c
 ---
 
 # Belden Inc. (BDC)
@@ -42,8 +42,8 @@ wiki_state_hash: 117f7c87f055258108a9e4f888a7e682b0a2ff8e2ac363b2d00b3096172cf71
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -47.91 / 26.04 |
-| Market Cap | $3.96B (Sweet Spot $2B-$80B: Yes) |
-| Price | 101.38 |
+| Market Cap | $4.05B (Sweet Spot $2B-$80B: Yes) |
+| Price | 103.50 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.376 / 0.819 |
@@ -62,7 +62,7 @@ wiki_state_hash: 117f7c87f055258108a9e4f888a7e682b0a2ff8e2ac363b2d00b3096172cf71
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.01%)
 
 <!-- STAGE5_START -->

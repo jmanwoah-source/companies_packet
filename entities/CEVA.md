@@ -3,9 +3,9 @@ ticker: CEVA
 name: "CEVA, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -80.3
-quant_composite_score: 9.85
-market_cap: 727160214.0
+net_score: -80.58
+quant_composite_score: 9.71
+market_cap: 785926399.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: e0c42ba6471b928e9ffec5a460cd9b18ae8ae45960379153da345af35375b2f9
+wiki_state_hash: 316a6a9b807381c4f7a2fbf0f8f23510c1e14eea9a62746991bf3e96ed8958f1
 ---
 
 # CEVA, Inc. (CEVA)
@@ -32,12 +32,12 @@ wiki_state_hash: e0c42ba6471b928e9ffec5a460cd9b18ae8ae45960379153da345af35375b2f
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -80.30 / 9.85 |
-| Market Cap | $727.2M (Sweet Spot $2B-$80B: No) |
-| Price | 25.49 |
+| Net Score / Quant Composite | -80.58 / 9.71 |
+| Market Cap | $785.9M (Sweet Spot $2B-$80B: No) |
+| Price | 27.55 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.080 / 1.021 |
+| Bull / Bear Edge | 0.077 / 1.025 |
 
 ## 45-DTE Options Surface
 
@@ -53,8 +53,8 @@ wiki_state_hash: e0c42ba6471b928e9ffec5a460cd9b18ae8ae45960379153da345af35375b2f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 60, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (0.80%)
+- Earnings: 2027-02-16 (days: 59, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (0.76%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

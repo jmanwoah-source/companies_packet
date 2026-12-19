@@ -3,9 +3,9 @@ ticker: AOSL
 name: "Alpha and Omega Semiconductor Limited"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -28.01
-quant_composite_score: 35.99
-market_cap: 737549352.0
+net_score: -37.21
+quant_composite_score: 31.4
+market_cap: 847590624.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 98cde75806747cb9fb6908b0a28012b3bdb695e1e5d68c02d6e1c8d3a09dbb3c
+wiki_state_hash: 15d8faff1f927e8787679bc49ef0c3bc9440e0287bf11b1550dd9dc1507b14b3
 ---
 
 # Alpha and Omega Semiconductor Limited (AOSL)
@@ -32,12 +32,12 @@ wiki_state_hash: 98cde75806747cb9fb6908b0a28012b3bdb695e1e5d68c02d6e1c8d3a09dbb3
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -28.01 / 35.99 |
-| Market Cap | $737.5M (Sweet Spot $2B-$80B: No) |
-| Price | 24.33 |
+| Net Score / Quant Composite | -37.21 / 31.40 |
+| Market Cap | $847.6M (Sweet Spot $2B-$80B: No) |
+| Price | 27.96 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.341 / 0.586 |
+| Bull / Bear Edge | 0.308 / 0.641 |
 
 ## 45-DTE Options Surface
 
@@ -53,7 +53,7 @@ wiki_state_hash: 98cde75806747cb9fb6908b0a28012b3bdb695e1e5d68c02d6e1c8d3a09dbb3
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (0.67%)
 
 <!-- STAGE5_START -->

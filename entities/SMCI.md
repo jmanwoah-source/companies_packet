@@ -3,9 +3,9 @@ ticker: SMCI
 name: "Super Micro Computer, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -82.29
-quant_composite_score: 8.86
-market_cap: 14226118660.0
+net_score: -84.47
+quant_composite_score: 7.77
+market_cap: 17179465184.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 34897208a016391011e51a5778083993fe17a4e6be38b56a345ca277511f413e
+wiki_state_hash: 94eff86a693295add13941a8e87a5b18c4fe2ecfa13441b658cd6208c8fd4273
 ---
 
 # Super Micro Computer, Inc. (SMCI)
@@ -42,12 +42,12 @@ wiki_state_hash: 34897208a016391011e51a5778083993fe17a4e6be38b56a345ca277511f413
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -82.29 / 8.86 |
-| Market Cap | $14.23B (Sweet Spot $2B-$80B: Yes) |
-| Price | 21.58 |
+| Net Score / Quant Composite | -84.47 / 7.77 |
+| Market Cap | $17.18B (Sweet Spot $2B-$80B: Yes) |
+| Price | 26.06 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.119 / 1.110 |
+| Bull / Bear Edge | 0.093 / 1.145 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: 34897208a016391011e51a5778083993fe17a4e6be38b56a345ca277511f413
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 46, tag: CLEAN_WINDOW)
-- Constituent ETFs: DTCR (2.02%)
+- Earnings: 2027-02-02 (days: 45, tag: CLEAN_WINDOW)
+- Constituent ETFs: DTCR (2.17%)
 
 ## Adversarial Red Team
 

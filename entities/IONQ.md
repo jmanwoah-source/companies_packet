@@ -5,7 +5,7 @@ pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
 net_score: -85.5
 quant_composite_score: 7.25
-market_cap: 12541427000.0
+market_cap: 16997023221.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - liquidity/normal
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 40791b1f27ff1f77d37176b2f12204387692941471487c8513e72cf908db5227
+wiki_state_hash: 7a5a8635066e762d440826ddf95a10b932584df13d1d783ac80ccf5bee61e681
 ---
 
 # IonQ, Inc. (IONQ)
@@ -46,8 +46,8 @@ wiki_state_hash: 40791b1f27ff1f77d37176b2f12204387692941471487c8513e72cf908db522
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -85.50 / 7.25 |
-| Market Cap | $12.54B (Sweet Spot $2B-$80B: Yes) |
-| Price | 29.00 |
+| Market Cap | $17.00B (Sweet Spot $2B-$80B: Yes) |
+| Price | 36.72 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.079 / 1.163 |
@@ -66,7 +66,7 @@ wiki_state_hash: 40791b1f27ff1f77d37176b2f12204387692941471487c8513e72cf908db522
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: XSD (2.52%), QTUM (0.75%)
+- Constituent ETFs: XSD (2.41%), QTUM (0.78%)
 
 ## Adversarial Red Team
 

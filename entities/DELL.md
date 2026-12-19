@@ -3,9 +3,9 @@ ticker: DELL
 name: "Dell Technologies Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 53.58
-quant_composite_score: 76.79
-market_cap: 188287425530.0
+net_score: 54.49
+quant_composite_score: 77.25
+market_cap: 221032786394.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - gate/note_convexity
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 3bb7f6318138b3a7af7b74e95b0de792ae6c20d3ec83858240c5e07c9acbbb84
+wiki_state_hash: d79d297e8721ea4967dde96555e66c9ce7fc2999e7bf756af4c82e84b1e706b8
 ---
 
 # Dell Technologies Inc. (DELL)
@@ -41,12 +41,12 @@ wiki_state_hash: 3bb7f6318138b3a7af7b74e95b0de792ae6c20d3ec83858240c5e07c9acbbb8
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 53.58 / 76.79 |
-| Market Cap | $188.29B (Sweet Spot $2B-$80B: No) |
-| Price | 300.80 |
+| Net Score / Quant Composite | 54.49 / 77.25 |
+| Market Cap | $221.03B (Sweet Spot $2B-$80B: No) |
+| Price | 354.49 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.762 / 0.254 |
+| Bull / Bear Edge | 0.767 / 0.247 |
 
 ## 45-DTE Options Surface
 

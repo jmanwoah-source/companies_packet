@@ -3,9 +3,9 @@ ticker: BE
 name: "Bloom Energy Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 47.92
-quant_composite_score: 73.96
-market_cap: 52017837863.0
+net_score: 52.02
+quant_composite_score: 76.01
+market_cap: 62936439387.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - liquidity/thin_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: eb762f97d758f5314bd9acf2f091e4eb9e38d5a09570eceb4020cdab83925d83
+wiki_state_hash: bc239a5723a8276ac8aa2f876d95a2583b1e1b8f44a93768e94b7b0f2c0d161f
 ---
 
 # Bloom Energy Corporation (BE)
@@ -43,12 +43,12 @@ wiki_state_hash: eb762f97d758f5314bd9acf2f091e4eb9e38d5a09570eceb4020cdab83925d8
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 47.92 / 73.96 |
-| Market Cap | $52.02B (Sweet Spot $2B-$80B: Yes) |
-| Price | 175.94 |
+| Net Score / Quant Composite | 52.02 / 76.01 |
+| Market Cap | $62.94B (Sweet Spot $2B-$80B: Yes) |
+| Price | 212.87 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 0.734 / 0.291 |
+| Bull / Bear Edge | 0.754 / 0.264 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: eb762f97d758f5314bd9acf2f091e4eb9e38d5a09570eceb4020cdab83925d8
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 48, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

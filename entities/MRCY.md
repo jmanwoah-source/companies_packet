@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: 48.76
 quant_composite_score: 74.38
-market_cap: 5550012420.0
+market_cap: 5320335726.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: e1cc4c47609eadb63731d48b5597fc45ed7ba6ae9bc6329fdcf1020d1ac01af6
+wiki_state_hash: 87e8f8106e9323c3b2a9e4e185a697a2528568837ba2fd936577025ff1237f2b
 ---
 
 # Mercury Systems, Inc. (MRCY)
@@ -45,8 +45,8 @@ wiki_state_hash: e1cc4c47609eadb63731d48b5597fc45ed7ba6ae9bc6329fdcf1020d1ac01af
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 48.76 / 74.38 |
-| Market Cap | $5.55B (Sweet Spot $2B-$80B: Yes) |
-| Price | 91.10 |
+| Market Cap | $5.32B (Sweet Spot $2B-$80B: Yes) |
+| Price | 87.33 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.738 / 0.285 |
@@ -65,8 +65,8 @@ wiki_state_hash: e1cc4c47609eadb63731d48b5597fc45ed7ba6ae9bc6329fdcf1020d1ac01af
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 46, tag: CLEAN_WINDOW)
-- Constituent ETFs: JEDI (1.82%), SHLD (0.92%)
+- Earnings: 2027-02-02 (days: 45, tag: CLEAN_WINDOW)
+- Constituent ETFs: JEDI (1.74%), SHLD (0.90%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

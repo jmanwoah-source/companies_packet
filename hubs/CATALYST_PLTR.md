@@ -9,14 +9,14 @@ tags:
   - etf/jedi
   - etf/qtum
   - etf/shld
-wiki_state_hash: cdc243dad61d43963493f9e74b1c3eb7bfe3127ef750bc479c36f473cf34b950
+wiki_state_hash: caaabda09303c4db71fdb7d1d9e4e3c0028eb7c419047ab8587eae761d003f3a
 ---
 
 # Mega-Cap Catalyst Hub: PALANTIR TECHNOLOGIES CLASS A (PLTR)
 
 - Role: Upstream / sector catalyst bellwether (not scored in $500M-$300B entity set)
 - Primary Pillar Hub: [[HUB_AI_INFRA]]
-- ETF Benchmark Weights: SHLD (8.06%), QTUM (1.97%), JEDI (1.64%)
+- ETF Benchmark Weights: SHLD (8.96%), QTUM (2.00%), JEDI (1.80%)
 
 ## Linked Corridor Entities
 

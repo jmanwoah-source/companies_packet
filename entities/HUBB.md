@@ -3,9 +3,9 @@ ticker: HUBB
 name: "Hubbell Incorporated"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 15.54
-quant_composite_score: 57.77
-market_cap: 22689462400.0
+net_score: 35.78
+quant_composite_score: 67.89
+market_cap: 23004359000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 81488971d56c122fa54309ed557249397b5edb949c8e2afa26a1834772a5a19d
+wiki_state_hash: a97c72a5b20a87c4996e6842fbb3441236d7da4ba074aba8ed8f9c9863b64d58
 ---
 
 # Hubbell Incorporated (HUBB)
@@ -43,12 +43,12 @@ wiki_state_hash: 81488971d56c122fa54309ed557249397b5edb949c8e2afa26a1834772a5a19
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 15.54 / 57.77 |
-| Market Cap | $22.69B (Sweet Spot $2B-$80B: Yes) |
-| Price | 429.44 |
+| Net Score / Quant Composite | 35.78 / 67.89 |
+| Market Cap | $23.00B (Sweet Spot $2B-$80B: Yes) |
+| Price | 435.40 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.607 / 0.473 |
+| Bull / Bear Edge | 0.686 / 0.368 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: 81488971d56c122fa54309ed557249397b5edb949c8e2afa26a1834772a5a19
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 46, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (2.65%)
+- Earnings: 2027-02-02 (days: 45, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (2.62%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

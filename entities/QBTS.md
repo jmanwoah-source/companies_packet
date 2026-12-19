@@ -3,9 +3,9 @@ ticker: QBTS
 name: "D-Wave Quantum Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 38.19
-quant_composite_score: 69.1
-market_cap: 3256302790.0
+net_score: 3.75
+quant_composite_score: 51.87
+market_cap: 3927161467.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 17e6096f90b300af5acc64bdfb55a31c7f57a4ffe00290ccf433aa8183de5ca6
+wiki_state_hash: 075db2e48c8a9b705f17a4dbfe2500e57decb614c501f77393482607426b649a
 ---
 
 # D-Wave Quantum Inc. (QBTS)
@@ -45,12 +45,12 @@ wiki_state_hash: 17e6096f90b300af5acc64bdfb55a31c7f57a4ffe00290ccf433aa8183de5ca
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 38.19 / 69.10 |
-| Market Cap | $3.26B (Sweet Spot $2B-$80B: Yes) |
-| Price | 8.64 |
+| Net Score / Quant Composite | 3.75 / 51.87 |
+| Market Cap | $3.93B (Sweet Spot $2B-$80B: Yes) |
+| Price | 10.42 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.691 / 0.349 |
+| Bull / Bear Edge | 0.558 / 0.526 |
 
 ## 45-DTE Options Surface
 
@@ -67,7 +67,7 @@ wiki_state_hash: 17e6096f90b300af5acc64bdfb55a31c7f57a4ffe00290ccf433aa8183de5ca
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.56%)
+- Constituent ETFs: QTUM (0.54%)
 
 ## Adversarial Red Team
 

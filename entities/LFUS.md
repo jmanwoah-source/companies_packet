@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: 14.01
 quant_composite_score: 57.0
-market_cap: 9359411505.0
+market_cap: 10071471610.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -26,11 +26,11 @@ s5_updated: "2026-12-18"
 tags:
 - pillar/energy_materials
 - etf/grid
-- mcap/mid
+- mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 1f1e99dd87fbf049eab2871330f58fe36788b7b12c5382b631db70c5814d1071
+wiki_state_hash: e9b91673be10261d1d63359f77c27b0a899fc38d97b5c40fc6c46a20515fd3b7
 ---
 
 # Littelfuse, Inc. (LFUS)
@@ -42,8 +42,8 @@ wiki_state_hash: 1f1e99dd87fbf049eab2871330f58fe36788b7b12c5382b631db70c5814d107
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 14.01 / 57.00 |
-| Market Cap | $9.36B (Sweet Spot $2B-$80B: Yes) |
-| Price | 368.43 |
+| Market Cap | $10.07B (Sweet Spot $2B-$80B: Yes) |
+| Price | 396.46 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.596 / 0.476 |
@@ -62,8 +62,8 @@ wiki_state_hash: 1f1e99dd87fbf049eab2871330f58fe36788b7b12c5382b631db70c5814d107
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 40, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (0.04%)
+- Earnings: 2027-01-27 (days: 39, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (0.05%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

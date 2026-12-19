@@ -3,9 +3,9 @@ ticker: VSAT
 name: "Viasat, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -82.94
-quant_composite_score: 8.53
-market_cap: 8947106138.0
+net_score: -85.0
+quant_composite_score: 7.5
+market_cap: 8941538555.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 46e48f5fca6a216434e80c701d1b90448bb7af6e3d983d6d448479ebe576b435
+wiki_state_hash: 1249d5b870eec19dca16850647f44c96930aa1063e0c4caedb2ba2e939bb6932
 ---
 
 # Viasat, Inc. (VSAT)
@@ -44,12 +44,12 @@ wiki_state_hash: 46e48f5fca6a216434e80c701d1b90448bb7af6e3d983d6d448479ebe576b43
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -82.94 / 8.53 |
-| Market Cap | $8.95B (Sweet Spot $2B-$80B: Yes) |
-| Price | 64.28 |
+| Net Score / Quant Composite | -85.00 / 7.50 |
+| Market Cap | $8.94B (Sweet Spot $2B-$80B: Yes) |
+| Price | 64.24 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.133 / 1.142 |
+| Bull / Bear Edge | 0.108 / 1.176 |
 
 ## 45-DTE Options Surface
 
@@ -65,7 +65,7 @@ wiki_state_hash: 46e48f5fca6a216434e80c701d1b90448bb7af6e3d983d6d448479ebe576b43
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 48, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

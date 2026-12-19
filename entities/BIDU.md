@@ -3,9 +3,9 @@ ticker: BIDU
 name: "Baidu, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 4.76
-quant_composite_score: 52.38
-market_cap: 22382619292.0
+net_score: 25.93
+quant_composite_score: 62.96
+market_cap: 21115228008.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 786a15cdb7293de3770abe9e7c953d8c5ba491e04abd09a6059830ca4d4023f6
+wiki_state_hash: c4bf393851f70cdca33c4d829c6a3baa12a7fcec1db37fed2c77298b36501fd5
 ---
 
 # Baidu, Inc. (BIDU)
@@ -43,12 +43,12 @@ wiki_state_hash: 786a15cdb7293de3770abe9e7c953d8c5ba491e04abd09a6059830ca4d4023f
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 4.76 / 52.38 |
-| Market Cap | $22.38B (Sweet Spot $2B-$80B: Yes) |
-| Price | 65.84 |
+| Net Score / Quant Composite | 25.93 / 62.96 |
+| Market Cap | $21.12B (Sweet Spot $2B-$80B: Yes) |
+| Price | 62.15 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.567 / 0.526 |
+| Bull / Bear Edge | 0.646 / 0.421 |
 
 ## 45-DTE Options Surface
 
@@ -65,7 +65,7 @@ wiki_state_hash: 786a15cdb7293de3770abe9e7c953d8c5ba491e04abd09a6059830ca4d4023f
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.74%)
+- Constituent ETFs: QTUM (0.70%)
 
 ## Adversarial Red Team
 

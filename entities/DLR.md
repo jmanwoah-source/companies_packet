@@ -3,9 +3,9 @@ ticker: DLR
 name: "Digital Realty Trust, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -71.84
-quant_composite_score: 14.08
-market_cap: 61534705033.0
+net_score: -72.53
+quant_composite_score: 13.74
+market_cap: 65393629049.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 35106e95e6be205abc5e80b5ba194faf82fe800fb643ae67e60254e2a1cb1c6c
+wiki_state_hash: cdaca637f469498ff72b66c4a7225c7263c29d9146ac795c9268e0e4f4d0764e
 ---
 
 # Digital Realty Trust, Inc. (DLR)
@@ -44,12 +44,12 @@ wiki_state_hash: 35106e95e6be205abc5e80b5ba194faf82fe800fb643ae67e60254e2a1cb1c6
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -71.84 / 14.08 |
-| Market Cap | $61.53B (Sweet Spot $2B-$80B: Yes) |
-| Price | 162.65 |
+| Net Score / Quant Composite | -72.53 / 13.74 |
+| Market Cap | $65.39B (Sweet Spot $2B-$80B: Yes) |
+| Price | 172.85 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.214 / 0.983 |
+| Bull / Bear Edge | 0.209 / 0.990 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +65,8 @@ wiki_state_hash: 35106e95e6be205abc5e80b5ba194faf82fe800fb643ae67e60254e2a1cb1c6
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 55, tag: CLEAN_WINDOW)
-- Constituent ETFs: DTCR (13.40%)
+- Earnings: 2027-02-11 (days: 54, tag: CLEAN_WINDOW)
+- Constituent ETFs: DTCR (13.45%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

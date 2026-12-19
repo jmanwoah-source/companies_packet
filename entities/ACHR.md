@@ -3,9 +3,9 @@ ticker: ACHR
 name: "Archer Aviation Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 20.58
-quant_composite_score: 60.29
-market_cap: 2963997482.0
+net_score: 30.99
+quant_composite_score: 65.49
+market_cap: 2785456080.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
@@ -32,7 +32,7 @@ tags:
 - gate/approved
 - liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: c44ff78c645e05f8e533ba2052c850e1cbdefe08f5afc82582f760a571a90d48
+wiki_state_hash: d4c3b3b6057a08f02e7eaad1a51491e0d2901dc71ac82265adf479d590106147
 ---
 
 # Archer Aviation Inc. (ACHR)
@@ -43,12 +43,12 @@ wiki_state_hash: c44ff78c645e05f8e533ba2052c850e1cbdefe08f5afc82582f760a571a90d4
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 20.58 / 60.29 |
-| Market Cap | $2.96B (Sweet Spot $2B-$80B: Yes) |
-| Price | 3.18 |
+| Net Score / Quant Composite | 30.99 / 65.49 |
+| Market Cap | $2.79B (Sweet Spot $2B-$80B: Yes) |
+| Price | 2.97 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.536 / 0.358 |
+| Bull / Bear Edge | 0.576 / 0.303 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +64,7 @@ wiki_state_hash: c44ff78c645e05f8e533ba2052c850e1cbdefe08f5afc82582f760a571a90d4
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (2.76%)
+- Constituent ETFs: JEDI (2.39%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

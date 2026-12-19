@@ -3,9 +3,9 @@ ticker: BETA
 name: "BETA Technologies, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -53.57
-quant_composite_score: 23.21
-market_cap: 3725293452.0
+net_score: -38.18
+quant_composite_score: 30.91
+market_cap: 3557711862.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/thin_risk
-wiki_state_hash: c4468064f560bef6fef4623880b86cd547f5349fe950f04286381c2a923edb64
+wiki_state_hash: f8529721a7d01666e9043f1f6ebc6112e011367e7fb9a0d19a231c0ddfb73850
 ---
 
 # BETA Technologies, Inc. (BETA)
@@ -41,12 +41,12 @@ wiki_state_hash: c4468064f560bef6fef4623880b86cd547f5349fe950f04286381c2a923edb6
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -53.57 / 23.21 |
-| Market Cap | $3.73B (Sweet Spot $2B-$80B: Yes) |
-| Price | 16.45 |
+| Net Score / Quant Composite | -38.18 / 30.91 |
+| Market Cap | $3.56B (Sweet Spot $2B-$80B: Yes) |
+| Price | 15.71 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.348 / 0.856 |
+| Bull / Bear Edge | 0.419 / 0.761 |
 
 ## 45-DTE Options Surface
 

@@ -3,9 +3,9 @@ ticker: COHR
 name: "Coherent, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -61.92
-quant_composite_score: 19.04
-market_cap: 50387936290.0
+net_score: -51.54
+quant_composite_score: 24.23
+market_cap: 57775855964.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
@@ -34,7 +34,7 @@ tags:
 - liquidity/thin_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: bd1a664c787da683c2d68399d2fd10a09d67e20db110b9e23584c5739e61cbd5
+wiki_state_hash: 6240f6e5390fca7318c26eb4f7895fe9c74ccf4b446f3a2528a3e07923118064
 ---
 
 # Coherent, Inc. (COHR)
@@ -45,12 +45,12 @@ wiki_state_hash: bd1a664c787da683c2d68399d2fd10a09d67e20db110b9e23584c5739e61cbd
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -61.92 / 19.04 |
-| Market Cap | $50.39B (Sweet Spot $2B-$80B: Yes) |
-| Price | 255.83 |
+| Net Score / Quant Composite | -51.54 / 24.23 |
+| Market Cap | $57.78B (Sweet Spot $2B-$80B: Yes) |
+| Price | 293.34 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.280 / 0.895 |
+| Bull / Bear Edge | 0.336 / 0.821 |
 
 ## 45-DTE Options Surface
 
@@ -66,8 +66,8 @@ wiki_state_hash: bd1a664c787da683c2d68399d2fd10a09d67e20db110b9e23584c5739e61cbd
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 47, tag: CLEAN_WINDOW)
-- Constituent ETFs: ROBO (1.24%), QTUM (0.96%)
+- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
+- Constituent ETFs: ROBO (1.43%), QTUM (1.08%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

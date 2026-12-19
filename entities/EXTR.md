@@ -3,9 +3,9 @@ ticker: EXTR
 name: "Extreme Networks, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 11.25
-quant_composite_score: 55.63
-market_cap: 3746814960.0
+net_score: 7.13
+quant_composite_score: 53.57
+market_cap: 4392274680.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 170be992339a3f1e41aab377540f67d9f8c87dccad48281ad0fe6ef579c9a773
+wiki_state_hash: 626416569a6582fea8536e457a8bef483f3ac619ed9cdc0666a1742aa5bc9ece
 ---
 
 # Extreme Networks, Inc. (EXTR)
@@ -41,12 +41,12 @@ wiki_state_hash: 170be992339a3f1e41aab377540f67d9f8c87dccad48281ad0fe6ef579c9a77
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 11.25 / 55.63 |
-| Market Cap | $3.75B (Sweet Spot $2B-$80B: Yes) |
-| Price | 28.56 |
+| Net Score / Quant Composite | 7.13 / 53.57 |
+| Market Cap | $4.39B (Sweet Spot $2B-$80B: Yes) |
+| Price | 33.48 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.591 / 0.495 |
+| Bull / Bear Edge | 0.576 / 0.515 |
 
 ## 45-DTE Options Surface
 
@@ -62,7 +62,7 @@ wiki_state_hash: 170be992339a3f1e41aab377540f67d9f8c87dccad48281ad0fe6ef579c9a77
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 40, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 39, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

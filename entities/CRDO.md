@@ -3,9 +3,9 @@ ticker: CRDO
 name: "Credo Technology Group Holding Ltd"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 51.43
-quant_composite_score: 75.71
-market_cap: 16713838344.0
+net_score: 47.82
+quant_composite_score: 73.91
+market_cap: 19364907624.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 36c8e212da8304ba908eec8a1c47b2f77728b33d9ed10942bd34bf6e9d5d9dfe
+wiki_state_hash: 7f1a0f106a05905ebfe2d1c4cb53123853a5ddf8c23e73cfb91b464a2dd4ffc3
 ---
 
 # Credo Technology Group Holding Ltd (CRDO)
@@ -44,12 +44,12 @@ wiki_state_hash: 36c8e212da8304ba908eec8a1c47b2f77728b33d9ed10942bd34bf6e9d5d9df
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 51.43 / 75.71 |
-| Market Cap | $16.71B (Sweet Spot $2B-$80B: Yes) |
-| Price | 88.39 |
+| Net Score / Quant Composite | 47.82 / 73.91 |
+| Market Cap | $19.36B (Sweet Spot $2B-$80B: Yes) |
+| Price | 102.41 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.800 / 0.317 |
+| Bull / Bear Edge | 0.783 / 0.340 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +65,8 @@ wiki_state_hash: 36c8e212da8304ba908eec8a1c47b2f77728b33d9ed10942bd34bf6e9d5d9df
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: -17, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (1.65%)
+- Earnings: 2026-12-01 (days: -18, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (1.78%)
 
 ## Adversarial Red Team
 

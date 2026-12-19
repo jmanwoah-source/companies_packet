@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: 80.79
 quant_composite_score: 90.39
-market_cap: 93076414289.0
+market_cap: 95593605191.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 319c2971bf55b165c381207691ae5ea5b1e360f7308fd8e38201dd6f72ff05fa
+wiki_state_hash: 47ff29fc66ca8461ed876ac890608d9779831bba2a9fdf3165802e45e182c25c
 ---
 
 # Howmet Aerospace Inc. (HWM)
@@ -43,8 +43,8 @@ wiki_state_hash: 319c2971bf55b165c381207691ae5ea5b1e360f7308fd8e38201dd6f72ff05f
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 80.79 / 90.39 |
-| Market Cap | $93.08B (Sweet Spot $2B-$80B: No) |
-| Price | 234.06 |
+| Market Cap | $95.59B (Sweet Spot $2B-$80B: No) |
+| Price | 240.39 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.953 / 0.000 |
@@ -63,7 +63,7 @@ wiki_state_hash: 319c2971bf55b165c381207691ae5ea5b1e360f7308fd8e38201dd6f72ff05f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

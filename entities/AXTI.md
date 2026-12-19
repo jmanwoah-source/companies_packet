@@ -3,9 +3,9 @@ ticker: AXTI
 name: "AXT, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 26.31
-quant_composite_score: 63.16
-market_cap: 2212214335.0
+net_score: 20.95
+quant_composite_score: 60.47
+market_cap: 2709075308.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 89538cb5fd339e96fe547ce4acf74cabf43de5ed73eee4527ff283e465d2496d
+wiki_state_hash: 5139c9e295753e351b8465795d954c998009ecf24cfe0fbc8eb9b7d5de54a3e2
 ---
 
 # AXT, Inc. (AXTI)
@@ -41,12 +41,12 @@ wiki_state_hash: 89538cb5fd339e96fe547ce4acf74cabf43de5ed73eee4527ff283e465d2496
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 26.31 / 63.16 |
-| Market Cap | $2.21B (Sweet Spot $2B-$80B: Yes) |
-| Price | 33.66 |
+| Net Score / Quant Composite | 20.95 / 60.47 |
+| Market Cap | $2.71B (Sweet Spot $2B-$80B: Yes) |
+| Price | 41.22 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.620 / 0.391 |
+| Bull / Bear Edge | 0.602 / 0.421 |
 
 ## 45-DTE Options Surface
 

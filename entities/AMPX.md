@@ -3,9 +3,9 @@ ticker: AMPX
 name: "Amprius Technologies, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -84.82
-quant_composite_score: 7.59
-market_cap: 1066099067.0
+net_score: -87.61
+quant_composite_score: 6.19
+market_cap: 1277265869.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 1a6967082c852f10624db5d46006db52fa1f359fed31df90e50d271a6e0ca86f
+wiki_state_hash: 553266895389fab461bff6c9f29fc240699dfb29651f9b08dbe380d92cad7738
 ---
 
 # Amprius Technologies, Inc. (AMPX)
@@ -31,12 +31,12 @@ wiki_state_hash: 1a6967082c852f10624db5d46006db52fa1f359fed31df90e50d271a6e0ca86
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -84.82 / 7.59 |
-| Market Cap | $1.07B (Sweet Spot $2B-$80B: No) |
-| Price | 7.27 |
+| Net Score / Quant Composite | -87.61 / 6.19 |
+| Market Cap | $1.28B (Sweet Spot $2B-$80B: No) |
+| Price | 8.71 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.137 / 1.200 |
+| Bull / Bear Edge | 0.098 / 1.253 |
 
 ## 45-DTE Options Surface
 

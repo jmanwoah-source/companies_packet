@@ -3,9 +3,9 @@ ticker: CCI
 name: "Crown Castle Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -50.52
-quant_composite_score: 24.74
-market_cap: 36425444590.0
+net_score: -51.29
+quant_composite_score: 24.36
+market_cap: 38306071446.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "RICH_VOL"
@@ -34,7 +34,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 994a483c11cdc0b32fe68da1f66329af4cb5c1a7808493e1179add068e7772f4
+wiki_state_hash: 91dd50b4237e7611228f44d9b2e25170cbfe6a468ad775dd48ab88299cb1f1db
 ---
 
 # Crown Castle Inc. (CCI)
@@ -45,12 +45,12 @@ wiki_state_hash: 994a483c11cdc0b32fe68da1f66329af4cb5c1a7808493e1179add068e7772f
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -50.52 / 24.74 |
-| Market Cap | $36.43B (Sweet Spot $2B-$80B: Yes) |
-| Price | 85.61 |
+| Net Score / Quant Composite | -51.29 / 24.36 |
+| Market Cap | $38.31B (Sweet Spot $2B-$80B: Yes) |
+| Price | 90.03 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.189 / 0.662 |
+| Bull / Bear Edge | 0.186 / 0.667 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +65,8 @@ wiki_state_hash: 994a483c11cdc0b32fe68da1f66329af4cb5c1a7808493e1179add068e7772f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 47, tag: CLEAN_WINDOW)
-- Constituent ETFs: DTCR (11.86%)
+- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
+- Constituent ETFs: DTCR (11.41%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

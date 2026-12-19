@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: 78.5
 quant_composite_score: 89.25
-market_cap: 1468550741.0
+market_cap: 1870614879.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -29,7 +29,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: ef76ce28faa1c1d827840d2ac43226304610c63c8fd670f83272b97c0ffb13fe
+wiki_state_hash: 26d14339633f2102711d5ff28baae67b2ccce6a3828b209a65202be6af82580a
 ---
 
 # Aehr Test Systems (AEHR)
@@ -41,8 +41,8 @@ wiki_state_hash: ef76ce28faa1c1d827840d2ac43226304610c63c8fd670f83272b97c0ffb13f
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 78.50 / 89.25 |
-| Market Cap | $1.47B (Sweet Spot $2B-$80B: No) |
-| Price | 44.78 |
+| Market Cap | $1.87B (Sweet Spot $2B-$80B: No) |
+| Price | 57.04 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.899 / 0.000 |
@@ -61,7 +61,7 @@ wiki_state_hash: ef76ce28faa1c1d827840d2ac43226304610c63c8fd670f83272b97c0ffb13f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-14 (days: 27, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-14 (days: 26, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

@@ -3,9 +3,9 @@ ticker: ALGM
 name: "Allegro MicroSystems, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 30.37
-quant_composite_score: 65.19
-market_cap: 5562787890.0
+net_score: 42.67
+quant_composite_score: 71.33
+market_cap: 6396366900.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: ee15f20e470e4e505fc5ef461eb9dbcfecd366d77d13ddf1e85913cdb2c1cc89
+wiki_state_hash: a39350b7cf4d287f7980b782258b5341e4c3ead0b685ab03610c12d5672d29e2
 ---
 
 # Allegro MicroSystems, Inc. (ALGM)
@@ -41,12 +41,12 @@ wiki_state_hash: ee15f20e470e4e505fc5ef461eb9dbcfecd366d77d13ddf1e85913cdb2c1cc8
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 30.37 / 65.19 |
-| Market Cap | $5.56B (Sweet Spot $2B-$80B: Yes) |
-| Price | 29.83 |
+| Net Score / Quant Composite | 42.67 / 71.33 |
+| Market Cap | $6.40B (Sweet Spot $2B-$80B: Yes) |
+| Price | 34.30 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.614 / 0.348 |
+| Bull / Bear Edge | 0.661 / 0.274 |
 
 ## 45-DTE Options Surface
 
@@ -62,8 +62,8 @@ wiki_state_hash: ee15f20e470e4e505fc5ef461eb9dbcfecd366d77d13ddf1e85913cdb2c1cc8
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 48, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.59%)
+- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.69%)
 
 ## Adversarial Red Team
 

@@ -3,9 +3,9 @@ ticker: APLD
 name: "Applied Digital Corp."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -65.22
-quant_composite_score: 17.39
-market_cap: 3224958848.0
+net_score: -69.4
+quant_composite_score: 15.3
+market_cap: 3710290208.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 4289eed370d8cc3ddf45add1fdfa614d05c241a84ecd48c0f5bda32d9a64bf0e
+wiki_state_hash: 1fe2ef24b56a92c2ae9842572188fe1107d11b5f12069f09ef685beeebf8711f
 ---
 
 # Applied Digital Corp. (APLD)
@@ -42,12 +42,12 @@ wiki_state_hash: 4289eed370d8cc3ddf45add1fdfa614d05c241a84ecd48c0f5bda32d9a64bf0
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -65.22 / 17.39 |
-| Market Cap | $3.22B (Sweet Spot $2B-$80B: Yes) |
-| Price | 10.66 |
+| Net Score / Quant Composite | -69.40 / 15.30 |
+| Market Cap | $3.71B (Sweet Spot $2B-$80B: Yes) |
+| Price | 12.27 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.352 / 1.015 |
+| Bull / Bear Edge | 0.325 / 1.052 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: 4289eed370d8cc3ddf45add1fdfa614d05c241a84ecd48c0f5bda32d9a64bf0
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-06 (days: 19, tag: PRE_EARNINGS_RUNUP)
-- Constituent ETFs: DTCR (2.19%)
+- Earnings: 2027-01-06 (days: 18, tag: PRE_EARNINGS_RUNUP)
+- Constituent ETFs: DTCR (2.06%)
 
 ## Adversarial Red Team
 

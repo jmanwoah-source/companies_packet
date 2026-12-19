@@ -5,7 +5,7 @@ pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
 net_score: -38.28
 quant_composite_score: 30.86
-market_cap: 8458697419.0
+market_cap: 9246009591.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -33,7 +33,7 @@ tags:
 - liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 19b8d6416b00c56b4bce3f7d60eae73826773e78b97fbab8fe0de49607f41be4
+wiki_state_hash: 2b662eaa6d144f0e04e96ba75ba3116b90bbad3b89fb4601bfdd3e5de76874af
 ---
 
 # Onto Innovation Inc. (ONTO)
@@ -45,8 +45,8 @@ wiki_state_hash: 19b8d6416b00c56b4bce3f7d60eae73826773e78b97fbab8fe0de49607f41be
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -38.28 / 30.86 |
-| Market Cap | $8.46B (Sweet Spot $2B-$80B: Yes) |
-| Price | 172.33 |
+| Market Cap | $9.25B (Sweet Spot $2B-$80B: Yes) |
+| Price | 188.37 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.397 / 0.740 |
@@ -65,7 +65,7 @@ wiki_state_hash: 19b8d6416b00c56b4bce3f7d60eae73826773e78b97fbab8fe0de49607f41be
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.89%)
+- Constituent ETFs: QTUM (0.96%)
 
 ## Adversarial Red Team
 

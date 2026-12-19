@@ -3,9 +3,9 @@ ticker: LEU
 name: "Centrus Energy Corp."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -33.55
-quant_composite_score: 33.23
-market_cap: 1411649248.0
+net_score: -68.53
+quant_composite_score: 15.74
+market_cap: 1585767248.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/approved
 - liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 43477982af8b4a5a6ac6125132c7337f532b4b8ee76b425dbd458ef391baccdb
+wiki_state_hash: bbbe6468a762051e0bdd4b551faba4d4312e5e4989a5f6c5bac4b0e60451e26e
 ---
 
 # Centrus Energy Corp. (LEU)
@@ -42,12 +42,12 @@ wiki_state_hash: 43477982af8b4a5a6ac6125132c7337f532b4b8ee76b425dbd458ef391baccd
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -33.55 / 33.23 |
-| Market Cap | $1.41B (Sweet Spot $2B-$80B: No) |
-| Price | 70.94 |
+| Net Score / Quant Composite | -68.53 / 15.74 |
+| Market Cap | $1.59B (Sweet Spot $2B-$80B: No) |
+| Price | 79.69 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.417 / 0.714 |
+| Bull / Bear Edge | 0.238 / 0.951 |
 
 ## 45-DTE Options Surface
 
@@ -62,8 +62,8 @@ wiki_state_hash: 43477982af8b4a5a6ac6125132c7337f532b4b8ee76b425dbd458ef391baccd
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 54, tag: CLEAN_WINDOW)
-- Constituent ETFs: URA (1.98%)
+- Earnings: 2027-02-10 (days: 53, tag: CLEAN_WINDOW)
+- Constituent ETFs: URA (1.92%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

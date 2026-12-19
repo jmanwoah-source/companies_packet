@@ -3,9 +3,9 @@ ticker: PENG
 name: "Penguin Solutions, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -39.92
-quant_composite_score: 30.04
-market_cap: 2173711276.0
+net_score: -47.01
+quant_composite_score: 26.49
+market_cap: 2631972772.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/approved
 - liquidity/thin_risk
 - signal/filing_risk
-wiki_state_hash: b72cf906405f9cc3822e924b0921a9c31568bb1b503b7ade4aa00b49d2b24d56
+wiki_state_hash: 4d69025edc29d467d53a3cd5bbce016392ea64de3a3c537b3976411a15e28dc6
 ---
 
 # Penguin Solutions, Inc. (PENG)
@@ -43,12 +43,12 @@ wiki_state_hash: b72cf906405f9cc3822e924b0921a9c31568bb1b503b7ade4aa00b49d2b24d5
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -39.92 / 30.04 |
-| Market Cap | $2.17B (Sweet Spot $2B-$80B: Yes) |
-| Price | 35.86 |
+| Net Score / Quant Composite | -47.01 / 26.49 |
+| Market Cap | $2.63B (Sweet Spot $2B-$80B: Yes) |
+| Price | 43.42 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.433 / 0.793 |
+| Bull / Bear Edge | 0.402 / 0.835 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: b72cf906405f9cc3822e924b0921a9c31568bb1b503b7ade4aa00b49d2b24d5
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-05 (days: 18, tag: PRE_EARNINGS_RUNUP)
-- Constituent ETFs: XSD (2.24%)
+- Earnings: 2027-01-05 (days: 17, tag: PRE_EARNINGS_RUNUP)
+- Constituent ETFs: XSD (2.16%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

@@ -3,9 +3,9 @@ ticker: CRSR
 name: "Corsair Gaming, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -58.56
-quant_composite_score: 20.72
-market_cap: 1212696701.0
+net_score: -55.77
+quant_composite_score: 22.12
+market_cap: 1282617952.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 25f549ad3e1c0166b4e8bbfb1dc78cf5e49298dc320b98163ec588b9137621c9
+wiki_state_hash: 8ac81d3915699812b3c66fea773547d809a3ee97c99bf769619aac1a6747341c
 ---
 
 # Corsair Gaming, Inc. (CRSR)
@@ -31,12 +31,12 @@ wiki_state_hash: 25f549ad3e1c0166b4e8bbfb1dc78cf5e49298dc320b98163ec588b9137621c
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -58.56 / 20.72 |
-| Market Cap | $1.21B (Sweet Spot $2B-$80B: No) |
-| Price | 11.10 |
+| Net Score / Quant Composite | -55.77 / 22.12 |
+| Market Cap | $1.28B (Sweet Spot $2B-$80B: No) |
+| Price | 11.74 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.305 / 0.875 |
+| Bull / Bear Edge | 0.320 / 0.855 |
 
 ## 45-DTE Options Surface
 
@@ -52,7 +52,7 @@ wiki_state_hash: 25f549ad3e1c0166b4e8bbfb1dc78cf5e49298dc320b98163ec588b9137621c
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

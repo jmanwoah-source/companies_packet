@@ -3,9 +3,9 @@ ticker: CGNX
 name: "Cognex Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 33.85
-quant_composite_score: 66.92
-market_cap: 7873355280.0
+net_score: 57.82
+quant_composite_score: 78.91
+market_cap: 8306086740.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/filing_risk
-wiki_state_hash: 8083facb6e7b0cd2e15bfe4b40ef4158267d10d7428d11f6ff8c11f4dca3c788
+wiki_state_hash: 131cafcfd19014cd294766e23efdac22963d2743d7c98ab512949eb93d21af02
 ---
 
 # Cognex Corporation (CGNX)
@@ -42,12 +42,12 @@ wiki_state_hash: 8083facb6e7b0cd2e15bfe4b40ef4158267d10d7428d11f6ff8c11f4dca3c78
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 33.85 / 66.92 |
-| Market Cap | $7.87B (Sweet Spot $2B-$80B: Yes) |
-| Price | 46.76 |
+| Net Score / Quant Composite | 57.82 / 78.91 |
+| Market Cap | $8.31B (Sweet Spot $2B-$80B: Yes) |
+| Price | 49.33 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.673 / 0.373 |
+| Bull / Bear Edge | 0.785 / 0.224 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: 8083facb6e7b0cd2e15bfe4b40ef4158267d10d7428d11f6ff8c11f4dca3c78
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 54, tag: CLEAN_WINDOW)
-- Constituent ETFs: ROBO (1.09%)
+- Earnings: 2027-02-10 (days: 53, tag: CLEAN_WINDOW)
+- Constituent ETFs: ROBO (1.11%)
 
 ## Adversarial Red Team
 

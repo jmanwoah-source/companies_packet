@@ -3,9 +3,9 @@ ticker: UNIT
 name: "Uniti Group Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -75.98
-quant_composite_score: 12.01
-market_cap: 990733413.0
+net_score: -76.03
+quant_composite_score: 11.99
+market_cap: 1131572967.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 9e1a2eba3ccdb09f59433b00c69d85a4313d891a8e55d0c9a022334e5fee2042
+wiki_state_hash: 6f9cfc1e00fea6c090bb43df05afebfcbd4b77f796a03f40c56bcbf641d9dc4b
 ---
 
 # Uniti Group Inc. (UNIT)
@@ -32,12 +32,12 @@ wiki_state_hash: 9e1a2eba3ccdb09f59433b00c69d85a4313d891a8e55d0c9a022334e5fee204
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -75.98 / 12.01 |
-| Market Cap | $990.7M (Sweet Spot $2B-$80B: No) |
-| Price | 4.08 |
+| Net Score / Quant Composite | -76.03 / 11.99 |
+| Market Cap | $1.13B (Sweet Spot $2B-$80B: No) |
+| Price | 4.66 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.014 / 0.860 |
+| Bull / Bear Edge | 0.014 / 0.861 |
 
 ## 45-DTE Options Surface
 

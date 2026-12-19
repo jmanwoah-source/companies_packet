@@ -3,9 +3,9 @@ ticker: ARLO
 name: "Arlo Technologies, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 64.5
-quant_composite_score: 82.25
-market_cap: 1503286106.0
+net_score: 67.79
+quant_composite_score: 83.89
+market_cap: 1615118549.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: ef584412eb522d6e248958042362ed0fec68bc5f3cfd172942d03b962b159d11
+wiki_state_hash: ca6668af8a990f7ff0bef8daa1a32446abd376102b7aca33163cc3cb11d8b840
 ---
 
 # Arlo Technologies, Inc. (ARLO)
@@ -31,12 +31,12 @@ wiki_state_hash: ef584412eb522d6e248958042362ed0fec68bc5f3cfd172942d03b962b159d1
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 64.50 / 82.25 |
-| Market Cap | $1.50B (Sweet Spot $2B-$80B: No) |
-| Price | 13.98 |
+| Net Score / Quant Composite | 67.79 / 83.89 |
+| Market Cap | $1.62B (Sweet Spot $2B-$80B: No) |
+| Price | 15.02 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.735 / 0.083 |
+| Bull / Bear Edge | 0.755 / 0.054 |
 
 ## 45-DTE Options Surface
 

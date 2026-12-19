@@ -3,9 +3,9 @@ ticker: LASR
 name: "nLIGHT, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 67.13
-quant_composite_score: 83.57
-market_cap: 2294423540.0
+net_score: 71.59
+quant_composite_score: 85.8
+market_cap: 2668286462.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: f298975dac6f1d7c080e2866bd275f187548074273f253468c7a69d1777aa193
+wiki_state_hash: 623061cd62673a1631490480156952d22d481380e3b04f7dacb670a77656e994
 ---
 
 # nLIGHT, Inc. (LASR)
@@ -43,12 +43,12 @@ wiki_state_hash: f298975dac6f1d7c080e2866bd275f187548074273f253468c7a69d1777aa19
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 67.13 / 83.57 |
-| Market Cap | $2.29B (Sweet Spot $2B-$80B: Yes) |
-| Price | 39.40 |
+| Net Score / Quant Composite | 71.59 / 85.80 |
+| Market Cap | $2.67B (Sweet Spot $2B-$80B: Yes) |
+| Price | 45.82 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.778 / 0.087 |
+| Bull / Bear Edge | 0.806 / 0.042 |
 
 ## 45-DTE Options Surface
 

@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: 31.83
 quant_composite_score: 65.92
-market_cap: 2045779820.0
+market_cap: 2241561800.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: d8038c75dc038007dc146d39702952c15fd93eab6782326a6bb6edb75921aa94
+wiki_state_hash: c364c9be3781918713516d44b297b8fb10d8f0856de21a0e8a587c5c8b7b7ae7
 ---
 
 # Almonty Industries Inc. (ALM)
@@ -44,8 +44,8 @@ wiki_state_hash: d8038c75dc038007dc146d39702952c15fd93eab6782326a6bb6edb75921aa9
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 31.83 / 65.92 |
-| Market Cap | $2.05B (Sweet Spot $2B-$80B: Yes) |
-| Price | 7.21 |
+| Market Cap | $2.24B (Sweet Spot $2B-$80B: Yes) |
+| Price | 7.90 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.579 / 0.299 |
@@ -65,7 +65,7 @@ wiki_state_hash: d8038c75dc038007dc146d39702952c15fd93eab6782326a6bb6edb75921aa9
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: REMX (3.35%)
+- Constituent ETFs: REMX (3.52%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

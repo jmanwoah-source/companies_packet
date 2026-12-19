@@ -5,7 +5,7 @@ pillar: ENERGY_MATERIALS
 tier: NEUTRAL
 net_score: 13.55
 quant_composite_score: 56.78
-market_cap: 17854969649.0
+market_cap: 19500037900.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/filing_risk
-wiki_state_hash: 81aabbaa365d7c0320f3730a70f63c71daa2b2311ccbfd5eb0ec0614daf85bc7
+wiki_state_hash: 1aaa706fd3421b2ae21c5517b630e8b82b316b81e9bad4790e3aaeceb7fc7b5e
 ---
 
 # nVent Electric plc (NVT)
@@ -43,8 +43,8 @@ wiki_state_hash: 81aabbaa365d7c0320f3730a70f63c71daa2b2311ccbfd5eb0ec0614daf85bc
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 13.55 / 56.78 |
-| Market Cap | $17.85B (Sweet Spot $2B-$80B: Yes) |
-| Price | 110.49 |
+| Market Cap | $19.50B (Sweet Spot $2B-$80B: Yes) |
+| Price | 120.67 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.626 / 0.511 |
@@ -63,8 +63,8 @@ wiki_state_hash: 81aabbaa365d7c0320f3730a70f63c71daa2b2311ccbfd5eb0ec0614daf85bc
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-05 (days: 49, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (2.32%)
+- Earnings: 2027-02-05 (days: 48, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (2.46%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

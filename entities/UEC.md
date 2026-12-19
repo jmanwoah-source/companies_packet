@@ -3,9 +3,9 @@ ticker: UEC
 name: "Uranium Energy Corp."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -52.01
-quant_composite_score: 24.0
-market_cap: 2557218600.0
+net_score: -69.03
+quant_composite_score: 15.49
+market_cap: 2815307268.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: f9b53126739e745988391b2db278ccf7824f22cef8f94f2a8e17898b68d7284b
+wiki_state_hash: 6d41782d8db2653ce0c7d85166975845c5359ed7e59f7bada8959aa704efbec2
 ---
 
 # Uranium Energy Corp. (UEC)
@@ -42,12 +42,12 @@ wiki_state_hash: f9b53126739e745988391b2db278ccf7824f22cef8f94f2a8e17898b68d7284
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -52.01 / 24.00 |
-| Market Cap | $2.56B (Sweet Spot $2B-$80B: Yes) |
-| Price | 5.16 |
+| Net Score / Quant Composite | -69.03 / 15.49 |
+| Market Cap | $2.82B (Sweet Spot $2B-$80B: Yes) |
+| Price | 5.68 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.356 / 0.846 |
+| Bull / Bear Edge | 0.257 / 0.978 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: f9b53126739e745988391b2db278ccf7824f22cef8f94f2a8e17898b68d7284
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: -8, tag: CLEAN_WINDOW)
-- Constituent ETFs: URA (3.45%)
+- Earnings: 2026-12-10 (days: -9, tag: CLEAN_WINDOW)
+- Constituent ETFs: URA (3.67%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

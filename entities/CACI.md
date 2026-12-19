@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: 25.06
 quant_composite_score: 62.53
-market_cap: 16056910220.0
+market_cap: 16007377906.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 860f1cad02095af2fb99ea6bbebca13551f934aafd90073ab48a3731f5fc0ceb
+wiki_state_hash: a0e455195030d4ef0fe656949b4623dcba2db2ba7b580aba186b462e8225dad4
 ---
 
 # CACI International Inc (CACI)
@@ -42,8 +42,8 @@ wiki_state_hash: 860f1cad02095af2fb99ea6bbebca13551f934aafd90073ab48a3731f5fc0ce
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 25.06 / 62.53 |
-| Market Cap | $16.06B (Sweet Spot $2B-$80B: Yes) |
-| Price | 722.90 |
+| Market Cap | $16.01B (Sweet Spot $2B-$80B: Yes) |
+| Price | 720.67 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.631 / 0.414 |
@@ -62,8 +62,8 @@ wiki_state_hash: 860f1cad02095af2fb99ea6bbebca13551f934aafd90073ab48a3731f5fc0ce
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-20 (days: 33, tag: PRE_EARNINGS_RUNUP)
-- Constituent ETFs: JEDI (1.41%)
+- Earnings: 2027-01-20 (days: 32, tag: PRE_EARNINGS_RUNUP)
+- Constituent ETFs: JEDI (1.38%)
 
 ## Adversarial Red Team
 

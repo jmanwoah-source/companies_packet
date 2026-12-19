@@ -5,7 +5,7 @@ pillar: DEFENSE
 tier: NEUTRAL
 net_score: 55.25
 quant_composite_score: 77.62
-market_cap: 100588181760.0
+market_cap: 99285702080.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -30,7 +30,7 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: e7478093985f6f818c101bbff0b5d14852767519d6cc52cda23ccac8e1a0bfb8
+wiki_state_hash: 70da357c6761f8244df96debbb0eb83b50c0d519f1be4e48568f12eff89d7a4a
 ---
 
 # General Dynamics Corporation (GD)
@@ -42,8 +42,8 @@ wiki_state_hash: e7478093985f6f818c101bbff0b5d14852767519d6cc52cda23ccac8e1a0bfb
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | 55.25 / 77.62 |
-| Market Cap | $100.59B (Sweet Spot $2B-$80B: No) |
-| Price | 372.24 |
+| Market Cap | $99.29B (Sweet Spot $2B-$80B: No) |
+| Price | 367.42 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.711 / 0.182 |
@@ -62,8 +62,8 @@ wiki_state_hash: e7478093985f6f818c101bbff0b5d14852767519d6cc52cda23ccac8e1a0bfb
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 40, tag: CLEAN_WINDOW)
-- Constituent ETFs: SHLD (7.70%), JEDI (0.72%)
+- Earnings: 2027-01-27 (days: 39, tag: CLEAN_WINDOW)
+- Constituent ETFs: SHLD (7.57%), JEDI (0.70%)
 
 ## Adversarial Red Team
 

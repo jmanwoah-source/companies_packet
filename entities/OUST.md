@@ -5,7 +5,7 @@ pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
 net_score: -82.9
 quant_composite_score: 8.55
-market_cap: 2032241185.0
+market_cap: 2200864645.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: e337c7aca8caaa4d594ac2d24cddc212e8efcf86c0ebc22447639a495db492fe
+wiki_state_hash: 926a2ae7e906b78c637e27c0f69e26818c7c1cf9235633165e1ee94748af6303
 ---
 
 # Ouster, Inc. (OUST)
@@ -44,8 +44,8 @@ wiki_state_hash: e337c7aca8caaa4d594ac2d24cddc212e8efcf86c0ebc22447639a495db492f
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -82.90 / 8.55 |
-| Market Cap | $2.03B (Sweet Spot $2B-$80B: Yes) |
-| Price | 27.84 |
+| Market Cap | $2.20B (Sweet Spot $2B-$80B: Yes) |
+| Price | 30.15 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.112 / 1.119 |

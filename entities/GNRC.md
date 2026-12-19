@@ -3,9 +3,9 @@ ticker: GNRC
 name: "Generac Holdings Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -47.18
-quant_composite_score: 26.41
-market_cap: 12125778840.0
+net_score: -58.87
+quant_composite_score: 20.57
+market_cap: 13723790850.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 61e1438452a9e49ab2746fe4eecbdb90e8e7090700627358d5b37f9ea089b24e
+wiki_state_hash: 4f2237b0d479426c0d3e59d6d85e274fb949972b1bb1a8aee144354116c85366
 ---
 
 # Generac Holdings Inc. (GNRC)
@@ -42,12 +42,12 @@ wiki_state_hash: 61e1438452a9e49ab2746fe4eecbdb90e8e7090700627358d5b37f9ea089b24
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -47.18 / 26.41 |
-| Market Cap | $12.13B (Sweet Spot $2B-$80B: Yes) |
-| Price | 205.56 |
+| Net Score / Quant Composite | -58.87 / 20.57 |
+| Market Cap | $13.72B (Sweet Spot $2B-$80B: Yes) |
+| Price | 232.65 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.357 / 0.793 |
+| Bull / Bear Edge | 0.298 / 0.872 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +63,7 @@ wiki_state_hash: 61e1438452a9e49ab2746fe4eecbdb90e8e7090700627358d5b37f9ea089b24
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 53, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.06%)
 
 <!-- STAGE5_START -->

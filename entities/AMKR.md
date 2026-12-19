@@ -3,9 +3,9 @@ ticker: AMKR
 name: "Amkor Technology, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -40.58
-quant_composite_score: 29.71
-market_cap: 7570601274.0
+net_score: -43.73
+quant_composite_score: 28.13
+market_cap: 8214907765.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -29,7 +29,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 36f22f1bd1e22551db9119616d57bd75be2d6750a462e78b2ea5dfbaddb1efb4
+wiki_state_hash: 84e25e4c6c10ce0cf96ffd057c3de29031f8846a1dc6640c597b3c5ec6d227bf
 ---
 
 # Amkor Technology, Inc. (AMKR)
@@ -40,12 +40,12 @@ wiki_state_hash: 36f22f1bd1e22551db9119616d57bd75be2d6750a462e78b2ea5dfbaddb1efb
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -40.58 / 29.71 |
-| Market Cap | $7.57B (Sweet Spot $2B-$80B: Yes) |
-| Price | 30.55 |
+| Net Score / Quant Composite | -43.73 / 28.13 |
+| Market Cap | $8.21B (Sweet Spot $2B-$80B: Yes) |
+| Price | 33.15 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.396 / 0.762 |
+| Bull / Bear Edge | 0.383 / 0.782 |
 
 ## 45-DTE Options Surface
 
@@ -61,7 +61,7 @@ wiki_state_hash: 36f22f1bd1e22551db9119616d57bd75be2d6750a462e78b2ea5dfbaddb1efb
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

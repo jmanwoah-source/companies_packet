@@ -3,9 +3,9 @@ ticker: WCC
 name: "WESCO International, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -71.3
-quant_composite_score: 14.35
-market_cap: 14473919852.0
+net_score: -73.89
+quant_composite_score: 13.06
+market_cap: 15577264830.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 47b6b3b9422281e002790b9ad74a4b8846caf2d816314ae1bfc6a840d3c138b0
+wiki_state_hash: 40b2030b353cfae23edad86743b81e529157415ac9670299aa0332c29e3b95b7
 ---
 
 # WESCO International, Inc. (WCC)
@@ -41,12 +41,12 @@ wiki_state_hash: 47b6b3b9422281e002790b9ad74a4b8846caf2d816314ae1bfc6a840d3c138b
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -71.30 / 14.35 |
-| Market Cap | $14.47B (Sweet Spot $2B-$80B: Yes) |
-| Price | 297.39 |
+| Net Score / Quant Composite | -73.89 / 13.06 |
+| Market Cap | $15.58B (Sweet Spot $2B-$80B: Yes) |
+| Price | 320.06 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.218 / 0.978 |
+| Bull / Bear Edge | 0.199 / 1.004 |
 
 ## 45-DTE Options Surface
 
@@ -62,8 +62,8 @@ wiki_state_hash: 47b6b3b9422281e002790b9ad74a4b8846caf2d816314ae1bfc6a840d3c138b
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 53, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (0.07%)
+- Earnings: 2027-02-09 (days: 52, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (0.08%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)
