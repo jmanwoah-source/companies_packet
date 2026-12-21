@@ -3,8 +3,8 @@ ticker: WOLF
 name: "Wolfspeed Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -89.37
-quant_composite_score: 5.31
+net_score: -88.65
+quant_composite_score: 5.68
 market_cap: 1626209997.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -32,7 +32,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/filing_risk
-wiki_state_hash: df8c6ce289fb3fd5f7e008b90bc739e9975f1148a77d03597bcd0a92b39970a3
+wiki_state_hash: e9d3062ab1ed7e8df9d217cfc182a0557bce7e23f2a4d166da06c400a5a717af
 ---
 
 # Wolfspeed Inc. (WOLF)
@@ -43,28 +43,28 @@ wiki_state_hash: df8c6ce289fb3fd5f7e008b90bc739e9975f1148a77d03597bcd0a92b39970a
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -89.37 / 5.31 |
+| Net Score / Quant Composite | -88.65 / 5.68 |
 | Market Cap | $1.63B (Sweet Spot $2B-$80B: No) |
 | Price | 30.35 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.060 / 1.284 |
+| Bull / Bear Edge | 0.030 / 1.225 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9546 / 1.6461 / 0.580 |
-| Primary 0.45d Spread / OI / DTE | 29.06% / 10 / 42 |
-| 25d Skew Norm / 5d Delta | -0.0110 / N/A |
-| 25d Call Wing (Spread / OI) | 44.27% / 30.0 |
-| 25d Put Wing (Spread / OI) | 46.58% / 1.0 |
-| Risk Note |  | convexity_gate: spread 29.1%; OI 10 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.9720 / 1.6438 / 0.591 |
+| Primary 0.45d Spread / OI / DTE | 20.90% / 88 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0551 / -0.0012 |
+| 25d Call Wing (Spread / OI) | 32.49% / 3.0 |
+| 25d Put Wing (Spread / OI) | 21.01% / 14.0 |
+| Risk Note |  | convexity_gate: spread 20.9%; OI 88 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (1.05%)
 
 ## Adversarial Red Team

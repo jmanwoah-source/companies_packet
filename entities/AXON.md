@@ -3,13 +3,13 @@ ticker: AXON
 name: "Axon Enterprise, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -66.08
-quant_composite_score: 16.96
+net_score: -54.02
+quant_composite_score: 22.99
 market_cap: 35896348487.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
@@ -29,7 +29,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: e02f131a69833d978ecd2bd5b54fbcbf2e7a188c035457ee82d5ccc735c21b77
+wiki_state_hash: c73cce0248491d1524021b93e135724d2892ba3c68f90c1975e1827834a6fbb8
 ---
 
 # Axon Enterprise, Inc. (AXON)
@@ -40,24 +40,24 @@ wiki_state_hash: e02f131a69833d978ecd2bd5b54fbcbf2e7a188c035457ee82d5ccc735c21b7
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -66.08 / 16.96 |
+| Net Score / Quant Composite | -54.02 / 22.99 |
 | Market Cap | $35.90B (Sweet Spot $2B-$80B: Yes) |
 | Price | 440.81 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.276 / 0.951 |
+| Bull / Bear Edge | 0.247 / 0.761 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5187 / 0.5795 / 0.895 |
-| Primary 0.45d Spread / OI / DTE | 33.61% / 0 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0374 / N/A |
-| 25d Call Wing (Spread / OI) | 89.58% / 0.0 |
-| 25d Put Wing (Spread / OI) | 66.67% / 0.0 |
-| Risk Note |  | convexity_gate: spread 33.6%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.5422 / 0.6013 / 0.902 |
+| Primary 0.45d Spread / OI / DTE | 19.87% / 96 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0657 / -0.0021 |
+| 25d Call Wing (Spread / OI) | 65.55% / 0.0 |
+| 25d Put Wing (Spread / OI) | 46.76% / 6.0 |
+| Risk Note |  | convexity_gate: spread 19.9%; OI 96 < 100 |
 
 ## Catalyst & Constituent ETFs
 

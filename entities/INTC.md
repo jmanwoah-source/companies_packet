@@ -3,13 +3,13 @@ ticker: INTC
 name: "Intel Corp."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -43.93
-quant_composite_score: 28.03
+net_score: -30.03
+quant_composite_score: 34.99
 market_cap: 290464750000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -34,7 +34,7 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 6165ec71a468423510c1f218967d3fc04f26ee10346d37d1c798344147bf1cf3
+wiki_state_hash: 505a9ee951573b942b3d090c2d293e90ec452591eb92f39c52869a473f721b17
 ---
 
 # Intel Corp. (INTC)
@@ -45,27 +45,27 @@ wiki_state_hash: 6165ec71a468423510c1f218967d3fc04f26ee10346d37d1c798344147bf1cf
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -43.93 / 28.03 |
+| Net Score / Quant Composite | -30.03 / 34.99 |
 | Market Cap | $290.46B (Sweet Spot $2B-$80B: No) |
 | Price | 54.65 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.357 / 0.758 |
+| Bull / Bear Edge | 0.460 / 0.723 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6938 / 1.0013 / 0.693 |
-| Primary 0.45d Spread / OI / DTE | 0.98% / 631 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0819 / -0.0085 |
-| 25d Call Wing (Spread / OI) | 5.66% / 808.0 |
-| 25d Put Wing (Spread / OI) | 7.69% / 573.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6430 / 0.9995 / 0.643 |
+| Primary 0.45d Spread / OI / DTE | 2.44% / 15331 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0549 / -0.0205 |
+| 25d Call Wing (Spread / OI) | 2.77% / 15986.0 |
+| 25d Put Wing (Spread / OI) | 4.72% / 149.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 40, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-28 (days: 38, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (3.06%), XSD (1.54%), DTCR (1.30%), QTUM (0.73%)
 
 <!-- STAGE5_START -->

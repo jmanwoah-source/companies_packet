@@ -3,14 +3,14 @@ ticker: CRDO
 name: "Credo Technology Group Holding Ltd"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 47.82
-quant_composite_score: 73.91
+net_score: 44.43
+quant_composite_score: 72.21
 market_cap: 19364907624.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -29,11 +29,12 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 7f1a0f106a05905ebfe2d1c4cb53123853a5ddf8c23e73cfb91b464a2dd4ffc3
+wiki_state_hash: 1ea0398fee29263168c976e2f6a2b39ba358e08f63f292a4ea8f6e992f9e75a0
 ---
 
 # Credo Technology Group Holding Ltd (CRDO)
@@ -44,28 +45,27 @@ wiki_state_hash: 7f1a0f106a05905ebfe2d1c4cb53123853a5ddf8c23e73cfb91b464a2dd4ffc
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 47.82 / 73.91 |
+| Net Score / Quant Composite | 44.43 / 72.21 |
 | Market Cap | $19.36B (Sweet Spot $2B-$80B: Yes) |
 | Price | 102.41 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.783 / 0.340 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.790 / 0.384 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8803 / 1.4534 / 0.606 |
-| Primary 0.45d Spread / OI / DTE | 39.57% / 24 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0083 / -0.0326 |
-| 25d Call Wing (Spread / OI) | 87.77% / 29.0 |
-| 25d Put Wing (Spread / OI) | 20.56% / 32.0 |
-| Risk Note |  | convexity_gate: spread 39.6%; OI 24 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7770 / 1.4541 / 0.534 |
+| Primary 0.45d Spread / OI / DTE | 17.20% / 188 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1014 / 0.0274 |
+| 25d Call Wing (Spread / OI) | 55.42% / 483.0 |
+| 25d Put Wing (Spread / OI) | 21.85% / 531.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: -18, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-01 (days: -20, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (1.78%)
 
 ## Adversarial Red Team

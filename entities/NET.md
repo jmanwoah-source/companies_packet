@@ -3,15 +3,15 @@ ticker: NET
 name: "Cloudflare, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -70.07
-quant_composite_score: 14.96
+net_score: -59.43
+quant_composite_score: 20.29
 market_cap: 121828968630.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "NORMAL"
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,10 +28,10 @@ tags:
 - etf/qtum
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_convexity
+- gate/approved
 - liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: bd34c32ed149e237753fa6c1622c543ce2b18ee0ad9b92cbed067e1cc7958ad7
+wiki_state_hash: 55f30cf4e5c8e19e67d5695fcad94b9e61e9c3fb88f370be78cbea2429d16ed2
 ---
 
 # Cloudflare, Inc. (NET)
@@ -42,28 +42,27 @@ wiki_state_hash: bd34c32ed149e237753fa6c1622c543ce2b18ee0ad9b92cbed067e1cc7958ad
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -70.07 / 14.96 |
+| Net Score / Quant Composite | -59.43 / 20.29 |
 | Market Cap | $121.83B (Sweet Spot $2B-$80B: No) |
 | Price | 374.75 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.276 / 1.015 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.324 / 0.906 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6019 / 0.9793 / 0.615 |
-| Primary 0.45d Spread / OI / DTE | 9.42% / 10 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0480 / 0.0275 |
-| 25d Call Wing (Spread / OI) | 21.05% / 6.0 |
-| 25d Put Wing (Spread / OI) | 18.25% / 21.0 |
-| Risk Note |  | convexity_gate: OI 10 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6710 / 0.9805 / 0.684 |
+| Primary 0.45d Spread / OI / DTE | 8.14% / 115 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0507 / -0.0333 |
+| 25d Call Wing (Spread / OI) | 10.95% / 318.0 |
+| 25d Put Wing (Spread / OI) | 3.71% / 207.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (2.23%)
 
 ## Adversarial Red Team

@@ -3,13 +3,13 @@ ticker: ADI
 name: "Analog Devices, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -10.56
-quant_composite_score: 44.72
+net_score: 1.63
+quant_composite_score: 50.82
 market_cap: 177214645033.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -35,7 +35,7 @@ tags:
 - liquidity/thin_risk
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 5690768aca1a2109bccd1b6ad6907685e0dad0458de06c26f1d42d91ad8afa85
+wiki_state_hash: ba3c3c038eb175c3caa6e56e5dabcd89b17e19a43a4704c0658b64ae82116a20
 ---
 
 # Analog Devices, Inc. (ADI)
@@ -46,28 +46,28 @@ wiki_state_hash: 5690768aca1a2109bccd1b6ad6907685e0dad0458de06c26f1d42d91ad8afa8
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -10.56 / 44.72 |
+| Net Score / Quant Composite | 1.63 / 50.82 |
 | Market Cap | $177.21B (Sweet Spot $2B-$80B: No) |
 | Price | 367.15 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.502 / 0.592 |
+| Bull / Bear Edge | 0.579 / 0.565 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4223 / 1.0270 / 0.411 |
-| Primary 0.45d Spread / OI / DTE | 18.18% / 12 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1089 / 0.0527 |
-| 25d Call Wing (Spread / OI) | 36.92% / 0.0 |
-| 25d Put Wing (Spread / OI) | 29.24% / 14.0 |
-| Risk Note |  | convexity_gate: OI 12 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4232 / 1.0275 / 0.412 |
+| Primary 0.45d Spread / OI / DTE | 18.18% / 6 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1380 / 0.0516 |
+| 25d Call Wing (Spread / OI) | 35.44% / 5.0 |
+| 25d Put Wing (Spread / OI) | 31.58% / 0.0 |
+| Risk Note |  | convexity_gate: OI 6 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-17 (days: 60, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-17 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (4.82%), XSD (2.77%), QTUM (1.24%), GRID (0.83%)
 
 <!-- STAGE5_START -->

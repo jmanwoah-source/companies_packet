@@ -3,14 +3,14 @@ ticker: PI
 name: "Impinj, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -61.34
-quant_composite_score: 19.33
+net_score: -62.4
+quant_composite_score: 18.8
 market_cap: 6628946595.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -29,9 +29,10 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/note_convexity
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: f5c3ee1f048ea271ef602cecf9ee130eda713d32d2a79efc2ac5e029fb988658
+wiki_state_hash: a2e4266e6bfe7481ff60e308185ecff26de374338eb62c76d33955329ac28db6
 ---
 
 # Impinj, Inc. (PI)
@@ -42,28 +43,28 @@ wiki_state_hash: f5c3ee1f048ea271ef602cecf9ee130eda713d32d2a79efc2ac5e029fb98865
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -61.34 / 19.33 |
+| Net Score / Quant Composite | -62.40 / 18.80 |
 | Market Cap | $6.63B (Sweet Spot $2B-$80B: Yes) |
 | Price | 214.81 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.298 / 0.905 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.305 / 0.927 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5561 / 0.7860 / 0.708 |
-| Primary 0.45d Spread / OI / DTE | 30.09% / 78 / 28 |
-| 25d Skew Norm / 5d Delta | 0.0254 / N/A |
-| 25d Call Wing (Spread / OI) | 70.59% / 521.0 |
-| 25d Put Wing (Spread / OI) | 71.84% / 107.0 |
-| Risk Note |  | convexity_gate: spread 30.1%; OI 78 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6792 / 0.7758 / 0.875 |
+| Primary 0.45d Spread / OI / DTE | 16.02% / 11 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0873 / 0.0286 |
+| 25d Call Wing (Spread / OI) | 49.32% / 0.0 |
+| 25d Put Wing (Spread / OI) | 41.55% / 0.0 |
+| Risk Note |  | convexity_gate: OI 11 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (3.52%)
 
 <!-- STAGE5_START -->

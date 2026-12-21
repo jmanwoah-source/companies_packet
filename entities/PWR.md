@@ -3,15 +3,15 @@ ticker: PWR
 name: "Quanta Services, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -33.55
-quant_composite_score: 33.23
+net_score: -23.85
+quant_composite_score: 38.07
 market_cap: 99146972770.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
@@ -28,13 +28,13 @@ tags:
 - etf/grid
 - mcap/mega_corridor
 - tier/neutral
-- gate/approved
+- gate/note_convexity
 - liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 82ade1883c9e4229213972c93b6ab6501ea12270497edc9088825f9e7f572c90
+wiki_state_hash: 2464d448443e5fb863471e75fdf26d25ebdf2cc339e110a43bc87cc12861d3a9
 ---
 
 # Quanta Services, Inc. (PWR)
@@ -45,27 +45,28 @@ wiki_state_hash: 82ade1883c9e4229213972c93b6ab6501ea12270497edc9088825f9e7f572c9
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -33.55 / 33.23 |
+| Net Score / Quant Composite | -23.85 / 38.07 |
 | Market Cap | $99.15B (Sweet Spot $2B-$80B: No) |
 | Price | 658.01 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.417 / 0.714 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / OK |
+| Bull / Bear Edge | 0.472 / 0.679 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4391 / 0.7384 / 0.595 |
-| Primary 0.45d Spread / OI / DTE | 18.42% / 115 / 28 |
-| 25d Skew Norm / 5d Delta | 0.0872 / N/A |
-| 25d Call Wing (Spread / OI) | 28.04% / 387.0 |
-| 25d Put Wing (Spread / OI) | 20.53% / 82.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.4557 / 0.7302 / 0.624 |
+| Primary 0.45d Spread / OI / DTE | 13.37% / 28 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1088 / -0.0004 |
+| 25d Call Wing (Spread / OI) | 16.81% / 130.0 |
+| 25d Put Wing (Spread / OI) | 11.76% / 216.0 |
+| Risk Note |  | convexity_gate: OI 28 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-18 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (9.65%)
 
 <!-- STAGE5_START -->

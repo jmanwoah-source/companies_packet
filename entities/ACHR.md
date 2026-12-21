@@ -3,15 +3,15 @@ ticker: ACHR
 name: "Archer Aviation Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 30.99
-quant_composite_score: 65.49
+net_score: 40.36
+quant_composite_score: 70.18
 market_cap: 2785456080.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
-conv_flag: "NEUTRAL"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: null
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,10 +29,9 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/normal
+- gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: d4c3b3b6057a08f02e7eaad1a51491e0d2901dc71ac82265adf479d590106147
+wiki_state_hash: f0c15af1f01eb311862716ba9acdd7c9e09fc4c6b4a3581ba81b756a2f2f9785
 ---
 
 # Archer Aviation Inc. (ACHR)
@@ -43,23 +42,24 @@ wiki_state_hash: d4c3b3b6057a08f02e7eaad1a51491e0d2901dc71ac82265adf479d59010614
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 30.99 / 65.49 |
+| Net Score / Quant Composite | 40.36 / 70.18 |
 | Market Cap | $2.79B (Sweet Spot $2B-$80B: Yes) |
 | Price | 2.97 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.576 / 0.303 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / OK |
+| Bull / Bear Edge | 0.652 / 0.289 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.8808 / 0.7856 / 1.121 |
-| Primary 0.45d Spread / OI / DTE | 11.76% / 263 / 42 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 60 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 55.56% / 328.0 |
+| 25d Call Wing (Spread / OI) | 14.29% / 1067.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 

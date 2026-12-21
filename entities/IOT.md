@@ -3,12 +3,12 @@ ticker: IOT
 name: "Samsara Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 48.36
-quant_composite_score: 74.18
+net_score: 41.26
+quant_composite_score: 70.63
 market_cap: 25497489063.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
+conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/filing_risk
-wiki_state_hash: f5f1c13395a77fe680684569523d61619aad0578a3dee4045665e691289b198a
+wiki_state_hash: 45be998a45f16ba3901d9f8dec056c4a3c3c6d1806455f54110e4ab59a7e45e8
 ---
 
 # Samsara Inc. (IOT)
@@ -42,28 +42,28 @@ wiki_state_hash: f5f1c13395a77fe680684569523d61619aad0578a3dee4045665e691289b198
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 48.36 / 74.18 |
+| Net Score / Quant Composite | 41.26 / 70.63 |
 | Market Cap | $25.50B (Sweet Spot $2B-$80B: Yes) |
 | Price | 43.40 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.654 / 0.205 |
+| Bull / Bear Edge | 0.538 / 0.165 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.4463 / 0.4160 / 1.073 |
-| Primary 0.45d Spread / OI / DTE | 106.17% / 0 / 42 |
-| 25d Skew Norm / 5d Delta | 0.2317 / N/A |
-| 25d Call Wing (Spread / OI) | 147.37% / 0.0 |
-| 25d Put Wing (Spread / OI) | 74.07% / 1.0 |
-| Risk Note |  | convexity_gate: spread 106.2%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.4834 / 0.3873 / 1.248 |
+| Primary 0.45d Spread / OI / DTE | 56.31% / 580 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1111 / 0.1146 |
+| 25d Call Wing (Spread / OI) | 64.00% / 1721.0 |
+| 25d Put Wing (Spread / OI) | 42.62% / 84.0 |
+| Risk Note |  | convexity_gate: spread 56.3% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: -16, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-03 (days: -18, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.60%)
 
 <!-- STAGE5_START -->

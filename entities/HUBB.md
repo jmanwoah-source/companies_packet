@@ -3,13 +3,13 @@ ticker: HUBB
 name: "Hubbell Incorporated"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 35.78
-quant_composite_score: 67.89
+net_score: 57.92
+quant_composite_score: 78.96
 market_cap: 23004359000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: a97c72a5b20a87c4996e6842fbb3441236d7da4ba074aba8ed8f9c9863b64d58
+wiki_state_hash: 145f204936eeca55023500e0694f84122968fe40f6d76cb064d64bcfb3beabd2
 ---
 
 # Hubbell Incorporated (HUBB)
@@ -43,28 +43,28 @@ wiki_state_hash: a97c72a5b20a87c4996e6842fbb3441236d7da4ba074aba8ed8f9c9863b64d5
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 35.78 / 67.89 |
+| Net Score / Quant Composite | 57.92 / 78.96 |
 | Market Cap | $23.00B (Sweet Spot $2B-$80B: Yes) |
 | Price | 435.40 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.686 / 0.368 |
+| Bull / Bear Edge | 0.864 / 0.302 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3509 / 0.4658 / 0.753 |
-| Primary 0.45d Spread / OI / DTE | 27.45% / 155 / 28 |
-| 25d Skew Norm / 5d Delta | 0.2137 / N/A |
-| 25d Call Wing (Spread / OI) | 67.77% / 208.0 |
-| 25d Put Wing (Spread / OI) | 79.45% / 3.0 |
-| Risk Note |  | convexity_gate: spread 27.5% |
+| IV 45d / RV 20d / Vol Ratio | 0.3702 / 0.4639 / 0.798 |
+| Primary 0.45d Spread / OI / DTE | 38.73% / 0 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1145 / -0.0541 |
+| 25d Call Wing (Spread / OI) | 78.26% / 0.0 |
+| 25d Put Wing (Spread / OI) | 43.30% / 0.0 |
+| Risk Note |  | convexity_gate: spread 38.7%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (2.62%)
 
 <!-- STAGE5_START -->

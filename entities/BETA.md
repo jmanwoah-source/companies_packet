@@ -3,14 +3,14 @@ ticker: BETA
 name: "BETA Technologies, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -38.18
-quant_composite_score: 30.91
+net_score: -36.22
+quant_composite_score: 31.89
 market_cap: 3557711862.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -28,9 +28,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/thin_risk
-wiki_state_hash: f8529721a7d01666e9043f1f6ebc6112e011367e7fb9a0d19a231c0ddfb73850
+- gate/note_low_liq
+wiki_state_hash: a879f1d201b72e784c57d7367a8d49a94861ea3c779a1f716865912c3e9c515f
 ---
 
 # BETA Technologies, Inc. (BETA)
@@ -41,23 +40,24 @@ wiki_state_hash: f8529721a7d01666e9043f1f6ebc6112e011367e7fb9a0d19a231c0ddfb7385
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -38.18 / 30.91 |
+| Net Score / Quant Composite | -36.22 / 31.89 |
 | Market Cap | $3.56B (Sweet Spot $2B-$80B: Yes) |
 | Price | 15.71 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.419 / 0.761 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.360 / 0.682 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5950 / 0.7592 / 0.784 |
-| Primary 0.45d Spread / OI / DTE | 16.22% / 437 / 28 |
-| 25d Skew Norm / 5d Delta | -0.6834 / N/A |
-| 25d Call Wing (Spread / OI) | 170.37% / 326.0 |
-| 25d Put Wing (Spread / OI) | 178.95% / 57.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.8114 / 0.7923 / 1.024 |
+| Primary 0.45d Spread / OI / DTE | 185.96% / 0 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1057 / 0.2704 |
+| 25d Call Wing (Spread / OI) | 189.19% / 0.0 |
+| 25d Put Wing (Spread / OI) | 148.15% / 0.0 |
+| Risk Note |  | convexity_gate: spread 186.0%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,13 +3,13 @@ ticker: ESTC
 name: "Elastic N.V."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 52.38
-quant_composite_score: 76.19
+net_score: 56.85
+quant_composite_score: 78.42
 market_cap: 8396752551.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: f56ec8a92a62b52ffb0b1339eda3d0d526b9bb5fce7512142d7908bae5b61af8
+wiki_state_hash: bae6b220e718b268f056f14eba65a0ba2520956981dcc97bd16f328d44711ef1
 ---
 
 # Elastic N.V. (ESTC)
@@ -42,24 +42,24 @@ wiki_state_hash: f56ec8a92a62b52ffb0b1339eda3d0d526b9bb5fce7512142d7908bae5b61af
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 52.38 / 76.19 |
+| Net Score / Quant Composite | 56.85 / 78.42 |
 | Market Cap | $8.40B (Sweet Spot $2B-$80B: Yes) |
 | Price | 79.44 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.762 / 0.267 |
+| Bull / Bear Edge | 0.863 / 0.315 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4275 / 0.6053 / 0.706 |
-| Primary 0.45d Spread / OI / DTE | 55.56% / 270 / 28 |
-| 25d Skew Norm / 5d Delta | 0.2101 / N/A |
-| 25d Call Wing (Spread / OI) | 90.91% / 134.0 |
-| 25d Put Wing (Spread / OI) | 34.78% / 327.0 |
-| Risk Note |  | convexity_gate: spread 55.6% |
+| IV 45d / RV 20d / Vol Ratio | 0.4749 / 0.5420 / 0.876 |
+| Primary 0.45d Spread / OI / DTE | 36.56% / 580 / 60 |
+| 25d Skew Norm / 5d Delta | 0.2165 / 0.0524 |
+| 25d Call Wing (Spread / OI) | 22.22% / 23.0 |
+| 25d Put Wing (Spread / OI) | 92.31% / 54.0 |
+| Risk Note |  | convexity_gate: spread 36.6% |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,8 +3,8 @@ ticker: ICHR
 name: "Ichor Holdings, Ltd."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 54.89
-quant_composite_score: 77.45
+net_score: 61.59
+quant_composite_score: 80.8
 market_cap: 1197932444.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 3182bf915c8d4d6bd9151c2b4fc0b1b8ae6ae19c45c42db37f15b1c68c55cd07
+wiki_state_hash: 42cc295236bcff57059f859e93a06560ea6bb5df250bcf4560c96b0ae0d4ffb0
 ---
 
 # Ichor Holdings, Ltd. (ICHR)
@@ -31,28 +31,28 @@ wiki_state_hash: 3182bf915c8d4d6bd9151c2b4fc0b1b8ae6ae19c45c42db37f15b1c68c55cd0
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 54.89 / 77.45 |
+| Net Score / Quant Composite | 61.59 / 80.80 |
 | Market Cap | $1.20B (Sweet Spot $2B-$80B: No) |
 | Price | 31.88 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.714 / 0.190 |
+| Bull / Bear Edge | 0.842 / 0.231 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.0506 / 1.3923 / 0.755 |
-| Primary 0.45d Spread / OI / DTE | 98.04% / 78 / 28 |
-| 25d Skew Norm / 5d Delta | 0.1283 / N/A |
-| 25d Call Wing (Spread / OI) | 100.00% / 249.0 |
-| 25d Put Wing (Spread / OI) | 185.45% / 13.0 |
-| Risk Note |  | convexity_gate: spread 98.0%; OI 78 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.9011 / 1.3825 / 0.652 |
+| Primary 0.45d Spread / OI / DTE | 136.13% / 73 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1628 / -0.0578 |
+| 25d Call Wing (Spread / OI) | 178.95% / 141.0 |
+| 25d Put Wing (Spread / OI) | 75.00% / 94.0 |
+| Risk Note |  | convexity_gate: spread 136.1%; OI 73 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 49, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

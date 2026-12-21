@@ -3,11 +3,11 @@ ticker: FPS
 name: "Forgent Power Solutions, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 19.29
-quant_composite_score: 59.64
+net_score: 20.96
+quant_composite_score: 60.48
 market_cap: 6742385576.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "THIN_RISK"
@@ -29,10 +29,10 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/approved
 - liquidity/thin_risk
 - signal/retail_crowded
-wiki_state_hash: c150f868eff2fa9a4e5fd26cb0367047ebbad0b179a52865bbd00550f46764ce
+wiki_state_hash: b6f6fd51de05dd6d38f89c17c7e72d2e6c8a85c67d4d930d2aa2655877bb69e7
 ---
 
 # Forgent Power Solutions, Inc. (FPS)
@@ -43,28 +43,27 @@ wiki_state_hash: c150f868eff2fa9a4e5fd26cb0367047ebbad0b179a52865bbd00550f46764c
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 19.29 / 59.64 |
+| Net Score / Quant Composite | 20.96 / 60.48 |
 | Market Cap | $6.74B (Sweet Spot $2B-$80B: Yes) |
 | Price | 24.56 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.615 / 0.449 |
+| Bull / Bear Edge | 0.684 / 0.503 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7324 / 1.1500 / 0.637 |
-| Primary 0.45d Spread / OI / DTE | 18.67% / 1 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1457 / N/A |
-| 25d Call Wing (Spread / OI) | 32.26% / 43.0 |
-| 25d Put Wing (Spread / OI) | 36.36% / 0.0 |
-| Risk Note |  | convexity_gate: OI 1 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8200 / 1.1468 / 0.715 |
+| Primary 0.45d Spread / OI / DTE | 16.82% / 252 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0926 / -0.0315 |
+| 25d Call Wing (Spread / OI) | 21.28% / 1483.0 |
+| 25d Put Wing (Spread / OI) | 15.79% / 702.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-15 (days: 58, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-15 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.63%)
 
 ## Adversarial Red Team

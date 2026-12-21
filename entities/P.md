@@ -3,14 +3,14 @@ ticker: P
 name: "Everpure, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -27.41
-quant_composite_score: 36.29
+net_score: -5.91
+quant_composite_score: 47.05
 market_cap: 44748063950.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "TIGHT"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -29,8 +29,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/tight
-wiki_state_hash: 2c1db2187026c8818bd028918fdd36e5c4f13b92dac004f9e5062b4f9eec4ea7
+- liquidity/thin_risk
+wiki_state_hash: 30f85f215f47f908ef1ff2f7aebaa30d9b1d308e26d151d7f4591ec297159a1d
 ---
 
 # Everpure, Inc. (P)
@@ -41,23 +41,23 @@ wiki_state_hash: 2c1db2187026c8818bd028918fdd36e5c4f13b92dac004f9e5062b4f9eec4ea
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -27.41 / 36.29 |
+| Net Score / Quant Composite | -5.91 / 47.05 |
 | Market Cap | $44.75B (Sweet Spot $2B-$80B: Yes) |
 | Price | 133.73 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.442 / 0.681 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / OK |
+| Bull / Bear Edge | 0.598 / 0.648 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6390 / 0.9903 / 0.645 |
-| Primary 0.45d Spread / OI / DTE | 7.19% / 3276 / 28 |
-| 25d Skew Norm / 5d Delta | 0.0629 / N/A |
-| 25d Call Wing (Spread / OI) | 4.88% / 1745.0 |
-| 25d Put Wing (Spread / OI) | 7.23% / 641.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7505 / 0.9926 / 0.756 |
+| Primary 0.45d Spread / OI / DTE | 17.39% / 229 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0452 / -0.0482 |
+| 25d Call Wing (Spread / OI) | 16.95% / 116.0 |
+| 25d Put Wing (Spread / OI) | 16.56% / 198.0 |
 
 ## Catalyst & Constituent ETFs
 

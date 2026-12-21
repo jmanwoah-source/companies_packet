@@ -3,14 +3,14 @@ ticker: FSLR
 name: "First Solar, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -33.68
-quant_composite_score: 33.16
+net_score: -30.6
+quant_composite_score: 34.7
 market_cap: 16069484310.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -29,9 +29,10 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 9a06eb62ecf730d90caef9e427f4b9fc0b4ac2b398ddd905945a3816b5e83ba4
+wiki_state_hash: 79f2db90b19baded025129189060505cae5def2dfe593a77fdda294c1b6c9d06
 ---
 
 # First Solar, Inc. (FSLR)
@@ -42,24 +43,23 @@ wiki_state_hash: 9a06eb62ecf730d90caef9e427f4b9fc0b4ac2b398ddd905945a3816b5e83ba
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -33.68 / 33.16 |
+| Net Score / Quant Composite | -30.60 / 34.70 |
 | Market Cap | $16.07B (Sweet Spot $2B-$80B: Yes) |
 | Price | 149.51 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.397 / 0.695 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.457 / 0.726 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4953 / 0.5805 / 0.853 |
-| Primary 0.45d Spread / OI / DTE | 37.74% / 2 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0779 / 0.0164 |
-| 25d Call Wing (Spread / OI) | 115.79% / 1.0 |
-| 25d Put Wing (Spread / OI) | 47.40% / 3.0 |
-| Risk Note |  | convexity_gate: spread 37.7%; OI 2 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.4855 / 0.5809 / 0.836 |
+| Primary 0.45d Spread / OI / DTE | 11.16% / 129 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0764 / 0.1025 |
+| 25d Call Wing (Spread / OI) | 23.90% / 88.0 |
+| 25d Put Wing (Spread / OI) | 21.76% / 71.0 |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,8 +3,8 @@ ticker: GD
 name: "General Dynamics Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 55.25
-quant_composite_score: 77.62
+net_score: 73.51
+quant_composite_score: 86.75
 market_cap: 99285702080.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -30,7 +30,7 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 70da357c6761f8244df96debbb0eb83b50c0d519f1be4e48568f12eff89d7a4a
+wiki_state_hash: 7a973800f22c1039ef3e2dea66186e2ddb11a92fab76ad788c2bc36937ca4656
 ---
 
 # General Dynamics Corporation (GD)
@@ -41,28 +41,28 @@ wiki_state_hash: 70da357c6761f8244df96debbb0eb83b50c0d519f1be4e48568f12eff89d7a4
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 55.25 / 77.62 |
+| Net Score / Quant Composite | 73.51 / 86.75 |
 | Market Cap | $99.29B (Sweet Spot $2B-$80B: No) |
 | Price | 367.42 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.711 / 0.182 |
+| Bull / Bear Edge | 0.877 / 0.079 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.2160 / 0.2034 / 1.062 |
-| Primary 0.45d Spread / OI / DTE | 34.39% / 0 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1981 / 0.1572 |
-| 25d Call Wing (Spread / OI) | 80.70% / 0.0 |
-| 25d Put Wing (Spread / OI) | 73.27% / 0.0 |
-| Risk Note |  | convexity_gate: spread 34.4%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.2373 / 0.2149 / 1.104 |
+| Primary 0.45d Spread / OI / DTE | 22.75% / 87 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1349 / -0.0652 |
+| 25d Call Wing (Spread / OI) | 23.53% / 84.0 |
+| 25d Put Wing (Spread / OI) | 35.29% / 42.0 |
+| Risk Note |  | convexity_gate: spread 22.7%; OI 87 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 39, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 37, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (7.57%), JEDI (0.70%)
 
 ## Adversarial Red Team

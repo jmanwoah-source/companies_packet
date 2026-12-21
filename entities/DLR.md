@@ -3,13 +3,13 @@ ticker: DLR
 name: "Digital Realty Trust, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -72.53
-quant_composite_score: 13.74
+net_score: -65.22
+quant_composite_score: 17.39
 market_cap: 65393629049.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: cdaca637f469498ff72b66c4a7225c7263c29d9146ac795c9268e0e4f4d0764e
+wiki_state_hash: 843b742d372873ac30e25403009a4fa6519456480939ca0b475cd198eda8427c
 ---
 
 # Digital Realty Trust, Inc. (DLR)
@@ -44,28 +44,28 @@ wiki_state_hash: cdaca637f469498ff72b66c4a7225c7263c29d9146ac795c9268e0e4f4d0764
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -72.53 / 13.74 |
+| Net Score / Quant Composite | -65.22 / 17.39 |
 | Market Cap | $65.39B (Sweet Spot $2B-$80B: Yes) |
 | Price | 172.85 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.209 / 0.990 |
+| Bull / Bear Edge | 0.280 / 0.943 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3034 / 0.4334 / 0.700 |
-| Primary 0.45d Spread / OI / DTE | 29.03% / 0 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1071 / N/A |
-| 25d Call Wing (Spread / OI) | 50.00% / 1709.0 |
-| 25d Put Wing (Spread / OI) | 56.52% / 0.0 |
-| Risk Note |  | convexity_gate: spread 29.0%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3380 / 0.4254 / 0.794 |
+| Primary 0.45d Spread / OI / DTE | 22.75% / 12 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0488 / -0.0140 |
+| 25d Call Wing (Spread / OI) | 43.20% / 0.0 |
+| 25d Put Wing (Spread / OI) | 35.00% / 0.0 |
+| Risk Note |  | convexity_gate: spread 22.8%; OI 12 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 52, tag: CLEAN_WINDOW)
 - Constituent ETFs: DTCR (13.45%)
 
 <!-- STAGE5_START -->

@@ -3,14 +3,14 @@ ticker: QBTS
 name: "D-Wave Quantum Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 3.75
-quant_composite_score: 51.87
+net_score: 20.08
+quant_composite_score: 60.04
 market_cap: 3927161467.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -29,12 +29,13 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 075db2e48c8a9b705f17a4dbfe2500e57decb614c501f77393482607426b649a
+wiki_state_hash: 9484443f7ce2a7575581183252ce1ae86d54ffe109db2f12f67cede8345b8e31
 ---
 
 # D-Wave Quantum Inc. (QBTS)
@@ -45,24 +46,23 @@ wiki_state_hash: 075db2e48c8a9b705f17a4dbfe2500e57decb614c501f77393482607426b649
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 3.75 / 51.87 |
+| Net Score / Quant Composite | 20.08 / 60.04 |
 | Market Cap | $3.93B (Sweet Spot $2B-$80B: Yes) |
 | Price | 10.42 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.558 / 0.526 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.703 / 0.530 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8299 / 1.1673 / 0.711 |
-| Primary 0.45d Spread / OI / DTE | 48.72% / 7 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1176 / N/A |
-| 25d Call Wing (Spread / OI) | 195.92% / 4.0 |
-| 25d Put Wing (Spread / OI) | 164.96% / 0.0 |
-| Risk Note |  | convexity_gate: spread 48.7%; OI 7 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8787 / 1.1979 / 0.734 |
+| Primary 0.45d Spread / OI / DTE | 14.43% / 436 / 60 |
+| 25d Skew Norm / 5d Delta | -0.0166 / -0.0785 |
+| 25d Call Wing (Spread / OI) | 28.57% / 49.0 |
+| 25d Put Wing (Spread / OI) | 64.90% / 8.0 |
 
 ## Catalyst & Constituent ETFs
 

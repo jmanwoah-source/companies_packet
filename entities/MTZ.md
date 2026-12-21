@@ -3,14 +3,14 @@ ticker: MTZ
 name: "MasTec, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -52.01
-quant_composite_score: 24.0
+net_score: -43.02
+quant_composite_score: 28.49
 market_cap: 14890946508.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -30,10 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
+- liquidity/normal
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 1ee0c735b9055c8dd448bf9fa830c564bb793ec987c6cbb821baa6737dcb7400
+wiki_state_hash: 012e459324eaa4685524fa18cc0ab145409abc72b0db809390df3493755a7c79
 ---
 
 # MasTec, Inc. (MTZ)
@@ -44,23 +44,23 @@ wiki_state_hash: 1ee0c735b9055c8dd448bf9fa830c564bb793ec987c6cbb821baa6737dcb740
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -52.01 / 24.00 |
+| Net Score / Quant Composite | -43.02 / 28.49 |
 | Market Cap | $14.89B (Sweet Spot $2B-$80B: Yes) |
 | Price | 185.43 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.356 / 0.846 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.414 / 0.805 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5865 / 1.0090 / 0.581 |
-| Primary 0.45d Spread / OI / DTE | 18.54% / 153 / 28 |
-| 25d Skew Norm / 5d Delta | 0.0211 / N/A |
-| 25d Call Wing (Spread / OI) | 25.64% / 467.0 |
-| 25d Put Wing (Spread / OI) | 19.61% / 206.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.5890 / 0.9826 / 0.599 |
+| Primary 0.45d Spread / OI / DTE | 11.70% / 621 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0547 / -0.0486 |
+| 25d Call Wing (Spread / OI) | 24.00% / 111.0 |
+| 25d Put Wing (Spread / OI) | 21.97% / 33.0 |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,13 +3,13 @@ ticker: AMKR
 name: "Amkor Technology, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -43.73
-quant_composite_score: 28.13
+net_score: -22.3
+quant_composite_score: 38.85
 market_cap: 8214907765.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -29,7 +29,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 84e25e4c6c10ce0cf96ffd057c3de29031f8846a1dc6640c597b3c5ec6d227bf
+wiki_state_hash: daaf35e2889cee341ee26fa1a9721368b2992d036fb312d0b0363d3b47e3ca5a
 ---
 
 # Amkor Technology, Inc. (AMKR)
@@ -40,28 +40,28 @@ wiki_state_hash: 84e25e4c6c10ce0cf96ffd057c3de29031f8846a1dc6640c597b3c5ec6d227b
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -43.73 / 28.13 |
+| Net Score / Quant Composite | -22.30 / 38.85 |
 | Market Cap | $8.21B (Sweet Spot $2B-$80B: Yes) |
 | Price | 33.15 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.383 / 0.782 |
+| Bull / Bear Edge | 0.490 / 0.683 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6426 / 1.0579 / 0.607 |
-| Primary 0.45d Spread / OI / DTE | 34.48% / 24 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0871 / 0.0550 |
-| 25d Call Wing (Spread / OI) | 76.92% / 5.0 |
-| 25d Put Wing (Spread / OI) | 63.83% / 21.0 |
-| Risk Note |  | convexity_gate: spread 34.5%; OI 24 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6941 / 1.0524 / 0.660 |
+| Primary 0.45d Spread / OI / DTE | 31.78% / 52 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0805 / -0.0664 |
+| 25d Call Wing (Spread / OI) | 26.42% / 8.0 |
+| 25d Put Wing (Spread / OI) | 51.43% / 0.0 |
+| Risk Note |  | convexity_gate: spread 31.8%; OI 52 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 49, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

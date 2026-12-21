@@ -3,15 +3,15 @@ ticker: ONDS
 name: "Ondas Holdings Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -11.56
-quant_composite_score: 44.22
+net_score: 0.41
+quant_composite_score: 50.21
 market_cap: 2767948560.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
-conv_flag: "NEUTRAL"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: null
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -30,9 +30,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/thin_risk
-wiki_state_hash: 95c3f47cb88586e5d9de24c3176b03d09e89f88ecfa9fde0f8b3a8cbc58f7d90
+- gate/note_low_liq
+wiki_state_hash: 842ed922e90ee263eee0604fece5e0301c1b5d5a84e323a682b83d19c8971aa1
 ---
 
 # Ondas Holdings Inc. (ONDS)
@@ -43,23 +42,24 @@ wiki_state_hash: 95c3f47cb88586e5d9de24c3176b03d09e89f88ecfa9fde0f8b3a8cbc58f7d9
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -11.56 / 44.22 |
+| Net Score / Quant Composite | 0.41 / 50.21 |
 | Market Cap | $2.77B (Sweet Spot $2B-$80B: Yes) |
 | Price | 4.68 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.420 / 0.519 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / OK |
+| Bull / Bear Edge | 0.572 / 0.568 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.8311 / 0.8759 / 0.949 |
-| Primary 0.45d Spread / OI / DTE | 16.87% / 434 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0626 / N/A |
-| 25d Call Wing (Spread / OI) | 50.00% / 139.0 |
-| 25d Put Wing (Spread / OI) | 60.87% / 582.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8338 / 0.9372 / 0.890 |
+| Primary 0.45d Spread / OI / DTE | 34.15% / 232 / 60 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 15.38% / 407.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 34.1% |
 
 ## Catalyst & Constituent ETFs
 

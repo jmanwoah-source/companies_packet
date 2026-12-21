@@ -3,13 +3,13 @@ ticker: COHU
 name: "Cohu, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -47.14
-quant_composite_score: 26.43
+net_score: -29.71
+quant_composite_score: 35.15
 market_cap: 2029355467.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: e3a9a2be3732ef04f024136d9fc521f8179f261b6f4cd101c61b751d0903804a
+wiki_state_hash: 5f5bd5de2b3c96806b389917c144fcc75eeb6af560caa4fa5aeaafec6ed523b8
 ---
 
 # Cohu, Inc. (COHU)
@@ -41,28 +41,28 @@ wiki_state_hash: e3a9a2be3732ef04f024136d9fc521f8179f261b6f4cd101c61b751d0903804
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -47.14 / 26.43 |
+| Net Score / Quant Composite | -29.71 / 35.15 |
 | Market Cap | $2.03B (Sweet Spot $2B-$80B: Yes) |
 | Price | 42.86 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.344 / 0.779 |
+| Bull / Bear Edge | 0.483 / 0.743 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6930 / 0.9147 / 0.758 |
-| Primary 0.45d Spread / OI / DTE | 85.71% / 20 / 28 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 97.44% / 29.0 |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 85.7%; OI 20 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7992 / 0.9088 / 0.879 |
+| Primary 0.45d Spread / OI / DTE | 77.09% / 13 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0079 / -0.2795 |
+| 25d Call Wing (Spread / OI) | 136.36% / 56.0 |
+| 25d Put Wing (Spread / OI) | 136.84% / 23.0 |
+| Risk Note |  | convexity_gate: spread 77.1%; OI 13 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 52, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

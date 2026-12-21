@@ -3,13 +3,13 @@ ticker: BDC
 name: "Belden Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -47.91
-quant_composite_score: 26.04
+net_score: -49.18
+quant_composite_score: 25.41
 market_cap: 4046850000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: d885bc08c55c3599d490aefa25f45d2c61bbaa67c8d5291852dd89859eeecd8c
+wiki_state_hash: ee88a4822c271935f8ea81a9921adc200b4a02dabe5dfab0b723d52e3a71ff19
 ---
 
 # Belden Inc. (BDC)
@@ -41,28 +41,28 @@ wiki_state_hash: d885bc08c55c3599d490aefa25f45d2c61bbaa67c8d5291852dd89859eeecd8
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -47.91 / 26.04 |
+| Net Score / Quant Composite | -49.18 / 25.41 |
 | Market Cap | $4.05B (Sweet Spot $2B-$80B: Yes) |
 | Price | 103.50 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.376 / 0.819 |
+| Bull / Bear Edge | 0.383 / 0.840 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4320 / 0.6815 / 0.634 |
-| Primary 0.45d Spread / OI / DTE | 66.67% / 0 / 28 |
-| 25d Skew Norm / 5d Delta | 0.0012 / N/A |
-| 25d Call Wing (Spread / OI) | 90.91% / 1.0 |
-| 25d Put Wing (Spread / OI) | 151.22% / 2.0 |
-| Risk Note |  | convexity_gate: spread 66.7%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4840 / 0.6657 / 0.727 |
+| Primary 0.45d Spread / OI / DTE | 40.60% / 0 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0973 / 0.0300 |
+| 25d Call Wing (Spread / OI) | 118.37% / 0.0 |
+| 25d Put Wing (Spread / OI) | 65.00% / 0.0 |
+| Risk Note |  | convexity_gate: spread 40.6%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 52, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.01%)
 
 <!-- STAGE5_START -->

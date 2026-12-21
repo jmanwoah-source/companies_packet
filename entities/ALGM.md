@@ -3,14 +3,14 @@ ticker: ALGM
 name: "Allegro MicroSystems, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 42.67
-quant_composite_score: 71.33
+net_score: 59.86
+quant_composite_score: 79.93
 market_cap: 6396366900.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -29,8 +29,9 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: a39350b7cf4d287f7980b782258b5341e4c3ead0b685ab03610c12d5672d29e2
+- gate/approved
+- liquidity/normal
+wiki_state_hash: eda2fadc4ee3981dd5e2063af1fd3598dc2408131f1fa23833efcfbd54c41861
 ---
 
 # Allegro MicroSystems, Inc. (ALGM)
@@ -41,28 +42,27 @@ wiki_state_hash: a39350b7cf4d287f7980b782258b5341e4c3ead0b685ab03610c12d5672d29e
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 42.67 / 71.33 |
+| Net Score / Quant Composite | 59.86 / 79.93 |
 | Market Cap | $6.40B (Sweet Spot $2B-$80B: Yes) |
 | Price | 34.30 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.661 / 0.274 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.848 / 0.261 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6567 / 1.0876 / 0.604 |
-| Primary 0.45d Spread / OI / DTE | 20.22% / 386 / 28 |
-| 25d Skew Norm / 5d Delta | 0.1040 / N/A |
-| 25d Call Wing (Spread / OI) | 48.28% / 992.0 |
-| 25d Put Wing (Spread / OI) | 88.89% / 156.0 |
-| Risk Note |  | convexity_gate: spread 20.2% |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7773 / 1.0878 / 0.715 |
+| Primary 0.45d Spread / OI / DTE | 9.76% / 5214 / 60 |
+| 25d Skew Norm / 5d Delta | -0.0380 / -0.0712 |
+| 25d Call Wing (Spread / OI) | 60.87% / 42.0 |
+| 25d Put Wing (Spread / OI) | 36.62% / 241.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.69%)
 
 ## Adversarial Red Team

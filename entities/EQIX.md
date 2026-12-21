@@ -3,14 +3,14 @@ ticker: EQIX
 name: "Equinix, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -58.08
-quant_composite_score: 20.96
+net_score: -46.5
+quant_composite_score: 26.75
 market_cap: 104364354573.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -28,9 +28,10 @@ tags:
 - etf/dtcr
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: c2664013462e3ae902228a40aa15c56a2fc63cda0a6e5ea313b34b8633eef81f
+wiki_state_hash: e440cc9f926a2a89d6ee384c01fcdc02dad4ebbf82623fa8254e5dbb1ed4cb73
 ---
 
 # Equinix, Inc. (EQIX)
@@ -41,28 +42,27 @@ wiki_state_hash: c2664013462e3ae902228a40aa15c56a2fc63cda0a6e5ea313b34b8633eef81
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -58.08 / 20.96 |
+| Net Score / Quant Composite | -46.50 / 26.75 |
 | Market Cap | $104.36B (Sweet Spot $2B-$80B: No) |
 | Price | 1054.31 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.302 / 0.866 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.397 / 0.825 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.2834 / 0.3519 / 0.805 |
-| Primary 0.45d Spread / OI / DTE | 22.89% / 120 / 28 |
-| 25d Skew Norm / 5d Delta | 0.0579 / 0.0010 |
-| 25d Call Wing (Spread / OI) | 66.11% / 56.0 |
-| 25d Put Wing (Spread / OI) | 44.21% / 141.0 |
-| Risk Note |  | convexity_gate: spread 22.9% |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.3104 / 0.3451 / 0.899 |
+| Primary 0.45d Spread / OI / DTE | 11.99% / 234 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0892 / -0.0522 |
+| 25d Call Wing (Spread / OI) | 40.46% / 52.0 |
+| 25d Put Wing (Spread / OI) | 27.71% / 23.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 53, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: DTCR (14.11%)
 
 <!-- STAGE5_START -->

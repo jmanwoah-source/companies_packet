@@ -3,14 +3,14 @@ ticker: UMC
 name: "United Microelectronics Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -86.91
-quant_composite_score: 6.55
+net_score: -80.03
+quant_composite_score: 9.99
 market_cap: 33374508836.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -28,9 +28,8 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/thin_risk
-wiki_state_hash: 891ecadd979ea024b113986765f3470ad3dbc4af4e5662b18b5282b2b78ce8a6
+- gate/note_low_liq
+wiki_state_hash: 769200d2a69da449780717ebea31c50bf0b5ed639b74c2daf47c5dad591b2b06
 ---
 
 # United Microelectronics Corporation (UMC)
@@ -41,27 +40,28 @@ wiki_state_hash: 891ecadd979ea024b113986765f3470ad3dbc4af4e5662b18b5282b2b78ce8a
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -86.91 / 6.55 |
+| Net Score / Quant Composite | -80.03 / 9.99 |
 | Market Cap | $33.37B (Sweet Spot $2B-$80B: Yes) |
 | Price | 13.38 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.081 / 1.211 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.170 / 1.104 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5161 / 1.0086 / 0.512 |
-| Primary 0.45d Spread / OI / DTE | 18.18% / 29854 / 28 |
-| 25d Skew Norm / 5d Delta | 0.1920 / N/A |
-| 25d Call Wing (Spread / OI) | 80.00% / 11733.0 |
-| 25d Put Wing (Spread / OI) | 33.33% / 1024.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5370 / 1.0010 / 0.536 |
+| Primary 0.45d Spread / OI / DTE | 23.53% / 4 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1490 / -0.0714 |
+| 25d Call Wing (Spread / OI) | 85.71% / 5.0 |
+| 25d Put Wing (Spread / OI) | 62.07% / 16.0 |
+| Risk Note |  | convexity_gate: spread 23.5%; OI 4 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 39, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 37, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

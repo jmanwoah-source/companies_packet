@@ -3,8 +3,8 @@ ticker: AEVA
 name: "Aeva Technologies, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -86.66
-quant_composite_score: 6.67
+net_score: -86.42
+quant_composite_score: 6.79
 market_cap: 737405691.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 57e7b286d3e519d0a977041be80dfaf89be720e6a7ec3a39fdc82a14e73fba51
+wiki_state_hash: ca072d57a4bd5c9dde1110716cb7751a71f5cd22acb99b9a729ae9c9fa801312
 ---
 
 # Aeva Technologies, Inc. (AEVA)
@@ -31,24 +31,24 @@ wiki_state_hash: 57e7b286d3e519d0a977041be80dfaf89be720e6a7ec3a39fdc82a14e73fba5
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -86.66 / 6.67 |
+| Net Score / Quant Composite | -86.42 / 6.79 |
 | Market Cap | $737.4M (Sweet Spot $2B-$80B: No) |
 | Price | 10.55 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.099 / 1.221 |
+| Bull / Bear Edge | 0.115 / 1.228 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8467 / 1.4122 / 0.600 |
-| Primary 0.45d Spread / OI / DTE | 90.91% / 5105 / 28 |
-| 25d Skew Norm / 5d Delta | -0.0273 / N/A |
-| 25d Call Wing (Spread / OI) | 40.00% / 848.0 |
-| 25d Put Wing (Spread / OI) | 75.00% / 151.0 |
-| Risk Note |  | convexity_gate: spread 90.9% |
+| IV 45d / RV 20d / Vol Ratio | 1.0190 / 1.4262 / 0.715 |
+| Primary 0.45d Spread / OI / DTE | 80.00% / 0 / 60 |
+| 25d Skew Norm / 5d Delta | -0.1557 / 0.1451 |
+| 25d Call Wing (Spread / OI) | 136.00% / 0.0 |
+| 25d Put Wing (Spread / OI) | 42.42% / 1.0 |
+| Risk Note |  | convexity_gate: spread 80.0%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

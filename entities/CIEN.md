@@ -3,14 +3,14 @@ ticker: CIEN
 name: "Ciena Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -17.1
-quant_composite_score: 41.45
+net_score: -26.72
+quant_composite_score: 36.64
 market_cap: 41577021007.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -28,12 +28,13 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 15bee2fe37376f04d5bc3d928f61f78c9e5a0dd78120c4e330cf6a7eb94858ab
+wiki_state_hash: 2f3c359e4eab3c389527ebd88e7020385d199fda9d853f42b564ae5e3114f393
 ---
 
 # Ciena Corporation (CIEN)
@@ -44,28 +45,27 @@ wiki_state_hash: 15bee2fe37376f04d5bc3d928f61f78c9e5a0dd78120c4e330cf6a7eb94858a
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -17.10 / 41.45 |
+| Net Score / Quant Composite | -26.72 / 36.64 |
 | Market Cap | $41.58B (Sweet Spot $2B-$80B: Yes) |
 | Price | 293.31 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.503 / 0.650 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.494 / 0.727 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6791 / 1.1179 / 0.608 |
-| Primary 0.45d Spread / OI / DTE | 47.57% / 5 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0057 / N/A |
-| 25d Call Wing (Spread / OI) | 87.76% / 0.0 |
-| 25d Put Wing (Spread / OI) | 75.52% / 5.0 |
-| Risk Note |  | convexity_gate: spread 47.6%; OI 5 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6492 / 1.1181 / 0.581 |
+| Primary 0.45d Spread / OI / DTE | 15.01% / 169 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1614 / 0.0637 |
+| 25d Call Wing (Spread / OI) | 48.42% / 259.0 |
+| 25d Put Wing (Spread / OI) | 15.24% / 129.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: -9, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-10 (days: -11, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

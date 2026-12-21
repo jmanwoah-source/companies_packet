@@ -3,14 +3,14 @@ ticker: LUNR
 name: "Intuitive Machines, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -80.06
-quant_composite_score: 9.97
+net_score: -71.75
+quant_composite_score: 14.12
 market_cap: 2413780371.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -29,10 +29,11 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 109d2c3334d5af0e9a4e1a46e44333e41bcf659a7c4723f05a2849a85c24d4a1
+wiki_state_hash: 5fbe0d23413454dba21408569f9f681c89161ef4dc2b1892ffab50d02e4f05c0
 ---
 
 # Intuitive Machines, Inc. (LUNR)
@@ -43,24 +44,23 @@ wiki_state_hash: 109d2c3334d5af0e9a4e1a46e44333e41bcf659a7c4723f05a2849a85c24d4a
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -80.06 / 9.97 |
+| Net Score / Quant Composite | -71.75 / 14.12 |
 | Market Cap | $2.41B (Sweet Spot $2B-$80B: Yes) |
 | Price | 10.82 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.143 / 1.078 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.259 / 1.026 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8123 / 0.9870 / 0.823 |
-| Primary 0.45d Spread / OI / DTE | 197.42% / 10 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0580 / N/A |
-| 25d Call Wing (Spread / OI) | 130.23% / 4.0 |
-| 25d Put Wing (Spread / OI) | 163.64% / 53.0 |
-| Risk Note |  | convexity_gate: spread 197.4%; OI 10 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9496 / 1.1092 / 0.856 |
+| Primary 0.45d Spread / OI / DTE | 12.01% / 171 / 60 |
+| 25d Skew Norm / 5d Delta | -0.0639 / -0.1886 |
+| 25d Call Wing (Spread / OI) | 22.68% / 3.0 |
+| 25d Put Wing (Spread / OI) | 105.26% / 158.0 |
 
 ## Catalyst & Constituent ETFs
 

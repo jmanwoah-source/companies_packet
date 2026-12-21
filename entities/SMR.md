@@ -3,15 +3,15 @@ ticker: SMR
 name: "NuScale Power Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -0.49
-quant_composite_score: 49.75
+net_score: 5.51
+quant_composite_score: 52.75
 market_cap: 921369828.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,8 +28,8 @@ tags:
 - etf/ura
 - mcap/small
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: 3916cabcd14ffd9f6082ac66ea20aabff967046de38d58ba2b79145110d19cf7
+- gate/note_convexity
+wiki_state_hash: 9df7efc5bf3d15c6247910eed4c6eee1b87602ef88dc93471dc9eb7980612d69
 ---
 
 # NuScale Power Corporation (SMR)
@@ -40,24 +40,24 @@ wiki_state_hash: 3916cabcd14ffd9f6082ac66ea20aabff967046de38d58ba2b79145110d19cf
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -0.49 / 49.75 |
+| Net Score / Quant Composite | 5.51 / 52.75 |
 | Market Cap | $921.4M (Sweet Spot $2B-$80B: No) |
 | Price | 3.09 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.478 / 0.483 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / OK |
+| Bull / Bear Edge | 0.506 / 0.459 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.9823 / 0.8824 / 1.113 |
-| Primary 0.45d Spread / OI / DTE | 37.04% / 56 / 42 |
-| 25d Skew Norm / 5d Delta | -0.0797 / N/A |
-| 25d Call Wing (Spread / OI) | 16.22% / 68.0 |
-| 25d Put Wing (Spread / OI) | 89.66% / 99.0 |
-| Risk Note |  | convexity_gate: spread 37.0%; OI 56 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 60 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 18.18% / 3663.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 

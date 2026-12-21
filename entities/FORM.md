@@ -3,13 +3,13 @@ ticker: FORM
 name: "FormFactor, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 65.16
-quant_composite_score: 82.58
+net_score: 63.74
+quant_composite_score: 81.87
 market_cap: 6601541020.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 949345cecf72351a1d28317f2395171aeb75b338e6982f3a2de5079ba2993a3d
+wiki_state_hash: 38de7c94e4efa3d4f763f7d1a09d082055809569ab32c06a3d83db21395375fa
 ---
 
 # FormFactor, Inc. (FORM)
@@ -42,28 +42,28 @@ wiki_state_hash: 949345cecf72351a1d28317f2395171aeb75b338e6982f3a2de5079ba2993a3
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 65.16 / 82.58 |
+| Net Score / Quant Composite | 63.74 / 81.87 |
 | Market Cap | $6.60B (Sweet Spot $2B-$80B: Yes) |
 | Price | 84.20 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.767 / 0.105 |
+| Bull / Bear Edge | 0.855 / 0.214 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6927 / 1.0162 / 0.682 |
-| Primary 0.45d Spread / OI / DTE | 25.88% / 221 / 28 |
-| 25d Skew Norm / 5d Delta | 0.1331 / N/A |
-| 25d Call Wing (Spread / OI) | 53.97% / 311.0 |
-| 25d Put Wing (Spread / OI) | 36.52% / 228.0 |
-| Risk Note |  | convexity_gate: spread 25.9% |
+| IV 45d / RV 20d / Vol Ratio | 0.7376 / 1.0152 / 0.727 |
+| Primary 0.45d Spread / OI / DTE | 50.75% / 0 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1819 / 0.1202 |
+| 25d Call Wing (Spread / OI) | 43.20% / 0.0 |
+| 25d Put Wing (Spread / OI) | 39.29% / 8.0 |
+| Risk Note |  | convexity_gate: spread 50.7%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

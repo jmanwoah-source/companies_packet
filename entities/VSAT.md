@@ -3,12 +3,12 @@ ticker: VSAT
 name: "Viasat, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -85.0
-quant_composite_score: 7.5
+net_score: -79.57
+quant_composite_score: 10.22
 market_cap: 8941538555.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -33,7 +33,7 @@ tags:
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 1249d5b870eec19dca16850647f44c96930aa1063e0c4caedb2ba2e939bb6932
+wiki_state_hash: a3cd88622c87de9f1569c12b19e297545c83f677e76aa107691c328b27527b47
 ---
 
 # Viasat, Inc. (VSAT)
@@ -44,28 +44,28 @@ wiki_state_hash: 1249d5b870eec19dca16850647f44c96930aa1063e0c4caedb2ba2e939bb693
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -85.00 / 7.50 |
+| Net Score / Quant Composite | -79.57 / 10.22 |
 | Market Cap | $8.94B (Sweet Spot $2B-$80B: Yes) |
 | Price | 64.24 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.108 / 1.176 |
+| Bull / Bear Edge | 0.102 / 1.026 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7349 / 0.8428 / 0.872 |
-| Primary 0.45d Spread / OI / DTE | 30.30% / 691 / 28 |
-| 25d Skew Norm / 5d Delta | 0.0352 / N/A |
-| 25d Call Wing (Spread / OI) | 34.29% / 564.0 |
-| 25d Put Wing (Spread / OI) | 62.30% / 1087.0 |
-| Risk Note |  | convexity_gate: spread 30.3% |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.7625 / 0.8141 / 0.937 |
+| Primary 0.45d Spread / OI / DTE | 24.14% / 62 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0201 / 0.0829 |
+| 25d Call Wing (Spread / OI) | 52.17% / 278.0 |
+| 25d Put Wing (Spread / OI) | 34.97% / 32.0 |
+| Risk Note |  | convexity_gate: spread 24.1%; OI 62 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

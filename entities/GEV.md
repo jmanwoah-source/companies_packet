@@ -3,14 +3,14 @@ ticker: GEV
 name: "GE Vernova Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -18.36
-quant_composite_score: 40.82
+net_score: -7.49
+quant_composite_score: 46.26
 market_cap: 216415849786.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -28,10 +28,10 @@ tags:
 - etf/grid
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
+- gate/approved
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: c82dadebae6f00c852dcedff6601bb2953c0ee12d8af87dd8377889501709af4
+wiki_state_hash: ffbc75dbbfd5ca0bc75a030bc5ad16204abe1c06f449371136cc2179969bf3c9
 ---
 
 # GE Vernova Inc. (GEV)
@@ -42,28 +42,27 @@ wiki_state_hash: c82dadebae6f00c852dcedff6601bb2953c0ee12d8af87dd8377889501709af
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -18.36 / 40.82 |
+| Net Score / Quant Composite | -7.49 / 46.26 |
 | Market Cap | $216.42B (Sweet Spot $2B-$80B: No) |
 | Price | 817.66 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.476 / 0.634 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.540 / 0.604 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5100 / 0.7803 / 0.654 |
-| Primary 0.45d Spread / OI / DTE | 13.75% / 13 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1014 / N/A |
-| 25d Call Wing (Spread / OI) | 41.76% / 0.0 |
-| 25d Put Wing (Spread / OI) | 22.31% / 1.0 |
-| Risk Note |  | convexity_gate: OI 13 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.4793 / 0.7767 / 0.617 |
+| Primary 0.45d Spread / OI / DTE | 11.52% / 373 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1081 / 0.0163 |
+| 25d Call Wing (Spread / OI) | 33.83% / 70.0 |
+| 25d Put Wing (Spread / OI) | 8.96% / 309.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 39, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 37, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.97%)
 
 <!-- STAGE5_START -->

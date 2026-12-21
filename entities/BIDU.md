@@ -3,13 +3,13 @@ ticker: BIDU
 name: "Baidu, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 25.93
-quant_composite_score: 62.96
+net_score: 45.07
+quant_composite_score: 72.53
 market_cap: 21115228008.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: c4bf393851f70cdca33c4d829c6a3baa12a7fcec1db37fed2c77298b36501fd5
+wiki_state_hash: 63ca3bc0b841b42fc8d3b14c68dc723b215557a7dd3237c47a71769511fb614a
 ---
 
 # Baidu, Inc. (BIDU)
@@ -43,24 +43,24 @@ wiki_state_hash: c4bf393851f70cdca33c4d829c6a3baa12a7fcec1db37fed2c77298b36501fd
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 25.93 / 62.96 |
+| Net Score / Quant Composite | 45.07 / 72.53 |
 | Market Cap | $21.12B (Sweet Spot $2B-$80B: Yes) |
 | Price | 62.15 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.646 / 0.421 |
+| Bull / Bear Edge | 0.765 / 0.352 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4120 / 0.5379 / 0.766 |
-| Primary 0.45d Spread / OI / DTE | 44.17% / 1 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1850 / N/A |
-| 25d Call Wing (Spread / OI) | 100.92% / 0.0 |
-| 25d Put Wing (Spread / OI) | 67.08% / 143.0 |
-| Risk Note |  | convexity_gate: spread 44.2%; OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4346 / 0.5214 / 0.834 |
+| Primary 0.45d Spread / OI / DTE | 43.14% / 666 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1473 / 0.0165 |
+| 25d Call Wing (Spread / OI) | 80.00% / 376.0 |
+| 25d Put Wing (Spread / OI) | 64.43% / 455.0 |
+| Risk Note |  | convexity_gate: spread 43.1% |
 
 ## Catalyst & Constituent ETFs
 

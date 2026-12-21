@@ -3,13 +3,13 @@ ticker: KRMN
 name: "Karman Holdings Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -44.22
-quant_composite_score: 27.89
+net_score: -16.11
+quant_composite_score: 41.95
 market_cap: 5094595428.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 65b830d72763f593296abcccc13b3293896d5c71456ea303520d8d5fa29016a8
+wiki_state_hash: 5c7fe9912a5b16910eb0c73478ff73575ad0877085ce75467878403990a4146c
 ---
 
 # Karman Holdings Inc. (KRMN)
@@ -43,24 +43,24 @@ wiki_state_hash: 65b830d72763f593296abcccc13b3293896d5c71456ea303520d8d5fa29016a
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -44.22 / 27.89 |
+| Net Score / Quant Composite | -16.11 / 41.95 |
 | Market Cap | $5.09B (Sweet Spot $2B-$80B: Yes) |
 | Price | 38.44 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.376 / 0.780 |
+| Bull / Bear Edge | 0.556 / 0.694 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6950 / 0.8474 / 0.820 |
-| Primary 0.45d Spread / OI / DTE | 36.56% / 415 / 28 |
-| 25d Skew Norm / 5d Delta | 0.1750 / N/A |
-| 25d Call Wing (Spread / OI) | 40.00% / 1064.0 |
-| 25d Put Wing (Spread / OI) | 45.33% / 72.0 |
-| Risk Note |  | convexity_gate: spread 36.6% |
+| IV 45d / RV 20d / Vol Ratio | 0.6876 / 0.8664 / 0.794 |
+| Primary 0.45d Spread / OI / DTE | 38.81% / 0 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0445 / -0.0466 |
+| 25d Call Wing (Spread / OI) | 37.04% / 0.0 |
+| 25d Put Wing (Spread / OI) | 24.39% / 0.0 |
+| Risk Note |  | convexity_gate: spread 38.8%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

@@ -2,15 +2,15 @@
 ticker: XPEV
 name: "XPeng Inc."
 pillar: PHYSICAL_AI_ROBOTICS
-tier: WATCHLIST
-net_score: -86.01
-quant_composite_score: 6.99
+tier: NEUTRAL
+net_score: -81.71
+quant_composite_score: 9.15
 market_cap: 8887319115.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
@@ -28,11 +28,12 @@ tags:
 - etf/robo
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/watchlist
-- gate/note_low_liq
+- tier/neutral
+- gate/approved
+- liquidity/tight
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 9ba2b7ca50c31d54c3e04071c0f847542701ffab6424cfd79f0bc6556009bf2b
+wiki_state_hash: 2129abc359b41f0cc8c00ac345a7651f74989fdee3f1ae61f99e8d3cae96bcf7
 ---
 
 # XPeng Inc. (XPEV)
@@ -42,25 +43,24 @@ wiki_state_hash: 9ba2b7ca50c31d54c3e04071c0f847542701ffab6424cfd79f0bc6556009bf2
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -86.01 / 6.99 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -81.71 / 9.15 |
 | Market Cap | $8.89B (Sweet Spot $2B-$80B: Yes) |
 | Price | 9.36 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.094 / 1.194 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.161 / 1.137 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5457 / 0.7915 / 0.690 |
-| Primary 0.45d Spread / OI / DTE | 31.11% / 5 / 42 |
-| 25d Skew Norm / 5d Delta | -0.0031 / N/A |
-| 25d Call Wing (Spread / OI) | 48.89% / 54.0 |
-| 25d Put Wing (Spread / OI) | 64.62% / 0.0 |
-| Risk Note |  | convexity_gate: spread 31.1%; OI 5 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5500 / 0.8120 / 0.677 |
+| Primary 0.45d Spread / OI / DTE | 5.31% / 158 / 60 |
+| 25d Skew Norm / 5d Delta | -0.0867 / -0.0305 |
+| 25d Call Wing (Spread / OI) | 26.09% / 16.0 |
+| 25d Put Wing (Spread / OI) | 33.33% / 20.0 |
 
 ## Catalyst & Constituent ETFs
 

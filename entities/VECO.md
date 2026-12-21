@@ -3,13 +3,13 @@ ticker: VECO
 name: "Veeco Instruments Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -89.35
-quant_composite_score: 5.32
+net_score: -91.07
+quant_composite_score: 4.47
 market_cap: 2419316012.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -29,7 +29,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 77de288272dd5a1f723962aa5612fe4018a0595e30f31f4de5de208f605457af
+wiki_state_hash: d07eeee2055a4861215236f4b8e2805d9df94c6b55691f6fe580eeb7f681ddaa
 ---
 
 # Veeco Instruments Inc. (VECO)
@@ -40,24 +40,24 @@ wiki_state_hash: 77de288272dd5a1f723962aa5612fe4018a0595e30f31f4de5de208f605457a
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -89.35 / 5.32 |
+| Net Score / Quant Composite | -91.07 / 4.47 |
 | Market Cap | $2.42B (Sweet Spot $2B-$80B: Yes) |
 | Price | 39.57 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.040 / 1.263 |
+| Bull / Bear Edge | 0.017 / 1.319 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6206 / 0.7788 / 0.797 |
-| Primary 0.45d Spread / OI / DTE | 144.19% / 2 / 28 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 103.03% / 7.0 |
-| Risk Note |  | convexity_gate: spread 144.2%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6696 / 0.7861 / 0.852 |
+| Primary 0.45d Spread / OI / DTE | 100.85% / 0 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1728 / 0.1064 |
+| 25d Call Wing (Spread / OI) | 173.33% / 0.0 |
+| 25d Put Wing (Spread / OI) | 150.56% / 0.0 |
+| Risk Note |  | convexity_gate: spread 100.9%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

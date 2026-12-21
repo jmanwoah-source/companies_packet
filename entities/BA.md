@@ -3,15 +3,15 @@ ticker: BA
 name: "The Boeing Company"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -79.45
-quant_composite_score: 10.27
+net_score: -78.69
+quant_composite_score: 10.66
 market_cap: 123891623620.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
@@ -27,12 +27,12 @@ tags:
 - pillar/defense
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
+- gate/approved
+- liquidity/normal
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 2cb12e842358163c2fe565b8d6ec7526467c57f384e38e6753f49c74ed0f4fd7
+wiki_state_hash: 37f91a463d9fc4d1e535fefbff6669fec743a76861d0be9ab6cfb7f728aad2e6
 ---
 
 # The Boeing Company (BA)
@@ -43,28 +43,27 @@ wiki_state_hash: 2cb12e842358163c2fe565b8d6ec7526467c57f384e38e6753f49c74ed0f4fd
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -79.45 / 10.27 |
+| Net Score / Quant Composite | -78.69 / 10.66 |
 | Market Cap | $123.89B (Sweet Spot $2B-$80B: No) |
 | Price | 156.34 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.099 / 1.020 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.068 / 0.971 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3832 / 0.3495 / 1.097 |
-| Primary 0.45d Spread / OI / DTE | 13.24% / 94 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0527 / -0.0233 |
-| 25d Call Wing (Spread / OI) | 10.53% / 45.0 |
-| 25d Put Wing (Spread / OI) | 17.91% / 144.0 |
-| Risk Note |  | convexity_gate: OI 94 < 100 |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3663 / 0.3625 / 1.011 |
+| Primary 0.45d Spread / OI / DTE | 10.21% / 3933 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0789 / -0.0196 |
+| 25d Call Wing (Spread / OI) | 7.63% / 4843.0 |
+| 25d Put Wing (Spread / OI) | 6.35% / 23653.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 38, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-26 (days: 36, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

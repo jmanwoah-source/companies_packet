@@ -3,14 +3,14 @@ ticker: LEU
 name: "Centrus Energy Corp."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -68.53
-quant_composite_score: 15.74
+net_score: -61.91
+quant_composite_score: 19.05
 market_cap: 1585767248.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -28,10 +28,10 @@ tags:
 - etf/ura
 - mcap/small
 - tier/neutral
-- gate/approved
-- liquidity/normal
+- gate/note_convexity
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: bbbe6468a762051e0bdd4b551faba4d4312e5e4989a5f6c5bac4b0e60451e26e
+wiki_state_hash: 5d2b75bd41a84d05b165e98fd1ff7f82c406eb3b7bec2312969db22ce8143015
 ---
 
 # Centrus Energy Corp. (LEU)
@@ -42,27 +42,28 @@ wiki_state_hash: bbbe6468a762051e0bdd4b551faba4d4312e5e4989a5f6c5bac4b0e60451e26
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -68.53 / 15.74 |
+| Net Score / Quant Composite | -61.91 / 19.05 |
 | Market Cap | $1.59B (Sweet Spot $2B-$80B: No) |
 | Price | 79.69 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.238 / 0.951 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.225 / 0.840 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7471 / 0.8475 / 0.881 |
-| Primary 0.45d Spread / OI / DTE | 10.99% / 173 / 28 |
-| 25d Skew Norm / 5d Delta | 0.0819 / N/A |
-| 25d Call Wing (Spread / OI) | 17.72% / 425.0 |
-| 25d Put Wing (Spread / OI) | 25.45% / 315.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.8534 / 0.8957 / 0.953 |
+| Primary 0.45d Spread / OI / DTE | 13.51% / 2 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0792 / 0.0372 |
+| 25d Call Wing (Spread / OI) | 23.38% / 11.0 |
+| 25d Put Wing (Spread / OI) | 36.56% / 0.0 |
+| Risk Note |  | convexity_gate: OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 53, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: URA (1.92%)
 
 <!-- STAGE5_START -->

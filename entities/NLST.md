@@ -3,15 +3,15 @@ ticker: NLST
 name: "Netlist, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -8.01
-quant_composite_score: 45.99
+net_score: 1.87
+quant_composite_score: 50.93
 market_cap: 2107065828.0
 execution_sweet_spot: true
-options_gate: "UNSCANNED"
-conv_flag: null
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: null
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -20,8 +20,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/unscanned
-wiki_state_hash: cd637a0071d70a193e42e911b7443b5584e1869e194bc84d99990b2c5641e300
+- gate/note_convexity
+wiki_state_hash: 84d20c24977dc98a3e16ef3e0de44a6ac8711cfa7c8a7cd447f91c058b4f811d
 ---
 
 # Netlist, Inc. (NLST)
@@ -32,23 +32,24 @@ wiki_state_hash: cd637a0071d70a193e42e911b7443b5584e1869e194bc84d99990b2c5641e30
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -8.01 / 45.99 |
+| Net Score / Quant Composite | 1.87 / 50.93 |
 | Market Cap | $2.11B (Sweet Spot $2B-$80B: Yes) |
 | Price | 5.43 |
-| Options Gate / Structure | UNSCANNED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / N/A |
-| Bull / Bear Edge | 0.408 / 0.476 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.470 / 0.454 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | N/A / N/A |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 33.33% / 1016.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 

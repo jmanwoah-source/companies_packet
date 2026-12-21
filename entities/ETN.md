@@ -3,14 +3,14 @@ ticker: ETN
 name: "Eaton Corporation plc"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -76.26
-quant_composite_score: 11.87
+net_score: -69.24
+quant_composite_score: 15.38
 market_cap: 130279590000.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -29,12 +29,12 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/note_convexity
-- liquidity/thin_risk
+- liquidity/normal
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: a0078e1517c9297bec506c59c7c5f711f1cb245e7c32e6a9e717cbbb11c99574
+wiki_state_hash: 9de13b0060b8436985a8a1fc7a0e5760b97ec764745255b6d9d4f9a67219a329
 ---
 
 # Eaton Corporation plc (ETN)
@@ -45,28 +45,28 @@ wiki_state_hash: a0078e1517c9297bec506c59c7c5f711f1cb245e7c32e6a9e717cbbb11c9957
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -76.26 / 11.87 |
+| Net Score / Quant Composite | -69.24 / 15.38 |
 | Market Cap | $130.28B (Sweet Spot $2B-$80B: No) |
 | Price | 335.34 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.179 / 1.031 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.257 / 0.981 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3979 / 0.6170 / 0.645 |
-| Primary 0.45d Spread / OI / DTE | 16.78% / 0 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0716 / -0.0008 |
-| 25d Call Wing (Spread / OI) | 41.32% / 44.0 |
-| 25d Put Wing (Spread / OI) | 14.57% / 9.0 |
-| Risk Note |  | convexity_gate: OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4125 / 0.6126 / 0.673 |
+| Primary 0.45d Spread / OI / DTE | 10.83% / 13 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1185 / -0.0866 |
+| 25d Call Wing (Spread / OI) | 13.66% / 3.0 |
+| 25d Put Wing (Spread / OI) | 15.03% / 44.0 |
+| Risk Note |  | convexity_gate: OI 13 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (7.41%)
 
 <!-- STAGE5_START -->

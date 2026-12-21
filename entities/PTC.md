@@ -3,15 +3,15 @@ ticker: PTC
 name: "PTC Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -15.33
-quant_composite_score: 42.33
+net_score: -6.02
+quant_composite_score: 46.99
 market_cap: 21358131887.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 3d7292bbe4251c5da9193a13d2c89e871f67b3c6a267e67e98af351618a16d01
+wiki_state_hash: e8238d86f72a3b439939776f2e5d6f626e4f4c50b202542a0c80a41177d2d04f
 ---
 
 # PTC Inc. (PTC)
@@ -43,12 +43,12 @@ wiki_state_hash: 3d7292bbe4251c5da9193a13d2c89e871f67b3c6a267e67e98af351618a16d0
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -15.33 / 42.33 |
+| Net Score / Quant Composite | -6.02 / 46.99 |
 | Market Cap | $21.36B (Sweet Spot $2B-$80B: Yes) |
 | Price | 195.90 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.407 / 0.538 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.461 / 0.512 |
 
 ## 45-DTE Options Surface
 
@@ -59,12 +59,12 @@ wiki_state_hash: 3d7292bbe4251c5da9193a13d2c89e871f67b3c6a267e67e98af351618a16d0
 | Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 165.22% / 228.0 |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: empty option chain |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.99%)
 
 <!-- STAGE5_START -->

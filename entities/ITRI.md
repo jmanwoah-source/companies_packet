@@ -3,8 +3,8 @@ ticker: ITRI
 name: "Itron, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -23.31
-quant_composite_score: 38.35
+net_score: -13.02
+quant_composite_score: 43.49
 market_cap: 4464111512.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 011b6d01f4fa95134f3d834d3188df6d66818cc3f9181f7bdd3a2344ee84db7a
+wiki_state_hash: 4d7733f043feab066cab13f95e8580a5a79a0ae5cdc14aeb46891ed1cae3a00e
 ---
 
 # Itron, Inc. (ITRI)
@@ -42,28 +42,28 @@ wiki_state_hash: 011b6d01f4fa95134f3d834d3188df6d66818cc3f9181f7bdd3a2344ee84db7
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -23.31 / 38.35 |
+| Net Score / Quant Composite | -13.02 / 43.49 |
 | Market Cap | $4.46B (Sweet Spot $2B-$80B: Yes) |
 | Price | 101.78 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.396 / 0.598 |
+| Bull / Bear Edge | 0.458 / 0.569 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3212 / 0.3376 / 0.952 |
-| Primary 0.45d Spread / OI / DTE | 145.26% / 38 / 28 |
-| 25d Skew Norm / 5d Delta | -0.5585 / N/A |
-| 25d Call Wing (Spread / OI) | 180.95% / 116.0 |
-| 25d Put Wing (Spread / OI) | 128.21% / 115.0 |
-| Risk Note |  | convexity_gate: spread 145.3%; OI 38 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3505 / 0.3393 / 1.033 |
+| Primary 0.45d Spread / OI / DTE | 91.33% / 2 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1267 / -0.1316 |
+| 25d Call Wing (Spread / OI) | 167.57% / 22.0 |
+| 25d Put Wing (Spread / OI) | 134.88% / 30.0 |
+| Risk Note |  | convexity_gate: spread 91.3%; OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.47%)
 
 <!-- STAGE5_START -->

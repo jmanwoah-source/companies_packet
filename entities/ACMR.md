@@ -3,8 +3,8 @@ ticker: ACMR
 name: "ACM Research, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 1.21
-quant_composite_score: 50.61
+net_score: 17.54
+quant_composite_score: 58.77
 market_cap: 2700253606.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 87d05cbd3f22773c135776d28becbca6785e722186bc9be19bcba0a445317f2d
+wiki_state_hash: f9de7c7b875f9eb139e6b14d44ce36e13c430d930455359f21bf2c43b817b103
 ---
 
 # ACM Research, Inc. (ACMR)
@@ -41,24 +41,24 @@ wiki_state_hash: 87d05cbd3f22773c135776d28becbca6785e722186bc9be19bcba0a445317f2
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 1.21 / 50.61 |
+| Net Score / Quant Composite | 17.54 / 58.77 |
 | Market Cap | $2.70B (Sweet Spot $2B-$80B: Yes) |
 | Price | 41.53 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.515 / 0.505 |
+| Bull / Bear Edge | 0.633 / 0.482 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7418 / 1.0802 / 0.687 |
-| Primary 0.45d Spread / OI / DTE | 29.46% / 0 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1076 / N/A |
-| 25d Call Wing (Spread / OI) | 58.82% / 0.0 |
-| 25d Put Wing (Spread / OI) | 36.84% / 0.0 |
-| Risk Note |  | convexity_gate: spread 29.5%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7259 / 1.0709 / 0.678 |
+| Primary 0.45d Spread / OI / DTE | 25.35% / 7 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0445 / 0.0004 |
+| 25d Call Wing (Spread / OI) | 22.86% / 131.0 |
+| 25d Put Wing (Spread / OI) | 30.99% / 176.0 |
+| Risk Note |  | convexity_gate: spread 25.4%; OI 7 < 100 |
 
 ## Catalyst & Constituent ETFs
 

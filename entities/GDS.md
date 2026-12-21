@@ -3,12 +3,12 @@ ticker: GDS
 name: "GDS Holdings Limited"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -87.75
-quant_composite_score: 6.13
+net_score: -72.76
+quant_composite_score: 13.62
 market_cap: 2662726725.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: e41bee292eb31e0bb9dc54830202b4e8b393386e445a603bb00d1dc9cbaf0fff
+wiki_state_hash: 3d45a33d1882215df02353ea73d6549922dd783e389482cfea4a432f9863b24e
 ---
 
 # GDS Holdings Limited (GDS)
@@ -41,24 +41,24 @@ wiki_state_hash: e41bee292eb31e0bb9dc54830202b4e8b393386e445a603bb00d1dc9cbaf0ff
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -87.75 / 6.13 |
+| Net Score / Quant Composite | -72.76 / 13.62 |
 | Market Cap | $2.66B (Sweet Spot $2B-$80B: Yes) |
 | Price | 13.66 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.046 / 1.206 |
+| Bull / Bear Edge | 0.056 / 0.841 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7725 / 0.8986 / 0.860 |
-| Primary 0.45d Spread / OI / DTE | 34.15% / 132 / 28 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 25.00% / 1120.0 |
-| Risk Note |  | convexity_gate: spread 34.1% |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 1.0417 / 0.8937 / 1.166 |
+| Primary 0.45d Spread / OI / DTE | 129.41% / 0 / 60 |
+| 25d Skew Norm / 5d Delta | -0.0592 / 0.1192 |
+| 25d Call Wing (Spread / OI) | 184.00% / 0.0 |
+| 25d Put Wing (Spread / OI) | 25.00% / 0.0 |
+| Risk Note |  | convexity_gate: spread 129.4%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

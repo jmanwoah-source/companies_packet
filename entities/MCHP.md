@@ -3,13 +3,13 @@ ticker: MCHP
 name: "Microchip Technology Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -83.62
-quant_composite_score: 8.19
+net_score: -83.34
+quant_composite_score: 8.33
 market_cap: 35107866178.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -36,7 +36,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 1600d3361d3f845d9279c3ccbc8f82840a1c99e99ff9d818df93c90eba0220cf
+wiki_state_hash: 93a85a51c9eb042f8dabefd950da6906ed671305e34b741701a4bb2288ddbd99
 ---
 
 # Microchip Technology Incorporated (MCHP)
@@ -47,28 +47,28 @@ wiki_state_hash: 1600d3361d3f845d9279c3ccbc8f82840a1c99e99ff9d818df93c90eba0220c
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -83.62 / 8.19 |
+| Net Score / Quant Composite | -83.34 / 8.33 |
 | Market Cap | $35.11B (Sweet Spot $2B-$80B: Yes) |
 | Price | 64.51 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.120 / 1.147 |
+| Bull / Bear Edge | 0.139 / 1.158 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4987 / 0.8674 / 0.575 |
-| Primary 0.45d Spread / OI / DTE | 70.68% / 0 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1809 / N/A |
-| 25d Call Wing (Spread / OI) | 111.11% / 0.0 |
-| 25d Put Wing (Spread / OI) | 78.65% / 0.0 |
-| Risk Note |  | convexity_gate: spread 70.7%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4967 / 0.8634 / 0.575 |
+| Primary 0.45d Spread / OI / DTE | 58.68% / 573 / 60 |
+| 25d Skew Norm / 5d Delta | 0.2684 / 0.2406 |
+| 25d Call Wing (Spread / OI) | 74.63% / 25.0 |
+| 25d Put Wing (Spread / OI) | 92.86% / 78.0 |
+| Risk Note |  | convexity_gate: spread 58.7% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.43%), DTCR (1.69%), ROBO (1.30%), QTUM (0.97%), SMH (0.83%)
 
 ## Adversarial Red Team

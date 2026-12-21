@@ -3,14 +3,14 @@ ticker: GNRC
 name: "Generac Holdings Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -58.87
-quant_composite_score: 20.57
+net_score: -47.47
+quant_composite_score: 26.27
 market_cap: 13723790850.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -29,9 +29,10 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 4f2237b0d479426c0d3e59d6d85e274fb949972b1bb1a8aee144354116c85366
+wiki_state_hash: be208fee90012f965e02c3df21ffb9681631649040dbb7a28ddfe7237714e31c
 ---
 
 # Generac Holdings Inc. (GNRC)
@@ -42,28 +43,27 @@ wiki_state_hash: 4f2237b0d479426c0d3e59d6d85e274fb949972b1bb1a8aee144354116c8536
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -58.87 / 20.57 |
+| Net Score / Quant Composite | -47.47 / 26.27 |
 | Market Cap | $13.72B (Sweet Spot $2B-$80B: Yes) |
 | Price | 232.65 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.298 / 0.872 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.392 / 0.830 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5113 / 0.6892 / 0.742 |
-| Primary 0.45d Spread / OI / DTE | 27.83% / 0 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0763 / N/A |
-| 25d Call Wing (Spread / OI) | 37.74% / 0.0 |
-| 25d Put Wing (Spread / OI) | 41.22% / 8.0 |
-| Risk Note |  | convexity_gate: spread 27.8%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5793 / 0.6912 / 0.838 |
+| Primary 0.45d Spread / OI / DTE | 12.79% / 289 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0601 / -0.0510 |
+| 25d Call Wing (Spread / OI) | 21.14% / 728.0 |
+| 25d Put Wing (Spread / OI) | 18.99% / 301.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 53, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.06%)
 
 <!-- STAGE5_START -->

@@ -3,8 +3,8 @@ ticker: INFQ
 name: "Infleqtion Inc"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -71.78
-quant_composite_score: 14.11
+net_score: -70.65
+quant_composite_score: 14.67
 market_cap: 2362018106.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: 10339ce9b04c81eb5b9a3aead9ae2e841d8b8622de555c9d9c3962c8ae8fcc93
+wiki_state_hash: 75a7264756acfce279d59b6f590a83990bf52125dcc4c9fdb0dce7e82530cbe2
 ---
 
 # Infleqtion Inc (INFQ)
@@ -42,24 +42,24 @@ wiki_state_hash: 10339ce9b04c81eb5b9a3aead9ae2e841d8b8622de555c9d9c3962c8ae8fcc9
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -71.78 / 14.11 |
+| Net Score / Quant Composite | -70.65 / 14.67 |
 | Market Cap | $2.36B (Sweet Spot $2B-$80B: Yes) |
 | Price | 10.44 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.237 / 1.004 |
+| Bull / Bear Edge | 0.268 / 1.016 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8886 / 1.2038 / 0.738 |
-| Primary 0.45d Spread / OI / DTE | 40.00% / 7 / 42 |
-| 25d Skew Norm / 5d Delta | -0.0109 / N/A |
-| 25d Call Wing (Spread / OI) | 75.00% / 7.0 |
-| 25d Put Wing (Spread / OI) | 24.00% / 12.0 |
-| Risk Note |  | convexity_gate: spread 40.0%; OI 7 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.9260 / 1.1915 / 0.777 |
+| Primary 0.45d Spread / OI / DTE | 24.39% / 64 / 60 |
+| 25d Skew Norm / 5d Delta | -0.0077 / 0.0270 |
+| 25d Call Wing (Spread / OI) | 35.29% / 64.0 |
+| 25d Put Wing (Spread / OI) | 25.00% / 51.0 |
+| Risk Note |  | convexity_gate: spread 24.4%; OI 64 < 100 |
 
 ## Catalyst & Constituent ETFs
 

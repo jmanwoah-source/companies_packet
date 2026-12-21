@@ -3,14 +3,14 @@ ticker: OUST
 name: "Ouster, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -82.9
-quant_composite_score: 8.55
+net_score: -75.73
+quant_composite_score: 12.14
 market_cap: 2200864645.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
@@ -29,10 +29,11 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 926a2ae7e906b78c637e27c0f69e26818c7c1cf9235633165e1ee94748af6303
+wiki_state_hash: e46e85b1aca608a394d0e455a6b36d87a124648afe39ab879d2c797a2ea55aa7
 ---
 
 # Ouster, Inc. (OUST)
@@ -43,24 +44,23 @@ wiki_state_hash: 926a2ae7e906b78c637e27c0f69e26818c7c1cf9235633165e1ee94748af630
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -82.90 / 8.55 |
+| Net Score / Quant Composite | -75.73 / 12.14 |
 | Market Cap | $2.20B (Sweet Spot $2B-$80B: Yes) |
 | Price | 30.15 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.112 / 1.119 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.224 / 1.065 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7625 / 1.2854 / 0.593 |
-| Primary 0.45d Spread / OI / DTE | 45.83% / 0 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1015 / N/A |
-| 25d Call Wing (Spread / OI) | 109.09% / 3.0 |
-| 25d Put Wing (Spread / OI) | 60.00% / 2.0 |
-| Risk Note |  | convexity_gate: spread 45.8%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8358 / 1.2839 / 0.651 |
+| Primary 0.45d Spread / OI / DTE | 12.50% / 136 / 60 |
+| 25d Skew Norm / 5d Delta | -0.0431 / -0.2059 |
+| 25d Call Wing (Spread / OI) | 51.85% / 77.0 |
+| 25d Put Wing (Spread / OI) | 41.10% / 85.0 |
 
 ## Catalyst & Constituent ETFs
 

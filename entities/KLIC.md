@@ -3,13 +3,13 @@ ticker: KLIC
 name: "Kulicke and Soffa Industries, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -76.44
-quant_composite_score: 11.78
+net_score: -64.51
+quant_composite_score: 17.74
 market_cap: 3263391294.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 0e15389985f6b63cb1113b9b21653711c19f7782d2ad3f2f500464c9715227ec
+wiki_state_hash: 5130d4e1e0f22a4834a2e40fc7f478f7be3f6de1c12035cd4d4d20de2022aae8
 ---
 
 # Kulicke and Soffa Industries, Inc. (KLIC)
@@ -42,28 +42,28 @@ wiki_state_hash: 0e15389985f6b63cb1113b9b21653711c19f7782d2ad3f2f500464c9715227e
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -76.44 / 11.78 |
+| Net Score / Quant Composite | -64.51 / 17.74 |
 | Market Cap | $3.26B (Sweet Spot $2B-$80B: Yes) |
 | Price | 61.71 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.186 / 1.042 |
+| Bull / Bear Edge | 0.292 / 0.944 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4897 / 0.9363 / 0.523 |
-| Primary 0.45d Spread / OI / DTE | 55.42% / 37 / 28 |
-| 25d Skew Norm / 5d Delta | 0.1866 / N/A |
-| 25d Call Wing (Spread / OI) | 180.95% / 113.0 |
-| 25d Put Wing (Spread / OI) | 179.31% / 19.0 |
-| Risk Note |  | convexity_gate: spread 55.4%; OI 37 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5722 / 0.8874 / 0.645 |
+| Primary 0.45d Spread / OI / DTE | 56.60% / 0 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0968 / -0.1982 |
+| 25d Call Wing (Spread / OI) | 40.91% / 1.0 |
+| 25d Put Wing (Spread / OI) | 86.67% / 0.0 |
+| Risk Note |  | convexity_gate: spread 56.6%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

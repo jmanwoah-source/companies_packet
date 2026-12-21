@@ -3,14 +3,14 @@ ticker: MP
 name: "MP Materials Corp."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -65.92
-quant_composite_score: 17.04
+net_score: -43.89
+quant_composite_score: 28.06
 market_cap: 6258988637.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -29,11 +29,12 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/normal
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/retail_crowded
-wiki_state_hash: d71cc9bafd708aaacc252f44f0c9c9c49d1aa4e2872e0cb7d72c823755607d41
+wiki_state_hash: 8f2b5ad101d93a7601827d85efe035b2ad6a26702e21278e36c2931d1d30c01b
 ---
 
 # MP Materials Corp. (MP)
@@ -44,24 +45,23 @@ wiki_state_hash: d71cc9bafd708aaacc252f44f0c9c9c49d1aa4e2872e0cb7d72c823755607d4
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -65.92 / 17.04 |
+| Net Score / Quant Composite | -43.89 / 28.06 |
 | Market Cap | $6.26B (Sweet Spot $2B-$80B: Yes) |
 | Price | 35.11 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.208 / 0.880 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.344 / 0.744 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.6559 / 0.6645 / 0.987 |
-| Primary 0.45d Spread / OI / DTE | 25.47% / 48 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1772 / 0.2560 |
-| 25d Call Wing (Spread / OI) | 75.11% / 29.0 |
-| 25d Put Wing (Spread / OI) | 117.20% / 3.0 |
-| Risk Note |  | convexity_gate: spread 25.5%; OI 48 < 100 |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.6576 / 0.6935 / 0.948 |
+| Primary 0.45d Spread / OI / DTE | 9.77% / 498 / 60 |
+| 25d Skew Norm / 5d Delta | -0.0265 / -0.0440 |
+| 25d Call Wing (Spread / OI) | 44.90% / 103.0 |
+| 25d Put Wing (Spread / OI) | 31.22% / 130.0 |
 
 ## Catalyst & Constituent ETFs
 

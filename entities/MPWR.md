@@ -3,13 +3,13 @@ ticker: MPWR
 name: "Monolithic Power Systems, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -58.7
-quant_composite_score: 20.65
+net_score: -57.07
+quant_composite_score: 21.46
 market_cap: 74989090560.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -33,7 +33,7 @@ tags:
 - gate/note_convexity
 - liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 21ccc07f5ad9347ce1fd108c8a52147abf413c03916bf9ce08a6205e7a59d0c9
+wiki_state_hash: 1e4b2a5e776634d9aedb784f5ca67b578b3a99128d4feecfd3c4649b594d50b3
 ---
 
 # Monolithic Power Systems, Inc. (MPWR)
@@ -44,28 +44,28 @@ wiki_state_hash: 21ccc07f5ad9347ce1fd108c8a52147abf413c03916bf9ce08a6205e7a59d0c
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -58.70 / 20.65 |
+| Net Score / Quant Composite | -57.07 / 21.46 |
 | Market Cap | $74.99B (Sweet Spot $2B-$80B: Yes) |
 | Price | 1537.67 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.291 / 0.863 |
+| Bull / Bear Edge | 0.335 / 0.886 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5660 / 1.1765 / 0.481 |
-| Primary 0.45d Spread / OI / DTE | 14.56% / 0 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0857 / N/A |
-| 25d Call Wing (Spread / OI) | 42.72% / 0.0 |
-| 25d Put Wing (Spread / OI) | 29.89% / 0.0 |
-| Risk Note |  | convexity_gate: OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6147 / 1.1748 / 0.523 |
+| Primary 0.45d Spread / OI / DTE | 15.03% / 12 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0958 / 0.0382 |
+| 25d Call Wing (Spread / OI) | 26.94% / 66.0 |
+| 25d Put Wing (Spread / OI) | 14.29% / 40.0 |
+| Risk Note |  | convexity_gate: OI 12 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (3.56%), SMH (1.77%)
 
 ## Adversarial Red Team

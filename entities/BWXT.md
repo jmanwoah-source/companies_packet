@@ -3,15 +3,15 @@ ticker: BWXT
 name: "BWX Technologies, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -1.02
-quant_composite_score: 49.49
+net_score: 3.93
+quant_composite_score: 51.97
 market_cap: 12461943044.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,8 +29,9 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: b137791ff7b75a8d16c695a511a25863ad8590236f9ea66be44cdbbaffe11f3a
+- gate/approved
+- liquidity/thin_risk
+wiki_state_hash: e073e6cb9d36c9182cf5572a38eeeb9c2e2db059e2efb2317c155b8633e86634
 ---
 
 # BWX Technologies, Inc. (BWXT)
@@ -41,24 +42,23 @@ wiki_state_hash: b137791ff7b75a8d16c695a511a25863ad8590236f9ea66be44cdbbaffe11f3
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -1.02 / 49.49 |
+| Net Score / Quant Composite | 3.93 / 51.97 |
 | Market Cap | $12.46B (Sweet Spot $2B-$80B: Yes) |
 | Price | 136.01 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.562 / 0.571 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / OK |
+| Bull / Bear Edge | 0.637 / 0.604 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3672 / 0.5428 / 0.676 |
-| Primary 0.45d Spread / OI / DTE | 27.85% / 372 / 28 |
-| 25d Skew Norm / 5d Delta | -0.0150 / N/A |
-| 25d Call Wing (Spread / OI) | 12.90% / 166.0 |
-| 25d Put Wing (Spread / OI) | 23.73% / 286.0 |
-| Risk Note |  | convexity_gate: spread 27.8% |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.4132 / 0.5438 / 0.760 |
+| Primary 0.45d Spread / OI / DTE | 13.64% / 136 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0394 / 0.0781 |
+| 25d Call Wing (Spread / OI) | 11.43% / 123.0 |
+| 25d Put Wing (Spread / OI) | 11.76% / 150.0 |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,14 +3,14 @@ ticker: RDW
 name: "Redwire Corp"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -71.84
-quant_composite_score: 14.08
+net_score: -64.58
+quant_composite_score: 17.71
 market_cap: 1666458540.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -28,10 +28,11 @@ tags:
 - etf/jedi
 - mcap/small
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/normal
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 0b5f6bef1b289089f2503d26f6d4dc0dabac072d023ab7a49fab916f9434fdac
+wiki_state_hash: 99619a3d2b36b646e7f51774778936323c640ef2e5d209ddcff7d22750eaf554
 ---
 
 # Redwire Corp (RDW)
@@ -42,24 +43,23 @@ wiki_state_hash: 0b5f6bef1b289089f2503d26f6d4dc0dabac072d023ab7a49fab916f9434fda
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -71.84 / 14.08 |
+| Net Score / Quant Composite | -64.58 / 17.71 |
 | Market Cap | $1.67B (Sweet Spot $2B-$80B: No) |
 | Price | 6.66 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.214 / 0.983 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.313 / 0.966 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8210 / 1.0605 / 0.774 |
-| Primary 0.45d Spread / OI / DTE | 33.33% / 135 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1156 / N/A |
-| 25d Call Wing (Spread / OI) | 40.00% / 1.0 |
-| 25d Put Wing (Spread / OI) | 40.00% / 27.0 |
-| Risk Note |  | convexity_gate: spread 33.3% |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8208 / 1.0965 / 0.749 |
+| Primary 0.45d Spread / OI / DTE | 11.76% / 3492 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0057 / 0.0977 |
+| 25d Call Wing (Spread / OI) | 54.55% / 1493.0 |
+| 25d Put Wing (Spread / OI) | 22.22% / 856.0 |
 
 ## Catalyst & Constituent ETFs
 

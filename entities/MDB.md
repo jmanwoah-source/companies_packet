@@ -3,14 +3,14 @@ ticker: MDB
 name: "MongoDB, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 78.44
-quant_composite_score: 89.22
+net_score: 79.59
+quant_composite_score: 89.8
 market_cap: 21768010983.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
@@ -29,10 +29,11 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 1446e09972565600797fd156dab7ce0ef5f5513c6ff021a61384941271e90e62
+wiki_state_hash: 0a724832fbbc70bb0a9f488a9d89c5f747cd028b6b17d734e95dc705ed83eea9
 ---
 
 # MongoDB, Inc. (MDB)
@@ -43,28 +44,27 @@ wiki_state_hash: 1446e09972565600797fd156dab7ce0ef5f5513c6ff021a61384941271e90e6
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 78.44 / 89.22 |
+| Net Score / Quant Composite | 79.59 / 89.80 |
 | Market Cap | $21.77B (Sweet Spot $2B-$80B: Yes) |
 | Price | 270.38 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.951 / 0.053 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.035 / 0.111 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5464 / 0.9387 / 0.582 |
-| Primary 0.45d Spread / OI / DTE | 27.79% / 1 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0238 / N/A |
-| 25d Call Wing (Spread / OI) | 106.42% / 1.0 |
-| 25d Put Wing (Spread / OI) | 73.68% / 3.0 |
-| Risk Note |  | convexity_gate: spread 27.8%; OI 1 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5056 / 0.9342 / 0.541 |
+| Primary 0.45d Spread / OI / DTE | 18.43% / 259 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0858 / 0.0929 |
+| 25d Call Wing (Spread / OI) | 46.91% / 206.0 |
+| 25d Put Wing (Spread / OI) | 34.78% / 427.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: -18, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-01 (days: -20, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.04%)
 
 ## Adversarial Red Team

@@ -3,13 +3,13 @@ ticker: AMT
 name: "American Tower Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -33.2
-quant_composite_score: 33.4
+net_score: -22.43
+quant_composite_score: 38.79
 market_cap: 91945850640.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
@@ -33,7 +33,7 @@ tags:
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 7f70663d534d9e3228da71cd02a74569a8500b3dcec757de0ab83267679e7d70
+wiki_state_hash: 81d398b2d248d12c1f741a2116687874c941bb3d7aa9b20268e94359a0d21765
 ---
 
 # American Tower Corporation (AMT)
@@ -44,24 +44,24 @@ wiki_state_hash: 7f70663d534d9e3228da71cd02a74569a8500b3dcec757de0ab83267679e7d7
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -33.20 / 33.40 |
+| Net Score / Quant Composite | -22.43 / 38.79 |
 | Market Cap | $91.95B (Sweet Spot $2B-$80B: No) |
 | Price | 198.26 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.418 / 0.712 |
+| Bull / Bear Edge | 0.395 / 0.589 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.2022 / 0.2407 / 0.840 |
-| Primary 0.45d Spread / OI / DTE | 30.14% / 2082 / 28 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 38.96% / 780.0 |
-| Risk Note |  | convexity_gate: spread 30.1% |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.2500 / 0.2260 / 1.106 |
+| Primary 0.45d Spread / OI / DTE | 33.77% / 377 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1164 / 0.0065 |
+| 25d Call Wing (Spread / OI) | 16.39% / 651.0 |
+| 25d Put Wing (Spread / OI) | 30.30% / 17.0 |
+| Risk Note |  | convexity_gate: spread 33.8% |
 
 ## Catalyst & Constituent ETFs
 

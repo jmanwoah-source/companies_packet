@@ -3,13 +3,13 @@ ticker: ENS
 name: "EnerSys"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 80.79
-quant_composite_score: 90.39
+net_score: 80.47
+quant_composite_score: 90.23
 market_cap: 4809190557.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
@@ -34,7 +34,7 @@ tags:
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 40dec3352bafb7e9663720e3d442c7c02693efdef2637c3f4789949e52244452
+wiki_state_hash: 3dc54de83953f09904c60b273a3ba68e288f6fb21da666589cdb2f3a13a35666
 ---
 
 # EnerSys (ENS)
@@ -45,28 +45,28 @@ wiki_state_hash: 40dec3352bafb7e9663720e3d442c7c02693efdef2637c3f4789949e5224445
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 80.79 / 90.39 |
+| Net Score / Quant Composite | 80.47 / 90.23 |
 | Market Cap | $4.81B (Sweet Spot $2B-$80B: Yes) |
 | Price | 135.14 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.953 / 0.000 |
+| Bull / Bear Edge | 0.945 / 0.000 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3933 / 0.5197 / 0.757 |
-| Primary 0.45d Spread / OI / DTE | 50.00% / 94 / 28 |
-| 25d Skew Norm / 5d Delta | 0.1147 / N/A |
-| 25d Call Wing (Spread / OI) | 81.48% / 34.0 |
-| 25d Put Wing (Spread / OI) | 95.15% / 55.0 |
-| Risk Note |  | convexity_gate: spread 50.0%; OI 94 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.4853 / 0.5114 / 0.949 |
+| Primary 0.45d Spread / OI / DTE | 25.17% / 0 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0579 / -0.0849 |
+| 25d Call Wing (Spread / OI) | 53.79% / 0.0 |
+| 25d Put Wing (Spread / OI) | 63.47% / 0.0 |
+| Risk Note |  | convexity_gate: spread 25.2%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.02%)
 
 ## Adversarial Red Team

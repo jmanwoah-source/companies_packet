@@ -3,13 +3,13 @@ ticker: ACLS
 name: "Axcelis Technologies, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -58.6
-quant_composite_score: 20.7
+net_score: -54.2
+quant_composite_score: 22.9
 market_cap: 3273672200.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 5dd405303eb1a2367c96cfc6e4ea8af52cbe2fa7253e165ae131c94d7281a6f2
+wiki_state_hash: 194f3be598032d4811370797360ad6cecaa69249a72c96874c129f6f535f30d1
 ---
 
 # Axcelis Technologies, Inc. (ACLS)
@@ -41,28 +41,28 @@ wiki_state_hash: 5dd405303eb1a2367c96cfc6e4ea8af52cbe2fa7253e165ae131c94d7281a6f
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -58.60 / 20.70 |
+| Net Score / Quant Composite | -54.20 / 22.90 |
 | Market Cap | $3.27B (Sweet Spot $2B-$80B: Yes) |
 | Price | 106.00 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.337 / 0.908 |
+| Bull / Bear Edge | 0.350 / 0.866 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5817 / 0.8478 / 0.686 |
-| Primary 0.45d Spread / OI / DTE | 66.67% / 108 / 28 |
-| 25d Skew Norm / 5d Delta | 0.0096 / 0.0407 |
-| 25d Call Wing (Spread / OI) | 158.33% / 8.0 |
-| 25d Put Wing (Spread / OI) | 170.53% / 12.0 |
-| Risk Note |  | convexity_gate: spread 66.7% |
+| IV 45d / RV 20d / Vol Ratio | 0.6109 / 0.8496 / 0.719 |
+| Primary 0.45d Spread / OI / DTE | 28.90% / 3 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0912 / 0.0305 |
+| 25d Call Wing (Spread / OI) | 95.38% / 0.0 |
+| 25d Put Wing (Spread / OI) | 62.07% / 0.0 |
+| Risk Note |  | convexity_gate: spread 28.9%; OI 3 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

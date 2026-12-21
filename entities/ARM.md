@@ -3,15 +3,15 @@ ticker: ARM
 name: "Arm Holdings plc American Depositary Shares"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 21.06
-quant_composite_score: 60.53
+net_score: 32.74
+quant_composite_score: 66.37
 market_cap: 208917499414.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "NORMAL"
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
@@ -29,12 +29,12 @@ tags:
 - etf/smh
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_convexity
+- gate/approved
 - liquidity/normal
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: e9e37cfef48b0c126951619c59b51065161eb32be1f488301a33049caf0784da
+wiki_state_hash: 46bcb76a83392a49ecb2ff90def34cbdc2fb5c24f97bd6a9caf461691ca2cede
 ---
 
 # Arm Holdings plc American Depositary Shares (ARM)
@@ -45,28 +45,27 @@ wiki_state_hash: e9e37cfef48b0c126951619c59b51065161eb32be1f488301a33049caf0784d
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 21.06 / 60.53 |
+| Net Score / Quant Composite | 32.74 / 66.37 |
 | Market Cap | $208.92B (Sweet Spot $2B-$80B: No) |
 | Price | 195.25 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.582 / 0.400 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.670 / 0.382 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6631 / 1.1890 / 0.558 |
-| Primary 0.45d Spread / OI / DTE | 9.87% / 14 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0658 / 0.0015 |
-| 25d Call Wing (Spread / OI) | 9.95% / 47.0 |
-| 25d Put Wing (Spread / OI) | 13.79% / 31.0 |
-| Risk Note |  | convexity_gate: OI 14 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6749 / 1.1827 / 0.571 |
+| Primary 0.45d Spread / OI / DTE | 11.85% / 589 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0824 / 0.0159 |
+| 25d Call Wing (Spread / OI) | 10.05% / 513.0 |
+| 25d Put Wing (Spread / OI) | 11.97% / 258.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (0.97%), QTUM (0.84%)
 
 <!-- STAGE5_START -->

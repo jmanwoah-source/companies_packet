@@ -3,13 +3,13 @@ ticker: SWKS
 name: "Skyworks Solutions, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -29.83
-quant_composite_score: 35.09
+net_score: -1.55
+quant_composite_score: 49.23
 market_cap: 19027921312.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -34,7 +34,7 @@ tags:
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: f7c9f96edbf49de90d1800b3244c132910fea906fab5cd22cf67270d9cb2b2f9
+wiki_state_hash: 0ba80df8eb49e762ce2bcbfea6aa2bcc0949e1d461e14df5c2301d1bf5330167
 ---
 
 # Skyworks Solutions, Inc. (SWKS)
@@ -45,28 +45,28 @@ wiki_state_hash: f7c9f96edbf49de90d1800b3244c132910fea906fab5cd22cf67270d9cb2b2f
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -29.83 / 35.09 |
+| Net Score / Quant Composite | -1.55 / 49.23 |
 | Market Cap | $19.03B (Sweet Spot $2B-$80B: Yes) |
 | Price | 81.02 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.436 / 0.698 |
+| Bull / Bear Edge | 0.589 / 0.602 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4315 / 0.6554 / 0.658 |
-| Primary 0.45d Spread / OI / DTE | 56.49% / 172 / 28 |
-| 25d Skew Norm / 5d Delta | 0.1117 / 0.1580 |
-| 25d Call Wing (Spread / OI) | 30.77% / 658.0 |
-| 25d Put Wing (Spread / OI) | 46.15% / 198.0 |
-| Risk Note |  | convexity_gate: spread 56.5% |
+| IV 45d / RV 20d / Vol Ratio | 0.5596 / 0.6424 / 0.871 |
+| Primary 0.45d Spread / OI / DTE | 28.00% / 87 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0366 / -0.1754 |
+| 25d Call Wing (Spread / OI) | 53.06% / 153.0 |
+| 25d Put Wing (Spread / OI) | 31.25% / 75.0 |
+| Risk Note |  | convexity_gate: spread 28.0%; OI 87 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.86%)
 
 <!-- STAGE5_START -->

@@ -3,13 +3,13 @@ ticker: MTSI
 name: "MACOM Technology Solutions Holdings, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 32.19
-quant_composite_score: 66.09
+net_score: 33.53
+quant_composite_score: 66.76
 market_cap: 20871627227.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -33,7 +33,7 @@ tags:
 - liquidity/thin_risk
 - signal/filing_risk
 - signal/sympathy_lag
-wiki_state_hash: e698b425852825aded82be109e3c717b83af9cc4132d245fc8ec9e2c7fd061e2
+wiki_state_hash: 4a198c2dd9d3c7aa0354b6ef10b762ca8c2497838a4b96ad46b4574b5a209bee
 ---
 
 # MACOM Technology Solutions Holdings, Inc. (MTSI)
@@ -44,27 +44,27 @@ wiki_state_hash: e698b425852825aded82be109e3c717b83af9cc4132d245fc8ec9e2c7fd061e
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 32.19 / 66.09 |
+| Net Score / Quant Composite | 33.53 / 66.76 |
 | Market Cap | $20.87B (Sweet Spot $2B-$80B: Yes) |
 | Price | 271.81 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.641 / 0.358 |
+| Bull / Bear Edge | 0.701 / 0.405 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6690 / 1.1747 / 0.570 |
-| Primary 0.45d Spread / OI / DTE | 18.93% / 100 / 28 |
-| 25d Skew Norm / 5d Delta | 0.0444 / -0.0044 |
-| 25d Call Wing (Spread / OI) | 55.78% / 2.0 |
-| 25d Put Wing (Spread / OI) | 46.15% / 17.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6634 / 1.1723 / 0.566 |
+| Primary 0.45d Spread / OI / DTE | 18.18% / 263 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1376 / 0.0906 |
+| 25d Call Wing (Spread / OI) | 32.26% / 24.0 |
+| 25d Put Wing (Spread / OI) | 19.44% / 70.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.64%)
 
 ## Adversarial Red Team

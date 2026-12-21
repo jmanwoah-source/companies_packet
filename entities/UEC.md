@@ -3,15 +3,15 @@ ticker: UEC
 name: "Uranium Energy Corp."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -69.03
-quant_composite_score: 15.49
+net_score: -67.72
+quant_composite_score: 16.14
 market_cap: 2815307268.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 6d41782d8db2653ce0c7d85166975845c5359ed7e59f7bada8959aa704efbec2
+wiki_state_hash: 3a01af506fa3d587258d3ad95a4c6e7c35f8a8fd50565cc4e9a58ba089a144b8
 ---
 
 # Uranium Energy Corp. (UEC)
@@ -42,28 +42,28 @@ wiki_state_hash: 6d41782d8db2653ce0c7d85166975845c5359ed7e59f7bada8959aa704efbec
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -69.03 / 15.49 |
+| Net Score / Quant Composite | -67.72 / 16.14 |
 | Market Cap | $2.82B (Sweet Spot $2B-$80B: Yes) |
 | Price | 5.68 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.257 / 0.978 |
+| Liquidity Tier / Short Wing | N/A / OK |
+| Bull / Bear Edge | 0.291 / 0.991 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7308 / 0.9400 / 0.777 |
-| Primary 0.45d Spread / OI / DTE | 29.21% / 17 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0431 / N/A |
-| 25d Call Wing (Spread / OI) | 105.88% / 7.0 |
-| 25d Put Wing (Spread / OI) | 64.00% / 133.0 |
-| Risk Note |  | convexity_gate: spread 29.2%; OI 17 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6770 / 0.9446 / 0.717 |
+| Primary 0.45d Spread / OI / DTE | 24.49% / 631 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0453 / 0.0597 |
+| 25d Call Wing (Spread / OI) | 12.24% / 1900.0 |
+| 25d Put Wing (Spread / OI) | 8.70% / 896.0 |
+| Risk Note |  | convexity_gate: spread 24.5% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: -9, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-10 (days: -11, tag: CLEAN_WINDOW)
 - Constituent ETFs: URA (3.67%)
 
 <!-- STAGE5_START -->

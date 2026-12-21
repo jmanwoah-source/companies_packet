@@ -3,14 +3,14 @@ ticker: ALM
 name: "Almonty Industries Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 31.83
-quant_composite_score: 65.92
+net_score: 49.44
+quant_composite_score: 74.72
 market_cap: 2241561800.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+options_gate: "APPROVED"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -29,10 +29,11 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/approved
+- liquidity/normal
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: c364c9be3781918713516d44b297b8fb10d8f0856de21a0e8a587c5c8b7b7ae7
+wiki_state_hash: 5af46d64ac2fe79fd068fe886c561aabcc25d34fe3eb4b6c5d144de6dbae87c0
 ---
 
 # Almonty Industries Inc. (ALM)
@@ -43,24 +44,23 @@ wiki_state_hash: c364c9be3781918713516d44b297b8fb10d8f0856de21a0e8a587c5c8b7b7ae
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 31.83 / 65.92 |
+| Net Score / Quant Composite | 49.44 / 74.72 |
 | Market Cap | $2.24B (Sweet Spot $2B-$80B: Yes) |
 | Price | 7.90 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.579 / 0.299 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.787 / 0.327 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8630 / 1.0776 / 0.801 |
+| Primary 0.45d Spread / OI / DTE | 11.11% / 156 / 60 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 28.57% / 561.0 |
+| 25d Call Wing (Spread / OI) | 133.33% / 55.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 

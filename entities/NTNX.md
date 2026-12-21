@@ -3,13 +3,13 @@ ticker: NTNX
 name: "Nutanix, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 72.15
-quant_composite_score: 86.07
+net_score: 76.49
+quant_composite_score: 88.25
 market_cap: 13580483620.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: a4c8cf4191049bcdb88cf21b5098192b023aad009235e75a24e8d9d7686711fe
+wiki_state_hash: c3637c79c9d582dba08ce0348e74fbbd0d364ed6d2df1a5715deb6888bf7ca26
 ---
 
 # Nutanix, Inc. (NTNX)
@@ -41,24 +41,24 @@ wiki_state_hash: a4c8cf4191049bcdb88cf21b5098192b023aad009235e75a24e8d9d7686711f
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 72.15 / 86.07 |
+| Net Score / Quant Composite | 76.49 / 88.25 |
 | Market Cap | $13.58B (Sweet Spot $2B-$80B: Yes) |
 | Price | 49.82 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.898 / 0.124 |
+| Bull / Bear Edge | 0.975 / 0.118 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3785 / 0.7633 / 0.496 |
-| Primary 0.45d Spread / OI / DTE | 26.51% / 2198 / 28 |
-| 25d Skew Norm / 5d Delta | -0.0106 / N/A |
-| 25d Call Wing (Spread / OI) | 109.09% / 854.0 |
-| 25d Put Wing (Spread / OI) | 43.90% / 115.0 |
-| Risk Note |  | convexity_gate: spread 26.5% |
+| IV 45d / RV 20d / Vol Ratio | 0.4052 / 0.7696 / 0.526 |
+| Primary 0.45d Spread / OI / DTE | 22.64% / 0 / 60 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | 43.48% / 5.0 |
+| Risk Note |  | convexity_gate: spread 22.6%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

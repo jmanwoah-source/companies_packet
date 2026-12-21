@@ -3,13 +3,13 @@ ticker: NDSN
 name: "Nordson Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 39.04
-quant_composite_score: 69.52
+net_score: 60.13
+quant_composite_score: 80.06
 market_cap: 18078344845.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: ace3b3d7f77b9a1fb23005eae606a73fb702759c1df222170bbbbda41c82ce81
+wiki_state_hash: 82521362ca507f54dd0cf2e0ff22ac4792fb36f5ac3091da2593f0ea32fc57d0
 ---
 
 # Nordson Corporation (NDSN)
@@ -42,28 +42,28 @@ wiki_state_hash: ace3b3d7f77b9a1fb23005eae606a73fb702759c1df222170bbbbda41c82ce8
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 39.04 / 69.52 |
+| Net Score / Quant Composite | 60.13 / 80.06 |
 | Market Cap | $18.08B (Sweet Spot $2B-$80B: Yes) |
 | Price | 324.57 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.787 / 0.436 |
+| Bull / Bear Edge | 0.946 / 0.355 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.2190 / 0.3536 / 0.619 |
-| Primary 0.45d Spread / OI / DTE | 75.86% / 80 / 28 |
-| 25d Skew Norm / 5d Delta | 0.1233 / 0.0573 |
-| 25d Call Wing (Spread / OI) | 173.33% / 15.0 |
-| 25d Put Wing (Spread / OI) | 147.83% / 13.0 |
-| Risk Note |  | convexity_gate: spread 75.9%; OI 80 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.2341 / 0.3541 / 0.661 |
+| Primary 0.45d Spread / OI / DTE | 48.78% / 159 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0790 / -0.0871 |
+| 25d Call Wing (Spread / OI) | 80.00% / 1.0 |
+| 25d Put Wing (Spread / OI) | 69.23% / 0.0 |
+| Risk Note |  | convexity_gate: spread 48.8% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-15 (days: -4, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-15 (days: -6, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: ROBO (1.61%)
 
 ## Adversarial Red Team

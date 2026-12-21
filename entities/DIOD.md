@@ -3,13 +3,13 @@ ticker: DIOD
 name: "Diodes Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 13.25
-quant_composite_score: 56.62
+net_score: 8.89
+quant_composite_score: 54.44
 market_cap: 3892751810.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 3101649cdcda6fdaceed8ade0a2d27fb7a42df0a685dadcecaec1211e8dc7def
+wiki_state_hash: e01ccb1689f481503aabee74ef2871b5b1cc4655754736fcf9e02c3f79a9c8b2
 ---
 
 # Diodes Incorporated (DIOD)
@@ -42,28 +42,28 @@ wiki_state_hash: 3101649cdcda6fdaceed8ade0a2d27fb7a42df0a685dadcecaec1211e8dc7de
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 13.25 / 56.62 |
+| Net Score / Quant Composite | 8.89 / 54.44 |
 | Market Cap | $3.89B (Sweet Spot $2B-$80B: Yes) |
 | Price | 85.18 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.555 / 0.442 |
+| Bull / Bear Edge | 0.611 / 0.535 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6238 / 1.0586 / 0.589 |
-| Primary 0.45d Spread / OI / DTE | 50.00% / 11 / 28 |
-| 25d Skew Norm / 5d Delta | 0.0665 / N/A |
-| 25d Call Wing (Spread / OI) | 111.11% / 26.0 |
-| 25d Put Wing (Spread / OI) | 113.04% / 801.0 |
-| Risk Note |  | convexity_gate: spread 50.0%; OI 11 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6694 / 1.0489 / 0.638 |
+| Primary 0.45d Spread / OI / DTE | 43.71% / 0 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1748 / 0.0813 |
+| 25d Call Wing (Spread / OI) | 92.06% / 0.0 |
+| 25d Put Wing (Spread / OI) | 64.15% / 0.0 |
+| Risk Note |  | convexity_gate: spread 43.7%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.68%)
 
 <!-- STAGE5_START -->

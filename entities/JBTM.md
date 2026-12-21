@@ -3,8 +3,8 @@ ticker: JBTM
 name: "JBT Marel Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 14.17
-quant_composite_score: 57.09
+net_score: 27.74
+quant_composite_score: 63.87
 market_cap: 6545632885.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 3dd0dc1a6404cf7e16b63ebe808ef30f5f848033ad901eebc38353b7cc1eca13
+wiki_state_hash: 1dadd5502f163367d0ce0a0abad5d4fd421499d9c513f2487622374a5d43cb35
 ---
 
 # JBT Marel Corporation (JBTM)
@@ -44,24 +44,24 @@ wiki_state_hash: 3dd0dc1a6404cf7e16b63ebe808ef30f5f848033ad901eebc38353b7cc1eca1
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 14.17 / 57.09 |
+| Net Score / Quant Composite | 27.74 / 63.87 |
 | Market Cap | $6.55B (Sweet Spot $2B-$80B: Yes) |
 | Price | 128.15 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.408 / 0.287 |
+| Bull / Bear Edge | 0.482 / 0.240 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.2788 / 0.2244 / 1.242 |
-| Primary 0.45d Spread / OI / DTE | 87.02% / 2 / 28 |
-| 25d Skew Norm / 5d Delta | 0.2299 / 0.0875 |
-| 25d Call Wing (Spread / OI) | 195.29% / 202.0 |
-| 25d Put Wing (Spread / OI) | 195.18% / 0.0 |
-| Risk Note |  | convexity_gate: spread 87.0%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3085 / 0.2185 / 1.412 |
+| Primary 0.45d Spread / OI / DTE | 50.55% / 0 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1361 / 0.0968 |
+| 25d Call Wing (Spread / OI) | 184.00% / 0.0 |
+| 25d Put Wing (Spread / OI) | 97.52% / 0.0 |
+| Risk Note |  | convexity_gate: spread 50.5%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

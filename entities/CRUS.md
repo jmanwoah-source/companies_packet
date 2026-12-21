@@ -3,13 +3,13 @@ ticker: CRUS
 name: "Cirrus Logic, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 73.25
-quant_composite_score: 86.63
+net_score: 82.61
+quant_composite_score: 91.3
 market_cap: 5520731712.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
@@ -30,10 +30,10 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/note_low_liq
 - signal/filing_risk
 - signal/sympathy_lag
-wiki_state_hash: 90665af84ce85997d9ffc3754e1f4e5c79d88bc8a208fa5b263258a0d45d1402
+wiki_state_hash: 7190f768b62b8aca095b7de128a4822631b211b7817d0b4748687f59030a2b1c
 ---
 
 # Cirrus Logic, Inc. (CRUS)
@@ -44,28 +44,28 @@ wiki_state_hash: 90665af84ce85997d9ffc3754e1f4e5c79d88bc8a208fa5b263258a0d45d140
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 73.25 / 86.63 |
+| Net Score / Quant Composite | 82.61 / 91.30 |
 | Market Cap | $5.52B (Sweet Spot $2B-$80B: Yes) |
 | Price | 110.72 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.794 / 0.000 |
+| Bull / Bear Edge | 1.048 / 0.048 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 28 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 72.73% / 47.0 |
-| 25d Put Wing (Spread / OI) | 70.97% / 15.0 |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.3797 / 0.5022 / 0.756 |
+| Primary 0.45d Spread / OI / DTE | 42.86% / 2 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1596 / 0.0044 |
+| 25d Call Wing (Spread / OI) | 156.52% / 0.0 |
+| 25d Put Wing (Spread / OI) | 37.04% / 0.0 |
+| Risk Note |  | convexity_gate: spread 42.9%; OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.78%), QTUM (0.94%)
 
 ## Adversarial Red Team

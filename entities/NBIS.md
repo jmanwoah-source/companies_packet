@@ -3,15 +3,15 @@ ticker: NBIS
 name: "Nebius Group N.V."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 23.73
-quant_composite_score: 61.86
+net_score: 25.56
+quant_composite_score: 62.78
 market_cap: 25480800000.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -30,9 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/tight
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: f411bd657f9dc5c3dfa749ffc02c9f6b7d3ac7a8499f599398328e5fba29d531
+wiki_state_hash: e592b7e02a6c0dd81c0c98ac78df01139307996a3a78ce1965a15746003e8d6e
 ---
 
 # Nebius Group N.V. (NBIS)
@@ -43,27 +43,27 @@ wiki_state_hash: f411bd657f9dc5c3dfa749ffc02c9f6b7d3ac7a8499f599398328e5fba29d53
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 23.73 / 61.86 |
+| Net Score / Quant Composite | 25.56 / 62.78 |
 | Market Cap | $25.48B (Sweet Spot $2B-$80B: Yes) |
 | Price | 106.17 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.681 / 0.476 |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.675 / 0.453 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9282 / 1.5228 / 0.610 |
-| Primary 0.45d Spread / OI / DTE | 4.22% / 131 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0482 / -0.0392 |
-| 25d Call Wing (Spread / OI) | 17.02% / 46.0 |
-| 25d Put Wing (Spread / OI) | 10.88% / 128.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.9916 / 1.4845 / 0.668 |
+| Primary 0.45d Spread / OI / DTE | 9.48% / 5163 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0626 / 0.0010 |
+| 25d Call Wing (Spread / OI) | 8.60% / 674.0 |
+| 25d Put Wing (Spread / OI) | 4.84% / 1678.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 52, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (0.65%)
 
 <!-- STAGE5_START -->

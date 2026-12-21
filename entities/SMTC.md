@@ -3,8 +3,8 @@ ticker: SMTC
 name: "Semtech Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -26.36
-quant_composite_score: 36.82
+net_score: -10.19
+quant_composite_score: 44.9
 market_cap: 11741974066.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: c71825c62a65c09fc8b53d485f0fc955d33cedb7db4094e31e136372a9594be5
+wiki_state_hash: c775364e39694ccaf2f15694df24b4ab5248f54108036b26800d86cd45cc8625
 ---
 
 # Semtech Corporation (SMTC)
@@ -44,24 +44,24 @@ wiki_state_hash: c71825c62a65c09fc8b53d485f0fc955d33cedb7db4094e31e136372a9594be
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -26.36 / 36.82 |
+| Net Score / Quant Composite | -10.19 / 44.90 |
 | Market Cap | $11.74B (Sweet Spot $2B-$80B: Yes) |
 | Price | 125.22 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.423 / 0.652 |
+| Bull / Bear Edge | 0.536 / 0.623 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7389 / 1.2914 / 0.572 |
-| Primary 0.45d Spread / OI / DTE | 20.22% / 2 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0923 / N/A |
-| 25d Call Wing (Spread / OI) | 46.15% / 4.0 |
-| 25d Put Wing (Spread / OI) | 21.85% / 2.0 |
-| Risk Note |  | convexity_gate: spread 20.2%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7104 / 1.2859 / 0.552 |
+| Primary 0.45d Spread / OI / DTE | 28.87% / 4 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0928 / -0.0523 |
+| 25d Call Wing (Spread / OI) | 60.87% / 0.0 |
+| 25d Put Wing (Spread / OI) | 44.27% / 0.0 |
+| Risk Note |  | convexity_gate: spread 28.9%; OI 4 < 100 |
 
 ## Catalyst & Constituent ETFs
 

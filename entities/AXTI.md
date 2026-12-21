@@ -3,8 +3,8 @@ ticker: AXTI
 name: "AXT, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 20.95
-quant_composite_score: 60.47
+net_score: 34.06
+quant_composite_score: 67.03
 market_cap: 2709075308.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 5139c9e295753e351b8465795d954c998009ecf24cfe0fbc8eb9b7d5de54a3e2
+wiki_state_hash: 58e4bb3ffe080974f387e6fc5155611267f01ec55988146f807eb96744c46683
 ---
 
 # AXT, Inc. (AXTI)
@@ -41,28 +41,28 @@ wiki_state_hash: 5139c9e295753e351b8465795d954c998009ecf24cfe0fbc8eb9b7d5de54a3e
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 20.95 / 60.47 |
+| Net Score / Quant Composite | 34.06 / 67.03 |
 | Market Cap | $2.71B (Sweet Spot $2B-$80B: Yes) |
 | Price | 41.22 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.602 / 0.421 |
+| Bull / Bear Edge | 0.703 / 0.402 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9694 / 1.5283 / 0.634 |
-| Primary 0.45d Spread / OI / DTE | 24.66% / 2 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0331 / N/A |
-| 25d Call Wing (Spread / OI) | 44.16% / 2.0 |
-| 25d Put Wing (Spread / OI) | 24.00% / 3.0 |
-| Risk Note |  | convexity_gate: spread 24.7%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 1.0100 / 1.5407 / 0.655 |
+| Primary 0.45d Spread / OI / DTE | 19.61% / 1594 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0576 / -0.0313 |
+| 25d Call Wing (Spread / OI) | 36.56% / 2777.0 |
+| 25d Put Wing (Spread / OI) | 11.11% / 341.0 |
+| Risk Note |  | convexity_gate: spread 19.6% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-18 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

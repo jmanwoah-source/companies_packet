@@ -3,13 +3,13 @@ ticker: LDOS
 name: "Leidos Holdings, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 66.12
-quant_composite_score: 83.06
+net_score: 72.81
+quant_composite_score: 86.41
 market_cap: 16960964850.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
@@ -32,7 +32,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 9b44681968bad0d6a2eacb948a0754876e24630c8cfc45440ecf8ac4f4a35420
+wiki_state_hash: b84ab3eadebcf3ce3a5f391f13d50b03139f0eec34ff0e622a21bd881ce9eab9
 ---
 
 # Leidos Holdings, Inc. (LDOS)
@@ -43,28 +43,28 @@ wiki_state_hash: 9b44681968bad0d6a2eacb948a0754876e24630c8cfc45440ecf8ac4f4a3542
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 66.12 / 83.06 |
+| Net Score / Quant Composite | 72.81 / 86.41 |
 | Market Cap | $16.96B (Sweet Spot $2B-$80B: Yes) |
 | Price | 139.03 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.786 / 0.110 |
+| Bull / Bear Edge | 0.891 / 0.105 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3250 / 0.3602 / 0.902 |
-| Primary 0.45d Spread / OI / DTE | 23.66% / 196 / 28 |
-| 25d Skew Norm / 5d Delta | -0.0877 / -0.2564 |
-| 25d Call Wing (Spread / OI) | 30.51% / 273.0 |
-| 25d Put Wing (Spread / OI) | 116.67% / 50.0 |
-| Risk Note |  | convexity_gate: spread 23.7% |
+| IV 45d / RV 20d / Vol Ratio | 0.3900 / 0.3707 / 1.052 |
+| Primary 0.45d Spread / OI / DTE | 34.59% / 65 / 60 |
+| 25d Skew Norm / 5d Delta | -0.0962 / -0.1980 |
+| 25d Call Wing (Spread / OI) | 73.42% / 67.0 |
+| 25d Put Wing (Spread / OI) | 61.64% / 60.0 |
+| Risk Note |  | convexity_gate: spread 34.6%; OI 65 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (2.82%), JEDI (1.27%)
 
 ## Adversarial Red Team

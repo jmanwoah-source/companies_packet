@@ -3,15 +3,15 @@ ticker: IONQ
 name: "IonQ, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -85.5
-quant_composite_score: 7.25
+net_score: -79.4
+quant_composite_score: 10.3
 market_cap: 16997023221.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "TIGHT"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -31,10 +31,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/normal
+- liquidity/tight
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 7a5a8635066e762d440826ddf95a10b932584df13d1d783ac80ccf5bee61e681
+wiki_state_hash: 6198e016f4567a29484b2872b4a56642bb7eae84217d4facb4e99ed8ee779981
 ---
 
 # IonQ, Inc. (IONQ)
@@ -45,23 +45,23 @@ wiki_state_hash: 7a5a8635066e762d440826ddf95a10b932584df13d1d783ac80ccf5bee61e68
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -85.50 / 7.25 |
+| Net Score / Quant Composite | -79.40 / 10.30 |
 | Market Cap | $17.00B (Sweet Spot $2B-$80B: Yes) |
 | Price | 36.72 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.079 / 1.163 |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.187 / 1.107 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8171 / 1.1449 / 0.714 |
-| Primary 0.45d Spread / OI / DTE | 11.27% / 197 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0688 / N/A |
-| 25d Call Wing (Spread / OI) | 57.51% / 1.0 |
-| 25d Put Wing (Spread / OI) | 26.09% / 4.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7831 / 1.1694 / 0.670 |
+| Primary 0.45d Spread / OI / DTE | 7.75% / 536 / 60 |
+| 25d Skew Norm / 5d Delta | -0.0057 / -0.0828 |
+| 25d Call Wing (Spread / OI) | 14.88% / 871.0 |
+| 25d Put Wing (Spread / OI) | 14.08% / 260.0 |
 
 ## Catalyst & Constituent ETFs
 

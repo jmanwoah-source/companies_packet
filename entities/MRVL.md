@@ -3,15 +3,15 @@ ticker: MRVL
 name: "Marvell Technology, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -6.06
-quant_composite_score: 46.97
+net_score: -3.39
+quant_composite_score: 48.31
 market_cap: 153434277310.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -32,11 +32,11 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
+- liquidity/normal
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 168cbaa6a43a4f2f3fa34f40b95aa45e223211f509fe9b77717be982da29711e
+wiki_state_hash: bd7b14061efcf470a8ffebc4fe2ca8d341e807299176e4907b4dc6bb43a7e8d4
 ---
 
 # Marvell Technology, Inc. (MRVL)
@@ -47,27 +47,27 @@ wiki_state_hash: 168cbaa6a43a4f2f3fa34f40b95aa45e223211f509fe9b77717be982da29711
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -6.06 / 46.97 |
+| Net Score / Quant Composite | -3.39 / 48.31 |
 | Market Cap | $153.43B (Sweet Spot $2B-$80B: No) |
 | Price | 175.20 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.538 / 0.589 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.533 / 0.562 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6149 / 1.1034 / 0.557 |
-| Primary 0.45d Spread / OI / DTE | 13.33% / 181 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0426 / -0.0514 |
-| 25d Call Wing (Spread / OI) | 31.67% / 127.0 |
-| 25d Put Wing (Spread / OI) | 31.75% / 69.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6052 / 1.0835 / 0.559 |
+| Primary 0.45d Spread / OI / DTE | 11.07% / 3601 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0787 / 0.0009 |
+| 25d Call Wing (Spread / OI) | 6.32% / 2477.0 |
+| 25d Put Wing (Spread / OI) | 4.91% / 2099.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: -18, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-01 (days: -20, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (3.88%), XSD (2.09%), DTCR (1.96%), QTUM (0.94%)
 
 <!-- STAGE5_START -->

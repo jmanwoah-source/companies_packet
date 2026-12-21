@@ -3,14 +3,14 @@ ticker: STX
 name: "Seagate Technology Holdings plc"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 73.04
-quant_composite_score: 86.52
+net_score: 82.99
+quant_composite_score: 91.5
 market_cap: 140851742770.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -27,10 +27,11 @@ tags:
 - pillar/ai_infra
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: f9bf6cdc2ea8202ce7cc789dff6292175a06f98704a8d751f7054d7eb90767b6
+wiki_state_hash: 6fc2ac4663aadb20df70dc3b4cd226a066b82a22984334a41369ea6f198296cd
 ---
 
 # Seagate Technology Holdings plc (STX)
@@ -41,28 +42,27 @@ wiki_state_hash: f9bf6cdc2ea8202ce7cc789dff6292175a06f98704a8d751f7054d7eb90767b
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 73.04 / 86.52 |
+| Net Score / Quant Composite | 82.99 / 91.50 |
 | Market Cap | $140.85B (Sweet Spot $2B-$80B: No) |
 | Price | 613.57 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.883 / 0.093 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 1.098 / 0.088 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7035 / 1.1339 / 0.620 |
-| Primary 0.45d Spread / OI / DTE | 28.64% / 1 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0606 / -0.0064 |
-| 25d Call Wing (Spread / OI) | 58.10% / 9.0 |
-| 25d Put Wing (Spread / OI) | 45.11% / 2.0 |
-| Risk Note |  | convexity_gate: spread 28.6%; OI 1 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6648 / 1.1418 / 0.582 |
+| Primary 0.45d Spread / OI / DTE | 15.80% / 210 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0456 / -0.0791 |
+| 25d Call Wing (Spread / OI) | 24.67% / 113.0 |
+| 25d Put Wing (Spread / OI) | 22.52% / 78.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 39, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 37, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

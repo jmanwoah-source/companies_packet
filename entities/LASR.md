@@ -3,13 +3,13 @@ ticker: LASR
 name: "nLIGHT, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 71.59
-quant_composite_score: 85.8
+net_score: 81.71
+quant_composite_score: 90.86
 market_cap: 2668286462.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -32,7 +32,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 623061cd62673a1631490480156952d22d481380e3b04f7dacb670a77656e994
+wiki_state_hash: 593f1e94724834bba9d0eef15d5653cf55e6876348f5669e761d7dd8251c806a
 ---
 
 # nLIGHT, Inc. (LASR)
@@ -43,24 +43,24 @@ wiki_state_hash: 623061cd62673a1631490480156952d22d481380e3b04f7dacb670a77656e99
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 71.59 / 85.80 |
+| Net Score / Quant Composite | 81.71 / 90.86 |
 | Market Cap | $2.67B (Sweet Spot $2B-$80B: Yes) |
 | Price | 45.82 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.806 / 0.042 |
+| Bull / Bear Edge | 1.016 / 0.040 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5798 / 1.0647 / 0.545 |
-| Primary 0.45d Spread / OI / DTE | 37.84% / 0 / 42 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 50.85% / 0.0 |
-| Risk Note |  | convexity_gate: spread 37.8%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5959 / 1.0732 / 0.555 |
+| Primary 0.45d Spread / OI / DTE | 35.66% / 2 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0354 / -0.0443 |
+| 25d Call Wing (Spread / OI) | 41.10% / 3.0 |
+| 25d Put Wing (Spread / OI) | 29.41% / 0.0 |
+| Risk Note |  | convexity_gate: spread 35.7%; OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 

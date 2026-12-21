@@ -3,14 +3,14 @@ ticker: HON
 name: "Honeywell International Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 18.8
-quant_composite_score: 59.4
+net_score: 33.38
+quant_composite_score: 66.69
 market_cap: 72199062845.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -30,11 +30,12 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 9417b9dbbdc0c02ce33dfea22588e9bc803ef5e32e7bd3bcaf0bb8392d8c3bfb
+wiki_state_hash: dbc807ffc37e29bb47cfa4fc9e3cdfc74d3ff7874ed0a6c9c739505dd090a227
 ---
 
 # Honeywell International Inc. (HON)
@@ -45,28 +46,27 @@ wiki_state_hash: 9417b9dbbdc0c02ce33dfea22588e9bc803ef5e32e7bd3bcaf0bb8392d8c3bf
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 18.80 / 59.40 |
+| Net Score / Quant Composite | 33.38 / 66.69 |
 | Market Cap | $72.20B (Sweet Spot $2B-$80B: Yes) |
 | Price | 227.50 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.529 / 0.368 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.645 / 0.350 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3045 / 0.3280 / 0.928 |
-| Primary 0.45d Spread / OI / DTE | 53.01% / 0 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0847 / N/A |
-| 25d Call Wing (Spread / OI) | 150.00% / 0.0 |
-| 25d Put Wing (Spread / OI) | 104.29% / 0.0 |
-| Risk Note |  | convexity_gate: spread 53.0%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3187 / 0.3327 / 0.958 |
+| Primary 0.45d Spread / OI / DTE | 14.35% / 277 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0797 / -0.0498 |
+| 25d Call Wing (Spread / OI) | 37.97% / 427.0 |
+| 25d Put Wing (Spread / OI) | 87.58% / 73.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (0.72%), GRID (0.36%)
 
 <!-- STAGE5_START -->

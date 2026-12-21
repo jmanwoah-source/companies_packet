@@ -3,14 +3,14 @@ ticker: CACI
 name: "CACI International Inc"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 25.06
-quant_composite_score: 62.53
+net_score: 25.79
+quant_composite_score: 62.89
 market_cap: 16007377906.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -29,8 +29,9 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: a0e455195030d4ef0fe656949b4623dcba2db2ba7b580aba186b462e8225dad4
+- gate/note_convexity
+- liquidity/thin_risk
+wiki_state_hash: db2471fc39c41eb77093326e21a51bfad8b3133f665a568081eba5a4684c665c
 ---
 
 # CACI International Inc (CACI)
@@ -41,28 +42,28 @@ wiki_state_hash: a0e455195030d4ef0fe656949b4623dcba2db2ba7b580aba186b462e8225dad
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 25.06 / 62.53 |
+| Net Score / Quant Composite | 25.79 / 62.89 |
 | Market Cap | $16.01B (Sweet Spot $2B-$80B: Yes) |
 | Price | 720.67 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.631 / 0.414 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.670 / 0.446 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3711 / 0.3762 / 0.986 |
-| Primary 0.45d Spread / OI / DTE | 29.60% / 58 / 28 |
-| 25d Skew Norm / 5d Delta | -0.0609 / -0.0312 |
-| 25d Call Wing (Spread / OI) | 41.82% / 15.0 |
-| 25d Put Wing (Spread / OI) | 58.41% / 2.0 |
-| Risk Note |  | convexity_gate: spread 29.6%; OI 58 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.4114 / 0.3843 / 1.070 |
+| Primary 0.45d Spread / OI / DTE | 16.67% / 0 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0335 / 0.0682 |
+| 25d Call Wing (Spread / OI) | 40.49% / 0.0 |
+| 25d Put Wing (Spread / OI) | 41.19% / 0.0 |
+| Risk Note |  | convexity_gate: OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-20 (days: 32, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-20 (days: 30, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: JEDI (1.38%)
 
 ## Adversarial Red Team

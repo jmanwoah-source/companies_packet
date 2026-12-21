@@ -3,13 +3,13 @@ ticker: CDRE
 name: "Cadre Holdings, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -28.52
-quant_composite_score: 35.74
+net_score: -20.02
+quant_composite_score: 39.99
 market_cap: 1366599960.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 18d0bd49a17cfa127775d151f16d8212017a842fe88d529d732c34785ed30570
+wiki_state_hash: 86c69fdaf01543442453f55afb2dda68075fbfb7e093910be97da361adf8a008
 ---
 
 # Cadre Holdings, Inc. (CDRE)
@@ -31,12 +31,12 @@ wiki_state_hash: 18d0bd49a17cfa127775d151f16d8212017a842fe88d529d732c34785ed3057
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -28.52 / 35.74 |
+| Net Score / Quant Composite | -20.02 / 39.99 |
 | Market Cap | $1.37B (Sweet Spot $2B-$80B: No) |
 | Price | 31.84 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.357 / 0.607 |
+| Bull / Bear Edge | 0.405 / 0.578 |
 
 ## 45-DTE Options Surface
 

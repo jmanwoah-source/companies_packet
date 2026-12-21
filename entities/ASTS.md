@@ -3,15 +3,15 @@ ticker: ASTS
 name: "AST SpaceMobile, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -47.18
-quant_composite_score: 26.41
+net_score: -62.83
+quant_composite_score: 18.59
 market_cap: 11517828891.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "APPROVED"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "TIGHT"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -29,11 +29,12 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/tight
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 7708af8350a47b3d33acbe332d75500d96bd23f7c710abd02f7c2914875419d9
+wiki_state_hash: bb4dea021aaf5626cab8454f61f2baa351dce3a28dcc8ce29035c1035c59e4cb
 ---
 
 # AST SpaceMobile, Inc. (ASTS)
@@ -44,24 +45,23 @@ wiki_state_hash: 7708af8350a47b3d33acbe332d75500d96bd23f7c710abd02f7c2914875419d
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -47.18 / 26.41 |
+| Net Score / Quant Composite | -62.83 / 18.59 |
 | Market Cap | $11.52B (Sweet Spot $2B-$80B: Yes) |
 | Price | 28.12 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.357 / 0.793 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.238 / 0.866 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8785 / 0.9843 / 0.892 |
-| Primary 0.45d Spread / OI / DTE | 51.20% / 68 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1326 / N/A |
-| 25d Call Wing (Spread / OI) | 93.21% / 21.0 |
-| 25d Put Wing (Spread / OI) | 44.32% / 3.0 |
-| Risk Note |  | convexity_gate: spread 51.2%; OI 68 < 100 |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.9582 / 1.0235 / 0.936 |
+| Primary 0.45d Spread / OI / DTE | 5.76% / 3352 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0073 / -0.0579 |
+| 25d Call Wing (Spread / OI) | 0.00% / 1975.0 |
+| 25d Put Wing (Spread / OI) | 11.25% / 12635.0 |
 
 ## Catalyst & Constituent ETFs
 

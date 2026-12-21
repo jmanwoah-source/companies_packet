@@ -3,14 +3,14 @@ ticker: AMBA
 name: "Ambarella, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -77.43
-quant_composite_score: 11.28
+net_score: -71.37
+quant_composite_score: 14.31
 market_cap: 1545641958.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
@@ -29,9 +29,10 @@ tags:
 - etf/xsd
 - mcap/small
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 5eee3a2c43f947e47f37600fcf7df1e678e930d649254edf116d25cb9c4a1e55
+wiki_state_hash: 5e5dbde0c193c7432a937de5bd397d51279c5ba19da25d77b26ba6a49817980e
 ---
 
 # Ambarella, Inc. (AMBA)
@@ -42,24 +43,23 @@ wiki_state_hash: 5eee3a2c43f947e47f37600fcf7df1e678e930d649254edf116d25cb9c4a1e5
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -77.43 / 11.28 |
+| Net Score / Quant Composite | -71.37 / 14.31 |
 | Market Cap | $1.55B (Sweet Spot $2B-$80B: No) |
 | Price | 34.71 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.168 / 1.045 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.234 / 0.994 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6436 / 1.3561 / 0.475 |
-| Primary 0.45d Spread / OI / DTE | 88.37% / 0 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1159 / N/A |
-| 25d Call Wing (Spread / OI) | 133.33% / 1.0 |
-| 25d Put Wing (Spread / OI) | 115.79% / 1.0 |
-| Risk Note |  | convexity_gate: spread 88.4%; OI 0 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6421 / 1.3105 / 0.490 |
+| Primary 0.45d Spread / OI / DTE | 9.35% / 155 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0386 / 0.0122 |
+| 25d Call Wing (Spread / OI) | 26.42% / 97.0 |
+| 25d Put Wing (Spread / OI) | 44.07% / 66.0 |
 
 ## Catalyst & Constituent ETFs
 

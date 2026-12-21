@@ -3,8 +3,8 @@ ticker: LHX
 name: "L3Harris Technologies, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 33.48
-quant_composite_score: 66.74
+net_score: 47.68
+quant_composite_score: 73.84
 market_cap: 49158926010.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -33,7 +33,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 458522f8d3fd25f3497cb1ae079a120f9ca916ef308597fc24fbcfc88d62cb41
+wiki_state_hash: b517252047123a9d683f48147a717a5eeecb9cba1915a5ec91576357a5cdd97c
 ---
 
 # L3Harris Technologies, Inc. (LHX)
@@ -44,28 +44,28 @@ wiki_state_hash: 458522f8d3fd25f3497cb1ae079a120f9ca916ef308597fc24fbcfc88d62cb4
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 33.48 / 66.74 |
+| Net Score / Quant Composite | 47.68 / 73.84 |
 | Market Cap | $49.16B (Sweet Spot $2B-$80B: Yes) |
 | Price | 264.01 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.472 / 0.176 |
+| Bull / Bear Edge | 0.567 / 0.126 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.2633 / 0.2105 / 1.251 |
-| Primary 0.45d Spread / OI / DTE | 35.46% / 0 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1356 / 0.0927 |
-| 25d Call Wing (Spread / OI) | 93.33% / 0.0 |
-| 25d Put Wing (Spread / OI) | 53.33% / 1.0 |
-| Risk Note |  | convexity_gate: spread 35.5%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.2662 / 0.2253 / 1.182 |
+| Primary 0.45d Spread / OI / DTE | 25.00% / 648 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1198 / -0.0672 |
+| 25d Call Wing (Spread / OI) | 51.55% / 231.0 |
+| 25d Put Wing (Spread / OI) | 37.24% / 269.0 |
+| Risk Note |  | convexity_gate: spread 25.0% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 40, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-28 (days: 38, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (4.17%), JEDI (1.02%)
 
 <!-- STAGE5_START -->

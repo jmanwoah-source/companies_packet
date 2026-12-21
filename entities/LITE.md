@@ -3,14 +3,14 @@ ticker: LITE
 name: "Lumentum Holdings Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 38.76
-quant_composite_score: 69.38
+net_score: 49.54
+quant_composite_score: 74.77
 market_cap: 62680505708.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -28,13 +28,14 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/note_convexity
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 5a711fdbb75991f3fda916056808f3c8a05420328da3e11394184ed197501d52
+wiki_state_hash: 91cca0dae28946a695bcccfe120f6acdd7422b775f3dcb9ab6b913f9a7db64c5
 ---
 
 # Lumentum Holdings Inc. (LITE)
@@ -45,28 +46,28 @@ wiki_state_hash: 5a711fdbb75991f3fda916056808f3c8a05420328da3e11394184ed197501d5
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 38.76 / 69.38 |
+| Net Score / Quant Composite | 49.54 / 74.77 |
 | Market Cap | $62.68B (Sweet Spot $2B-$80B: Yes) |
 | Price | 691.19 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.720 / 0.373 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.817 / 0.355 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6739 / 1.1802 / 0.571 |
-| Primary 0.45d Spread / OI / DTE | 34.37% / 33 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0709 / 0.0838 |
-| 25d Call Wing (Spread / OI) | 49.65% / 18.0 |
-| 25d Put Wing (Spread / OI) | 31.27% / 0.0 |
-| Risk Note |  | convexity_gate: spread 34.4%; OI 33 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6976 / 1.1737 / 0.594 |
+| Primary 0.45d Spread / OI / DTE | 14.49% / 92 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1194 / 0.0207 |
+| 25d Call Wing (Spread / OI) | 62.69% / 37.0 |
+| 25d Put Wing (Spread / OI) | 36.68% / 156.0 |
+| Risk Note |  | convexity_gate: OI 92 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

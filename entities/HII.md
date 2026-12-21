@@ -3,14 +3,14 @@ ticker: HII
 name: "Huntington Ingalls Industries, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 63.07
-quant_composite_score: 81.54
+net_score: 61.78
+quant_composite_score: 80.89
 market_cap: 12156769510.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -29,9 +29,10 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/note_convexity
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: bf6aa828c07b5a1c5b79c171bcae26726ef30b141a3398a3ea03ef6088565bd3
+wiki_state_hash: 663b19cf29965b6d277a2871b778c506feab2f74a58eca9741ab3cd53da116c7
 ---
 
 # Huntington Ingalls Industries, Inc. (HII)
@@ -42,28 +43,28 @@ wiki_state_hash: bf6aa828c07b5a1c5b79c171bcae26726ef30b141a3398a3ea03ef6088565bd
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 63.07 / 81.54 |
+| Net Score / Quant Composite | 61.78 / 80.89 |
 | Market Cap | $12.16B (Sweet Spot $2B-$80B: Yes) |
 | Price | 308.50 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.731 / 0.099 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.655 / 0.042 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.2819 / 0.2570 / 1.097 |
-| Primary 0.45d Spread / OI / DTE | 29.51% / 31 / 28 |
-| 25d Skew Norm / 5d Delta | 0.2107 / N/A |
-| 25d Call Wing (Spread / OI) | 53.66% / 17.0 |
-| 25d Put Wing (Spread / OI) | 96.30% / 5.0 |
-| Risk Note |  | convexity_gate: spread 29.5%; OI 31 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.4121 / 0.2849 / 1.447 |
+| Primary 0.45d Spread / OI / DTE | 16.31% / 3 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0245 / -0.0278 |
+| 25d Call Wing (Spread / OI) | 45.26% / 0.0 |
+| 25d Put Wing (Spread / OI) | 43.37% / 0.0 |
+| Risk Note |  | convexity_gate: OI 3 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (2.00%)
 
 ## Adversarial Red Team

@@ -3,14 +3,14 @@ ticker: PENG
 name: "Penguin Solutions, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -47.01
-quant_composite_score: 26.49
+net_score: -32.42
+quant_composite_score: 33.79
 market_cap: 2631972772.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -29,10 +29,9 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/thin_risk
+- gate/note_low_liq
 - signal/filing_risk
-wiki_state_hash: 4d69025edc29d467d53a3cd5bbce016392ea64de3a3c537b3976411a15e28dc6
+wiki_state_hash: aaef7bb730ef770b36f7d570c5966cb85ab6720129543b3db0d4fd8495cd6852
 ---
 
 # Penguin Solutions, Inc. (PENG)
@@ -43,27 +42,28 @@ wiki_state_hash: 4d69025edc29d467d53a3cd5bbce016392ea64de3a3c537b3976411a15e28dc
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -47.01 / 26.49 |
+| Net Score / Quant Composite | -32.42 / 33.79 |
 | Market Cap | $2.63B (Sweet Spot $2B-$80B: Yes) |
 | Price | 43.42 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.402 / 0.835 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.509 / 0.795 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9532 / 1.2699 / 0.751 |
-| Primary 0.45d Spread / OI / DTE | 12.66% / 678 / 28 |
-| 25d Skew Norm / 5d Delta | 0.0855 / N/A |
-| 25d Call Wing (Spread / OI) | 25.45% / 1705.0 |
-| 25d Put Wing (Spread / OI) | 27.59% / 725.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8543 / 1.2685 / 0.673 |
+| Primary 0.45d Spread / OI / DTE | 21.28% / 9 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0781 / -0.0717 |
+| 25d Call Wing (Spread / OI) | 20.51% / 60.0 |
+| 25d Put Wing (Spread / OI) | 26.92% / 0.0 |
+| Risk Note |  | convexity_gate: spread 21.3%; OI 9 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-05 (days: 17, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-05 (days: 15, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: XSD (2.16%)
 
 <!-- STAGE5_START -->

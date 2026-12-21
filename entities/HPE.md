@@ -3,14 +3,14 @@ ticker: HPE
 name: "Hewlett Packard Enterprise Company"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 49.85
-quant_composite_score: 74.93
+net_score: 59.14
+quant_composite_score: 79.57
 market_cap: 63472185600.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -30,10 +30,11 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/tight
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: e989d796e17124dd83d0c09664b03869e06be0c1bc0bdbef8de350b598db531a
+wiki_state_hash: da2cd2d9246533c2ccfffcdf378b17cba0e80719af54d1ed52c045693ea93927
 ---
 
 # Hewlett Packard Enterprise Company (HPE)
@@ -44,24 +45,23 @@ wiki_state_hash: e989d796e17124dd83d0c09664b03869e06be0c1bc0bdbef8de350b598db531
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 49.85 / 74.93 |
+| Net Score / Quant Composite | 59.14 / 79.57 |
 | Market Cap | $63.47B (Sweet Spot $2B-$80B: Yes) |
 | Price | 48.32 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.744 / 0.278 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.843 / 0.265 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5341 / 1.1449 / 0.467 |
-| Primary 0.45d Spread / OI / DTE | 26.55% / 8 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1073 / N/A |
-| 25d Call Wing (Spread / OI) | 13.68% / 9.0 |
-| 25d Put Wing (Spread / OI) | 42.04% / 4.0 |
-| Risk Note |  | convexity_gate: spread 26.5%; OI 8 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5502 / 1.1472 / 0.480 |
+| Primary 0.45d Spread / OI / DTE | 6.71% / 810 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0751 / -0.0022 |
+| 25d Call Wing (Spread / OI) | 24.74% / 939.0 |
+| 25d Put Wing (Spread / OI) | 24.08% / 480.0 |
 
 ## Catalyst & Constituent ETFs
 

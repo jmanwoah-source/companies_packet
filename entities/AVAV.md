@@ -3,13 +3,13 @@ ticker: AVAV
 name: "AeroVironment, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -76.29
-quant_composite_score: 11.86
+net_score: -54.54
+quant_composite_score: 22.73
 market_cap: 6978794741.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
@@ -34,7 +34,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 97f077f8db7e2234033560b92f5a4c6dee53c1a63558b0d871ba287f291edd45
+wiki_state_hash: 1396d98e3a3adb911b08d2add97bcf7ad46ad922064bb180f33367bdd4cdd104
 ---
 
 # AeroVironment, Inc. (AVAV)
@@ -45,28 +45,28 @@ wiki_state_hash: 97f077f8db7e2234033560b92f5a4c6dee53c1a63558b0d871ba287f291edd4
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -76.29 / 11.86 |
+| Net Score / Quant Composite | -54.54 / 22.73 |
 | Market Cap | $6.98B (Sweet Spot $2B-$80B: Yes) |
 | Price | 137.33 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.276 / 1.129 |
+| Bull / Bear Edge | 0.416 / 0.936 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5604 / 1.2646 / 0.443 |
-| Primary 0.45d Spread / OI / DTE | 58.23% / 2 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1922 / 0.1242 |
-| 25d Call Wing (Spread / OI) | 57.34% / 48.0 |
-| 25d Put Wing (Spread / OI) | 101.96% / 0.0 |
-| Risk Note |  | convexity_gate: spread 58.2%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6086 / 1.2400 / 0.491 |
+| Primary 0.45d Spread / OI / DTE | 23.35% / 7 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0460 / -0.0147 |
+| 25d Call Wing (Spread / OI) | 86.32% / 1.0 |
+| 25d Put Wing (Spread / OI) | 27.64% / 36.0 |
+| Risk Note |  | convexity_gate: spread 23.4%; OI 7 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-08 (days: -11, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-08 (days: -13, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: JEDI (3.56%), SHLD (0.88%)
 
 ## Adversarial Red Team

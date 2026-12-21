@@ -3,15 +3,15 @@ ticker: SNOW
 name: "Snowflake Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -62.31
-quant_composite_score: 18.85
+net_score: -47.86
+quant_composite_score: 26.07
 market_cap: 105036256000.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,10 +28,10 @@ tags:
 - etf/qtum
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
+- gate/approved
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 6cc527f7d3c817b1e8f7fbb97df28392ed54cd0ddcade94792aa3b6cdf938383
+wiki_state_hash: c5089e3baa89c9c0ec19286da45605f675eb8959cd13926c754880bcbf8bc3e6
 ---
 
 # Snowflake Inc. (SNOW)
@@ -42,28 +42,27 @@ wiki_state_hash: 6cc527f7d3c817b1e8f7fbb97df28392ed54cd0ddcade94792aa3b6cdf93838
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -62.31 / 18.85 |
+| Net Score / Quant Composite | -47.86 / 26.07 |
 | Market Cap | $105.04B (Sweet Spot $2B-$80B: No) |
 | Price | 294.88 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.278 / 0.898 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.412 / 0.855 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4840 / 0.6218 / 0.778 |
-| Primary 0.45d Spread / OI / DTE | 18.71% / 2 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0709 / N/A |
-| 25d Call Wing (Spread / OI) | 35.21% / 4.0 |
-| 25d Put Wing (Spread / OI) | 23.46% / 23.0 |
-| Risk Note |  | convexity_gate: OI 2 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.4922 / 0.6123 / 0.804 |
+| Primary 0.45d Spread / OI / DTE | 9.78% / 679 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0433 / -0.0783 |
+| 25d Call Wing (Spread / OI) | 17.32% / 385.0 |
+| 25d Put Wing (Spread / OI) | 7.89% / 742.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: -17, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-02 (days: -19, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.59%)
 
 <!-- STAGE5_START -->

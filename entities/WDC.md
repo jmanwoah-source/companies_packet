@@ -3,14 +3,14 @@ ticker: WDC
 name: "Western Digital Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 71.78
-quant_composite_score: 85.89
+net_score: 73.63
+quant_composite_score: 86.81
 market_cap: 136665327300.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -27,9 +27,10 @@ tags:
 - pillar/ai_infra
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: d08d03d9e236b36e7c2880c2e98879dcf2c5912b550b4855906f5a3c263f8365
+wiki_state_hash: 13d1386e9e4ac09b737deaf48f0903c4b906eef682f3a62566ae7d83e46d8694
 ---
 
 # Western Digital Corporation (WDC)
@@ -40,28 +41,27 @@ wiki_state_hash: d08d03d9e236b36e7c2880c2e98879dcf2c5912b550b4855906f5a3c263f836
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 71.78 / 85.89 |
+| Net Score / Quant Composite | 73.63 / 86.81 |
 | Market Cap | $136.67B (Sweet Spot $2B-$80B: No) |
 | Price | 365.10 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.922 / 0.155 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.948 / 0.147 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6889 / 1.0788 / 0.639 |
-| Primary 0.45d Spread / OI / DTE | 44.06% / 27 / 42 |
-| 25d Skew Norm / 5d Delta | -0.0096 / -0.0836 |
-| 25d Call Wing (Spread / OI) | 105.11% / 6.0 |
-| 25d Put Wing (Spread / OI) | 78.07% / 9.0 |
-| Risk Note |  | convexity_gate: spread 44.1%; OI 27 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6447 / 1.0936 / 0.590 |
+| Primary 0.45d Spread / OI / DTE | 10.83% / 219 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0917 / 0.0162 |
+| 25d Call Wing (Spread / OI) | 6.45% / 52.0 |
+| 25d Put Wing (Spread / OI) | 41.15% / 7.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

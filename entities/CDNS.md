@@ -3,13 +3,13 @@ ticker: CDNS
 name: "Cadence Design Systems, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -50.29
-quant_composite_score: 24.86
+net_score: -51.19
+quant_composite_score: 24.4
 market_cap: 88989341070.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -33,7 +33,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: e43a5484bf3d4146688b83f8bd1b7b8aac3691698d21cc6f5caa112402f60dd8
+wiki_state_hash: c40d68cab7480ed5b755bda7834c1da98e293a08e8da09c8c53b9ce8cca7ba6b
 ---
 
 # Cadence Design Systems, Inc. (CDNS)
@@ -44,28 +44,28 @@ wiki_state_hash: e43a5484bf3d4146688b83f8bd1b7b8aac3691698d21cc6f5caa112402f60dd
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -50.29 / 24.86 |
+| Net Score / Quant Composite | -51.19 / 24.40 |
 | Market Cap | $88.99B (Sweet Spot $2B-$80B: No) |
 | Price | 324.33 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.351 / 0.821 |
+| Bull / Bear Edge | 0.366 / 0.846 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4190 / 0.5789 / 0.724 |
-| Primary 0.45d Spread / OI / DTE | 29.97% / 0 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0162 / N/A |
-| 25d Call Wing (Spread / OI) | 65.67% / 0.0 |
-| 25d Put Wing (Spread / OI) | 52.90% / 0.0 |
-| Risk Note |  | convexity_gate: spread 30.0%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4374 / 0.5787 / 0.756 |
+| Primary 0.45d Spread / OI / DTE | 24.04% / 61 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0743 / 0.0271 |
+| 25d Call Wing (Spread / OI) | 55.26% / 31.0 |
+| 25d Put Wing (Spread / OI) | 43.85% / 69.0 |
+| Risk Note |  | convexity_gate: spread 24.0%; OI 61 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (2.43%), ROBO (1.56%), QTUM (1.12%)
 
 <!-- STAGE5_START -->

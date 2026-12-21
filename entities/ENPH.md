@@ -3,8 +3,8 @@ ticker: ENPH
 name: "Enphase Energy, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 43.01
-quant_composite_score: 71.5
+net_score: 55.69
+quant_composite_score: 77.84
 market_cap: 2904292300.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: dfab7bf9e36635b38012bd13afd54da883a46e956356f72122f332c21c59c13f
+wiki_state_hash: d7e36fc60c50161cfe3e96853e15f0dbcb2e52d4539147c2f77e709ecd2e76e9
 ---
 
 # Enphase Energy, Inc. (ENPH)
@@ -44,28 +44,28 @@ wiki_state_hash: dfab7bf9e36635b38012bd13afd54da883a46e956356f72122f332c21c59c13
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 43.01 / 71.50 |
+| Net Score / Quant Composite | 55.69 / 77.84 |
 | Market Cap | $2.90B (Sweet Spot $2B-$80B: Yes) |
 | Price | 21.95 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.644 / 0.253 |
+| Bull / Bear Edge | 0.775 / 0.241 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.6840 / 0.6571 / 1.041 |
-| Primary 0.45d Spread / OI / DTE | 71.17% / 36 / 42 |
-| 25d Skew Norm / 5d Delta | -0.2923 / N/A |
-| 25d Call Wing (Spread / OI) | 177.01% / 15.0 |
-| 25d Put Wing (Spread / OI) | 130.56% / 1.0 |
-| Risk Note |  | convexity_gate: spread 71.2%; OI 36 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7319 / 0.6524 / 1.122 |
+| Primary 0.45d Spread / OI / DTE | 31.02% / 2960 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0072 / -0.0387 |
+| 25d Call Wing (Spread / OI) | 37.17% / 2320.0 |
+| 25d Put Wing (Spread / OI) | 13.25% / 1972.0 |
+| Risk Note |  | convexity_gate: spread 31.0% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.32%)
 
 <!-- STAGE5_START -->

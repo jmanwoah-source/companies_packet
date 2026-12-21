@@ -3,13 +3,13 @@ ticker: PLAB
 name: "Photronics, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 54.66
-quant_composite_score: 77.33
+net_score: 70.03
+quant_composite_score: 85.02
 market_cap: 1180533312.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -29,7 +29,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: da3652002aa83b82bf558fb689e1ce916907065e4e95b14f792140b2842f97ad
+wiki_state_hash: 7876b1d4c20b9e212c4abfc452bf576b781f598478e75e57d3ba2f74c448e669
 ---
 
 # Photronics, Inc. (PLAB)
@@ -40,28 +40,28 @@ wiki_state_hash: da3652002aa83b82bf558fb689e1ce916907065e4e95b14f792140b2842f97a
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 54.66 / 77.33 |
+| Net Score / Quant Composite | 70.03 / 85.02 |
 | Market Cap | $1.18B (Sweet Spot $2B-$80B: No) |
 | Price | 20.01 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.774 / 0.253 |
+| Bull / Bear Edge | 0.979 / 0.241 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4608 / 1.1859 / 0.389 |
-| Primary 0.45d Spread / OI / DTE | 38.10% / 400 / 28 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 40.00% / 7632.0 |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 38.1% |
+| IV 45d / RV 20d / Vol Ratio | 0.5029 / 1.1872 / 0.424 |
+| Primary 0.45d Spread / OI / DTE | 22.22% / 7 / 60 |
+| 25d Skew Norm / 5d Delta | -0.0255 / -0.0463 |
+| 25d Call Wing (Spread / OI) | 76.92% / 0.0 |
+| 25d Put Wing (Spread / OI) | 60.00% / 28.0 |
+| Risk Note |  | convexity_gate: spread 22.2%; OI 7 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-09 (days: -10, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-09 (days: -12, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

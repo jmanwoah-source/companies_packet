@@ -3,8 +3,8 @@ ticker: LMT
 name: "Lockheed Martin Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 49.72
-quant_composite_score: 74.86
+net_score: 56.09
+quant_composite_score: 78.05
 market_cap: 138870749382.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: abfef28cafaf3983c10f71598806c8d6fb53e08cc0c02f5f6c1b957a9cd015b3
+wiki_state_hash: 18d38a6848c32a52fadb2c9f1f8492368f54e8b8fc7cfe66f49666ffdcbcc8a7
 ---
 
 # Lockheed Martin Corporation (LMT)
@@ -42,28 +42,28 @@ wiki_state_hash: abfef28cafaf3983c10f71598806c8d6fb53e08cc0c02f5f6c1b957a9cd015b
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 49.72 / 74.86 |
+| Net Score / Quant Composite | 56.09 / 78.05 |
 | Market Cap | $138.87B (Sweet Spot $2B-$80B: No) |
 | Price | 601.16 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.537 / 0.073 |
+| Bull / Bear Edge | 0.609 / 0.070 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.2929 / 0.2499 / 1.172 |
-| Primary 0.45d Spread / OI / DTE | 42.86% / 2 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0591 / -0.0567 |
-| 25d Call Wing (Spread / OI) | 89.57% / 1.0 |
-| 25d Put Wing (Spread / OI) | 101.08% / 5.0 |
-| Risk Note |  | convexity_gate: spread 42.9%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3147 / 0.2681 / 1.174 |
+| Primary 0.45d Spread / OI / DTE | 23.81% / 0 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0515 / -0.1143 |
+| 25d Call Wing (Spread / OI) | 31.58% / 4.0 |
+| 25d Put Wing (Spread / OI) | 34.67% / 0.0 |
+| Risk Note |  | convexity_gate: spread 23.8%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 38, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-26 (days: 36, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (7.47%), QTUM (1.48%)
 
 ## Adversarial Red Team

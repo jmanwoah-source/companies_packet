@@ -3,15 +3,15 @@ ticker: DELL
 name: "Dell Technologies Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 54.49
-quant_composite_score: 77.25
+net_score: 63.25
+quant_composite_score: 81.62
 market_cap: 221032786394.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "TIGHT"
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
@@ -27,10 +27,10 @@ tags:
 - pillar/ai_infra
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_convexity
+- gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: d79d297e8721ea4967dde96555e66c9ce7fc2999e7bf756af4c82e84b1e706b8
+wiki_state_hash: 6d36a409cd3da4e1b9cc0c1ae4d3b8710013dc33ef1243de2cfd21de03a879f8
 ---
 
 # Dell Technologies Inc. (DELL)
@@ -41,24 +41,23 @@ wiki_state_hash: d79d297e8721ea4967dde96555e66c9ce7fc2999e7bf756af4c82e84b1e706b
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 54.49 / 77.25 |
+| Net Score / Quant Composite | 63.25 / 81.62 |
 | Market Cap | $221.03B (Sweet Spot $2B-$80B: No) |
 | Price | 354.49 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.767 / 0.247 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.869 / 0.236 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6408 / 1.2196 / 0.525 |
-| Primary 0.45d Spread / OI / DTE | 7.88% / 7 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0782 / N/A |
-| 25d Call Wing (Spread / OI) | 28.72% / 19.0 |
-| 25d Put Wing (Spread / OI) | 20.32% / 10.0 |
-| Risk Note |  | convexity_gate: OI 7 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6103 / 1.2196 / 0.500 |
+| Primary 0.45d Spread / OI / DTE | 7.91% / 677 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0941 / -0.0027 |
+| 25d Call Wing (Spread / OI) | 13.52% / 204.0 |
+| 25d Put Wing (Spread / OI) | 5.54% / 439.0 |
 
 ## Catalyst & Constituent ETFs
 

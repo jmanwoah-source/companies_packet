@@ -3,14 +3,14 @@ ticker: BE
 name: "Bloom Energy Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 52.02
-quant_composite_score: 76.01
+net_score: 67.74
+quant_composite_score: 83.87
 market_cap: 62936439387.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -29,10 +29,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
+- liquidity/tight
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: bc239a5723a8276ac8aa2f876d95a2583b1e1b8f44a93768e94b7b0f2c0d161f
+wiki_state_hash: 4f31bab28ff4afd0970e662c66c4162db7e290c9f9cfe81b44e607022125cf1f
 ---
 
 # Bloom Energy Corporation (BE)
@@ -43,27 +43,27 @@ wiki_state_hash: bc239a5723a8276ac8aa2f876d95a2583b1e1b8f44a93768e94b7b0f2c0d161
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 52.02 / 76.01 |
+| Net Score / Quant Composite | 67.74 / 83.87 |
 | Market Cap | $62.94B (Sweet Spot $2B-$80B: Yes) |
 | Price | 212.87 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 0.754 / 0.264 |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.952 / 0.252 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7392 / 1.4288 / 0.517 |
-| Primary 0.45d Spread / OI / DTE | 14.09% / 139 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0561 / -0.0052 |
-| 25d Call Wing (Spread / OI) | 12.32% / 108.0 |
-| 25d Put Wing (Spread / OI) | 12.13% / 102.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7754 / 1.4254 / 0.544 |
+| Primary 0.45d Spread / OI / DTE | 5.15% / 1659 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0448 / -0.0438 |
+| 25d Call Wing (Spread / OI) | 7.74% / 3523.0 |
+| 25d Put Wing (Spread / OI) | 2.01% / 2843.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

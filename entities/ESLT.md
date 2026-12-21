@@ -3,13 +3,13 @@ ticker: ESLT
 name: "Elbit Systems Ltd."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -24.18
-quant_composite_score: 37.91
+net_score: 0.71
+quant_composite_score: 50.35
 market_cap: 39733575871.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 065c169cfa78017b44c9cb3ddaba230f5318a5cd47fdf35e537af80ebff29c8b
+wiki_state_hash: 6fdc13f660b0b98260861481d452fc993107321732f50b5b456f5ee57ce6574c
 ---
 
 # Elbit Systems Ltd. (ESLT)
@@ -33,24 +33,24 @@ wiki_state_hash: 065c169cfa78017b44c9cb3ddaba230f5318a5cd47fdf35e537af80ebff29c8
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -24.18 / 37.91 |
+| Net Score / Quant Composite | 0.71 / 50.35 |
 | Market Cap | $39.73B (Sweet Spot $2B-$80B: Yes) |
 | Price | 847.52 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.397 / 0.607 |
+| Bull / Bear Edge | 0.531 / 0.525 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3008 / 0.3214 / 0.936 |
-| Primary 0.45d Spread / OI / DTE | 25.00% / 5 / 28 |
-| 25d Skew Norm / 5d Delta | 0.1120 / 0.0215 |
-| 25d Call Wing (Spread / OI) | 69.77% / 6.0 |
-| 25d Put Wing (Spread / OI) | 63.76% / 0.0 |
-| Risk Note |  | convexity_gate: spread 25.0%; OI 5 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3296 / 0.2971 / 1.109 |
+| Primary 0.45d Spread / OI / DTE | 19.63% / 0 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0179 / -0.0935 |
+| 25d Call Wing (Spread / OI) | 48.84% / 0.0 |
+| 25d Put Wing (Spread / OI) | 33.24% / 2.0 |
+| Risk Note |  | convexity_gate: spread 19.6%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

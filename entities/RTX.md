@@ -3,15 +3,15 @@ ticker: RTX
 name: "RTX Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 18.62
-quant_composite_score: 59.31
+net_score: 42.0
+quant_composite_score: 71.0
 market_cap: 272182048000.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "THIN_RISK"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -30,10 +30,11 @@ tags:
 - etf/shld
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: e360dff67def7be37d565e028d9d6196863d6fb08621fa4b1ba19abf9fbdf493
+wiki_state_hash: 68bec8ae6f1279610484e6a9a8b4a9ce2ac2de22525be15fc3a010408b2af0c5
 ---
 
 # RTX Corporation (RTX)
@@ -44,28 +45,27 @@ wiki_state_hash: e360dff67def7be37d565e028d9d6196863d6fb08621fa4b1ba19abf9fbdf49
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 18.62 / 59.31 |
+| Net Score / Quant Composite | 42.00 / 71.00 |
 | Market Cap | $272.18B (Sweet Spot $2B-$80B: No) |
 | Price | 201.70 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.423 / 0.263 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / OK |
+| Bull / Bear Edge | 0.555 / 0.175 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.2779 / 0.2044 / 1.360 |
-| Primary 0.45d Spread / OI / DTE | 51.97% / 7 / 42 |
-| 25d Skew Norm / 5d Delta | 0.2206 / 0.1336 |
-| 25d Call Wing (Spread / OI) | 67.86% / 99.0 |
-| 25d Put Wing (Spread / OI) | 92.68% / 5.0 |
-| Risk Note |  | convexity_gate: spread 52.0%; OI 7 < 100 |
+| Status / Conv Flag | APPROVED / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.2687 / 0.2087 / 1.288 |
+| Primary 0.45d Spread / OI / DTE | 14.33% / 1760 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0424 / -0.0461 |
+| 25d Call Wing (Spread / OI) | 8.22% / 2367.0 |
+| 25d Put Wing (Spread / OI) | 15.95% / 894.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 38, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-26 (days: 36, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (7.40%), QTUM (1.48%), JEDI (0.68%)
 
 <!-- STAGE5_START -->

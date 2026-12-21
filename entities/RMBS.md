@@ -3,14 +3,14 @@ ticker: RMBS
 name: "Rambus Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 71.54
-quant_composite_score: 85.77
+net_score: 73.08
+quant_composite_score: 86.54
 market_cap: 10438647120.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "TIGHT"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -30,10 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/tight
+- liquidity/thin_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: a49e3ee65236fc71e6b06a60c33eea755a5f72451243832d6f6e6e5b615ca690
+wiki_state_hash: ac684bf719e65f25304384930a971c2a21cab3f7b6a9411699391569ea5bffdc
 ---
 
 # Rambus Inc. (RMBS)
@@ -44,27 +44,27 @@ wiki_state_hash: a49e3ee65236fc71e6b06a60c33eea755a5f72451243832d6f6e6e5b615ca69
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 71.54 / 85.77 |
+| Net Score / Quant Composite | 73.08 / 86.54 |
 | Market Cap | $10.44B (Sweet Spot $2B-$80B: Yes) |
 | Price | 97.47 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.827 / 0.063 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.914 / 0.123 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6258 / 1.0623 / 0.589 |
-| Primary 0.45d Spread / OI / DTE | 4.38% / 156 / 28 |
-| 25d Skew Norm / 5d Delta | 0.0331 / N/A |
-| 25d Call Wing (Spread / OI) | 14.81% / 707.0 |
-| 25d Put Wing (Spread / OI) | 64.22% / 63.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7066 / 1.0498 / 0.673 |
+| Primary 0.45d Spread / OI / DTE | 15.38% / 118 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0651 / 0.1109 |
+| 25d Call Wing (Spread / OI) | 55.07% / 223.0 |
+| 25d Put Wing (Spread / OI) | 44.66% / 166.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-01 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-01 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (3.04%)
 
 ## Adversarial Red Team

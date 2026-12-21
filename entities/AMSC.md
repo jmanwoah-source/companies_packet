@@ -3,13 +3,13 @@ ticker: AMSC
 name: "American Superconductor Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -74.24
-quant_composite_score: 12.88
+net_score: -77.91
+quant_composite_score: 11.05
 market_cap: 1289389067.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
@@ -29,7 +29,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 1cf753675841d0b173b7acdf8891b83dd81f007a8a1d50e2508652bc855d2f16
+wiki_state_hash: 0b3836c24e64eea0365e3295cb63a285fb256d8a9dd29e5be40ab25b35cb7ad6
 ---
 
 # American Superconductor Corporation (AMSC)
@@ -40,28 +40,28 @@ wiki_state_hash: 1cf753675841d0b173b7acdf8891b83dd81f007a8a1d50e2508652bc855d2f1
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -74.24 / 12.88 |
+| Net Score / Quant Composite | -77.91 / 11.05 |
 | Market Cap | $1.29B (Sweet Spot $2B-$80B: No) |
 | Price | 26.61 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.245 / 1.057 |
+| Bull / Bear Edge | 0.180 / 1.067 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5854 / 0.9852 / 0.594 |
-| Primary 0.45d Spread / OI / DTE | 63.83% / 75 / 28 |
-| 25d Skew Norm / 5d Delta | -0.0533 / -0.0602 |
-| 25d Call Wing (Spread / OI) | 66.67% / 491.0 |
-| 25d Put Wing (Spread / OI) | 93.33% / 55.0 |
-| Risk Note |  | convexity_gate: spread 63.8%; OI 75 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7365 / 0.9798 / 0.752 |
+| Primary 0.45d Spread / OI / DTE | 30.93% / 19 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1393 / 0.1548 |
+| 25d Call Wing (Spread / OI) | 78.79% / 2.0 |
+| 25d Put Wing (Spread / OI) | 64.00% / 0.0 |
+| Risk Note |  | convexity_gate: spread 30.9%; OI 19 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.17%)
 
 ## Adversarial Red Team

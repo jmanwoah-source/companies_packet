@@ -3,14 +3,14 @@ ticker: LSCC
 name: "Lattice Semiconductor Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -3.19
-quant_composite_score: 48.41
+net_score: -3.38
+quant_composite_score: 48.31
 market_cap: 26324553147.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: null
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
@@ -30,11 +30,12 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/filing_risk
-wiki_state_hash: f6eb622c5abf0b8d72edcc52c8e3b7bc9ff44f1f7b078e0327bd93f918c681c0
+wiki_state_hash: d6a0e657e27fe29930e991c9a21134d7d2e83f2d0716e53eb63e0b63bd6f4b69
 ---
 
 # Lattice Semiconductor Corporation (LSCC)
@@ -45,28 +46,27 @@ wiki_state_hash: f6eb622c5abf0b8d72edcc52c8e3b7bc9ff44f1f7b078e0327bd93f918c681c
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -3.19 / 48.41 |
+| Net Score / Quant Composite | -3.38 / 48.31 |
 | Market Cap | $26.32B (Sweet Spot $2B-$80B: Yes) |
 | Price | 185.09 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.554 / 0.581 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.585 / 0.614 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6636 / 1.1590 / 0.573 |
-| Primary 0.45d Spread / OI / DTE | 35.05% / 753 / 28 |
-| 25d Skew Norm / 5d Delta | -0.0277 / N/A |
-| 25d Call Wing (Spread / OI) | 46.91% / 1170.0 |
-| 25d Put Wing (Spread / OI) | 24.76% / 548.0 |
-| Risk Note |  | convexity_gate: spread 35.1% |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7562 / 1.1536 / 0.655 |
+| Primary 0.45d Spread / OI / DTE | 14.24% / 407 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0618 / 0.0365 |
+| 25d Call Wing (Spread / OI) | 22.86% / 225.0 |
+| 25d Put Wing (Spread / OI) | 23.53% / 85.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (4.37%), QTUM (1.83%)
 
 ## Adversarial Red Team

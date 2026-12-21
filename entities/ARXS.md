@@ -3,13 +3,13 @@ ticker: ARXS
 name: "Arxis, Inc. Class A Common Stock"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -33.07
-quant_composite_score: 33.47
+net_score: -24.92
+quant_composite_score: 37.54
 market_cap: 23793373152.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
@@ -28,11 +28,11 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
+- gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/sympathy_lag
-wiki_state_hash: f0e9c10c55e79ab3635e43a6e62dcab4631b5ce04df4e1f2138b88a874207f09
+wiki_state_hash: b3e055d0366cb1e29769fb28c12ed1f7cfce322784774714105a28efa3ba4de8
 ---
 
 # Arxis, Inc. Class A Common Stock (ARXS)
@@ -43,28 +43,28 @@ wiki_state_hash: f0e9c10c55e79ab3635e43a6e62dcab4631b5ce04df4e1f2138b88a874207f0
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -33.07 / 33.47 |
+| Net Score / Quant Composite | -24.92 / 37.54 |
 | Market Cap | $23.79B (Sweet Spot $2B-$80B: Yes) |
 | Price | 55.28 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.339 / 0.631 |
+| Bull / Bear Edge | 0.385 / 0.601 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 28 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.5378 / 0.5649 / 0.952 |
+| Primary 0.45d Spread / OI / DTE | 29.27% / 1228 / 60 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 192.31% / 68.0 |
-| 25d Put Wing (Spread / OI) | 192.59% / 110.0 |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | 133.33% / 182.0 |
+| Risk Note |  | convexity_gate: spread 29.3% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 39, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 37, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

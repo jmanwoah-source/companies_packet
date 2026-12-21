@@ -3,12 +3,12 @@ ticker: QUBT
 name: "Quantum Computing, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -23.31
-quant_composite_score: 38.35
+net_score: -7.27
+quant_composite_score: 46.36
 market_cap: 1402438264.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/sympathy_lag
-wiki_state_hash: 311c16be194d1e8c6f9fea912e864463326c87aab7cd2b87f89bb1692fd6e751
+wiki_state_hash: d8bcdef397f51117b14910ec460b7eb9d32a82c193b9b39a00b0f20075278fb0
 ---
 
 # Quantum Computing, Inc. (QUBT)
@@ -42,24 +42,24 @@ wiki_state_hash: 311c16be194d1e8c6f9fea912e864463326c87aab7cd2b87f89bb1692fd6e75
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -23.31 / 38.35 |
+| Net Score / Quant Composite | -7.27 / 46.36 |
 | Market Cap | $1.40B (Sweet Spot $2B-$80B: No) |
 | Price | 6.18 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.396 / 0.598 |
+| Bull / Bear Edge | 0.592 / 0.654 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.9654 / 1.0313 / 0.936 |
-| Primary 0.45d Spread / OI / DTE | 77.37% / 40 / 42 |
-| 25d Skew Norm / 5d Delta | -0.3678 / N/A |
-| 25d Call Wing (Spread / OI) | 192.98% / 0.0 |
-| 25d Put Wing (Spread / OI) | 188.89% / 0.0 |
-| Risk Note |  | convexity_gate: spread 77.4%; OI 40 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8473 / 1.0595 / 0.800 |
+| Primary 0.45d Spread / OI / DTE | 27.45% / 36 / 60 |
+| 25d Skew Norm / 5d Delta | -0.0588 / -0.2333 |
+| 25d Call Wing (Spread / OI) | 102.22% / 385.0 |
+| 25d Put Wing (Spread / OI) | 121.74% / 312.0 |
+| Risk Note |  | convexity_gate: spread 27.5%; OI 36 < 100 |
 
 ## Catalyst & Constituent ETFs
 

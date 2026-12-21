@@ -3,8 +3,8 @@ ticker: SNDK
 name: "Sandisk Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 84.02
-quant_composite_score: 92.01
+net_score: 88.21
+quant_composite_score: 94.1
 market_cap: 105089240800.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -30,7 +30,7 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 9d02a3c26136b92782e0ef28a6aace5ab0d46cad6465481baeefd5f2c3cfa581
+wiki_state_hash: df37971aee5d7255678eeac4ab10b84f8a69a997f30fd1d3046a00fc3c26be98
 ---
 
 # Sandisk Corporation (SNDK)
@@ -41,27 +41,27 @@ wiki_state_hash: 9d02a3c26136b92782e0ef28a6aace5ab0d46cad6465481baeefd5f2c3cfa58
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 84.02 / 92.01 |
+| Net Score / Quant Composite | 88.21 / 94.10 |
 | Market Cap | $105.09B (Sweet Spot $2B-$80B: No) |
 | Price | 92.32 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 1.039 / 0.000 |
+| Bull / Bear Edge | 1.177 / 0.000 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8712 / 1.3735 / 0.634 |
-| Primary 0.45d Spread / OI / DTE | 5.00% / 544 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0332 / -0.0342 |
-| 25d Call Wing (Spread / OI) | 9.23% / 298.0 |
-| 25d Put Wing (Spread / OI) | 5.71% / 154.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8685 / 1.3794 / 0.630 |
+| Primary 0.45d Spread / OI / DTE | 6.59% / 973 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0067 / -0.0503 |
+| 25d Call Wing (Spread / OI) | 10.00% / 4555.0 |
+| 25d Put Wing (Spread / OI) | 6.90% / 1402.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

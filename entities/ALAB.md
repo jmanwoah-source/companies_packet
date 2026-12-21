@@ -3,8 +3,8 @@ ticker: ALAB
 name: "Astera Labs, Inc. Common Stock"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 5.25
-quant_composite_score: 52.62
+net_score: 9.9
+quant_composite_score: 54.95
 market_cap: 42056061683.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -36,7 +36,7 @@ tags:
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 25662c38714c485a1ca7229e4308cbcc2f7b5f2c1c99e067b786396f1b43bf8b
+wiki_state_hash: 9a59004662887c457f9ba4cfaefd4a9147e87b9f1a9d1edb03756902339d91a7
 ---
 
 # Astera Labs, Inc. Common Stock (ALAB)
@@ -47,28 +47,28 @@ wiki_state_hash: 25662c38714c485a1ca7229e4308cbcc2f7b5f2c1c99e067b786396f1b43bf8
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 5.25 / 52.62 |
+| Net Score / Quant Composite | 9.90 / 54.95 |
 | Market Cap | $42.06B (Sweet Spot $2B-$80B: Yes) |
 | Price | 240.62 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.529 / 0.484 |
+| Bull / Bear Edge | 0.610 / 0.525 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8126 / 1.4748 / 0.551 |
-| Primary 0.45d Spread / OI / DTE | 32.98% / 371 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0807 / N/A |
-| 25d Call Wing (Spread / OI) | 68.80% / 0.0 |
-| 25d Put Wing (Spread / OI) | 50.61% / 11.0 |
-| Risk Note |  | convexity_gate: spread 33.0% |
+| IV 45d / RV 20d / Vol Ratio | 0.8047 / 1.4711 / 0.547 |
+| Primary 0.45d Spread / OI / DTE | 22.94% / 54 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1225 / 0.0681 |
+| 25d Call Wing (Spread / OI) | 52.39% / 2.0 |
+| 25d Put Wing (Spread / OI) | 40.91% / 7.0 |
+| Risk Note |  | convexity_gate: spread 22.9%; OI 54 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.20%), SMH (0.98%), QTUM (0.96%)
 
 ## Adversarial Red Team

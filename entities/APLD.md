@@ -3,14 +3,14 @@ ticker: APLD
 name: "Applied Digital Corp."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -69.4
-quant_composite_score: 15.3
+net_score: -63.23
+quant_composite_score: 18.39
 market_cap: 3710290208.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -29,9 +29,10 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 1fe2ef24b56a92c2ae9842572188fe1107d11b5f12069f09ef685beeebf8711f
+wiki_state_hash: 61e94b6350ef0b4e6246c0e610e264d966920d5933504e17424b4991afec8222
 ---
 
 # Applied Digital Corp. (APLD)
@@ -42,28 +43,27 @@ wiki_state_hash: 1fe2ef24b56a92c2ae9842572188fe1107d11b5f12069f09ef685beeebf8711
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -69.40 / 15.30 |
+| Net Score / Quant Composite | -63.23 / 18.39 |
 | Market Cap | $3.71B (Sweet Spot $2B-$80B: Yes) |
 | Price | 12.27 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.325 / 1.052 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.368 / 1.001 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.0239 / 1.4296 / 0.716 |
-| Primary 0.45d Spread / OI / DTE | 148.59% / 10 / 42 |
-| 25d Skew Norm / 5d Delta | -0.0513 / -0.1306 |
-| 25d Call Wing (Spread / OI) | 195.35% / 18.0 |
-| 25d Put Wing (Spread / OI) | 142.40% / 82.0 |
-| Risk Note |  | convexity_gate: spread 148.6%; OI 10 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9961 / 1.4474 / 0.688 |
+| Primary 0.45d Spread / OI / DTE | 7.45% / 282 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0094 / -0.1096 |
+| 25d Call Wing (Spread / OI) | 58.41% / 344.0 |
+| 25d Put Wing (Spread / OI) | 57.14% / 155.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-06 (days: 18, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-06 (days: 16, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: DTCR (2.06%)
 
 ## Adversarial Red Team

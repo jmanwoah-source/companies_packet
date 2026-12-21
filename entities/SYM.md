@@ -3,13 +3,13 @@ ticker: SYM
 name: "Symbotic Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 71.27
-quant_composite_score: 85.64
+net_score: 84.16
+quant_composite_score: 92.08
 market_cap: 20764241806.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/filing_risk
-wiki_state_hash: a4d6c47e7d28abf5ff893a255e338f924930e5ec61642e8a36d7a18cddb26bcc
+wiki_state_hash: ec64f1d4d583a1de6b20771ca60c888b8e592a128129e6f550137d6cc61b6f22
 ---
 
 # Symbotic Inc. (SYM)
@@ -42,28 +42,28 @@ wiki_state_hash: a4d6c47e7d28abf5ff893a255e338f924930e5ec61642e8a36d7a18cddb26bc
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 71.27 / 85.64 |
+| Net Score / Quant Composite | 84.16 / 92.08 |
 | Market Cap | $20.76B (Sweet Spot $2B-$80B: Yes) |
 | Price | 34.06 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.897 / 0.138 |
+| Bull / Bear Edge | 1.114 / 0.071 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5162 / 0.8137 / 0.634 |
-| Primary 0.45d Spread / OI / DTE | 121.21% / 2 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1304 / 0.1005 |
-| 25d Call Wing (Spread / OI) | 190.00% / 1.0 |
-| 25d Put Wing (Spread / OI) | 54.55% / 3.0 |
-| Risk Note |  | convexity_gate: spread 121.2%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7295 / 0.8240 / 0.885 |
+| Primary 0.45d Spread / OI / DTE | 44.07% / 115 / 60 |
+| 25d Skew Norm / 5d Delta | -0.0914 / -0.1469 |
+| 25d Call Wing (Spread / OI) | 103.70% / 198.0 |
+| 25d Put Wing (Spread / OI) | 62.86% / 723.0 |
+| Risk Note |  | convexity_gate: spread 44.1% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.28%)
 
 ## Adversarial Red Team

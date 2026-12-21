@@ -3,8 +3,8 @@ ticker: ADSK
 name: "Autodesk, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -0.16
-quant_composite_score: 49.92
+net_score: 20.02
+quant_composite_score: 60.01
 market_cap: 46334080000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: c3a0b44e618c0b0ae6ebfd7c82ab712830e6e04668b79773f82e9b1086784ac1
+wiki_state_hash: 10e117fe95c9edaf0827903d386b8030275c7cdbf4169fc4bef5fcd3d69dc4e3
 ---
 
 # Autodesk, Inc. (ADSK)
@@ -42,24 +42,24 @@ wiki_state_hash: c3a0b44e618c0b0ae6ebfd7c82ab712830e6e04668b79773f82e9b1086784ac
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -0.16 / 49.92 |
+| Net Score / Quant Composite | 20.02 / 60.01 |
 | Market Cap | $46.33B (Sweet Spot $2B-$80B: Yes) |
 | Price | 222.76 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.484 / 0.485 |
+| Bull / Bear Edge | 0.608 / 0.435 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3775 / 0.3931 / 0.960 |
-| Primary 0.45d Spread / OI / DTE | 71.26% / 1 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0665 / 0.0531 |
-| 25d Call Wing (Spread / OI) | 144.83% / 0.0 |
-| 25d Put Wing (Spread / OI) | 129.41% / 0.0 |
-| Risk Note |  | convexity_gate: spread 71.3%; OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4101 / 0.3857 / 1.063 |
+| Primary 0.45d Spread / OI / DTE | 55.91% / 4 / 60 |
+| 25d Skew Norm / 5d Delta | -0.0410 / -0.0831 |
+| 25d Call Wing (Spread / OI) | 58.06% / 1.0 |
+| 25d Put Wing (Spread / OI) | 14.88% / 428.0 |
+| Risk Note |  | convexity_gate: spread 55.9%; OI 4 < 100 |
 
 ## Catalyst & Constituent ETFs
 

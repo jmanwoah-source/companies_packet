@@ -3,8 +3,8 @@ ticker: NOC
 name: "Northrop Grumman Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 41.56
-quant_composite_score: 70.78
+net_score: 53.11
+quant_composite_score: 76.56
 market_cap: 79651022880.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -32,7 +32,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: e0efd06a92316582ab7af0baef476c7455f43995916edac7ab1f95317d63627a
+wiki_state_hash: 8fea422842632f04392bca55aad37c2bb60247146a711a0b007ac1df8432c0cc
 ---
 
 # Northrop Grumman Corporation (NOC)
@@ -43,28 +43,28 @@ wiki_state_hash: e0efd06a92316582ab7af0baef476c7455f43995916edac7ab1f95317d63627
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 41.56 / 70.78 |
+| Net Score / Quant Composite | 53.11 / 76.56 |
 | Market Cap | $79.65B (Sweet Spot $2B-$80B: Yes) |
 | Price | 560.67 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.486 / 0.110 |
+| Bull / Bear Edge | 0.608 / 0.105 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.2981 / 0.2467 / 1.208 |
-| Primary 0.45d Spread / OI / DTE | 38.74% / 8 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1248 / N/A |
-| 25d Call Wing (Spread / OI) | 89.86% / 0.0 |
-| 25d Put Wing (Spread / OI) | 93.62% / 0.0 |
-| Risk Note |  | convexity_gate: spread 38.7%; OI 8 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3073 / 0.2616 / 1.175 |
+| Primary 0.45d Spread / OI / DTE | 23.66% / 18 / 60 |
+| 25d Skew Norm / 5d Delta | -0.0212 / -0.2987 |
+| 25d Call Wing (Spread / OI) | 40.86% / 24.0 |
+| 25d Put Wing (Spread / OI) | 78.61% / 11.0 |
+| Risk Note |  | convexity_gate: spread 23.7%; OI 18 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 38, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-26 (days: 36, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (7.38%), QTUM (1.35%)
 
 <!-- STAGE5_START -->

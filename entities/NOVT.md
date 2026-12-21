@@ -3,13 +3,13 @@ ticker: NOVT
 name: "Novanta Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -61.92
-quant_composite_score: 19.04
+net_score: -66.13
+quant_composite_score: 16.94
 market_cap: 4960715026.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: a95bea3ac2337caa7f0c2b6121b2950dc3a1aef1229e55b973fdffcfefdb02bc
+wiki_state_hash: b43ae3680fcb4f77baa684b25359e34b804d9914bb7c0cc37107f87469412152
 ---
 
 # Novanta Inc. (NOVT)
@@ -42,24 +42,24 @@ wiki_state_hash: a95bea3ac2337caa7f0c2b6121b2950dc3a1aef1229e55b973fdffcfefdb02b
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -61.92 / 19.04 |
+| Net Score / Quant Composite | -66.13 / 16.94 |
 | Market Cap | $4.96B (Sweet Spot $2B-$80B: Yes) |
 | Price | 131.16 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.280 / 0.895 |
+| Bull / Bear Edge | 0.285 / 0.961 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4784 / 0.7199 / 0.664 |
-| Primary 0.45d Spread / OI / DTE | 71.56% / 2 / 28 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 168.63% / 15.0 |
-| Risk Note |  | convexity_gate: spread 71.6%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4126 / 0.7178 / 0.575 |
+| Primary 0.45d Spread / OI / DTE | 49.06% / 2 / 60 |
+| 25d Skew Norm / 5d Delta | 0.2504 / 0.5189 |
+| 25d Call Wing (Spread / OI) | 106.38% / 2.0 |
+| 25d Put Wing (Spread / OI) | 80.77% / 4.0 |
+| Risk Note |  | convexity_gate: spread 49.1%; OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 

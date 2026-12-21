@@ -3,15 +3,15 @@ ticker: RDNT
 name: "RadNet, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -75.36
-quant_composite_score: 12.32
+net_score: -73.91
+quant_composite_score: 13.04
 market_cap: 5022687114.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 2537487e1637e115dd95ccb6afdd9cadc7ef5609db0fa517c835df2d08ebe87f
+wiki_state_hash: 6274d0826245506a6cd29e74398ccd12e2c006cce311a4c9a04306d610eec406
 ---
 
 # RadNet, Inc. (RDNT)
@@ -43,24 +43,24 @@ wiki_state_hash: 2537487e1637e115dd95ccb6afdd9cadc7ef5609db0fa517c835df2d08ebe87
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -75.36 / 12.32 |
+| Net Score / Quant Composite | -73.91 / 13.04 |
 | Market Cap | $5.02B (Sweet Spot $2B-$80B: Yes) |
 | Price | 63.76 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.131 / 0.965 |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.113 / 0.919 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.4992 / 0.4976 / 1.003 |
-| Primary 0.45d Spread / OI / DTE | 108.20% / 11 / 28 |
-| 25d Skew Norm / 5d Delta | -0.0531 / N/A |
-| 25d Call Wing (Spread / OI) | 108.77% / 155.0 |
-| 25d Put Wing (Spread / OI) | 113.85% / 502.0 |
-| Risk Note |  | convexity_gate: spread 108.2%; OI 11 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4616 / 0.4887 / 0.945 |
+| Primary 0.45d Spread / OI / DTE | 78.45% / 0 / 60 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 78.5%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

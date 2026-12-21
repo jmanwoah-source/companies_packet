@@ -3,13 +3,13 @@ ticker: NTAP
 name: "NetApp, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 1.86
-quant_composite_score: 50.93
+net_score: -14.15
+quant_composite_score: 42.92
 market_cap: 38712257407.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 9c4bab58e0368783075d56552154cdc7221f9bc985c8d22d9aff654b00b131ba
+wiki_state_hash: 04dafa11ad894bd96cbb01b16ce10f48060e0e93511ae32332a4c76f80a0ac64
 ---
 
 # NetApp, Inc. (NTAP)
@@ -41,28 +41,28 @@ wiki_state_hash: 9c4bab58e0368783075d56552154cdc7221f9bc985c8d22d9aff654b00b131b
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 1.86 / 50.93 |
+| Net Score / Quant Composite | -14.15 / 42.92 |
 | Market Cap | $38.71B (Sweet Spot $2B-$80B: Yes) |
 | Price | 198.07 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.573 / 0.557 |
+| Bull / Bear Edge | 0.547 / 0.668 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4564 / 0.7520 / 0.607 |
-| Primary 0.45d Spread / OI / DTE | 38.71% / 747 / 28 |
-| 25d Skew Norm / 5d Delta | 0.0248 / N/A |
-| 25d Call Wing (Spread / OI) | 48.06% / 264.0 |
-| 25d Put Wing (Spread / OI) | 83.87% / 199.0 |
-| Risk Note |  | convexity_gate: spread 38.7% |
+| IV 45d / RV 20d / Vol Ratio | 0.4726 / 0.7577 / 0.624 |
+| Primary 0.45d Spread / OI / DTE | 30.41% / 24 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1693 / 0.0231 |
+| 25d Call Wing (Spread / OI) | 76.92% / 31.0 |
+| 25d Put Wing (Spread / OI) | 44.44% / 67.0 |
+| Risk Note |  | convexity_gate: spread 30.4%; OI 24 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: -18, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-01 (days: -20, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

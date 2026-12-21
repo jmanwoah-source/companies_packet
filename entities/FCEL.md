@@ -3,8 +3,8 @@ ticker: FCEL
 name: "FuelCell Energy, Inc."
 pillar: ENERGY_MATERIALS
 tier: WATCHLIST
-net_score: -80.78
-quant_composite_score: 9.61
+net_score: -80.21
+quant_composite_score: 9.9
 market_cap: 560079171.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -28,7 +28,7 @@ tags:
 - mcap/small
 - tier/watchlist
 - gate/note_low_liq
-wiki_state_hash: c879d1f2251129686c05c45a8e32847804519d9436ae398991afbcef27f9660c
+wiki_state_hash: 32a3e8f235b3de4eb2fa7fc2d6f4d4e1d4f143107600310e09df0f587f393c92
 ---
 
 # FuelCell Energy, Inc. (FCEL)
@@ -39,28 +39,28 @@ wiki_state_hash: c879d1f2251129686c05c45a8e32847804519d9436ae398991afbcef27f9660
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | WATCHLIST |
-| Net Score / Quant Composite | -80.78 / 9.61 |
+| Net Score / Quant Composite | -80.21 / 9.90 |
 | Market Cap | $560.1M (Sweet Spot $2B-$80B: No) |
 | Price | 7.00 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.157 / 1.110 |
+| Bull / Bear Edge | 0.178 / 1.117 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9658 / 1.3957 / 0.692 |
-| Primary 0.45d Spread / OI / DTE | 48.28% / 26 / 42 |
-| 25d Skew Norm / 5d Delta | -0.0611 / N/A |
-| 25d Call Wing (Spread / OI) | 100.00% / 1.0 |
-| 25d Put Wing (Spread / OI) | 58.82% / 3.0 |
-| Risk Note |  | convexity_gate: spread 48.3%; OI 26 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.9429 / 1.4138 / 0.667 |
+| Primary 0.45d Spread / OI / DTE | 46.15% / 7 / 60 |
+| 25d Skew Norm / 5d Delta | -0.0011 / 0.0995 |
+| 25d Call Wing (Spread / OI) | 107.69% / 33.0 |
+| 25d Put Wing (Spread / OI) | 46.15% / 16.0 |
+| Risk Note |  | convexity_gate: spread 46.2%; OI 7 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-17 (days: -2, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-17 (days: -4, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

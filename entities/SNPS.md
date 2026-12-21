@@ -3,13 +3,13 @@ ticker: SNPS
 name: "Synopsys, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -40.92
-quant_composite_score: 29.54
+net_score: -26.26
+quant_composite_score: 36.87
 market_cap: 91619662000.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 8d2cac816005489b85c756328d510273fc0de8b28a8c53860a4803c7bc9beee0
+wiki_state_hash: 840f24fafd7d8f3bbe816603709f4f4a16187dff2b6c44f7ec3f32990a0177dd
 ---
 
 # Synopsys, Inc. (SNPS)
@@ -42,28 +42,28 @@ wiki_state_hash: 8d2cac816005489b85c756328d510273fc0de8b28a8c53860a4803c7bc9beee
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -40.92 / 29.54 |
+| Net Score / Quant Composite | -26.26 / 36.87 |
 | Market Cap | $91.62B (Sweet Spot $2B-$80B: No) |
 | Price | 480.88 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.430 / 0.800 |
+| Bull / Bear Edge | 0.534 / 0.763 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4016 / 0.6737 / 0.596 |
-| Primary 0.45d Spread / OI / DTE | 29.12% / 0 / 42 |
-| 25d Skew Norm / 5d Delta | 0.1297 / N/A |
-| 25d Call Wing (Spread / OI) | 78.36% / 0.0 |
-| 25d Put Wing (Spread / OI) | 61.88% / 4.0 |
-| Risk Note |  | convexity_gate: spread 29.1%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4004 / 0.6730 / 0.595 |
+| Primary 0.45d Spread / OI / DTE | 28.22% / 1 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0447 / -0.0177 |
+| 25d Call Wing (Spread / OI) | 65.37% / 2.0 |
+| 25d Put Wing (Spread / OI) | 47.10% / 1.0 |
+| Risk Note |  | convexity_gate: spread 28.2%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-08 (days: -11, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-08 (days: -13, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: SMH (2.52%), QTUM (1.38%)
 
 <!-- STAGE5_START -->

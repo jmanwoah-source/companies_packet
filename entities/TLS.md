@@ -3,8 +3,8 @@ ticker: TLS
 name: "Telos Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 6.16
-quant_composite_score: 53.08
+net_score: 13.51
+quant_composite_score: 56.75
 market_cap: 850041480.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 534dfa05a8cf207abfa12a4b60031d36ae9369ad1fdea4bb9ae6864d3a58e2ab
+wiki_state_hash: e909676e8b51aade24b526211a0a655fd5fec5baad7061c19bd7782877c7f1bf
 ---
 
 # Telos Corporation (TLS)
@@ -42,24 +42,24 @@ wiki_state_hash: 534dfa05a8cf207abfa12a4b60031d36ae9369ad1fdea4bb9ae6864d3a58e2a
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 6.16 / 53.08 |
+| Net Score / Quant Composite | 13.51 / 56.75 |
 | Market Cap | $850.0M (Sweet Spot $2B-$80B: No) |
 | Price | 11.56 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.361 / 0.309 |
+| Bull / Bear Edge | 0.409 / 0.294 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.8011 / 0.6154 / 1.302 |
-| Primary 0.45d Spread / OI / DTE | 22.22% / 41 / 28 |
+| IV 45d / RV 20d / Vol Ratio | 0.8105 / 0.6335 / 1.279 |
+| Primary 0.45d Spread / OI / DTE | 46.15% / 92 / 60 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 183.33% / 3.0 |
-| Risk Note |  | convexity_gate: spread 22.2%; OI 41 < 100 |
+| 25d Put Wing (Spread / OI) | 66.67% / 7.0 |
+| Risk Note |  | convexity_gate: spread 46.2%; OI 92 < 100 |
 
 ## Catalyst & Constituent ETFs
 

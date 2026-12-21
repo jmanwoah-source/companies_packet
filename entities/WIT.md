@@ -3,13 +3,13 @@ ticker: WIT
 name: "Wipro Limited"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 25.9
-quant_composite_score: 62.95
+net_score: 36.18
+quant_composite_score: 68.09
 market_cap: 20778243534.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 3a077c6ede8535008f7c6b24dd9974d3878740652ca53b2300e040121e13e8e5
+wiki_state_hash: f1495f1ffdeeb44885ba8e46b0d175701f2de2777e5af4a4fad0eccba17e2951
 ---
 
 # Wipro Limited (WIT)
@@ -43,12 +43,12 @@ wiki_state_hash: 3a077c6ede8535008f7c6b24dd9974d3878740652ca53b2300e040121e13e8e
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 25.90 / 62.95 |
+| Net Score / Quant Composite | 36.18 / 68.09 |
 | Market Cap | $20.78B (Sweet Spot $2B-$80B: Yes) |
 | Price | 2.10 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.593 / 0.368 |
+| Bull / Bear Edge | 0.672 / 0.350 |
 
 ## 45-DTE Options Surface
 
@@ -56,7 +56,7 @@ wiki_state_hash: 3a077c6ede8535008f7c6b24dd9974d3878740652ca53b2300e040121e13e8e
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 28 |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
@@ -64,7 +64,7 @@ wiki_state_hash: 3a077c6ede8535008f7c6b24dd9974d3878740652ca53b2300e040121e13e8e
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-15 (days: 27, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-15 (days: 25, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: QTUM (1.32%)
 
 <!-- STAGE5_START -->

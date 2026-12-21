@@ -3,13 +3,13 @@ ticker: PRIM
 name: "Primoris Services Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 73.89
-quant_composite_score: 86.95
+net_score: 80.4
+quant_composite_score: 90.2
 market_cap: 3812007904.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 65abfbb62b6a1e5d620f784072824b00f27067d21500150339b8f34d61371257
+wiki_state_hash: 32bc04ee28a482f58c8da26c5bd90db04e92382a4fc52d400ebcce870b773359
 ---
 
 # Primoris Services Corporation (PRIM)
@@ -43,24 +43,24 @@ wiki_state_hash: 65abfbb62b6a1e5d620f784072824b00f27067d21500150339b8f34d6137125
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 73.89 / 86.95 |
+| Net Score / Quant Composite | 80.40 / 90.20 |
 | Market Cap | $3.81B (Sweet Spot $2B-$80B: Yes) |
 | Price | 72.57 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.911 / 0.106 |
+| Bull / Bear Edge | 1.044 / 0.101 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6389 / 0.9738 / 0.656 |
-| Primary 0.45d Spread / OI / DTE | 50.60% / 1539 / 28 |
-| 25d Skew Norm / 5d Delta | -0.0720 / N/A |
-| 25d Call Wing (Spread / OI) | 158.21% / 2.0 |
-| 25d Put Wing (Spread / OI) | 66.67% / 2.0 |
-| Risk Note |  | convexity_gate: spread 50.6% |
+| IV 45d / RV 20d / Vol Ratio | 0.5918 / 0.9447 / 0.626 |
+| Primary 0.45d Spread / OI / DTE | 54.90% / 1 / 60 |
+| 25d Skew Norm / 5d Delta | 0.1364 / -0.0740 |
+| 25d Call Wing (Spread / OI) | 63.92% / 1.0 |
+| 25d Put Wing (Spread / OI) | 55.32% / 0.0 |
+| Risk Note |  | convexity_gate: spread 54.9%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 

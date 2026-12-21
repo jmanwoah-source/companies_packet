@@ -3,13 +3,13 @@ ticker: VIAV
 name: "Viavi Solutions Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -62.15
-quant_composite_score: 18.93
+net_score: -57.37
+quant_composite_score: 21.31
 market_cap: 8897462374.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: b333e67f09fbd7cd0219132a3b833dd4001fd84d538117eec6526e687c8d0020
+wiki_state_hash: aaa1401aff5cadcfc0d34a58c66fc5e16ea0dcd49211fee0c937b039fa1847a2
 ---
 
 # Viavi Solutions Inc. (VIAV)
@@ -42,28 +42,28 @@ wiki_state_hash: b333e67f09fbd7cd0219132a3b833dd4001fd84d538117eec6526e687c8d002
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -62.15 / 18.93 |
+| Net Score / Quant Composite | -57.37 / 21.31 |
 | Market Cap | $8.90B (Sweet Spot $2B-$80B: Yes) |
 | Price | 36.18 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.279 / 0.897 |
+| Bull / Bear Edge | 0.359 / 0.914 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6722 / 0.9711 / 0.692 |
-| Primary 0.45d Spread / OI / DTE | 32.91% / 75 / 28 |
-| 25d Skew Norm / 5d Delta | 0.0666 / 0.0193 |
-| 25d Call Wing (Spread / OI) | 30.30% / 573.0 |
-| 25d Put Wing (Spread / OI) | 60.00% / 379.0 |
-| Risk Note |  | convexity_gate: spread 32.9%; OI 75 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7549 / 0.9735 / 0.775 |
+| Primary 0.45d Spread / OI / DTE | 23.26% / 255 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0362 / 0.1256 |
+| 25d Call Wing (Spread / OI) | 15.38% / 105.0 |
+| 25d Put Wing (Spread / OI) | 35.00% / 96.0 |
+| Risk Note |  | convexity_gate: spread 23.3% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

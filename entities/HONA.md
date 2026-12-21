@@ -3,14 +3,14 @@ ticker: HONA
 name: "Honeywell Aerospace Inc"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 37.4
-quant_composite_score: 68.7
+net_score: 48.36
+quant_composite_score: 74.18
 market_cap: 54329744707.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "TIGHT"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -29,12 +29,11 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/tight
+- gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 6d25f56ad3f8cb77e55c7b3a855349ced34574f60c52beb3ec30774042998d57
+wiki_state_hash: 29b5c476352fe7638fb46fb2a98d5cb449981158ab77467dcf6996dab33ba094
 ---
 
 # Honeywell Aerospace Inc (HONA)
@@ -45,23 +44,24 @@ wiki_state_hash: 6d25f56ad3f8cb77e55c7b3a855349ced34574f60c52beb3ec30774042998d5
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 37.40 / 68.70 |
+| Net Score / Quant Composite | 48.36 / 74.18 |
 | Market Cap | $54.33B (Sweet Spot $2B-$80B: Yes) |
 | Price | 171.37 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.715 / 0.381 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.711 / 0.263 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3599 / 0.4499 / 0.800 |
-| Primary 0.45d Spread / OI / DTE | 3.70% / 132 / 28 |
-| 25d Skew Norm / 5d Delta | 0.0800 / 0.0386 |
-| 25d Call Wing (Spread / OI) | 60.67% / 146.0 |
-| 25d Put Wing (Spread / OI) | 113.73% / 100.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.4318 / 0.4471 / 0.966 |
+| Primary 0.45d Spread / OI / DTE | 20.22% / 119 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0306 / 0.0110 |
+| 25d Call Wing (Spread / OI) | 46.15% / 53.0 |
+| 25d Put Wing (Spread / OI) | 57.14% / 11.0 |
+| Risk Note |  | convexity_gate: spread 20.2% |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,13 +3,13 @@ ticker: ESE
 name: "ESCO Technologies Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 66.08
-quant_composite_score: 83.04
+net_score: 80.21
+quant_composite_score: 90.11
 market_cap: 5851483083.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 5e65b9be0e29850e07af2d9c2d21134f66e02fad44a5af8d404f3f632e37bc07
+wiki_state_hash: 85eaf34b47eb0595bd7112a942ddffc1b849802571d599f0e90516ea0c275c0e
 ---
 
 # ESCO Technologies Inc. (ESE)
@@ -43,28 +43,28 @@ wiki_state_hash: 5e65b9be0e29850e07af2d9c2d21134f66e02fad44a5af8d404f3f632e37bc0
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 66.08 / 83.04 |
+| Net Score / Quant Composite | 80.21 / 90.11 |
 | Market Cap | $5.85B (Sweet Spot $2B-$80B: Yes) |
 | Price | 225.86 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.834 / 0.159 |
+| Bull / Bear Edge | 1.065 / 0.126 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.2952 / 0.4553 / 0.648 |
-| Primary 0.45d Spread / OI / DTE | 74.78% / 50 / 28 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 195.06% / 82.0 |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 74.8%; OI 50 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3553 / 0.4475 / 0.794 |
+| Primary 0.45d Spread / OI / DTE | 41.38% / 2 / 60 |
+| 25d Skew Norm / 5d Delta | -0.0099 / -0.1689 |
+| 25d Call Wing (Spread / OI) | 93.33% / 0.0 |
+| 25d Put Wing (Spread / OI) | 80.77% / 0.0 |
+| Risk Note |  | convexity_gate: spread 41.4%; OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.03%)
 
 <!-- STAGE5_START -->

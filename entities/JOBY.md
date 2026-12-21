@@ -3,15 +3,15 @@ ticker: JOBY
 name: "Joby Aviation, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -36.15
-quant_composite_score: 31.93
+net_score: -30.26
+quant_composite_score: 34.87
 market_cap: 3842899200.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "UNKNOWN"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -34,7 +34,7 @@ tags:
 - signal/retail_crowded
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: b6f05615eee3b8abe5a3b28a4b9ad81ba14b6053e1a88882008a80f60804df9b
+wiki_state_hash: 234ee83cd5f2fac66beb8c004ea1a98518ff8f4de6c862b53a6cbcf01ef50642
 ---
 
 # Joby Aviation, Inc. (JOBY)
@@ -45,24 +45,24 @@ wiki_state_hash: b6f05615eee3b8abe5a3b28a4b9ad81ba14b6053e1a88882008a80f60804df9
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -36.15 / 31.93 |
+| Net Score / Quant Composite | -30.26 / 34.87 |
 | Market Cap | $3.84B (Sweet Spot $2B-$80B: Yes) |
 | Price | 3.78 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.327 / 0.649 |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.445 / 0.710 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.7697 / 0.8361 / 0.921 |
-| Primary 0.45d Spread / OI / DTE | 187.10% / 9 / 42 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8179 / 0.9273 / 0.882 |
+| Primary 0.45d Spread / OI / DTE | 27.27% / 288 / 60 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 62.07% / 1084.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 187.1%; OI 9 < 100 |
+| Risk Note |  | convexity_gate: spread 27.3% |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,13 +3,13 @@ ticker: MKSI
 name: "MKS Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 43.63
-quant_composite_score: 71.81
+net_score: 61.2
+quant_composite_score: 80.6
 market_cap: 14421418703.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: c22ee489eb0c9ae8cd5beaf7374e8ed5ab3d2547911859206108bf4df12e0d5c
+wiki_state_hash: 83499a918930e6360b4ec099a881c9ab587e560499c3c8536bb682ae4d954124
 ---
 
 # MKS Inc. (MKSI)
@@ -41,28 +41,28 @@ wiki_state_hash: c22ee489eb0c9ae8cd5beaf7374e8ed5ab3d2547911859206108bf4df12e0d5
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 43.63 / 71.81 |
+| Net Score / Quant Composite | 61.20 / 80.60 |
 | Market Cap | $14.42B (Sweet Spot $2B-$80B: Yes) |
 | Price | 213.27 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.715 / 0.317 |
+| Bull / Bear Edge | 0.907 / 0.302 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5773 / 0.8804 / 0.656 |
-| Primary 0.45d Spread / OI / DTE | 31.96% / 140 / 28 |
-| 25d Skew Norm / 5d Delta | 0.0984 / N/A |
-| 25d Call Wing (Spread / OI) | 90.06% / 180.0 |
-| 25d Put Wing (Spread / OI) | 47.93% / 46.0 |
-| Risk Note |  | convexity_gate: spread 32.0% |
+| IV 45d / RV 20d / Vol Ratio | 0.6209 / 0.8779 / 0.707 |
+| Primary 0.45d Spread / OI / DTE | 21.12% / 10 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0427 / -0.0283 |
+| 25d Call Wing (Spread / OI) | 46.75% / 121.0 |
+| 25d Put Wing (Spread / OI) | 38.20% / 4.0 |
+| Risk Note |  | convexity_gate: spread 21.1%; OI 10 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (0.92%)
 
 <!-- STAGE5_START -->

@@ -3,15 +3,15 @@ ticker: COHR
 name: "Coherent, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -51.54
-quant_composite_score: 24.23
+net_score: -34.21
+quant_composite_score: 32.89
 market_cap: 57775855964.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -30,11 +30,11 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
+- gate/approved
+- liquidity/normal
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 6240f6e5390fca7318c26eb4f7895fe9c74ccf4b446f3a2528a3e07923118064
+wiki_state_hash: 5536696462022eb20f834e3ccc85a3325160aca1b3d2589268ed12954dff313e
 ---
 
 # Coherent, Inc. (COHR)
@@ -45,28 +45,27 @@ wiki_state_hash: 6240f6e5390fca7318c26eb4f7895fe9c74ccf4b446f3a2528a3e0792311806
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -51.54 / 24.23 |
+| Net Score / Quant Composite | -34.21 / 32.89 |
 | Market Cap | $57.78B (Sweet Spot $2B-$80B: Yes) |
 | Price | 293.34 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.336 / 0.821 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.478 / 0.781 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7491 / 1.1969 / 0.626 |
-| Primary 0.45d Spread / OI / DTE | 14.39% / 2 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0836 / -0.0036 |
-| 25d Call Wing (Spread / OI) | 47.83% / 3.0 |
-| 25d Put Wing (Spread / OI) | 28.57% / 16.0 |
-| Risk Note |  | convexity_gate: OI 2 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7726 / 1.1969 / 0.645 |
+| Primary 0.45d Spread / OI / DTE | 11.41% / 640 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0444 / -0.0368 |
+| 25d Call Wing (Spread / OI) | 16.89% / 298.0 |
+| 25d Put Wing (Spread / OI) | 11.15% / 283.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.43%), QTUM (1.08%)
 
 <!-- STAGE5_START -->

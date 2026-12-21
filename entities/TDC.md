@@ -3,13 +3,13 @@ ticker: TDC
 name: "Teradata Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 70.63
-quant_composite_score: 85.31
+net_score: 62.22
+quant_composite_score: 81.11
 market_cap: 3022598000.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "RICH_VOL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
@@ -21,8 +21,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-wiki_state_hash: 544e845241438c549c434657f38c7820aeee98c7b369c0f4fb99222667a0c036
+- gate/note_low_liq
+wiki_state_hash: 09ae7f5cf8e39109c7c55132684a32692ef0f0e0413b8a6f9a130e73d66911f1
 ---
 
 # Teradata Corporation (TDC)
@@ -33,28 +33,28 @@ wiki_state_hash: 544e845241438c549c434657f38c7820aeee98c7b369c0f4fb99222667a0c03
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 70.63 / 85.31 |
+| Net Score / Quant Composite | 62.22 / 81.11 |
 | Market Cap | $3.02B (Sweet Spot $2B-$80B: Yes) |
 | Price | 33.07 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.775 / 0.027 |
+| Bull / Bear Edge | 0.640 / 0.021 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 28 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 61.54% / 254.0 |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.5926 / 0.4949 / 1.197 |
+| Primary 0.45d Spread / OI / DTE | 40.00% / 1 / 60 |
+| 25d Skew Norm / 5d Delta | -0.1429 / N/A |
+| 25d Call Wing (Spread / OI) | 90.00% / 18.0 |
+| 25d Put Wing (Spread / OI) | 122.22% / 0.0 |
+| Risk Note |  | convexity_gate: spread 40.0%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.26%)
 
 <!-- STAGE5_START -->

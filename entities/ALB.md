@@ -3,14 +3,14 @@ ticker: ALB
 name: "Albemarle Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -57.56
-quant_composite_score: 21.22
+net_score: -42.45
+quant_composite_score: 28.77
 market_cap: 9591840527.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
+options_gate: "APPROVED"
+conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -29,11 +29,12 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/normal
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 7dd2a0a7a9ac34e4ee702cb97ebf640e813370c5207072cb6fb30721d0932650
+wiki_state_hash: cf5f1dad1a43b342ccb10dc23aac6b5326b33174e2fd59a044fcdb691b6126be
 ---
 
 # Albemarle Corporation (ALB)
@@ -44,28 +45,27 @@ wiki_state_hash: 7dd2a0a7a9ac34e4ee702cb97ebf640e813370c5207072cb6fb30721d093265
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -57.56 / 21.22 |
+| Net Score / Quant Composite | -42.45 / 28.77 |
 | Market Cap | $9.59B (Sweet Spot $2B-$80B: Yes) |
 | Price | 81.28 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.247 / 0.804 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.227 / 0.613 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.4906 / 0.4466 / 1.099 |
-| Primary 0.45d Spread / OI / DTE | 40.94% / 5 / 42 |
-| 25d Skew Norm / 5d Delta | 0.0243 / N/A |
-| 25d Call Wing (Spread / OI) | 76.92% / 37.0 |
-| 25d Put Wing (Spread / OI) | 58.30% / 0.0 |
-| Risk Note |  | convexity_gate: spread 40.9%; OI 5 < 100 |
+| Status / Conv Flag | APPROVED / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.5182 / 0.4318 / 1.200 |
+| Primary 0.45d Spread / OI / DTE | 8.25% / 364 / 60 |
+| 25d Skew Norm / 5d Delta | -0.0100 / -0.0953 |
+| 25d Call Wing (Spread / OI) | 19.20% / 1013.0 |
+| 25d Put Wing (Spread / OI) | 14.81% / 724.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 53, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: REMX (8.47%)
 
 <!-- STAGE5_START -->

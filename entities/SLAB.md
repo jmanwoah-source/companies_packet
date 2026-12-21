@@ -3,15 +3,15 @@ ticker: SLAB
 name: "Silicon Laboratories Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -27.95
-quant_composite_score: 36.02
+net_score: -19.17
+quant_composite_score: 40.41
 market_cap: 7539499020.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 3ba9b9af868aa435acecc397e05b4bf4d1f74e4ef676606a1c222e04a4dee225
+wiki_state_hash: ea66353317dcf18cc665aaa9e7c9c760fa4ef86ee6edec73eaea97e4f9c6a55f
 ---
 
 # Silicon Laboratories Inc. (SLAB)
@@ -44,12 +44,12 @@ wiki_state_hash: 3ba9b9af868aa435acecc397e05b4bf4d1f74e4ef676606a1c222e04a4dee22
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -27.95 / 36.02 |
+| Net Score / Quant Composite | -19.17 / 40.41 |
 | Market Cap | $7.54B (Sweet Spot $2B-$80B: Yes) |
 | Price | 225.84 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.342 / 0.586 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.394 / 0.559 |
 
 ## 45-DTE Options Surface
 
@@ -59,13 +59,13 @@ wiki_state_hash: 3ba9b9af868aa435acecc397e05b4bf4d1f74e4ef676606a1c222e04a4dee22
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 194.20% / 29.0 |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 46, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.86%)
 
 <!-- STAGE5_START -->

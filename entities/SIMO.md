@@ -3,8 +3,8 @@ ticker: SIMO
 name: "Silicon Motion Technology Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 51.94
-quant_composite_score: 75.97
+net_score: 62.24
+quant_composite_score: 81.12
 market_cap: 5449384455.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 9f99e9d7a460128cddf0d036a962c9607c274ba90437b59cc650a63ba25f8b78
+wiki_state_hash: 418144412b7f50913a47d2fc733da1c575da60e838c27acbb6c4e721e49d50cb
 ---
 
 # Silicon Motion Technology Corporation (SIMO)
@@ -42,28 +42,28 @@ wiki_state_hash: 9f99e9d7a460128cddf0d036a962c9607c274ba90437b59cc650a63ba25f8b7
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 51.94 / 75.97 |
+| Net Score / Quant Composite | 62.24 / 81.12 |
 | Market Cap | $5.45B (Sweet Spot $2B-$80B: Yes) |
 | Price | 162.40 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.721 / 0.232 |
+| Bull / Bear Edge | 0.840 / 0.221 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7051 / 1.1748 / 0.600 |
-| Primary 0.45d Spread / OI / DTE | 72.25% / 252 / 28 |
-| 25d Skew Norm / 5d Delta | 0.0094 / N/A |
-| 25d Call Wing (Spread / OI) | 69.39% / 187.0 |
-| 25d Put Wing (Spread / OI) | 56.67% / 19.0 |
-| Risk Note |  | convexity_gate: spread 72.3% |
+| IV 45d / RV 20d / Vol Ratio | 0.7893 / 1.1690 / 0.675 |
+| Primary 0.45d Spread / OI / DTE | 40.28% / 0 / 60 |
+| 25d Skew Norm / 5d Delta | 0.0726 / -0.0955 |
+| 25d Call Wing (Spread / OI) | 46.99% / 3.0 |
+| 25d Put Wing (Spread / OI) | 59.57% / 0.0 |
+| Risk Note |  | convexity_gate: spread 40.3%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
