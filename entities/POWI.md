@@ -3,15 +3,15 @@ ticker: POWI
 name: "Power Integrations, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 68.51
-quant_composite_score: 84.25
+net_score: 64.81
+quant_composite_score: 82.41
 market_cap: 2526984040.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: e5f503539f170d663beea0422e36753fc68e0ab285bd2b4751f2e9ace046f26a
+wiki_state_hash: a40f9f94ffe1b90ededf9c6ecc5b49c21d47472f8f368aa098e3abe2fb018876
 ---
 
 # Power Integrations, Inc. (POWI)
@@ -42,28 +42,28 @@ wiki_state_hash: e5f503539f170d663beea0422e36753fc68e0ab285bd2b4751f2e9ace046f26
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 68.51 / 84.25 |
+| Net Score / Quant Composite | 64.81 / 82.41 |
 | Market Cap | $2.53B (Sweet Spot $2B-$80B: Yes) |
 | Price | 45.22 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.853 / 0.141 |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.800 / 0.144 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5973 / 0.8886 / 0.672 |
-| Primary 0.45d Spread / OI / DTE | 132.20% / 0 / 60 |
+| IV 45d / RV 20d / Vol Ratio | 0.6710 / 0.8357 / 0.803 |
+| Primary 0.45d Spread / OI / DTE | 108.86% / 0 / 59 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 133.33% / 0.0 |
-| Risk Note |  | convexity_gate: spread 132.2%; OI 0 < 100 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 108.9%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.58%)
 
 <!-- STAGE5_START -->

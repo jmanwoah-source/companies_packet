@@ -3,12 +3,12 @@ ticker: ENPH
 name: "Enphase Energy, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 55.69
-quant_composite_score: 77.84
+net_score: 38.97
+quant_composite_score: 69.49
 market_cap: 2904292300.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
+conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: d7e36fc60c50161cfe3e96853e15f0dbcb2e52d4539147c2f77e709ecd2e76e9
+wiki_state_hash: 88a3d5b23c733000b3e736f2b9bc2be79e35b36e9bbb630acca7c5e174d747e7
 ---
 
 # Enphase Energy, Inc. (ENPH)
@@ -44,28 +44,28 @@ wiki_state_hash: d7e36fc60c50161cfe3e96853e15f0dbcb2e52d4539147c2f77e709ecd2e76e
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 55.69 / 77.84 |
+| Net Score / Quant Composite | 38.97 / 69.49 |
 | Market Cap | $2.90B (Sweet Spot $2B-$80B: Yes) |
 | Price | 21.95 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.775 / 0.241 |
+| Bull / Bear Edge | 0.542 / 0.193 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.7319 / 0.6524 / 1.122 |
-| Primary 0.45d Spread / OI / DTE | 31.02% / 2960 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0072 / -0.0387 |
-| 25d Call Wing (Spread / OI) | 37.17% / 2320.0 |
-| 25d Put Wing (Spread / OI) | 13.25% / 1972.0 |
-| Risk Note |  | convexity_gate: spread 31.0% |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.7250 / 0.4984 / 1.455 |
+| Primary 0.45d Spread / OI / DTE | 34.35% / 876 / 59 |
+| 25d Skew Norm / 5d Delta | -0.0938 / -0.1397 |
+| 25d Call Wing (Spread / OI) | 64.71% / 2609.0 |
+| 25d Put Wing (Spread / OI) | 22.22% / 697.0 |
+| Risk Note |  | convexity_gate: spread 34.4% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.32%)
 
 <!-- STAGE5_START -->

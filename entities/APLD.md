@@ -10,7 +10,7 @@ execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -30,9 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/tight
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 61e94b6350ef0b4e6246c0e610e264d966920d5933504e17424b4991afec8222
+wiki_state_hash: f3558d8c211f0b1f64e1255ac5bb9d1c1ea973a0ef32e0d77b3c6c9b2853e38c
 ---
 
 # Applied Digital Corp. (APLD)
@@ -47,7 +47,7 @@ wiki_state_hash: 61e94b6350ef0b4e6246c0e610e264d966920d5933504e17424b4991afec822
 | Market Cap | $3.71B (Sweet Spot $2B-$80B: Yes) |
 | Price | 12.27 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.368 / 1.001 |
 
 ## 45-DTE Options Surface
@@ -55,15 +55,15 @@ wiki_state_hash: 61e94b6350ef0b4e6246c0e610e264d966920d5933504e17424b4991afec822
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9961 / 1.4474 / 0.688 |
-| Primary 0.45d Spread / OI / DTE | 7.45% / 282 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0094 / -0.1096 |
-| 25d Call Wing (Spread / OI) | 58.41% / 344.0 |
-| 25d Put Wing (Spread / OI) | 57.14% / 155.0 |
+| IV 45d / RV 20d / Vol Ratio | 1.1054 / 1.2927 / 0.855 |
+| Primary 0.45d Spread / OI / DTE | 15.79% / 413 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0078 / -0.0657 |
+| 25d Call Wing (Spread / OI) | 9.38% / 883.0 |
+| 25d Put Wing (Spread / OI) | 25.14% / 155.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-06 (days: 16, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-06 (days: 15, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: DTCR (2.06%)
 
 ## Adversarial Red Team

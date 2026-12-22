@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: e82728718a6a90142234e63c4cce9c9017986c3e372da0360336d601edb9da25
+wiki_state_hash: 080ed79db9a1eae8b96840f6f874453eda43091ec3e5e6f3857ddd5d4491cf88
 ---
 
 # York Space Systems, Inc. (YSS)
@@ -44,12 +44,12 @@ wiki_state_hash: e82728718a6a90142234e63c4cce9c9017986c3e372da0360336d601edb9da2
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.4087 / 1.6608 / 0.848 |
-| Primary 0.45d Spread / OI / DTE | 42.42% / 12 / 60 |
+| IV 45d / RV 20d / Vol Ratio | 1.2774 / 1.6790 / 0.761 |
+| Primary 0.45d Spread / OI / DTE | 60.87% / 13 / 59 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 33.33% / 222.0 |
-| Risk Note |  | convexity_gate: spread 42.4%; OI 12 < 100 |
+| 25d Call Wing (Spread / OI) | 127.27% / 78.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 60.9%; OI 13 < 100 |
 
 ## Catalyst & Constituent ETFs
 

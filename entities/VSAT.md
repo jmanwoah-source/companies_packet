@@ -33,7 +33,7 @@ tags:
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: a3cd88622c87de9f1569c12b19e297545c83f677e76aa107691c328b27527b47
+wiki_state_hash: 1201d0ef719cd16f893cafe353ab788e44ed7701d9d0af0b6386754dec8e5dd8
 ---
 
 # Viasat, Inc. (VSAT)
@@ -56,16 +56,16 @@ wiki_state_hash: a3cd88622c87de9f1569c12b19e297545c83f677e76aa107691c328b27527b4
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.7625 / 0.8141 / 0.937 |
-| Primary 0.45d Spread / OI / DTE | 24.14% / 62 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0201 / 0.0829 |
-| 25d Call Wing (Spread / OI) | 52.17% / 278.0 |
-| 25d Put Wing (Spread / OI) | 34.97% / 32.0 |
-| Risk Note |  | convexity_gate: spread 24.1%; OI 62 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7562 / 0.7403 / 1.021 |
+| Primary 0.45d Spread / OI / DTE | 22.61% / 104 / 59 |
+| 25d Skew Norm / 5d Delta | -0.0108 / 0.1076 |
+| 25d Call Wing (Spread / OI) | 63.92% / 293.0 |
+| 25d Put Wing (Spread / OI) | 51.09% / 33.0 |
+| Risk Note |  | convexity_gate: spread 22.6% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

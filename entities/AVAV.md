@@ -3,8 +3,8 @@ ticker: AVAV
 name: "AeroVironment, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -54.54
-quant_composite_score: 22.73
+net_score: -53.64
+quant_composite_score: 23.18
 market_cap: 6978794741.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -34,7 +34,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 1396d98e3a3adb911b08d2add97bcf7ad46ad922064bb180f33367bdd4cdd104
+wiki_state_hash: 61cd9e850bf0a5672e3f3f56e3b53f643a71320008c74a410f38f2ed56167716
 ---
 
 # AeroVironment, Inc. (AVAV)
@@ -45,28 +45,28 @@ wiki_state_hash: 1396d98e3a3adb911b08d2add97bcf7ad46ad922064bb180f33367bdd4cdd10
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -54.54 / 22.73 |
+| Net Score / Quant Composite | -53.64 / 23.18 |
 | Market Cap | $6.98B (Sweet Spot $2B-$80B: Yes) |
 | Price | 137.33 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.416 / 0.936 |
+| Bull / Bear Edge | 0.427 / 0.936 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6086 / 1.2400 / 0.491 |
-| Primary 0.45d Spread / OI / DTE | 23.35% / 7 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0460 / -0.0147 |
-| 25d Call Wing (Spread / OI) | 86.32% / 1.0 |
-| 25d Put Wing (Spread / OI) | 27.64% / 36.0 |
-| Risk Note |  | convexity_gate: spread 23.4%; OI 7 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5756 / 1.1609 / 0.496 |
+| Primary 0.45d Spread / OI / DTE | 38.67% / 6 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0591 / -0.0732 |
+| 25d Call Wing (Spread / OI) | 42.55% / 14.0 |
+| 25d Put Wing (Spread / OI) | 45.05% / 13.0 |
+| Risk Note |  | convexity_gate: spread 38.7%; OI 6 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-08 (days: -13, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-08 (days: -14, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: JEDI (3.56%), SHLD (0.88%)
 
 ## Adversarial Red Team

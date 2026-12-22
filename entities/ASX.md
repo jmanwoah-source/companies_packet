@@ -3,8 +3,8 @@ ticker: ASX
 name: "ASE Technology Holding Co., Ltd."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -88.46
-quant_composite_score: 5.77
+net_score: -85.19
+quant_composite_score: 7.41
 market_cap: 73865419917.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - liquidity/normal
-wiki_state_hash: 985d6f70a71315467c9a9e9f6e57f5ac747cf211a635e5380d2cb929bccd832a
+wiki_state_hash: 0639161274859cdb1ee8c5eadcbe4f62e1458ce0fe29edc9ccf0b3ab6e810374
 ---
 
 # ASE Technology Holding Co., Ltd. (ASX)
@@ -41,28 +41,28 @@ wiki_state_hash: 985d6f70a71315467c9a9e9f6e57f5ac747cf211a635e5380d2cb929bccd832
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -88.46 / 5.77 |
+| Net Score / Quant Composite | -85.19 / 7.41 |
 | Market Cap | $73.87B (Sweet Spot $2B-$80B: Yes) |
 | Price | 33.46 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.061 / 1.248 |
+| Bull / Bear Edge | 0.138 / 1.212 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6032 / 1.1900 / 0.507 |
-| Primary 0.45d Spread / OI / DTE | 8.16% / 7 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1431 / 0.1192 |
-| 25d Call Wing (Spread / OI) | 15.38% / 27.0 |
-| 25d Put Wing (Spread / OI) | 22.22% / 3.0 |
-| Risk Note |  | convexity_gate: OI 7 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5978 / 1.0467 / 0.571 |
+| Primary 0.45d Spread / OI / DTE | 11.32% / 20 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0283 / -0.0326 |
+| 25d Call Wing (Spread / OI) | 90.20% / 11.0 |
+| 25d Put Wing (Spread / OI) | 21.43% / 3.0 |
+| Risk Note |  | convexity_gate: OI 20 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

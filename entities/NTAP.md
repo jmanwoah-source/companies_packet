@@ -3,8 +3,8 @@ ticker: NTAP
 name: "NetApp, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -14.15
-quant_composite_score: 42.92
+net_score: 2.35
+quant_composite_score: 51.17
 market_cap: 38712257407.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 04dafa11ad894bd96cbb01b16ce10f48060e0e93511ae32332a4c76f80a0ac64
+wiki_state_hash: d73e341dc175e0e9b57228f57f0b09cfa0cbb91ae0fabaf11260fa552f080ac9
 ---
 
 # NetApp, Inc. (NTAP)
@@ -41,28 +41,28 @@ wiki_state_hash: 04dafa11ad894bd96cbb01b16ce10f48060e0e93511ae32332a4c76f80a0ac6
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -14.15 / 42.92 |
+| Net Score / Quant Composite | 2.35 / 51.17 |
 | Market Cap | $38.71B (Sweet Spot $2B-$80B: Yes) |
 | Price | 198.07 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.547 / 0.668 |
+| Bull / Bear Edge | 0.580 / 0.560 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4726 / 0.7577 / 0.624 |
-| Primary 0.45d Spread / OI / DTE | 30.41% / 24 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1693 / 0.0231 |
-| 25d Call Wing (Spread / OI) | 76.92% / 31.0 |
-| 25d Put Wing (Spread / OI) | 44.44% / 67.0 |
-| Risk Note |  | convexity_gate: spread 30.4%; OI 24 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4756 / 0.6905 / 0.689 |
+| Primary 0.45d Spread / OI / DTE | 36.21% / 24 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1007 / 0.0040 |
+| 25d Call Wing (Spread / OI) | 72.73% / 39.0 |
+| 25d Put Wing (Spread / OI) | 53.52% / 22.0 |
+| Risk Note |  | convexity_gate: spread 36.2%; OI 24 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-01 (days: -20, tag: CLEAN_WINDOW)
+- Earnings: None scheduled in window
 - Constituent ETFs: None
 
 ## Adversarial Red Team

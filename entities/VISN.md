@@ -29,7 +29,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 3dc2ae3631b98bc47f006c3bd65cf96c9b3621f158a0a63544af34b9617a3d92
+wiki_state_hash: b97a06700c7ed39e7df2c10096e7a193e1445e62ed93b3c749199021eedc5987
 ---
 
 # Vistance Networks, Inc. (VISN)
@@ -55,7 +55,7 @@ wiki_state_hash: 3dc2ae3631b98bc47f006c3bd65cf96c9b3621f158a0a63544af34b9617a3d9
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 70.00% / 10.0 |
+| 25d Call Wing (Spread / OI) | 180.95% / 899.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 

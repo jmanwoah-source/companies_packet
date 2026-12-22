@@ -3,8 +3,8 @@ ticker: OSIS
 name: "OSI Systems, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 30.34
-quant_composite_score: 65.17
+net_score: 24.63
+quant_composite_score: 62.32
 market_cap: 3051113518.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: bbcd0c64badc6a642d819cbedd52c3ea021d72a540cb7779d5a9875a91c83b4e
+wiki_state_hash: fdcca93110669c7d887d812a7d58f99be30a777ba0941c342c73345c9175213e
 ---
 
 # OSI Systems, Inc. (OSIS)
@@ -42,28 +42,28 @@ wiki_state_hash: bbcd0c64badc6a642d819cbedd52c3ea021d72a540cb7779d5a9875a91c83b4
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 30.34 / 65.17 |
+| Net Score / Quant Composite | 24.63 / 62.32 |
 | Market Cap | $3.05B (Sweet Spot $2B-$80B: Yes) |
 | Price | 193.99 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.608 / 0.341 |
+| Bull / Bear Edge | 0.608 / 0.394 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3998 / 0.4112 / 0.972 |
-| Primary 0.45d Spread / OI / DTE | 44.44% / 0 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0735 / -0.0095 |
-| 25d Call Wing (Spread / OI) | 71.84% / 0.0 |
-| 25d Put Wing (Spread / OI) | 67.83% / 0.0 |
-| Risk Note |  | convexity_gate: spread 44.4%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4175 / 0.3769 / 1.108 |
+| Primary 0.45d Spread / OI / DTE | 40.88% / 5 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0920 / 0.0360 |
+| 25d Call Wing (Spread / OI) | 95.89% / 0.0 |
+| 25d Put Wing (Spread / OI) | 68.00% / 0.0 |
+| Risk Note |  | convexity_gate: spread 40.9%; OI 5 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 38, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-28 (days: 37, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (0.50%)
 
 <!-- STAGE5_START -->

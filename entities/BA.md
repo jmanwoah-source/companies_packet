@@ -3,14 +3,14 @@ ticker: BA
 name: "The Boeing Company"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -78.69
-quant_composite_score: 10.66
+net_score: -72.85
+quant_composite_score: 13.57
 market_cap: 123891623620.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -28,11 +28,11 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
-- liquidity/normal
+- liquidity/tight
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 37f91a463d9fc4d1e535fefbff6669fec743a76861d0be9ab6cfb7f728aad2e6
+wiki_state_hash: ca639763bafb9e561cbbace8a4dbbc27b4cbe996c775985eda6093768b0be79d
 ---
 
 # The Boeing Company (BA)
@@ -43,27 +43,27 @@ wiki_state_hash: 37f91a463d9fc4d1e535fefbff6669fec743a76861d0be9ab6cfb7f728aad2e
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -78.69 / 10.66 |
+| Net Score / Quant Composite | -72.85 / 13.57 |
 | Market Cap | $123.89B (Sweet Spot $2B-$80B: No) |
 | Price | 156.34 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.068 / 0.971 |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.184 / 0.971 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3663 / 0.3625 / 1.011 |
-| Primary 0.45d Spread / OI / DTE | 10.21% / 3933 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0789 / -0.0196 |
-| 25d Call Wing (Spread / OI) | 7.63% / 4843.0 |
-| 25d Put Wing (Spread / OI) | 6.35% / 23653.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.3670 / 0.3635 / 1.010 |
+| Primary 0.45d Spread / OI / DTE | 7.95% / 3884 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0798 / -0.0245 |
+| 25d Call Wing (Spread / OI) | 9.69% / 2084.0 |
+| 25d Put Wing (Spread / OI) | 6.52% / 2237.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 36, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-26 (days: 35, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

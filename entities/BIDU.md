@@ -3,12 +3,12 @@ ticker: BIDU
 name: "Baidu, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 45.07
-quant_composite_score: 72.53
+net_score: 37.1
+quant_composite_score: 68.55
 market_cap: 21115228008.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 63ca3bc0b841b42fc8d3b14c68dc723b215557a7dd3237c47a71769511fb614a
+wiki_state_hash: 3bcf651f179598b059607b4b0378886e37b37d36c1cc6fadfae8093ef98eb56f
 ---
 
 # Baidu, Inc. (BIDU)
@@ -43,24 +43,24 @@ wiki_state_hash: 63ca3bc0b841b42fc8d3b14c68dc723b215557a7dd3237c47a71769511fb614
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 45.07 / 72.53 |
+| Net Score / Quant Composite | 37.10 / 68.55 |
 | Market Cap | $21.12B (Sweet Spot $2B-$80B: Yes) |
 | Price | 62.15 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.765 / 0.352 |
+| Bull / Bear Edge | 0.637 / 0.306 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4346 / 0.5214 / 0.834 |
-| Primary 0.45d Spread / OI / DTE | 43.14% / 666 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1473 / 0.0165 |
-| 25d Call Wing (Spread / OI) | 80.00% / 376.0 |
-| 25d Put Wing (Spread / OI) | 64.43% / 455.0 |
-| Risk Note |  | convexity_gate: spread 43.1% |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.4259 / 0.4616 / 0.923 |
+| Primary 0.45d Spread / OI / DTE | 25.85% / 670 / 59 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | 35.66% / 451.0 |
+| Risk Note |  | convexity_gate: spread 25.9% |
 
 ## Catalyst & Constituent ETFs
 

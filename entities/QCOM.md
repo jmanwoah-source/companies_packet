@@ -3,15 +3,15 @@ ticker: QCOM
 name: "QUALCOMM Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -77.09
-quant_composite_score: 11.45
+net_score: -73.3
+quant_composite_score: 13.35
 market_cap: 180669500000.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "OK"
+liquidity_tier: null
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -31,12 +31,11 @@ tags:
 - etf/xsd
 - mcap/mega_corridor
 - tier/neutral
-- gate/approved
-- liquidity/thin_risk
+- gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 07d5cb740de647f39f99e75ebba118eb22b440d0309cc757ccd8992e57bd069c
+wiki_state_hash: 6d324710b25d5506aea1368f07098f694f1f3c3648e7b62966e43dcc735002fe
 ---
 
 # QUALCOMM Incorporated (QCOM)
@@ -47,27 +46,28 @@ wiki_state_hash: 07d5cb740de647f39f99e75ebba118eb22b440d0309cc757ccd8992e57bd069
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -77.09 / 11.45 |
+| Net Score / Quant Composite | -73.30 / 13.35 |
 | Market Cap | $180.67B (Sweet Spot $2B-$80B: No) |
 | Price | 168.85 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 0.198 / 1.067 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.252 / 1.047 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4837 / 0.7594 / 0.637 |
-| Primary 0.45d Spread / OI / DTE | 18.18% / 1065 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0664 / 0.0224 |
-| 25d Call Wing (Spread / OI) | 17.60% / 2953.0 |
-| 25d Put Wing (Spread / OI) | 6.97% / 935.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5322 / 0.7059 / 0.754 |
+| Primary 0.45d Spread / OI / DTE | 19.91% / 1085 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0291 / -0.1238 |
+| 25d Call Wing (Spread / OI) | 32.40% / 2342.0 |
+| 25d Put Wing (Spread / OI) | 8.40% / 947.0 |
+| Risk Note |  | convexity_gate: spread 19.9% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (4.42%), XSD (2.65%), ROBO (1.45%), QTUM (1.18%)
 
 ## Adversarial Red Team

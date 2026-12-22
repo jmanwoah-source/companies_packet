@@ -3,14 +3,14 @@ ticker: NVTS
 name: "Navitas Semiconductor Corp"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -53.5
-quant_composite_score: 23.25
+net_score: -57.06
+quant_composite_score: 21.47
 market_cap: 2180315902.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -29,11 +29,12 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/tight
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 79d2a76555e381eb3b569208fc4c8e13ee0e0514541dab09e26817cb84389ea7
+wiki_state_hash: a71118df846123536e7202a95e45156d78b244430ab1d7b3794e9276b98f567b
 ---
 
 # Navitas Semiconductor Corp (NVTS)
@@ -44,24 +45,23 @@ wiki_state_hash: 79d2a76555e381eb3b569208fc4c8e13ee0e0514541dab09e26817cb84389ea
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -53.50 / 23.25 |
+| Net Score / Quant Composite | -57.06 / 21.47 |
 | Market Cap | $2.18B (Sweet Spot $2B-$80B: Yes) |
 | Price | 8.09 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.376 / 0.883 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.352 / 0.904 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8259 / 1.3421 / 0.615 |
-| Primary 0.45d Spread / OI / DTE | 20.16% / 189 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0039 / -0.0645 |
-| 25d Call Wing (Spread / OI) | 37.97% / 266.0 |
-| 25d Put Wing (Spread / OI) | 13.56% / 248.0 |
-| Risk Note |  | convexity_gate: spread 20.2% |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8362 / 1.1931 / 0.701 |
+| Primary 0.45d Spread / OI / DTE | 7.63% / 217 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0055 / -0.0629 |
+| 25d Call Wing (Spread / OI) | 29.79% / 342.0 |
+| 25d Put Wing (Spread / OI) | 35.00% / 23.0 |
 
 ## Catalyst & Constituent ETFs
 

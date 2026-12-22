@@ -3,8 +3,8 @@ ticker: BABA
 name: "Alibaba Group Holding Limited"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -5.68
-quant_composite_score: 47.16
+net_score: 1.53
+quant_composite_score: 50.76
 market_cap: 208173674023.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -32,7 +32,7 @@ tags:
 - liquidity/tight
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 0535c09a1ae145fd7ff565be4583c068fd72ab1a679a558b78d0fbb51441a279
+wiki_state_hash: 6edba370b4aa8b5195b247b34943e8a889b79868c24cc0a46f603bab920f9d63
 ---
 
 # Alibaba Group Holding Limited (BABA)
@@ -43,23 +43,23 @@ wiki_state_hash: 0535c09a1ae145fd7ff565be4583c068fd72ab1a679a558b78d0fbb51441a27
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -5.68 / 47.16 |
+| Net Score / Quant Composite | 1.53 / 50.76 |
 | Market Cap | $208.17B (Sweet Spot $2B-$80B: No) |
 | Price | 83.62 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.372 / 0.420 |
+| Bull / Bear Edge | 0.398 / 0.385 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4282 / 0.3646 / 1.175 |
-| Primary 0.45d Spread / OI / DTE | 5.13% / 5938 / 60 |
-| 25d Skew Norm / 5d Delta | -0.0107 / -0.0214 |
-| 25d Call Wing (Spread / OI) | 5.00% / 2940.0 |
-| 25d Put Wing (Spread / OI) | 16.00% / 5081.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.4268 / 0.3522 / 1.212 |
+| Primary 0.45d Spread / OI / DTE | 0.00% / 5877 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0056 / -0.0215 |
+| 25d Call Wing (Spread / OI) | 8.16% / 3134.0 |
+| 25d Put Wing (Spread / OI) | 8.97% / 5247.0 |
 
 ## Catalyst & Constituent ETFs
 

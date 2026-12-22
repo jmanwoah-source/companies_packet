@@ -3,8 +3,8 @@ ticker: BDC
 name: "Belden Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -49.18
-quant_composite_score: 25.41
+net_score: -33.91
+quant_composite_score: 33.05
 market_cap: 4046850000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: ee88a4822c271935f8ea81a9921adc200b4a02dabe5dfab0b723d52e3a71ff19
+wiki_state_hash: 7c9b77dc7734b93700ae7a1b062cb71f9dc2efad5985b0bdee17c8443333abfc
 ---
 
 # Belden Inc. (BDC)
@@ -41,28 +41,28 @@ wiki_state_hash: ee88a4822c271935f8ea81a9921adc200b4a02dabe5dfab0b723d52e3a71ff1
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -49.18 / 25.41 |
+| Net Score / Quant Composite | -33.91 / 33.05 |
 | Market Cap | $4.05B (Sweet Spot $2B-$80B: Yes) |
 | Price | 103.50 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.383 / 0.840 |
+| Bull / Bear Edge | 0.480 / 0.780 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4840 / 0.6657 / 0.727 |
-| Primary 0.45d Spread / OI / DTE | 40.60% / 0 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0973 / 0.0300 |
-| 25d Call Wing (Spread / OI) | 118.37% / 0.0 |
-| 25d Put Wing (Spread / OI) | 65.00% / 0.0 |
-| Risk Note |  | convexity_gate: spread 40.6%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5058 / 0.6024 / 0.840 |
+| Primary 0.45d Spread / OI / DTE | 34.97% / 0 / 59 |
+| 25d Skew Norm / 5d Delta | -0.0583 / -0.1107 |
+| 25d Call Wing (Spread / OI) | 80.70% / 0.0 |
+| 25d Put Wing (Spread / OI) | 98.18% / 0.0 |
+| Risk Note |  | convexity_gate: spread 35.0%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.01%)
 
 <!-- STAGE5_START -->

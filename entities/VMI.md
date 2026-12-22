@@ -3,8 +3,8 @@ ticker: VMI
 name: "Valmont Industries, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 61.21
-quant_composite_score: 80.6
+net_score: 68.94
+quant_composite_score: 84.47
 market_cap: 7748414218.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 91b42211a011db88e0cdb4242666784027401ec8693bd01d7e7f9d6ecbd7837a
+wiki_state_hash: 180abbe87619889bc4243201b559ccdf6ec909caac01b08b797d888cc783b0bd
 ---
 
 # Valmont Industries, Inc. (VMI)
@@ -33,28 +33,28 @@ wiki_state_hash: 91b42211a011db88e0cdb4242666784027401ec8693bd01d7e7f9d6ecbd7837
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 61.21 / 80.60 |
+| Net Score / Quant Composite | 68.94 / 84.47 |
 | Market Cap | $7.75B (Sweet Spot $2B-$80B: Yes) |
 | Price | 404.83 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.890 / 0.285 |
+| Bull / Bear Edge | 0.944 / 0.224 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3216 / 0.4363 / 0.737 |
-| Primary 0.45d Spread / OI / DTE | 36.42% / 0 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1757 / 0.0362 |
-| 25d Call Wing (Spread / OI) | 84.93% / 1.0 |
-| 25d Put Wing (Spread / OI) | 73.68% / 10.0 |
-| Risk Note |  | convexity_gate: spread 36.4%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3291 / 0.3755 / 0.876 |
+| Primary 0.45d Spread / OI / DTE | 39.75% / 0 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1623 / -0.1830 |
+| 25d Call Wing (Spread / OI) | 100.00% / 1.0 |
+| 25d Put Wing (Spread / OI) | 73.56% / 11.0 |
+| Risk Note |  | convexity_gate: spread 39.8%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 57, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.04%)
 
 <!-- STAGE5_START -->

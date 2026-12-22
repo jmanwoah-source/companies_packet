@@ -7,10 +7,10 @@ net_score: 20.02
 quant_composite_score: 60.01
 market_cap: 46334080000.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -29,9 +29,10 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/note_convexity
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 10e117fe95c9edaf0827903d386b8030275c7cdbf4169fc4bef5fcd3d69dc4e3
+wiki_state_hash: aac93a52dd195ff50f7e8e5986c63ddca6ec82fdf463f6c7d5a732882e66ad5e
 ---
 
 # Autodesk, Inc. (ADSK)
@@ -45,21 +46,21 @@ wiki_state_hash: 10e117fe95c9edaf0827903d386b8030275c7cdbf4169fc4bef5fcd3d69dc4e
 | Net Score / Quant Composite | 20.02 / 60.01 |
 | Market Cap | $46.33B (Sweet Spot $2B-$80B: Yes) |
 | Price | 222.76 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.608 / 0.435 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.4101 / 0.3857 / 1.063 |
-| Primary 0.45d Spread / OI / DTE | 55.91% / 4 / 60 |
-| 25d Skew Norm / 5d Delta | -0.0410 / -0.0831 |
-| 25d Call Wing (Spread / OI) | 58.06% / 1.0 |
-| 25d Put Wing (Spread / OI) | 14.88% / 428.0 |
-| Risk Note |  | convexity_gate: spread 55.9%; OI 4 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3867 / 0.3953 / 0.978 |
+| Primary 0.45d Spread / OI / DTE | 5.94% / 4 / 59 |
+| 25d Skew Norm / 5d Delta | -0.0336 / -0.0757 |
+| 25d Call Wing (Spread / OI) | 59.57% / 1.0 |
+| 25d Put Wing (Spread / OI) | 44.21% / 493.0 |
+| Risk Note |  | convexity_gate: OI 4 < 100 |
 
 ## Catalyst & Constituent ETFs
 

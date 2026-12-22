@@ -30,7 +30,7 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 6d36a409cd3da4e1b9cc0c1ae4d3b8710013dc33ef1243de2cfd21de03a879f8
+wiki_state_hash: efd356ad0f239b0b00ab5703f807089907349cb1836ab03adf1a068e5f04e4ec
 ---
 
 # Dell Technologies Inc. (DELL)
@@ -53,11 +53,11 @@ wiki_state_hash: 6d36a409cd3da4e1b9cc0c1ae4d3b8710013dc33ef1243de2cfd21de03a879f
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6103 / 1.2196 / 0.500 |
-| Primary 0.45d Spread / OI / DTE | 7.91% / 677 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0941 / -0.0027 |
-| 25d Call Wing (Spread / OI) | 13.52% / 204.0 |
-| 25d Put Wing (Spread / OI) | 5.54% / 439.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6336 / 1.1296 / 0.561 |
+| Primary 0.45d Spread / OI / DTE | 6.76% / 629 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0996 / 0.0004 |
+| 25d Call Wing (Spread / OI) | 12.04% / 192.0 |
+| 25d Put Wing (Spread / OI) | 9.15% / 1348.0 |
 
 ## Catalyst & Constituent ETFs
 

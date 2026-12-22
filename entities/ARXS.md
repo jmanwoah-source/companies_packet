@@ -3,8 +3,8 @@ ticker: ARXS
 name: "Arxis, Inc. Class A Common Stock"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -24.92
-quant_composite_score: 37.54
+net_score: -15.79
+quant_composite_score: 42.1
 market_cap: 23793373152.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -32,7 +32,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/sympathy_lag
-wiki_state_hash: b3e055d0366cb1e29769fb28c12ed1f7cfce322784774714105a28efa3ba4de8
+wiki_state_hash: 4f6c4e23675d8bbce997561ef160f6c58c8e9d5c9a5dbc2f918b9f26b9655706
 ---
 
 # Arxis, Inc. Class A Common Stock (ARXS)
@@ -43,28 +43,28 @@ wiki_state_hash: b3e055d0366cb1e29769fb28c12ed1f7cfce322784774714105a28efa3ba4de
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -24.92 / 37.54 |
+| Net Score / Quant Composite | -15.79 / 42.10 |
 | Market Cap | $23.79B (Sweet Spot $2B-$80B: Yes) |
 | Price | 55.28 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.385 / 0.601 |
+| Bull / Bear Edge | 0.466 / 0.601 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.5378 / 0.5649 / 0.952 |
-| Primary 0.45d Spread / OI / DTE | 29.27% / 1228 / 60 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 133.33% / 182.0 |
-| Risk Note |  | convexity_gate: spread 29.3% |
+| IV 45d / RV 20d / Vol Ratio | 0.5464 / 0.5230 / 1.045 |
+| Primary 0.45d Spread / OI / DTE | 36.36% / 1229 / 59 |
+| 25d Skew Norm / 5d Delta | -0.0701 / -0.4509 |
+| 25d Call Wing (Spread / OI) | 81.32% / 40.0 |
+| 25d Put Wing (Spread / OI) | 111.11% / 182.0 |
+| Risk Note |  | convexity_gate: spread 36.4% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 37, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 36, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

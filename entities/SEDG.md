@@ -2,13 +2,13 @@
 ticker: SEDG
 name: "SolarEdge Technologies, Inc."
 pillar: ENERGY_MATERIALS
-tier: NEUTRAL
-net_score: -80.26
-quant_composite_score: 9.87
+tier: WATCHLIST
+net_score: -67.21
+quant_composite_score: 16.4
 market_cap: 1351591352.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
+conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -27,11 +27,11 @@ tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/small
-- tier/neutral
+- tier/watchlist
 - gate/note_low_liq
 - signal/filing_risk
 - signal/sympathy_lag
-wiki_state_hash: 4edced7ff9dd10011c8ef9ce1293d00fe64ae1de7b716cf61c5da430353fcd0d
+wiki_state_hash: 2e20aebd44d2b30d84527ebcdbc43883e7d7d3bae573b4166ccbf57f99df05d6
 ---
 
 # SolarEdge Technologies, Inc. (SEDG)
@@ -41,41 +41,41 @@ wiki_state_hash: 4edced7ff9dd10011c8ef9ce1293d00fe64ae1de7b716cf61c5da430353fcd0
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -80.26 / 9.87 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -67.21 / 16.40 |
 | Market Cap | $1.35B (Sweet Spot $2B-$80B: No) |
 | Price | 21.83 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.075 / 1.015 |
+| Bull / Bear Edge | 0.078 / 0.770 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.8356 / 0.7601 / 1.099 |
-| Primary 0.45d Spread / OI / DTE | 36.10% / 52 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1041 / 0.0809 |
-| 25d Call Wing (Spread / OI) | 31.16% / 198.0 |
-| 25d Put Wing (Spread / OI) | 29.86% / 490.0 |
-| Risk Note |  | convexity_gate: spread 36.1%; OI 52 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.8015 / 0.6427 / 1.247 |
+| Primary 0.45d Spread / OI / DTE | 42.11% / 45 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0255 / -0.0106 |
+| 25d Call Wing (Spread / OI) | 52.41% / 215.0 |
+| 25d Put Wing (Spread / OI) | 53.33% / 491.0 |
+| Risk Note |  | convexity_gate: spread 42.1%; OI 45 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-17 (days: 58, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-17 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.15%)
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-12-03 / PUT |
-| Triage / Kill Risk / Score Adj | PASS / 15% / +5.0 |
-| 10-K Corpus / Degraded | 14696 chars / No |
-| Customer Concentration | 18.6% |
-| Primary Risk | Extreme distress (Z=0.39), massive losses, inventory issues, and tariff headwinds confirm bearish thesis. No fortress balance sheet or rebound catalysts. |
-| Tribunal Summary | Short squeeze risk exists (20.6% float, 3.5 days to cover) and sentiment divergence, but fundamental fragility (distress, losses, tariffs) overwhelmingly supports PUT thesis over 30-60 DTE. |
+| As-Of / Direction | 2026-12-22 / PUT |
+| Triage / Kill Risk / Score Adj | PASS / 10% / +5.0 |
+| 10-K Corpus / Degraded | 14747 chars / No |
+| WIP Inventory Stall | Yes — Flagged |
+| Primary Risk | No fortress balance sheet (AltmanZ 0.40). Management explicitly de-emphasizes markets and writes down channel inventory, confirming fragility rather than a rebound floor. |
+| Tribunal Summary | SolarEdge exhibits severe financial distress (AltmanZ 0.40) and operational headwinds. Management admits to exiting underperforming markets and taking a $50M hit on channel inventory, indicating weak demand and liquidity pressure. No evidence of a turnaround inflection or fortress cash position to support a short squeeze. |
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry (2026-12-18)

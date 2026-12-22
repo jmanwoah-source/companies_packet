@@ -25,16 +25,16 @@ asof: 2026-12-18
 | Consumer Discretionary | -0.08 |
 | Materials | -0.11 |
 
-## 7-Layer Macro Friction (2026-12-21)
-- **Regime:** `CREDIT_STRESS_DENIAL` | **Friction Score:** `3.51`
+## 7-Layer Macro Friction (2026-12-22)
+- **Regime:** `CREDIT_STRESS_DENIAL` | **Friction Score:** `-8.69`
 - **30-60 DTE Directive:** `DEBIT_SPREAD_45D_ONLY (cap vega / event-vol guard)`
-- **Fast Referees:** `VIX/VIX3M=0.8545` | `HYG-IEF=0.424%` | `IWM-SPY=-0.273%` | `UUP=-0.291%`
-- **Plumbing & Credit Tail:** `CCC OAS=13.49%` (20d `-0.53`) | `SOFR-IORB=3.0 bps` | `NetLiq=$5899.71B` (4w `75.27B`) | `Real10Y=2.84%` | `DGS2=4.81%`
+- **Fast Referees:** `VIX/VIX3M=0.8627` | `HYG-IEF=-0.097%` | `IWM-SPY=-0.352%` | `UUP=-0.034%`
+- **Plumbing & Credit Tail:** `CCC OAS=13.42%` (20d `-0.45`) | `SOFR-IORB=2.0 bps` | `NetLiq=$5899.74B` (4w `75.25B`) | `Real10Y=2.87%` | `DGS2=4.86%`
 
 ### Qwen 3.8 Contradiction Brief
-- **Regime vs Referees:** Credit stress denial persists despite CCC OAS at 13.49% [SEVERE_TAIL_STRESS] and HYG-IEF spread of +0.424% [CREDIT_BID].
-- **Plumbing vs Narrative:** NetLiq expands by +75.3B [EXPANDING] while VIX/VIX3M sits at 0.8545 [CALM_CONTANGO], contrasting with neutral MarketMood of 46.1/100.
-- **Event & Structure Risk:** Four PCE releases on 2026-12-23 challenge the DEBIT_SPREAD_45D_ONLY directive as Real10Y holds at 2.84% and DGS2 at 4.81%.
+- **Regime vs Referees:** FRICTION_SCORE -8.69 contradicts LOCKED_REGIME CREDIT_STRESS_DENIAL, while CCC_OAS 13.42% [SEVERE_TAIL_STRESS] signals severe tail stress despite HY_OAS 3.57% [HY_CONTAINED].
+- **Plumbing vs Narrative:** NetLiq +75.2B [EXPANDING] and Real10Y 2.87% contrast with MarketMood 46.1 [NEUTRAL] and RetSent +0.110 [BULLISH].
+- **Event & Structure Risk:** Upcoming 2026-12-23 PCE releases test LOCKED_DIRECTIVE DEBIT_SPREAD_45D_ONLY as VIX/VIX3M 0.8627 [CALM_CONTANGO] and HYG-IEF_1d -0.097% [CREDIT_SOFT] suggest calm.
 
 ### Per-Pillar Friction
 | Pillar | Covered | Avg d30 | Squeeze Vetoes | Crowded |

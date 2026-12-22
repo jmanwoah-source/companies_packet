@@ -3,12 +3,12 @@ ticker: ADTN
 name: "ADTRAN Holdings Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 14.95
-quant_composite_score: 57.47
+net_score: 30.75
+quant_composite_score: 65.37
 market_cap: 551726566.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "RICH_VOL"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 451d21b5416c1c5c47599ec5e6cf8c9f2610d0cfacfedbcbf10c541deb6fca89
+wiki_state_hash: 26f73ab0fea05951f76c228efa0ccd983e5107423a0ecd0c2e9e81ccda8c15f7
 ---
 
 # ADTRAN Holdings Inc. (ADTN)
@@ -31,24 +31,24 @@ wiki_state_hash: 451d21b5416c1c5c47599ec5e6cf8c9f2610d0cfacfedbcbf10c541deb6fca8
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 14.95 / 57.47 |
+| Net Score / Quant Composite | 30.75 / 65.37 |
 | Market Cap | $551.7M (Sweet Spot $2B-$80B: No) |
 | Price | 6.77 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.415 / 0.287 |
+| Bull / Bear Edge | 0.629 / 0.359 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.8003 / 0.6063 / 1.320 |
-| Primary 0.45d Spread / OI / DTE | 81.48% / 770 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1002 / N/A |
-| 25d Call Wing (Spread / OI) | 46.15% / 101.0 |
-| 25d Put Wing (Spread / OI) | 85.71% / 10066.0 |
-| Risk Note |  | convexity_gate: spread 81.5% |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.8368 / 0.9171 / 0.912 |
+| Primary 0.45d Spread / OI / DTE | 36.36% / 775 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0123 / N/A |
+| 25d Call Wing (Spread / OI) | 169.23% / 114.0 |
+| 25d Put Wing (Spread / OI) | 94.74% / 10052.0 |
+| Risk Note |  | convexity_gate: spread 36.4% |
 
 ## Catalyst & Constituent ETFs
 

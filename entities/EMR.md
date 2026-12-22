@@ -3,14 +3,14 @@ ticker: EMR
 name: "Emerson Electric Co."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 10.04
-quant_composite_score: 55.02
+net_score: 3.72
+quant_composite_score: 51.86
 market_cap: 89169444000.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -29,10 +29,11 @@ tags:
 - etf/robo
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_low_liq
+- gate/note_convexity
+- liquidity/thin_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 07d1b2cadfd1a6a1652993738e47f852e1d0af8e692ff3e90c7f72845fa84a0c
+wiki_state_hash: 6e012f825ab727e75651bcbc193cd451075c3122835692b31dfe68fe484b6777
 ---
 
 # Emerson Electric Co. (EMR)
@@ -43,28 +44,28 @@ wiki_state_hash: 07d1b2cadfd1a6a1652993738e47f852e1d0af8e692ff3e90c7f72845fa84a0
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 10.04 / 55.02 |
+| Net Score / Quant Composite | 3.72 / 51.86 |
 | Market Cap | $89.17B (Sweet Spot $2B-$80B: No) |
 | Price | 162.54 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.639 / 0.553 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.585 / 0.553 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3149 / 0.4407 / 0.715 |
-| Primary 0.45d Spread / OI / DTE | 26.67% / 0 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1473 / -0.0321 |
-| 25d Call Wing (Spread / OI) | 102.04% / 2.0 |
-| 25d Put Wing (Spread / OI) | 74.13% / 0.0 |
-| Risk Note |  | convexity_gate: spread 26.7%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.2952 / 0.4079 / 0.724 |
+| Primary 0.45d Spread / OI / DTE | 18.18% / 0 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1003 / 0.0070 |
+| 25d Call Wing (Spread / OI) | 17.65% / 3986.0 |
+| 25d Put Wing (Spread / OI) | 76.47% / 0.0 |
+| Risk Note |  | convexity_gate: OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.73%), GRID (0.45%)
 
 <!-- STAGE5_START -->

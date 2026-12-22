@@ -3,14 +3,14 @@ ticker: ACMR
 name: "ACM Research, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 17.54
-quant_composite_score: 58.77
+net_score: 12.77
+quant_composite_score: 56.39
 market_cap: 2700253606.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -28,9 +28,10 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/note_convexity
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: f9de7c7b875f9eb139e6b14d44ce36e13c430d930455359f21bf2c43b817b103
+wiki_state_hash: 2fbcbd165a951973ec63a05f3c9b1978e186b5035f2322e1cce6c30df1d08af2
 ---
 
 # ACM Research, Inc. (ACMR)
@@ -41,24 +42,24 @@ wiki_state_hash: f9de7c7b875f9eb139e6b14d44ce36e13c430d930455359f21bf2c43b817b10
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 17.54 / 58.77 |
+| Net Score / Quant Composite | 12.77 / 56.39 |
 | Market Cap | $2.70B (Sweet Spot $2B-$80B: Yes) |
 | Price | 41.53 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.633 / 0.482 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.602 / 0.493 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7259 / 1.0709 / 0.678 |
-| Primary 0.45d Spread / OI / DTE | 25.35% / 7 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0445 / 0.0004 |
-| 25d Call Wing (Spread / OI) | 22.86% / 131.0 |
-| 25d Put Wing (Spread / OI) | 30.99% / 176.0 |
-| Risk Note |  | convexity_gate: spread 25.4%; OI 7 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7639 / 0.9731 / 0.785 |
+| Primary 0.45d Spread / OI / DTE | 12.12% / 24 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0549 / -0.0470 |
+| 25d Call Wing (Spread / OI) | 71.43% / 14.0 |
+| 25d Put Wing (Spread / OI) | 34.34% / 176.0 |
+| Risk Note |  | convexity_gate: OI 24 < 100 |
 
 ## Catalyst & Constituent ETFs
 

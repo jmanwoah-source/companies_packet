@@ -7,10 +7,10 @@ net_score: -54.02
 quant_composite_score: 22.99
 market_cap: 35896348487.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -28,8 +28,9 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: c73cce0248491d1524021b93e135724d2892ba3c68f90c1975e1827834a6fbb8
+- gate/approved
+- liquidity/thin_risk
+wiki_state_hash: ac4a12c4990a611f5aa559b007d3d5b27f944d592e25a818b32fa08575be7d5a
 ---
 
 # Axon Enterprise, Inc. (AXON)
@@ -43,21 +44,20 @@ wiki_state_hash: c73cce0248491d1524021b93e135724d2892ba3c68f90c1975e1827834a6fbb
 | Net Score / Quant Composite | -54.02 / 22.99 |
 | Market Cap | $35.90B (Sweet Spot $2B-$80B: Yes) |
 | Price | 440.81 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.247 / 0.761 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.5422 / 0.6013 / 0.902 |
-| Primary 0.45d Spread / OI / DTE | 19.87% / 96 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0657 / -0.0021 |
-| 25d Call Wing (Spread / OI) | 65.55% / 0.0 |
-| 25d Put Wing (Spread / OI) | 46.76% / 6.0 |
-| Risk Note |  | convexity_gate: spread 19.9%; OI 96 < 100 |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.5709 / 0.5408 / 1.056 |
+| Primary 0.45d Spread / OI / DTE | 12.69% / 100 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0606 / -0.0028 |
+| 25d Call Wing (Spread / OI) | 72.88% / 10.0 |
+| 25d Put Wing (Spread / OI) | 36.25% / 4.0 |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,14 +3,14 @@ ticker: ON
 name: "ON Semiconductor Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -69.44
-quant_composite_score: 15.28
+net_score: -64.86
+quant_composite_score: 17.57
 market_cap: 27950626310.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -32,11 +32,11 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/normal
+- liquidity/thin_risk
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: ef812f8e7e158f128f6b589550a5256ca819a7df89520afcd93baf168892c362
+wiki_state_hash: 06e40e76f235ffef9fbf14f4195675c63cce6f6c272e63b2956bcec40639b3f5
 ---
 
 # ON Semiconductor Corporation (ON)
@@ -47,27 +47,27 @@ wiki_state_hash: ef812f8e7e158f128f6b589550a5256ca819a7df89520afcd93baf168892c36
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -69.44 / 15.28 |
+| Net Score / Quant Composite | -64.86 / 17.57 |
 | Market Cap | $27.95B (Sweet Spot $2B-$80B: Yes) |
 | Price | 71.80 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.259 / 0.987 |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.288 / 0.945 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5725 / 0.8762 / 0.653 |
-| Primary 0.45d Spread / OI / DTE | 8.78% / 768 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0777 / 0.0568 |
-| 25d Call Wing (Spread / OI) | 38.18% / 809.0 |
-| 25d Put Wing (Spread / OI) | 10.53% / 1668.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.5704 / 0.8242 / 0.692 |
+| Primary 0.45d Spread / OI / DTE | 15.25% / 284 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0826 / -0.1549 |
+| 25d Call Wing (Spread / OI) | 44.35% / 567.0 |
+| 25d Put Wing (Spread / OI) | 26.55% / 2261.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 49, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 48, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.78%), QTUM (0.86%), SMH (0.57%)
 
 ## Adversarial Red Team

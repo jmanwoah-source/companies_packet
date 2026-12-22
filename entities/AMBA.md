@@ -3,14 +3,14 @@ ticker: AMBA
 name: "Ambarella, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -71.37
-quant_composite_score: 14.31
+net_score: -74.69
+quant_composite_score: 12.66
 market_cap: 1545641958.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
@@ -29,10 +29,9 @@ tags:
 - etf/xsd
 - mcap/small
 - tier/neutral
-- gate/approved
-- liquidity/normal
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 5e5dbde0c193c7432a937de5bd397d51279c5ba19da25d77b26ba6a49817980e
+wiki_state_hash: 8de3bed26b1669d28a807bf5754d7ffaf60e2031ea7e36b66cb8c4e546928cd2
 ---
 
 # Ambarella, Inc. (AMBA)
@@ -43,23 +42,24 @@ wiki_state_hash: 5e5dbde0c193c7432a937de5bd397d51279c5ba19da25d77b26ba6a49817980
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -71.37 / 14.31 |
+| Net Score / Quant Composite | -74.69 / 12.66 |
 | Market Cap | $1.55B (Sweet Spot $2B-$80B: No) |
 | Price | 34.71 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.234 / 0.994 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.234 / 1.055 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6421 / 1.3105 / 0.490 |
-| Primary 0.45d Spread / OI / DTE | 9.35% / 155 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0386 / 0.0122 |
-| 25d Call Wing (Spread / OI) | 26.42% / 97.0 |
-| 25d Put Wing (Spread / OI) | 44.07% / 66.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6533 / 1.2814 / 0.510 |
+| Primary 0.45d Spread / OI / DTE | 31.78% / 217 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0005 / 0.2602 |
+| 25d Call Wing (Spread / OI) | 10.53% / 2997.0 |
+| 25d Put Wing (Spread / OI) | 75.00% / 37.0 |
+| Risk Note |  | convexity_gate: spread 31.8% |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,14 +3,14 @@ ticker: DE
 name: "Deere & Company"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -65.69
-quant_composite_score: 17.15
+net_score: -61.93
+quant_composite_score: 19.04
 market_cap: 167903832815.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
+liquidity_tier: null
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
@@ -28,11 +28,10 @@ tags:
 - etf/robo
 - mcap/mega_corridor
 - tier/neutral
-- gate/approved
-- liquidity/tight
+- gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 0b96791a7ddec66ba65f4cf867df16e92b6c7c21d42341aa08c2eb29ce309c25
+wiki_state_hash: 54541f397cd5482e1fa49359d54312fa40be7e1828d990e586b3f4fe2b56376e
 ---
 
 # Deere & Company (DE)
@@ -43,27 +42,28 @@ wiki_state_hash: 0b96791a7ddec66ba65f4cf867df16e92b6c7c21d42341aa08c2eb29ce309c2
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -65.69 / 17.15 |
+| Net Score / Quant Composite | -61.93 / 19.04 |
 | Market Cap | $167.90B (Sweet Spot $2B-$80B: No) |
 | Price | 622.73 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.254 / 0.923 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / OK |
+| Bull / Bear Edge | 0.308 / 0.923 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3248 / 0.3744 / 0.867 |
-| Primary 0.45d Spread / OI / DTE | 7.66% / 226 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1053 / -0.0109 |
-| 25d Call Wing (Spread / OI) | 10.31% / 139.0 |
-| 25d Put Wing (Spread / OI) | 6.90% / 300.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.3240 / 0.3630 / 0.892 |
+| Primary 0.45d Spread / OI / DTE | 23.69% / 3 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0877 / -0.0509 |
+| 25d Call Wing (Spread / OI) | 7.84% / 157.0 |
+| 25d Put Wing (Spread / OI) | 12.18% / 185.0 |
+| Risk Note |  | convexity_gate: spread 23.7%; OI 3 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-18 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-18 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.31%)
 
 <!-- STAGE5_START -->

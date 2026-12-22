@@ -3,15 +3,15 @@ ticker: TXN
 name: "Texas Instruments Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 44.09
-quant_composite_score: 72.05
+net_score: 51.54
+quant_composite_score: 75.77
 market_cap: 274039623000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "NORMAL"
-short_wing_warning: "OK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -34,7 +34,7 @@ tags:
 - gate/approved
 - liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 3c5d62465ae552b0ea233a8ef9c9747d084504ea312eb9fcedb319d85cd0ecda
+wiki_state_hash: e1a142c7e25725c7662ad9a328bb918f52f5cafba47638e68efc0ea33e4b8af0
 ---
 
 # Texas Instruments Incorporated (TXN)
@@ -45,27 +45,27 @@ wiki_state_hash: 3c5d62465ae552b0ea233a8ef9c9747d084504ea312eb9fcedb319d85cd0ecd
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 44.09 / 72.05 |
+| Net Score / Quant Composite | 51.54 / 75.77 |
 | Market Cap | $274.04B (Sweet Spot $2B-$80B: No) |
 | Price | 299.90 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.747 / 0.344 |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.772 / 0.287 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4069 / 0.8565 / 0.475 |
-| Primary 0.45d Spread / OI / DTE | 10.73% / 582 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1288 / 0.0244 |
-| 25d Call Wing (Spread / OI) | 17.39% / 113.0 |
-| 25d Put Wing (Spread / OI) | 18.75% / 247.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.4290 / 0.7998 / 0.536 |
+| Primary 0.45d Spread / OI / DTE | 11.18% / 1037 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1499 / 0.0182 |
+| 25d Call Wing (Spread / OI) | 41.30% / 126.0 |
+| 25d Put Wing (Spread / OI) | 15.92% / 292.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 36, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-26 (days: 35, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: SMH (6.16%), XSD (3.10%), QTUM (1.38%), GRID (1.28%)
 
 ## Adversarial Red Team

@@ -3,14 +3,14 @@ ticker: JCI
 name: "Johnson Controls International plc"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -34.12
-quant_composite_score: 32.94
+net_score: -26.77
+quant_composite_score: 36.62
 market_cap: 85462478000.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -28,11 +28,10 @@ tags:
 - etf/grid
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
+- gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: e281936979f898acdaf47e70425bd4de3f3b310bf85e7e1eb332c232c9f56565
+wiki_state_hash: 85c000fb80787dfd575f060714e8cadef0119dd38bd895c7f2a5412899e397ba
 ---
 
 # Johnson Controls International plc (JCI)
@@ -43,28 +42,28 @@ wiki_state_hash: e281936979f898acdaf47e70425bd4de3f3b310bf85e7e1eb332c232c9f5656
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -34.12 / 32.94 |
+| Net Score / Quant Composite | -26.77 / 36.62 |
 | Market Cap | $85.46B (Sweet Spot $2B-$80B: No) |
 | Price | 142.39 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.427 / 0.730 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.401 / 0.634 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3546 / 0.4353 / 0.815 |
-| Primary 0.45d Spread / OI / DTE | 17.39% / 2 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1145 / 0.0020 |
-| 25d Call Wing (Spread / OI) | 37.21% / 5.0 |
-| 25d Put Wing (Spread / OI) | 20.29% / 0.0 |
-| Risk Note |  | convexity_gate: OI 2 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3638 / 0.4016 / 0.906 |
+| Primary 0.45d Spread / OI / DTE | 23.88% / 2 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1484 / -0.1029 |
+| 25d Call Wing (Spread / OI) | 42.86% / 0.0 |
+| 25d Put Wing (Spread / OI) | 21.62% / 11.0 |
+| Risk Note |  | convexity_gate: spread 23.9%; OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (8.83%)
 
 ## Adversarial Red Team

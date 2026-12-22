@@ -7,11 +7,11 @@ net_score: 5.51
 quant_composite_score: 52.75
 market_cap: 921369828.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "OK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -28,8 +28,8 @@ tags:
 - etf/ura
 - mcap/small
 - tier/neutral
-- gate/note_convexity
-wiki_state_hash: 9df7efc5bf3d15c6247910eed4c6eee1b87602ef88dc93471dc9eb7980612d69
+- gate/note_low_liq
+wiki_state_hash: eb79bc3bbf0bcaa924b574f1fe0c268e4c4b3451ddb0becfb871f3031ccb7f7b
 ---
 
 # NuScale Power Corporation (SMR)
@@ -43,21 +43,21 @@ wiki_state_hash: 9df7efc5bf3d15c6247910eed4c6eee1b87602ef88dc93471dc9eb7980612d6
 | Net Score / Quant Composite | 5.51 / 52.75 |
 | Market Cap | $921.4M (Sweet Spot $2B-$80B: No) |
 | Price | 3.09 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / OK |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.506 / 0.459 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 60 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 1.0118 / 0.9692 / 1.044 |
+| Primary 0.45d Spread / OI / DTE | 52.94% / 1767 / 59 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 18.18% / 3663.0 |
+| 25d Call Wing (Spread / OI) | 50.00% / 5581.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Risk Note |  | convexity_gate: spread 52.9% |
 
 ## Catalyst & Constituent ETFs
 

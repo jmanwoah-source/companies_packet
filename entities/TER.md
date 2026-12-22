@@ -3,8 +3,8 @@ ticker: TER
 name: "Teradyne, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 76.72
-quant_composite_score: 88.36
+net_score: 76.9
+quant_composite_score: 88.45
 market_cap: 38325565000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -33,7 +33,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: bf3e08fc0b1298df48215c814ddfcab31756ec6e09cbad7317789997b9b1bdff
+wiki_state_hash: af837dc835cd879a3b24875ceadbc5aa76f4a3b3f499b21187bcda1cfde7f914
 ---
 
 # Teradyne, Inc. (TER)
@@ -44,28 +44,28 @@ wiki_state_hash: bf3e08fc0b1298df48215c814ddfcab31756ec6e09cbad7317789997b9b1bdf
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 76.72 / 88.36 |
+| Net Score / Quant Composite | 76.90 / 88.45 |
 | Market Cap | $38.33B (Sweet Spot $2B-$80B: Yes) |
 | Price | 245.48 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.945 / 0.083 |
+| Bull / Bear Edge | 0.886 / 0.021 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7071 / 1.0629 / 0.665 |
-| Primary 0.45d Spread / OI / DTE | 26.60% / 3 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1004 / 0.0450 |
-| 25d Call Wing (Spread / OI) | 74.56% / 5.0 |
-| 25d Put Wing (Spread / OI) | 29.89% / 0.0 |
-| Risk Note |  | convexity_gate: spread 26.6%; OI 3 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7409 / 0.9835 / 0.753 |
+| Primary 0.45d Spread / OI / DTE | 24.27% / 4 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0862 / -0.0042 |
+| 25d Call Wing (Spread / OI) | 40.00% / 4.0 |
+| 25d Put Wing (Spread / OI) | 42.37% / 6.0 |
+| Risk Note |  | convexity_gate: spread 24.3%; OI 4 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 37, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 36, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.26%), SMH (1.04%), QTUM (0.98%)
 
 ## Adversarial Red Team

@@ -3,8 +3,8 @@ ticker: PSN
 name: "Parsons Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 7.89
-quant_composite_score: 53.94
+net_score: 4.94
+quant_composite_score: 52.47
 market_cap: 6063215550.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -32,7 +32,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/early_inst_bull
-wiki_state_hash: ce68f111e84c8aa14b4fcb73cbbdf90c36daefaea4ca033e5fa8236424672346
+wiki_state_hash: f236e85ee13a9e16f6f867907de73abb1a9bdbd2ff7ea50914874b04b615b1dd
 ---
 
 # Parsons Corporation (PSN)
@@ -43,28 +43,28 @@ wiki_state_hash: ce68f111e84c8aa14b4fcb73cbbdf90c36daefaea4ca033e5fa823642467234
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 7.89 / 53.94 |
+| Net Score / Quant Composite | 4.94 / 52.47 |
 | Market Cap | $6.06B (Sweet Spot $2B-$80B: Yes) |
 | Price | 57.45 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.403 / 0.336 |
+| Bull / Bear Edge | 0.378 / 0.336 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4257 / 0.3556 / 1.197 |
-| Primary 0.45d Spread / OI / DTE | 31.58% / 1 / 60 |
-| 25d Skew Norm / 5d Delta | -0.1468 / N/A |
-| 25d Call Wing (Spread / OI) | 96.30% / 1.0 |
-| 25d Put Wing (Spread / OI) | 165.96% / 0.0 |
-| Risk Note |  | convexity_gate: spread 31.6%; OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4425 / 0.3232 / 1.369 |
+| Primary 0.45d Spread / OI / DTE | 84.75% / 1 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0687 / N/A |
+| 25d Call Wing (Spread / OI) | 98.59% / 2.0 |
+| 25d Put Wing (Spread / OI) | 81.25% / 1.0 |
+| Risk Note |  | convexity_gate: spread 84.7%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (1.72%), SHLD (1.02%)
 
 <!-- STAGE5_START -->

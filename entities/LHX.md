@@ -3,14 +3,14 @@ ticker: LHX
 name: "L3Harris Technologies, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 47.68
-quant_composite_score: 73.84
+net_score: 40.73
+quant_composite_score: 70.36
 market_cap: 49158926010.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -30,10 +30,11 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: b517252047123a9d683f48147a717a5eeecb9cba1915a5ec91576357a5cdd97c
+wiki_state_hash: 42e198e45c406968d1e1db0e7cb7b5b3e4799dcac4000f5bc4f58681f54ef551
 ---
 
 # L3Harris Technologies, Inc. (LHX)
@@ -44,28 +45,27 @@ wiki_state_hash: b517252047123a9d683f48147a717a5eeecb9cba1915a5ec91576357a5cdd97
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 47.68 / 73.84 |
+| Net Score / Quant Composite | 40.73 / 70.36 |
 | Market Cap | $49.16B (Sweet Spot $2B-$80B: Yes) |
 | Price | 264.01 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.567 / 0.126 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.535 / 0.168 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.2662 / 0.2253 / 1.182 |
-| Primary 0.45d Spread / OI / DTE | 25.00% / 648 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1198 / -0.0672 |
-| 25d Call Wing (Spread / OI) | 51.55% / 231.0 |
-| 25d Put Wing (Spread / OI) | 37.24% / 269.0 |
-| Risk Note |  | convexity_gate: spread 25.0% |
+| Status / Conv Flag | APPROVED / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.2755 / 0.2227 / 1.237 |
+| Primary 0.45d Spread / OI / DTE | 16.59% / 650 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0740 / 0.0259 |
+| 25d Call Wing (Spread / OI) | 24.66% / 4469.0 |
+| 25d Put Wing (Spread / OI) | 29.57% / 98.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 38, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-28 (days: 37, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (4.17%), JEDI (1.02%)
 
 <!-- STAGE5_START -->

@@ -10,7 +10,7 @@ execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -30,10 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/normal
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 012e459324eaa4685524fa18cc0ab145409abc72b0db809390df3493755a7c79
+wiki_state_hash: f163a8e7061b46c331bd0bbf2eb3d19342f308ce579b8534f858f5533db61447
 ---
 
 # MasTec, Inc. (MTZ)
@@ -48,7 +48,7 @@ wiki_state_hash: 012e459324eaa4685524fa18cc0ab145409abc72b0db809390df3493755a7c7
 | Market Cap | $14.89B (Sweet Spot $2B-$80B: Yes) |
 | Price | 185.43 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.414 / 0.805 |
 
 ## 45-DTE Options Surface
@@ -56,11 +56,11 @@ wiki_state_hash: 012e459324eaa4685524fa18cc0ab145409abc72b0db809390df3493755a7c7
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5890 / 0.9826 / 0.599 |
-| Primary 0.45d Spread / OI / DTE | 11.70% / 621 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0547 / -0.0486 |
-| 25d Call Wing (Spread / OI) | 24.00% / 111.0 |
-| 25d Put Wing (Spread / OI) | 21.97% / 33.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.5991 / 0.8439 / 0.710 |
+| Primary 0.45d Spread / OI / DTE | 16.91% / 109 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0803 / -0.0253 |
+| 25d Call Wing (Spread / OI) | 54.24% / 309.0 |
+| 25d Put Wing (Spread / OI) | 31.17% / 79.0 |
 
 ## Catalyst & Constituent ETFs
 

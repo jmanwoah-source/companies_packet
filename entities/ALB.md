@@ -34,7 +34,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: cf5f1dad1a43b342ccb10dc23aac6b5326b33174e2fd59a044fcdb691b6126be
+wiki_state_hash: d085914cee8aafa0bc26203a1c9ff400e8f6a42b71cf7383505767fbe303b052
 ---
 
 # Albemarle Corporation (ALB)
@@ -57,15 +57,15 @@ wiki_state_hash: cf5f1dad1a43b342ccb10dc23aac6b5326b33174e2fd59a044fcdb691b6126b
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.5182 / 0.4318 / 1.200 |
-| Primary 0.45d Spread / OI / DTE | 8.25% / 364 / 60 |
-| 25d Skew Norm / 5d Delta | -0.0100 / -0.0953 |
-| 25d Call Wing (Spread / OI) | 19.20% / 1013.0 |
-| 25d Put Wing (Spread / OI) | 14.81% / 724.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.5374 / 0.4251 / 1.264 |
+| Primary 0.45d Spread / OI / DTE | 10.28% / 340 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0004 / -0.1615 |
+| 25d Call Wing (Spread / OI) | 24.88% / 1036.0 |
+| 25d Put Wing (Spread / OI) | 18.84% / 732.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: REMX (8.47%)
 
 <!-- STAGE5_START -->

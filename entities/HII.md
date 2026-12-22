@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 663b19cf29965b6d277a2871b778c506feab2f74a58eca9741ab3cd53da116c7
+wiki_state_hash: 6402d1f3ea71457e7d11ae9670cc129018650d30be6c0a40288abefa5a9c3fa2
 ---
 
 # Huntington Ingalls Industries, Inc. (HII)
@@ -55,16 +55,16 @@ wiki_state_hash: 663b19cf29965b6d277a2871b778c506feab2f74a58eca9741ab3cd53da116c
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4121 / 0.2849 / 1.447 |
-| Primary 0.45d Spread / OI / DTE | 16.31% / 3 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0245 / -0.0278 |
-| 25d Call Wing (Spread / OI) | 45.26% / 0.0 |
-| 25d Put Wing (Spread / OI) | 43.37% / 0.0 |
-| Risk Note |  | convexity_gate: OI 3 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4218 / 0.2822 / 1.494 |
+| Primary 0.45d Spread / OI / DTE | 16.87% / 9 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0102 / -0.1983 |
+| 25d Call Wing (Spread / OI) | 39.44% / 0.0 |
+| 25d Put Wing (Spread / OI) | 37.21% / 0.0 |
+| Risk Note |  | convexity_gate: OI 9 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (2.00%)
 
 ## Adversarial Red Team

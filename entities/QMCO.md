@@ -3,12 +3,12 @@ ticker: QMCO
 name: "Quantum Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -85.06
-quant_composite_score: 7.47
+net_score: -61.1
+quant_composite_score: 19.45
 market_cap: 755546206.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -30,7 +30,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 49d39dd99a1615effd263c35cb991e1d8ac202df12bc986da573800ee3e5e035
+wiki_state_hash: 101710c63dd5dec6fbb60acb1dd9f64cd2361f899b6b86a988fca43c4003878a
 ---
 
 # Quantum Corporation (QMCO)
@@ -41,28 +41,28 @@ wiki_state_hash: 49d39dd99a1615effd263c35cb991e1d8ac202df12bc986da573800ee3e5e03
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -85.06 / 7.47 |
+| Net Score / Quant Composite | -61.10 / 19.45 |
 | Market Cap | $755.5M (Sweet Spot $2B-$80B: No) |
 | Price | 19.10 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.099 / 1.169 |
+| Bull / Bear Edge | 0.134 / 0.738 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.1163 / 1.2586 / 0.887 |
-| Primary 0.45d Spread / OI / DTE | 66.67% / 0 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1780 / 0.4631 |
-| 25d Call Wing (Spread / OI) | 190.24% / 13.0 |
-| 25d Put Wing (Spread / OI) | 112.64% / 0.0 |
-| Risk Note |  | convexity_gate: spread 66.7%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 1.2101 / 1.0072 / 1.201 |
+| Primary 0.45d Spread / OI / DTE | 109.68% / 0 / 59 |
+| 25d Skew Norm / 5d Delta | -0.2337 / -0.2767 |
+| 25d Call Wing (Spread / OI) | 193.33% / 0.0 |
+| 25d Put Wing (Spread / OI) | 162.50% / 1.0 |
+| Risk Note |  | convexity_gate: spread 109.7%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 57, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

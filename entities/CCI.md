@@ -3,8 +3,8 @@ ticker: CCI
 name: "Crown Castle Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -49.06
-quant_composite_score: 25.47
+net_score: -46.19
+quant_composite_score: 26.9
 market_cap: 38306071446.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -34,7 +34,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: e3e770e75e9c130574d9cbdbb703f02f8e6a8a94fa58ab197e498f0a937db20b
+wiki_state_hash: 58f507819b2627e2a63aa9d1535cffa669cbd0d62cd815b5c6dbee91226f69d6
 ---
 
 # Crown Castle Inc. (CCI)
@@ -45,27 +45,27 @@ wiki_state_hash: e3e770e75e9c130574d9cbdbb703f02f8e6a8a94fa58ab197e498f0a937db20
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -49.06 / 25.47 |
+| Net Score / Quant Composite | -46.19 / 26.90 |
 | Market Cap | $38.31B (Sweet Spot $2B-$80B: Yes) |
 | Price | 90.03 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.179 / 0.635 |
+| Bull / Bear Edge | 0.210 / 0.635 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.3203 / 0.2238 / 1.431 |
-| Primary 0.45d Spread / OI / DTE | 17.14% / 136 / 60 |
-| 25d Skew Norm / 5d Delta | -0.0500 / 0.0164 |
-| 25d Call Wing (Spread / OI) | 56.60% / 17.0 |
-| 25d Put Wing (Spread / OI) | 31.58% / 0.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.3195 / 0.2245 / 1.423 |
+| Primary 0.45d Spread / OI / DTE | 13.70% / 281 / 59 |
+| 25d Skew Norm / 5d Delta | -0.0977 / -0.1710 |
+| 25d Call Wing (Spread / OI) | 66.67% / 23.0 |
+| 25d Put Wing (Spread / OI) | 27.03% / 44.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: DTCR (11.41%)
 
 <!-- STAGE5_START -->

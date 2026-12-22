@@ -3,14 +3,14 @@ ticker: SMTC
 name: "Semtech Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -10.19
-quant_composite_score: 44.9
+net_score: -11.54
+quant_composite_score: 44.23
 market_cap: 11741974066.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -29,11 +29,12 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/note_convexity
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: c775364e39694ccaf2f15694df24b4ab5248f54108036b26800d86cd45cc8625
+wiki_state_hash: e4cb03d84377674a7662e70c6d4304ed6c0f0419a5cb0ffc0531440ea3417eac
 ---
 
 # Semtech Corporation (SMTC)
@@ -44,24 +45,24 @@ wiki_state_hash: c775364e39694ccaf2f15694df24b4ab5248f54108036b26800d86cd45cc862
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -10.19 / 44.90 |
+| Net Score / Quant Composite | -11.54 / 44.23 |
 | Market Cap | $11.74B (Sweet Spot $2B-$80B: Yes) |
 | Price | 125.22 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.536 / 0.623 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.538 / 0.637 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7104 / 1.2859 / 0.552 |
-| Primary 0.45d Spread / OI / DTE | 28.87% / 4 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0928 / -0.0523 |
-| 25d Call Wing (Spread / OI) | 60.87% / 0.0 |
-| 25d Put Wing (Spread / OI) | 44.27% / 0.0 |
-| Risk Note |  | convexity_gate: spread 28.9%; OI 4 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7469 / 1.1461 / 0.652 |
+| Primary 0.45d Spread / OI / DTE | 16.84% / 2 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0479 / -0.0947 |
+| 25d Call Wing (Spread / OI) | 20.22% / 1.0 |
+| 25d Put Wing (Spread / OI) | 13.84% / 101.0 |
+| Risk Note |  | convexity_gate: OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 

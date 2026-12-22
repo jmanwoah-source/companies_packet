@@ -3,12 +3,12 @@ ticker: HIMX
 name: "Himax Technologies, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 70.65
-quant_composite_score: 85.33
+net_score: 58.65
+quant_composite_score: 79.33
 market_cap: 1388430267.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -28,7 +28,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 8b78bdb988af8b592c5df1787784caa8fb6b327216215c9c1d46fee1e20b56d4
+wiki_state_hash: 25b92179efdcc39e5beca0ff447bbcdc8257f2844927bb6bf5ac4641f5544014
 ---
 
 # Himax Technologies, Inc. (HIMX)
@@ -39,28 +39,28 @@ wiki_state_hash: 8b78bdb988af8b592c5df1787784caa8fb6b327216215c9c1d46fee1e20b56d
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 70.65 / 85.33 |
+| Net Score / Quant Composite | 58.65 / 79.33 |
 | Market Cap | $1.39B (Sweet Spot $2B-$80B: No) |
 | Price | 7.96 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.869 / 0.120 |
+| Bull / Bear Edge | 0.679 / 0.107 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7509 / 0.8845 / 0.849 |
-| Primary 0.45d Spread / OI / DTE | 36.36% / 0 / 60 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.7254 / 0.8011 / 0.905 |
+| Primary 0.45d Spread / OI / DTE | 25.00% / 30 / 59 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 28.57% / 13.0 |
-| Risk Note |  | convexity_gate: spread 36.4%; OI 0 < 100 |
+| 25d Put Wing (Spread / OI) | 178.95% / 14.0 |
+| Risk Note |  | convexity_gate: spread 25.0%; OI 30 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

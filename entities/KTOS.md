@@ -3,12 +3,12 @@ ticker: KTOS
 name: "Kratos Defense & Security Solutions, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 2.21
-quant_composite_score: 51.1
+net_score: -4.32
+quant_composite_score: 47.84
 market_cap: 6305279783.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
+conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -32,7 +32,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: cb99960343e1d9c1b99cc668b147315c6fba0ea3a767dd6dd8d33d5e22eb533b
+wiki_state_hash: 992e07b553c00c0f71e5dc6577942399898a8820d74aab68c32aaa48017c8260
 ---
 
 # Kratos Defense & Security Solutions, Inc. (KTOS)
@@ -43,24 +43,24 @@ wiki_state_hash: cb99960343e1d9c1b99cc668b147315c6fba0ea3a767dd6dd8d33d5e22eb533
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 2.21 / 51.10 |
+| Net Score / Quant Composite | -4.32 / 47.84 |
 | Market Cap | $6.31B (Sweet Spot $2B-$80B: Yes) |
 | Price | 33.49 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.517 / 0.499 |
+| Bull / Bear Edge | 0.362 / 0.399 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.5860 / 0.6158 / 0.952 |
-| Primary 0.45d Spread / OI / DTE | 49.46% / 211 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1208 / 0.0393 |
-| 25d Call Wing (Spread / OI) | 87.50% / 358.0 |
-| 25d Put Wing (Spread / OI) | 20.41% / 1247.0 |
-| Risk Note |  | convexity_gate: spread 49.5% |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.6212 / 0.4873 / 1.275 |
+| Primary 0.45d Spread / OI / DTE | 66.67% / 223 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1447 / 0.1095 |
+| 25d Call Wing (Spread / OI) | 120.00% / 352.0 |
+| 25d Put Wing (Spread / OI) | 14.29% / 1274.0 |
+| Risk Note |  | convexity_gate: spread 66.7% |
 
 ## Catalyst & Constituent ETFs
 

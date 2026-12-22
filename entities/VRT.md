@@ -10,7 +10,7 @@ execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -29,9 +29,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/normal
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 3acf0be96bbc9e10816939c4083d5022f7fd2a2b02754c96742e1954f62e9ae5
+wiki_state_hash: f94a606be1fde9e1c94b75dc495fe425fb85e8c608ab7ab36301342558bda778
 ---
 
 # Vertiv Holdings Co (VRT)
@@ -46,7 +46,7 @@ wiki_state_hash: 3acf0be96bbc9e10816939c4083d5022f7fd2a2b02754c96742e1954f62e9ae
 | Market Cap | $73.86B (Sweet Spot $2B-$80B: Yes) |
 | Price | 191.81 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
+| Liquidity Tier / Short Wing | TIGHT / OK |
 | Bull / Bear Edge | 0.729 / 0.453 |
 
 ## 45-DTE Options Surface
@@ -54,15 +54,15 @@ wiki_state_hash: 3acf0be96bbc9e10816939c4083d5022f7fd2a2b02754c96742e1954f62e9ae
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6268 / 0.9545 / 0.657 |
-| Primary 0.45d Spread / OI / DTE | 10.82% / 316 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0842 / -0.0461 |
-| 25d Call Wing (Spread / OI) | 7.49% / 534.0 |
-| 25d Put Wing (Spread / OI) | 11.70% / 525.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6536 / 0.8644 / 0.756 |
+| Primary 0.45d Spread / OI / DTE | 7.50% / 733 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0635 / -0.0334 |
+| 25d Call Wing (Spread / OI) | 9.71% / 296.0 |
+| 25d Put Wing (Spread / OI) | 6.03% / 234.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

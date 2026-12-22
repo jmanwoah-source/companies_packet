@@ -3,12 +3,12 @@ ticker: BETA
 name: "BETA Technologies, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -36.22
-quant_composite_score: 31.89
+net_score: -22.58
+quant_composite_score: 38.71
 market_cap: 3557711862.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -29,7 +29,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: a879f1d201b72e784c57d7367a8d49a94861ea3c779a1f716865912c3e9c515f
+wiki_state_hash: 67ff84fc56732c4e717bbbbd7bc81fc159ec139736266e469ac5022662986eeb
 ---
 
 # BETA Technologies, Inc. (BETA)
@@ -40,24 +40,24 @@ wiki_state_hash: a879f1d201b72e784c57d7367a8d49a94861ea3c779a1f716865912c3e9c515
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -36.22 / 31.89 |
+| Net Score / Quant Composite | -22.58 / 38.71 |
 | Market Cap | $3.56B (Sweet Spot $2B-$80B: Yes) |
 | Price | 15.71 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.360 / 0.682 |
+| Bull / Bear Edge | 0.529 / 0.725 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.8114 / 0.7923 / 1.024 |
-| Primary 0.45d Spread / OI / DTE | 185.96% / 0 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1057 / 0.2704 |
-| 25d Call Wing (Spread / OI) | 189.19% / 0.0 |
-| 25d Put Wing (Spread / OI) | 148.15% / 0.0 |
-| Risk Note |  | convexity_gate: spread 186.0%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5658 / 0.7308 / 0.774 |
+| Primary 0.45d Spread / OI / DTE | 158.97% / 0 / 59 |
+| 25d Skew Norm / 5d Delta | -0.2572 / -0.4957 |
+| 25d Call Wing (Spread / OI) | 172.41% / 3.0 |
+| 25d Put Wing (Spread / OI) | 117.24% / 0.0 |
+| Risk Note |  | convexity_gate: spread 159.0%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

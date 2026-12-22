@@ -3,8 +3,8 @@ ticker: STX
 name: "Seagate Technology Holdings plc"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 82.99
-quant_composite_score: 91.5
+net_score: 81.34
+quant_composite_score: 90.67
 market_cap: 140851742770.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -31,7 +31,7 @@ tags:
 - liquidity/thin_risk
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 6fc2ac4663aadb20df70dc3b4cd226a066b82a22984334a41369ea6f198296cd
+wiki_state_hash: 5b84087d16f938005bde46bc86006490ebe43efc123eb2a2cfa623f02dcd3cfe
 ---
 
 # Seagate Technology Holdings plc (STX)
@@ -42,27 +42,27 @@ wiki_state_hash: 6fc2ac4663aadb20df70dc3b4cd226a066b82a22984334a41369ea6f198296c
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 82.99 / 91.50 |
+| Net Score / Quant Composite | 81.34 / 90.67 |
 | Market Cap | $140.85B (Sweet Spot $2B-$80B: No) |
 | Price | 613.57 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.098 / 0.088 |
+| Bull / Bear Edge | 1.055 / 0.088 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6648 / 1.1418 / 0.582 |
-| Primary 0.45d Spread / OI / DTE | 15.80% / 210 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0456 / -0.0791 |
-| 25d Call Wing (Spread / OI) | 24.67% / 113.0 |
-| 25d Put Wing (Spread / OI) | 22.52% / 78.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6935 / 1.0172 / 0.682 |
+| Primary 0.45d Spread / OI / DTE | 18.72% / 210 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0780 / -0.0702 |
+| 25d Call Wing (Spread / OI) | 46.38% / 155.0 |
+| 25d Put Wing (Spread / OI) | 6.92% / 222.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 37, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 36, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

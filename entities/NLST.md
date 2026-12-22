@@ -3,8 +3,8 @@ ticker: NLST
 name: "Netlist, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 1.87
-quant_composite_score: 50.93
+net_score: -2.8
+quant_composite_score: 48.6
 market_cap: 2107065828.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 84d20c24977dc98a3e16ef3e0de44a6ac8711cfa7c8a7cd447f91c058b4f811d
+wiki_state_hash: a861a24ee9972f89c6b0c2ab398ffde98216f12ca9b2927c84a22e432c67d3f5
 ---
 
 # Netlist, Inc. (NLST)
@@ -32,12 +32,12 @@ wiki_state_hash: 84d20c24977dc98a3e16ef3e0de44a6ac8711cfa7c8a7cd447f91c058b4f811
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 1.87 / 50.93 |
+| Net Score / Quant Composite | -2.80 / 48.60 |
 | Market Cap | $2.11B (Sweet Spot $2B-$80B: Yes) |
 | Price | 5.43 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.470 / 0.454 |
+| Bull / Bear Edge | 0.441 / 0.464 |
 
 ## 45-DTE Options Surface
 
@@ -47,7 +47,7 @@ wiki_state_hash: 84d20c24977dc98a3e16ef3e0de44a6ac8711cfa7c8a7cd447f91c058b4f811
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
 | Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 33.33% / 1016.0 |
+| 25d Call Wing (Spread / OI) | 66.67% / 1101.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 

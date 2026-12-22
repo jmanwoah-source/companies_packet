@@ -3,14 +3,14 @@ ticker: ONTO
 name: "Onto Innovation Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -35.42
-quant_composite_score: 32.29
+net_score: -23.14
+quant_composite_score: 38.43
 market_cap: 9246009591.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
@@ -29,10 +29,11 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/note_convexity
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: d293aa12a94980c6ff20f03601a7914e260260a49292ab0a98bf1ccf580f5c42
+wiki_state_hash: 0de0adf847060d343330a0564ed51526cc1dff61d40c16d110893a51505d9c1f
 ---
 
 # Onto Innovation Inc. (ONTO)
@@ -43,28 +44,28 @@ wiki_state_hash: d293aa12a94980c6ff20f03601a7914e260260a49292ab0a98bf1ccf580f5c4
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -35.42 / 32.29 |
+| Net Score / Quant Composite | -23.14 / 38.43 |
 | Market Cap | $9.25B (Sweet Spot $2B-$80B: Yes) |
 | Price | 188.37 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.450 / 0.765 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.504 / 0.704 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7032 / 1.0442 / 0.673 |
-| Primary 0.45d Spread / OI / DTE | 19.27% / 2 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1187 / 0.0235 |
-| 25d Call Wing (Spread / OI) | 37.84% / 4.0 |
-| 25d Put Wing (Spread / OI) | 28.27% / 0.0 |
-| Risk Note |  | convexity_gate: spread 19.3%; OI 2 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.7460 / 0.9119 / 0.818 |
+| Primary 0.45d Spread / OI / DTE | 18.69% / 3 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0753 / -0.0797 |
+| 25d Call Wing (Spread / OI) | 16.51% / 2.0 |
+| 25d Put Wing (Spread / OI) | 30.77% / 0.0 |
+| Risk Note |  | convexity_gate: OI 3 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-18 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-18 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (0.96%)
 
 ## Adversarial Red Team

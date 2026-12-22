@@ -3,12 +3,12 @@ ticker: VECO
 name: "Veeco Instruments Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -91.07
-quant_composite_score: 4.47
+net_score: -85.77
+quant_composite_score: 7.11
 market_cap: 2419316012.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -29,7 +29,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: d07eeee2055a4861215236f4b8e2805d9df94c6b55691f6fe580eeb7f681ddaa
+wiki_state_hash: 3a5557d9839a0bd911711b373d731c5c634450dc3395fb469243dba357a07259
 ---
 
 # Veeco Instruments Inc. (VECO)
@@ -40,24 +40,24 @@ wiki_state_hash: d07eeee2055a4861215236f4b8e2805d9df94c6b55691f6fe580eeb7f681dda
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -91.07 / 4.47 |
+| Net Score / Quant Composite | -85.77 / 7.11 |
 | Market Cap | $2.42B (Sweet Spot $2B-$80B: Yes) |
 | Price | 39.57 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.017 / 1.319 |
+| Bull / Bear Edge | 0.036 / 1.128 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6696 / 0.7861 / 0.852 |
-| Primary 0.45d Spread / OI / DTE | 100.85% / 0 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1728 / 0.1064 |
-| 25d Call Wing (Spread / OI) | 173.33% / 0.0 |
-| 25d Put Wing (Spread / OI) | 150.56% / 0.0 |
-| Risk Note |  | convexity_gate: spread 100.9%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.7383 / 0.6881 / 1.073 |
+| Primary 0.45d Spread / OI / DTE | 83.08% / 0 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0879 / 0.0215 |
+| 25d Call Wing (Spread / OI) | 159.42% / 0.0 |
+| 25d Put Wing (Spread / OI) | 160.00% / 1.0 |
+| Risk Note |  | convexity_gate: spread 83.1%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

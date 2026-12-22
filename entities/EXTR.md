@@ -3,8 +3,8 @@ ticker: EXTR
 name: "Extreme Networks, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 8.23
-quant_composite_score: 54.11
+net_score: 16.22
+quant_composite_score: 58.11
 market_cap: 4392274680.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: c0fd8d936bbf24067beb47f16f6a3cde4b7997657b2c65fc1efa12a08775fd33
+wiki_state_hash: f4812d120a2e205a8310fd2a093ce15433e518bfcb98a74af50e7e0576e26801
 ---
 
 # Extreme Networks, Inc. (EXTR)
@@ -41,28 +41,28 @@ wiki_state_hash: c0fd8d936bbf24067beb47f16f6a3cde4b7997657b2c65fc1efa12a08775fd3
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 8.23 / 54.11 |
+| Net Score / Quant Composite | 16.22 / 58.11 |
 | Market Cap | $4.39B (Sweet Spot $2B-$80B: Yes) |
 | Price | 33.48 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.522 / 0.452 |
+| Bull / Bear Edge | 0.549 / 0.410 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.7772 / 0.7696 / 1.010 |
-| Primary 0.45d Spread / OI / DTE | 98.41% / 4 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1593 / N/A |
-| 25d Call Wing (Spread / OI) | 109.43% / 1.0 |
-| 25d Put Wing (Spread / OI) | 169.23% / 0.0 |
-| Risk Note |  | convexity_gate: spread 98.4%; OI 4 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6603 / 0.6626 / 0.997 |
+| Primary 0.45d Spread / OI / DTE | 166.67% / 4 / 59 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | 185.96% / 1.0 |
+| Risk Note |  | convexity_gate: spread 166.7%; OI 4 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 37, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 36, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

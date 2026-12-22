@@ -3,14 +3,14 @@ ticker: LSCC
 name: "Lattice Semiconductor Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -3.38
-quant_composite_score: 48.31
+net_score: 7.8
+quant_composite_score: 53.9
 market_cap: 26324553147.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
@@ -31,11 +31,11 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
+- liquidity/normal
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/filing_risk
-wiki_state_hash: d6a0e657e27fe29930e991c9a21134d7d2e83f2d0716e53eb63e0b63bd6f4b69
+wiki_state_hash: 6c9e366c83e3f58d67a58cf92f5abacc192cc22aa242ff8dbb4b968946333ca7
 ---
 
 # Lattice Semiconductor Corporation (LSCC)
@@ -46,27 +46,27 @@ wiki_state_hash: d6a0e657e27fe29930e991c9a21134d7d2e83f2d0716e53eb63e0b63bd6f4b6
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -3.38 / 48.31 |
+| Net Score / Quant Composite | 7.80 / 53.90 |
 | Market Cap | $26.32B (Sweet Spot $2B-$80B: Yes) |
 | Price | 185.09 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.585 / 0.614 |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.630 / 0.564 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7562 / 1.1536 / 0.655 |
-| Primary 0.45d Spread / OI / DTE | 14.24% / 407 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0618 / 0.0365 |
-| 25d Call Wing (Spread / OI) | 22.86% / 225.0 |
-| 25d Put Wing (Spread / OI) | 23.53% / 85.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7868 / 1.0162 / 0.774 |
+| Primary 0.45d Spread / OI / DTE | 11.52% / 685 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0536 / 0.0375 |
+| 25d Call Wing (Spread / OI) | 20.00% / 212.0 |
+| 25d Put Wing (Spread / OI) | 14.98% / 85.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 50, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 49, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (4.37%), QTUM (1.83%)
 
 ## Adversarial Red Team

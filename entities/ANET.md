@@ -3,14 +3,14 @@ ticker: ANET
 name: "Arista Networks, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 44.85
-quant_composite_score: 72.43
+net_score: 41.39
+quant_composite_score: 70.69
 market_cap: 285781080000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -28,10 +28,10 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
-- liquidity/tight
+- liquidity/normal
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 7677e8bf656b5217a3ee05fe50e3b652b2fe71891cf07c67e01039ef2b67e28c
+wiki_state_hash: 5b981bd8bb7a6ea0b2a1fe65b0bef97e3c11896485650a54e70520915a5a0ab6
 ---
 
 # Arista Networks, Inc. (ANET)
@@ -42,27 +42,27 @@ wiki_state_hash: 7677e8bf656b5217a3ee05fe50e3b652b2fe71891cf07c67e01039ef2b67e28
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 44.85 / 72.43 |
+| Net Score / Quant Composite | 41.39 / 70.69 |
 | Market Cap | $285.78B (Sweet Spot $2B-$80B: No) |
 | Price | 226.20 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.764 / 0.353 |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.682 / 0.307 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5382 / 0.7862 / 0.685 |
-| Primary 0.45d Spread / OI / DTE | 5.68% / 667 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0689 / 0.0024 |
-| 25d Call Wing (Spread / OI) | 16.95% / 32.0 |
-| 25d Put Wing (Spread / OI) | 10.32% / 35.0 |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.5566 / 0.6124 / 0.909 |
+| Primary 0.45d Spread / OI / DTE | 10.53% / 257 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0738 / -0.0527 |
+| 25d Call Wing (Spread / OI) | 13.14% / 40.0 |
+| 25d Put Wing (Spread / OI) | 5.46% / 82.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

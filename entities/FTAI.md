@@ -3,12 +3,12 @@ ticker: FTAI
 name: "FTAI Aviation Ltd."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -89.05
-quant_composite_score: 5.47
+net_score: -82.68
+quant_composite_score: 8.66
 market_cap: 19515680080.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: dbaffa3d781f1f245d7f95953d62fc92827eaf870e06ce49cbeeaab2d216dedb
+wiki_state_hash: 83fb5dc8a67c04d5b696d6efb5d0d75be275efa89c1217e70511b2d59aa6d828
 ---
 
 # FTAI Aviation Ltd. (FTAI)
@@ -42,24 +42,24 @@ wiki_state_hash: dbaffa3d781f1f245d7f95953d62fc92827eaf870e06ce49cbeeaab2d216ded
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -89.05 / 5.47 |
+| Net Score / Quant Composite | -82.68 / 8.66 |
 | Market Cap | $19.52B (Sweet Spot $2B-$80B: Yes) |
 | Price | 190.84 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.027 / 1.238 |
+| Bull / Bear Edge | 0.022 / 1.024 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5507 / 0.7502 / 0.734 |
-| Primary 0.45d Spread / OI / DTE | 40.69% / 25 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0850 / 0.0983 |
-| 25d Call Wing (Spread / OI) | 87.10% / 60.0 |
-| 25d Put Wing (Spread / OI) | 77.33% / 622.0 |
-| Risk Note |  | convexity_gate: spread 40.7%; OI 25 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.5788 / 0.6001 / 0.965 |
+| Primary 0.45d Spread / OI / DTE | 54.55% / 40 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1387 / 0.0114 |
+| 25d Call Wing (Spread / OI) | 63.64% / 153.0 |
+| 25d Put Wing (Spread / OI) | 73.24% / 9.0 |
+| Risk Note |  | convexity_gate: spread 54.5%; OI 40 < 100 |
 
 ## Catalyst & Constituent ETFs
 

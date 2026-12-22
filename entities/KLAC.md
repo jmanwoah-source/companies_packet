@@ -3,8 +3,8 @@ ticker: KLAC
 name: "KLA Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 56.46
-quant_composite_score: 78.23
+net_score: 60.57
+quant_composite_score: 80.29
 market_cap: 199118719317.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -34,7 +34,7 @@ tags:
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 15cb37712bb7b4d9282d073e946a70a601e74bc6e7d6b82d2aeb58c575b70a36
+wiki_state_hash: 30fb13b77e07c1882329e0fd04c4ad1b07eab22f4d96316c588109d1f199e25c
 ---
 
 # KLA Corporation (KLAC)
@@ -45,27 +45,27 @@ wiki_state_hash: 15cb37712bb7b4d9282d073e946a70a601e74bc6e7d6b82d2aeb58c575b70a3
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 56.46 / 78.23 |
+| Net Score / Quant Composite | 60.57 / 80.29 |
 | Market Cap | $199.12B (Sweet Spot $2B-$80B: No) |
 | Price | 152.82 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 0.808 / 0.264 |
+| Bull / Bear Edge | 0.802 / 0.205 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5837 / 0.9616 / 0.607 |
-| Primary 0.45d Spread / OI / DTE | 15.50% / 2073 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1031 / 0.0281 |
-| 25d Call Wing (Spread / OI) | 17.82% / 238.0 |
-| 25d Put Wing (Spread / OI) | 8.70% / 294.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.5938 / 0.8811 / 0.674 |
+| Primary 0.45d Spread / OI / DTE | 15.73% / 2076 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0938 / -0.0957 |
+| 25d Call Wing (Spread / OI) | 18.49% / 404.0 |
+| 25d Put Wing (Spread / OI) | 6.90% / 354.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (4.58%), QTUM (0.95%)
 
 <!-- STAGE5_START -->

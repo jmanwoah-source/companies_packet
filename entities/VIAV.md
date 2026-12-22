@@ -3,8 +3,8 @@ ticker: VIAV
 name: "Viavi Solutions Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -57.37
-quant_composite_score: 21.31
+net_score: -47.66
+quant_composite_score: 26.17
 market_cap: 8897462374.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: aaa1401aff5cadcfc0d34a58c66fc5e16ea0dcd49211fee0c937b039fa1847a2
+wiki_state_hash: e1d52d3475deafe8357c3e964fa4308a098b11bcc27afdf654052e22c77ae377
 ---
 
 # Viavi Solutions Inc. (VIAV)
@@ -42,28 +42,28 @@ wiki_state_hash: aaa1401aff5cadcfc0d34a58c66fc5e16ea0dcd49211fee0c937b039fa1847a
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -57.37 / 21.31 |
+| Net Score / Quant Composite | -47.66 / 26.17 |
 | Market Cap | $8.90B (Sweet Spot $2B-$80B: Yes) |
 | Price | 36.18 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.359 / 0.914 |
+| Bull / Bear Edge | 0.413 / 0.854 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7549 / 0.9735 / 0.775 |
-| Primary 0.45d Spread / OI / DTE | 23.26% / 255 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0362 / 0.1256 |
-| 25d Call Wing (Spread / OI) | 15.38% / 105.0 |
-| 25d Put Wing (Spread / OI) | 35.00% / 96.0 |
-| Risk Note |  | convexity_gate: spread 23.3% |
+| IV 45d / RV 20d / Vol Ratio | 0.7692 / 0.8906 / 0.864 |
+| Primary 0.45d Spread / OI / DTE | 41.27% / 9 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0013 / -0.0793 |
+| 25d Call Wing (Spread / OI) | 46.67% / 156.0 |
+| 25d Put Wing (Spread / OI) | 48.65% / 84.0 |
+| Risk Note |  | convexity_gate: spread 41.3%; OI 9 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

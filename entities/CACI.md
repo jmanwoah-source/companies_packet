@@ -3,12 +3,12 @@ ticker: CACI
 name: "CACI International Inc"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 25.79
-quant_composite_score: 62.89
+net_score: 13.14
+quant_composite_score: 56.57
 market_cap: 16007377906.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
-conv_flag: "NEUTRAL"
+conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - liquidity/thin_risk
-wiki_state_hash: db2471fc39c41eb77093326e21a51bfad8b3133f665a568081eba5a4684c665c
+wiki_state_hash: ed5fbc78aa901642e1ec3faaaa637fdd5ac682f27b3541273420deef131a0bdb
 ---
 
 # CACI International Inc (CACI)
@@ -42,28 +42,28 @@ wiki_state_hash: db2471fc39c41eb77093326e21a51bfad8b3133f665a568081eba5a4684c665
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 25.79 / 62.89 |
+| Net Score / Quant Composite | 13.14 / 56.57 |
 | Market Cap | $16.01B (Sweet Spot $2B-$80B: Yes) |
 | Price | 720.67 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.670 / 0.446 |
+| Bull / Bear Edge | 0.469 / 0.357 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.4114 / 0.3843 / 1.070 |
-| Primary 0.45d Spread / OI / DTE | 16.67% / 0 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0335 / 0.0682 |
-| 25d Call Wing (Spread / OI) | 40.49% / 0.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.4211 / 0.3573 / 1.179 |
+| Primary 0.45d Spread / OI / DTE | 18.43% / 0 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0299 / 0.0462 |
+| 25d Call Wing (Spread / OI) | 37.50% / 0.0 |
 | 25d Put Wing (Spread / OI) | 41.19% / 0.0 |
 | Risk Note |  | convexity_gate: OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-20 (days: 30, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-20 (days: 29, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: JEDI (1.38%)
 
 ## Adversarial Red Team

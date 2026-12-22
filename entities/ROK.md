@@ -3,12 +3,12 @@ ticker: ROK
 name: "Rockwell Automation, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 31.03
-quant_composite_score: 65.51
+net_score: 29.33
+quant_composite_score: 64.66
 market_cap: 43715912110.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
@@ -33,7 +33,7 @@ tags:
 - liquidity/thin_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: ca345dce6ff1d550067372ebb62448a968e1690723445a9494bb499638d3af71
+wiki_state_hash: 683d9a918f1e5d5cfbee88cf70b8ba175289ff48b329081a96de67fbf9457b36
 ---
 
 # Rockwell Automation, Inc. (ROK)
@@ -44,28 +44,28 @@ wiki_state_hash: ca345dce6ff1d550067372ebb62448a968e1690723445a9494bb499638d3af7
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 31.03 / 65.51 |
+| Net Score / Quant Composite | 29.33 / 64.66 |
 | Market Cap | $43.72B (Sweet Spot $2B-$80B: Yes) |
 | Price | 398.29 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.699 / 0.426 |
+| Bull / Bear Edge | 0.627 / 0.370 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3505 / 0.4290 / 0.817 |
-| Primary 0.45d Spread / OI / DTE | 12.15% / 45 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1284 / 0.0000 |
-| 25d Call Wing (Spread / OI) | 20.61% / 20.0 |
-| 25d Put Wing (Spread / OI) | 27.59% / 277.0 |
-| Risk Note |  | convexity_gate: OI 45 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3637 / 0.3691 / 0.985 |
+| Primary 0.45d Spread / OI / DTE | 15.22% / 53 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1023 / -0.1113 |
+| 25d Call Wing (Spread / OI) | 29.59% / 21.0 |
+| 25d Put Wing (Spread / OI) | 19.21% / 277.0 |
+| Risk Note |  | convexity_gate: OI 53 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.72%)
 
 ## Adversarial Red Team

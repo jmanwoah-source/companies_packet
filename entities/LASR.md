@@ -3,8 +3,8 @@ ticker: LASR
 name: "nLIGHT, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 81.71
-quant_composite_score: 90.86
+net_score: 79.03
+quant_composite_score: 89.52
 market_cap: 2668286462.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -32,7 +32,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 593f1e94724834bba9d0eef15d5653cf55e6876348f5669e761d7dd8251c806a
+wiki_state_hash: d7c30f6e3203bb510f8ff329398601d11a81beb01bc17b6818cd2cc7d4da469f
 ---
 
 # nLIGHT, Inc. (LASR)
@@ -43,24 +43,24 @@ wiki_state_hash: 593f1e94724834bba9d0eef15d5653cf55e6876348f5669e761d7dd8251c806
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 81.71 / 90.86 |
+| Net Score / Quant Composite | 79.03 / 89.52 |
 | Market Cap | $2.67B (Sweet Spot $2B-$80B: Yes) |
 | Price | 45.82 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.016 / 0.040 |
+| Bull / Bear Edge | 0.953 / 0.041 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5959 / 1.0732 / 0.555 |
-| Primary 0.45d Spread / OI / DTE | 35.66% / 2 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0354 / -0.0443 |
-| 25d Call Wing (Spread / OI) | 41.10% / 3.0 |
-| 25d Put Wing (Spread / OI) | 29.41% / 0.0 |
-| Risk Note |  | convexity_gate: spread 35.7%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6238 / 0.8800 / 0.709 |
+| Primary 0.45d Spread / OI / DTE | 26.51% / 8 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0329 / -0.0468 |
+| 25d Call Wing (Spread / OI) | 56.60% / 31.0 |
+| 25d Put Wing (Spread / OI) | 32.65% / 0.0 |
+| Risk Note |  | convexity_gate: spread 26.5%; OI 8 < 100 |
 
 ## Catalyst & Constituent ETFs
 

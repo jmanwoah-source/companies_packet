@@ -3,8 +3,8 @@ ticker: MTSI
 name: "MACOM Technology Solutions Holdings, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 33.53
-quant_composite_score: 66.76
+net_score: 39.31
+quant_composite_score: 69.65
 market_cap: 20871627227.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -33,7 +33,7 @@ tags:
 - liquidity/thin_risk
 - signal/filing_risk
 - signal/sympathy_lag
-wiki_state_hash: 4a198c2dd9d3c7aa0354b6ef10b762ca8c2497838a4b96ad46b4574b5a209bee
+wiki_state_hash: 6b9e8e28f942d8f08df341508bfb668db390df6be1ef9a09ca14888b17fa6c3d
 ---
 
 # MACOM Technology Solutions Holdings, Inc. (MTSI)
@@ -44,27 +44,27 @@ wiki_state_hash: 4a198c2dd9d3c7aa0354b6ef10b762ca8c2497838a4b96ad46b4574b5a209be
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 33.53 / 66.76 |
+| Net Score / Quant Composite | 39.31 / 69.65 |
 | Market Cap | $20.87B (Sweet Spot $2B-$80B: Yes) |
 | Price | 271.81 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.701 / 0.405 |
+| Bull / Bear Edge | 0.702 / 0.349 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6634 / 1.1723 / 0.566 |
-| Primary 0.45d Spread / OI / DTE | 18.18% / 263 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1376 / 0.0906 |
-| 25d Call Wing (Spread / OI) | 32.26% / 24.0 |
-| 25d Put Wing (Spread / OI) | 19.44% / 70.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6893 / 1.0840 / 0.636 |
+| Primary 0.45d Spread / OI / DTE | 16.79% / 1210 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0915 / -0.0301 |
+| 25d Call Wing (Spread / OI) | 33.88% / 33.0 |
+| 25d Put Wing (Spread / OI) | 23.26% / 24.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.64%)
 
 ## Adversarial Red Team

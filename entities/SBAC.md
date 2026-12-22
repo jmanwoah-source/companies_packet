@@ -3,8 +3,8 @@ ticker: SBAC
 name: "SBA Communications Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 15.63
-quant_composite_score: 57.82
+net_score: 30.47
+quant_composite_score: 65.24
 market_cap: 19652827460.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 7942325593bc2c8349de7d85f4a027eb278a3cd703ba3add1d30bee7ffb24f4e
+wiki_state_hash: 432c4edace2bfe22a51678e1660743d3bf9897431b591e160fafb37e907623a9
 ---
 
 # SBA Communications Corporation (SBAC)
@@ -43,24 +43,24 @@ wiki_state_hash: 7942325593bc2c8349de7d85f4a027eb278a3cd703ba3add1d30bee7ffb24f4
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 15.63 / 57.82 |
+| Net Score / Quant Composite | 30.47 / 65.24 |
 | Market Cap | $19.65B (Sweet Spot $2B-$80B: Yes) |
 | Price | 188.19 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.571 / 0.437 |
+| Bull / Bear Edge | 0.652 / 0.384 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3207 / 0.2937 / 1.092 |
-| Primary 0.45d Spread / OI / DTE | 55.56% / 0 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0886 / 0.0387 |
-| 25d Call Wing (Spread / OI) | 140.87% / 0.0 |
-| 25d Put Wing (Spread / OI) | 40.00% / 1.0 |
-| Risk Note |  | convexity_gate: spread 55.6%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3236 / 0.2875 / 1.125 |
+| Primary 0.45d Spread / OI / DTE | 58.67% / 0 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0090 / -0.0549 |
+| 25d Call Wing (Spread / OI) | 142.86% / 8.0 |
+| 25d Put Wing (Spread / OI) | 117.81% / 2.0 |
+| Risk Note |  | convexity_gate: spread 58.7%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

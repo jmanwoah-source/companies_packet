@@ -33,7 +33,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 5f54dc50df6f3f4df724fab1d9183aa4feeda099cb004117a0685317da2e056b
+wiki_state_hash: 1bab8db0669e7162dae800504f96d4fd119ffe88aa3e95923aae190bf5abf0d5
 ---
 
 # Mercury Systems, Inc. (MRCY)
@@ -56,16 +56,16 @@ wiki_state_hash: 5f54dc50df6f3f4df724fab1d9183aa4feeda099cb004117a0685317da2e056
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.5577 / 0.5388 / 1.035 |
-| Primary 0.45d Spread / OI / DTE | 68.97% / 4 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1273 / 0.2456 |
-| 25d Call Wing (Spread / OI) | 137.93% / 0.0 |
-| 25d Put Wing (Spread / OI) | 97.01% / 0.0 |
-| Risk Note |  | convexity_gate: spread 69.0%; OI 4 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5498 / 0.4964 / 1.108 |
+| Primary 0.45d Spread / OI / DTE | 58.82% / 1 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0977 / 0.1678 |
+| 25d Call Wing (Spread / OI) | 71.84% / 0.0 |
+| 25d Put Wing (Spread / OI) | 45.71% / 213.0 |
+| Risk Note |  | convexity_gate: spread 58.8%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (1.74%), SHLD (0.90%)
 
 <!-- STAGE5_START -->

@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 0b0e4c1de1af2a41b9f3823c0e1cf7f10b1e589aec7e4ea8271c90f39e0df43b
+wiki_state_hash: b15988054437be19b42ee6da0f39fe4ee1f8d1a8c2e26e51c0e915a4076f72eb
 ---
 
 # Iridium Communications Inc. (IRDM)
@@ -64,7 +64,7 @@ wiki_state_hash: 0b0e4c1de1af2a41b9f3823c0e1cf7f10b1e589aec7e4ea8271c90f39e0df43
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (2.24%)
 
 <!-- STAGE5_START -->

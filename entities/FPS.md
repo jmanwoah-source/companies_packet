@@ -10,7 +10,7 @@ execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -30,9 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
+- liquidity/normal
 - signal/retail_crowded
-wiki_state_hash: b6f6fd51de05dd6d38f89c17c7e72d2e6c8a85c67d4d930d2aa2655877bb69e7
+wiki_state_hash: 04abd3dd9e2e5dc3a1b923c4a6f2667b967ec7dd4fd2bdd01a587d9f392a75bd
 ---
 
 # Forgent Power Solutions, Inc. (FPS)
@@ -47,7 +47,7 @@ wiki_state_hash: b6f6fd51de05dd6d38f89c17c7e72d2e6c8a85c67d4d930d2aa2655877bb69e
 | Market Cap | $6.74B (Sweet Spot $2B-$80B: Yes) |
 | Price | 24.56 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.684 / 0.503 |
 
 ## 45-DTE Options Surface
@@ -55,15 +55,15 @@ wiki_state_hash: b6f6fd51de05dd6d38f89c17c7e72d2e6c8a85c67d4d930d2aa2655877bb69e
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8200 / 1.1468 / 0.715 |
-| Primary 0.45d Spread / OI / DTE | 16.82% / 252 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0926 / -0.0315 |
-| 25d Call Wing (Spread / OI) | 21.28% / 1483.0 |
-| 25d Put Wing (Spread / OI) | 15.79% / 702.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8155 / 0.9816 / 0.831 |
+| Primary 0.45d Spread / OI / DTE | 11.76% / 3100 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0717 / -0.0628 |
+| 25d Call Wing (Spread / OI) | 41.67% / 2122.0 |
+| 25d Put Wing (Spread / OI) | 9.84% / 941.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-15 (days: 56, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-15 (days: 55, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.63%)
 
 ## Adversarial Red Team

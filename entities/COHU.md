@@ -3,12 +3,12 @@ ticker: COHU
 name: "Cohu, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -29.71
-quant_composite_score: 35.15
+net_score: -32.19
+quant_composite_score: 33.91
 market_cap: 2029355467.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: 5f5bd5de2b3c96806b389917c144fcc75eeb6af560caa4fa5aeaafec6ed523b8
+wiki_state_hash: bbb2284d574aed1f4e093a0ecf385ed510284d392cc9657325da4875839d4d8a
 ---
 
 # Cohu, Inc. (COHU)
@@ -41,28 +41,28 @@ wiki_state_hash: 5f5bd5de2b3c96806b389917c144fcc75eeb6af560caa4fa5aeaafec6ed523b
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -29.71 / 35.15 |
+| Net Score / Quant Composite | -32.19 / 33.91 |
 | Market Cap | $2.03B (Sweet Spot $2B-$80B: Yes) |
 | Price | 42.86 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.483 / 0.743 |
+| Bull / Bear Edge | 0.377 / 0.661 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7992 / 0.9088 / 0.879 |
-| Primary 0.45d Spread / OI / DTE | 77.09% / 13 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0079 / -0.2795 |
-| 25d Call Wing (Spread / OI) | 136.36% / 56.0 |
-| 25d Put Wing (Spread / OI) | 136.84% / 23.0 |
-| Risk Note |  | convexity_gate: spread 77.1%; OI 13 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.7621 / 0.8450 / 0.902 |
+| Primary 0.45d Spread / OI / DTE | 84.75% / 13 / 59 |
+| 25d Skew Norm / 5d Delta | -0.0335 / -0.0856 |
+| 25d Call Wing (Spread / OI) | 180.49% / 57.0 |
+| 25d Put Wing (Spread / OI) | 89.36% / 23.0 |
+| Risk Note |  | convexity_gate: spread 84.7%; OI 13 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

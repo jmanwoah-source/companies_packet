@@ -3,12 +3,12 @@ ticker: GDS
 name: "GDS Holdings Limited"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -72.76
-quant_composite_score: 13.62
+net_score: -81.53
+quant_composite_score: 9.23
 market_cap: 2662726725.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "RICH_VOL"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 3d45a33d1882215df02353ea73d6549922dd783e389482cfea4a432f9863b24e
+wiki_state_hash: f7887bd0bc53dd61bd84e1af39ecb08fdd9e99b1e6996d98c48c6aa92b9a7a48
 ---
 
 # GDS Holdings Limited (GDS)
@@ -41,24 +41,24 @@ wiki_state_hash: 3d45a33d1882215df02353ea73d6549922dd783e389482cfea4a432f9863b24
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -72.76 / 13.62 |
+| Net Score / Quant Composite | -81.53 / 9.23 |
 | Market Cap | $2.66B (Sweet Spot $2B-$80B: Yes) |
 | Price | 13.66 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.056 / 0.841 |
+| Bull / Bear Edge | 0.080 / 1.051 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 1.0417 / 0.8937 / 1.166 |
-| Primary 0.45d Spread / OI / DTE | 129.41% / 0 / 60 |
-| 25d Skew Norm / 5d Delta | -0.0592 / 0.1192 |
-| 25d Call Wing (Spread / OI) | 184.00% / 0.0 |
-| 25d Put Wing (Spread / OI) | 25.00% / 0.0 |
-| Risk Note |  | convexity_gate: spread 129.4%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.7696 / 0.8220 / 0.936 |
+| Primary 0.45d Spread / OI / DTE | 90.00% / 0 / 59 |
+| 25d Skew Norm / 5d Delta | -0.0079 / 0.0375 |
+| 25d Call Wing (Spread / OI) | 185.71% / 1.0 |
+| 25d Put Wing (Spread / OI) | 188.89% / 0.0 |
+| Risk Note |  | convexity_gate: spread 90.0%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

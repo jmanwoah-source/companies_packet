@@ -3,14 +3,14 @@ ticker: ALAB
 name: "Astera Labs, Inc. Common Stock"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 9.9
-quant_composite_score: 54.95
+net_score: 20.87
+quant_composite_score: 60.44
 market_cap: 42056061683.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -31,12 +31,13 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 9a59004662887c457f9ba4cfaefd4a9147e87b9f1a9d1edb03756902339d91a7
+wiki_state_hash: 60bc437c5c636a78a7fae046c9077ec20eec271919090e8bf8612e46072ca45f
 ---
 
 # Astera Labs, Inc. Common Stock (ALAB)
@@ -47,28 +48,27 @@ wiki_state_hash: 9a59004662887c457f9ba4cfaefd4a9147e87b9f1a9d1edb03756902339d91a
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 9.90 / 54.95 |
+| Net Score / Quant Composite | 20.87 / 60.44 |
 | Market Cap | $42.06B (Sweet Spot $2B-$80B: Yes) |
 | Price | 240.62 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.610 / 0.525 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.652 / 0.472 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8047 / 1.4711 / 0.547 |
-| Primary 0.45d Spread / OI / DTE | 22.94% / 54 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1225 / 0.0681 |
-| 25d Call Wing (Spread / OI) | 52.39% / 2.0 |
-| 25d Put Wing (Spread / OI) | 40.91% / 7.0 |
-| Risk Note |  | convexity_gate: spread 22.9%; OI 54 < 100 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.8762 / 1.3669 / 0.641 |
+| Primary 0.45d Spread / OI / DTE | 13.71% / 152 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0318 / -0.0489 |
+| 25d Call Wing (Spread / OI) | 49.62% / 40.0 |
+| 25d Put Wing (Spread / OI) | 11.16% / 107.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 50, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 49, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.20%), SMH (0.98%), QTUM (0.96%)
 
 ## Adversarial Red Team

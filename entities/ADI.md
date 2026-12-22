@@ -3,8 +3,8 @@ ticker: ADI
 name: "Analog Devices, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 1.63
-quant_composite_score: 50.82
+net_score: 3.47
+quant_composite_score: 51.74
 market_cap: 177214645033.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -35,7 +35,7 @@ tags:
 - liquidity/thin_risk
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: ba3c3c038eb175c3caa6e56e5dabcd89b17e19a43a4704c0658b64ae82116a20
+wiki_state_hash: 7a4e713e92052362844033f2d4dcd0720dffa4a03b5d794bc95ed20a4c5321c5
 ---
 
 # Analog Devices, Inc. (ADI)
@@ -46,28 +46,28 @@ wiki_state_hash: ba3c3c038eb175c3caa6e56e5dabcd89b17e19a43a4704c0658b64ae82116a2
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 1.63 / 50.82 |
+| Net Score / Quant Composite | 3.47 / 51.74 |
 | Market Cap | $177.21B (Sweet Spot $2B-$80B: No) |
 | Price | 367.15 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.579 / 0.565 |
+| Bull / Bear Edge | 0.543 / 0.513 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4232 / 1.0275 / 0.412 |
-| Primary 0.45d Spread / OI / DTE | 18.18% / 6 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1380 / 0.0516 |
-| 25d Call Wing (Spread / OI) | 35.44% / 5.0 |
-| 25d Put Wing (Spread / OI) | 31.58% / 0.0 |
-| Risk Note |  | convexity_gate: OI 6 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4325 / 0.9760 / 0.443 |
+| Primary 0.45d Spread / OI / DTE | 17.26% / 2 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1424 / 0.0108 |
+| 25d Call Wing (Spread / OI) | 41.73% / 33.0 |
+| 25d Put Wing (Spread / OI) | 28.02% / 16.0 |
+| Risk Note |  | convexity_gate: OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-17 (days: 58, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-17 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (4.82%), XSD (2.77%), QTUM (1.24%), GRID (0.83%)
 
 <!-- STAGE5_START -->

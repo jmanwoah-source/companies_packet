@@ -3,8 +3,8 @@ ticker: NET
 name: "Cloudflare, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -59.43
-quant_composite_score: 20.29
+net_score: -63.38
+quant_composite_score: 18.31
 market_cap: 121828968630.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -31,7 +31,7 @@ tags:
 - gate/approved
 - liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 55f30cf4e5c8e19e67d5695fcad94b9e61e9c3fb88f370be78cbea2429d16ed2
+wiki_state_hash: 003461e280239b9ffa0533e64a7fca71445debb199eb4c104c1831d16edd3692
 ---
 
 # Cloudflare, Inc. (NET)
@@ -42,27 +42,27 @@ wiki_state_hash: 55f30cf4e5c8e19e67d5695fcad94b9e61e9c3fb88f370be78cbea2429d16ed
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -59.43 / 20.29 |
+| Net Score / Quant Composite | -63.38 / 18.31 |
 | Market Cap | $121.83B (Sweet Spot $2B-$80B: No) |
 | Price | 374.75 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.324 / 0.906 |
+| Bull / Bear Edge | 0.270 / 0.906 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6710 / 0.9805 / 0.684 |
-| Primary 0.45d Spread / OI / DTE | 8.14% / 115 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0507 / -0.0333 |
-| 25d Call Wing (Spread / OI) | 10.95% / 318.0 |
-| 25d Put Wing (Spread / OI) | 3.71% / 207.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6743 / 0.9038 / 0.746 |
+| Primary 0.45d Spread / OI / DTE | 9.15% / 257 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0586 / -0.0027 |
+| 25d Call Wing (Spread / OI) | 18.39% / 284.0 |
+| 25d Put Wing (Spread / OI) | 9.31% / 240.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 50, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 49, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (2.23%)
 
 ## Adversarial Red Team

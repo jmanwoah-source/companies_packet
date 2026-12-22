@@ -11,7 +11,7 @@ options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "OK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 3a01af506fa3d587258d3ad95a4c6e7c35f8a8fd50565cc4e9a58ba089a144b8
+wiki_state_hash: 5529e5f16724ea5e3809cfe82054cd9233638457d185b466c3faa3da33966237
 ---
 
 # Uranium Energy Corp. (UEC)
@@ -46,7 +46,7 @@ wiki_state_hash: 3a01af506fa3d587258d3ad95a4c6e7c35f8a8fd50565cc4e9a58ba089a144b
 | Market Cap | $2.82B (Sweet Spot $2B-$80B: Yes) |
 | Price | 5.68 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / OK |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.291 / 0.991 |
 
 ## 45-DTE Options Surface
@@ -54,16 +54,16 @@ wiki_state_hash: 3a01af506fa3d587258d3ad95a4c6e7c35f8a8fd50565cc4e9a58ba089a144b
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6770 / 0.9446 / 0.717 |
-| Primary 0.45d Spread / OI / DTE | 24.49% / 631 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0453 / 0.0597 |
-| 25d Call Wing (Spread / OI) | 12.24% / 1900.0 |
-| 25d Put Wing (Spread / OI) | 8.70% / 896.0 |
-| Risk Note |  | convexity_gate: spread 24.5% |
+| IV 45d / RV 20d / Vol Ratio | 0.6881 / 0.8944 / 0.769 |
+| Primary 0.45d Spread / OI / DTE | 52.17% / 694 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0189 / 0.0333 |
+| 25d Call Wing (Spread / OI) | 12.77% / 2003.0 |
+| 25d Put Wing (Spread / OI) | 24.66% / 987.0 |
+| Risk Note |  | convexity_gate: spread 52.2% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: -11, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-10 (days: -12, tag: CLEAN_WINDOW)
 - Constituent ETFs: URA (3.67%)
 
 <!-- STAGE5_START -->

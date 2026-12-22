@@ -3,8 +3,8 @@ ticker: Q
 name: "Qnity Electronics, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -15.9
-quant_composite_score: 42.05
+net_score: -8.68
+quant_composite_score: 45.66
 market_cap: 24184225740.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: cbf920d40dd483917a0b0768dea1fa1ff90d28741371640ef700e88b56a1c882
+wiki_state_hash: 740bdfe545c46dadea5e3e895c242f9227e2f72d6cc045026924b307d17ae43a
 ---
 
 # Qnity Electronics, Inc. (Q)
@@ -41,24 +41,24 @@ wiki_state_hash: cbf920d40dd483917a0b0768dea1fa1ff90d28741371640ef700e88b56a1c88
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -15.90 / 42.05 |
+| Net Score / Quant Composite | -8.68 / 45.66 |
 | Market Cap | $24.18B (Sweet Spot $2B-$80B: Yes) |
 | Price | 115.69 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.520 / 0.656 |
+| Bull / Bear Edge | 0.532 / 0.606 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4674 / 0.7875 / 0.594 |
-| Primary 0.45d Spread / OI / DTE | 25.56% / 131 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1682 / 0.0663 |
-| 25d Call Wing (Spread / OI) | 27.27% / 63.0 |
-| 25d Put Wing (Spread / OI) | 18.56% / 2295.0 |
-| Risk Note |  | convexity_gate: spread 25.6% |
+| IV 45d / RV 20d / Vol Ratio | 0.4889 / 0.7061 / 0.692 |
+| Primary 0.45d Spread / OI / DTE | 30.77% / 222 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1526 / -0.0499 |
+| 25d Call Wing (Spread / OI) | 22.22% / 88.0 |
+| 25d Put Wing (Spread / OI) | 37.50% / 1798.0 |
+| Risk Note |  | convexity_gate: spread 30.8% |
 
 ## Catalyst & Constituent ETFs
 

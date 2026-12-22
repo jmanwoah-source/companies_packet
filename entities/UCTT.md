@@ -3,8 +3,8 @@ ticker: UCTT
 name: "Ultra Clean Holdings, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 21.21
-quant_composite_score: 60.6
+net_score: 6.48
+quant_composite_score: 53.24
 market_cap: 1974519746.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -29,7 +29,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 1707f40cbc95949698b00cfa2259bd5cd04cdb10332bf30a256e6506c2aa3857
+wiki_state_hash: 51075032d959876e4dd88b0c3e88007c06ba17a68b1ffa5a132921f7ae7ffcd8
 ---
 
 # Ultra Clean Holdings, Inc. (UCTT)
@@ -40,24 +40,24 @@ wiki_state_hash: 1707f40cbc95949698b00cfa2259bd5cd04cdb10332bf30a256e6506c2aa385
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 21.21 / 60.60 |
+| Net Score / Quant Composite | 6.48 / 53.24 |
 | Market Cap | $1.97B (Sweet Spot $2B-$80B: No) |
 | Price | 41.17 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.625 / 0.442 |
+| Bull / Bear Edge | 0.559 / 0.503 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7805 / 1.1489 / 0.679 |
-| Primary 0.45d Spread / OI / DTE | 105.08% / 0 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1341 / -0.0127 |
-| 25d Call Wing (Spread / OI) | 31.58% / 5.0 |
-| 25d Put Wing (Spread / OI) | 115.33% / 0.0 |
-| Risk Note |  | convexity_gate: spread 105.1%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.8699 / 1.0469 / 0.831 |
+| Primary 0.45d Spread / OI / DTE | 43.90% / 0 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1766 / N/A |
+| 25d Call Wing (Spread / OI) | 71.70% / 5.0 |
+| 25d Put Wing (Spread / OI) | 154.55% / 1.0 |
+| Risk Note |  | convexity_gate: spread 43.9%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

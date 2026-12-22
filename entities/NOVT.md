@@ -3,8 +3,8 @@ ticker: NOVT
 name: "Novanta Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -66.13
-quant_composite_score: 16.94
+net_score: -60.45
+quant_composite_score: 19.78
 market_cap: 4960715026.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: b43ae3680fcb4f77baa684b25359e34b804d9914bb7c0cc37107f87469412152
+wiki_state_hash: 3c08c13fa47359623dabbdd4534387a9885b3281dfab9f80d39b97afd26af2a1
 ---
 
 # Novanta Inc. (NOVT)
@@ -42,24 +42,24 @@ wiki_state_hash: b43ae3680fcb4f77baa684b25359e34b804d9914bb7c0cc37107f8746941215
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -66.13 / 16.94 |
+| Net Score / Quant Composite | -60.45 / 19.78 |
 | Market Cap | $4.96B (Sweet Spot $2B-$80B: Yes) |
 | Price | 131.16 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.285 / 0.961 |
+| Bull / Bear Edge | 0.318 / 0.913 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4126 / 0.7178 / 0.575 |
-| Primary 0.45d Spread / OI / DTE | 49.06% / 2 / 60 |
-| 25d Skew Norm / 5d Delta | 0.2504 / 0.5189 |
-| 25d Call Wing (Spread / OI) | 106.38% / 2.0 |
-| 25d Put Wing (Spread / OI) | 80.77% / 4.0 |
-| Risk Note |  | convexity_gate: spread 49.1%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4814 / 0.6037 / 0.797 |
+| Primary 0.45d Spread / OI / DTE | 39.52% / 3 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0866 / 0.1755 |
+| 25d Call Wing (Spread / OI) | 111.76% / 5.0 |
+| 25d Put Wing (Spread / OI) | 70.97% / 12.0 |
+| Risk Note |  | convexity_gate: spread 39.5%; OI 3 < 100 |
 
 ## Catalyst & Constituent ETFs
 

@@ -33,7 +33,7 @@ tags:
 - liquidity/normal
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 8117e88bb701e5dc885491136cf26cfd1f410b1627e21e1df15cbd188693b199
+wiki_state_hash: 8097f2b392e92ac144a03007074717154fe1ffac4475726e311e1b7e7ea9fbda
 ---
 
 # CoreWeave, Inc. Class A Common Stock (CRWV)
@@ -56,11 +56,11 @@ wiki_state_hash: 8117e88bb701e5dc885491136cf26cfd1f410b1627e21e1df15cbd188693b19
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8059 / 1.4232 / 0.566 |
-| Primary 0.45d Spread / OI / DTE | 8.53% / 5956 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1132 / 0.0081 |
-| 25d Call Wing (Spread / OI) | 7.29% / 24256.0 |
-| 25d Put Wing (Spread / OI) | 4.88% / 9337.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8478 / 1.3259 / 0.639 |
+| Primary 0.45d Spread / OI / DTE | 8.99% / 6106 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0926 / -0.0087 |
+| 25d Call Wing (Spread / OI) | 6.90% / 24412.0 |
+| 25d Put Wing (Spread / OI) | 7.79% / 9460.0 |
 
 ## Catalyst & Constituent ETFs
 

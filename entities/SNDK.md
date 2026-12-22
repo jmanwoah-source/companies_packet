@@ -30,7 +30,7 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: df37971aee5d7255678eeac4ab10b84f8a69a997f30fd1d3046a00fc3c26be98
+wiki_state_hash: 1c7e93dd8e6f6aa4e8bcdbcedcd2cb8b749faf7adeb9947841d2e88adbffde25
 ---
 
 # Sandisk Corporation (SNDK)
@@ -53,15 +53,15 @@ wiki_state_hash: df37971aee5d7255678eeac4ab10b84f8a69a997f30fd1d3046a00fc3c26be9
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8685 / 1.3794 / 0.630 |
-| Primary 0.45d Spread / OI / DTE | 6.59% / 973 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0067 / -0.0503 |
-| 25d Call Wing (Spread / OI) | 10.00% / 4555.0 |
-| 25d Put Wing (Spread / OI) | 6.90% / 1402.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8798 / 1.2176 / 0.723 |
+| Primary 0.45d Spread / OI / DTE | 5.78% / 835 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0268 / -0.0341 |
+| 25d Call Wing (Spread / OI) | 7.79% / 363.0 |
+| 25d Put Wing (Spread / OI) | 3.57% / 712.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

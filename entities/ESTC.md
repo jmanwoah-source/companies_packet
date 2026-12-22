@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: bae6b220e718b268f056f14eba65a0ba2520956981dcc97bd16f328d44711ef1
+wiki_state_hash: c385b3b31f41cdaeee502a4100a1fe97db9da80a405ad47fb6a1f3f14ea4e74b
 ---
 
 # Elastic N.V. (ESTC)
@@ -54,12 +54,12 @@ wiki_state_hash: bae6b220e718b268f056f14eba65a0ba2520956981dcc97bd16f328d44711ef
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4749 / 0.5420 / 0.876 |
-| Primary 0.45d Spread / OI / DTE | 36.56% / 580 / 60 |
-| 25d Skew Norm / 5d Delta | 0.2165 / 0.0524 |
-| 25d Call Wing (Spread / OI) | 22.22% / 23.0 |
-| 25d Put Wing (Spread / OI) | 92.31% / 54.0 |
-| Risk Note |  | convexity_gate: spread 36.6% |
+| IV 45d / RV 20d / Vol Ratio | 0.4693 / 0.5373 / 0.873 |
+| Primary 0.45d Spread / OI / DTE | 29.33% / 582 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1560 / 0.1883 |
+| 25d Call Wing (Spread / OI) | 41.76% / 169.0 |
+| 25d Put Wing (Spread / OI) | 51.85% / 54.0 |
+| Risk Note |  | convexity_gate: spread 29.3% |
 
 ## Catalyst & Constituent ETFs
 

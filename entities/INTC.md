@@ -3,8 +3,8 @@ ticker: INTC
 name: "Intel Corp."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -30.03
-quant_composite_score: 34.99
+net_score: -31.0
+quant_composite_score: 34.5
 market_cap: 290464750000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -34,7 +34,7 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 505a9ee951573b942b3d090c2d293e90ec452591eb92f39c52869a473f721b17
+wiki_state_hash: 066eb7234f7c6354d677918ff31d4f0c805497aa73f26f3a74ff23390bbb647f
 ---
 
 # Intel Corp. (INTC)
@@ -45,27 +45,27 @@ wiki_state_hash: 505a9ee951573b942b3d090c2d293e90ec452591eb92f39c52869a473f721b1
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -30.03 / 34.99 |
+| Net Score / Quant Composite | -31.00 / 34.50 |
 | Market Cap | $290.46B (Sweet Spot $2B-$80B: No) |
 | Price | 54.65 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.460 / 0.723 |
+| Bull / Bear Edge | 0.467 / 0.739 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6430 / 0.9995 / 0.643 |
-| Primary 0.45d Spread / OI / DTE | 2.44% / 15331 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0549 / -0.0205 |
-| 25d Call Wing (Spread / OI) | 2.77% / 15986.0 |
-| 25d Put Wing (Spread / OI) | 4.72% / 149.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6711 / 0.9467 / 0.709 |
+| Primary 0.45d Spread / OI / DTE | 3.02% / 28969 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0459 / -0.0278 |
+| 25d Call Wing (Spread / OI) | 2.73% / 16315.0 |
+| 25d Put Wing (Spread / OI) | 3.33% / 21782.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 38, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-28 (days: 37, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (3.06%), XSD (1.54%), DTCR (1.30%), QTUM (0.73%)
 
 <!-- STAGE5_START -->

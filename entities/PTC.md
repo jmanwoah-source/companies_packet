@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: e8238d86f72a3b439939776f2e5d6f626e4f4c50b202542a0c80a41177d2d04f
+wiki_state_hash: 83d1c51a364ab6dadfb6666fac6002220e8280affb81d8ac900237e90307d834
 ---
 
 # PTC Inc. (PTC)
@@ -64,7 +64,7 @@ wiki_state_hash: e8238d86f72a3b439939776f2e5d6f626e4f4c50b202542a0c80a41177d2d04
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.99%)
 
 <!-- STAGE5_START -->

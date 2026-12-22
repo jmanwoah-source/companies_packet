@@ -3,12 +3,12 @@ ticker: DLR
 name: "Digital Realty Trust, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -65.22
-quant_composite_score: 17.39
+net_score: -59.07
+quant_composite_score: 20.46
 market_cap: 65393629049.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 843b742d372873ac30e25403009a4fa6519456480939ca0b475cd198eda8427c
+wiki_state_hash: 47136aecdf6c81db71b46dd6e1cf4ecbd2e5ac955075e7b20dfe686263fcbea4
 ---
 
 # Digital Realty Trust, Inc. (DLR)
@@ -44,28 +44,28 @@ wiki_state_hash: 843b742d372873ac30e25403009a4fa6519456480939ca0b475cd198eda8427
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -65.22 / 17.39 |
+| Net Score / Quant Composite | -59.07 / 20.46 |
 | Market Cap | $65.39B (Sweet Spot $2B-$80B: Yes) |
 | Price | 172.85 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.280 / 0.943 |
+| Bull / Bear Edge | 0.243 / 0.820 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3380 / 0.4254 / 0.794 |
-| Primary 0.45d Spread / OI / DTE | 22.75% / 12 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0488 / -0.0140 |
-| 25d Call Wing (Spread / OI) | 43.20% / 0.0 |
-| 25d Put Wing (Spread / OI) | 35.00% / 0.0 |
-| Risk Note |  | convexity_gate: spread 22.8%; OI 12 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3231 / 0.3407 / 0.948 |
+| Primary 0.45d Spread / OI / DTE | 23.45% / 14 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0647 / -0.0999 |
+| 25d Call Wing (Spread / OI) | 32.00% / 8.0 |
+| 25d Put Wing (Spread / OI) | 24.39% / 0.0 |
+| Risk Note |  | convexity_gate: spread 23.4%; OI 14 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: DTCR (13.45%)
 
 <!-- STAGE5_START -->

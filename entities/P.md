@@ -3,15 +3,15 @@ ticker: P
 name: "Everpure, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -5.91
-quant_composite_score: 47.05
+net_score: -10.95
+quant_composite_score: 44.52
 market_cap: 44748063950.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "THIN_RISK"
-short_wing_warning: "OK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/thin_risk
-wiki_state_hash: 30f85f215f47f908ef1ff2f7aebaa30d9b1d308e26d151d7f4591ec297159a1d
+wiki_state_hash: 530feded3c8608cca8ddf54bd524af4f6f10db0777fc01da6be809bef6191b88
 ---
 
 # Everpure, Inc. (P)
@@ -41,23 +41,23 @@ wiki_state_hash: 30f85f215f47f908ef1ff2f7aebaa30d9b1d308e26d151d7f4591ec297159a1
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -5.91 / 47.05 |
+| Net Score / Quant Composite | -10.95 / 44.52 |
 | Market Cap | $44.75B (Sweet Spot $2B-$80B: Yes) |
 | Price | 133.73 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 0.598 / 0.648 |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.554 / 0.648 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7505 / 0.9926 / 0.756 |
-| Primary 0.45d Spread / OI / DTE | 17.39% / 229 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0452 / -0.0482 |
-| 25d Call Wing (Spread / OI) | 16.95% / 116.0 |
-| 25d Put Wing (Spread / OI) | 16.56% / 198.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7328 / 0.8241 / 0.889 |
+| Primary 0.45d Spread / OI / DTE | 14.29% / 844 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0973 / -0.0293 |
+| 25d Call Wing (Spread / OI) | 43.14% / 283.0 |
+| 25d Put Wing (Spread / OI) | 29.37% / 185.0 |
 
 ## Catalyst & Constituent ETFs
 

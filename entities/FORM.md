@@ -3,8 +3,8 @@ ticker: FORM
 name: "FormFactor, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 63.74
-quant_composite_score: 81.87
+net_score: 71.96
+quant_composite_score: 85.98
 market_cap: 6601541020.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 38de7c94e4efa3d4f763f7d1a09d082055809569ab32c06a3d83db21395375fa
+wiki_state_hash: 27efe4148ffd3a44fba236107e9e4cc1a85a2affc38621da289691ed6d72b061
 ---
 
 # FormFactor, Inc. (FORM)
@@ -42,28 +42,28 @@ wiki_state_hash: 38de7c94e4efa3d4f763f7d1a09d082055809569ab32c06a3d83db21395375f
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 63.74 / 81.87 |
+| Net Score / Quant Composite | 71.96 / 85.98 |
 | Market Cap | $6.60B (Sweet Spot $2B-$80B: Yes) |
 | Price | 84.20 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.855 / 0.214 |
+| Bull / Bear Edge | 0.874 / 0.103 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7376 / 1.0152 / 0.727 |
-| Primary 0.45d Spread / OI / DTE | 50.75% / 0 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1819 / 0.1202 |
-| 25d Call Wing (Spread / OI) | 43.20% / 0.0 |
-| 25d Put Wing (Spread / OI) | 39.29% / 8.0 |
-| Risk Note |  | convexity_gate: spread 50.7%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7889 / 0.9288 / 0.849 |
+| Primary 0.45d Spread / OI / DTE | 24.79% / 6 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0725 / -0.1039 |
+| 25d Call Wing (Spread / OI) | 42.86% / 5.0 |
+| 25d Put Wing (Spread / OI) | 25.74% / 19.0 |
+| Risk Note |  | convexity_gate: spread 24.8%; OI 6 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

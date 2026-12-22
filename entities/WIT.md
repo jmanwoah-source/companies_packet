@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: f1495f1ffdeeb44885ba8e46b0d175701f2de2777e5af4a4fad0eccba17e2951
+wiki_state_hash: 5ebea3277419db56f0eae28085b8698716b2d52046d0bc828a26d3c9a94a8b5b
 ---
 
 # Wipro Limited (WIT)
@@ -64,7 +64,7 @@ wiki_state_hash: f1495f1ffdeeb44885ba8e46b0d175701f2de2777e5af4a4fad0eccba17e295
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-15 (days: 25, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-15 (days: 24, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: QTUM (1.32%)
 
 <!-- STAGE5_START -->

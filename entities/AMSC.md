@@ -29,7 +29,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 0b3836c24e64eea0365e3295cb63a285fb256d8a9dd29e5be40ab25b35cb7ad6
+wiki_state_hash: 90a5726562414a489d7c994b74e08f7bc5d2affbf6e32cc94e6651ce2845deb2
 ---
 
 # American Superconductor Corporation (AMSC)
@@ -52,16 +52,16 @@ wiki_state_hash: 0b3836c24e64eea0365e3295cb63a285fb256d8a9dd29e5be40ab25b35cb7ad
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7365 / 0.9798 / 0.752 |
-| Primary 0.45d Spread / OI / DTE | 30.93% / 19 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1393 / 0.1548 |
-| 25d Call Wing (Spread / OI) | 78.79% / 2.0 |
-| 25d Put Wing (Spread / OI) | 64.00% / 0.0 |
-| Risk Note |  | convexity_gate: spread 30.9%; OI 19 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7240 / 0.8249 / 0.878 |
+| Primary 0.45d Spread / OI / DTE | 34.48% / 20 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0564 / 0.0547 |
+| 25d Call Wing (Spread / OI) | 100.00% / 4.0 |
+| 25d Put Wing (Spread / OI) | 61.54% / 0.0 |
+| Risk Note |  | convexity_gate: spread 34.5%; OI 20 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.17%)
 
 ## Adversarial Red Team

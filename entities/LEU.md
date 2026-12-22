@@ -3,8 +3,8 @@ ticker: LEU
 name: "Centrus Energy Corp."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -61.91
-quant_composite_score: 19.05
+net_score: -54.33
+quant_composite_score: 22.84
 market_cap: 1585767248.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -31,7 +31,7 @@ tags:
 - gate/note_convexity
 - liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 5d2b75bd41a84d05b165e98fd1ff7f82c406eb3b7bec2312969db22ce8143015
+wiki_state_hash: 17e59d164c4255fd512213c1c76d3cb418f1276601f6bdf6ff904a6d0491191c
 ---
 
 # Centrus Energy Corp. (LEU)
@@ -42,28 +42,28 @@ wiki_state_hash: 5d2b75bd41a84d05b165e98fd1ff7f82c406eb3b7bec2312969db22ce814301
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -61.91 / 19.05 |
+| Net Score / Quant Composite | -54.33 / 22.84 |
 | Market Cap | $1.59B (Sweet Spot $2B-$80B: No) |
 | Price | 79.69 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.225 / 0.840 |
+| Bull / Bear Edge | 0.270 / 0.787 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.8534 / 0.8957 / 0.953 |
-| Primary 0.45d Spread / OI / DTE | 13.51% / 2 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0792 / 0.0372 |
-| 25d Call Wing (Spread / OI) | 23.38% / 11.0 |
-| 25d Put Wing (Spread / OI) | 36.56% / 0.0 |
-| Risk Note |  | convexity_gate: OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.8711 / 0.8290 / 1.051 |
+| Primary 0.45d Spread / OI / DTE | 15.00% / 23 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0611 / -0.0694 |
+| 25d Call Wing (Spread / OI) | 21.14% / 14.0 |
+| 25d Put Wing (Spread / OI) | 22.22% / 13.0 |
+| Risk Note |  | convexity_gate: OI 23 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: URA (1.92%)
 
 <!-- STAGE5_START -->

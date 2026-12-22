@@ -33,7 +33,7 @@ tags:
 - liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: e46e85b1aca608a394d0e455a6b36d87a124648afe39ab879d2c797a2ea55aa7
+wiki_state_hash: 8a797df29b16abfcc025108f24bbd7a2d0de5365b09da7ec44b98f0086d85cbd
 ---
 
 # Ouster, Inc. (OUST)
@@ -56,11 +56,11 @@ wiki_state_hash: e46e85b1aca608a394d0e455a6b36d87a124648afe39ab879d2c797a2ea55aa
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8358 / 1.2839 / 0.651 |
-| Primary 0.45d Spread / OI / DTE | 12.50% / 136 / 60 |
-| 25d Skew Norm / 5d Delta | -0.0431 / -0.2059 |
-| 25d Call Wing (Spread / OI) | 51.85% / 77.0 |
-| 25d Put Wing (Spread / OI) | 41.10% / 85.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8596 / 1.1126 / 0.773 |
+| Primary 0.45d Spread / OI / DTE | 12.50% / 169 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0234 / -0.1040 |
+| 25d Call Wing (Spread / OI) | 32.00% / 372.0 |
+| 25d Put Wing (Spread / OI) | 43.24% / 1273.0 |
 
 ## Catalyst & Constituent ETFs
 

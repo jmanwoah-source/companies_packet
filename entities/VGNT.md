@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: e4e60796767b5e08e9fb50a309f7b5b7490781571b886bb076df21d6caec9c3a
+wiki_state_hash: cf4073ed227f0290df5a1846355278cce36272b16b966bbceb8236bffe1ebc58
 ---
 
 # Versigent PLC (VGNT)
@@ -44,16 +44,16 @@ wiki_state_hash: e4e60796767b5e08e9fb50a309f7b5b7490781571b886bb076df21d6caec9c3
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4392 / 0.5992 / 0.733 |
-| Primary 0.45d Spread / OI / DTE | 63.83% / 42 / 60 |
+| IV 45d / RV 20d / Vol Ratio | 0.4556 / 0.6239 / 0.730 |
+| Primary 0.45d Spread / OI / DTE | 63.83% / 42 / 59 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 81.08% / 26.0 |
+| 25d Call Wing (Spread / OI) | 84.21% / 26.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
 | Risk Note |  | convexity_gate: spread 63.8%; OI 42 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

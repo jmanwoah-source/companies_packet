@@ -3,14 +3,14 @@ ticker: HWM
 name: "Howmet Aerospace Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 84.84
-quant_composite_score: 92.42
+net_score: 76.04
+quant_composite_score: 88.02
 market_cap: 95593605191.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -28,11 +28,11 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/note_convexity
-- liquidity/normal
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 3b0622fe373c83a6b6dd0c8fc6b4c0232e83b77599dbc6ec6a23299d3822b70b
+wiki_state_hash: 3f98699dc2d8ef7d9d6a9a01364b206dd5822482598ee89c8da718484084821e
 ---
 
 # Howmet Aerospace Inc. (HWM)
@@ -43,28 +43,28 @@ wiki_state_hash: 3b0622fe373c83a6b6dd0c8fc6b4c0232e83b77599dbc6ec6a23299d3822b70
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 84.84 / 92.42 |
+| Net Score / Quant Composite | 76.04 / 88.02 |
 | Market Cap | $95.59B (Sweet Spot $2B-$80B: No) |
 | Price | 240.39 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.123 / 0.060 |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.900 / 0.052 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3610 / 0.4040 / 0.894 |
-| Primary 0.45d Spread / OI / DTE | 11.40% / 7 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0335 / 0.0968 |
-| 25d Call Wing (Spread / OI) | 74.42% / 3.0 |
-| 25d Put Wing (Spread / OI) | 27.34% / 1.0 |
-| Risk Note |  | convexity_gate: OI 7 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3706 / 0.3693 / 1.004 |
+| Primary 0.45d Spread / OI / DTE | 13.65% / 25 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0693 / 0.0461 |
+| 25d Call Wing (Spread / OI) | 46.15% / 10.0 |
+| 25d Put Wing (Spread / OI) | 30.77% / 6.0 |
+| Risk Note |  | convexity_gate: OI 25 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 57, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

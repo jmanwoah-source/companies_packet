@@ -3,14 +3,14 @@ ticker: CBRS
 name: "Cerebras Systems Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -87.29
-quant_composite_score: 6.36
+net_score: -89.13
+quant_composite_score: 5.44
 market_cap: 32285421449.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -30,12 +30,12 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/normal
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 7f6cfa0cbcddb6a1004e5ec62d669b537109e9e62e30063254709e92f15dd563
+wiki_state_hash: 58511d5e256da24c784865b865a8c0be98ef2b94e327b04c277de1fb85203ca2
 ---
 
 # Cerebras Systems Inc. (CBRS)
@@ -46,27 +46,27 @@ wiki_state_hash: 7f6cfa0cbcddb6a1004e5ec62d669b537109e9e62e30063254709e92f15dd56
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -87.29 / 6.36 |
+| Net Score / Quant Composite | -89.13 / 5.44 |
 | Market Cap | $32.29B (Sweet Spot $2B-$80B: Yes) |
 | Price | 142.52 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.102 / 1.245 |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.059 / 1.273 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8301 / 1.4818 / 0.560 |
-| Primary 0.45d Spread / OI / DTE | 9.52% / 863 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0481 / -0.0203 |
-| 25d Call Wing (Spread / OI) | 19.35% / 357.0 |
-| 25d Put Wing (Spread / OI) | 5.71% / 209.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8648 / 1.4607 / 0.592 |
+| Primary 0.45d Spread / OI / DTE | 15.53% / 809 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0628 / -0.0334 |
+| 25d Call Wing (Spread / OI) | 27.12% / 268.0 |
+| 25d Put Wing (Spread / OI) | 10.17% / 132.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.01%)
 
 ## Adversarial Red Team

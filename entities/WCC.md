@@ -3,14 +3,14 @@ ticker: WCC
 name: "WESCO International, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -66.21
-quant_composite_score: 16.9
+net_score: -73.11
+quant_composite_score: 13.45
 market_cap: 15577264830.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -29,8 +29,9 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: 75f7b03834ae09688c6c43b13b7b5c081cf71539701830e00b557c9b97ee5914
+- gate/note_convexity
+- liquidity/thin_risk
+wiki_state_hash: 044960f0065b5515c8f7057c4eb7aa9c858b720614c464256b0edec100003e31
 ---
 
 # WESCO International, Inc. (WCC)
@@ -41,28 +42,28 @@ wiki_state_hash: 75f7b03834ae09688c6c43b13b7b5c081cf71539701830e00b557c9b97ee591
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -66.21 / 16.90 |
+| Net Score / Quant Composite | -73.11 / 13.45 |
 | Market Cap | $15.58B (Sweet Spot $2B-$80B: Yes) |
 | Price | 320.06 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.279 / 0.956 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.225 / 1.016 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4940 / 0.6698 / 0.738 |
-| Primary 0.45d Spread / OI / DTE | 20.27% / 84 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0986 / -0.0724 |
-| 25d Call Wing (Spread / OI) | 36.36% / 1.0 |
-| 25d Put Wing (Spread / OI) | 32.51% / 0.0 |
-| Risk Note |  | convexity_gate: spread 20.3%; OI 84 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5019 / 0.5817 / 0.863 |
+| Primary 0.45d Spread / OI / DTE | 13.60% / 0 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1156 / 0.0812 |
+| 25d Call Wing (Spread / OI) | 26.09% / 2.0 |
+| 25d Put Wing (Spread / OI) | 18.34% / 15.0 |
+| Risk Note |  | convexity_gate: OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 50, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 49, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.08%)
 
 <!-- STAGE5_START -->

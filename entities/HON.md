@@ -7,10 +7,10 @@ net_score: 33.38
 quant_composite_score: 66.69
 market_cap: 72199062845.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -30,12 +30,11 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/thin_risk
+- gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: dbc807ffc37e29bb47cfa4fc9e3cdfc74d3ff7874ed0a6c9c739505dd090a227
+wiki_state_hash: f6cc103a6e9736cc8379c9f305e4552cbfb875e4e3bf28266c0123f962bbd9a7
 ---
 
 # Honeywell International Inc. (HON)
@@ -49,24 +48,25 @@ wiki_state_hash: dbc807ffc37e29bb47cfa4fc9e3cdfc74d3ff7874ed0a6c9c739505dd090a22
 | Net Score / Quant Composite | 33.38 / 66.69 |
 | Market Cap | $72.20B (Sweet Spot $2B-$80B: Yes) |
 | Price | 227.50 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.645 / 0.350 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3187 / 0.3327 / 0.958 |
-| Primary 0.45d Spread / OI / DTE | 14.35% / 277 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0797 / -0.0498 |
-| 25d Call Wing (Spread / OI) | 37.97% / 427.0 |
-| 25d Put Wing (Spread / OI) | 87.58% / 73.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3156 / 0.3185 / 0.991 |
+| Primary 0.45d Spread / OI / DTE | 47.62% / 189 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0539 / -0.0756 |
+| 25d Call Wing (Spread / OI) | 93.17% / 465.0 |
+| 25d Put Wing (Spread / OI) | 102.56% / 76.0 |
+| Risk Note |  | convexity_gate: spread 47.6% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (0.72%), GRID (0.36%)
 
 <!-- STAGE5_START -->

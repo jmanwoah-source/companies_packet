@@ -3,8 +3,8 @@ ticker: TSEM
 name: "Tower Semiconductor Ltd."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 63.57
-quant_composite_score: 81.79
+net_score: 70.92
+quant_composite_score: 85.46
 market_cap: 16667798899.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 807cdddc88916f1f572a80a194c407694458bb004d685bd379344b2b1b1ab5b8
+wiki_state_hash: 033aa699b57537614b16deb469df72d80275a12e48ba7852bfa1df347ef708ab
 ---
 
 # Tower Semiconductor Ltd. (TSEM)
@@ -43,28 +43,28 @@ wiki_state_hash: 807cdddc88916f1f572a80a194c407694458bb004d685bd379344b2b1b1ab5b
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 63.57 / 81.79 |
+| Net Score / Quant Composite | 70.92 / 85.46 |
 | Market Cap | $16.67B (Sweet Spot $2B-$80B: Yes) |
 | Price | 146.83 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.900 / 0.262 |
+| Bull / Bear Edge | 0.954 / 0.201 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6977 / 1.2182 / 0.573 |
-| Primary 0.45d Spread / OI / DTE | 56.77% / 0 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1165 / 0.1135 |
-| 25d Call Wing (Spread / OI) | 64.66% / 0.0 |
-| 25d Put Wing (Spread / OI) | 41.42% / 2.0 |
-| Risk Note |  | convexity_gate: spread 56.8%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7467 / 1.1515 / 0.648 |
+| Primary 0.45d Spread / OI / DTE | 27.62% / 0 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1228 / -0.0601 |
+| 25d Call Wing (Spread / OI) | 60.47% / 0.0 |
+| 25d Put Wing (Spread / OI) | 37.50% / 0.0 |
+| Risk Note |  | convexity_gate: spread 27.6%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (0.86%)
 
 ## Adversarial Red Team

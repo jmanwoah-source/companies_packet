@@ -3,8 +3,8 @@ ticker: SNOW
 name: "Snowflake Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -47.86
-quant_composite_score: 26.07
+net_score: -60.85
+quant_composite_score: 19.57
 market_cap: 105036256000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -31,7 +31,7 @@ tags:
 - gate/approved
 - liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: c5089e3baa89c9c0ec19286da45605f675eb8959cd13926c754880bcbf8bc3e6
+wiki_state_hash: c9c7869c589cff4a50af6b3cb76dff17aeceabb9e5ef9a10b1ec49d8f17bcdd8
 ---
 
 # Snowflake Inc. (SNOW)
@@ -42,27 +42,27 @@ wiki_state_hash: c5089e3baa89c9c0ec19286da45605f675eb8959cd13926c754880bcbf8bc3e
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -47.86 / 26.07 |
+| Net Score / Quant Composite | -60.85 / 19.57 |
 | Market Cap | $105.04B (Sweet Spot $2B-$80B: No) |
 | Price | 294.88 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.412 / 0.855 |
+| Bull / Bear Edge | 0.315 / 0.916 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4922 / 0.6123 / 0.804 |
-| Primary 0.45d Spread / OI / DTE | 9.78% / 679 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0433 / -0.0783 |
-| 25d Call Wing (Spread / OI) | 17.32% / 385.0 |
-| 25d Put Wing (Spread / OI) | 7.89% / 742.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.5006 / 0.5736 / 0.873 |
+| Primary 0.45d Spread / OI / DTE | 11.08% / 708 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0879 / 0.0334 |
+| 25d Call Wing (Spread / OI) | 13.95% / 403.0 |
+| 25d Put Wing (Spread / OI) | 5.87% / 519.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: -19, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-02 (days: -20, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.59%)
 
 <!-- STAGE5_START -->

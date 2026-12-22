@@ -3,14 +3,14 @@ ticker: NBIS
 name: "Nebius Group N.V."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 25.56
-quant_composite_score: 62.78
+net_score: 3.93
+quant_composite_score: 51.97
 market_cap: 25480800000.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
@@ -30,9 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/normal
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: e592b7e02a6c0dd81c0c98ac78df01139307996a3a78ce1965a15746003e8d6e
+wiki_state_hash: 752ba6931dfc5a78f4e960ae967a7f1f12465186f97d1cb697981eda51d735af
 ---
 
 # Nebius Group N.V. (NBIS)
@@ -43,27 +43,27 @@ wiki_state_hash: e592b7e02a6c0dd81c0c98ac78df01139307996a3a78ce1965a15746003e8d6
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 25.56 / 62.78 |
+| Net Score / Quant Composite | 3.93 / 51.97 |
 | Market Cap | $25.48B (Sweet Spot $2B-$80B: Yes) |
 | Price | 106.17 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.675 / 0.453 |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.637 / 0.604 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9916 / 1.4845 / 0.668 |
-| Primary 0.45d Spread / OI / DTE | 9.48% / 5163 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0626 / 0.0010 |
-| 25d Call Wing (Spread / OI) | 8.60% / 674.0 |
-| 25d Put Wing (Spread / OI) | 4.84% / 1678.0 |
+| IV 45d / RV 20d / Vol Ratio | 1.0267 / 1.3533 / 0.759 |
+| Primary 0.45d Spread / OI / DTE | 6.75% / 1235 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0422 / -0.0606 |
+| 25d Call Wing (Spread / OI) | 7.23% / 1051.0 |
+| 25d Put Wing (Spread / OI) | 4.35% / 3672.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (0.65%)
 
 <!-- STAGE5_START -->

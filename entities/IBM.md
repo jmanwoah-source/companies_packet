@@ -3,15 +3,15 @@ ticker: IBM
 name: "International Business Machines Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -18.27
-quant_composite_score: 40.86
+net_score: -30.89
+quant_composite_score: 34.55
 market_cap: 261401512247.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
-short_wing_warning: "THIN_SHORT_WING"
+liquidity_tier: "NORMAL"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
@@ -30,9 +30,9 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 1f1c68ebe5565070f65e480062f9cdbf7769c0a16924aed9390e6b5151dad75a
+wiki_state_hash: 7e515ce7660de2f7d4ba3b7e79a7d2a3f6626d631cde028cbf696f929791cb8b
 ---
 
 # International Business Machines Corporation (IBM)
@@ -43,27 +43,27 @@ wiki_state_hash: 1f1c68ebe5565070f65e480062f9cdbf7769c0a16924aed9390e6b5151dad75
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -18.27 / 40.86 |
+| Net Score / Quant Composite | -30.89 / 34.55 |
 | Market Cap | $261.40B (Sweet Spot $2B-$80B: No) |
 | Price | 276.58 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.547 / 0.704 |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.493 / 0.765 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3776 / 0.4441 / 0.850 |
-| Primary 0.45d Spread / OI / DTE | 14.49% / 1324 / 60 |
-| 25d Skew Norm / 5d Delta | -0.0048 / -0.0748 |
-| 25d Call Wing (Spread / OI) | 20.90% / 110.0 |
-| 25d Put Wing (Spread / OI) | 16.35% / 358.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.3830 / 0.4437 / 0.863 |
+| Primary 0.45d Spread / OI / DTE | 9.59% / 1396 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0483 / 0.0215 |
+| 25d Call Wing (Spread / OI) | 10.88% / 113.0 |
+| 25d Put Wing (Spread / OI) | 8.06% / 518.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 37, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 36, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.33%), GRID (1.23%)
 
 <!-- STAGE5_START -->

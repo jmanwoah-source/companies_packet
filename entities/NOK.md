@@ -3,14 +3,14 @@ ticker: NOK
 name: "Nokia Oyj"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -38.97
-quant_composite_score: 30.52
+net_score: -35.84
+quant_composite_score: 32.08
 market_cap: 47252112419.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
+liquidity_tier: null
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
@@ -29,10 +29,9 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/tight
+- gate/note_convexity
 - signal/sympathy_lag
-wiki_state_hash: 4c89dec7f0dd0fa60c58a26d85dfbee13b30bb30aaa6a59fef67e1329a6fd157
+wiki_state_hash: 7ce2d04b8a6178645abdb55d6201dad66f79d35d95ea3db6352ddc3fdf20940b
 ---
 
 # Nokia Oyj (NOK)
@@ -43,27 +42,28 @@ wiki_state_hash: 4c89dec7f0dd0fa60c58a26d85dfbee13b30bb30aaa6a59fef67e1329a6fd15
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -38.97 / 30.52 |
+| Net Score / Quant Composite | -35.84 / 32.08 |
 | Market Cap | $47.25B (Sweet Spot $2B-$80B: Yes) |
 | Price | 8.35 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.405 / 0.755 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / OK |
+| Bull / Bear Edge | 0.338 / 0.656 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5477 / 0.6601 / 0.830 |
-| Primary 0.45d Spread / OI / DTE | 4.00% / 7914 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0739 / -0.0104 |
-| 25d Call Wing (Spread / OI) | 4.08% / 6118.0 |
-| 25d Put Wing (Spread / OI) | 8.70% / 2359.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 59 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 10.53% / 6405.0 |
+| 25d Put Wing (Spread / OI) | 7.69% / 2408.0 |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 38, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-28 (days: 37, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (0.81%)
 
 <!-- STAGE5_START -->

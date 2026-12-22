@@ -3,7 +3,7 @@ ticker: UMC
 name: "United Microelectronics Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -80.03
+net_score: -80.01
 quant_composite_score: 9.99
 market_cap: 33374508836.0
 execution_sweet_spot: true
@@ -29,7 +29,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 769200d2a69da449780717ebea31c50bf0b5ed639b74c2daf47c5dad591b2b06
+wiki_state_hash: 32f02c4b93788d772952a25ccce035d91a25179d9c617837845985bb7269c592
 ---
 
 # United Microelectronics Corporation (UMC)
@@ -40,28 +40,28 @@ wiki_state_hash: 769200d2a69da449780717ebea31c50bf0b5ed639b74c2daf47c5dad591b2b0
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -80.03 / 9.99 |
+| Net Score / Quant Composite | -80.01 / 9.99 |
 | Market Cap | $33.37B (Sweet Spot $2B-$80B: Yes) |
 | Price | 13.38 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.170 / 1.104 |
+| Bull / Bear Edge | 0.195 / 1.129 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5370 / 1.0010 / 0.536 |
-| Primary 0.45d Spread / OI / DTE | 23.53% / 4 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1490 / -0.0714 |
-| 25d Call Wing (Spread / OI) | 85.71% / 5.0 |
-| 25d Put Wing (Spread / OI) | 62.07% / 16.0 |
-| Risk Note |  | convexity_gate: spread 23.5%; OI 4 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5626 / 0.9192 / 0.612 |
+| Primary 0.45d Spread / OI / DTE | 19.05% / 0 / 59 |
+| 25d Skew Norm / 5d Delta | -0.0402 / -0.2606 |
+| 25d Call Wing (Spread / OI) | 52.63% / 313.0 |
+| 25d Put Wing (Spread / OI) | 100.00% / 0.0 |
+| Risk Note |  | convexity_gate: spread 19.0%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 37, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 36, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

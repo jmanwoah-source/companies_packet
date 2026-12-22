@@ -3,12 +3,12 @@ ticker: KRMN
 name: "Karman Holdings Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -16.11
-quant_composite_score: 41.95
+net_score: -20.44
+quant_composite_score: 39.78
 market_cap: 5094595428.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 5c7fe9912a5b16910eb0c73478ff73575ad0877085ce75467878403990a4146c
+wiki_state_hash: 21044ee19f4d462bffc4061cf7d9f3a722041457895f15abab227d1cdd02ab3c
 ---
 
 # Karman Holdings Inc. (KRMN)
@@ -43,24 +43,24 @@ wiki_state_hash: 5c7fe9912a5b16910eb0c73478ff73575ad0877085ce75467878403990a4146
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -16.11 / 41.95 |
+| Net Score / Quant Composite | -20.44 / 39.78 |
 | Market Cap | $5.09B (Sweet Spot $2B-$80B: Yes) |
 | Price | 38.44 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.556 / 0.694 |
+| Bull / Bear Edge | 0.427 / 0.604 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6876 / 0.8664 / 0.794 |
-| Primary 0.45d Spread / OI / DTE | 38.81% / 0 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0445 / -0.0466 |
-| 25d Call Wing (Spread / OI) | 37.04% / 0.0 |
-| 25d Put Wing (Spread / OI) | 24.39% / 0.0 |
-| Risk Note |  | convexity_gate: spread 38.8%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.8557 / 0.7556 / 1.133 |
+| Primary 0.45d Spread / OI / DTE | 58.33% / 16 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1257 / -0.0493 |
+| 25d Call Wing (Spread / OI) | 44.90% / 5.0 |
+| 25d Put Wing (Spread / OI) | 31.41% / 5.0 |
+| Risk Note |  | convexity_gate: spread 58.3%; OI 16 < 100 |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,8 +3,8 @@ ticker: CRUS
 name: "Cirrus Logic, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 82.61
-quant_composite_score: 91.3
+net_score: 88.21
+quant_composite_score: 94.1
 market_cap: 5520731712.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -33,7 +33,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/sympathy_lag
-wiki_state_hash: 7190f768b62b8aca095b7de128a4822631b211b7817d0b4748687f59030a2b1c
+wiki_state_hash: 43cb9885b803a1dc079028f550e16c66dd76ec962436ef91482f3308243b09dd
 ---
 
 # Cirrus Logic, Inc. (CRUS)
@@ -44,28 +44,28 @@ wiki_state_hash: 7190f768b62b8aca095b7de128a4822631b211b7817d0b4748687f59030a2b1
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 82.61 / 91.30 |
+| Net Score / Quant Composite | 88.21 / 94.10 |
 | Market Cap | $5.52B (Sweet Spot $2B-$80B: Yes) |
 | Price | 110.72 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.048 / 0.048 |
+| Bull / Bear Edge | 1.177 / 0.000 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3797 / 0.5022 / 0.756 |
-| Primary 0.45d Spread / OI / DTE | 42.86% / 2 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1596 / 0.0044 |
-| 25d Call Wing (Spread / OI) | 156.52% / 0.0 |
-| 25d Put Wing (Spread / OI) | 37.04% / 0.0 |
-| Risk Note |  | convexity_gate: spread 42.9%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3936 / 0.4807 / 0.819 |
+| Primary 0.45d Spread / OI / DTE | 69.57% / 2 / 59 |
+| 25d Skew Norm / 5d Delta | -0.0572 / -0.2124 |
+| 25d Call Wing (Spread / OI) | 146.99% / 0.0 |
+| 25d Put Wing (Spread / OI) | 74.29% / 0.0 |
+| Risk Note |  | convexity_gate: spread 69.6%; OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.78%), QTUM (0.94%)
 
 ## Adversarial Red Team

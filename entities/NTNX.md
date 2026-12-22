@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: c3637c79c9d582dba08ce0348e74fbbd0d364ed6d2df1a5715deb6888bf7ca26
+wiki_state_hash: 0f4bcb3d54b31147c96697ae42cee9d6806fe8eda973e48493726b633b4d2db9
 ---
 
 # Nutanix, Inc. (NTNX)
@@ -53,12 +53,12 @@ wiki_state_hash: c3637c79c9d582dba08ce0348e74fbbd0d364ed6d2df1a5715deb6888bf7ca2
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4052 / 0.7696 / 0.526 |
-| Primary 0.45d Spread / OI / DTE | 22.64% / 0 / 60 |
+| IV 45d / RV 20d / Vol Ratio | 0.3958 / 0.7525 / 0.526 |
+| Primary 0.45d Spread / OI / DTE | 43.30% / 0 / 59 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 43.48% / 5.0 |
-| Risk Note |  | convexity_gate: spread 22.6%; OI 0 < 100 |
+| 25d Put Wing (Spread / OI) | 61.22% / 5.0 |
+| Risk Note |  | convexity_gate: spread 43.3%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

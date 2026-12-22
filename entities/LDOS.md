@@ -3,8 +3,8 @@ ticker: LDOS
 name: "Leidos Holdings, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 72.81
-quant_composite_score: 86.41
+net_score: 70.76
+quant_composite_score: 85.38
 market_cap: 16960964850.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -32,7 +32,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: b84ab3eadebcf3ce3a5f391f13d50b03139f0eec34ff0e622a21bd881ce9eab9
+wiki_state_hash: 39576b8bbffaf345705a394d3d945181bdc1d49666eb85ee1cd93d7c35bd6f39
 ---
 
 # Leidos Holdings, Inc. (LDOS)
@@ -43,28 +43,28 @@ wiki_state_hash: b84ab3eadebcf3ce3a5f391f13d50b03139f0eec34ff0e622a21bd881ce9eab
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 72.81 / 86.41 |
+| Net Score / Quant Composite | 70.76 / 85.38 |
 | Market Cap | $16.96B (Sweet Spot $2B-$80B: Yes) |
 | Price | 139.03 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.891 / 0.105 |
+| Bull / Bear Edge | 0.855 / 0.105 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3900 / 0.3707 / 1.052 |
-| Primary 0.45d Spread / OI / DTE | 34.59% / 65 / 60 |
-| 25d Skew Norm / 5d Delta | -0.0962 / -0.1980 |
-| 25d Call Wing (Spread / OI) | 73.42% / 67.0 |
-| 25d Put Wing (Spread / OI) | 61.64% / 60.0 |
-| Risk Note |  | convexity_gate: spread 34.6%; OI 65 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3771 / 0.3581 / 1.053 |
+| Primary 0.45d Spread / OI / DTE | 31.25% / 65 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0528 / -0.0327 |
+| 25d Call Wing (Spread / OI) | 8.00% / 45.0 |
+| 25d Put Wing (Spread / OI) | 44.44% / 64.0 |
+| Risk Note |  | convexity_gate: spread 31.2%; OI 65 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 57, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (2.82%), JEDI (1.27%)
 
 ## Adversarial Red Team

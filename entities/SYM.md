@@ -7,10 +7,10 @@ net_score: 84.16
 quant_composite_score: 92.08
 market_cap: 20764241806.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
@@ -29,9 +29,10 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
 - signal/filing_risk
-wiki_state_hash: ec64f1d4d583a1de6b20771ca60c888b8e592a128129e6f550137d6cc61b6f22
+wiki_state_hash: 733ec09c724db5c53a36071ba2a9ccbe4e8c2496548be50974a8634c46dffcdb
 ---
 
 # Symbotic Inc. (SYM)
@@ -45,25 +46,24 @@ wiki_state_hash: ec64f1d4d583a1de6b20771ca60c888b8e592a128129e6f550137d6cc61b6f2
 | Net Score / Quant Composite | 84.16 / 92.08 |
 | Market Cap | $20.76B (Sweet Spot $2B-$80B: Yes) |
 | Price | 34.06 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 1.114 / 0.071 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7295 / 0.8240 / 0.885 |
-| Primary 0.45d Spread / OI / DTE | 44.07% / 115 / 60 |
-| 25d Skew Norm / 5d Delta | -0.0914 / -0.1469 |
-| 25d Call Wing (Spread / OI) | 103.70% / 198.0 |
-| 25d Put Wing (Spread / OI) | 62.86% / 723.0 |
-| Risk Note |  | convexity_gate: spread 44.1% |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6993 / 0.7871 / 0.888 |
+| Primary 0.45d Spread / OI / DTE | 17.14% / 337 / 59 |
+| 25d Skew Norm / 5d Delta | -0.0460 / -0.0233 |
+| 25d Call Wing (Spread / OI) | 64.15% / 166.0 |
+| 25d Put Wing (Spread / OI) | 36.36% / 739.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.28%)
 
 ## Adversarial Red Team

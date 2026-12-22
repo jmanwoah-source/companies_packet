@@ -35,7 +35,7 @@ tags:
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 8a4c61e8d32ef4e730ffdc87c16f29abe8becb80c04de347c446d12ed3c741c8
+wiki_state_hash: 694976764ad4a74092c2ba85c1eb5506966095961605fc3faca5004e20f1ed4c
 ---
 
 # Rigetti Computing, Inc. (RGTI)
@@ -58,11 +58,11 @@ wiki_state_hash: 8a4c61e8d32ef4e730ffdc87c16f29abe8becb80c04de347c446d12ed3c741c
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8603 / 1.2880 / 0.668 |
-| Primary 0.45d Spread / OI / DTE | 18.73% / 1553 / 60 |
-| 25d Skew Norm / 5d Delta | -0.0776 / -0.0974 |
-| 25d Call Wing (Spread / OI) | 34.86% / 590.0 |
-| 25d Put Wing (Spread / OI) | 14.29% / 801.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8980 / 1.1945 / 0.752 |
+| Primary 0.45d Spread / OI / DTE | 14.81% / 7050 / 59 |
+| 25d Skew Norm / 5d Delta | -0.0565 / -0.1663 |
+| 25d Call Wing (Spread / OI) | 58.59% / 5420.0 |
+| 25d Put Wing (Spread / OI) | 13.95% / 1131.0 |
 
 ## Catalyst & Constituent ETFs
 

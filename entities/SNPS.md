@@ -3,8 +3,8 @@ ticker: SNPS
 name: "Synopsys, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -26.26
-quant_composite_score: 36.87
+net_score: -30.77
+quant_composite_score: 34.62
 market_cap: 91619662000.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 840f24fafd7d8f3bbe816603709f4f4a16187dff2b6c44f7ec3f32990a0177dd
+wiki_state_hash: bdf4f4701cb52072f323b25853636efbeb36179414372c6f82a4ade4436fca08
 ---
 
 # Synopsys, Inc. (SNPS)
@@ -42,28 +42,28 @@ wiki_state_hash: 840f24fafd7d8f3bbe816603709f4f4a16187dff2b6c44f7ec3f32990a0177d
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -26.26 / 36.87 |
+| Net Score / Quant Composite | -30.77 / 34.62 |
 | Market Cap | $91.62B (Sweet Spot $2B-$80B: No) |
 | Price | 480.88 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.534 / 0.763 |
+| Bull / Bear Edge | 0.510 / 0.780 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4004 / 0.6730 / 0.595 |
-| Primary 0.45d Spread / OI / DTE | 28.22% / 1 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0447 / -0.0177 |
-| 25d Call Wing (Spread / OI) | 65.37% / 2.0 |
-| 25d Put Wing (Spread / OI) | 47.10% / 1.0 |
-| Risk Note |  | convexity_gate: spread 28.2%; OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4385 / 0.5921 / 0.741 |
+| Primary 0.45d Spread / OI / DTE | 27.10% / 0 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0857 / -0.0393 |
+| 25d Call Wing (Spread / OI) | 65.95% / 28.0 |
+| 25d Put Wing (Spread / OI) | 45.56% / 1.0 |
+| Risk Note |  | convexity_gate: spread 27.1%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-08 (days: -13, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-08 (days: -14, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: SMH (2.52%), QTUM (1.38%)
 
 <!-- STAGE5_START -->

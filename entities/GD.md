@@ -30,7 +30,7 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 7a973800f22c1039ef3e2dea66186e2ddb11a92fab76ad788c2bc36937ca4656
+wiki_state_hash: e59720f04b2ffeb36e05290ce7c04f14e39030572281a59ea262830af83651db
 ---
 
 # General Dynamics Corporation (GD)
@@ -53,16 +53,16 @@ wiki_state_hash: 7a973800f22c1039ef3e2dea66186e2ddb11a92fab76ad788c2bc36937ca465
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.2373 / 0.2149 / 1.104 |
-| Primary 0.45d Spread / OI / DTE | 22.75% / 87 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1349 / -0.0652 |
-| 25d Call Wing (Spread / OI) | 23.53% / 84.0 |
-| 25d Put Wing (Spread / OI) | 35.29% / 42.0 |
-| Risk Note |  | convexity_gate: spread 22.7%; OI 87 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.2272 / 0.2099 / 1.083 |
+| Primary 0.45d Spread / OI / DTE | 20.11% / 341 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1056 / -0.0532 |
+| 25d Call Wing (Spread / OI) | 57.14% / 65.0 |
+| 25d Put Wing (Spread / OI) | 32.17% / 14.0 |
+| Risk Note |  | convexity_gate: spread 20.1% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 37, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 36, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (7.57%), JEDI (0.70%)
 
 ## Adversarial Red Team

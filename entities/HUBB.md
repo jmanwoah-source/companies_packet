@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 145f204936eeca55023500e0694f84122968fe40f6d76cb064d64bcfb3beabd2
+wiki_state_hash: 1edbc528ae8fcd667bc910e9941e998d5e40b868923184e614f757f8552c5a76
 ---
 
 # Hubbell Incorporated (HUBB)
@@ -55,16 +55,16 @@ wiki_state_hash: 145f204936eeca55023500e0694f84122968fe40f6d76cb064d64bcfb3beabd
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3702 / 0.4639 / 0.798 |
-| Primary 0.45d Spread / OI / DTE | 38.73% / 0 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1145 / -0.0541 |
-| 25d Call Wing (Spread / OI) | 78.26% / 0.0 |
-| 25d Put Wing (Spread / OI) | 43.30% / 0.0 |
-| Risk Note |  | convexity_gate: spread 38.7%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3765 / 0.4413 / 0.853 |
+| Primary 0.45d Spread / OI / DTE | 24.74% / 1 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0781 / -0.1386 |
+| 25d Call Wing (Spread / OI) | 65.92% / 2.0 |
+| 25d Put Wing (Spread / OI) | 47.86% / 0.0 |
+| Risk Note |  | convexity_gate: spread 24.7%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (2.62%)
 
 <!-- STAGE5_START -->

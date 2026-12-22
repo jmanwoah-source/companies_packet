@@ -28,7 +28,7 @@ tags:
 - mcap/small
 - tier/watchlist
 - gate/note_low_liq
-wiki_state_hash: 32a3e8f235b3de4eb2fa7fc2d6f4d4e1d4f143107600310e09df0f587f393c92
+wiki_state_hash: 912bd5c2ca38fd8ec823c5351ad8f73bba46be6fd585787841ad510e0309e652
 ---
 
 # FuelCell Energy, Inc. (FCEL)
@@ -51,16 +51,16 @@ wiki_state_hash: 32a3e8f235b3de4eb2fa7fc2d6f4d4e1d4f143107600310e09df0f587f393c9
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9429 / 1.4138 / 0.667 |
-| Primary 0.45d Spread / OI / DTE | 46.15% / 7 / 60 |
-| 25d Skew Norm / 5d Delta | -0.0011 / 0.0995 |
-| 25d Call Wing (Spread / OI) | 107.69% / 33.0 |
-| 25d Put Wing (Spread / OI) | 46.15% / 16.0 |
-| Risk Note |  | convexity_gate: spread 46.2%; OI 7 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.9661 / 1.3414 / 0.720 |
+| Primary 0.45d Spread / OI / DTE | 62.07% / 13 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0166 / 0.0221 |
+| 25d Call Wing (Spread / OI) | 138.46% / 362.0 |
+| 25d Put Wing (Spread / OI) | 100.00% / 0.0 |
+| Risk Note |  | convexity_gate: spread 62.1%; OI 13 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-17 (days: -4, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-17 (days: -5, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team

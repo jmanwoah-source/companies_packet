@@ -3,14 +3,14 @@ ticker: STM
 name: "STMicroelectronics N.V."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -78.72
-quant_composite_score: 10.64
+net_score: -73.45
+quant_composite_score: 13.28
 market_cap: 41992347003.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -31,10 +31,9 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/thin_risk
+- gate/note_convexity
 - signal/sympathy_lag
-wiki_state_hash: e94455f6a1eb7d06a2a14d41640f6b44c858300a361250e5cb48cdf916bc7211
+wiki_state_hash: f8ded14f3b79931fb16a555bb5d6450af8ff1c7274f7a3406461f1cc5176ffe7
 ---
 
 # STMicroelectronics N.V. (STM)
@@ -45,27 +44,28 @@ wiki_state_hash: e94455f6a1eb7d06a2a14d41640f6b44c858300a361250e5cb48cdf916bc721
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -78.72 / 10.64 |
+| Net Score / Quant Composite | -73.45 / 13.28 |
 | Market Cap | $41.99B (Sweet Spot $2B-$80B: Yes) |
 | Price | 47.07 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.183 / 1.087 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.131 / 0.929 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5413 / 0.9168 / 0.590 |
-| Primary 0.45d Spread / OI / DTE | 16.39% / 562 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0950 / 0.0600 |
-| 25d Call Wing (Spread / OI) | 25.00% / 34.0 |
-| 25d Put Wing (Spread / OI) | 17.54% / 98.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 59 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 27.27% / 46.0 |
+| 25d Put Wing (Spread / OI) | 34.67% / 147.0 |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 38, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-28 (days: 37, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (1.03%), QTUM (0.88%), GRID (0.05%)
 
 <!-- STAGE5_START -->

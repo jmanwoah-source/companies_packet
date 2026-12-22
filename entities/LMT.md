@@ -3,14 +3,14 @@ ticker: LMT
 name: "Lockheed Martin Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 56.09
-quant_composite_score: 78.05
+net_score: 61.88
+quant_composite_score: 80.94
 market_cap: 138870749382.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
@@ -29,9 +29,10 @@ tags:
 - etf/shld
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_low_liq
+- gate/note_convexity
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 18d38a6848c32a52fadb2c9f1f8492368f54e8b8fc7cfe66f49666ffdcbcc8a7
+wiki_state_hash: c24e219156e7da4409cc357674081e7dc7457845d3e7cf72f4f01ad6618dcc9a
 ---
 
 # Lockheed Martin Corporation (LMT)
@@ -42,28 +43,28 @@ wiki_state_hash: 18d38a6848c32a52fadb2c9f1f8492368f54e8b8fc7cfe66f49666ffdcbcc8a
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 56.09 / 78.05 |
+| Net Score / Quant Composite | 61.88 / 80.94 |
 | Market Cap | $138.87B (Sweet Spot $2B-$80B: No) |
 | Price | 601.16 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.609 / 0.070 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.685 / 0.070 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.3147 / 0.2681 / 1.174 |
-| Primary 0.45d Spread / OI / DTE | 23.81% / 0 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0515 / -0.1143 |
-| 25d Call Wing (Spread / OI) | 31.58% / 4.0 |
-| 25d Put Wing (Spread / OI) | 34.67% / 0.0 |
-| Risk Note |  | convexity_gate: spread 23.8%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.3171 / 0.2657 / 1.194 |
+| Primary 0.45d Spread / OI / DTE | 14.29% / 2 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0066 / -0.0469 |
+| 25d Call Wing (Spread / OI) | 16.36% / 4.0 |
+| 25d Put Wing (Spread / OI) | 13.70% / 1.0 |
+| Risk Note |  | convexity_gate: OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 36, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-26 (days: 35, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: SHLD (7.47%), QTUM (1.48%)
 
 ## Adversarial Red Team

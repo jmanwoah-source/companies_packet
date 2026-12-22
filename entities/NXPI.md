@@ -3,14 +3,14 @@ ticker: NXPI
 name: "NXP Semiconductors N.V."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -75.35
-quant_composite_score: 12.32
+net_score: -75.72
+quant_composite_score: 12.14
 market_cap: 68959180270.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -32,10 +32,9 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: cee4720ecd7f48ea34ab36c90761c549a994c2c08ca8364aca84f7b698979154
+wiki_state_hash: 3d2432ca625ee40a249accd49b35c81adaadd5d11e767b4d0fa17f2040416e82
 ---
 
 # NXP Semiconductors N.V. (NXPI)
@@ -46,28 +45,28 @@ wiki_state_hash: cee4720ecd7f48ea34ab36c90761c549a994c2c08ca8364aca84f7b69897915
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -75.35 / 12.32 |
+| Net Score / Quant Composite | -75.72 / 12.14 |
 | Market Cap | $68.96B (Sweet Spot $2B-$80B: Yes) |
 | Price | 273.59 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.213 / 1.047 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.186 / 1.027 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4493 / 0.7905 / 0.568 |
-| Primary 0.45d Spread / OI / DTE | 17.11% / 30 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1389 / 0.1033 |
-| 25d Call Wing (Spread / OI) | 45.95% / 0.0 |
-| 25d Put Wing (Spread / OI) | 39.51% / 0.0 |
-| Risk Note |  | convexity_gate: OI 30 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.4755 / 0.7439 / 0.639 |
+| Primary 0.45d Spread / OI / DTE | 19.31% / 52 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0736 / -0.0165 |
+| 25d Call Wing (Spread / OI) | 45.16% / 3.0 |
+| 25d Put Wing (Spread / OI) | 36.27% / 2.0 |
+| Risk Note |  | convexity_gate: spread 19.3%; OI 52 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-01 (days: 42, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-01 (days: 41, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (3.40%), SMH (1.52%), QTUM (1.28%), GRID (0.32%)
 
 ## Adversarial Red Team

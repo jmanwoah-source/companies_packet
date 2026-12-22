@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/filing_risk
-wiki_state_hash: db289b986e59a3928f730cd26e9f1ad219ac01830d3770f6c366dcbbdc2dead0
+wiki_state_hash: f1b33b7c3faa44d902eeaa5a36d8a2a9197dcd0a9ed3fb278b55f267ca9a8956
 ---
 
 # Cognex Corporation (CGNX)
@@ -54,16 +54,16 @@ wiki_state_hash: db289b986e59a3928f730cd26e9f1ad219ac01830d3770f6c366dcbbdc2dead
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.5635 / 0.5995 / 0.940 |
-| Primary 0.45d Spread / OI / DTE | 120.00% / 255 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0165 / -0.0814 |
-| 25d Call Wing (Spread / OI) | 30.77% / 227.0 |
-| 25d Put Wing (Spread / OI) | 68.49% / 322.0 |
-| Risk Note |  | convexity_gate: spread 120.0% |
+| IV 45d / RV 20d / Vol Ratio | 0.5367 / 0.5348 / 1.004 |
+| Primary 0.45d Spread / OI / DTE | 102.70% / 109 / 59 |
+| 25d Skew Norm / 5d Delta | -0.0812 / -0.1791 |
+| 25d Call Wing (Spread / OI) | 125.00% / 254.0 |
+| 25d Put Wing (Spread / OI) | 60.67% / 320.0 |
+| Risk Note |  | convexity_gate: spread 102.7% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.11%)
 
 ## Adversarial Red Team

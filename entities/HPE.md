@@ -3,8 +3,8 @@ ticker: HPE
 name: "Hewlett Packard Enterprise Company"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 59.14
-quant_composite_score: 79.57
+net_score: 66.08
+quant_composite_score: 83.04
 market_cap: 63472185600.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -34,7 +34,7 @@ tags:
 - liquidity/tight
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: da2cd2d9246533c2ccfffcdf378b17cba0e80719af54d1ed52c045693ea93927
+wiki_state_hash: 966324bcc629a3caac245e008b9a73b7a8b9f5c768a9399f772e7ddc503bc5a4
 ---
 
 # Hewlett Packard Enterprise Company (HPE)
@@ -45,23 +45,23 @@ wiki_state_hash: da2cd2d9246533c2ccfffcdf378b17cba0e80719af54d1ed52c045693ea9392
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 59.14 / 79.57 |
+| Net Score / Quant Composite | 66.08 / 83.04 |
 | Market Cap | $63.47B (Sweet Spot $2B-$80B: Yes) |
 | Price | 48.32 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.843 / 0.265 |
+| Bull / Bear Edge | 0.940 / 0.265 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5502 / 1.1472 / 0.480 |
-| Primary 0.45d Spread / OI / DTE | 6.71% / 810 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0751 / -0.0022 |
-| 25d Call Wing (Spread / OI) | 24.74% / 939.0 |
-| 25d Put Wing (Spread / OI) | 24.08% / 480.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.5698 / 1.0723 / 0.531 |
+| Primary 0.45d Spread / OI / DTE | 2.33% / 291 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0498 / -0.0373 |
+| 25d Call Wing (Spread / OI) | 22.22% / 1004.0 |
+| 25d Put Wing (Spread / OI) | 18.63% / 265.0 |
 
 ## Catalyst & Constituent ETFs
 

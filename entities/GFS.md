@@ -3,14 +3,14 @@ ticker: GFS
 name: "GLOBALFOUNDRIES Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 36.41
-quant_composite_score: 68.2
+net_score: 31.08
+quant_composite_score: 65.54
 market_cap: 22015894132.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -28,9 +28,8 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
-wiki_state_hash: 11109722aa7811a53873dfeb8fe667b0dfe740915f378bda13e54dcd85027147
+- gate/note_low_liq
+wiki_state_hash: f9d1674b8ec779e02323fb4d35f4294283aa249fe499b517dc49d983712daf10
 ---
 
 # GLOBALFOUNDRIES Inc. (GFS)
@@ -41,28 +40,28 @@ wiki_state_hash: 11109722aa7811a53873dfeb8fe667b0dfe740915f378bda13e54dcd8502714
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 36.41 / 68.20 |
+| Net Score / Quant Composite | 31.08 / 65.54 |
 | Market Cap | $22.02B (Sweet Spot $2B-$80B: Yes) |
 | Price | 40.12 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.686 / 0.361 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.643 / 0.370 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5433 / 0.8063 / 0.674 |
-| Primary 0.45d Spread / OI / DTE | 14.93% / 99 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1066 / N/A |
-| 25d Call Wing (Spread / OI) | 28.57% / 88.0 |
-| 25d Put Wing (Spread / OI) | 12.12% / 1138.0 |
-| Risk Note |  | convexity_gate: OI 99 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5453 / 0.7330 / 0.744 |
+| Primary 0.45d Spread / OI / DTE | 28.00% / 107 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0557 / N/A |
+| 25d Call Wing (Spread / OI) | 55.32% / 92.0 |
+| 25d Put Wing (Spread / OI) | 26.51% / 1142.0 |
+| Risk Note |  | convexity_gate: spread 28.0% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

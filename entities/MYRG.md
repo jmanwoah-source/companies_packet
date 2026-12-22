@@ -34,7 +34,7 @@ tags:
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 86813d98cb559ed759ae51c544aa4a71023cb075b4b46736bb0a1fff77e52680
+wiki_state_hash: 7d3753a70637808094a4a32a859b04cfe73de2b06607e9664d336e72656a0b57
 ---
 
 # MYR Group Inc. (MYRG)
@@ -57,12 +57,12 @@ wiki_state_hash: 86813d98cb559ed759ae51c544aa4a71023cb075b4b46736bb0a1fff77e5268
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4835 / 0.7332 / 0.659 |
-| Primary 0.45d Spread / OI / DTE | 44.96% / 0 / 60 |
+| IV 45d / RV 20d / Vol Ratio | 0.4842 / 0.6821 / 0.710 |
+| Primary 0.45d Spread / OI / DTE | 52.25% / 0 / 59 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 130.58% / 0.0 |
-| Risk Note |  | convexity_gate: spread 45.0%; OI 0 < 100 |
+| 25d Put Wing (Spread / OI) | 163.64% / 0.0 |
+| Risk Note |  | convexity_gate: spread 52.3%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 

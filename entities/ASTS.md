@@ -3,14 +3,14 @@ ticker: ASTS
 name: "AST SpaceMobile, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -62.83
-quant_composite_score: 18.59
+net_score: -68.33
+quant_composite_score: 15.83
 market_cap: 11517828891.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
-conv_flag: "NEUTRAL"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -30,11 +30,11 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/tight
+- liquidity/thin_risk
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: bb4dea021aaf5626cab8454f61f2baa351dce3a28dcc8ce29035c1035c59e4cb
+wiki_state_hash: 219504cc40e2ac70678222370e7167b83112956ebcfd880920c3a3fde3100a40
 ---
 
 # AST SpaceMobile, Inc. (ASTS)
@@ -45,23 +45,23 @@ wiki_state_hash: bb4dea021aaf5626cab8454f61f2baa351dce3a28dcc8ce29035c1035c59e4c
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -62.83 / 18.59 |
+| Net Score / Quant Composite | -68.33 / 15.83 |
 | Market Cap | $11.52B (Sweet Spot $2B-$80B: Yes) |
 | Price | 28.12 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.238 / 0.866 |
+| Liquidity Tier / Short Wing | THIN_RISK / OK |
+| Bull / Bear Edge | 0.286 / 0.996 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.9582 / 1.0235 / 0.936 |
-| Primary 0.45d Spread / OI / DTE | 5.76% / 3352 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0073 / -0.0579 |
-| 25d Call Wing (Spread / OI) | 0.00% / 1975.0 |
-| 25d Put Wing (Spread / OI) | 11.25% / 12635.0 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9509 / 1.0851 / 0.876 |
+| Primary 0.45d Spread / OI / DTE | 15.38% / 4269 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0078 / -0.1484 |
+| 25d Call Wing (Spread / OI) | 18.18% / 5381.0 |
+| 25d Put Wing (Spread / OI) | 12.05% / 12654.0 |
 
 ## Catalyst & Constituent ETFs
 

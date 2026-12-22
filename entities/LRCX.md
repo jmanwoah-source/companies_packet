@@ -3,14 +3,14 @@ ticker: LRCX
 name: "Lam Research Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 71.08
-quant_composite_score: 85.54
+net_score: 73.88
+quant_composite_score: 86.94
 market_cap: 246311537780.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: "NORMAL"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -30,10 +30,10 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
+- liquidity/normal
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 4677b48915ad15346e9cc54a1431b28003e4548eae4d1074ecd4ff7333ed14e6
+wiki_state_hash: bb9ced087eaf3a13f362aa4b813d4b3ec0848b9aee44a3995507929f3dcc9bed
 ---
 
 # Lam Research Corporation (LRCX)
@@ -44,27 +44,27 @@ wiki_state_hash: 4677b48915ad15346e9cc54a1431b28003e4548eae4d1074ecd4ff7333ed14e
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 71.08 / 85.54 |
+| Net Score / Quant Composite | 73.88 / 86.94 |
 | Market Cap | $246.31B (Sweet Spot $2B-$80B: No) |
 | Price | 197.18 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 0.899 / 0.144 |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.888 / 0.082 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5948 / 0.9840 / 0.605 |
-| Primary 0.45d Spread / OI / DTE | 14.88% / 953 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0763 / 0.0285 |
-| 25d Call Wing (Spread / OI) | 11.65% / 883.0 |
-| 25d Put Wing (Spread / OI) | 16.49% / 874.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6549 / 0.9125 / 0.718 |
+| Primary 0.45d Spread / OI / DTE | 8.58% / 271 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0657 / -0.0294 |
+| 25d Call Wing (Spread / OI) | 12.80% / 1132.0 |
+| 25d Put Wing (Spread / OI) | 8.28% / 806.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 37, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 36, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (3.50%), QTUM (0.83%)
 
 ## Adversarial Red Team

@@ -3,14 +3,14 @@ ticker: PLAB
 name: "Photronics, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 70.03
-quant_composite_score: 85.02
+net_score: 62.71
+quant_composite_score: 81.35
 market_cap: 1180533312.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
@@ -27,9 +27,10 @@ tags:
 - pillar/semi_subsystems
 - mcap/small
 - tier/neutral
-- gate/note_low_liq
+- gate/note_convexity
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 7876b1d4c20b9e212c4abfc452bf576b781f598478e75e57d3ba2f74c448e669
+wiki_state_hash: 6f7270201da0c4fcef2e9b5ca3910003272013062e7522bb482082e2766c9cfb
 ---
 
 # Photronics, Inc. (PLAB)
@@ -40,28 +41,28 @@ wiki_state_hash: 7876b1d4c20b9e212c4abfc452bf576b781f598478e75e57d3ba2f74c448e66
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 70.03 / 85.02 |
+| Net Score / Quant Composite | 62.71 / 81.35 |
 | Market Cap | $1.18B (Sweet Spot $2B-$80B: No) |
 | Price | 20.01 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.979 / 0.241 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.873 / 0.246 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5029 / 1.1872 / 0.424 |
-| Primary 0.45d Spread / OI / DTE | 22.22% / 7 / 60 |
-| 25d Skew Norm / 5d Delta | -0.0255 / -0.0463 |
-| 25d Call Wing (Spread / OI) | 76.92% / 0.0 |
-| 25d Put Wing (Spread / OI) | 60.00% / 28.0 |
-| Risk Note |  | convexity_gate: spread 22.2%; OI 7 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.4887 / 1.1505 / 0.425 |
+| Primary 0.45d Spread / OI / DTE | 14.63% / 8 / 59 |
+| 25d Skew Norm / 5d Delta | -0.0469 / N/A |
+| 25d Call Wing (Spread / OI) | 125.00% / 1.0 |
+| 25d Put Wing (Spread / OI) | 51.43% / 74.0 |
+| Risk Note |  | convexity_gate: OI 8 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-09 (days: -12, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-09 (days: -13, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

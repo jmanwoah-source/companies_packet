@@ -3,15 +3,15 @@ ticker: SMCI
 name: "Super Micro Computer, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -82.04
-quant_composite_score: 8.98
+net_score: -77.93
+quant_composite_score: 11.04
 market_cap: 17179465184.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
-short_wing_warning: "OK"
+liquidity_tier: "NORMAL"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
@@ -30,9 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/tight
+- liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: da9b99e6fca2f58988497cdecd8ae82e33265174e7553802192be8c9155ed1a5
+wiki_state_hash: 981c01a64427a9970ebf2fedb106aef118dcf5ea4c6aeabad7d364650e45b761
 ---
 
 # Super Micro Computer, Inc. (SMCI)
@@ -43,27 +43,27 @@ wiki_state_hash: da9b99e6fca2f58988497cdecd8ae82e33265174e7553802192be8c9155ed1a
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -82.04 / 8.98 |
+| Net Score / Quant Composite | -77.93 / 11.04 |
 | Market Cap | $17.18B (Sweet Spot $2B-$80B: Yes) |
 | Price | 26.06 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.105 / 1.090 |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.203 / 1.090 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7578 / 0.9934 / 0.763 |
-| Primary 0.45d Spread / OI / DTE | 4.47% / 4914 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0669 / -0.0107 |
-| 25d Call Wing (Spread / OI) | 5.41% / 3406.0 |
-| 25d Put Wing (Spread / OI) | 11.32% / 2692.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7865 / 0.9194 / 0.855 |
+| Primary 0.45d Spread / OI / DTE | 9.09% / 1089 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0217 / -0.0997 |
+| 25d Call Wing (Spread / OI) | 40.00% / 2071.0 |
+| 25d Put Wing (Spread / OI) | 31.29% / 2713.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: DTCR (2.17%)
 
 ## Adversarial Red Team

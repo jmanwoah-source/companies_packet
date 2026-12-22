@@ -3,14 +3,14 @@ ticker: ALM
 name: "Almonty Industries Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 49.44
-quant_composite_score: 74.72
+net_score: 44.62
+quant_composite_score: 72.31
 market_cap: 2241561800.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -30,10 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/normal
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 5af46d64ac2fe79fd068fe886c561aabcc25d34fe3eb4b6c5d144de6dbae87c0
+wiki_state_hash: b197f2fb2df64f078bfad47f1082127f25b03311393c875594afc4f9ed4d7809
 ---
 
 # Almonty Industries Inc. (ALM)
@@ -44,23 +44,23 @@ wiki_state_hash: 5af46d64ac2fe79fd068fe886c561aabcc25d34fe3eb4b6c5d144de6dbae87c
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 49.44 / 74.72 |
+| Net Score / Quant Composite | 44.62 / 72.31 |
 | Market Cap | $2.24B (Sweet Spot $2B-$80B: Yes) |
 | Price | 7.90 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.787 / 0.327 |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.692 / 0.284 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8630 / 1.0776 / 0.801 |
-| Primary 0.45d Spread / OI / DTE | 11.11% / 156 / 60 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 133.33% / 55.0 |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.8691 / 0.8801 / 0.988 |
+| Primary 0.45d Spread / OI / DTE | 16.22% / 174 / 59 |
+| 25d Skew Norm / 5d Delta | -0.0854 / N/A |
+| 25d Call Wing (Spread / OI) | 60.00% / 65.0 |
+| 25d Put Wing (Spread / OI) | 14.29% / 283.0 |
 
 ## Catalyst & Constituent ETFs
 

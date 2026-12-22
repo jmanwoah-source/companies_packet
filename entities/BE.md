@@ -32,7 +32,7 @@ tags:
 - liquidity/tight
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 4f31bab28ff4afd0970e662c66c4162db7e290c9f9cfe81b44e607022125cf1f
+wiki_state_hash: d8f47aa0ca90468cf2f52069f99ea236d6cb039991c9aa5fd8934793cbe139ca
 ---
 
 # Bloom Energy Corporation (BE)
@@ -55,15 +55,15 @@ wiki_state_hash: 4f31bab28ff4afd0970e662c66c4162db7e290c9f9cfe81b44e607022125cf1
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7754 / 1.4254 / 0.544 |
-| Primary 0.45d Spread / OI / DTE | 5.15% / 1659 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0448 / -0.0438 |
-| 25d Call Wing (Spread / OI) | 7.74% / 3523.0 |
-| 25d Put Wing (Spread / OI) | 2.01% / 2843.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8114 / 1.2659 / 0.641 |
+| Primary 0.45d Spread / OI / DTE | 2.94% / 1647 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0420 / -0.0579 |
+| 25d Call Wing (Spread / OI) | 3.95% / 3527.0 |
+| 25d Put Wing (Spread / OI) | 6.53% / 1019.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

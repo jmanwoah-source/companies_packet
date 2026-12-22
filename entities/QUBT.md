@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/sympathy_lag
-wiki_state_hash: d8bcdef397f51117b14910ec460b7eb9d32a82c193b9b39a00b0f20075278fb0
+wiki_state_hash: 77bffe8d5a8f36b5fc742305c49549762d089c7fc24840dc6f67f2e3270c6480
 ---
 
 # Quantum Computing, Inc. (QUBT)
@@ -54,12 +54,12 @@ wiki_state_hash: d8bcdef397f51117b14910ec460b7eb9d32a82c193b9b39a00b0f20075278fb
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8473 / 1.0595 / 0.800 |
-| Primary 0.45d Spread / OI / DTE | 27.45% / 36 / 60 |
-| 25d Skew Norm / 5d Delta | -0.0588 / -0.2333 |
-| 25d Call Wing (Spread / OI) | 102.22% / 385.0 |
-| 25d Put Wing (Spread / OI) | 121.74% / 312.0 |
-| Risk Note |  | convexity_gate: spread 27.5%; OI 36 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.8362 / 0.9762 / 0.857 |
+| Primary 0.45d Spread / OI / DTE | 77.61% / 134 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0249 / -0.1496 |
+| 25d Call Wing (Spread / OI) | 66.67% / 493.0 |
+| 25d Put Wing (Spread / OI) | 102.56% / 502.0 |
+| Risk Note |  | convexity_gate: spread 77.6% |
 
 ## Catalyst & Constituent ETFs
 

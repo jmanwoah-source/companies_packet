@@ -3,14 +3,14 @@ ticker: AAOI
 name: "Applied Optoelectronics, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 37.74
-quant_composite_score: 68.87
+net_score: 43.66
+quant_composite_score: 71.83
 market_cap: 3213311312.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -29,9 +29,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/normal
+- liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 4f49e11f28b112ee91c33e12f4dcbd1977f1bdd4859b2d9765b88f5daf893bf9
+wiki_state_hash: 588b1526b449521cca71541e6f501d76b2667816fbf5d9b4adeb89d75410ae4b
 ---
 
 # Applied Optoelectronics, Inc. (AAOI)
@@ -42,23 +42,23 @@ wiki_state_hash: 4f49e11f28b112ee91c33e12f4dcbd1977f1bdd4859b2d9765b88f5daf893bf
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 37.74 / 68.87 |
+| Net Score / Quant Composite | 43.66 / 71.83 |
 | Market Cap | $3.21B (Sweet Spot $2B-$80B: Yes) |
 | Price | 35.40 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.781 / 0.443 |
+| Liquidity Tier / Short Wing | THIN_RISK / OK |
+| Bull / Bear Edge | 0.781 / 0.383 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9647 / 1.2884 / 0.749 |
-| Primary 0.45d Spread / OI / DTE | 8.70% / 386 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0464 / 0.0449 |
-| 25d Call Wing (Spread / OI) | 16.39% / 653.0 |
-| 25d Put Wing (Spread / OI) | 15.38% / 2670.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.9958 / 1.1151 / 0.893 |
+| Primary 0.45d Spread / OI / DTE | 18.18% / 119 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0491 / 0.0025 |
+| 25d Call Wing (Spread / OI) | 9.23% / 630.0 |
+| 25d Put Wing (Spread / OI) | 9.76% / 1117.0 |
 
 ## Catalyst & Constituent ETFs
 

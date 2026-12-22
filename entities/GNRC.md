@@ -32,7 +32,7 @@ tags:
 - gate/approved
 - liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: be208fee90012f965e02c3df21ffb9681631649040dbb7a28ddfe7237714e31c
+wiki_state_hash: 1fb59911feb6171ad06e70ec0dc24070d54289b57f70fdbecf4e960f1afaa19d
 ---
 
 # Generac Holdings Inc. (GNRC)
@@ -55,15 +55,15 @@ wiki_state_hash: be208fee90012f965e02c3df21ffb9681631649040dbb7a28ddfe7237714e31
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5793 / 0.6912 / 0.838 |
-| Primary 0.45d Spread / OI / DTE | 12.79% / 289 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0601 / -0.0510 |
-| 25d Call Wing (Spread / OI) | 21.14% / 728.0 |
-| 25d Put Wing (Spread / OI) | 18.99% / 301.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.5732 / 0.6535 / 0.877 |
+| Primary 0.45d Spread / OI / DTE | 18.98% / 290 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0602 / -0.0812 |
+| 25d Call Wing (Spread / OI) | 34.92% / 62.0 |
+| 25d Put Wing (Spread / OI) | 15.38% / 149.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.06%)
 
 <!-- STAGE5_START -->

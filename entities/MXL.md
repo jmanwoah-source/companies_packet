@@ -3,11 +3,11 @@ ticker: MXL
 name: "MaxLinear, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 2.61
-quant_composite_score: 51.31
+net_score: -12.84
+quant_composite_score: 43.58
 market_cap: 4853940000.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "THIN_RISK"
@@ -29,13 +29,13 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
+- gate/note_convexity
 - liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: ee0d342fe2513f259c26f0291b549f2fb8da542117117cd54332b77bbcdee6eb
+wiki_state_hash: 7a309e580bc4a6f0bac2635539b65f763e0c52275e95a5c12441dd7fab73b1b5
 ---
 
 # MaxLinear, Inc. (MXL)
@@ -46,27 +46,28 @@ wiki_state_hash: ee0d342fe2513f259c26f0291b549f2fb8da542117117cd54332b77bbcdee6e
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 2.61 / 51.31 |
+| Net Score / Quant Composite | -12.84 / 43.58 |
 | Market Cap | $4.85B (Sweet Spot $2B-$80B: Yes) |
 | Price | 53.34 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.605 / 0.582 |
+| Bull / Bear Edge | 0.486 / 0.596 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9885 / 1.4690 / 0.673 |
-| Primary 0.45d Spread / OI / DTE | 18.49% / 101 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0106 / -0.1052 |
-| 25d Call Wing (Spread / OI) | 31.78% / 4.0 |
-| 25d Put Wing (Spread / OI) | 37.97% / 0.0 |
+| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9568 / 1.3531 / 0.707 |
+| Primary 0.45d Spread / OI / DTE | 17.48% / 15 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1099 / -0.0054 |
+| 25d Call Wing (Spread / OI) | 38.96% / 13.0 |
+| 25d Put Wing (Spread / OI) | 16.22% / 159.0 |
+| Risk Note |  | convexity_gate: OI 15 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.13%)
 
 <!-- STAGE5_START -->

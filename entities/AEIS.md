@@ -3,14 +3,14 @@ ticker: AEIS
 name: "Advanced Energy Industries, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -19.93
-quant_composite_score: 40.03
+net_score: -13.02
+quant_composite_score: 43.49
 market_cap: 9402752050.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -29,10 +29,9 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: ba2bf899412e384a6654dbaa9dead1fb3585bed2d49e999c0816572d0eb1fe46
+wiki_state_hash: 1efcbb74a4f639d23cdfe388c19fa23b652660a499c4fab5e934d4e7b98466ad
 ---
 
 # Advanced Energy Industries, Inc. (AEIS)
@@ -43,28 +42,28 @@ wiki_state_hash: ba2bf899412e384a6654dbaa9dead1fb3585bed2d49e999c0816572d0eb1fe4
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -19.93 / 40.03 |
+| Net Score / Quant Composite | -13.02 / 43.49 |
 | Market Cap | $9.40B (Sweet Spot $2B-$80B: Yes) |
 | Price | 232.27 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.517 / 0.689 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.517 / 0.629 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6165 / 0.8626 / 0.715 |
-| Primary 0.45d Spread / OI / DTE | 17.07% / 0 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0955 / 0.0560 |
-| 25d Call Wing (Spread / OI) | 25.15% / 0.0 |
-| 25d Put Wing (Spread / OI) | 16.43% / 0.0 |
-| Risk Note |  | convexity_gate: OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6357 / 0.7512 / 0.846 |
+| Primary 0.45d Spread / OI / DTE | 21.66% / 3 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0882 / -0.0078 |
+| 25d Call Wing (Spread / OI) | 32.26% / 0.0 |
+| 25d Put Wing (Spread / OI) | 21.54% / 0.0 |
+| Risk Note |  | convexity_gate: spread 21.7%; OI 3 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.04%)
 
 ## Adversarial Red Team

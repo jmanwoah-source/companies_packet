@@ -3,14 +3,14 @@ ticker: AMT
 name: "American Tower Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -22.43
-quant_composite_score: 38.79
+net_score: -28.21
+quant_composite_score: 35.9
 market_cap: 91945850640.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -28,12 +28,13 @@ tags:
 - etf/dtcr
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/tight
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 81d398b2d248d12c1f741a2116687874c941bb3d7aa9b20268e94359a0d21765
+wiki_state_hash: caa016e8b06534cd402618128b702ab1ef9c7f41090cb78d6bcea92def2a179c
 ---
 
 # American Tower Corporation (AMT)
@@ -44,24 +45,23 @@ wiki_state_hash: 81d398b2d248d12c1f741a2116687874c941bb3d7aa9b20268e94359a0d2176
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -22.43 / 38.79 |
+| Net Score / Quant Composite | -28.21 / 35.90 |
 | Market Cap | $91.95B (Sweet Spot $2B-$80B: No) |
 | Price | 198.26 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.395 / 0.589 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.395 / 0.642 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.2500 / 0.2260 / 1.106 |
-| Primary 0.45d Spread / OI / DTE | 33.77% / 377 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1164 / 0.0065 |
-| 25d Call Wing (Spread / OI) | 16.39% / 651.0 |
-| 25d Put Wing (Spread / OI) | 30.30% / 17.0 |
-| Risk Note |  | convexity_gate: spread 33.8% |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.2265 / 0.2213 / 1.024 |
+| Primary 0.45d Spread / OI / DTE | 6.54% / 419 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1413 / 0.0314 |
+| 25d Call Wing (Spread / OI) | 28.57% / 762.0 |
+| 25d Put Wing (Spread / OI) | 25.35% / 12.0 |
 
 ## Catalyst & Constituent ETFs
 

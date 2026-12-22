@@ -3,8 +3,8 @@ ticker: ACLS
 name: "Axcelis Technologies, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -54.2
-quant_composite_score: 22.9
+net_score: -44.98
+quant_composite_score: 27.51
 market_cap: 3273672200.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 194f3be598032d4811370797360ad6cecaa69249a72c96874c129f6f535f30d1
+wiki_state_hash: 83979164073a7e0ff01ab2f0e8d715197e34802e177911e2c5ef91ea0e4e2ca8
 ---
 
 # Axcelis Technologies, Inc. (ACLS)
@@ -41,28 +41,28 @@ wiki_state_hash: 194f3be598032d4811370797360ad6cecaa69249a72c96874c129f6f535f30d
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -54.20 / 22.90 |
+| Net Score / Quant Composite | -44.98 / 27.51 |
 | Market Cap | $3.27B (Sweet Spot $2B-$80B: Yes) |
 | Price | 106.00 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.350 / 0.866 |
+| Bull / Bear Edge | 0.410 / 0.821 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6109 / 0.8496 / 0.719 |
-| Primary 0.45d Spread / OI / DTE | 28.90% / 3 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0912 / 0.0305 |
-| 25d Call Wing (Spread / OI) | 95.38% / 0.0 |
-| 25d Put Wing (Spread / OI) | 62.07% / 0.0 |
-| Risk Note |  | convexity_gate: spread 28.9%; OI 3 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6500 / 0.7562 / 0.860 |
+| Primary 0.45d Spread / OI / DTE | 41.13% / 0 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0072 / -0.0379 |
+| 25d Call Wing (Spread / OI) | 75.00% / 3.0 |
+| 25d Put Wing (Spread / OI) | 92.13% / 0.0 |
+| Risk Note |  | convexity_gate: spread 41.1%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 57, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

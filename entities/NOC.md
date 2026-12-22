@@ -3,12 +3,12 @@ ticker: NOC
 name: "Northrop Grumman Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 53.11
-quant_composite_score: 76.56
+net_score: 69.46
+quant_composite_score: 84.73
 market_cap: 79651022880.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "RICH_VOL"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -32,7 +32,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 8fea422842632f04392bca55aad37c2bb60247146a711a0b007ac1df8432c0cc
+wiki_state_hash: 664965c7d377118c65976457175ec4cc3f966873f15bd9111f95ec9853432910
 ---
 
 # Northrop Grumman Corporation (NOC)
@@ -43,28 +43,28 @@ wiki_state_hash: 8fea422842632f04392bca55aad37c2bb60247146a711a0b007ac1df8432c0c
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 53.11 / 76.56 |
+| Net Score / Quant Composite | 69.46 / 84.73 |
 | Market Cap | $79.65B (Sweet Spot $2B-$80B: Yes) |
 | Price | 560.67 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.608 / 0.105 |
+| Bull / Bear Edge | 0.860 / 0.131 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.3073 / 0.2616 / 1.175 |
-| Primary 0.45d Spread / OI / DTE | 23.66% / 18 / 60 |
-| 25d Skew Norm / 5d Delta | -0.0212 / -0.2987 |
-| 25d Call Wing (Spread / OI) | 40.86% / 24.0 |
-| 25d Put Wing (Spread / OI) | 78.61% / 11.0 |
-| Risk Note |  | convexity_gate: spread 23.7%; OI 18 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.2860 / 0.2556 / 1.119 |
+| Primary 0.45d Spread / OI / DTE | 30.14% / 18 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0535 / 0.0084 |
+| 25d Call Wing (Spread / OI) | 60.67% / 85.0 |
+| 25d Put Wing (Spread / OI) | 67.89% / 10.0 |
+| Risk Note |  | convexity_gate: spread 30.1%; OI 18 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 36, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-26 (days: 35, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: SHLD (7.38%), QTUM (1.35%)
 
 <!-- STAGE5_START -->

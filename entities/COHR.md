@@ -3,14 +3,14 @@ ticker: COHR
 name: "Coherent, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -34.21
-quant_composite_score: 32.89
+net_score: -38.62
+quant_composite_score: 30.69
 market_cap: 57775855964.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
@@ -31,10 +31,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/normal
+- liquidity/tight
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 5536696462022eb20f834e3ccc85a3325160aca1b3d2589268ed12954dff313e
+wiki_state_hash: eeffa59ad137ecbd6b45e63f83928e36bf880a0f1c204e065d7cad06fe273e0e
 ---
 
 # Coherent, Inc. (COHR)
@@ -45,27 +45,27 @@ wiki_state_hash: 5536696462022eb20f834e3ccc85a3325160aca1b3d2589268ed12954dff313
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -34.21 / 32.89 |
+| Net Score / Quant Composite | -38.62 / 30.69 |
 | Market Cap | $57.78B (Sweet Spot $2B-$80B: Yes) |
 | Price | 293.34 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.478 / 0.781 |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.435 / 0.781 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7726 / 1.1969 / 0.645 |
-| Primary 0.45d Spread / OI / DTE | 11.41% / 640 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0444 / -0.0368 |
-| 25d Call Wing (Spread / OI) | 16.89% / 298.0 |
-| 25d Put Wing (Spread / OI) | 11.15% / 283.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8065 / 1.0677 / 0.755 |
+| Primary 0.45d Spread / OI / DTE | 3.70% / 685 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0672 / -0.0702 |
+| 25d Call Wing (Spread / OI) | 8.51% / 158.0 |
+| 25d Put Wing (Spread / OI) | 6.85% / 548.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.43%), QTUM (1.08%)
 
 <!-- STAGE5_START -->

@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/filing_risk
-wiki_state_hash: 45be998a45f16ba3901d9f8dec056c4a3c3c6d1806455f54110e4ab59a7e45e8
+wiki_state_hash: 1f75c5f01f199b28785b92be3f97976852d6cdbbd329e4ab12219af1ad9e6e8c
 ---
 
 # Samsara Inc. (IOT)
@@ -54,16 +54,16 @@ wiki_state_hash: 45be998a45f16ba3901d9f8dec056c4a3c3c6d1806455f54110e4ab59a7e45e
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4834 / 0.3873 / 1.248 |
-| Primary 0.45d Spread / OI / DTE | 56.31% / 580 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1111 / 0.1146 |
-| 25d Call Wing (Spread / OI) | 64.00% / 1721.0 |
-| 25d Put Wing (Spread / OI) | 42.62% / 84.0 |
-| Risk Note |  | convexity_gate: spread 56.3% |
+| IV 45d / RV 20d / Vol Ratio | 0.4839 / 0.3778 / 1.281 |
+| Primary 0.45d Spread / OI / DTE | 27.52% / 590 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1461 / 0.0303 |
+| 25d Call Wing (Spread / OI) | 43.90% / 2403.0 |
+| 25d Put Wing (Spread / OI) | 47.62% / 75.0 |
+| Risk Note |  | convexity_gate: spread 27.5% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-03 (days: -18, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-03 (days: -19, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.60%)
 
 <!-- STAGE5_START -->

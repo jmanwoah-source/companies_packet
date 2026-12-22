@@ -3,14 +3,14 @@ ticker: PL
 name: "Planet Labs PBC"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -27.21
-quant_composite_score: 36.39
+net_score: -40.06
+quant_composite_score: 29.97
 market_cap: 4545960300.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -30,10 +30,9 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/tight
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: b472949e89020bc90ac59e504e969ba1643d3c65f0f87058618501652ea104f1
+wiki_state_hash: 72359cb26028e75ac195635fcfdcf5e1e4ac4c0fbbf0ea4326cb01c104ec1358
 ---
 
 # Planet Labs PBC (PL)
@@ -44,27 +43,28 @@ wiki_state_hash: b472949e89020bc90ac59e504e969ba1643d3c65f0f87058618501652ea104f
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -27.21 / 36.39 |
+| Net Score / Quant Composite | -40.06 / 29.97 |
 | Market Cap | $4.55B (Sweet Spot $2B-$80B: Yes) |
 | Price | 13.23 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.578 / 0.815 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.401 / 0.761 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7089 / 0.8064 / 0.879 |
-| Primary 0.45d Spread / OI / DTE | 7.69% / 347 / 60 |
-| 25d Skew Norm / 5d Delta | -0.0220 / -0.0290 |
-| 25d Call Wing (Spread / OI) | 95.65% / 192.0 |
-| 25d Put Wing (Spread / OI) | 76.92% / 214.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.7269 / 0.7290 / 0.997 |
+| Primary 0.45d Spread / OI / DTE | 46.81% / 643 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0634 / 0.0214 |
+| 25d Call Wing (Spread / OI) | 66.67% / 216.0 |
+| 25d Put Wing (Spread / OI) | 46.15% / 362.0 |
+| Risk Note |  | convexity_gate: spread 46.8% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: -11, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-10 (days: -12, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: JEDI (3.22%), SHLD (0.61%)
 
 <!-- STAGE5_START -->

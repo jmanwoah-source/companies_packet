@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 85eaf34b47eb0595bd7112a942ddffc1b849802571d599f0e90516ea0c275c0e
+wiki_state_hash: e34b564d5f6a11f0b183777f2301c08a380252b4614caec442f0483940c39313
 ---
 
 # ESCO Technologies Inc. (ESE)
@@ -55,16 +55,16 @@ wiki_state_hash: 85eaf34b47eb0595bd7112a942ddffc1b849802571d599f0e90516ea0c275c0
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3553 / 0.4475 / 0.794 |
-| Primary 0.45d Spread / OI / DTE | 41.38% / 2 / 60 |
-| 25d Skew Norm / 5d Delta | -0.0099 / -0.1689 |
-| 25d Call Wing (Spread / OI) | 93.33% / 0.0 |
-| 25d Put Wing (Spread / OI) | 80.77% / 0.0 |
-| Risk Note |  | convexity_gate: spread 41.4%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3450 / 0.3908 / 0.883 |
+| Primary 0.45d Spread / OI / DTE | 29.33% / 0 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0362 / -0.1228 |
+| 25d Call Wing (Spread / OI) | 62.63% / 0.0 |
+| 25d Put Wing (Spread / OI) | 59.83% / 0.0 |
+| Risk Note |  | convexity_gate: spread 29.3%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.03%)
 
 <!-- STAGE5_START -->

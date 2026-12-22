@@ -3,8 +3,8 @@ ticker: CIEN
 name: "Ciena Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -26.72
-quant_composite_score: 36.64
+net_score: -4.43
+quant_composite_score: 47.79
 market_cap: 41577021007.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -34,7 +34,7 @@ tags:
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 2f3c359e4eab3c389527ebd88e7020385d199fda9d853f42b564ae5e3114f393
+wiki_state_hash: 9e521251bca2e61e8a2d776d475b7583460eef6872b1da6777da65b8f2dd6d3f
 ---
 
 # Ciena Corporation (CIEN)
@@ -45,27 +45,27 @@ wiki_state_hash: 2f3c359e4eab3c389527ebd88e7020385d199fda9d853f42b564ae5e3114f39
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -26.72 / 36.64 |
+| Net Score / Quant Composite | -4.43 / 47.79 |
 | Market Cap | $41.58B (Sweet Spot $2B-$80B: Yes) |
 | Price | 293.31 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.494 / 0.727 |
+| Bull / Bear Edge | 0.581 / 0.619 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6492 / 1.1181 / 0.581 |
-| Primary 0.45d Spread / OI / DTE | 15.01% / 169 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1614 / 0.0637 |
-| 25d Call Wing (Spread / OI) | 48.42% / 259.0 |
-| 25d Put Wing (Spread / OI) | 15.24% / 129.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6582 / 1.0260 / 0.641 |
+| Primary 0.45d Spread / OI / DTE | 15.47% / 169 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0606 / -0.0964 |
+| 25d Call Wing (Spread / OI) | 34.34% / 84.0 |
+| 25d Put Wing (Spread / OI) | 14.38% / 144.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: -11, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-10 (days: -12, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

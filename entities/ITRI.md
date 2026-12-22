@@ -3,8 +3,8 @@ ticker: ITRI
 name: "Itron, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -13.02
-quant_composite_score: 43.49
+net_score: -24.08
+quant_composite_score: 37.96
 market_cap: 4464111512.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 4d7733f043feab066cab13f95e8580a5a79a0ae5cdc14aeb46891ed1cae3a00e
+wiki_state_hash: 2d9d9f6f81a59241d2d215ee4e359a31a983c3556af36bc023f7d7206fd4f4e4
 ---
 
 # Itron, Inc. (ITRI)
@@ -42,28 +42,28 @@ wiki_state_hash: 4d7733f043feab066cab13f95e8580a5a79a0ae5cdc14aeb46891ed1cae3a00
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -13.02 / 43.49 |
+| Net Score / Quant Composite | -24.08 / 37.96 |
 | Market Cap | $4.46B (Sweet Spot $2B-$80B: Yes) |
 | Price | 101.78 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.458 / 0.569 |
+| Bull / Bear Edge | 0.412 / 0.621 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3505 / 0.3393 / 1.033 |
-| Primary 0.45d Spread / OI / DTE | 91.33% / 2 / 60 |
-| 25d Skew Norm / 5d Delta | 0.1267 / -0.1316 |
-| 25d Call Wing (Spread / OI) | 167.57% / 22.0 |
-| 25d Put Wing (Spread / OI) | 134.88% / 30.0 |
-| Risk Note |  | convexity_gate: spread 91.3%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3614 / 0.3405 / 1.062 |
+| Primary 0.45d Spread / OI / DTE | 64.35% / 257 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0988 / 0.6573 |
+| 25d Call Wing (Spread / OI) | 142.86% / 33.0 |
+| 25d Put Wing (Spread / OI) | 102.22% / 30.0 |
+| Risk Note |  | convexity_gate: spread 64.3% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 57, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.47%)
 
 <!-- STAGE5_START -->

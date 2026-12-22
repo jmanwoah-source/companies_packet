@@ -3,8 +3,8 @@ ticker: TRMB
 name: "Trimble Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -56.44
-quant_composite_score: 21.78
+net_score: -52.08
+quant_composite_score: 23.96
 market_cap: 12927012826.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -32,7 +32,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: d624d064ed10d72e5a63e57410a16ac9795495a7e7bf77f0901f1d0846964ccd
+wiki_state_hash: 9ed4ef30faedd787414c44fa6cf65214795becfc647ade0e0ddf624ae9b90bd3
 ---
 
 # Trimble Inc. (TRMB)
@@ -43,28 +43,28 @@ wiki_state_hash: d624d064ed10d72e5a63e57410a16ac9795495a7e7bf77f0901f1d0846964cc
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -56.44 / 21.78 |
+| Net Score / Quant Composite | -52.08 / 23.96 |
 | Market Cap | $12.93B (Sweet Spot $2B-$80B: Yes) |
 | Price | 56.39 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.278 / 0.821 |
+| Bull / Bear Edge | 0.278 / 0.768 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3727 / 0.4027 / 0.926 |
-| Primary 0.45d Spread / OI / DTE | 137.35% / 979 / 60 |
-| 25d Skew Norm / 5d Delta | -0.0121 / 0.1041 |
-| 25d Call Wing (Spread / OI) | 110.00% / 21.0 |
-| 25d Put Wing (Spread / OI) | 117.95% / 543.0 |
-| Risk Note |  | convexity_gate: spread 137.3% |
+| IV 45d / RV 20d / Vol Ratio | 0.3565 / 0.3868 / 0.922 |
+| Primary 0.45d Spread / OI / DTE | 34.15% / 981 / 59 |
+| 25d Skew Norm / 5d Delta | -0.0614 / N/A |
+| 25d Call Wing (Spread / OI) | 120.00% / 21.0 |
+| 25d Put Wing (Spread / OI) | 52.63% / 542.0 |
+| Risk Note |  | convexity_gate: spread 34.1% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 50, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 49, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.33%), GRID (0.06%)
 
 <!-- STAGE5_START -->

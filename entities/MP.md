@@ -3,14 +3,14 @@ ticker: MP
 name: "MP Materials Corp."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -43.89
-quant_composite_score: 28.06
+net_score: -52.67
+quant_composite_score: 23.67
 market_cap: 6258988637.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
@@ -30,11 +30,11 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/normal
+- liquidity/tight
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/retail_crowded
-wiki_state_hash: 8f2b5ad101d93a7601827d85efe035b2ad6a26702e21278e36c2931d1d30c01b
+wiki_state_hash: 959a694589ef9309afa3bb42b2211e5f8762ea45984364e37221b73e26758f99
 ---
 
 # MP Materials Corp. (MP)
@@ -45,23 +45,23 @@ wiki_state_hash: 8f2b5ad101d93a7601827d85efe035b2ad6a26702e21278e36c2931d1d30c01
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -43.89 / 28.06 |
+| Net Score / Quant Composite | -52.67 / 23.67 |
 | Market Cap | $6.26B (Sweet Spot $2B-$80B: Yes) |
 | Price | 35.11 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.344 / 0.744 |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.298 / 0.796 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.6576 / 0.6935 / 0.948 |
-| Primary 0.45d Spread / OI / DTE | 9.77% / 498 / 60 |
-| 25d Skew Norm / 5d Delta | -0.0265 / -0.0440 |
-| 25d Call Wing (Spread / OI) | 44.90% / 103.0 |
-| 25d Put Wing (Spread / OI) | 31.22% / 130.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7126 / 0.6384 / 1.116 |
+| Primary 0.45d Spread / OI / DTE | 7.87% / 185 / 59 |
+| 25d Skew Norm / 5d Delta | 0.0051 / 0.0321 |
+| 25d Call Wing (Spread / OI) | 6.65% / 128.0 |
+| 25d Put Wing (Spread / OI) | 25.00% / 198.0 |
 
 ## Catalyst & Constituent ETFs
 

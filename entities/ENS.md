@@ -3,8 +3,8 @@ ticker: ENS
 name: "EnerSys"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 80.47
-quant_composite_score: 90.23
+net_score: 76.04
+quant_composite_score: 88.02
 market_cap: 4809190557.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -34,7 +34,7 @@ tags:
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 3dc54de83953f09904c60b273a3ba68e288f6fb21da666589cdb2f3a13a35666
+wiki_state_hash: ea5674358a6ce4a7d1d03b1dd9457179b351109eed7b7166d4c249a891376ec5
 ---
 
 # EnerSys (ENS)
@@ -45,28 +45,28 @@ wiki_state_hash: 3dc54de83953f09904c60b273a3ba68e288f6fb21da666589cdb2f3a13a3566
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 80.47 / 90.23 |
+| Net Score / Quant Composite | 76.04 / 88.02 |
 | Market Cap | $4.81B (Sweet Spot $2B-$80B: Yes) |
 | Price | 135.14 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.945 / 0.000 |
+| Bull / Bear Edge | 0.900 / 0.052 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.4853 / 0.5114 / 0.949 |
-| Primary 0.45d Spread / OI / DTE | 25.17% / 0 / 60 |
-| 25d Skew Norm / 5d Delta | 0.0579 / -0.0849 |
-| 25d Call Wing (Spread / OI) | 53.79% / 0.0 |
-| 25d Put Wing (Spread / OI) | 63.47% / 0.0 |
-| Risk Note |  | convexity_gate: spread 25.2%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4782 / 0.4515 / 1.059 |
+| Primary 0.45d Spread / OI / DTE | 21.12% / 6 / 59 |
+| 25d Skew Norm / 5d Delta | 0.1202 / 0.0342 |
+| 25d Call Wing (Spread / OI) | 59.46% / 0.0 |
+| 25d Put Wing (Spread / OI) | 44.00% / 0.0 |
+| Risk Note |  | convexity_gate: spread 21.1%; OI 6 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.02%)
 
 ## Adversarial Red Team
