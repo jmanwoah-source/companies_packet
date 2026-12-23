@@ -3,26 +3,26 @@ ticker: COHR
 name: "Coherent, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -38.62
-quant_composite_score: 30.69
+net_score: -43.89
+quant_composite_score: 28.05
 market_cap: 57775855964.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
-short_wing_warning: "OK"
+liquidity_tier: "NORMAL"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -40.09
-s5_sv_pct: 48.29
+s5_d30: -19.8
+s5_sv_pct: 43.56
 s5_dtc: 1.18
-s5_pc_vol: 0.67
-s5_em_5d_pct: 11.13
-s5_div: -0.214
+s5_pc_vol: 0.85
+s5_em_5d_pct: 10.17
+s5_div: 0.019
 s5_wc_mat: 0.0
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/physical_ai_robotics
 - etf/qtum
@@ -31,10 +31,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/tight
+- liquidity/normal
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: eeffa59ad137ecbd6b45e63f83928e36bf880a0f1c204e065d7cad06fe273e0e
+wiki_state_hash: ff8e7fc3f3b5e59e056496f676acb3598cbf50ba20ca8f8e7ee1520e6a0f56e5
 ---
 
 # Coherent, Inc. (COHR)
@@ -45,41 +45,41 @@ wiki_state_hash: eeffa59ad137ecbd6b45e63f83928e36bf880a0f1c204e065d7cad06fe273e0
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -38.62 / 30.69 |
+| Net Score / Quant Composite | -43.89 / 28.05 |
 | Market Cap | $57.78B (Sweet Spot $2B-$80B: Yes) |
 | Price | 293.34 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.435 / 0.781 |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.381 / 0.781 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8065 / 1.0677 / 0.755 |
-| Primary 0.45d Spread / OI / DTE | 3.70% / 685 / 59 |
-| 25d Skew Norm / 5d Delta | 0.0672 / -0.0702 |
-| 25d Call Wing (Spread / OI) | 8.51% / 158.0 |
-| 25d Put Wing (Spread / OI) | 6.85% / 548.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7711 / 1.1029 / 0.699 |
+| Primary 0.45d Spread / OI / DTE | 8.18% / 190 / 58 |
+| 25d Skew Norm / 5d Delta | 0.0899 / 0.0063 |
+| 25d Call Wing (Spread / OI) | 29.79% / 105.0 |
+| 25d Put Wing (Spread / OI) | 4.35% / 492.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.43%), QTUM (1.08%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
+## Stage 5: Live Signal Telemetry (2026-12-23)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[AAOI]], [[LITE]], [[VIAV]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -40.09 | 48.29% | 1.18 | 0.67 | 11.13% | -0.2141 | 0.0 |
+| -19.8 | 43.56% | 1.18 | 0.8504 | 10.17% | 0.0195 | 0.0 |
 - **Sympathy Lag Alert:** Trailing surging peer(s): [[LITE]]
 
 ### PRO Anomalies
-- **[medium] `analyst_called_it`:** COHR rose 20.1% over the 5 sessions to Dec 17. B.Riley Financial raised its price target to $297 on Oct 15, 56 days before the move began. Of the 6 firms that published a price target on COHR in the 90 days before the move, 4 had revised upward, 0 had revised downward and 2 left targets unchanged.
-- **[medium] `analyst_target_divergence`:** Analyst mean target $368.96 was 28% above COHR's recorded price of $287.37 (26 analysts)
-- **[medium] `price_sentiment_divergence`:** COHR price up 11.0% with significantly lower volume (0 vs 7.57M average, 0.0x), weak move that may not be sustainable
+- **[medium] `mention_anomaly`:** COHR experiencing significant mention volume spike: 61 mentions (2.1σ above its recent baseline)
+- **[medium] `sentisense_score_3std_deviation`:** COHR SentiSense Score is significantly below, 3.8 standard deviations below baseline (current: -50.40, baseline: 17.18)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $368.96 was 48% above COHR's recorded price of $248.63 (26 analysts)
 <!-- STAGE5_END -->

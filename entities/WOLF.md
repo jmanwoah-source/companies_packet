@@ -2,38 +2,36 @@
 ticker: WOLF
 name: "Wolfspeed Inc."
 pillar: SEMI_SUBSYSTEMS
-tier: NEUTRAL
-net_score: -87.29
-quant_composite_score: 6.36
+tier: WATCHLIST
+net_score: -90.14
+quant_composite_score: 4.93
 market_cap: 1626209997.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 28.65
-s5_sv_pct: 52.94
+s5_action: "MONITOR"
+s5_d30: -25.24
+s5_sv_pct: 49.87
 s5_dtc: 10.6
-s5_pc_vol: 0.234
-s5_em_5d_pct: 14.57
-s5_div: -0.275
+s5_pc_vol: 0.536
+s5_em_5d_pct: 12.44
+s5_div: -0.009
 s5_wc_mat: 0.751
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
 - mcap/small
-- tier/neutral
-- gate/approved
-- liquidity/thin_risk
-- action/veto_squeeze
-- signal/squeeze_veto
+- tier/watchlist
+- gate/note_low_liq
 - signal/filing_risk
-wiki_state_hash: 1a05ba5f029b3d215d5c27f13a5a8df6b0c11c40dff91edcf8289bf31ad19ec8
+- signal/sympathy_lag
+wiki_state_hash: 4e117befdbec13fc050526235934fdb17a17f8fbe79ba1266ba35de4334fd185
 ---
 
 # Wolfspeed Inc. (WOLF)
@@ -43,53 +41,55 @@ wiki_state_hash: 1a05ba5f029b3d215d5c27f13a5a8df6b0c11c40dff91edcf8289bf31ad19ec
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -87.29 / 6.36 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -90.14 / 4.93 |
 | Market Cap | $1.63B (Sweet Spot $2B-$80B: No) |
 | Price | 30.35 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.110 / 1.253 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.030 / 1.288 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9741 / 1.5335 / 0.635 |
-| Primary 0.45d Spread / OI / DTE | 13.38% / 415 / 59 |
-| 25d Skew Norm / 5d Delta | 0.0122 / -0.0758 |
-| 25d Call Wing (Spread / OI) | 44.78% / 5.0 |
-| 25d Put Wing (Spread / OI) | 25.39% / 166.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9492 / 1.5559 / 0.610 |
+| Primary 0.45d Spread / OI / DTE | 32.26% / 441 / 58 |
+| 25d Skew Norm / 5d Delta | 0.0680 / 0.0790 |
+| 25d Call Wing (Spread / OI) | 46.48% / 6.0 |
+| 25d Put Wing (Spread / OI) | 32.76% / 205.0 |
+| Risk Note |  | convexity_gate: spread 32.3% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (1.05%)
 
 ## Adversarial Red Team
 
 | Field | Value |
 |---|---|
-| As-Of / Direction | 2026-12-09 / PUT |
+| As-Of / Direction | 2026-12-23 / PUT |
 | Triage / Kill Risk / Score Adj | CAUTION / 45% / -5.0 |
-| 10-K Corpus / Degraded | 14610 chars / No |
-| Primary Risk | Conditional $1.5B DoD loan and Ch11 emergence provide liquidity floor. AI/EV demand absorption cited. High short interest (113%) risks squeeze. |
-| Tribunal Summary | PUT thesis challenged by Ch11 restructuring completion and massive $1.5B government loan commitment. Management cites AI data center demand absorbing capacity. Short squeeze risk elevated (113% short vol). |
+| 10-K Corpus / Degraded | 15214 chars / No |
+| Primary Risk | No severe bear trap. $1.5B DoD loan and Chapter 11 emergence provide liquidity cushion. AltmanZ low but debt restructured. No fortress FCF yet. |
+| Tribunal Summary | PUT thesis supported by AltmanZ 0.51 and historical distress. However, $1.5B DoD commitment and recent Chapter 11 emergence create a MODERATE floor. Revenue beat ($155M) and AI/data center demand tailwinds mitigate immediate collapse risk. Watch for loan closing delays. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-23)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[NVTS]], [[ON]], [[STM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 28.65 | 52.94% | 10.6 | 0.2343 | 14.57% | -0.275 | 0.751 |
+| -25.24 | 49.87% | 10.6 | 0.5357 | 12.44% | -0.0095 | 0.751 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[NVTS]]
 
 ### PRO Anomalies
+- **[medium] `price_sentiment_divergence`:** WOLF price down 7.2% with lower than average volume (2.03M vs 3.21M average, 0.6x), weak move that may not be sustainable
 - **[high] `analyst_called_it`:** WOLF rose 60.0% over the 5 sessions to Dec 17. Christopher Rolland at Susquehanna raised its price target to $25 on Oct 21, 50 days before the move began. Of the 1 firm that published a price target on WOLF in the 90 days before the move, 1 had revised upward, 0 had revised downward and 0 left targets unchanged.
 - **[high] `mention_anomaly`:** WOLF experiencing extreme mention volume spike: 90 mentions (5.1σ above its recent baseline)
-- **[high] `volume_anomaly`:** WOLF SentiSense Score is far above its recent baseline: 67.1 (4.4σ)
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-05, mat=0.751)
 - [MODIFIED] Our business, financial condition, operating results and stock price can be materially and adversely affected by a number of factors, whether currently known or unknown, including but not limited to t

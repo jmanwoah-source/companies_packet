@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: c150b7f79ef9829e3c916f1594e18abd2ca122472bd39edd6da6a53be27b7432
+wiki_state_hash: 14413ce23a3181c038c02cc6611a5c38d765820d17ba8eb2b72ece5ed57ddcca
 ---
 
 # C3.ai, Inc. (AI)
@@ -44,16 +44,16 @@ wiki_state_hash: c150b7f79ef9829e3c916f1594e18abd2ca122472bd39edd6da6a53be27b743
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7929 / 1.6483 / 0.481 |
-| Primary 0.45d Spread / OI / DTE | 49.12% / 59 / 59 |
+| IV 45d / RV 20d / Vol Ratio | 0.6376 / 1.5902 / 0.401 |
+| Primary 0.45d Spread / OI / DTE | 36.36% / 594 / 58 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 49.1%; OI 59 < 100 |
+| Risk Note |  | convexity_gate: spread 36.4% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-02 (days: -20, tag: CLEAN_WINDOW)
+- Earnings: None scheduled in window
 - Constituent ETFs: JEDI (1.69%)
 
 <!-- STAGE5_START -->

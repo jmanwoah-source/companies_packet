@@ -14,23 +14,21 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 1.96
-s5_sv_pct: 52.59
+s5_action: "MONITOR"
+s5_d30: -1.46
+s5_sv_pct: 43.42
 s5_dtc: 5.18
-s5_pc_vol: 1.171
-s5_em_5d_pct: 17.46
-s5_div: -0.021
+s5_pc_vol: 0.276
+s5_em_5d_pct: 15.74
+s5_div: 0.28
 s5_wc_mat: 0.0
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/ai_infra
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
-wiki_state_hash: 101710c63dd5dec6fbb60acb1dd9f64cd2361f899b6b86a988fca43c4003878a
+wiki_state_hash: 6ae6cbde474f3b20247750965dccfc0ef1bbf61428982d2b1f8ccfc127b9765d
 ---
 
 # Quantum Corporation (QMCO)
@@ -53,16 +51,16 @@ wiki_state_hash: 101710c63dd5dec6fbb60acb1dd9f64cd2361f899b6b86a988fca43c4003878
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 1.2101 / 1.0072 / 1.201 |
-| Primary 0.45d Spread / OI / DTE | 109.68% / 0 / 59 |
-| 25d Skew Norm / 5d Delta | -0.2337 / -0.2767 |
-| 25d Call Wing (Spread / OI) | 193.33% / 0.0 |
-| 25d Put Wing (Spread / OI) | 162.50% / 1.0 |
-| Risk Note |  | convexity_gate: spread 109.7%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 1.0947 / 0.9144 / 1.197 |
+| Primary 0.45d Spread / OI / DTE | 111.11% / 0 / 58 |
+| 25d Skew Norm / 5d Delta | -0.1177 / -0.1900 |
+| 25d Call Wing (Spread / OI) | 192.98% / 0.0 |
+| 25d Put Wing (Spread / OI) | 124.05% / 1.0 |
+| Risk Note |  | convexity_gate: spread 111.1%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 56, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 55, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -76,18 +74,18 @@ wiki_state_hash: 101710c63dd5dec6fbb60acb1dd9f64cd2361f899b6b86a988fca43c4003878
 | Tribunal Summary | High mention anomaly (92 mentions) and analyst target divergence ($29.33 vs $13.96) suggest potential short squeeze or retail frenzy. However, fundamental distress (Z=-9.19) outweighs sentiment for 30-60 DTE. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-23)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[NTAP]], [[P]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 1.96 | 52.59% | 5.18 | 1.171 | 17.46% | -0.0209 | 0.0 |
+| -1.46 | 43.42% | 5.18 | 0.2756 | 15.74% | 0.2795 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $29.33 was 56% above QMCO's recorded price of $18.71 (3 analysts)
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on QMCO surged to 29% of volume, well above its 20-day avg of 17%
-- **[medium] `price_sentiment_divergence`:** QMCO price up 17.4% with significantly lower volume (0 vs 1.99M average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $29.33 was 55% above QMCO's recorded price of $18.90 (3 analysts)
+- **[medium] `price_sentiment_divergence`:** QMCO price down 7.2% with lower than average volume (1.36M vs 2.11M average, 0.6x), weak move that may not be sustainable
+- **[medium] `analyst_called_it`:** QMCO rose 26.2% over the 5 sessions to Dec 18. Jacob Stephan at Lake Street raised its price target to $29 on Sep 14, 88 days before the move began. Of the 2 firms that published a price target on QMCO in the 90 days before the move, 1 had revised upward, 0 had revised downward and 1 left targets unchanged.
 
 ### Active Narratives
 - Eight Tech Firms Back US Push to Speed Post-Quantum Encryption After NSA Warning on AI Findings *(sent=0.25)*

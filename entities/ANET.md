@@ -3,35 +3,37 @@ ticker: ANET
 name: "Arista Networks, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 41.39
-quant_composite_score: 70.69
+net_score: 39.0
+quant_composite_score: 69.5
 market_cap: 285781080000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
-conv_flag: "NEUTRAL"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "NORMAL"
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -24.79
-s5_sv_pct: 49.51
+s5_action: "VETO_SQUEEZE"
+s5_d30: 25.0
+s5_sv_pct: 52.02
 s5_dtc: 1.7
-s5_pc_vol: 0.446
-s5_em_5d_pct: 7.63
-s5_div: -0.14
+s5_pc_vol: 1.148
+s5_em_5d_pct: 6.81
+s5_div: 0.093
 s5_wc_mat: 0.112
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
 - liquidity/normal
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 5b981bd8bb7a6ea0b2a1fe65b0bef97e3c11896485650a54e70520915a5a0ab6
+wiki_state_hash: 5e75c47796ec1bcb26866bf1338a6cfcedda8555dd22809b8a2b4b2f1fe709b0
 ---
 
 # Arista Networks, Inc. (ANET)
@@ -42,41 +44,41 @@ wiki_state_hash: 5b981bd8bb7a6ea0b2a1fe65b0bef97e3c11896485650a54e70520915a5a0ab
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 41.39 / 70.69 |
+| Net Score / Quant Composite | 39.00 / 69.50 |
 | Market Cap | $285.78B (Sweet Spot $2B-$80B: No) |
 | Price | 226.20 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.682 / 0.307 |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.764 / 0.414 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.5566 / 0.6124 / 0.909 |
-| Primary 0.45d Spread / OI / DTE | 10.53% / 257 / 59 |
-| 25d Skew Norm / 5d Delta | 0.0738 / -0.0527 |
-| 25d Call Wing (Spread / OI) | 13.14% / 40.0 |
-| 25d Put Wing (Spread / OI) | 5.46% / 82.0 |
+| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5296 / 0.5992 / 0.884 |
+| Primary 0.45d Spread / OI / DTE | 11.58% / 389 / 58 |
+| 25d Skew Norm / 5d Delta | 0.1003 / 0.0326 |
+| 25d Call Wing (Spread / OI) | 16.75% / 121.0 |
+| 25d Put Wing (Spread / OI) | 14.46% / 73.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-23)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[CIEN]], [[HPE]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -24.79 | 49.51% | 1.7 | 0.4464 | 7.63% | -0.1395 | 0.112 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[CIEN]]
+| 25.0 | 52.02% | 1.7 | 1.1482 | 6.81% | 0.0933 | 0.112 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[HPE]]
 
 ### PRO Anomalies
-- **[medium] `insider_sell_signal`:** Insiders at Arista Networks, Inc. (ANET) sold $512.1M worth of shares across 134 trades in the past 30 days
-- **[medium] `price_sentiment_divergence`:** ANET price up 7.6% with significantly lower volume (0 vs 7.48M average, 0.0x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** ANET price up 7.2% with significantly lower volume (0 vs 7.34M average, 0.0x), weak move that may not be sustainable
+- **[medium] `sentiment_price_divergence`:** ANET sentiment reads bullish (0.39) while the share price fell 1.9% on Dec 22
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on ANET surged to 24% of volume, well above its 20-day avg of 16%
+- **[medium] `analyst_called_it`:** ANET rose 21.9% over the 5 sessions to Dec 21. Ben Reitzes at Melius Research raised its price target to $305 on Nov 4, 40 days before the move began. Of the 9 firms that published a price target on ANET in the 90 days before the move, 6 had revised upward, 1 had revised downward and 2 left targets unchanged.
 <!-- STAGE5_END -->

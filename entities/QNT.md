@@ -3,8 +3,8 @@ ticker: QNT
 name: "Quantinuum Inc. Class A Common Stock"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -69.5
-quant_composite_score: 15.25
+net_score: -72.64
+quant_composite_score: 13.68
 market_cap: 17825960333.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 0.0
-s5_sv_pct: 52.88
+s5_action: "MONITOR"
+s5_d30: -1.97
+s5_sv_pct: 39.67
 s5_dtc: 1.82
-s5_pc_vol: 1.107
-s5_em_5d_pct: 14.23
-s5_div: 0.055
+s5_pc_vol: 2.591
+s5_em_5d_pct: 13.61
+s5_div: 0.183
 s5_wc_mat: 0.256
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -30,10 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/sympathy_lag
-wiki_state_hash: 159d8858093e9e0ddc0c4c76a5e92efec584d94a950218141c455b83bb43947d
+wiki_state_hash: 94f10660b281fdbded5b56dc489a7c9538f26cedeedf8f1b6c4c37d61c3f8813
 ---
 
 # Quantinuum Inc. Class A Common Stock (QNT)
@@ -44,42 +42,42 @@ wiki_state_hash: 159d8858093e9e0ddc0c4c76a5e92efec584d94a950218141c455b83bb43947
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -69.50 / 15.25 |
+| Net Score / Quant Composite | -72.64 / 13.68 |
 | Market Cap | $17.83B (Sweet Spot $2B-$80B: Yes) |
 | Price | 67.70 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.277 / 1.006 |
+| Bull / Bear Edge | 0.223 / 1.006 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9481 / 1.1889 / 0.797 |
-| Primary 0.45d Spread / OI / DTE | 49.65% / 115 / 59 |
-| 25d Skew Norm / 5d Delta | -0.0014 / -0.0571 |
-| 25d Call Wing (Spread / OI) | 60.61% / 106.0 |
-| 25d Put Wing (Spread / OI) | 12.66% / 2777.0 |
-| Risk Note |  | convexity_gate: spread 49.6% |
+| IV 45d / RV 20d / Vol Ratio | 0.9878 / 1.2389 / 0.797 |
+| Primary 0.45d Spread / OI / DTE | 36.11% / 113 / 58 |
+| 25d Skew Norm / 5d Delta | -0.0584 / 0.0053 |
+| 25d Call Wing (Spread / OI) | 54.26% / 107.0 |
+| 25d Put Wing (Spread / OI) | 42.76% / 2779.0 |
+| Risk Note |  | convexity_gate: spread 36.1% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.56%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-23)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[IONQ]], [[QBTS]], [[QUBT]], [[RGTI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 52.88% | 1.82 | 1.1066 | 14.23% | 0.0554 | 0.256 |
+| -1.97 | 39.67% | 1.82 | 2.591 | 13.61% | 0.1831 | 0.256 |
 - **Sympathy Lag Alert:** Trailing surging peer(s): [[QBTS]]
 
 ### PRO Anomalies
-- **[high] `mentions_3std_deviation`:** QNT Mentions is significantly above, 6.4 standard deviations above baseline (current: 57.00, baseline: 10.34)
-- **[high] `mention_anomaly`:** QNT experiencing extreme mention volume spike: 57 mentions (4.1σ above its recent baseline)
-- **[medium] `price_sentiment_divergence`:** QNT price up 7.8% with lower than average volume (2.83M vs 4.34M average, 0.7x), weak move that may not be sustainable
+- **[medium] `sentiment_price_divergence`:** QNT sentiment reads bullish (0.43) while the share price fell 6.0% on Dec 22
+- **[medium] `price_sentiment_divergence`:** QNT price down 6.0% with lower than average volume (3.45M vs 4.76M average, 0.7x), weak move that may not be sustainable
+- **[high] `mentions_3std_deviation`:** QNT Mentions is significantly above, 6.5 standard deviations above baseline (current: 88.00, baseline: 14.10)
 <!-- STAGE5_END -->

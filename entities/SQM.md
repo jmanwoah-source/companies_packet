@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 23d09028e33c6a1eb07387d93dd091914ac3007d1506058c50b4be89659db339
+wiki_state_hash: 0b86a272f995363fc85c47c7a712cb8b8efa4bf8e08f721bf176f90a160d0c6a
 ---
 
 # Sociedad Química y Minera de Chile S.A. (SQM)
@@ -45,12 +45,12 @@ wiki_state_hash: 23d09028e33c6a1eb07387d93dd091914ac3007d1506058c50b4be89659db33
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4447 / 0.3273 / 1.359 |
-| Primary 0.45d Spread / OI / DTE | 121.31% / 1 / 59 |
-| 25d Skew Norm / 5d Delta | 0.3807 / 0.4070 |
-| 25d Call Wing (Spread / OI) | 41.51% / 0.0 |
-| 25d Put Wing (Spread / OI) | 150.68% / 0.0 |
-| Risk Note |  | convexity_gate: spread 121.3%; OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4567 / 0.3024 / 1.510 |
+| Primary 0.45d Spread / OI / DTE | 131.91% / 12 / 58 |
+| 25d Skew Norm / 5d Delta | 0.2325 / 0.5554 |
+| 25d Call Wing (Spread / OI) | 66.67% / 27.0 |
+| 25d Put Wing (Spread / OI) | 128.57% / 0.0 |
+| Risk Note |  | convexity_gate: spread 131.9%; OI 12 < 100 |
 
 ## Catalyst & Constituent ETFs
 

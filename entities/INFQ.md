@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -30.7
-s5_sv_pct: 38.6
+s5_d30: 7.88
+s5_sv_pct: 43.98
 s5_dtc: 4.02
-s5_pc_vol: 0.163
-s5_em_5d_pct: 13.4
-s5_div: -0.048
+s5_pc_vol: 0.352
+s5_em_5d_pct: 12.92
+s5_div: -0.178
 s5_wc_mat: 0.0
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: c81ad019c037fd2435753128995e4c0cbf6ce30bbe61be4698285def107adcbe
+wiki_state_hash: d38ccc83291c16dcfddc936f89b184e0ddbcd26288c8934deb7471cc31b129b8
 ---
 
 # Infleqtion Inc (INFQ)
@@ -54,12 +54,12 @@ wiki_state_hash: c81ad019c037fd2435753128995e4c0cbf6ce30bbe61be4698285def107adcb
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.9222 / 1.0301 / 0.895 |
-| Primary 0.45d Spread / OI / DTE | 40.00% / 18 / 59 |
-| 25d Skew Norm / 5d Delta | -0.0705 / -0.1752 |
-| 25d Call Wing (Spread / OI) | 40.00% / 56.0 |
-| 25d Put Wing (Spread / OI) | 24.00% / 1.0 |
-| Risk Note |  | convexity_gate: spread 40.0%; OI 18 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.8979 / 1.1063 / 0.812 |
+| Primary 0.45d Spread / OI / DTE | 25.64% / 61 / 58 |
+| 25d Skew Norm / 5d Delta | -0.1065 / -0.0956 |
+| 25d Call Wing (Spread / OI) | 82.35% / 56.0 |
+| 25d Put Wing (Spread / OI) | 28.57% / 1.0 |
+| Risk Note |  | convexity_gate: spread 25.6%; OI 61 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -79,17 +79,17 @@ wiki_state_hash: c81ad019c037fd2435753128995e4c0cbf6ce30bbe61be4698285def107adcb
 | Tribunal Summary | A=68 B=53 C=45 fin={'total': 46, 'adjusted': 41, 'data_coverage': 0.8, 'sub_scores': {'revenue_growth_20': 10, 'margin_profile_20': 8, 'balance_sheet_20': 20, 'cash_liquidity_20': 8, 'profitability_20': 0}, 'gap_bands': ['operating_margin']} mc=1714967166 kill=25% MODERATE_BULL |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
+## Stage 5: Live Signal Telemetry (2026-12-23)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[IONQ]], [[QBTS]], [[QUBT]], [[RGTI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -30.7 | 38.6% | 4.02 | 0.1627 | 13.4% | -0.0484 | 0.0 |
+| 7.88 | 43.98% | 4.02 | 0.3519 | 12.92% | -0.1781 | 0.0 |
 - **Sympathy Lag Alert:** Trailing surging peer(s): [[QBTS]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $17.88 was 79% above INFQ's recorded price of $9.95 (8 analysts)
-- **[medium] `options_oi_wall_concentration`:** INFQ has a large put open-interest wall at the $10 strike for 2027-01-15: 10,672 contracts, 21% of all put open interest. Large walls often act as reference levels into expiry.
-- **[medium] `price_sentiment_divergence`:** INFQ price up 13.8% with significantly lower volume (0 vs 10.68M average, 0.0x), weak move that may not be sustainable
+- **[medium] `mention_anomaly`:** INFQ experiencing significant mention volume spike: 38 mentions (2.0σ above its recent baseline)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $17.88 was 88% above INFQ's recorded price of $9.47 (8 analysts)
+- **[medium] `sentiment_price_divergence`:** INFQ sentiment reads bullish (0.62) while the share price fell 9.4% on Dec 22
 <!-- STAGE5_END -->

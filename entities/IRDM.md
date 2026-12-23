@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 14.53
+s5_d30: 9.54
 s5_sv_pct: 36.75
 s5_dtc: 3.63
 s5_pc_vol: null
-s5_em_5d_pct: 1.31
-s5_div: 0.175
+s5_em_5d_pct: 1.45
+s5_div: 0.215
 s5_wc_mat: 0.0
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/defense
 - etf/jedi
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: b15988054437be19b42ee6da0f39fe4ee1f8d1a8c2e26e51c0e915a4076f72eb
+wiki_state_hash: 43e734b79d85aad139e6f25e4094cc8f99cb651e14ea10f92885c997e6601c02
 ---
 
 # Iridium Communications Inc. (IRDM)
@@ -64,20 +64,20 @@ wiki_state_hash: b15988054437be19b42ee6da0f39fe4ee1f8d1a8c2e26e51c0e915a4076f72e
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 50, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (2.24%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
+## Stage 5: Live Signal Telemetry (2026-12-23)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[ASTS]], [[VSAT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 14.53 | 36.75% | 3.63 | None | 1.31% | 0.1755 | 0.0 |
+| 9.54 | 36.75% | 3.63 | None | 1.45% | 0.2151 | 0.0 |
 
 ### PRO Anomalies
+- **[high] `volume_spike_anomaly`:** IRDM shows unusual volume spike: 12.29M vs 2.20M average (5.6x normal), indicating increased interest or potential news catalyst
 - **[high] `volume_spike_anomaly`:** IRDM shows unusual volume spike: 12.29M vs 1.90M average (6.5x normal), indicating increased interest or potential news catalyst
 - **[high] `mentions_3std_deviation`:** IRDM Mentions is significantly above, 6.2 standard deviations above baseline (current: 75.00, baseline: 8.54)
-- **[medium] `mention_anomaly`:** IRDM experiencing significant mention volume spike: 75 mentions (4.0σ above its recent baseline)
 <!-- STAGE5_END -->

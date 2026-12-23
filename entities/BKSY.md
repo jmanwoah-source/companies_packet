@@ -22,7 +22,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: b8e70640b55c2eb54081e330b26cf110c7594f54bbfc48811db65bd346cbf3b9
+wiki_state_hash: 95276fef3fd18187950b1292d1af8a4d085c14857bb2ebdbf790b13ba19d0194
 ---
 
 # BlackSky Technology Inc. (BKSY)
@@ -45,12 +45,12 @@ wiki_state_hash: b8e70640b55c2eb54081e330b26cf110c7594f54bbfc48811db65bd346cbf3b
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.9293 / 0.9626 / 0.965 |
-| Primary 0.45d Spread / OI / DTE | 43.90% / 36 / 59 |
-| 25d Skew Norm / 5d Delta | -0.0614 / -0.0421 |
-| 25d Call Wing (Spread / OI) | 70.59% / 2.0 |
-| 25d Put Wing (Spread / OI) | 43.48% / 6.0 |
-| Risk Note |  | convexity_gate: spread 43.9%; OI 36 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.8865 / 0.9539 / 0.929 |
+| Primary 0.45d Spread / OI / DTE | 41.10% / 363 / 58 |
+| 25d Skew Norm / 5d Delta | -0.1135 / -0.1751 |
+| 25d Call Wing (Spread / OI) | 28.57% / 259.0 |
+| 25d Put Wing (Spread / OI) | 78.79% / 140.0 |
+| Risk Note |  | convexity_gate: spread 41.1% |
 
 ## Catalyst & Constituent ETFs
 

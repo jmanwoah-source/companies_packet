@@ -3,8 +3,8 @@ ticker: CIEN
 name: "Ciena Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -4.43
-quant_composite_score: 47.79
+net_score: -17.7
+quant_composite_score: 41.15
 market_cap: 41577021007.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -14,15 +14,15 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 15.03
-s5_sv_pct: 53.9
+s5_action: "MONITOR"
+s5_d30: -9.15
+s5_sv_pct: 44.09
 s5_dtc: 1.61
-s5_pc_vol: 0.619
-s5_em_5d_pct: 10.1
-s5_div: 0.219
+s5_pc_vol: 1.056
+s5_em_5d_pct: 9.21
+s5_div: 0.09
 s5_wc_mat: 0.727
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/ai_infra
 - mcap/large
@@ -30,11 +30,10 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/thin_risk
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 9e521251bca2e61e8a2d776d475b7583460eef6872b1da6777da65b8f2dd6d3f
+- signal/sympathy_lag
+wiki_state_hash: ed83ba80121a0b132de4b0aaf0518faad3839bf8f70e7ba132fd9f9e62a99a6c
 ---
 
 # Ciena Corporation (CIEN)
@@ -45,42 +44,43 @@ wiki_state_hash: 9e521251bca2e61e8a2d776d475b7583460eef6872b1da6777da65b8f2dd6d3
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -4.43 / 47.79 |
+| Net Score / Quant Composite | -17.70 / 41.15 |
 | Market Cap | $41.58B (Sweet Spot $2B-$80B: Yes) |
 | Price | 293.31 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.581 / 0.619 |
+| Bull / Bear Edge | 0.527 / 0.679 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6582 / 1.0260 / 0.641 |
-| Primary 0.45d Spread / OI / DTE | 15.47% / 169 / 59 |
-| 25d Skew Norm / 5d Delta | 0.0606 / -0.0964 |
-| 25d Call Wing (Spread / OI) | 34.34% / 84.0 |
-| 25d Put Wing (Spread / OI) | 14.38% / 144.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6513 / 0.9831 / 0.662 |
+| Primary 0.45d Spread / OI / DTE | 14.69% / 121 / 58 |
+| 25d Skew Norm / 5d Delta | 0.1127 / 0.1070 |
+| 25d Call Wing (Spread / OI) | 61.45% / 100.0 |
+| 25d Put Wing (Spread / OI) | 19.44% / 180.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-10 (days: -12, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-10 (days: -13, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-23)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ANET]], [[NOK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 15.03 | 53.9% | 1.61 | 0.6187 | 10.1% | 0.2191 | 0.727 |
+| -9.15 | 44.09% | 1.61 | 1.0565 | 9.21% | 0.0901 | 0.727 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ANET]]
 
 ### PRO Anomalies
-- **[medium] `analyst_reaction`:** After the Dec 10 print (before open), 6 of 20 covering firms moved in the five sessions that followed: 4 lowered their target (Raymond James's Simon Leopold to $399, B of A Securities's Tal Liani to $440, 2 others), 1 initiated coverage (Susquehanna at Positive), 1 published a price target (TD Cowen's Sean O'Loughlin to $310). 14 firms have not published since.
-- **[medium] `analyst_called_it`:** CIEN rose 27.6% over the 5 sessions to Dec 17. Tim Long at Barclays raised its price target to $548 on Sep 17, 84 days before the move began. Of the 8 firms that published a price target on CIEN in the 90 days before the move, 5 had revised upward, 2 had revised downward and 1 left targets unchanged.
-- **[medium] `analyst_target_divergence`:** Analyst mean target $375.12 was 25% above CIEN's recorded price of $297.93 (21 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $373.21 was 37% above CIEN's recorded price of $271.96 (21 analysts)
+- **[medium] `price_sentiment_divergence`:** CIEN price down 7.4% with lower than average volume (2.16M vs 3.61M average, 0.6x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** CIEN shows unusual volume drop: 1.84M vs 3.71M average (0.5x normal), indicating decreased interest or consolidation phase
 
 ### SEC Item 1A Risk Diff (10-K 2026-12-11, mat=0.727)
 - [MODIFIED] Our revenue, gross margin, and operating results may fluctuate significantly and be adversely impacted by a number of factors. Our results of operations are subject to significant, and often difficult

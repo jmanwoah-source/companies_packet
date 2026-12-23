@@ -3,8 +3,8 @@ ticker: FEIM
 name: "Frequency Electronics, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 76.28
-quant_composite_score: 88.14
+net_score: 70.7
+quant_composite_score: 85.35
 market_cap: 1158916134.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 441084834718dc425e435553e53e9f3bcfdb8ac61a20baa9f333473970f09f80
+wiki_state_hash: bc7ee60910e258fd141c1de68f3b234206d77e20e08405a11b34664a37e593b0
 ---
 
 # Frequency Electronics, Inc. (FEIM)
@@ -32,28 +32,28 @@ wiki_state_hash: 441084834718dc425e435553e53e9f3bcfdb8ac61a20baa9f333473970f09f8
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 76.28 / 88.14 |
+| Net Score / Quant Composite | 70.70 / 85.35 |
 | Market Cap | $1.16B (Sweet Spot $2B-$80B: No) |
 | Price | 102.79 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.064 / 0.211 |
+| Bull / Bear Edge | 1.021 / 0.272 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7165 / 1.0706 / 0.669 |
-| Primary 0.45d Spread / OI / DTE | 33.33% / 21 / 59 |
-| 25d Skew Norm / 5d Delta | 0.0447 / -0.0183 |
-| 25d Call Wing (Spread / OI) | 92.54% / 3.0 |
-| 25d Put Wing (Spread / OI) | 65.35% / 8.0 |
-| Risk Note |  | convexity_gate: spread 33.3%; OI 21 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6678 / 1.0942 / 0.610 |
+| Primary 0.45d Spread / OI / DTE | 43.36% / 21 / 58 |
+| 25d Skew Norm / 5d Delta | 0.0852 / 0.0252 |
+| 25d Call Wing (Spread / OI) | 89.36% / 5.0 |
+| 25d Put Wing (Spread / OI) | 66.67% / 8.0 |
+| Risk Note |  | convexity_gate: spread 43.4%; OI 21 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-09 (days: -13, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-09 (days: -14, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: JEDI (4.89%)
 
 <!-- STAGE5_START -->

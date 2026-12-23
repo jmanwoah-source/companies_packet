@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -26.25
-s5_sv_pct: 44.38
+s5_d30: -3.18
+s5_sv_pct: 55.49
 s5_dtc: 2.28
-s5_pc_vol: 0.243
-s5_em_5d_pct: 5.57
+s5_pc_vol: 0.32
+s5_em_5d_pct: 5.16
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/ai_infra
 - etf/qtum
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 0f4bcb3d54b31147c96697ae42cee9d6806fe8eda973e48493726b633b4d2db9
+wiki_state_hash: cb171ce719a74de0a99ea4e1977d6091887ebfebdb096d0cfda88205278b07e8
 ---
 
 # Nutanix, Inc. (NTNX)
@@ -53,12 +53,12 @@ wiki_state_hash: 0f4bcb3d54b31147c96697ae42cee9d6806fe8eda973e48493726b633b4d2db
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3958 / 0.7525 / 0.526 |
-| Primary 0.45d Spread / OI / DTE | 43.30% / 0 / 59 |
+| IV 45d / RV 20d / Vol Ratio | 0.3989 / 0.7145 / 0.558 |
+| Primary 0.45d Spread / OI / DTE | 50.51% / 0 / 58 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 61.22% / 5.0 |
-| Risk Note |  | convexity_gate: spread 43.3%; OI 0 < 100 |
+| 25d Put Wing (Spread / OI) | 85.71% / 7.0 |
+| Risk Note |  | convexity_gate: spread 50.5%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -76,18 +76,18 @@ wiki_state_hash: 0f4bcb3d54b31147c96697ae42cee9d6806fe8eda973e48493726b633b4d2db
 | Tribunal Summary | CEO departure is a major governance red flag coinciding with borderline AltmanZ (1.83). While MFI14 is oversold, the leadership transition introduces significant execution uncertainty for a short-dated call. Thin liquidity exacerbates slippage risk. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
+## Stage 5: Live Signal Telemetry (2026-12-23)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[NTAP]], [[P]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -26.25 | 44.38% | 2.28 | 0.2429 | 5.57% | None | 0.0 |
+| -3.18 | 55.49% | 2.28 | 0.3197 | 5.16% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $70.27 was 43% above NTNX's recorded price of $48.83 (15 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $70.27 was 39% above NTNX's recorded price of $50.35 (15 analysts)
+- **[medium] `sentiment_price_divergence`:** NTNX sentiment reads bearish (-0.50) while the share price rose 2.0% on Dec 18
 - **[medium] `price_sentiment_divergence`:** NTNX price up 2.3% with significantly lower volume (0 vs 3.59M average, 0.0x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** NTNX price up 3.7% with significantly lower volume (0 vs 3.59M average, 0.0x), weak move that may not be sustainable
 
 ### Active Narratives
 - Nutanix Shares Fall 15% as CEO Rajiv Ramaswami Plans Exit Alongside Fiscal Q1 Beat *(sent=-0.3333333333333333)*

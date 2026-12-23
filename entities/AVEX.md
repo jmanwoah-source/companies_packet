@@ -3,12 +3,12 @@ ticker: AVEX
 name: "Aevex Corp."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -87.27
-quant_composite_score: 6.36
+net_score: -78.11
+quant_composite_score: 10.94
 market_cap: 1024371841.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 6318cdb6a279c57fc18f74276461699b5b6ceb955ff22cdf0e8ca5e7fe0b4c8c
+wiki_state_hash: c95ecf805496d4dc832f5b2574efbb48aec74a2ba6be492dcaa7db8a912b63c3
 ---
 
 # Aevex Corp. (AVEX)
@@ -31,24 +31,24 @@ wiki_state_hash: 6318cdb6a279c57fc18f74276461699b5b6ceb955ff22cdf0e8ca5e7fe0b4c8
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -87.27 / 6.36 |
+| Net Score / Quant Composite | -78.11 / 10.94 |
 | Market Cap | $1.02B (Sweet Spot $2B-$80B: No) |
 | Price | 18.14 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.065 / 1.208 |
+| Bull / Bear Edge | 0.117 / 1.008 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7317 / 0.8578 / 0.853 |
-| Primary 0.45d Spread / OI / DTE | 33.33% / 1 / 59 |
-| 25d Skew Norm / 5d Delta | 0.4059 / 0.2346 |
-| 25d Call Wing (Spread / OI) | 123.08% / 3.0 |
-| 25d Put Wing (Spread / OI) | 114.29% / 0.0 |
-| Risk Note |  | convexity_gate: spread 33.3%; OI 1 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.8962 / 0.8523 / 1.052 |
+| Primary 0.45d Spread / OI / DTE | 63.16% / 14 / 58 |
+| 25d Skew Norm / 5d Delta | -0.1273 / 0.1598 |
+| 25d Call Wing (Spread / OI) | 120.00% / 0.0 |
+| 25d Put Wing (Spread / OI) | 52.63% / 0.0 |
+| Risk Note |  | convexity_gate: spread 63.2%; OI 14 < 100 |
 
 ## Catalyst & Constituent ETFs
 

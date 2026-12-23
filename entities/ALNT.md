@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 529a4482853eab9dd2bb2f635e9ef938fa0843ea598f80e1590fadaef6b0dbc4
+wiki_state_hash: 36c3f426992bd392272e41b25e6463ce29a955de903644db5596ba0d3ee93231
 ---
 
 # Allient Inc. (ALNT)
@@ -43,12 +43,12 @@ wiki_state_hash: 529a4482853eab9dd2bb2f635e9ef938fa0843ea598f80e1590fadaef6b0dbc
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5557 / 0.6406 / 0.868 |
-| Primary 0.45d Spread / OI / DTE | 60.19% / 1 / 59 |
-| 25d Skew Norm / 5d Delta | -0.0954 / N/A |
-| 25d Call Wing (Spread / OI) | 118.58% / 5.0 |
-| 25d Put Wing (Spread / OI) | 160.78% / 0.0 |
-| Risk Note |  | convexity_gate: spread 60.2%; OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5196 / 0.6739 / 0.771 |
+| Primary 0.45d Spread / OI / DTE | 78.43% / 1 / 58 |
+| 25d Skew Norm / 5d Delta | 0.0112 / N/A |
+| 25d Call Wing (Spread / OI) | 146.15% / 5.0 |
+| 25d Put Wing (Spread / OI) | 121.65% / 0.0 |
+| Risk Note |  | convexity_gate: spread 78.4%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 

@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: cf4073ed227f0290df5a1846355278cce36272b16b966bbceb8236bffe1ebc58
+wiki_state_hash: 1287b5ea6c4c35da3ea6883c660fffff5a8587b708eb5b48ccaaacd5c92af1a7
 ---
 
 # Versigent PLC (VGNT)
@@ -44,16 +44,16 @@ wiki_state_hash: cf4073ed227f0290df5a1846355278cce36272b16b966bbceb8236bffe1ebc5
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4556 / 0.6239 / 0.730 |
-| Primary 0.45d Spread / OI / DTE | 63.83% / 42 / 59 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 84.21% / 26.0 |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 63.8%; OI 42 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3990 / 0.5952 / 0.670 |
+| Primary 0.45d Spread / OI / DTE | 40.00% / 42 / 58 |
+| 25d Skew Norm / 5d Delta | 0.0629 / N/A |
+| 25d Call Wing (Spread / OI) | 75.56% / 26.0 |
+| 25d Put Wing (Spread / OI) | 26.09% / 758.0 |
+| Risk Note |  | convexity_gate: spread 40.0%; OI 42 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

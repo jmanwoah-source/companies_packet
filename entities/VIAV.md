@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -15.48
-s5_sv_pct: 47.52
+s5_d30: 4.6
+s5_sv_pct: 43.04
 s5_dtc: 2.15
-s5_pc_vol: 0.32
-s5_em_5d_pct: 9.97
-s5_div: 0.271
+s5_pc_vol: 0.499
+s5_em_5d_pct: 10.1
+s5_div: 0.397
 s5_wc_mat: 0.651
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/ai_infra
 - mcap/mid
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: e1d52d3475deafe8357c3e964fa4308a098b11bcc27afdf654052e22c77ae377
+wiki_state_hash: 6fd9feb42edd8ac3af8faffc33b53956d97019efbe4595e1b02008aaf5adef71
 ---
 
 # Viavi Solutions Inc. (VIAV)
@@ -54,31 +54,31 @@ wiki_state_hash: e1d52d3475deafe8357c3e964fa4308a098b11bcc27afdf654052e22c77ae37
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7692 / 0.8906 / 0.864 |
-| Primary 0.45d Spread / OI / DTE | 41.27% / 9 / 59 |
-| 25d Skew Norm / 5d Delta | 0.0013 / -0.0793 |
-| 25d Call Wing (Spread / OI) | 46.67% / 156.0 |
-| 25d Put Wing (Spread / OI) | 48.65% / 84.0 |
-| Risk Note |  | convexity_gate: spread 41.3%; OI 9 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7550 / 0.8748 / 0.863 |
+| Primary 0.45d Spread / OI / DTE | 42.62% / 9 / 58 |
+| 25d Skew Norm / 5d Delta | 0.0428 / -0.0238 |
+| 25d Call Wing (Spread / OI) | 84.62% / 156.0 |
+| 25d Put Wing (Spread / OI) | 53.52% / 85.0 |
+| Risk Note |  | convexity_gate: spread 42.6%; OI 9 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
+## Stage 5: Live Signal Telemetry (2026-12-23)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[COHR]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -15.48 | 47.52% | 2.15 | 0.3197 | 9.97% | 0.2708 | 0.651 |
+| 4.6 | 43.04% | 2.15 | 0.4988 | 10.1% | 0.397 | 0.651 |
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $56.00 was 64% above VIAV's recorded price of $34.11 (7 analysts)
+- **[medium] `price_sentiment_divergence`:** VIAV price down 6.8% with lower than average volume (3.27M vs 4.30M average, 0.8x), weak move that may not be sustainable
 - **[medium] `analyst_called_it`:** VIAV rose 21.9% over the 5 sessions to Dec 17. Ruben Roy at Stifel Nicolaus raised its price target to $65 on Sep 23, 78 days before the move began. Of the 1 firm that published a price target on VIAV in the 90 days before the move, 1 had revised upward, 0 had revised downward and 0 left targets unchanged.
-- **[medium] `analyst_target_divergence`:** Analyst mean target $56.00 was 51% above VIAV's recorded price of $36.94 (7 analysts)
-- **[medium] `price_sentiment_divergence`:** VIAV price up 11.0% with significantly lower volume (0 vs 4.43M average, 0.0x), weak move that may not be sustainable
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-05, mat=0.651)
 - [MODIFIED] •Uncertainty around timing, investment level and demand for our products used in connection with AI, data centers and related network infrastructure; •Uncertainty around the timing of our customers’ p

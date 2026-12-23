@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 4.01
-s5_sv_pct: 73.17
+s5_d30: 6.07
+s5_sv_pct: 68.06
 s5_dtc: 4.38
-s5_pc_vol: 0.092
-s5_em_5d_pct: 8.45
-s5_div: 0.397
+s5_pc_vol: 2.852
+s5_em_5d_pct: 7.7
+s5_div: 0.394
 s5_wc_mat: 0.0
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/defense
 - mcap/large
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 83fb5dc8a67c04d5b696d6efb5d0d75be275efa89c1217e70511b2d59aa6d828
+wiki_state_hash: 47cd9374b9fcd8691bab252d67f5f7fcd75011db02f1deb50fe8ebd49baed99f
 ---
 
 # FTAI Aviation Ltd. (FTAI)
@@ -54,12 +54,12 @@ wiki_state_hash: 83fb5dc8a67c04d5b696d6efb5d0d75be275efa89c1217e70511b2d59aa6d82
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.5788 / 0.6001 / 0.965 |
-| Primary 0.45d Spread / OI / DTE | 54.55% / 40 / 59 |
-| 25d Skew Norm / 5d Delta | 0.1387 / 0.0114 |
-| 25d Call Wing (Spread / OI) | 63.64% / 153.0 |
-| 25d Put Wing (Spread / OI) | 73.24% / 9.0 |
-| Risk Note |  | convexity_gate: spread 54.5%; OI 40 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5834 / 0.5457 / 1.069 |
+| Primary 0.45d Spread / OI / DTE | 49.66% / 23 / 58 |
+| 25d Skew Norm / 5d Delta | 0.1135 / 0.0080 |
+| 25d Call Wing (Spread / OI) | 90.23% / 159.0 |
+| 25d Put Wing (Spread / OI) | 61.73% / 27.0 |
+| Risk Note |  | convexity_gate: spread 49.7%; OI 23 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -77,16 +77,16 @@ wiki_state_hash: 83fb5dc8a67c04d5b696d6efb5d0d75be275efa89c1217e70511b2d59aa6d82
 | Tribunal Summary | FTAI is not distressed. AltmanZ 4.50 indicates fortress balance sheet. Management explicitly guides for 'substantial step up' in EBITDA and 'confident' FCF growth for 2027, citing operating leverage and inventory on hand. This fundamental improvement and liquidity strength pose a severe bear-trap risk for a PUT, as the stock may re-rate higher on earnings growth rather than collapse on distress. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
+## Stage 5: Live Signal Telemetry (2026-12-23)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 73.17% | 4.38 | 0.0925 | 8.45% | 0.3972 | 0.0 |
+| 6.07 | 68.06% | 4.38 | 2.8522 | 7.7% | 0.3937 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $326.75 was 78% above FTAI's recorded price of $183.51 (12 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $326.75 was 72% above FTAI's recorded price of $189.78 (12 analysts)
+- **[medium] `price_sentiment_divergence`:** FTAI price down 2.3% with lower than average volume (968.65K vs 1.42M average, 0.7x), weak move that may not be sustainable
 - **[medium] `price_sentiment_divergence`:** FTAI price up 2.4% with significantly lower volume (0 vs 1.46M average, 0.0x), weak move that may not be sustainable
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on FTAI surged to 32% of volume, well above its 20-day avg of 21%
 <!-- STAGE5_END -->

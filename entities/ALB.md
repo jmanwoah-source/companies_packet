@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 33.58
-s5_sv_pct: 64.32
+s5_d30: 46.04
+s5_sv_pct: 61.25
 s5_dtc: 5.43
-s5_pc_vol: 0.382
+s5_pc_vol: 0.678
 s5_em_5d_pct: 6.53
-s5_div: 0.136
+s5_div: 0.12
 s5_wc_mat: 0.0
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/energy_materials
 - etf/remx
@@ -34,7 +34,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: d085914cee8aafa0bc26203a1c9ff400e8f6a42b71cf7383505767fbe303b052
+wiki_state_hash: fbd2495196361235b53c249c991fa202c7b3d991bf9bbe783a824f11aff9c5e1
 ---
 
 # Albemarle Corporation (ALB)
@@ -57,28 +57,28 @@ wiki_state_hash: d085914cee8aafa0bc26203a1c9ff400e8f6a42b71cf7383505767fbe303b05
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.5374 / 0.4251 / 1.264 |
-| Primary 0.45d Spread / OI / DTE | 10.28% / 340 / 59 |
-| 25d Skew Norm / 5d Delta | 0.0004 / -0.1615 |
-| 25d Call Wing (Spread / OI) | 24.88% / 1036.0 |
-| 25d Put Wing (Spread / OI) | 18.84% / 732.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.5234 / 0.4116 / 1.272 |
+| Primary 0.45d Spread / OI / DTE | 11.86% / 349 / 58 |
+| 25d Skew Norm / 5d Delta | -0.0355 / -0.0598 |
+| 25d Call Wing (Spread / OI) | 28.78% / 204.0 |
+| 25d Put Wing (Spread / OI) | 18.54% / 764.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 50, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 49, tag: CLEAN_WINDOW)
 - Constituent ETFs: REMX (8.47%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
+## Stage 5: Live Signal Telemetry (2026-12-23)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 33.58 | 64.32% | 5.43 | 0.3824 | 6.53% | 0.1356 | 0.0 |
+| 46.04 | 61.25% | 5.43 | 0.6781 | 6.53% | 0.12 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $127.98 was 55% above ALB's recorded price of $82.16 (21 analysts)
-- **[medium] `sentiment_price_divergence`:** ALB sentiment reads bearish (-0.14) while the share price rose 5.0% on Dec 17
-- **[medium] `price_sentiment_divergence`:** ALB price up 5.0% with significantly lower volume (0 vs 2.02M average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $123.84 was 49% above ALB's recorded price of $82.91 (21 analysts)
+- **[medium] `sentiment_price_divergence`:** ALB sentiment reads bearish (-0.13) while the share price rose 3.6% on Dec 21
+- **[medium] `price_sentiment_divergence`:** ALB price up 3.6% with significantly lower volume (0 vs 2.35M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

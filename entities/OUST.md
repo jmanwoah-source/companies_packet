@@ -3,37 +3,36 @@ ticker: OUST
 name: "Ouster, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -75.73
-quant_composite_score: 12.14
+net_score: -70.15
+quant_composite_score: 14.93
 market_cap: 2200864645.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 12.97
-s5_sv_pct: 48.28
+s5_d30: 14.33
+s5_sv_pct: 57.99
 s5_dtc: 2.82
-s5_pc_vol: 0.35
-s5_em_5d_pct: 12.65
-s5_div: -0.11
+s5_pc_vol: 0.415
+s5_em_5d_pct: 10.93
+s5_div: -0.01
 s5_wc_mat: 0.0
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/thin_risk
+- gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 8a797df29b16abfcc025108f24bbd7a2d0de5365b09da7ec44b98f0086d85cbd
+wiki_state_hash: 544a5f242ed14a9d4d4f1fedf0e041f12bc0b9153d14ec1633c234fa165b95f1
 ---
 
 # Ouster, Inc. (OUST)
@@ -44,23 +43,24 @@ wiki_state_hash: 8a797df29b16abfcc025108f24bbd7a2d0de5365b09da7ec44b98f0086d85cb
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -75.73 / 12.14 |
+| Net Score / Quant Composite | -70.15 / 14.93 |
 | Market Cap | $2.20B (Sweet Spot $2B-$80B: Yes) |
 | Price | 30.15 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.224 / 1.065 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.187 / 0.926 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8596 / 1.1126 / 0.773 |
-| Primary 0.45d Spread / OI / DTE | 12.50% / 169 / 59 |
-| 25d Skew Norm / 5d Delta | 0.0234 / -0.1040 |
-| 25d Call Wing (Spread / OI) | 32.00% / 372.0 |
-| 25d Put Wing (Spread / OI) | 43.24% / 1273.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.8849 / 0.9807 / 0.902 |
+| Primary 0.45d Spread / OI / DTE | 27.59% / 170 / 58 |
+| 25d Skew Norm / 5d Delta | 0.0049 / -0.0966 |
+| 25d Call Wing (Spread / OI) | 46.15% / 90.0 |
+| 25d Put Wing (Spread / OI) | 47.62% / 34.0 |
+| Risk Note |  | convexity_gate: spread 27.6% |
 
 ## Catalyst & Constituent ETFs
 
@@ -78,16 +78,16 @@ wiki_state_hash: 8a797df29b16abfcc025108f24bbd7a2d0de5365b09da7ec44b98f0086d85cb
 | Tribunal Summary | Strong balance sheet (AltmanZ 12.13) mitigates distress risk. High cash reserves allow continued operation despite significant losses ($60M net loss, $973M deficit) and high R&D burn ($65M). No immediate solvency threat. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
+## Stage 5: Live Signal Telemetry (2026-12-23)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 12.97 | 48.28% | 2.82 | 0.3499 | 12.65% | -0.1104 | 0.0 |
+| 14.33 | 57.99% | 2.82 | 0.4146 | 10.93% | -0.0097 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $50.83 was 75% above OUST's recorded price of $29.00 (6 analysts)
-- **[medium] `sentiment_price_divergence`:** OUST sentiment reads bearish (-0.34) while the share price rose 10.0% on Dec 17
-- **[medium] `price_sentiment_divergence`:** OUST price up 10.0% with significantly lower volume (0 vs 2.13M average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $50.83 was 71% above OUST's recorded price of $29.64 (6 analysts)
+- **[medium] `mention_anomaly`:** OUST experiencing significant mention volume spike: 72 mentions (2.5σ above its recent baseline)
+- **[medium] `price_sentiment_divergence`:** OUST price down 3.6% with significantly lower volume (0 vs 2.05M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

@@ -3,8 +3,8 @@ ticker: BA
 name: "The Boeing Company"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -72.85
-quant_composite_score: 13.57
+net_score: -77.8
+quant_composite_score: 11.1
 market_cap: 123891623620.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -14,25 +14,23 @@ liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 44.37
-s5_sv_pct: 30.79
+s5_action: "MONITOR"
+s5_d30: -27.81
+s5_sv_pct: 46.5
 s5_dtc: 2.82
-s5_pc_vol: 3.572
-s5_em_5d_pct: 4.61
-s5_div: -0.154
+s5_pc_vol: 2.29
+s5_em_5d_pct: 4.4
+s5_div: -0.285
 s5_wc_mat: 0.0
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/defense
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
 - liquidity/tight
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: ca639763bafb9e561cbbace8a4dbbc27b4cbe996c775985eda6093768b0be79d
+wiki_state_hash: eba70ea2154afe3a6e1b4a7d9f92087c6963cb5b5c66832108040a0ebe716981
 ---
 
 # The Boeing Company (BA)
@@ -43,40 +41,40 @@ wiki_state_hash: ca639763bafb9e561cbbace8a4dbbc27b4cbe996c775985eda6093768b0be79
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -72.85 / 13.57 |
+| Net Score / Quant Composite | -77.80 / 11.10 |
 | Market Cap | $123.89B (Sweet Spot $2B-$80B: No) |
 | Price | 156.34 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.184 / 0.971 |
+| Bull / Bear Edge | 0.140 / 1.024 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3670 / 0.3635 / 1.010 |
-| Primary 0.45d Spread / OI / DTE | 7.95% / 3884 / 59 |
-| 25d Skew Norm / 5d Delta | 0.0798 / -0.0245 |
-| 25d Call Wing (Spread / OI) | 9.69% / 2084.0 |
-| 25d Put Wing (Spread / OI) | 6.52% / 2237.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.3485 / 0.3327 / 1.048 |
+| Primary 0.45d Spread / OI / DTE | 6.49% / 3956 / 58 |
+| 25d Skew Norm / 5d Delta | 0.0864 / 0.0337 |
+| 25d Call Wing (Spread / OI) | 9.42% / 5254.0 |
+| 25d Put Wing (Spread / OI) | 7.14% / 2232.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 35, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-26 (days: 34, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-23)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[RTX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 44.37 | 30.79% | 2.82 | 3.5721 | 4.61% | -0.1542 | 0.0 |
+| -27.81 | 46.5% | 2.82 | 2.2902 | 4.4% | -0.2854 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $232.70 was 52% above BA's recorded price of $152.20 (27 analysts)
-- **[medium] `options_pc_ratio_extreme`:** BA put/call volume ratio reached the 99th percentile of its 1-year range (3.57): put activity is unusually heavy relative to this stock's own history.
-- **[medium] `mention_anomaly`:** BA experiencing significant mention volume spike: 231 mentions (3.9σ above its recent baseline)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $229.75 was 42% above BA's recorded price of $161.02 (28 analysts)
+- **[medium] `options_pc_ratio_extreme`:** BA put/call volume ratio reached the 96th percentile of its 1-year range (2.29): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `price_sentiment_divergence`:** BA price up 3.1% with significantly lower volume (0 vs 8.70M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

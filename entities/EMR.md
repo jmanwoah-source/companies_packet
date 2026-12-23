@@ -3,37 +3,35 @@ ticker: EMR
 name: "Emerson Electric Co."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 3.72
-quant_composite_score: 51.86
+net_score: -12.8
+quant_composite_score: 43.6
 market_cap: 89169444000.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -2.44
-s5_sv_pct: 58.2
+s5_d30: -7.79
+s5_sv_pct: 44.36
 s5_dtc: 3.77
-s5_pc_vol: 0.715
-s5_em_5d_pct: 4.47
-s5_div: -0.007
+s5_pc_vol: 0.674
+s5_em_5d_pct: 3.85
+s5_div: -0.033
 s5_wc_mat: 0.123
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/energy_materials
 - etf/grid
 - etf/robo
 - mcap/mega_corridor
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
+- gate/note_low_liq
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 6e012f825ab727e75651bcbc193cd451075c3122835692b31dfe68fe484b6777
+wiki_state_hash: 92ec7220d88760aab6218b57b8058eb23653efb841060f0b987e7d3c1d8f6e13
 ---
 
 # Emerson Electric Co. (EMR)
@@ -44,42 +42,41 @@ wiki_state_hash: 6e012f825ab727e75651bcbc193cd451075c3122835692b31dfe68fe484b677
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 3.72 / 51.86 |
+| Net Score / Quant Composite | -12.80 / 43.60 |
 | Market Cap | $89.17B (Sweet Spot $2B-$80B: No) |
 | Price | 162.54 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.585 / 0.553 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.553 / 0.662 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.2952 / 0.4079 / 0.724 |
-| Primary 0.45d Spread / OI / DTE | 18.18% / 0 / 59 |
-| 25d Skew Norm / 5d Delta | 0.1003 / 0.0070 |
-| 25d Call Wing (Spread / OI) | 17.65% / 3986.0 |
-| 25d Put Wing (Spread / OI) | 76.47% / 0.0 |
-| Risk Note |  | convexity_gate: OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.2947 / 0.3738 / 0.788 |
+| Primary 0.45d Spread / OI / DTE | 25.00% / 179 / 58 |
+| 25d Skew Norm / 5d Delta | 0.2114 / 0.1022 |
+| 25d Call Wing (Spread / OI) | 11.43% / 3998.0 |
+| 25d Put Wing (Spread / OI) | 32.48% / 1.0 |
+| Risk Note |  | convexity_gate: spread 25.0% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 42, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 41, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.73%), GRID (0.45%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-23)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ETN]], [[HON]], [[ROK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -2.44 | 58.2% | 3.77 | 0.7153 | 4.47% | -0.0075 | 0.123 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[ETN]], [[HON]]
+| -7.79 | 44.36% | 3.77 | 0.6741 | 3.85% | -0.0329 | 0.123 |
 
 ### PRO Anomalies
+- **[medium] `volume_drop_anomaly`:** EMR shows unusual volume drop: 1.57M vs 3.37M average (0.5x normal), indicating decreased interest or consolidation phase
 - **[medium] `price_sentiment_divergence`:** EMR price up 4.4% with significantly lower volume (0 vs 3.22M average, 0.0x), weak move that may not be sustainable
 - **[medium] `price_sentiment_divergence`:** EMR price down 2.6% with significantly lower volume (0 vs 3.03M average, 0.0x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** EMR price down 5.3% with significantly lower volume (0 vs 3.01M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

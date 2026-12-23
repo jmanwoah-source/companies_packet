@@ -3,8 +3,8 @@ ticker: MKSI
 name: "MKS Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 61.2
-quant_composite_score: 80.6
+net_score: 40.68
+quant_composite_score: 70.34
 market_cap: 14421418703.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -14,15 +14,15 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 34.95
+s5_action: "VETO_SQUEEZE"
+s5_d30: 29.85
+s5_sv_pct: 32.8
 s5_dtc: 3.05
-s5_pc_vol: 1.562
-s5_em_5d_pct: 8.59
-s5_div: -0.089
+s5_pc_vol: 0.522
+s5_em_5d_pct: 7.91
+s5_div: -0.045
 s5_wc_mat: 0.0
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -31,7 +31,10 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/thin_risk
-wiki_state_hash: 07f9f4c43103b37b2f3192270ae69cdaa396cfa0eeb0e9ce2778c8743aa05620
+- action/veto_squeeze
+- signal/squeeze_veto
+- signal/sympathy_lag
+wiki_state_hash: c85204661031222b30f84873d538462fa841fd79baec6d37473d16db4011b42f
 ---
 
 # MKS Inc. (MKSI)
@@ -42,40 +45,41 @@ wiki_state_hash: 07f9f4c43103b37b2f3192270ae69cdaa396cfa0eeb0e9ce2778c8743aa0562
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 61.20 / 80.60 |
+| Net Score / Quant Composite | 40.68 / 70.34 |
 | Market Cap | $14.42B (Sweet Spot $2B-$80B: Yes) |
 | Price | 213.27 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.907 / 0.302 |
+| Bull / Bear Edge | 0.778 / 0.410 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6411 / 0.7911 / 0.810 |
-| Primary 0.45d Spread / OI / DTE | 16.30% / 281 / 59 |
-| 25d Skew Norm / 5d Delta | 0.0243 / -0.0881 |
-| 25d Call Wing (Spread / OI) | 57.78% / 32.0 |
-| 25d Put Wing (Spread / OI) | 38.15% / 8.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.5912 / 0.7277 / 0.812 |
+| Primary 0.45d Spread / OI / DTE | 17.66% / 281 / 58 |
+| 25d Skew Norm / 5d Delta | 0.1896 / 0.0912 |
+| 25d Call Wing (Spread / OI) | 71.56% / 32.0 |
+| 25d Put Wing (Spread / OI) | 42.70% / 8.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 56, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 55, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (0.92%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-23)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[AEIS]], [[ENTG]], [[Q]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 34.95% | 3.05 | 1.5619 | 8.59% | -0.0886 | 0.0 |
+| 29.85 | 32.8% | 3.05 | 0.5217 | 7.91% | -0.0447 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[AEIS]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $330.21 was 51% above MKSI's recorded price of $217.62 (14 analysts)
-- **[medium] `price_sentiment_divergence`:** MKSI price up 6.0% with significantly lower volume (0 vs 1.16M average, 0.0x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** MKSI price up 6.8% with significantly lower volume (0 vs 1.14M average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $330.21 was 69% above MKSI's recorded price of $195.13 (14 analysts)
+- **[medium] `sentiment_price_divergence`:** MKSI sentiment reads bullish (0.14) while the share price fell 5.8% on Dec 22
+- **[medium] `price_sentiment_divergence`:** MKSI price down 5.8% with significantly lower volume (0 vs 1.14M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

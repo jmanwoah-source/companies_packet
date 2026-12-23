@@ -3,12 +3,12 @@ ticker: VMI
 name: "Valmont Industries, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 68.94
-quant_composite_score: 84.47
+net_score: 52.37
+quant_composite_score: 76.18
 market_cap: 7748414218.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 180abbe87619889bc4243201b559ccdf6ec909caac01b08b797d888cc783b0bd
+wiki_state_hash: 0606f48aeef7b38c171ea50bab78094f592adea2f7e1c3d66212128314eec750
 ---
 
 # Valmont Industries, Inc. (VMI)
@@ -33,28 +33,28 @@ wiki_state_hash: 180abbe87619889bc4243201b559ccdf6ec909caac01b08b797d888cc783b0b
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 68.94 / 84.47 |
+| Net Score / Quant Composite | 52.37 / 76.18 |
 | Market Cap | $7.75B (Sweet Spot $2B-$80B: Yes) |
 | Price | 404.83 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.944 / 0.224 |
+| Bull / Bear Edge | 0.742 / 0.248 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3291 / 0.3755 / 0.876 |
-| Primary 0.45d Spread / OI / DTE | 39.75% / 0 / 59 |
-| 25d Skew Norm / 5d Delta | 0.1623 / -0.1830 |
-| 25d Call Wing (Spread / OI) | 100.00% / 1.0 |
-| 25d Put Wing (Spread / OI) | 73.56% / 11.0 |
-| Risk Note |  | convexity_gate: spread 39.8%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3133 / 0.3229 / 0.970 |
+| Primary 0.45d Spread / OI / DTE | 32.69% / 0 / 58 |
+| 25d Skew Norm / 5d Delta | 0.2442 / 0.0976 |
+| 25d Call Wing (Spread / OI) | 81.48% / 1.0 |
+| 25d Put Wing (Spread / OI) | 63.87% / 0.0 |
+| Risk Note |  | convexity_gate: spread 32.7%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 56, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 55, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.04%)
 
 <!-- STAGE5_START -->

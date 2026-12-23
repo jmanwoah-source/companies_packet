@@ -3,8 +3,8 @@ ticker: JBTM
 name: "JBT Marel Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 35.51
-quant_composite_score: 67.76
+net_score: 21.94
+quant_composite_score: 60.97
 market_cap: 6545632885.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
+s5_action: "MONITOR"
 s5_d30: 0.0
-s5_sv_pct: 92.18
+s5_sv_pct: 67.38
 s5_dtc: 11.33
-s5_pc_vol: null
-s5_em_5d_pct: 4.13
-s5_div: 0.467
+s5_pc_vol: 0.0
+s5_em_5d_pct: 4.06
+s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -30,10 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 1ede9369b8f5148a96d18089302b2362799270cd146c043dc348e798db4e8ad0
+wiki_state_hash: 5027fe4eb6b1142a3fdf496f55123b8db42a66bceecdf8a355e9afb0743dea4f
 ---
 
 # JBT Marel Corporation (JBTM)
@@ -44,24 +42,24 @@ wiki_state_hash: 1ede9369b8f5148a96d18089302b2362799270cd146c043dc348e798db4e8ad
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 35.51 / 67.76 |
+| Net Score / Quant Composite | 21.94 / 60.97 |
 | Market Cap | $6.55B (Sweet Spot $2B-$80B: Yes) |
 | Price | 128.15 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.513 / 0.198 |
+| Bull / Bear Edge | 0.463 / 0.273 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.3013 / 0.2097 / 1.437 |
-| Primary 0.45d Spread / OI / DTE | 54.55% / 0 / 59 |
-| 25d Skew Norm / 5d Delta | 0.0969 / -0.1713 |
-| 25d Call Wing (Spread / OI) | 126.53% / 0.0 |
-| 25d Put Wing (Spread / OI) | 94.74% / 0.0 |
-| Risk Note |  | convexity_gate: spread 54.5%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.2751 / 0.1945 / 1.415 |
+| Primary 0.45d Spread / OI / DTE | 54.95% / 0 / 58 |
+| 25d Skew Norm / 5d Delta | 0.2824 / 0.0525 |
+| 25d Call Wing (Spread / OI) | 165.43% / 0.0 |
+| 25d Put Wing (Spread / OI) | 113.04% / 0.0 |
+| Risk Note |  | convexity_gate: spread 54.9%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -79,18 +77,18 @@ wiki_state_hash: 1ede9369b8f5148a96d18089302b2362799270cd146c043dc348e798db4e8ad
 | Tribunal Summary | Thesis relies on 2028 margin target, but near-term CPG weakness and tariff-driven supply chain distractions create execution risk. Low liquidity and thin short wing amplify downside if guidance slips. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-23)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 92.18% | 11.33 | None | 4.13% | 0.4667 | 0.0 |
+| 0.0 | 67.38% | 11.33 | 0.0 | 4.06% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $160.13 was 25% above JBTM's recorded price of $127.63 (8 analysts)
-- **[medium] `price_sentiment_divergence`:** JBTM price up 2.2% with significantly lower volume (0 vs 428.18K average, 0.0x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** JBTM sentiment reads bullish (0.50) while the share price fell 1.7% on Dec 10
+- **[medium] `analyst_target_divergence`:** Analyst mean target $160.13 was 25% above JBTM's recorded price of $127.69 (8 analysts)
+- **[medium] `options_skew_extreme`:** JBTM 25-delta skew flattened to the 5th percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
+- **[medium] `sentiment_price_divergence`:** JBTM sentiment reads bearish (-1.00) while the share price rose 1.1% on Dec 21
 
 ### Active Narratives
 - Several Companies Experience Changes in Benchmark Index Membership *(sent=-0.01818181818181818)*

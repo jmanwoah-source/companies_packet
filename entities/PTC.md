@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 5.09
-s5_sv_pct: 55.58
+s5_d30: 21.12
+s5_sv_pct: 34.89
 s5_dtc: 2.06
-s5_pc_vol: 0.396
-s5_em_5d_pct: 1.31
-s5_div: -0.004
+s5_pc_vol: 3.41
+s5_em_5d_pct: 0.83
+s5_div: -0.107
 s5_wc_mat: 0.741
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/ai_infra
 - etf/robo
@@ -30,9 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
+- signal/early_inst_bull
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 83d1c51a364ab6dadfb6666fac6002220e8280affb81d8ac900237e90307d834
+wiki_state_hash: a732fee17d71535cf515740db507100a741ab384299ac367a6425ce0f4756383
 ---
 
 # PTC Inc. (PTC)
@@ -60,21 +61,21 @@ wiki_state_hash: 83d1c51a364ab6dadfb6666fac6002220e8280affb81d8ac900237e90307d83
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: empty option chain |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.99%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
+## Stage 5: Live Signal Telemetry (2026-12-23)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ADSK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.09 | 55.58% | 2.06 | 0.3958 | 1.31% | -0.0039 | 0.741 |
+| 21.12 | 34.89% | 2.06 | 3.4099 | 0.83% | -0.107 | 0.741 |
 
 ### PRO Anomalies
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on PTC surged to 18% of volume, well above its 20-day avg of 11%

@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 28.38
-s5_sv_pct: 81.18
+s5_action: "MONITOR"
+s5_d30: -22.16
+s5_sv_pct: 73.33
 s5_dtc: 11.11
 s5_pc_vol: 0.0
-s5_em_5d_pct: 10.58
-s5_div: 0.348
+s5_em_5d_pct: 23.92
+s5_div: 0.322
 s5_wc_mat: null
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -30,9 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-- action/veto_squeeze
-- signal/squeeze_veto
-wiki_state_hash: 5ebea3277419db56f0eae28085b8698716b2d52046d0bc828a26d3c9a94a8b5b
+wiki_state_hash: d9d8d4201f2b0a9889600efc5873e80807b690304b90d2468a500594493d020c
 ---
 
 # Wipro Limited (WIT)
@@ -64,20 +62,20 @@ wiki_state_hash: 5ebea3277419db56f0eae28085b8698716b2d52046d0bc828a26d3c9a94a8b5
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-15 (days: 24, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-15 (days: 23, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: QTUM (1.32%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-23)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 28.38 | 81.18% | 11.11 | 0.0 | 10.58% | 0.3483 | None |
+| -22.16 | 73.33% | 11.11 | 0.0 | 23.92% | 0.3218 | None |
 
 ### PRO Anomalies
+- **[medium] `volume_drop_anomaly`:** WIT shows unusual volume drop: 3.39M vs 7.15M average (0.5x normal), indicating decreased interest or consolidation phase
 - **[medium] `sentiment_price_divergence`:** WIT sentiment reads bullish (0.60) while the share price fell 4.2% on Dec 16
 - **[medium] `price_sentiment_divergence`:** WIT price down 4.2% with significantly lower volume (0 vs 6.36M average, 0.0x), weak move that may not be sustainable
-- **[medium] `volume_spike_anomaly`:** WIT shows unusual volume spike: 12.92M vs 6.36M average (2.0x normal), indicating increased interest or potential news catalyst
 <!-- STAGE5_END -->

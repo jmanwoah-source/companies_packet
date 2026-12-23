@@ -3,8 +3,8 @@ ticker: FPS
 name: "Forgent Power Solutions, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 20.96
-quant_composite_score: 60.48
+net_score: -1.68
+quant_composite_score: 49.16
 market_cap: 6742385576.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.01
-s5_sv_pct: 31.96
+s5_d30: 8.2
+s5_sv_pct: 34.41
 s5_dtc: 2.01
-s5_pc_vol: 0.747
+s5_pc_vol: 1.908
 s5_em_5d_pct: 11.0
-s5_div: -0.221
+s5_div: -0.011
 s5_wc_mat: 0.0
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -32,7 +32,7 @@ tags:
 - gate/approved
 - liquidity/normal
 - signal/retail_crowded
-wiki_state_hash: 04abd3dd9e2e5dc3a1b923c4a6f2667b967ec7dd4fd2bdd01a587d9f392a75bd
+wiki_state_hash: be6ef9641c419b7fd2915e83fc83eefc96fdc84e58ad1a652f641c9d57d12c30
 ---
 
 # Forgent Power Solutions, Inc. (FPS)
@@ -43,27 +43,27 @@ wiki_state_hash: 04abd3dd9e2e5dc3a1b923c4a6f2667b967ec7dd4fd2bdd01a587d9f392a75b
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 20.96 / 60.48 |
+| Net Score / Quant Composite | -1.68 / 49.16 |
 | Market Cap | $6.74B (Sweet Spot $2B-$80B: Yes) |
 | Price | 24.56 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.684 / 0.503 |
+| Bull / Bear Edge | 0.598 / 0.612 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8155 / 0.9816 / 0.831 |
-| Primary 0.45d Spread / OI / DTE | 11.76% / 3100 / 59 |
-| 25d Skew Norm / 5d Delta | 0.0717 / -0.0628 |
-| 25d Call Wing (Spread / OI) | 41.67% / 2122.0 |
-| 25d Put Wing (Spread / OI) | 9.84% / 941.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7905 / 0.9616 / 0.822 |
+| Primary 0.45d Spread / OI / DTE | 10.81% / 386 / 58 |
+| 25d Skew Norm / 5d Delta | 0.2631 / 0.1174 |
+| 25d Call Wing (Spread / OI) | 162.50% / 2128.0 |
+| 25d Put Wing (Spread / OI) | 26.42% / 954.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-15 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-15 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.63%)
 
 ## Adversarial Red Team
@@ -77,16 +77,16 @@ wiki_state_hash: 04abd3dd9e2e5dc3a1b923c4a6f2667b967ec7dd4fd2bdd01a587d9f392a75b
 | Tribunal Summary | The long thesis relies on a narrative of AI-driven demand, but the financial signals reveal a company in distress. A 31.88% year-over-year increase in share count is a massive dilution event that erodes equity value, while the -100% quarter-over-quarter change in deferred revenue suggests a complete collapse in future revenue visibility or a significant accounting restatement. Although backlog grew 256%, the lack of evidence for inventory management combined with the extreme dilution and revenue recognition red flags creates a high probability of structural failure. The 'fortress' financial me |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
+## Stage 5: Live Signal Telemetry (2026-12-23)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[HUBB]], [[NVT]], [[VRT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 31.96% | 2.01 | 0.7469 | 11.0% | -0.2208 | 0.0 |
+| 8.2 | 34.41% | 2.01 | 1.9078 | 11.0% | -0.0115 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $38.00 was 60% above FPS's recorded price of $23.61 (13 analysts)
-- **[medium] `price_sentiment_divergence`:** FPS price up 6.8% with significantly lower volume (0 vs 6.84M average, 0.0x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** FPS price up 5.6% with significantly lower volume (0 vs 6.91M average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $38.00 was 61% above FPS's recorded price of $23.56 (13 analysts)
+- **[medium] `price_sentiment_divergence`:** FPS price down 7.8% with significantly lower volume (0 vs 6.77M average, 0.0x), weak move that may not be sustainable
+- **[medium] `mention_anomaly`:** FPS experiencing significant mention volume spike: 9 mentions (3.0σ above its recent baseline)
 <!-- STAGE5_END -->

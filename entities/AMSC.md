@@ -15,21 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 9.54
-s5_sv_pct: 55.16
+s5_d30: -4.01
+s5_sv_pct: 51.05
 s5_dtc: 6.02
-s5_pc_vol: 0.258
-s5_em_5d_pct: 9.21
+s5_pc_vol: 0.116
+s5_em_5d_pct: 8.87
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 90a5726562414a489d7c994b74e08f7bc5d2affbf6e32cc94e6651ce2845deb2
+wiki_state_hash: 750ff61f3b9e4e065d869a65345ccb17288342a918048748754b0aedcd049304
 ---
 
 # American Superconductor Corporation (AMSC)
@@ -52,16 +52,16 @@ wiki_state_hash: 90a5726562414a489d7c994b74e08f7bc5d2affbf6e32cc94e6651ce2845deb
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7240 / 0.8249 / 0.878 |
-| Primary 0.45d Spread / OI / DTE | 34.48% / 20 / 59 |
-| 25d Skew Norm / 5d Delta | 0.0564 / 0.0547 |
-| 25d Call Wing (Spread / OI) | 100.00% / 4.0 |
-| 25d Put Wing (Spread / OI) | 61.54% / 0.0 |
-| Risk Note |  | convexity_gate: spread 34.5%; OI 20 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6313 / 0.7684 / 0.822 |
+| Primary 0.45d Spread / OI / DTE | 89.86% / 21 / 58 |
+| 25d Skew Norm / 5d Delta | 0.0827 / 0.1360 |
+| 25d Call Wing (Spread / OI) | 97.44% / 53.0 |
+| 25d Put Wing (Spread / OI) | 69.23% / 0.0 |
+| Risk Note |  | convexity_gate: spread 89.9%; OI 21 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.17%)
 
 ## Adversarial Red Team
@@ -75,16 +75,16 @@ wiki_state_hash: 90a5726562414a489d7c994b74e08f7bc5d2affbf6e32cc94e6651ce2845deb
 | Tribunal Summary | Weak fundamentals (Piotroski 3/9) support PUT, but recent acquisitions and government contract exposure create potential support levels. Backlog is not guaranteed revenue. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
+## Stage 5: Live Signal Telemetry (2026-12-23)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[HUBB]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 9.54 | 55.16% | 6.02 | 0.2579 | 9.21% | None | 0.0 |
+| -4.01 | 51.05% | 6.02 | 0.1162 | 8.87% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $50.75 was 91% above AMSC's recorded price of $26.54 (4 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $50.75 was 97% above AMSC's recorded price of $25.74 (4 analysts)
+- **[medium] `sentiment_price_divergence`:** AMSC sentiment reads bearish (-1.00) while the share price rose 0.3% on Dec 18
 - **[medium] `price_sentiment_divergence`:** AMSC price up 7.0% with significantly lower volume (0 vs 747.60K average, 0.0x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** AMSC price up 5.9% with significantly lower volume (0 vs 749.98K average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

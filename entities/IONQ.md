@@ -3,26 +3,26 @@ ticker: IONQ
 name: "IonQ, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -83.26
-quant_composite_score: 8.37
+net_score: -79.4
+quant_composite_score: 10.3
 market_cap: 16997023221.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 4.4
-s5_sv_pct: 46.85
+s5_action: "VETO_SQUEEZE"
+s5_d30: 0.13
+s5_sv_pct: 52.82
 s5_dtc: 2.49
-s5_pc_vol: 0.56
-s5_em_5d_pct: 12.16
-s5_div: -0.051
+s5_pc_vol: 0.556
+s5_em_5d_pct: 11.41
+s5_div: 0.077
 s5_wc_mat: 0.0
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -31,10 +31,12 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
+- liquidity/tight
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 016cc040281a698336409de592286fe8c438b45f3e67762a603d46963bf5a01b
+wiki_state_hash: ddf6321e602f440eae4197ec8c2fac5dd756080cad644bbd2fb56fe83a765ae2
 ---
 
 # IonQ, Inc. (IONQ)
@@ -45,23 +47,23 @@ wiki_state_hash: 016cc040281a698336409de592286fe8c438b45f3e67762a603d46963bf5a01
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -83.26 / 8.37 |
+| Net Score / Quant Composite | -79.40 / 10.30 |
 | Market Cap | $17.00B (Sweet Spot $2B-$80B: Yes) |
 | Price | 36.72 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 0.090 / 1.107 |
+| Liquidity Tier / Short Wing | TIGHT / OK |
+| Bull / Bear Edge | 0.187 / 1.107 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7897 / 1.0975 / 0.720 |
-| Primary 0.45d Spread / OI / DTE | 15.15% / 257 / 59 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 12.17% / 428.0 |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
+| IV 45d / RV 20d / Vol Ratio | 0.7835 / 1.1346 / 0.691 |
+| Primary 0.45d Spread / OI / DTE | 7.47% / 391 / 58 |
+| 25d Skew Norm / 5d Delta | 0.0246 / -0.0442 |
+| 25d Call Wing (Spread / OI) | 11.43% / 1516.0 |
+| 25d Put Wing (Spread / OI) | 15.14% / 488.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -79,19 +81,19 @@ wiki_state_hash: 016cc040281a698336409de592286fe8c438b45f3e67762a603d46963bf5a01
 | Tribunal Summary | High AltmanZ (4.09) and recent $2B raise create a 'Fortress' scenario, reducing immediate downside risk. Weak PiotroskiF (2) and accumulated deficit ($1.19B) confirm fragility, but liquidity is strong. Bear trap risk is moderate due to cash runway. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-23)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[INFQ]], [[QBTS]], [[QNT]], [[QUBT]], [[RGTI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.4 | 46.85% | 2.49 | 0.5596 | 12.16% | -0.051 | 0.0 |
+| 0.13 | 52.82% | 2.49 | 0.5564 | 11.41% | 0.0769 | 0.0 |
 - **Sympathy Lag Alert:** Trailing surging peer(s): [[QBTS]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $53.46 was 61% above IONQ's recorded price of $33.05 (15 analysts)
-- **[medium] `price_sentiment_divergence`:** IONQ price up 10.3% with significantly lower volume (0 vs 33.18M average, 0.0x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** IONQ sentiment reads bearish (-0.26) while the share price rose 4.8% on Dec 15
+- **[medium] `analyst_target_divergence`:** Analyst mean target $53.46 was 63% above IONQ's recorded price of $32.70 (15 analysts)
+- **[medium] `price_sentiment_divergence`:** IONQ price down 9.7% with lower than average volume (26.37M vs 35.35M average, 0.7x), weak move that may not be sustainable
+- **[medium] `analyst_called_it`:** IONQ rose 26.6% over the 5 sessions to Dec 18. Matt Bryson at Wedbush raised its price target to $75 on Oct 13, 59 days before the move began. Of the 5 firms that published a price target on IONQ in the 90 days before the move, 1 had revised upward, 2 had revised downward and 2 left targets unchanged.
 
 ### Active Narratives
 - IonQ Reports 336% Revenue Growth and Raises Full-Year Guidance *(sent=0.2916666666666667)*

@@ -3,8 +3,8 @@ ticker: TER
 name: "Teradyne, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 76.9
-quant_composite_score: 88.45
+net_score: 82.69
+quant_composite_score: 91.34
 market_cap: 38325565000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 26.31
-s5_sv_pct: 44.41
+s5_d30: 9.34
+s5_sv_pct: 47.42
 s5_dtc: 2.23
-s5_pc_vol: 0.646
-s5_em_5d_pct: 10.24
-s5_div: -0.041
+s5_pc_vol: 0.947
+s5_em_5d_pct: 9.07
+s5_div: 0.042
 s5_wc_mat: 0.0
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -33,7 +33,8 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: af837dc835cd879a3b24875ceadbc5aa76f4a3b3f499b21187bcda1cfde7f914
+- signal/sympathy_lag
+wiki_state_hash: d28b532b645fb23de7cfbde75ea34e474f77e5e6f9410a473bbc54f97d16dc06
 ---
 
 # Teradyne, Inc. (TER)
@@ -44,28 +45,28 @@ wiki_state_hash: af837dc835cd879a3b24875ceadbc5aa76f4a3b3f499b21187bcda1cfde7f91
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 76.90 / 88.45 |
+| Net Score / Quant Composite | 82.69 / 91.34 |
 | Market Cap | $38.33B (Sweet Spot $2B-$80B: Yes) |
 | Price | 245.48 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.886 / 0.021 |
+| Bull / Bear Edge | 1.022 / 0.020 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7409 / 0.9835 / 0.753 |
-| Primary 0.45d Spread / OI / DTE | 24.27% / 4 / 59 |
-| 25d Skew Norm / 5d Delta | 0.0862 / -0.0042 |
-| 25d Call Wing (Spread / OI) | 40.00% / 4.0 |
-| 25d Put Wing (Spread / OI) | 42.37% / 6.0 |
-| Risk Note |  | convexity_gate: spread 24.3%; OI 4 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7080 / 0.9256 / 0.765 |
+| Primary 0.45d Spread / OI / DTE | 34.60% / 9 / 58 |
+| 25d Skew Norm / 5d Delta | 0.0629 / 0.0089 |
+| 25d Call Wing (Spread / OI) | 72.73% / 13.0 |
+| 25d Put Wing (Spread / OI) | 45.76% / 0.0 |
+| Risk Note |  | convexity_gate: spread 34.6%; OI 9 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 36, tag: CLEAN_WINDOW)
+- Earnings: 2027-01-27 (days: 35, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: ROBO (1.26%), SMH (1.04%), QTUM (0.98%)
 
 ## Adversarial Red Team
@@ -79,18 +80,19 @@ wiki_state_hash: af837dc835cd879a3b24875ceadbc5aa76f4a3b3f499b21187bcda1cfde7f91
 | Tribunal Summary | Strong AI-driven growth (70% YoY) and >60% AI revenue mix support bullish thesis. Customer concentration is acknowledged but stable. Inventory build is balanced (50/50). No dilution or churn risks identified in transcript or 10-K. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-23)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[COHU]], [[FORM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 26.31 | 44.41% | 2.23 | 0.6456 | 10.24% | -0.0406 | 0.0 |
+| 9.34 | 47.42% | 2.23 | 0.9466 | 9.07% | 0.0415 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[FORM]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $376.81 was 47% above TER's recorded price of $255.20 (16 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $376.81 was 68% above TER's recorded price of $223.92 (16 analysts)
+- **[medium] `price_sentiment_divergence`:** TER price down 8.3% with significantly lower volume (0 vs 3.37M average, 0.0x), weak move that may not be sustainable
 - **[medium] `price_sentiment_divergence`:** TER price up 7.4% with significantly lower volume (0 vs 3.15M average, 0.0x), weak move that may not be sustainable
-- **[medium] `mention_anomaly`:** TER experiencing significant mention volume spike: 28 mentions (2.4σ above its recent baseline)
 
 ### Active Narratives
 - Teradyne Beats Q3 Estimates on AI Test Demand as Stock Slides 6% *(sent=0.3888888888888889)*

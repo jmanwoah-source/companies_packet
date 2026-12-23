@@ -3,36 +3,37 @@ ticker: BABA
 name: "Alibaba Group Holding Limited"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 1.53
-quant_composite_score: 50.76
+net_score: -7.11
+quant_composite_score: 46.45
 market_cap: 208173674023.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
+liquidity_tier: "NORMAL"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -5.42
-s5_sv_pct: 24.28
+s5_action: "VETO_SQUEEZE"
+s5_d30: 59.36
+s5_sv_pct: 34.67
 s5_dtc: 2.74
-s5_pc_vol: 3.038
-s5_em_5d_pct: 5.64
-s5_div: 0.139
+s5_pc_vol: 0.655
+s5_em_5d_pct: 5.36
+s5_div: -0.165
 s5_wc_mat: null
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
-- liquidity/tight
+- liquidity/normal
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 6edba370b4aa8b5195b247b34943e8a889b79868c24cc0a46f603bab920f9d63
+wiki_state_hash: f40e31a78cc877d5ddd7a67fb5b1b2d1b8493d7ef9e973e70b39dcab9220eca4
 ---
 
 # Alibaba Group Holding Limited (BABA)
@@ -43,23 +44,23 @@ wiki_state_hash: 6edba370b4aa8b5195b247b34943e8a889b79868c24cc0a46f603bab920f9d6
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 1.53 / 50.76 |
+| Net Score / Quant Composite | -7.11 / 46.45 |
 | Market Cap | $208.17B (Sweet Spot $2B-$80B: No) |
 | Price | 83.62 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.398 / 0.385 |
+| Liquidity Tier / Short Wing | NORMAL / OK |
+| Bull / Bear Edge | 0.366 / 0.427 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4268 / 0.3522 / 1.212 |
-| Primary 0.45d Spread / OI / DTE | 0.00% / 5877 / 59 |
-| 25d Skew Norm / 5d Delta | 0.0056 / -0.0215 |
-| 25d Call Wing (Spread / OI) | 8.16% / 3134.0 |
-| 25d Put Wing (Spread / OI) | 8.97% / 5247.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.4243 / 0.2801 / 1.515 |
+| Primary 0.45d Spread / OI / DTE | 8.92% / 5827 / 58 |
+| 25d Skew Norm / 5d Delta | -0.0443 / 0.0537 |
+| 25d Call Wing (Spread / OI) | 5.64% / 6294.0 |
+| 25d Put Wing (Spread / OI) | 6.45% / 6283.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,17 +68,16 @@ wiki_state_hash: 6edba370b4aa8b5195b247b34943e8a889b79868c24cc0a46f603bab920f9d6
 - Constituent ETFs: QTUM (0.97%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-23)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[BIDU]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -5.42 | 24.28% | 2.74 | 3.0375 | 5.64% | 0.1387 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[BIDU]]
+| 59.36 | 34.67% | 2.74 | 0.6547 | 5.36% | -0.1652 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $155.28 was 85% above BABA's recorded price of $83.58 (40 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $153.89 was 81% above BABA's recorded price of $84.65 (40 analysts)
 - **[medium] `options_pc_ratio_extreme`:** BABA put/call volume ratio reached the 98th percentile of its 1-year range (3.04): put activity is unusually heavy relative to this stock's own history.
 - **[medium] `price_sentiment_divergence`:** BABA price down 2.9% with significantly lower volume (0 vs 8.70M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

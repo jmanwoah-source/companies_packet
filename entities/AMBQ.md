@@ -3,8 +3,8 @@ ticker: AMBQ
 name: "Ambiq Micro, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 46.0
-quant_composite_score: 73.0
+net_score: 32.6
+quant_composite_score: 66.3
 market_cap: 1301518414.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 0e0c8dd659a4073fd357da8d703f2ac4fdbc72148208cf2f1c21d02f1d6f7308
+wiki_state_hash: b98d69b405b02a8879c4607131d7c2be89e9f6fea7a15746a9ebf959134d7d4c
 ---
 
 # Ambiq Micro, Inc. (AMBQ)
@@ -32,24 +32,24 @@ wiki_state_hash: 0e0c8dd659a4073fd357da8d703f2ac4fdbc72148208cf2f1c21d02f1d6f730
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 46.00 / 73.00 |
+| Net Score / Quant Composite | 32.60 / 66.30 |
 | Market Cap | $1.30B (Sweet Spot $2B-$80B: No) |
 | Price | 52.31 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.731 / 0.308 |
+| Bull / Bear Edge | 0.703 / 0.415 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7480 / 1.0686 / 0.700 |
-| Primary 0.45d Spread / OI / DTE | 49.35% / 8 / 59 |
-| 25d Skew Norm / 5d Delta | 0.0874 / -0.2327 |
-| 25d Call Wing (Spread / OI) | 92.06% / 13.0 |
-| 25d Put Wing (Spread / OI) | 54.12% / 2.0 |
-| Risk Note |  | convexity_gate: spread 49.4%; OI 8 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7044 / 1.0336 / 0.681 |
+| Primary 0.45d Spread / OI / DTE | 50.75% / 8 / 58 |
+| 25d Skew Norm / 5d Delta | 0.1892 / 0.0336 |
+| 25d Call Wing (Spread / OI) | 85.71% / 84.0 |
+| 25d Put Wing (Spread / OI) | 63.64% / 2.0 |
+| Risk Note |  | convexity_gate: spread 50.7%; OI 8 < 100 |
 
 ## Catalyst & Constituent ETFs
 

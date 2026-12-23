@@ -11,7 +11,7 @@ options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 080ed79db9a1eae8b96840f6f874453eda43091ec3e5e6f3857ddd5d4491cf88
+wiki_state_hash: 66314324cbce6796aedc5757b97645eb803af0aff20a7496b3daea3cb056a8fb
 ---
 
 # York Space Systems, Inc. (YSS)
@@ -36,7 +36,7 @@ wiki_state_hash: 080ed79db9a1eae8b96840f6f874453eda43091ec3e5e6f3857ddd5d4491cf8
 | Market Cap | $558.5M (Sweet Spot $2B-$80B: No) |
 | Price | 4.12 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.135 / 1.057 |
 
 ## 45-DTE Options Surface
@@ -44,12 +44,12 @@ wiki_state_hash: 080ed79db9a1eae8b96840f6f874453eda43091ec3e5e6f3857ddd5d4491cf8
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 1.2774 / 1.6790 / 0.761 |
-| Primary 0.45d Spread / OI / DTE | 60.87% / 13 / 59 |
+| IV 45d / RV 20d / Vol Ratio | 1.1698 / 1.7027 / 0.687 |
+| Primary 0.45d Spread / OI / DTE | 26.09% / 13 / 58 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 127.27% / 78.0 |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 60.9%; OI 13 < 100 |
+| Risk Note |  | convexity_gate: spread 26.1%; OI 13 < 100 |
 
 ## Catalyst & Constituent ETFs
 

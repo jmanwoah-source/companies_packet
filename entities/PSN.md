@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 10.17
-s5_sv_pct: 66.8
+s5_action: "VETO_SQUEEZE"
+s5_d30: 18.64
+s5_sv_pct: 52.09
 s5_dtc: 5.77
-s5_pc_vol: 0.025
-s5_em_5d_pct: 6.19
-s5_div: -0.102
+s5_pc_vol: 0.214
+s5_em_5d_pct: 5.98
+s5_div: -0.16
 s5_wc_mat: 0.0
-s5_updated: "2026-12-18"
+s5_updated: "2026-12-23"
 tags:
 - pillar/defense
 - etf/jedi
@@ -31,8 +31,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- signal/early_inst_bull
-wiki_state_hash: f236e85ee13a9e16f6f867907de73abb1a9bdbd2ff7ea50914874b04b615b1dd
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: 04f3b6292b27f76b07bf21b2f081ee2df0e9a8b8542ad58c1d1a5c373f2de50c
 ---
 
 # Parsons Corporation (PSN)
@@ -55,26 +56,26 @@ wiki_state_hash: f236e85ee13a9e16f6f867907de73abb1a9bdbd2ff7ea50914874b04b615b1d
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4425 / 0.3232 / 1.369 |
-| Primary 0.45d Spread / OI / DTE | 84.75% / 1 / 59 |
-| 25d Skew Norm / 5d Delta | 0.0687 / N/A |
-| 25d Call Wing (Spread / OI) | 98.59% / 2.0 |
-| 25d Put Wing (Spread / OI) | 81.25% / 1.0 |
-| Risk Note |  | convexity_gate: spread 84.7%; OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4624 / 0.3095 / 1.494 |
+| Primary 0.45d Spread / OI / DTE | 100.00% / 1 / 58 |
+| 25d Skew Norm / 5d Delta | 0.1068 / N/A |
+| 25d Call Wing (Spread / OI) | 192.16% / 9.0 |
+| 25d Put Wing (Spread / OI) | 101.37% / 4.0 |
+| Risk Note |  | convexity_gate: spread 100.0%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 50, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 49, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (1.72%), SHLD (1.02%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-18)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-23)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[LDOS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 10.17 | 66.8% | 5.77 | 0.025 | 6.19% | -0.1018 | 0.0 |
+| 18.64 | 52.09% | 5.77 | 0.2143 | 5.98% | -0.1602 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `price_sentiment_divergence`:** PSN price down 2.0% with lower than average volume (603.44K vs 1.01M average, 0.6x), weak move that may not be sustainable
