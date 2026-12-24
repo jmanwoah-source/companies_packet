@@ -3,8 +3,8 @@ ticker: VMI
 name: "Valmont Industries, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 52.37
-quant_composite_score: 76.18
+net_score: 45.91
+quant_composite_score: 72.95
 market_cap: 7748414218.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 0606f48aeef7b38c171ea50bab78094f592adea2f7e1c3d66212128314eec750
+wiki_state_hash: 61a58470f44014afcb1282371b5aa44fd9373b5619c86f4d7d9882bc0212761e
 ---
 
 # Valmont Industries, Inc. (VMI)
@@ -33,28 +33,28 @@ wiki_state_hash: 0606f48aeef7b38c171ea50bab78094f592adea2f7e1c3d66212128314eec75
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 52.37 / 76.18 |
+| Net Score / Quant Composite | 45.91 / 72.95 |
 | Market Cap | $7.75B (Sweet Spot $2B-$80B: Yes) |
 | Price | 404.83 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.742 / 0.248 |
+| Bull / Bear Edge | 0.678 / 0.257 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3133 / 0.3229 / 0.970 |
-| Primary 0.45d Spread / OI / DTE | 32.69% / 0 / 58 |
-| 25d Skew Norm / 5d Delta | 0.2442 / 0.0976 |
-| 25d Call Wing (Spread / OI) | 81.48% / 1.0 |
-| 25d Put Wing (Spread / OI) | 63.87% / 0.0 |
-| Risk Note |  | convexity_gate: spread 32.7%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3222 / 0.3292 / 0.979 |
+| Primary 0.45d Spread / OI / DTE | 35.81% / 0 / 57 |
+| 25d Skew Norm / 5d Delta | 0.1744 / 0.0278 |
+| 25d Call Wing (Spread / OI) | 91.16% / 1.0 |
+| 25d Put Wing (Spread / OI) | 70.21% / 0.0 |
+| Risk Note |  | convexity_gate: spread 35.8%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 54, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.04%)
 
 <!-- STAGE5_START -->

@@ -3,8 +3,8 @@ ticker: HLIT
 name: "Harmonic Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -26.48
-quant_composite_score: 36.76
+net_score: -28.36
+quant_composite_score: 35.82
 market_cap: 1216337271.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: e9c98e7115f36f142416779c79a7c3bd908b829b29c43baeaabc45b8d1d1f7bd
+wiki_state_hash: a07d03276cc3e00000dad8b61343f8529679a936e1d4518a369fc60538ac010f
 ---
 
 # Harmonic Inc. (HLIT)
@@ -31,28 +31,28 @@ wiki_state_hash: e9c98e7115f36f142416779c79a7c3bd908b829b29c43baeaabc45b8d1d1f7b
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -26.48 / 36.76 |
+| Net Score / Quant Composite | -28.36 / 35.82 |
 | Market Cap | $1.22B (Sweet Spot $2B-$80B: No) |
 | Price | 11.32 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.261 / 0.492 |
+| Bull / Bear Edge | 0.262 / 0.510 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.7032 / 0.5276 / 1.333 |
-| Primary 0.45d Spread / OI / DTE | 139.39% / 2 / 58 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 175.00% / 0.0 |
-| Risk Note |  | convexity_gate: spread 139.4%; OI 2 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7036 / 0.4911 / 1.433 |
+| Primary 0.45d Spread / OI / DTE | 96.77% / 4 / 57 |
+| 25d Skew Norm / 5d Delta | -0.2273 / N/A |
+| 25d Call Wing (Spread / OI) | 171.43% / 7.0 |
+| 25d Put Wing (Spread / OI) | 100.00% / 0.0 |
+| Risk Note |  | convexity_gate: spread 96.8%; OI 4 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 46, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

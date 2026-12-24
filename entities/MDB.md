@@ -3,26 +3,26 @@ ticker: MDB
 name: "MongoDB, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 83.64
-quant_composite_score: 91.82
+net_score: 75.24
+quant_composite_score: 87.62
 market_cap: 21768010983.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: "THIN_RISK"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -6.44
-s5_sv_pct: 56.76
+s5_d30: -46.42
+s5_sv_pct: 65.76
 s5_dtc: 2.34
-s5_pc_vol: 1.197
-s5_em_5d_pct: 7.22
-s5_div: -0.178
+s5_pc_vol: 0.566
+s5_em_5d_pct: 6.53
+s5_div: -0.132
 s5_wc_mat: 0.567
-s5_updated: "2026-12-23"
+s5_updated: "2026-12-24"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -33,7 +33,7 @@ tags:
 - liquidity/thin_risk
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: e40f5549453d272c98fe782a214be0099f5144dc8ea69933645ac3da453f75f7
+wiki_state_hash: be4e0f157971b37c6bf9bdc3bace7dcd57af52a2c618ccab6bc91cf7d408c76e
 ---
 
 # MongoDB, Inc. (MDB)
@@ -44,23 +44,23 @@ wiki_state_hash: e40f5549453d272c98fe782a214be0099f5144dc8ea69933645ac3da453f75f
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 83.64 / 91.82 |
+| Net Score / Quant Composite | 75.24 / 87.62 |
 | Market Cap | $21.77B (Sweet Spot $2B-$80B: Yes) |
 | Price | 270.38 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 1.078 / 0.050 |
+| Bull / Bear Edge | 0.947 / 0.115 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4963 / 0.8713 / 0.570 |
-| Primary 0.45d Spread / OI / DTE | 15.19% / 253 / 58 |
-| 25d Skew Norm / 5d Delta | 0.0312 / 0.0074 |
-| 25d Call Wing (Spread / OI) | 10.00% / 219.0 |
-| 25d Put Wing (Spread / OI) | 16.22% / 272.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.4980 / 0.8708 / 0.572 |
+| Primary 0.45d Spread / OI / DTE | 12.70% / 255 / 57 |
+| 25d Skew Norm / 5d Delta | 0.0669 / 0.0431 |
+| 25d Call Wing (Spread / OI) | 17.35% / 241.0 |
+| 25d Put Wing (Spread / OI) | 8.70% / 501.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -78,16 +78,16 @@ wiki_state_hash: e40f5549453d272c98fe782a214be0099f5144dc8ea69933645ac3da453f75f
 | Tribunal Summary | Thesis holds: Strong balance sheet, accelerating revenue, AI tailwinds. Risk is purely structural (liquidity/wing thinness) and valuation sensitivity, not fundamental deterioration. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-23)
+## Stage 5: Live Signal Telemetry (2026-12-24)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ESTC]], [[SNOW]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -6.44 | 56.76% | 2.34 | 1.197 | 7.22% | -0.1776 | 0.567 |
+| -46.42 | 65.76% | 2.34 | 0.5661 | 6.53% | -0.132 | 0.567 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $406.84 was 43% above MDB's recorded price of $282.55 (37 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $406.84 was 44% above MDB's recorded price of $282.17 (37 analysts)
 - **[medium] `trending_stock_bullish`:** MDB is trending bullish with a 2.6% price move and positive sentiment shift
 - **[medium] `price_sentiment_divergence`:** MDB price up 2.6% with significantly lower volume (1.29M vs 2.60M average, 0.5x), weak move that may not be sustainable
 

@@ -3,26 +3,26 @@ ticker: SLAB
 name: "Silicon Laboratories Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -19.17
-quant_composite_score: 40.41
+net_score: -25.58
+quant_composite_score: 37.21
 market_cap: 7539499020.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "DEBIT_SPREAD_45D"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -10.65
-s5_sv_pct: 27.27
+s5_d30: -9.54
+s5_sv_pct: 48.28
 s5_dtc: 4.86
-s5_pc_vol: 0.256
-s5_em_5d_pct: 2.0
-s5_div: 0.35
+s5_pc_vol: 0.153
+s5_em_5d_pct: 1.86
+s5_div: 0.694
 s5_wc_mat: 0.0
-s5_updated: "2026-12-23"
+s5_updated: "2026-12-24"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 61bf94fb9c60a57ce4680f09b3662c867eaa21aaae1c642a75b841102ad5a470
+wiki_state_hash: 917ef00138728f88db0c144951785d03b5a7fbb750de33509d622b0787a2ada7
 ---
 
 # Silicon Laboratories Inc. (SLAB)
@@ -43,12 +43,12 @@ wiki_state_hash: 61bf94fb9c60a57ce4680f09b3662c867eaa21aaae1c642a75b841102ad5a47
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -19.17 / 40.41 |
+| Net Score / Quant Composite | -25.58 / 37.21 |
 | Market Cap | $7.54B (Sweet Spot $2B-$80B: Yes) |
 | Price | 225.84 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.394 / 0.559 |
+| Bull / Bear Edge | 0.356 / 0.578 |
 
 ## 45-DTE Options Surface
 
@@ -64,17 +64,17 @@ wiki_state_hash: 61bf94fb9c60a57ce4680f09b3662c867eaa21aaae1c642a75b841102ad5a47
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 42, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 41, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.86%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-23)
+## Stage 5: Live Signal Telemetry (2026-12-24)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[MCHP]], [[ON]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -10.65 | 27.27% | 4.86 | 0.2562 | 2.0% | 0.35 | 0.0 |
+| -9.54 | 48.28% | 4.86 | 0.1529 | 1.86% | 0.6936 | 0.0 |
 - **Sympathy Lag Alert:** Trailing surging peer(s): [[MCHP]]
 
 ### PRO Anomalies

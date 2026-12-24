@@ -7,7 +7,7 @@ entity_count: 24
 tags:
   - hub/pillar
   - pillar/nextgen_compute
-wiki_state_hash: 554606672c779794511ee80056c8acaab93dc7207911c31c34bc406eb03cac56
+wiki_state_hash: 4d8e464d283047ae7d1d6f088428b0efacf7d0802b01babf07e0a814a170d428
 ---
 
 # Next-Gen Compute & Quantum (HUB_NEXTGEN_COMPUTE)
@@ -16,7 +16,7 @@ wiki_state_hash: 554606672c779794511ee80056c8acaab93dc7207911c31c34bc406eb03cac5
 
 | Benchmark | Price | 20d RS (%) | 20d RV | Verdict | Regime Mult | US10Y |
 |---|---|---|---|---|---|---|
-| QTUM | 127.92 | 10.17 | 0.4351 | NEUTRAL | 0.90 | 5.03 |
+| QTUM | 128.68 | 10.90 | 0.4347 | CAUTIOUS_FRICTION | 0.82 | 5.04 |
 
 ## GOLDEN Setups
 
@@ -28,27 +28,27 @@ wiki_state_hash: 554606672c779794511ee80056c8acaab93dc7207911c31c34bc406eb03cac5
 
 ## All Entities (24)
 
-- [[BABA]] — NEUTRAL (net -7.11, APPROVED)
-- [[BIDU]] — NEUTRAL (net 29.90, NOTE_LOW_LIQ)
-- [[CRUS]] — NEUTRAL (net 80.09, NOTE_LOW_LIQ)
-- [[CRWV]] — NEUTRAL (net -84.68, APPROVED)
-- [[HQ]] — NEUTRAL (net 19.60, NOTE_LOW_LIQ)
-- [[INFQ]] — NEUTRAL (net -63.26, NOTE_LOW_LIQ)
-- [[IONQ]] — NEUTRAL (net -79.40, APPROVED)
-- [[LMT]] — NEUTRAL (net 61.88, NOTE_LOW_LIQ)
-- [[LSCC]] — NEUTRAL (net 12.83, APPROVED)
-- [[MDB]] — NEUTRAL (net 83.64, APPROVED)
-- [[MKSI]] — NEUTRAL (net 40.68, APPROVED)
-- [[NBIS]] — NEUTRAL (net -2.42, APPROVED)
-- [[NET]] — NEUTRAL (net -67.44, APPROVED)
-- [[NOC]] — NEUTRAL (net 72.10, NOTE_LOW_LIQ)
-- [[NOK]] — NEUTRAL (net -31.14, APPROVED)
-- [[ONTO]] — NEUTRAL (net -35.42, NOTE_LOW_LIQ)
-- [[QNT]] — NEUTRAL (net -72.64, NOTE_LOW_LIQ)
-- [[QUBT]] — NEUTRAL (net -20.06, NOTE_LOW_LIQ)
-- [[RDNT]] — NEUTRAL (net -76.59, NOTE_LOW_LIQ)
-- [[RGTI]] — NEUTRAL (net -38.78, APPROVED)
-- [[RTX]] — NEUTRAL (net 46.76, APPROVED)
-- [[SNOW]] — NEUTRAL (net -60.85, APPROVED)
-- [[TSEM]] — NEUTRAL (net 63.57, NOTE_LOW_LIQ)
-- [[WIT]] — NEUTRAL (net 36.18, NOTE_CONVEXITY)
+- [[BABA]] — NEUTRAL (net -12.57, APPROVED)
+- [[BIDU]] — NEUTRAL (net 34.59, APPROVED)
+- [[CRUS]] — NEUTRAL (net 83.62, NOTE_LOW_LIQ)
+- [[CRWV]] — WATCHLIST (net -86.29, APPROVED)
+- [[HQ]] — NEUTRAL (net 12.44, NOTE_CONVEXITY)
+- [[INFQ]] — NEUTRAL (net -67.47, NOTE_CONVEXITY)
+- [[IONQ]] — NEUTRAL (net -81.73, APPROVED)
+- [[LMT]] — NEUTRAL (net 54.93, NOTE_CONVEXITY)
+- [[LSCC]] — NEUTRAL (net -3.28, APPROVED)
+- [[MDB]] — NEUTRAL (net 75.24, APPROVED)
+- [[MKSI]] — NEUTRAL (net 45.68, APPROVED)
+- [[NBIS]] — NEUTRAL (net -5.07, APPROVED)
+- [[NET]] — NEUTRAL (net -64.55, APPROVED)
+- [[NOC]] — NEUTRAL (net 67.13, APPROVED)
+- [[NOK]] — NEUTRAL (net -30.16, APPROVED)
+- [[ONTO]] — NEUTRAL (net -26.38, NOTE_LOW_LIQ)
+- [[QNT]] — NEUTRAL (net -78.59, APPROVED)
+- [[QUBT]] — NEUTRAL (net -28.43, APPROVED)
+- [[RDNT]] — NEUTRAL (net -86.44, NOTE_LOW_LIQ)
+- [[RGTI]] — NEUTRAL (net -45.41, APPROVED)
+- [[RTX]] — NEUTRAL (net 38.96, APPROVED)
+- [[SNOW]] — NEUTRAL (net -65.14, APPROVED)
+- [[TSEM]] — NEUTRAL (net 67.91, NOTE_LOW_LIQ)
+- [[WIT]] — NEUTRAL (net 28.79, NOTE_CONVEXITY)

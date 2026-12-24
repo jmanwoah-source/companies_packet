@@ -3,8 +3,8 @@ ticker: AZZ
 name: "AZZ Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 59.08
-quant_composite_score: 79.54
+net_score: 49.94
+quant_composite_score: 74.97
 market_cap: 3790321076.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 23.48
-s5_sv_pct: 34.71
+s5_action: "MONITOR"
+s5_d30: -14.63
+s5_sv_pct: 45.15
 s5_dtc: 3.26
-s5_pc_vol: 9.0
-s5_em_5d_pct: 6.26
+s5_pc_vol: null
+s5_em_5d_pct: 5.98
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-23"
+s5_updated: "2026-12-24"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,11 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
-- signal/retail_crowded
 - signal/skew_extreme
-wiki_state_hash: a921ad732737ca1b344a7f8264b1172371c75a474282161672c3bc455571afcc
+wiki_state_hash: d5f853b01f49e4191f10896d387b7e48a9c35ff80f121477e6352ef811571f86
 ---
 
 # AZZ Inc. (AZZ)
@@ -45,28 +42,28 @@ wiki_state_hash: a921ad732737ca1b344a7f8264b1172371c75a474282161672c3bc455571afc
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 59.08 / 79.54 |
+| Net Score / Quant Composite | 49.94 / 74.97 |
 | Market Cap | $3.79B (Sweet Spot $2B-$80B: Yes) |
 | Price | 126.67 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.654 / 0.077 |
+| Bull / Bear Edge | 0.581 / 0.115 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.3700 / 0.3173 / 1.166 |
-| Primary 0.45d Spread / OI / DTE | 53.97% / 209 / 58 |
-| 25d Skew Norm / 5d Delta | 0.1151 / 0.0507 |
-| 25d Call Wing (Spread / OI) | 110.08% / 19.0 |
-| 25d Put Wing (Spread / OI) | 76.69% / 3.0 |
-| Risk Note |  | convexity_gate: spread 54.0% |
+| IV 45d / RV 20d / Vol Ratio | 0.3667 / 0.3172 / 1.156 |
+| Primary 0.45d Spread / OI / DTE | 54.24% / 209 / 57 |
+| 25d Skew Norm / 5d Delta | 0.1533 / 0.0889 |
+| 25d Call Wing (Spread / OI) | 98.04% / 19.0 |
+| 25d Put Wing (Spread / OI) | 106.25% / 3.0 |
+| Risk Note |  | convexity_gate: spread 54.2% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-06 (days: 14, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-06 (days: 13, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: GRID (0.02%)
 
 ## Adversarial Red Team
@@ -80,16 +77,16 @@ wiki_state_hash: a921ad732737ca1b344a7f8264b1172371c75a474282161672c3bc455571afc
 | Tribunal Summary | Strong Q2 results (+16.7% sales) and raised guidance support CALL thesis. Risks include winter seasonality and substrate lead times, but backlog remains steady. No dilution or churn detected. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-23)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-24)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 23.48 | 34.71% | 3.26 | 9.0 | 6.26% | None | 0.0 |
+| -14.63 | 45.15% | 3.26 | None | 5.98% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $162.30 was 28% above AZZ's recorded price of $126.13 (10 analysts)
-- **[medium] `sentiment_price_divergence`:** AZZ sentiment reads bullish (0.63) while the share price fell 0.5% on Dec 22
-- **[medium] `options_pc_ratio_extreme`:** AZZ put/call volume ratio reached the 96th percentile of its 1-year range (9.00): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $162.30 was 28% above AZZ's recorded price of $126.67 (10 analysts)
+- **[medium] `options_skew_extreme`:** AZZ 25-delta skew flattened to the 3rd percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
+- **[medium] `volume_drop_anomaly`:** AZZ shows unusual volume drop: 82.50K vs 210.67K average (0.4x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

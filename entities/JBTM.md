@@ -3,8 +3,8 @@ ticker: JBTM
 name: "JBT Marel Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 21.94
-quant_composite_score: 60.97
+net_score: 30.15
+quant_composite_score: 65.08
 market_cap: 6545632885.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -16,13 +16,13 @@ pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: 0.0
-s5_sv_pct: 67.38
+s5_sv_pct: 85.46
 s5_dtc: 11.33
 s5_pc_vol: 0.0
-s5_em_5d_pct: 4.06
+s5_em_5d_pct: 4.19
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-23"
+s5_updated: "2026-12-24"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 5027fe4eb6b1142a3fdf496f55123b8db42a66bceecdf8a355e9afb0743dea4f
+wiki_state_hash: 811ac5ee86b9aca4b73904ced5e6ddf51a7a1b2ec244fa2f0d1d1f34a55e4c85
 ---
 
 # JBT Marel Corporation (JBTM)
@@ -42,28 +42,28 @@ wiki_state_hash: 5027fe4eb6b1142a3fdf496f55123b8db42a66bceecdf8a355e9afb0743dea4
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 21.94 / 60.97 |
+| Net Score / Quant Composite | 30.15 / 65.08 |
 | Market Cap | $6.55B (Sweet Spot $2B-$80B: Yes) |
 | Price | 128.15 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.463 / 0.273 |
+| Bull / Bear Edge | 0.469 / 0.205 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.2751 / 0.1945 / 1.415 |
-| Primary 0.45d Spread / OI / DTE | 54.95% / 0 / 58 |
-| 25d Skew Norm / 5d Delta | 0.2824 / 0.0525 |
-| 25d Call Wing (Spread / OI) | 165.43% / 0.0 |
-| 25d Put Wing (Spread / OI) | 113.04% / 0.0 |
-| Risk Note |  | convexity_gate: spread 54.9%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.2979 / 0.2131 / 1.398 |
+| Primary 0.45d Spread / OI / DTE | 72.00% / 0 / 57 |
+| 25d Skew Norm / 5d Delta | 0.1158 / -0.1141 |
+| 25d Call Wing (Spread / OI) | 180.49% / 0.0 |
+| 25d Put Wing (Spread / OI) | 163.64% / 0.0 |
+| Risk Note |  | convexity_gate: spread 72.0%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-22 (days: 60, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.71%)
 
 ## Adversarial Red Team
@@ -77,18 +77,18 @@ wiki_state_hash: 5027fe4eb6b1142a3fdf496f55123b8db42a66bceecdf8a355e9afb0743dea4
 | Tribunal Summary | Thesis relies on 2028 margin target, but near-term CPG weakness and tariff-driven supply chain distractions create execution risk. Low liquidity and thin short wing amplify downside if guidance slips. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-23)
+## Stage 5: Live Signal Telemetry (2026-12-24)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 67.38% | 11.33 | 0.0 | 4.06% | None | 0.0 |
+| 0.0 | 85.46% | 11.33 | 0.0 | 4.19% | None | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `price_sentiment_divergence`:** JBTM price up 3.0% with significantly lower volume (0 vs 522.52K average, 0.0x), weak move that may not be sustainable
 - **[medium] `analyst_target_divergence`:** Analyst mean target $160.13 was 25% above JBTM's recorded price of $127.69 (8 analysts)
 - **[medium] `options_skew_extreme`:** JBTM 25-delta skew flattened to the 5th percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
-- **[medium] `sentiment_price_divergence`:** JBTM sentiment reads bearish (-1.00) while the share price rose 1.1% on Dec 21
 
 ### Active Narratives
 - Several Companies Experience Changes in Benchmark Index Membership *(sent=-0.01818181818181818)*

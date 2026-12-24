@@ -3,36 +3,37 @@ ticker: CACI
 name: "CACI International Inc"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 13.14
-quant_composite_score: 56.57
+net_score: 17.54
+quant_composite_score: 58.77
 market_cap: 16007377906.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "RICH_VOL"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 1.24
-s5_sv_pct: 44.06
+s5_d30: 5.25
+s5_sv_pct: 70.74
 s5_dtc: 7.03
-s5_pc_vol: 0.556
-s5_em_5d_pct: 5.09
-s5_div: 0.758
+s5_pc_vol: 0.12
+s5_em_5d_pct: 4.95
+s5_div: 0.723
 s5_wc_mat: 0.0
-s5_updated: "2026-12-23"
+s5_updated: "2026-12-24"
 tags:
 - pillar/defense
 - etf/jedi
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/note_convexity
+- liquidity/thin_risk
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 99348cf1df9ce7ce353f76ac506a4d98bc3ac6d63ad4fb7b0b94e9cb0ffeb4da
+wiki_state_hash: 424181f31bb060ed12c301903e470db7f525b3e71ec5608286b5d2a26dffb62e
 ---
 
 # CACI International Inc (CACI)
@@ -43,28 +44,28 @@ wiki_state_hash: 99348cf1df9ce7ce353f76ac506a4d98bc3ac6d63ad4fb7b0b94e9cb0ffeb4d
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 13.14 / 56.57 |
+| Net Score / Quant Composite | 17.54 / 58.77 |
 | Market Cap | $16.01B (Sweet Spot $2B-$80B: Yes) |
 | Price | 720.67 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.469 / 0.357 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.613 / 0.463 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4172 / 0.3592 / 1.161 |
-| Primary 0.45d Spread / OI / DTE | 19.97% / 0 / 58 |
-| 25d Skew Norm / 5d Delta | 0.0266 / 0.0875 |
-| 25d Call Wing (Spread / OI) | 45.66% / 0.0 |
-| 25d Put Wing (Spread / OI) | 38.50% / 0.0 |
-| Risk Note |  | convexity_gate: spread 20.0%; OI 0 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.4150 / 0.3645 / 1.139 |
+| Primary 0.45d Spread / OI / DTE | 18.71% / 0 / 57 |
+| 25d Skew Norm / 5d Delta | -0.0195 / 0.0414 |
+| 25d Call Wing (Spread / OI) | 51.28% / 1.0 |
+| 25d Put Wing (Spread / OI) | 31.27% / 0.0 |
+| Risk Note |  | convexity_gate: OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-20 (days: 28, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-20 (days: 27, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: JEDI (1.38%)
 
 ## Adversarial Red Team
@@ -79,13 +80,13 @@ wiki_state_hash: 99348cf1df9ce7ce353f76ac506a4d98bc3ac6d63ad4fb7b0b94e9cb0ffeb4d
 | Tribunal Summary | CACI is not a diversified tech firm but a leveraged bet on the U.S. federal defense budget, with 95.6% of revenue derived from the government and over half tied to the Department of War. The 10-K explicitly flags that changes in budgetary priorities, continuing resolutions, or debarment would materially and adversely affect the business, creating a single-point-of-failure risk that no amount of backlog can mitigate if the sovereign customer shifts spending. While the GFY27 PBR proposes increased defense spending, the reliance on annual appropriations and reconciliation bills introduces signifi |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-23)
+## Stage 5: Live Signal Telemetry (2026-12-24)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[LDOS]], [[SAIC]], [[TLS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 1.24 | 44.06% | 7.03 | 0.5556 | 5.09% | 0.7583 | 0.0 |
+| 5.25 | 70.74% | 7.03 | 0.12 | 4.95% | 0.7233 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `price_sentiment_divergence`:** CACI price down 2.6% with significantly lower volume (0 vs 234.17K average, 0.0x), weak move that may not be sustainable

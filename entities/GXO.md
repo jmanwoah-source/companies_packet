@@ -3,8 +3,8 @@ ticker: GXO
 name: "GXO Logistics, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 6.6
-quant_composite_score: 53.3
+net_score: -13.49
+quant_composite_score: 43.26
 market_cap: 6329633688.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: ca0da093f043745dd9d85d7c9c01d78a6e1fc8d09367792e43992f864ae7f3b8
+wiki_state_hash: bd401e330371d4e228648585c9b695a17aa5ae58a4ba1f02e93ffe9dec399222
 ---
 
 # GXO Logistics, Inc. (GXO)
@@ -33,28 +33,28 @@ wiki_state_hash: ca0da093f043745dd9d85d7c9c01d78a6e1fc8d09367792e43992f864ae7f3b
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 6.60 / 53.30 |
+| Net Score / Quant Composite | -13.49 / 43.26 |
 | Market Cap | $6.33B (Sweet Spot $2B-$80B: Yes) |
 | Price | 56.00 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.402 / 0.346 |
+| Bull / Bear Edge | 0.322 / 0.437 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.3428 / 0.2823 / 1.214 |
-| Primary 0.45d Spread / OI / DTE | 51.06% / 430 / 58 |
-| 25d Skew Norm / 5d Delta | 0.0989 / -0.0331 |
-| 25d Call Wing (Spread / OI) | 17.14% / 13605.0 |
-| 25d Put Wing (Spread / OI) | 66.67% / 16.0 |
-| Risk Note |  | convexity_gate: spread 51.1% |
+| IV 45d / RV 20d / Vol Ratio | 0.3270 / 0.2825 / 1.158 |
+| Primary 0.45d Spread / OI / DTE | 21.78% / 430 / 57 |
+| 25d Skew Norm / 5d Delta | 0.2248 / 0.0928 |
+| 25d Call Wing (Spread / OI) | 35.29% / 13616.0 |
+| 25d Put Wing (Spread / OI) | 36.62% / 28.0 |
+| Risk Note |  | convexity_gate: spread 21.8% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 48, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 47, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.29%)
 
 <!-- STAGE5_START -->

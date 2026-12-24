@@ -2,9 +2,9 @@
 ticker: CRWV
 name: "CoreWeave, Inc. Class A Common Stock"
 pillar: NEXTGEN_COMPUTE
-tier: NEUTRAL
-net_score: -84.68
-quant_composite_score: 7.66
+tier: WATCHLIST
+net_score: -86.29
+quant_composite_score: 6.85
 market_cap: 31259107996.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -15,27 +15,27 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 65.36
-s5_sv_pct: 50.08
+s5_d30: 53.79
+s5_sv_pct: 47.22
 s5_dtc: 1.49
-s5_pc_vol: 1.67
-s5_em_5d_pct: 11.89
-s5_div: 0.145
+s5_pc_vol: 1.38
+s5_em_5d_pct: 11.2
+s5_div: 0.115
 s5_wc_mat: 0.704
-s5_updated: "2026-12-23"
+s5_updated: "2026-12-24"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/neutral
+- tier/watchlist
 - gate/approved
 - liquidity/tight
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: c9403d16bd54d83406a2a7591c3a894dd904324e47c7a5a1561cfad1e2b2bd83
+wiki_state_hash: 306264c6d242a5699d4bff23bca17053e86105dfefaf7fb52d957ef0df97517e
 ---
 
 # CoreWeave, Inc. Class A Common Stock (CRWV)
@@ -45,24 +45,24 @@ wiki_state_hash: c9403d16bd54d83406a2a7591c3a894dd904324e47c7a5a1561cfad1e2b2bd8
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -84.68 / 7.66 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -86.29 / 6.85 |
 | Market Cap | $31.26B (Sweet Spot $2B-$80B: Yes) |
 | Price | 55.51 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.099 / 1.157 |
+| Bull / Bear Edge | 0.091 / 1.200 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8267 / 1.1480 / 0.720 |
-| Primary 0.45d Spread / OI / DTE | 1.74% / 6166 / 58 |
-| 25d Skew Norm / 5d Delta | 0.1194 / -0.0996 |
-| 25d Call Wing (Spread / OI) | 0.00% / 19429.0 |
-| 25d Put Wing (Spread / OI) | 7.97% / 9921.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7847 / 1.0574 / 0.742 |
+| Primary 0.45d Spread / OI / DTE | 5.78% / 4957 / 57 |
+| 25d Skew Norm / 5d Delta | 0.0747 / -0.1443 |
+| 25d Call Wing (Spread / OI) | 4.76% / 19777.0 |
+| 25d Put Wing (Spread / OI) | 6.45% / 13915.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -80,18 +80,18 @@ wiki_state_hash: c9403d16bd54d83406a2a7591c3a894dd904324e47c7a5a1561cfad1e2b2bd8
 | Tribunal Summary | PUT thesis is fundamentally broken. Despite low AltmanZ, the 10-K and transcript reveal a hyper-growth monopoly with $133B backlog, rising margins, and sold-out capacity through 2027. This is a classic short-squeeze setup, not a distress play. The 'distress' metrics are misleading for a high-growth infra provider. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-23)
+## Stage 5: Live Signal Telemetry (2026-12-24)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[NBIS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 65.36 | 50.08% | 1.49 | 1.6703 | 11.89% | 0.1451 | 0.704 |
+| 53.79 | 47.22% | 1.49 | 1.38 | 11.2% | 0.115 | 0.704 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $105.68 was 102% above CRWV's recorded price of $52.27 (41 analysts)
-- **[medium] `sentiment_price_divergence`:** CRWV sentiment reads bullish (0.15) while the share price fell 4.7% on Dec 22
-- **[medium] `options_pc_ratio_extreme`:** CRWV put/call volume ratio reached the 98th percentile of its 1-year range (1.67): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $105.68 was 89% above CRWV's recorded price of $55.74 (41 analysts)
+- **[medium] `options_pc_ratio_extreme`:** CRWV put/call volume ratio reached the 96th percentile of its 1-year range (1.38): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `price_sentiment_divergence`:** CRWV price up 6.6% with lower than average volume (40.82M vs 52.96M average, 0.8x), weak move that may not be sustainable
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-12, mat=0.704)
 - [MODIFIED] A description of the risks and uncertainties associated with our business is set forth below. You should carefully consider the risks and uncertainties described below, together with the other informa

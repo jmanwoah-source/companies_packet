@@ -7,7 +7,7 @@ entity_count: 40
 tags:
   - hub/pillar
   - pillar/defense
-wiki_state_hash: bd6b8717e4d6be24da8b37295b0be60ef3c66b1ec960122201f5d92eb5921a27
+wiki_state_hash: 6c598215e4375b7c259d2c8a72af6118f2c3cf45c0d1494425bd44f67fc1f462
 ---
 
 # Defense & Aerospace (HUB_DEFENSE)
@@ -16,7 +16,7 @@ wiki_state_hash: bd6b8717e4d6be24da8b37295b0be60ef3c66b1ec960122201f5d92eb5921a2
 
 | Benchmark | Price | 20d RS (%) | 20d RV | Verdict | Regime Mult | US10Y |
 |---|---|---|---|---|---|---|
-| SHLD | 65.98 | 14.31 | 0.2076 | NEUTRAL | 0.90 | 5.03 |
+| SHLD | 66.36 | 13.26 | 0.2053 | CAUTIOUS_FRICTION | 0.82 | 5.04 |
 
 ## GOLDEN Setups
 
@@ -28,43 +28,43 @@ wiki_state_hash: bd6b8717e4d6be24da8b37295b0be60ef3c66b1ec960122201f5d92eb5921a2
 
 ## All Entities (40)
 
-- [[AADX]] — NEUTRAL (net -32.09, NOTE_LOW_LIQ)
-- [[ACHR]] — NEUTRAL (net 40.36, APPROVED)
-- [[AMTM]] — NEUTRAL (net 73.25, NOTE_CONVEXITY)
-- [[ARXS]] — NEUTRAL (net -16.82, NOTE_LOW_LIQ)
-- [[ASTS]] — NEUTRAL (net -68.33, APPROVED)
-- [[ATRO]] — NEUTRAL (net 32.17, NOTE_LOW_LIQ)
-- [[AVAV]] — NEUTRAL (net -53.64, NOTE_LOW_LIQ)
-- [[AVEX]] — NEUTRAL (net -78.11, NOTE_LOW_LIQ)
-- [[AXON]] — NEUTRAL (net -50.95, APPROVED)
-- [[BA]] — NEUTRAL (net -77.80, APPROVED)
-- [[BBAI]] — NEUTRAL (net -49.83, NOTE_CONVEXITY)
-- [[BETA]] — NEUTRAL (net -36.22, NOTE_CONVEXITY)
-- [[BKSY]] — NEUTRAL (net -59.23, NOTE_LOW_LIQ)
-- [[BWXT]] — NEUTRAL (net -3.53, APPROVED)
-- [[CACI]] — NEUTRAL (net 13.14, NOTE_LOW_LIQ)
-- [[CDRE]] — NEUTRAL (net -20.70, NOTE_LOW_LIQ)
-- [[ESLT]] — NEUTRAL (net -8.63, NOTE_LOW_LIQ)
-- [[FEIM]] — NEUTRAL (net 70.70, NOTE_LOW_LIQ)
-- [[FTAI]] — NEUTRAL (net -82.68, NOTE_LOW_LIQ)
-- [[GD]] — NEUTRAL (net 77.17, NOTE_LOW_LIQ)
-- [[HAWK]] — NEUTRAL (net -5.60, NOTE_LOW_LIQ)
-- [[HII]] — NEUTRAL (net 61.78, NOTE_LOW_LIQ)
-- [[HONA]] — NEUTRAL (net 52.31, NOTE_LOW_LIQ)
-- [[HWM]] — NEUTRAL (net 72.39, NOTE_CONVEXITY)
-- [[IRDM]] — NEUTRAL (net 35.45, NOTE_CONVEXITY)
-- [[KRMN]] — NEUTRAL (net -16.35, NOTE_LOW_LIQ)
-- [[KTOS]] — NEUTRAL (net 7.28, APPROVED)
-- [[LDOS]] — NEUTRAL (net 66.96, NOTE_LOW_LIQ)
-- [[LHX]] — NEUTRAL (net 49.94, NOTE_LOW_LIQ)
-- [[LUNR]] — NEUTRAL (net -71.75, NOTE_LOW_LIQ)
-- [[MRCY]] — NEUTRAL (net 44.69, NOTE_LOW_LIQ)
-- [[OSIS]] — NEUTRAL (net 38.72, NOTE_LOW_LIQ)
-- [[PL]] — NEUTRAL (net -27.21, APPROVED)
-- [[PSN]] — NEUTRAL (net 4.94, NOTE_LOW_LIQ)
-- [[RDW]] — NEUTRAL (net -56.04, NOTE_LOW_LIQ)
-- [[RKLB]] — NEUTRAL (net -34.90, APPROVED)
-- [[SAIC]] — NEUTRAL (net 85.29, NOTE_LOW_LIQ)
-- [[TLS]] — NEUTRAL (net 13.51, NOTE_LOW_LIQ)
-- [[VOYG]] — NEUTRAL (net -77.20, NOTE_LOW_LIQ)
-- [[YSS]] — NEUTRAL (net -79.47, NOTE_LOW_LIQ)
+- [[AADX]] — NEUTRAL (net -41.13, NOTE_CONVEXITY)
+- [[ACHR]] — NEUTRAL (net 33.63, NOTE_CONVEXITY)
+- [[AMTM]] — NEUTRAL (net 45.59, NOTE_LOW_LIQ)
+- [[ARXS]] — NEUTRAL (net -20.02, NOTE_LOW_LIQ)
+- [[ASTS]] — NEUTRAL (net -71.97, APPROVED)
+- [[ATRO]] — NEUTRAL (net 34.92, NOTE_LOW_LIQ)
+- [[AVAV]] — NEUTRAL (net -65.00, NOTE_LOW_LIQ)
+- [[AVEX]] — NEUTRAL (net -88.60, NOTE_LOW_LIQ)
+- [[AXON]] — NEUTRAL (net -51.90, APPROVED)
+- [[BA]] — NEUTRAL (net -77.57, APPROVED)
+- [[BBAI]] — NEUTRAL (net -54.12, NOTE_CONVEXITY)
+- [[BETA]] — NEUTRAL (net -38.53, NOTE_LOW_LIQ)
+- [[BKSY]] — NEUTRAL (net -68.64, NOTE_LOW_LIQ)
+- [[BWXT]] — NEUTRAL (net -10.73, APPROVED)
+- [[CACI]] — NEUTRAL (net 17.54, NOTE_CONVEXITY)
+- [[CDRE]] — NEUTRAL (net -26.23, NOTE_CONVEXITY)
+- [[ESLT]] — NEUTRAL (net -11.18, NOTE_CONVEXITY)
+- [[FEIM]] — NEUTRAL (net 73.75, NOTE_LOW_LIQ)
+- [[FTAI]] — NEUTRAL (net -84.09, NOTE_LOW_LIQ)
+- [[GD]] — NEUTRAL (net 68.86, APPROVED)
+- [[HAWK]] — NEUTRAL (net -21.45, NOTE_LOW_LIQ)
+- [[HII]] — NEUTRAL (net 55.57, NOTE_CONVEXITY)
+- [[HONA]] — NEUTRAL (net 32.94, APPROVED)
+- [[HWM]] — NEUTRAL (net 74.80, NOTE_CONVEXITY)
+- [[IRDM]] — NEUTRAL (net 28.55, NOTE_CONVEXITY)
+- [[KRMN]] — NEUTRAL (net -31.38, NOTE_LOW_LIQ)
+- [[KTOS]] — NEUTRAL (net 1.54, APPROVED)
+- [[LDOS]] — NEUTRAL (net 44.91, NOTE_CONVEXITY)
+- [[LHX]] — NEUTRAL (net 49.13, APPROVED)
+- [[LUNR]] — NEUTRAL (net -69.42, NOTE_CONVEXITY)
+- [[MRCY]] — NEUTRAL (net 28.66, NOTE_LOW_LIQ)
+- [[OSIS]] — NEUTRAL (net 34.82, NOTE_LOW_LIQ)
+- [[PL]] — NEUTRAL (net -33.31, APPROVED)
+- [[PSN]] — NEUTRAL (net 6.87, NOTE_CONVEXITY)
+- [[RDW]] — NEUTRAL (net -61.59, APPROVED)
+- [[RKLB]] — NEUTRAL (net -38.53, APPROVED)
+- [[SAIC]] — NEUTRAL (net 83.39, NOTE_LOW_LIQ)
+- [[TLS]] — NEUTRAL (net 10.87, NOTE_LOW_LIQ)
+- [[VOYG]] — NEUTRAL (net -82.37, NOTE_LOW_LIQ)
+- [[YSS]] — NEUTRAL (net -81.55, NOTE_LOW_LIQ)

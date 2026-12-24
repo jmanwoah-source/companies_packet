@@ -7,7 +7,7 @@ entity_count: 17
 tags:
   - hub/pillar
   - pillar/physical_ai_robotics
-wiki_state_hash: 42dd10614532d5390b223aedb8836f66993c2c01fc31bd89896ec41109d0fa59
+wiki_state_hash: 1bb0886188c63ed58843ddb5b640b0dda08f54a3c5f6e4fba851d4aecda8f88a
 ---
 
 # Physical AI & Robotics (HUB_PHYSICAL_AI_ROBOTICS)
@@ -16,7 +16,7 @@ wiki_state_hash: 42dd10614532d5390b223aedb8836f66993c2c01fc31bd89896ec41109d0fa5
 
 | Benchmark | Price | 20d RS (%) | 20d RV | Verdict | Regime Mult | US10Y |
 |---|---|---|---|---|---|---|
-| ROBO | 71.87 | 9.08 | 0.3383 | NEUTRAL | 0.90 | 5.03 |
+| ROBO | 72.95 | 11.65 | 0.3368 | CAUTIOUS_FRICTION | 0.82 | 5.04 |
 
 ## GOLDEN Setups
 
@@ -24,26 +24,24 @@ wiki_state_hash: 42dd10614532d5390b223aedb8836f66993c2c01fc31bd89896ec41109d0fa5
 
 ## MIRAGE_SHORT Setups
 
-| Ticker | Net Score | Gate | Liquidity | Sweet Spot |
-|---|---|---|---|---|
-| [[XPEV]] | -89.13 | APPROVED | TIGHT | Yes |
+- None
 
 ## All Entities (17)
 
-- [[AMBA]] — NEUTRAL (net -68.11, NOTE_LOW_LIQ)
-- [[CGNX]] — NEUTRAL (net 44.06, NOTE_LOW_LIQ)
-- [[COHR]] — NEUTRAL (net -43.89, APPROVED)
-- [[DE]] — NEUTRAL (net -68.50, APPROVED)
-- [[GXO]] — NEUTRAL (net 6.60, NOTE_LOW_LIQ)
-- [[IPGP]] — NEUTRAL (net 56.90, NOTE_LOW_LIQ)
-- [[JBTM]] — NEUTRAL (net 21.94, NOTE_LOW_LIQ)
-- [[JOBY]] — NEUTRAL (net -19.55, NOTE_LOW_LIQ)
-- [[NDSN]] — NEUTRAL (net 60.13, NOTE_LOW_LIQ)
-- [[NOVT]] — NEUTRAL (net -60.45, NOTE_LOW_LIQ)
-- [[OCTV]] — NEUTRAL (net 68.02, NOTE_CONVEXITY)
-- [[ONDS]] — NEUTRAL (net 7.44, APPROVED)
-- [[OUST]] — NEUTRAL (net -70.15, NOTE_LOW_LIQ)
-- [[ROK]] — NEUTRAL (net 24.42, NOTE_CONVEXITY)
-- [[SYM]] — NEUTRAL (net 76.96, APPROVED)
-- [[XPEV]] — MIRAGE_SHORT (net -89.13, APPROVED)
-- [[ZBRA]] — NEUTRAL (net -13.65, NOTE_LOW_LIQ)
+- [[AMBA]] — NEUTRAL (net -71.78, APPROVED)
+- [[CGNX]] — NEUTRAL (net 41.23, APPROVED)
+- [[COHR]] — NEUTRAL (net -41.22, APPROVED)
+- [[DE]] — NEUTRAL (net -63.60, APPROVED)
+- [[GXO]] — NEUTRAL (net -13.49, NOTE_LOW_LIQ)
+- [[IPGP]] — NEUTRAL (net 49.20, NOTE_LOW_LIQ)
+- [[JBTM]] — NEUTRAL (net 30.15, NOTE_LOW_LIQ)
+- [[JOBY]] — NEUTRAL (net -30.56, APPROVED)
+- [[NDSN]] — NEUTRAL (net 55.89, NOTE_LOW_LIQ)
+- [[NOVT]] — NEUTRAL (net -57.25, NOTE_LOW_LIQ)
+- [[OCTV]] — NEUTRAL (net 63.12, NOTE_CONVEXITY)
+- [[ONDS]] — NEUTRAL (net -0.28, APPROVED)
+- [[OUST]] — NEUTRAL (net -73.01, NOTE_LOW_LIQ)
+- [[ROK]] — NEUTRAL (net 17.30, NOTE_CONVEXITY)
+- [[SYM]] — NEUTRAL (net 72.74, APPROVED)
+- [[XPEV]] — WATCHLIST (net -83.76, APPROVED)
+- [[ZBRA]] — NEUTRAL (net -18.72, NOTE_CONVEXITY)

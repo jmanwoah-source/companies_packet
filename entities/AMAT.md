@@ -3,26 +3,26 @@ ticker: AMAT
 name: "Applied Materials, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 69.29
-quant_composite_score: 84.64
+net_score: 60.16
+quant_composite_score: 80.08
 market_cap: 258382637280.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: "NORMAL"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 21.87
-s5_sv_pct: 35.34
+s5_d30: 25.26
+s5_sv_pct: 30.03
 s5_dtc: 2.55
-s5_pc_vol: 0.803
-s5_em_5d_pct: 8.11
-s5_div: 0.066
+s5_pc_vol: 3.066
+s5_em_5d_pct: 7.56
+s5_div: 0.078
 s5_wc_mat: 0.707
-s5_updated: "2026-12-23"
+s5_updated: "2026-12-24"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -35,7 +35,7 @@ tags:
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 7de71bf5627cdf9d176913e73281041729df6ee6678dd32a6addd714ac0552ca
+wiki_state_hash: 30bb0be23cd7a1bf3e842d2dcc665af8f3fb17e1849674eccc0ec85e2b6d12ac
 ---
 
 # Applied Materials, Inc. (AMAT)
@@ -46,27 +46,27 @@ wiki_state_hash: 7de71bf5627cdf9d176913e73281041729df6ee6678dd32a6addd714ac0552c
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 69.29 / 84.64 |
+| Net Score / Quant Composite | 60.16 / 80.08 |
 | Market Cap | $258.38B (Sweet Spot $2B-$80B: No) |
 | Price | 328.26 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.886 / 0.161 |
+| Bull / Bear Edge | 0.757 / 0.166 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6118 / 0.7575 / 0.808 |
-| Primary 0.45d Spread / OI / DTE | 9.92% / 793 / 58 |
-| 25d Skew Norm / 5d Delta | 0.0636 / -0.0433 |
-| 25d Call Wing (Spread / OI) | 11.11% / 857.0 |
-| 25d Put Wing (Spread / OI) | 17.32% / 504.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.5998 / 0.7227 / 0.830 |
+| Primary 0.45d Spread / OI / DTE | 8.56% / 802 / 57 |
+| 25d Skew Norm / 5d Delta | 0.0885 / -0.0184 |
+| 25d Call Wing (Spread / OI) | 12.03% / 1069.0 |
+| 25d Put Wing (Spread / OI) | 9.41% / 531.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 50, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 49, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (3.86%), QTUM (0.88%)
 
 ## Adversarial Red Team
@@ -80,18 +80,18 @@ wiki_state_hash: 7de71bf5627cdf9d176913e73281041729df6ee6678dd32a6addd714ac0552c
 | Tribunal Summary | Thin short wing and low liquidity (IV 63%) pose execution risk, but fundamentals are pristine. Bearish sentiment anomaly (-5.7% move) contradicts strong guidance. No bull traps found. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-23)
+## Stage 5: Live Signal Telemetry (2026-12-24)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ACLS]], [[KLAC]], [[LRCX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 21.87 | 35.34% | 2.55 | 0.8031 | 8.11% | 0.0661 | 0.707 |
+| 25.26 | 30.03% | 2.55 | 3.0663 | 7.56% | 0.0784 | 0.707 |
 
 ### PRO Anomalies
-- **[medium] `trending_stock_bearish`:** AMAT is trending bearish with a -1.8% price move and negative sentiment shift
-- **[medium] `analyst_target_divergence`:** Analyst mean target $539.69 was 79% above AMAT's recorded price of $299.95 (35 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $539.69 was 78% above AMAT's recorded price of $302.12 (35 analysts)
 - **[medium] `short_interest_spike`:** Short interest in AMAT rose 31% to 21.93M shares (2.8% of float, ~2.6 days to cover)
+- **[high] `options_pc_ratio_extreme`:** AMAT put/call volume ratio reached the 100th percentile of its 1-year range (3.07): put activity is unusually heavy relative to this stock's own history.
 
 ### SEC Item 1A Risk Diff (10-K 2026-12-11, mat=0.707)
 - [MODIFIED] The industries in which we operate, including the global semiconductor industry, have historically been cyclical and are subject to volatility in customer demand. Demand for our products and services 

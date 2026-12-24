@@ -3,36 +3,38 @@ ticker: ENPH
 name: "Enphase Energy, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 33.18
-quant_composite_score: 66.59
+net_score: 28.0
+quant_composite_score: 64.0
 market_cap: 2904292300.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -1.51
-s5_sv_pct: 36.51
+s5_action: "VETO_SQUEEZE"
+s5_d30: 31.12
+s5_sv_pct: 28.57
 s5_dtc: 4.58
-s5_pc_vol: 0.619
-s5_em_5d_pct: 8.32
-s5_div: 0.062
+s5_pc_vol: 0.631
+s5_em_5d_pct: 9.07
+s5_div: 0.12
 s5_wc_mat: 0.097
-s5_updated: "2026-12-23"
+s5_updated: "2026-12-24"
 tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
+- gate/approved
+- liquidity/thin_risk
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: de67a5ddb808ee490491f4673b35134c3467b385941cf899cb439923d636bc48
+wiki_state_hash: 228c8836ca1ebc13e8b721662c28101d40f57ae67d7cdf09ced05a002449734a
 ---
 
 # Enphase Energy, Inc. (ENPH)
@@ -43,42 +45,40 @@ wiki_state_hash: de67a5ddb808ee490491f4673b35134c3467b385941cf899cb439923d636bc4
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 33.18 / 66.59 |
+| Net Score / Quant Composite | 28.00 / 64.00 |
 | Market Cap | $2.90B (Sweet Spot $2B-$80B: Yes) |
 | Price | 21.95 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.486 / 0.193 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.444 / 0.200 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.7843 / 0.4582 / 1.712 |
-| Primary 0.45d Spread / OI / DTE | 34.93% / 905 / 58 |
+| Status / Conv Flag | APPROVED / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.7157 / 0.4482 / 1.597 |
+| Primary 0.45d Spread / OI / DTE | 12.79% / 916 / 57 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 33.77% / 741.0 |
-| Risk Note |  | convexity_gate: spread 34.9% |
+| 25d Put Wing (Spread / OI) | 24.32% / 741.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 41, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 40, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.32%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-23)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-24)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[BE]], [[SEDG]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -1.51 | 36.51% | 4.58 | 0.619 | 8.32% | 0.0624 | 0.097 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[BE]]
+| 31.12 | 28.57% | 4.58 | 0.6313 | 9.07% | 0.1203 | 0.097 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $38.06 was 77% above ENPH's recorded price of $21.49 (25 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $38.06 was 77% above ENPH's recorded price of $21.46 (25 analysts)
 - **[medium] `price_sentiment_divergence`:** ENPH price up 4.8% with significantly lower volume (0 vs 3.98M average, 0.0x), weak move that may not be sustainable
 - **[medium] `price_sentiment_divergence`:** ENPH price up 4.5% with significantly lower volume (0 vs 3.91M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

@@ -3,12 +3,12 @@ ticker: UNIT
 name: "Uniti Group Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -82.72
-quant_composite_score: 8.64
+net_score: -75.43
+quant_composite_score: 12.28
 market_cap: 1131572967.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
@@ -20,8 +20,8 @@ tags:
 - etf/dtcr
 - mcap/small
 - tier/neutral
-- gate/note_convexity
-wiki_state_hash: 6d08627edb33bc96e8f47cb45f994049d58680802b3f2afd65ccb6f6a0ec4cc2
+- gate/note_low_liq
+wiki_state_hash: 9a009cb36906e4db1c36921ecc5bff4ae145e9856e6479f37d23367c3eca818a
 ---
 
 # Uniti Group Inc. (UNIT)
@@ -32,24 +32,24 @@ wiki_state_hash: 6d08627edb33bc96e8f47cb45f994049d58680802b3f2afd65ccb6f6a0ec4cc
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -82.72 / 8.64 |
+| Net Score / Quant Composite | -75.43 / 12.28 |
 | Market Cap | $1.13B (Sweet Spot $2B-$80B: No) |
 | Price | 4.66 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.022 / 1.024 |
+| Bull / Bear Edge | 0.014 / 0.850 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 1.0480 / 0.8584 / 1.221 |
+| Primary 0.45d Spread / OI / DTE | 176.47% / 128 / 57 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Risk Note |  | convexity_gate: spread 176.5% |
 
 ## Catalyst & Constituent ETFs
 

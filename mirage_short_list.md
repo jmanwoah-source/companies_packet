@@ -1,6 +1,6 @@
 ---
 list_type: mirage_short
-generated: "2026-12-23 16:42 EST"
+generated: "2026-12-24 16:42 EST"
 count: 1
 tags:
   - hub/tier_list
@@ -9,8 +9,8 @@ tags:
 
 # Mirage Short List — Top Put Breakdowns
 
-**Generated:** 2026-12-23 16:42 EST · **Tickers:** 1
+**Generated:** 2026-12-24 16:42 EST · **Tickers:** 1
 
 | # | Ticker | Pillar | Net Score | Quant | Gate | Structure | Liquidity | Short Wing | Sweet Spot | Mcap |
 |---:|---|---|---:|---:|---|---|---|---|---|---|
-| 1 | [[XPEV]] | [[HUB_PHYSICAL_AI_ROBOTICS]] | -89.13 | 5.43 | APPROVED | DEBIT_SPREAD_45D | TIGHT | THIN_SHORT_WING | Yes | $8.89B |
+| 1 | [[SEDG]] | [[HUB_ENERGY_MATERIALS]] | -69.39 | 15.30 | NOTE_LOW_LIQ | DEBIT_SPREAD_45D | N/A | THIN_SHORT_WING | No | $1.35B |

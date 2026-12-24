@@ -3,13 +3,13 @@ ticker: OLED
 name: "Universal Display Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 28.83
-quant_composite_score: 64.41
+net_score: 19.84
+quant_composite_score: 59.92
 market_cap: 3315103130.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: d16af02fe78bf5b596ddee0381821a0289eb253eb3118a7a159c4ef71b448aa3
+wiki_state_hash: e333c43685507eeeb772ee7ac12370d285440f5c5b3dca2dc3c0ed00cc4dc02e
 ---
 
 # Universal Display Corporation (OLED)
@@ -33,28 +33,28 @@ wiki_state_hash: d16af02fe78bf5b596ddee0381821a0289eb253eb3118a7a159c4ef71b448aa
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 28.83 / 64.41 |
+| Net Score / Quant Composite | 19.84 / 59.92 |
 | Market Cap | $3.32B (Sweet Spot $2B-$80B: Yes) |
 | Price | 73.63 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.687 / 0.435 |
+| Bull / Bear Edge | 0.621 / 0.450 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4519 / 0.5318 / 0.850 |
-| Primary 0.45d Spread / OI / DTE | 57.14% / 10 / 58 |
-| 25d Skew Norm / 5d Delta | 0.2899 / 0.1236 |
-| 25d Call Wing (Spread / OI) | 70.97% / 3.0 |
-| 25d Put Wing (Spread / OI) | 151.22% / 0.0 |
-| Risk Note |  | convexity_gate: spread 57.1%; OI 10 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4121 / 0.5342 / 0.771 |
+| Primary 0.45d Spread / OI / DTE | 40.60% / 11 / 57 |
+| 25d Skew Norm / 5d Delta | 0.3225 / 0.1562 |
+| 25d Call Wing (Spread / OI) | 171.43% / 8.0 |
+| 25d Put Wing (Spread / OI) | 116.13% / 2.0 |
+| Risk Note |  | convexity_gate: spread 40.6%; OI 11 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-18 (days: 57, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-18 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.56%)
 
 <!-- STAGE5_START -->

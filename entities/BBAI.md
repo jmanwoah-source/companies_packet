@@ -3,33 +3,33 @@ ticker: BBAI
 name: "BigBear.ai Holdings, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -49.83
-quant_composite_score: 25.08
+net_score: -54.12
+quant_composite_score: 22.94
 market_cap: 885759361.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "DEBIT_SPREAD_45D"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: -13.56
-s5_sv_pct: 56.75
+s5_sv_pct: 56.62
 s5_dtc: 6.82
-s5_pc_vol: 0.168
-s5_em_5d_pct: 15.46
+s5_pc_vol: 0.151
+s5_em_5d_pct: 46.25
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-23"
+s5_updated: "2026-12-24"
 tags:
 - pillar/defense
 - etf/shld
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 31e9b1fa5a43dd8c805c545656a6763e7b2f209b08f882a30063b0745776d5dc
+wiki_state_hash: e561ded1ead827a89a2b9a9c9b5a2e44192f7c7b0222b0698e4a82cd7cd2dbaa
 ---
 
 # BigBear.ai Holdings, Inc. (BBAI)
@@ -40,12 +40,12 @@ wiki_state_hash: 31e9b1fa5a43dd8c805c545656a6763e7b2f209b08f882a30063b0745776d5d
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -49.83 / 25.08 |
+| Net Score / Quant Composite | -54.12 / 22.94 |
 | Market Cap | $885.8M (Sweet Spot $2B-$80B: No) |
 | Price | 1.84 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.270 / 0.735 |
+| Bull / Bear Edge | 0.247 / 0.762 |
 
 ## 45-DTE Options Surface
 
@@ -65,16 +65,16 @@ wiki_state_hash: 31e9b1fa5a43dd8c805c545656a6763e7b2f209b08f882a30063b0745776d5d
 - Constituent ETFs: SHLD (0.13%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-23)
+## Stage 5: Live Signal Telemetry (2026-12-24)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -13.56 | 56.75% | 6.82 | 0.1677 | 15.46% | None | 0.0 |
+| -13.56 | 56.62% | 6.82 | 0.1515 | 46.25% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $3.50 was 110% above BBAI's recorded price of $1.66 (3 analysts)
-- **[medium] `price_sentiment_divergence`:** BBAI price down 7.8% with significantly lower volume (0 vs 21.68M average, 0.0x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** BBAI sentiment reads bullish (0.50) while the share price fell 2.2% on Dec 21
+- **[medium] `sentiment_price_divergence`:** BBAI sentiment reads bullish (0.33) while the share price fell 3.0% on Dec 23
+- **[medium] `analyst_target_divergence`:** Analyst mean target $3.50 was 117% above BBAI's recorded price of $1.61 (3 analysts)
+- **[medium] `price_sentiment_divergence`:** BBAI price down 3.0% with significantly lower volume (0 vs 22.16M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->
