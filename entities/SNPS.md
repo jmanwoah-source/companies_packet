@@ -3,9 +3,9 @@ ticker: SNPS
 name: "Synopsys, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -48.08
-quant_composite_score: 25.96
-market_cap: 91619662000.0
+net_score: -19.6
+quant_composite_score: 40.2
+market_cap: 81011735970.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -9.9
-s5_sv_pct: 46.06
-s5_dtc: 3.43
-s5_pc_vol: 0.482
+s5_d30: -13.56
+s5_sv_pct: 38.78
+s5_dtc: 2.12
+s5_pc_vol: 1.726
 s5_em_5d_pct: 5.71
-s5_div: -0.036
+s5_div: 0.028
 s5_wc_mat: 0.714
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -33,7 +33,7 @@ tags:
 - liquidity/thin_risk
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 0a70c22852ffc406bec0482d7c85f618d254e229c37cc88dac9aea6034e28638
+wiki_state_hash: e8dc23727fce324eda255572ddf515eb39a8d43160a11822d93fee139b8f318c
 ---
 
 # Synopsys, Inc. (SNPS)
@@ -44,12 +44,12 @@ wiki_state_hash: 0a70c22852ffc406bec0482d7c85f618d254e229c37cc88dac9aea6034e2863
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -48.08 / 25.96 |
-| Market Cap | $91.62B (Sweet Spot $2B-$80B: No) |
-| Price | 480.88 |
+| Net Score / Quant Composite | -19.60 / 40.20 |
+| Market Cap | $81.01B (Sweet Spot $2B-$80B: No) |
+| Price | 425.73 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.344 / 0.790 |
+| Bull / Bear Edge | 0.455 / 0.623 |
 
 ## 45-DTE Options Surface
 
@@ -65,22 +65,22 @@ wiki_state_hash: 0a70c22852ffc406bec0482d7c85f618d254e229c37cc88dac9aea6034e2863
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-08 (days: -16, tag: CLEAN_WINDOW)
-- Constituent ETFs: SMH (2.52%), QTUM (1.38%)
+- Earnings: 2027-02-24 (days: 60, tag: CLEAN_WINDOW)
+- Constituent ETFs: SMH (2.48%), QTUM (1.04%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[CDNS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -9.9 | 46.06% | 3.43 | 0.482 | 5.71% | -0.0363 | 0.714 |
+| -13.56 | 38.78% | 2.12 | 1.726 | 5.71% | 0.0281 | 0.714 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $595.07 was 40% above SNPS's recorded price of $422.41 (25 analysts)
-- **[medium] `price_sentiment_divergence`:** SNPS price down 10.7% with significantly lower volume (0 vs 2.51M average, 0.0x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** SNPS sentiment reads bullish (0.30) while the share price fell 1.7% on Dec 21
+- **[medium] `analyst_target_divergence`:** Analyst mean target $595.07 was 39% above SNPS's recorded price of $425.73 (25 analysts)
+- **[medium] `sentiment_price_divergence`:** SNPS sentiment reads bearish (-0.67) while the share price rose 0.8% on Dec 24
+- **[medium] `volume_drop_anomaly`:** SNPS shows unusual volume drop: 908.50K vs 2.50M average (0.4x normal), indicating decreased interest or consolidation phase
 
 ### SEC Item 1A Risk Diff (10-K 2026-12-17, mat=0.714)
 - [MODIFIED] The current macroeconomic environment reflects the effects of, among other things, changes in U.S. and global trade policy, including the tariffs enacted previously by the U.S. and other governments a

@@ -3,9 +3,9 @@ ticker: MTSI
 name: "MACOM Technology Solutions Holdings, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 24.76
-quant_composite_score: 62.38
-market_cap: 20871627227.0
+net_score: 28.54
+quant_composite_score: 64.27
+market_cap: 18844435590.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
@@ -14,15 +14,15 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 4.01
-s5_sv_pct: 30.73
-s5_dtc: 1.71
-s5_pc_vol: 1.023
-s5_em_5d_pct: 8.8
-s5_div: 0.033
+s5_action: "VETO_SQUEEZE"
+s5_d30: 28.18
+s5_sv_pct: 45.07
+s5_dtc: 2.29
+s5_pc_vol: 0.8
+s5_em_5d_pct: 8.66
+s5_div: 0.039
 s5_wc_mat: 0.714
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -31,9 +31,10 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - liquidity/thin_risk
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/filing_risk
-- signal/sympathy_lag
-wiki_state_hash: 1e584e201c92b8ec238d0a91a9b7351211ff20f00a686b0fb0ee03ceab108c8b
+wiki_state_hash: 421e93946c833bc716755fcd46f82095592a87d9f8ba16092c572e4a12361361
 ---
 
 # MACOM Technology Solutions Holdings, Inc. (MTSI)
@@ -44,12 +45,12 @@ wiki_state_hash: 1e584e201c92b8ec238d0a91a9b7351211ff20f00a686b0fb0ee03ceab108c8
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 24.76 / 62.38 |
-| Market Cap | $20.87B (Sweet Spot $2B-$80B: Yes) |
-| Price | 271.81 |
+| Net Score / Quant Composite | 28.54 / 64.27 |
+| Market Cap | $18.84B (Sweet Spot $2B-$80B: Yes) |
+| Price | 245.41 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.634 / 0.419 |
+| Bull / Bear Edge | 0.647 / 0.398 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +66,8 @@ wiki_state_hash: 1e584e201c92b8ec238d0a91a9b7351211ff20f00a686b0fb0ee03ceab108c8
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 42, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.64%)
+- Earnings: 2027-02-04 (days: 40, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.74%)
 
 ## Adversarial Red Team
 
@@ -81,19 +82,18 @@ wiki_state_hash: 1e584e201c92b8ec238d0a91a9b7351211ff20f00a686b0fb0ee03ceab108c8
 | Tribunal Summary | A=73 B=58 C=95 fin=78 mc=16112732482 kill=0% MODERATE_BULL |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[CRDO]], [[MXL]], [[SMTC]], [[SWKS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 30.73% | 1.71 | 1.0233 | 8.8% | 0.0333 | 0.714 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[CRDO]], [[SMTC]]
+| 28.18 | 45.07% | 2.29 | 0.8 | 8.66% | 0.0389 | 0.714 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $318.35 was 27% above MTSI's recorded price of $250.41 (17 analysts)
-- **[medium] `price_sentiment_divergence`:** MTSI price down 2.1% with lower than average volume (1.10M vs 1.39M average, 0.8x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** MTSI price down 3.7% with significantly lower volume (0 vs 1.41M average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $318.35 was 29% above MTSI's recorded price of $245.41 (17 analysts)
+- **[medium] `sentiment_price_divergence`:** MTSI sentiment reads bullish (0.80) while the share price fell 2.0% on Dec 24
+- **[high] `volume_drop_anomaly`:** MTSI shows unusual volume drop: 387.82K vs 1.30M average (0.3x normal), indicating decreased interest or consolidation phase
 
 ### SEC Item 1A Risk Diff (10-K 2026-11-12, mat=0.714)
 - [MODIFIED] The semiconductor industry is highly cyclical and characterized by constant and rapid technological change, price erosion, product obsolescence, evolving standards, short product lifecycles and signif

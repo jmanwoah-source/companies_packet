@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: -87.94
 quant_composite_score: 6.03
-market_cap: 737405691.0
+market_cap: 673800081.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -14,13 +14,23 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "UNCOVERED"
+s5_action: "VETO_SQUEEZE"
+s5_d30: 4.01
+s5_sv_pct: 45.52
+s5_dtc: 8.6
+s5_pc_vol: 0.072
+s5_em_5d_pct: 13.68
+s5_div: 0.35
+s5_wc_mat: 0.0
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 3fcadaf70aab1bf63c16380f3dfb33309d0812b8c5da491e5dfcaf7275e121e0
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: 85b7a28572960437ea9e02fc3d0746e7c5cb2bc08158edc65fb1984224e41d24
 ---
 
 # Aeva Technologies, Inc. (AEVA)
@@ -32,8 +42,8 @@ wiki_state_hash: 3fcadaf70aab1bf63c16380f3dfb33309d0812b8c5da491e5dfcaf7275e121e
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -87.94 / 6.03 |
-| Market Cap | $737.4M (Sweet Spot $2B-$80B: No) |
-| Price | 10.55 |
+| Market Cap | $673.8M (Sweet Spot $2B-$80B: No) |
+| Price | 9.64 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.104 / 1.271 |
@@ -66,6 +76,16 @@ wiki_state_hash: 3fcadaf70aab1bf63c16380f3dfb33309d0812b8c5da491e5dfcaf7275e121e
 | Tribunal Summary | Thesis supported by severe financial distress (AltmanZ -2.70). While Q3 showed 50% revenue growth and first optical sales, the company is pre-profit with high burn. The JDA hyperscaler ramp is >12 months away, leaving significant execution risk and cash runway concerns for the 30-60 DTE window. No immediate squeeze catalysts. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry
-- Status: Uncovered in SentiSense PRO.
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+- **Sympathy Peers:** [[OUST]]
+
+| d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
+|---:|---:|---:|---:|---:|---:|---:|
+| 4.01 | 45.52% | 8.6 | 0.0725 | 13.68% | 0.35 | 0.0 |
+
+### PRO Anomalies
+- **[high] `company_kpi_trend`:** AEVA: Gross Profit (Loss) up 421.2% year over year, Q3 2025 to Q3 2026 (favorable)
+- **[high] `company_kpi_trend`:** AEVA: Product Revenue up 106.5% year over year, Q3 2025 to Q3 2026 (favorable)
+- **[high] `company_kpi_trend`:** AEVA: Professional Service Revenue up 68.1% year over year, Q3 2025 to Q3 2026 (favorable)
 <!-- STAGE5_END -->

@@ -3,9 +3,9 @@ ticker: AMAT
 name: "Applied Materials, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 60.16
-quant_composite_score: 80.08
-market_cap: 258382637280.0
+net_score: 65.12
+quant_composite_score: 82.56
+market_cap: 234186322560.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 25.26
-s5_sv_pct: 30.03
-s5_dtc: 2.55
-s5_pc_vol: 3.066
+s5_d30: 13.86
+s5_sv_pct: 26.03
+s5_dtc: 3.64
+s5_pc_vol: 1.103
 s5_em_5d_pct: 7.56
-s5_div: 0.078
+s5_div: 0.127
 s5_wc_mat: 0.707
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -35,7 +35,7 @@ tags:
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 30bb0be23cd7a1bf3e842d2dcc665af8f3fb17e1849674eccc0ec85e2b6d12ac
+wiki_state_hash: ecca51cc3487e6c2615272560c6aefcbf324d173d66be6ce55fa9936ff848dbe
 ---
 
 # Applied Materials, Inc. (AMAT)
@@ -46,12 +46,12 @@ wiki_state_hash: 30bb0be23cd7a1bf3e842d2dcc665af8f3fb17e1849674eccc0ec85e2b6d12a
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 60.16 / 80.08 |
-| Market Cap | $258.38B (Sweet Spot $2B-$80B: No) |
-| Price | 328.26 |
+| Net Score / Quant Composite | 65.12 / 82.56 |
+| Market Cap | $234.19B (Sweet Spot $2B-$80B: No) |
+| Price | 297.52 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.757 / 0.166 |
+| Bull / Bear Edge | 0.785 / 0.125 |
 
 ## 45-DTE Options Surface
 
@@ -66,8 +66,8 @@ wiki_state_hash: 30bb0be23cd7a1bf3e842d2dcc665af8f3fb17e1849674eccc0ec85e2b6d12a
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 49, tag: CLEAN_WINDOW)
-- Constituent ETFs: SMH (3.86%), QTUM (0.88%)
+- Earnings: 2027-02-11 (days: 47, tag: CLEAN_WINDOW)
+- Constituent ETFs: SMH (4.01%), QTUM (1.02%)
 
 ## Adversarial Red Team
 
@@ -80,18 +80,18 @@ wiki_state_hash: 30bb0be23cd7a1bf3e842d2dcc665af8f3fb17e1849674eccc0ec85e2b6d12a
 | Tribunal Summary | Thin short wing and low liquidity (IV 63%) pose execution risk, but fundamentals are pristine. Bearish sentiment anomaly (-5.7% move) contradicts strong guidance. No bull traps found. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ACLS]], [[KLAC]], [[LRCX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 25.26 | 30.03% | 2.55 | 3.0663 | 7.56% | 0.0784 | 0.707 |
+| 13.86 | 26.03% | 3.64 | 1.1027 | 7.56% | 0.1273 | 0.707 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $539.69 was 78% above AMAT's recorded price of $302.12 (35 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $539.69 was 81% above AMAT's recorded price of $297.52 (35 analysts)
 - **[medium] `short_interest_spike`:** Short interest in AMAT rose 31% to 21.93M shares (2.8% of float, ~2.6 days to cover)
-- **[high] `options_pc_ratio_extreme`:** AMAT put/call volume ratio reached the 100th percentile of its 1-year range (3.07): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `volume_drop_anomaly`:** AMAT shows unusual volume drop: 2.47M vs 7.20M average (0.3x normal), indicating decreased interest or consolidation phase
 
 ### SEC Item 1A Risk Diff (10-K 2026-12-11, mat=0.707)
 - [MODIFIED] The industries in which we operate, including the global semiconductor industry, have historically been cyclical and are subject to volatility in customer demand. Demand for our products and services 

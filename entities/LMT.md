@@ -3,9 +3,9 @@ ticker: LMT
 name: "Lockheed Martin Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 54.93
-quant_composite_score: 77.47
-market_cap: 138870749382.0
+net_score: 44.27
+quant_composite_score: 72.14
+market_cap: 144329389026.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "RICH_VOL"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -12.08
-s5_sv_pct: 56.51
-s5_dtc: 2.57
-s5_pc_vol: 1.263
+s5_d30: -18.77
+s5_sv_pct: 40.87
+s5_dtc: 3.21
+s5_pc_vol: 0.967
 s5_em_5d_pct: 3.23
-s5_div: -0.109
+s5_div: -0.162
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: fe2ad93624b212e5e9d11dd2e54b24b6ede05aa3c1e2f46a9619f1f76f9a7772
+wiki_state_hash: badd779730fff8d098ca000db1fe32e7cdb74e7c99375031c34880a900645635
 ---
 
 # Lockheed Martin Corporation (LMT)
@@ -43,12 +43,12 @@ wiki_state_hash: fe2ad93624b212e5e9d11dd2e54b24b6ede05aa3c1e2f46a9619f1f76f9a777
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 54.93 / 77.47 |
-| Market Cap | $138.87B (Sweet Spot $2B-$80B: No) |
-| Price | 601.16 |
+| Net Score / Quant Composite | 44.27 / 72.14 |
+| Market Cap | $144.33B (Sweet Spot $2B-$80B: No) |
+| Price | 624.79 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.597 / 0.072 |
+| Bull / Bear Edge | 0.549 / 0.145 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: fe2ad93624b212e5e9d11dd2e54b24b6ede05aa3c1e2f46a9619f1f76f9a777
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 33, tag: PRE_EARNINGS_RUNUP)
-- Constituent ETFs: SHLD (7.47%), QTUM (1.48%)
+- Earnings: 2027-01-26 (days: 31, tag: PRE_EARNINGS_RUNUP)
+- Constituent ETFs: SHLD (7.51%), QTUM (1.12%)
 
 ## Adversarial Red Team
 
@@ -78,16 +78,16 @@ wiki_state_hash: fe2ad93624b212e5e9d11dd2e54b24b6ede05aa3c1e2f46a9619f1f76f9a777
 | Tribunal Summary | Strong bull case: Record backlog $292B, raised FY guidance, F-35 upside. No dilution, churn, or margin compression. Geopolitical tailwinds support durability. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[GD]], [[HII]], [[NOC]], [[RTX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -12.08 | 56.51% | 2.57 | 1.2633 | 3.23% | -0.1087 | 0.0 |
+| -18.77 | 40.87% | 3.21 | 0.9668 | 3.23% | -0.1617 | 0.0 |
 
 ### PRO Anomalies
+- **[high] `volume_drop_anomaly`:** LMT shows unusual volume drop: 212.35K vs 961.87K average (0.2x normal), indicating decreased interest or consolidation phase
 - **[medium] `volume_drop_anomaly`:** LMT shows unusual volume drop: 453.40K vs 1.03M average (0.4x normal), indicating decreased interest or consolidation phase
 - **[medium] `options_pc_ratio_extreme`:** LMT put/call volume ratio reached the 96th percentile of its 1-year range (1.51): put activity is unusually heavy relative to this stock's own history.
-- **[medium] `sentiment_price_divergence`:** LMT sentiment reads bullish (0.52) while the share price fell 1.7% on Dec 16
 <!-- STAGE5_END -->

@@ -3,9 +3,9 @@ ticker: JCI
 name: "Johnson Controls International plc"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -32.93
-quant_composite_score: 33.54
-market_cap: 85462478000.0
+net_score: -28.66
+quant_composite_score: 35.67
+market_cap: 85450474000.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 14.65
-s5_sv_pct: 44.7
-s5_dtc: 2.45
-s5_pc_vol: 0.379
+s5_d30: -2.15
+s5_sv_pct: 57.72
+s5_dtc: 2.0
+s5_pc_vol: 0.457
 s5_em_5d_pct: 3.92
 s5_div: null
 s5_wc_mat: 0.713
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 3703149aff2ee7cfc2ce7ceba3177166e489be4600721f5205f7a066a6f7056b
+wiki_state_hash: 4e9e6f5494ef80246d862482cd262f1b9c6db80d506b80beea380ad620d681ff
 ---
 
 # Johnson Controls International plc (JCI)
@@ -42,12 +42,12 @@ wiki_state_hash: 3703149aff2ee7cfc2ce7ceba3177166e489be4600721f5205f7a066a6f7056
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -32.93 / 33.54 |
-| Market Cap | $85.46B (Sweet Spot $2B-$80B: No) |
-| Price | 142.39 |
+| Net Score / Quant Composite | -28.66 / 35.67 |
+| Market Cap | $85.45B (Sweet Spot $2B-$80B: No) |
+| Price | 142.37 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.367 / 0.658 |
+| Bull / Bear Edge | 0.384 / 0.635 |
 
 ## 45-DTE Options Surface
 
@@ -63,8 +63,8 @@ wiki_state_hash: 3703149aff2ee7cfc2ce7ceba3177166e489be4600721f5205f7a066a6f7056
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 41, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (8.83%)
+- Earnings: 2027-02-03 (days: 39, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (7.89%)
 
 ## Adversarial Red Team
 
@@ -78,18 +78,18 @@ wiki_state_hash: 3703149aff2ee7cfc2ce7ceba3177166e489be4600721f5205f7a066a6f7056
 | Tribunal Summary | The corpus provides no evidence of customer concentration, WIP inventory stalls, or dilution spirals. The engine signals confirm negative share count growth and improving gross margins, which de-risk the thesis against typical structural failure modes. While the Altman Z-score (3.765) is below the 4.5 waiver threshold, the absence of negative FCF or backlog deterioration in the provided slice prevents a fortress erosion argument. The long thesis survives on reported facts of margin expansion and share count contraction. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 14.65 | 44.7% | 2.45 | 0.3794 | 3.92% | None | 0.713 |
+| -2.15 | 57.72% | 2.0 | 0.4567 | 3.92% | None | 0.713 |
 
 ### PRO Anomalies
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on JCI surged to 17% of volume, well above its 20-day avg of 11%
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on JCI surged to 43% of volume, well above its 20-day avg of 11%
 - **[medium] `short_interest_spike`:** Short interest in JCI rose 25% to 10.66M shares (1.8% of float, ~2.5 days to cover)
-- **[medium] `volume_drop_anomaly`:** JCI shows unusual volume drop: 1.57M vs 4.29M average (0.4x normal), indicating decreased interest or consolidation phase
+- **[medium] `volume_drop_anomaly`:** JCI shows unusual volume drop: 1.77M vs 4.17M average (0.4x normal), indicating decreased interest or consolidation phase
 
 ### SEC Item 1A Risk Diff (10-K 2026-11-12, mat=0.713)
 - [MODIFIED] Our future success depends on our ability to develop or acquire, manufacture and bring competitive, and increasingly complex, products and services to market quickly and cost-effectively. Our ability 

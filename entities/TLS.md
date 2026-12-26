@@ -3,9 +3,9 @@ ticker: TLS
 name: "Telos Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 10.87
-quant_composite_score: 55.44
-market_cap: 850041480.0
+net_score: 6.67
+quant_composite_score: 53.33
+market_cap: 844526505.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -16,20 +16,20 @@ pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: -5.53
-s5_sv_pct: 45.53
-s5_dtc: 1.64
-s5_pc_vol: 0.072
-s5_em_5d_pct: 9.01
+s5_sv_pct: 36.22
+s5_dtc: 1.57
+s5_pc_vol: 0.056
+s5_em_5d_pct: 11.48
 s5_div: 0.0
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/defense
 - etf/jedi
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 8de406529f868459bade4cd78eb6728b181d12de3dcb6489abadd25377726276
+wiki_state_hash: 21c90bec28ae15342bfa7b018729f6e5bcbbbd7095932f53225c30c58c93d108
 ---
 
 # Telos Corporation (TLS)
@@ -40,12 +40,12 @@ wiki_state_hash: 8de406529f868459bade4cd78eb6728b181d12de3dcb6489abadd2537772627
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 10.87 / 55.44 |
-| Market Cap | $850.0M (Sweet Spot $2B-$80B: No) |
-| Price | 11.56 |
+| Net Score / Quant Composite | 6.67 / 53.33 |
+| Market Cap | $844.5M (Sweet Spot $2B-$80B: No) |
+| Price | 11.48 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.398 / 0.305 |
+| Bull / Bear Edge | 0.383 / 0.327 |
 
 ## 45-DTE Options Surface
 
@@ -62,19 +62,19 @@ wiki_state_hash: 8de406529f868459bade4cd78eb6728b181d12de3dcb6489abadd2537772627
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (1.94%)
+- Constituent ETFs: JEDI (1.95%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CACI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -5.53 | 45.53% | 1.64 | 0.0719 | 9.01% | 0.0 | 0.0 |
+| -5.53 | 36.22% | 1.57 | 0.0556 | 11.48% | 0.0 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `volume_drop_anomaly`:** TLS shows unusual volume drop: 540.35K vs 1.46M average (0.4x normal), indicating decreased interest or consolidation phase
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on TLS surged to 21% of volume, well above its 20-day avg of 13%
 - **[medium] `sentiment_price_divergence`:** TLS sentiment reads bullish (0.50) while the share price fell 1.9% on Dec 22
-- **[medium] `analyst_target_divergence`:** Analyst mean target $8.58 was 25% below TLS's recorded price of $11.59 (6 analysts)
 <!-- STAGE5_END -->

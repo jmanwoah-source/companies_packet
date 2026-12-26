@@ -3,9 +3,9 @@ ticker: NRGV
 name: "Energy Vault Holdings, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -85.06
-quant_composite_score: 7.47
-market_cap: 577267672.0
+net_score: -83.46
+quant_composite_score: 8.27
+market_cap: 615998090.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: d6bc72d964054e9b3c60bd2f00c075487aca3ab64973465e4ae4e4f7a7aa3064
+wiki_state_hash: aee8b4b948ffab8471fd20846b4dc5b0fb58478ed19c3760abdba3c05eb88917
 ---
 
 # Energy Vault Holdings, Inc. (NRGV)
@@ -32,12 +32,12 @@ wiki_state_hash: d6bc72d964054e9b3c60bd2f00c075487aca3ab64973465e4ae4e4f7a7aa306
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -85.06 / 7.47 |
-| Market Cap | $577.3M (Sweet Spot $2B-$80B: No) |
-| Price | 3.13 |
+| Net Score / Quant Composite | -83.46 / 8.27 |
+| Market Cap | $616.0M (Sweet Spot $2B-$80B: No) |
+| Price | 3.34 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.130 / 1.200 |
+| Bull / Bear Edge | 0.151 / 1.173 |
 
 ## 45-DTE Options Surface
 
@@ -54,7 +54,7 @@ wiki_state_hash: d6bc72d964054e9b3c60bd2f00c075487aca3ab64973465e4ae4e4f7a7aa306
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: GRID (0.06%)
+- Constituent ETFs: GRID (0.07%)
 
 ## Adversarial Red Team
 

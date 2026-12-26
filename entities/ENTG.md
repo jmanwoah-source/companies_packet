@@ -3,9 +3,9 @@ ticker: ENTG
 name: "Entegris, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -59.58
-quant_composite_score: 20.21
-market_cap: 24440360000.0
+net_score: -54.06
+quant_composite_score: 22.97
+market_cap: 21992504000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,22 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -7.37
-s5_sv_pct: 48.77
-s5_dtc: 2.32
-s5_pc_vol: 0.813
-s5_em_5d_pct: 9.35
-s5_div: 0.053
+s5_d30: 2.85
+s5_sv_pct: 63.01
+s5_dtc: 3.07
+s5_pc_vol: 1.591
+s5_em_5d_pct: 8.66
+s5_div: 0.044
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- signal/sympathy_lag
-wiki_state_hash: 58c318dec06b1e74254074680f0fb661774b1b11f4dfc4a2f8da4bac55196e3f
+wiki_state_hash: ae326b7c0a03644a9dac0bfb9d377c0e9c90f64913e20e478e11e571ca2caea0
 ---
 
 # Entegris, Inc. (ENTG)
@@ -41,12 +40,12 @@ wiki_state_hash: 58c318dec06b1e74254074680f0fb661774b1b11f4dfc4a2f8da4bac55196e3
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -59.58 / 20.21 |
-| Market Cap | $24.44B (Sweet Spot $2B-$80B: Yes) |
-| Price | 159.95 |
+| Net Score / Quant Composite | -54.06 / 22.97 |
+| Market Cap | $21.99B (Sweet Spot $2B-$80B: Yes) |
+| Price | 143.93 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.289 / 0.873 |
+| Bull / Bear Edge | 0.317 / 0.831 |
 
 ## 45-DTE Options Surface
 
@@ -62,21 +61,20 @@ wiki_state_hash: 58c318dec06b1e74254074680f0fb661774b1b11f4dfc4a2f8da4bac55196e3
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 45, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MKSI]], [[Q]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -7.37 | 48.77% | 2.32 | 0.8133 | 9.35% | 0.0528 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[MKSI]]
+| 2.85 | 63.01% | 3.07 | 1.5909 | 8.66% | 0.0437 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $183.00 was 25% above ENTG's recorded price of $146.22 (15 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $183.00 was 27% above ENTG's recorded price of $143.93 (15 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on ENTG surged to 49% of volume, well above its 20-day avg of 21%
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on ENTG surged to 32% of volume, well above its 20-day avg of 20%
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on ENTG surged to 31% of volume, well above its 20-day avg of 19%
 <!-- STAGE5_END -->

@@ -3,9 +3,9 @@ ticker: SIMO
 name: "Silicon Motion Technology Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 46.4
-quant_composite_score: 73.2
-market_cap: 5449384455.0
+net_score: 49.1
+quant_composite_score: 74.55
+market_cap: 5183290744.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -14,24 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 2.92
-s5_sv_pct: 48.34
-s5_dtc: 1.22
-s5_pc_vol: 0.326
-s5_em_5d_pct: 8.87
-s5_div: 0.454
+s5_action: "MONITOR"
+s5_d30: -5.53
+s5_sv_pct: 54.07
+s5_dtc: 2.55
+s5_pc_vol: 0.803
+s5_em_5d_pct: 9.01
+s5_div: 0.792
 s5_wc_mat: null
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
-wiki_state_hash: 3399f275f24b832e2dee9550b2b265a3a8d3522faf7dc55bd2f24432c665e029
+wiki_state_hash: cc673b5cb59a9b88749740692b893f8b72ab6e3b1d672f894c3e4d0d15b09b94
 ---
 
 # Silicon Motion Technology Corporation (SIMO)
@@ -42,12 +40,12 @@ wiki_state_hash: 3399f275f24b832e2dee9550b2b265a3a8d3522faf7dc55bd2f24432c665e02
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 46.40 / 73.20 |
-| Market Cap | $5.45B (Sweet Spot $2B-$80B: Yes) |
-| Price | 162.40 |
+| Net Score / Quant Composite | 49.10 / 74.55 |
+| Market Cap | $5.18B (Sweet Spot $2B-$80B: Yes) |
+| Price | 154.47 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.626 / 0.199 |
+| Bull / Bear Edge | 0.637 / 0.181 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +61,7 @@ wiki_state_hash: 3399f275f24b832e2dee9550b2b265a3a8d3522faf7dc55bd2f24432c665e02
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 40, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 38, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -77,16 +75,16 @@ wiki_state_hash: 3399f275f24b832e2dee9550b2b265a3a8d3522faf7dc55bd2f24432c665e02
 | Tribunal Summary | Transcript is empty of substance (no Q&A/guidance). Bullish thesis relies on external analyst divergence (+128% target) rather than internal fundamentals. High risk of mean reversion if no catalyst emerges. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 2.92 | 48.34% | 1.22 | 0.3264 | 8.87% | 0.4537 | None |
+| -5.53 | 54.07% | 2.55 | 0.803 | 9.01% | 0.792 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $361.27 was 130% above SIMO's recorded price of $156.69 (11 analysts)
-- **[medium] `price_sentiment_divergence`:** SIMO price down 3.0% with significantly lower volume (0 vs 720.54K average, 0.0x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** SIMO price up 6.3% with significantly lower volume (0 vs 773.96K average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $361.27 was 133% above SIMO's recorded price of $154.47 (11 analysts)
+- **[medium] `short_interest_spike`:** Short interest in SIMO rose 44% to 1.90M shares (~2.6 days to cover)
+- **[high] `volume_drop_anomaly`:** SIMO shows unusual volume drop: 188.37K vs 664.55K average (0.3x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

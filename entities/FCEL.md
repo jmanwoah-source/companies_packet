@@ -2,10 +2,10 @@
 ticker: FCEL
 name: "FuelCell Energy, Inc."
 pillar: ENERGY_MATERIALS
-tier: NEUTRAL
-net_score: -82.44
-quant_composite_score: 8.78
-market_cap: 560079171.0
+tier: WATCHLIST
+net_score: -89.47
+quant_composite_score: 5.27
+market_cap: 488887533.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -14,25 +14,23 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 16.75
-s5_sv_pct: 61.91
-s5_dtc: 4.71
-s5_pc_vol: 2.554
-s5_em_5d_pct: 12.65
-s5_div: -0.088
+s5_action: "MONITOR"
+s5_d30: 6.28
+s5_sv_pct: 61.06
+s5_dtc: 3.39
+s5_pc_vol: 0.41
+s5_em_5d_pct: 13.13
+s5_div: -0.533
 s5_wc_mat: 0.688
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - mcap/small
-- tier/neutral
+- tier/watchlist
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/filing_risk
 - signal/sympathy_lag
-wiki_state_hash: fa80e3e1c97b7b63d588157cc97ac5e61d6c70e6a3b645fada4a88635c01bb13
+wiki_state_hash: 702b5508cdb5c78ea9056532beb5fcca7124fba3df6a0d2278b07875aff70f40
 ---
 
 # FuelCell Energy, Inc. (FCEL)
@@ -42,13 +40,13 @@ wiki_state_hash: fa80e3e1c97b7b63d588157cc97ac5e61d6c70e6a3b645fada4a88635c01bb1
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -82.44 / 8.78 |
-| Market Cap | $560.1M (Sweet Spot $2B-$80B: No) |
-| Price | 7.00 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -89.47 / 5.27 |
+| Market Cap | $488.9M (Sweet Spot $2B-$80B: No) |
+| Price | 6.11 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.163 / 1.158 |
+| Bull / Bear Edge | 0.060 / 1.288 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +62,7 @@ wiki_state_hash: fa80e3e1c97b7b63d588157cc97ac5e61d6c70e6a3b645fada4a88635c01bb1
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-17 (days: -7, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-17 (days: -9, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -78,19 +76,19 @@ wiki_state_hash: fa80e3e1c97b7b63d588157cc97ac5e61d6c70e6a3b645fada4a88635c01bb1
 | Tribunal Summary | PUT thesis supported by severe distress (Z=-0.92, F=2) and weak fundamentals. Bear trap risk is MODERATE due to potential oversold bounce, but no fortress cash or turnaround inflection exists. 10-K risk rewrite and 4 consecutive post-earnings drops confirm fragility. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[BE]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 16.75 | 61.91% | 4.71 | 2.5536 | 12.65% | -0.0879 | 0.688 |
+| 6.28 | 61.06% | 3.39 | 0.4103 | 13.13% | -0.5326 | 0.688 |
 - **Sympathy Lag Alert:** Trailing surging peer(s): [[BE]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $17.70 was 187% above FCEL's recorded price of $6.16 (10 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $17.70 was 189% above FCEL's recorded price of $6.11 (10 analysts)
+- **[medium] `volume_drop_anomaly`:** FCEL shows unusual volume drop: 3.55M vs 7.25M average (0.5x normal), indicating decreased interest or consolidation phase
 - **[medium] `price_sentiment_divergence`:** FCEL price down 8.1% with significantly lower volume (0 vs 7.90M average, 0.0x), weak move that may not be sustainable
-- **[high] `company_kpi_trend`:** FCEL: Advanced Technologies Revenue down 38.7% year over year, Q4 FY2025 to Q4 FY2026 (unfavorable)
 
 ### SEC Item 1A Risk Diff (10-K 2026-12-17, mat=0.688)
 - [MODIFIED] Our cost reduction strategy for manufacturing has not yet been realized and may not succeed, or may be further delayed, which has resulted in and may continue to result in our inability to deliver imp

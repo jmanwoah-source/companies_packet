@@ -3,9 +3,9 @@ ticker: OUST
 name: "Ouster, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -73.01
+net_score: -73.0
 quant_composite_score: 13.5
-market_cap: 2200864645.0
+market_cap: 2110348156.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 28.65
-s5_sv_pct: 48.38
-s5_dtc: 2.82
-s5_pc_vol: 0.745
-s5_em_5d_pct: 11.07
-s5_div: 0.079
+s5_action: "MONITOR"
+s5_d30: 4.47
+s5_sv_pct: 49.5
+s5_dtc: 3.61
+s5_pc_vol: 0.225
+s5_em_5d_pct: 10.86
+s5_div: 0.176
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -30,9 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
-wiki_state_hash: b56404d7bb2aed25aaa26425b6720188f0ecd96becb519286e9bae1b33731c6b
+wiki_state_hash: acbb234086e0e525ea04b3214c9c29da6891b03545fc003c31129b46b93d699f
 ---
 
 # Ouster, Inc. (OUST)
@@ -43,9 +41,9 @@ wiki_state_hash: b56404d7bb2aed25aaa26425b6720188f0ecd96becb519286e9bae1b33731c6
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -73.01 / 13.50 |
-| Market Cap | $2.20B (Sweet Spot $2B-$80B: Yes) |
-| Price | 30.15 |
+| Net Score / Quant Composite | -73.00 / 13.50 |
+| Market Cap | $2.11B (Sweet Spot $2B-$80B: Yes) |
+| Price | 28.91 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.171 / 0.960 |
@@ -65,7 +63,7 @@ wiki_state_hash: b56404d7bb2aed25aaa26425b6720188f0ecd96becb519286e9bae1b33731c6
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: ROBO (1.12%)
+- Constituent ETFs: ROBO (1.15%)
 
 ## Adversarial Red Team
 
@@ -78,16 +76,16 @@ wiki_state_hash: b56404d7bb2aed25aaa26425b6720188f0ecd96becb519286e9bae1b33731c6
 | Tribunal Summary | Strong balance sheet (AltmanZ 12.13) mitigates distress risk. High cash reserves allow continued operation despite significant losses ($60M net loss, $973M deficit) and high R&D burn ($65M). No immediate solvency threat. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 28.65 | 48.38% | 2.82 | 0.7454 | 11.07% | 0.0791 | 0.0 |
+| 4.47 | 49.5% | 3.61 | 0.2248 | 10.86% | 0.1759 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $50.83 was 76% above OUST's recorded price of $28.79 (6 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $50.83 was 75% above OUST's recorded price of $28.91 (6 analysts)
+- **[medium] `volume_drop_anomaly`:** OUST shows unusual volume drop: 891.36K vs 1.90M average (0.5x normal), indicating decreased interest or consolidation phase
 - **[medium] `price_sentiment_divergence`:** OUST price down 2.9% with lower than average volume (1.53M vs 2.01M average, 0.8x), weak move that may not be sustainable
-- **[medium] `mentions_3std_deviation`:** OUST Mentions is significantly above, 3.1 standard deviations above baseline (current: 76.00, baseline: 24.03)
 <!-- STAGE5_END -->

@@ -3,9 +3,9 @@ ticker: WLDN
 name: "Willdan Group, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 58.47
-quant_composite_score: 79.23
-market_cap: 1149457500.0
+net_score: 58.48
+quant_composite_score: 79.24
+market_cap: 1174439043.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 43467fda216632f2ffa5016ed56ac46ed5ad3299d9d2bb79cda38cf1e1e44913
+wiki_state_hash: 184494a8ec5e2877d9cc51a489ac381c88e6adc9969392d23cb1be9bfbe639b9
 ---
 
 # Willdan Group, Inc. (WLDN)
@@ -32,9 +32,9 @@ wiki_state_hash: 43467fda216632f2ffa5016ed56ac46ed5ad3299d9d2bb79cda38cf1e1e4491
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 58.47 / 79.23 |
-| Market Cap | $1.15B (Sweet Spot $2B-$80B: No) |
-| Price | 75.00 |
+| Net Score / Quant Composite | 58.48 / 79.24 |
+| Market Cap | $1.17B (Sweet Spot $2B-$80B: No) |
+| Price | 76.63 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.587 / 0.018 |

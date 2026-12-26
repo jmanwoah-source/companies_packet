@@ -3,9 +3,9 @@ ticker: NOVT
 name: "Novanta Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -57.25
-quant_composite_score: 21.37
-market_cap: 4960715026.0
+net_score: -66.74
+quant_composite_score: 16.63
+market_cap: 5377890131.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 14.49
-s5_sv_pct: 62.49
-s5_dtc: 9.1
-s5_pc_vol: 0.267
-s5_em_5d_pct: 6.32
+s5_action: "MONITOR"
+s5_d30: -4.01
+s5_sv_pct: 65.51
+s5_dtc: 13.06
+s5_pc_vol: 0.312
+s5_em_5d_pct: 6.39
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -30,10 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: c262e34573c51b99626fccdf93ce546cceb0a7d0ea2ed3e69be9a3f9991633f9
+wiki_state_hash: 5c0879782eccda0680db6487aa25166ee42dd925ef4a1dcaf558ab71689b31af
 ---
 
 # Novanta Inc. (NOVT)
@@ -44,12 +42,12 @@ wiki_state_hash: c262e34573c51b99626fccdf93ce546cceb0a7d0ea2ed3e69be9a3f9991633f
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -57.25 / 21.37 |
-| Market Cap | $4.96B (Sweet Spot $2B-$80B: Yes) |
-| Price | 131.16 |
+| Net Score / Quant Composite | -66.74 / 16.63 |
+| Market Cap | $5.38B (Sweet Spot $2B-$80B: Yes) |
+| Price | 142.19 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.330 / 0.884 |
+| Bull / Bear Edge | 0.272 / 0.957 |
 
 ## 45-DTE Options Surface
 
@@ -65,20 +63,20 @@ wiki_state_hash: c262e34573c51b99626fccdf93ce546cceb0a7d0ea2ed3e69be9a3f9991633f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-22 (days: 60, tag: CLEAN_WINDOW)
-- Constituent ETFs: ROBO (1.73%)
+- Earnings: 2027-02-22 (days: 58, tag: CLEAN_WINDOW)
+- Constituent ETFs: ROBO (1.88%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
-- **Sympathy Peers:** None
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
+- **Sympathy Peers:** [[IPGP]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 14.49 | 62.49% | 9.1 | 0.2667 | 6.32% | None | 0.0 |
+| -4.01 | 65.51% | 13.06 | 0.3125 | 6.39% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $185.00 was 31% above NOVT's recorded price of $140.45 (2 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $185.00 was 30% above NOVT's recorded price of $142.19 (2 analysts)
+- **[medium] `volume_drop_anomaly`:** NOVT shows unusual volume drop: 204.07K vs 500.15K average (0.4x normal), indicating decreased interest or consolidation phase
 - **[medium] `sentiment_price_divergence`:** NOVT sentiment reads bullish (1.00) while the share price fell 3.3% on Dec 22
-- **[medium] `price_sentiment_divergence`:** NOVT price down 3.3% with significantly lower volume (0 vs 509.24K average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

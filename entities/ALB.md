@@ -3,9 +3,9 @@ ticker: ALB
 name: "Albemarle Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -46.4
-quant_composite_score: 26.8
-market_cap: 9591840527.0
+net_score: -49.13
+quant_composite_score: 25.44
+market_cap: 9760594611.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "RICH_VOL"
@@ -14,15 +14,15 @@ liquidity_tier: "NORMAL"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 21.34
-s5_sv_pct: 61.76
-s5_dtc: 5.43
-s5_pc_vol: 5.551
-s5_em_5d_pct: 6.6
-s5_div: -0.029
+s5_action: "MONITOR"
+s5_d30: 6.73
+s5_sv_pct: 63.26
+s5_dtc: 6.73
+s5_pc_vol: 0.731
+s5_em_5d_pct: 6.19
+s5_div: -0.06
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - etf/remx
@@ -31,10 +31,8 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/normal
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 2ea37397f1b6195c05501b75473e9c67eb8ab319140de7be26e50c95e489fde2
+wiki_state_hash: 4893bc15b513f111ec894c1e2c983dc96b51aa208755108a20c2902149c0075f
 ---
 
 # Albemarle Corporation (ALB)
@@ -45,12 +43,12 @@ wiki_state_hash: 2ea37397f1b6195c05501b75473e9c67eb8ab319140de7be26e50c95e489fde
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -46.40 / 26.80 |
-| Market Cap | $9.59B (Sweet Spot $2B-$80B: Yes) |
-| Price | 81.28 |
+| Net Score / Quant Composite | -49.13 / 25.44 |
+| Market Cap | $9.76B (Sweet Spot $2B-$80B: Yes) |
+| Price | 82.71 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.208 / 0.635 |
+| Bull / Bear Edge | 0.196 / 0.653 |
 
 ## 45-DTE Options Surface
 
@@ -65,20 +63,20 @@ wiki_state_hash: 2ea37397f1b6195c05501b75473e9c67eb8ab319140de7be26e50c95e489fde
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 48, tag: CLEAN_WINDOW)
-- Constituent ETFs: REMX (8.47%)
+- Earnings: 2027-02-10 (days: 46, tag: CLEAN_WINDOW)
+- Constituent ETFs: REMX (7.49%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 21.34 | 61.76% | 5.43 | 5.5512 | 6.6% | -0.0291 | 0.0 |
+| 6.73 | 63.26% | 6.73 | 0.7314 | 6.19% | -0.0601 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $123.84 was 50% above ALB's recorded price of $82.54 (21 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $123.84 was 49% above ALB's recorded price of $82.71 (21 analysts)
+- **[medium] `volume_drop_anomaly`:** ALB shows unusual volume drop: 825.01K vs 2.27M average (0.4x normal), indicating decreased interest or consolidation phase
 - **[high] `options_pc_ratio_extreme`:** ALB put/call volume ratio reached the 100th percentile of its 1-year range (5.55): put activity is unusually heavy relative to this stock's own history.
-- **[medium] `sentiment_price_divergence`:** ALB sentiment reads bearish (-0.13) while the share price rose 3.6% on Dec 21
 <!-- STAGE5_END -->

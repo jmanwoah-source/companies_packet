@@ -3,9 +3,9 @@ ticker: STM
 name: "STMicroelectronics N.V."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -74.44
-quant_composite_score: 12.78
-market_cap: 41992347003.0
+net_score: -70.59
+quant_composite_score: 14.7
+market_cap: 39993987062.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -9.54
-s5_sv_pct: 26.36
-s5_dtc: 1.0
-s5_pc_vol: 0.03
-s5_em_5d_pct: 6.53
-s5_div: -0.16
+s5_d30: 4.01
+s5_sv_pct: 30.69
+s5_dtc: 1.29
+s5_pc_vol: 1.145
+s5_em_5d_pct: 6.46
+s5_div: -0.192
 s5_wc_mat: null
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - etf/grid
@@ -34,7 +34,7 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/sympathy_lag
-wiki_state_hash: e5a1b318f36d4de37d1b54e4eb9837ea33b23291e68a3a13aab0e4d47bf3e325
+wiki_state_hash: ca00d81e1e97f1089583dd45655a3956f6d02209b702910b207e776264e93809
 ---
 
 # STMicroelectronics N.V. (STM)
@@ -45,12 +45,12 @@ wiki_state_hash: e5a1b318f36d4de37d1b54e4eb9837ea33b23291e68a3a13aab0e4d47bf3e32
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -74.44 / 12.78 |
-| Market Cap | $41.99B (Sweet Spot $2B-$80B: Yes) |
-| Price | 47.07 |
+| Net Score / Quant Composite | -70.59 / 14.70 |
+| Market Cap | $39.99B (Sweet Spot $2B-$80B: Yes) |
+| Price | 44.83 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.264 / 1.081 |
+| Bull / Bear Edge | 0.292 / 1.039 |
 
 ## 45-DTE Options Surface
 
@@ -65,21 +65,21 @@ wiki_state_hash: e5a1b318f36d4de37d1b54e4eb9837ea33b23291e68a3a13aab0e4d47bf3e32
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 35, tag: PRE_EARNINGS_RUNUP)
-- Constituent ETFs: SMH (1.03%), QTUM (0.88%), GRID (0.05%)
+- Earnings: 2027-01-28 (days: 33, tag: PRE_EARNINGS_RUNUP)
+- Constituent ETFs: QTUM (1.19%), SMH (1.12%), GRID (0.04%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ADI]], [[MCHP]], [[NXPI]], [[ON]], [[TXN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -9.54 | 26.36% | 1.0 | 0.0303 | 6.53% | -0.1595 | None |
+| 4.01 | 30.69% | 1.29 | 1.1447 | 6.46% | -0.1919 | None |
 - **Sympathy Lag Alert:** Trailing surging peer(s): [[ADI]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $67.27 was 48% above STM's recorded price of $45.28 (13 analysts)
-- **[medium] `price_sentiment_divergence`:** STM price down 3.8% with significantly lower volume (0 vs 8.80M average, 0.0x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** STM price up 6.0% with significantly lower volume (0 vs 8.79M average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $67.27 was 50% above STM's recorded price of $44.83 (13 analysts)
+- **[medium] `sentiment_price_divergence`:** STM sentiment reads bullish (0.50) while the share price fell 1.0% on Dec 24
+- **[high] `volume_drop_anomaly`:** STM shows unusual volume drop: 2.41M vs 8.24M average (0.3x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

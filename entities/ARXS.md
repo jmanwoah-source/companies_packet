@@ -3,9 +3,9 @@ ticker: ARXS
 name: "Arxis, Inc. Class A Common Stock"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -20.02
-quant_composite_score: 39.99
-market_cap: 23793373152.0
+net_score: -24.81
+quant_composite_score: 37.6
+market_cap: 24383042494.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -15,21 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -7.7
-s5_sv_pct: 51.7
-s5_dtc: 8.8
-s5_pc_vol: 0.617
-s5_em_5d_pct: 7.08
-s5_div: 0.039
+s5_d30: -4.91
+s5_sv_pct: 38.35
+s5_dtc: 2.32
+s5_pc_vol: 4.0
+s5_em_5d_pct: 6.87
+s5_div: 0.047
 s5_wc_mat: 0.027
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/defense
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: bd0efe53a6983790db8bc5b1e116ca9557270b371ea9aa9e8490d6b8c80a01bd
+wiki_state_hash: df640d27f9a3b79053d3fc0451b97d87766d12bf31234c9bfe63a679f52e8c91
 ---
 
 # Arxis, Inc. Class A Common Stock (ARXS)
@@ -40,12 +40,12 @@ wiki_state_hash: bd0efe53a6983790db8bc5b1e116ca9557270b371ea9aa9e8490d6b8c80a01b
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -20.02 / 39.99 |
-| Market Cap | $23.79B (Sweet Spot $2B-$80B: Yes) |
-| Price | 55.28 |
+| Net Score / Quant Composite | -24.81 / 37.60 |
+| Market Cap | $24.38B (Sweet Spot $2B-$80B: Yes) |
+| Price | 56.65 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.451 / 0.623 |
+| Bull / Bear Edge | 0.432 / 0.648 |
 
 ## 45-DTE Options Surface
 
@@ -61,20 +61,20 @@ wiki_state_hash: bd0efe53a6983790db8bc5b1e116ca9557270b371ea9aa9e8490d6b8c80a01b
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 34, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-27 (days: 32, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[HWM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -7.7 | 51.7% | 8.8 | 0.617 | 7.08% | 0.0389 | 0.027 |
+| -4.91 | 38.35% | 2.32 | 4.0 | 6.87% | 0.0467 | 0.027 |
 
 ### PRO Anomalies
-- **[medium] `insider_sell_signal`:** Insiders at Arxis, Inc. (ARXS) sold $988.6M worth of shares across 8 trades in the past 30 days
 - **[medium] `sentiment_price_divergence`:** ARXS sentiment reads bearish (-0.75) while the share price rose 1.4% on Dec 23
-- **[medium] `volume_drop_anomaly`:** ARXS shows unusual volume drop: 949.83K vs 2.20M average (0.4x normal), indicating decreased interest or consolidation phase
+- **[high] `volume_drop_anomaly`:** ARXS shows unusual volume drop: 498.81K vs 2.19M average (0.2x normal), indicating decreased interest or consolidation phase
+- **[medium] `insider_sell_signal`:** Insiders at Arxis, Inc. (ARXS) sold $988.6M worth of shares across 8 trades in the past 30 days
 <!-- STAGE5_END -->

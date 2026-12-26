@@ -3,9 +3,9 @@ ticker: GFS
 name: "GLOBALFOUNDRIES Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 31.85
-quant_composite_score: 65.92
-market_cap: 22015894132.0
+net_score: 28.17
+quant_composite_score: 64.08
+market_cap: 20665966426.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,21 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 15.61
-s5_sv_pct: 37.3
-s5_dtc: 2.22
-s5_pc_vol: 0.778
-s5_em_5d_pct: 6.94
-s5_div: 0.0
+s5_d30: -14.63
+s5_sv_pct: 31.14
+s5_dtc: 2.63
+s5_pc_vol: 0.47
+s5_em_5d_pct: 6.6
+s5_div: -0.029
 s5_wc_mat: null
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 8aad1b30d6bdaf2aa934fa61c039d62a786f7d850e4fc8cfbe80b2c1dd52f276
+wiki_state_hash: 6a5fb709a9233e9a08ddda5a900ee45845304ca641f6f9ac997491d1e0be0661
 ---
 
 # GLOBALFOUNDRIES Inc. (GFS)
@@ -40,12 +40,12 @@ wiki_state_hash: 8aad1b30d6bdaf2aa934fa61c039d62a786f7d850e4fc8cfbe80b2c1dd52f27
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 31.85 / 65.92 |
-| Market Cap | $22.02B (Sweet Spot $2B-$80B: Yes) |
-| Price | 40.12 |
+| Net Score / Quant Composite | 28.17 / 64.08 |
+| Market Cap | $20.67B (Sweet Spot $2B-$80B: Yes) |
+| Price | 37.66 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.654 / 0.374 |
+| Bull / Bear Edge | 0.641 / 0.395 |
 
 ## 45-DTE Options Surface
 
@@ -61,20 +61,20 @@ wiki_state_hash: 8aad1b30d6bdaf2aa934fa61c039d62a786f7d850e4fc8cfbe80b2c1dd52f27
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 48, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 46, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[INTC]], [[TSEM]], [[UMC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 15.61 | 37.3% | 2.22 | 0.7784 | 6.94% | 0.0 | None |
+| -14.63 | 31.14% | 2.63 | 0.4704 | 6.6% | -0.0292 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $62.73 was 64% above GFS's recorded price of $38.04 (22 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $62.73 was 66% above GFS's recorded price of $37.66 (22 analysts)
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on GFS surged to 17% of volume, well above its 20-day avg of 10%
-- **[medium] `price_sentiment_divergence`:** GFS price down 4.5% with lower than average volume (2.66M vs 3.40M average, 0.8x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** GFS shows unusual volume drop: 1.24M vs 3.20M average (0.4x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

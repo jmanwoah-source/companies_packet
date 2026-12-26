@@ -3,9 +3,9 @@ ticker: QUBT
 name: "Quantum Computing, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -28.43
-quant_composite_score: 35.79
-market_cap: 1402438264.0
+net_score: 72.39
+quant_composite_score: 86.19
+market_cap: 1257201939.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.01
-s5_sv_pct: 54.74
-s5_dtc: 9.56
-s5_pc_vol: 0.82
-s5_em_5d_pct: 10.45
-s5_div: null
+s5_d30: -4.01
+s5_sv_pct: 68.37
+s5_dtc: 6.7
+s5_pc_vol: 1.333
+s5_em_5d_pct: 10.24
+s5_div: -0.007
 s5_wc_mat: 0.863
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -33,7 +33,7 @@ tags:
 - signal/filing_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: adcc73f592992108d3814a53d7c7d44af4d6ff4ef2e8821f681905bed0e2b9c6
+wiki_state_hash: 3b6951676e1d800573502955427567363d3a41643b1b4fed4e4882dd4c1aa109
 ---
 
 # Quantum Computing, Inc. (QUBT)
@@ -44,12 +44,12 @@ wiki_state_hash: adcc73f592992108d3814a53d7c7d44af4d6ff4ef2e8821f681905bed0e2b9c
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -28.43 / 35.79 |
-| Market Cap | $1.40B (Sweet Spot $2B-$80B: No) |
-| Price | 6.18 |
+| Net Score / Quant Composite | 72.39 / 86.19 |
+| Market Cap | $1.26B (Sweet Spot $2B-$80B: No) |
+| Price | 5.54 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 0.492 / 0.741 |
+| Bull / Bear Edge | 0.945 / 0.167 |
 
 ## 45-DTE Options Surface
 
@@ -65,7 +65,7 @@ wiki_state_hash: adcc73f592992108d3814a53d7c7d44af4d6ff4ef2e8821f681905bed0e2b9c
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: QTUM (0.79%)
+- Constituent ETFs: QTUM (1.05%)
 
 ## Adversarial Red Team
 
@@ -78,17 +78,17 @@ wiki_state_hash: adcc73f592992108d3814a53d7c7d44af4d6ff4ef2e8821f681905bed0e2b9c
 | Tribunal Summary | Strong balance sheet (AltmanZ 16.48) and record revenue support thesis, but PiotroskiF=2/9 indicates poor operational efficiency. The 45D debit spread has a thin short wing, leaving significant downside exposure if the Dirac-3 shipment or integration milestones slip. No major bull traps detected, but fundamental weakness warrants caution. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[INFQ]], [[IONQ]], [[QBTS]], [[QNT]], [[RGTI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 54.74% | 9.56 | 0.8203 | 10.45% | None | 0.863 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[INFQ]], [[IONQ]], [[QBTS]], [[RGTI]]
+| -4.01 | 68.37% | 6.7 | 1.3329 | 10.24% | -0.0068 | 0.863 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[INFQ]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $16.67 was 202% above QUBT's recorded price of $5.51 (6 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $16.67 was 200% above QUBT's recorded price of $5.54 (6 analysts)
 - **[medium] `price_sentiment_divergence`:** QUBT price down 3.8% with lower than average volume (5.81M vs 9.93M average, 0.6x), weak move that may not be sustainable
 - **[high] `options_pc_ratio_extreme`:** QUBT put/call volume ratio reached the 100th percentile of its 1-year range (4.47): put activity is unusually heavy relative to this stock's own history.
 

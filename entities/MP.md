@@ -3,9 +3,9 @@ ticker: MP
 name: "MP Materials Corp."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -53.67
+net_score: -53.66
 quant_composite_score: 23.17
-market_cap: 6258988637.0
+market_cap: 7408817083.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -14,15 +14,15 @@ liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -8.8
-s5_sv_pct: 63.62
-s5_dtc: 5.5
-s5_pc_vol: 0.293
-s5_em_5d_pct: 11.89
-s5_div: 0.086
+s5_action: "VETO_SQUEEZE"
+s5_d30: 0.08
+s5_sv_pct: 63.44
+s5_dtc: 5.36
+s5_pc_vol: 0.434
+s5_em_5d_pct: 9.62
+s5_div: 0.075
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - etf/remx
@@ -31,7 +31,9 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/tight
-wiki_state_hash: 588d343ea508e5c7f73429abca74be40b0a2e30b2fdb21916d0b65180c6c68b9
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: c01c2a74166619e4db2525a3b378d42130bfc8929495dfb9939ab3a761e416da
 ---
 
 # MP Materials Corp. (MP)
@@ -42,12 +44,12 @@ wiki_state_hash: 588d343ea508e5c7f73429abca74be40b0a2e30b2fdb21916d0b65180c6c68b
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -53.67 / 23.17 |
-| Market Cap | $6.26B (Sweet Spot $2B-$80B: Yes) |
-| Price | 35.11 |
+| Net Score / Quant Composite | -53.66 / 23.17 |
+| Market Cap | $7.41B (Sweet Spot $2B-$80B: Yes) |
+| Price | 41.56 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.377 / 0.887 |
+| Bull / Bear Edge | 0.377 / 0.886 |
 
 ## 45-DTE Options Surface
 
@@ -63,7 +65,7 @@ wiki_state_hash: 588d343ea508e5c7f73429abca74be40b0a2e30b2fdb21916d0b65180c6c68b
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: REMX (6.48%)
+- Constituent ETFs: REMX (5.76%)
 
 ## Adversarial Red Team
 
@@ -76,16 +78,16 @@ wiki_state_hash: 588d343ea508e5c7f73429abca74be40b0a2e30b2fdb21916d0b65180c6c68b
 | Tribunal Summary | MP Materials is a strategic national asset with fortress liquidity ($1.8B) and secured demand (DoW/Apple). The PUT thesis is severely undermined by the lack of financial distress and presence of government-backed revenue floors, creating a high risk of a squeeze or fundamental rebound. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -8.8 | 63.62% | 5.5 | 0.2926 | 11.89% | 0.086 | 0.0 |
+| 0.08 | 63.44% | 5.36 | 0.4339 | 9.62% | 0.0746 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $62.94 was 57% above MP's recorded price of $40.08 (16 analysts)
-- **[high] `mention_anomaly`:** MP experiencing extreme mention volume spike: 85 mentions (4.2σ above its recent baseline)
-- **[high] `mentions_3std_deviation`:** MP Mentions is significantly above, 6.8 standard deviations above baseline (current: 85.00, baseline: 11.93)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $62.94 was 51% above MP's recorded price of $41.56 (16 analysts)
+- **[medium] `sentiment_price_divergence`:** MP sentiment reads bearish (-0.15) while the share price rose 3.7% on Dec 24
+- **[high] `mention_anomaly`:** MP experiencing extreme mention volume spike: 86 mentions (4.2σ above its recent baseline)
 <!-- STAGE5_END -->

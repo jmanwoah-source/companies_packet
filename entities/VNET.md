@@ -3,9 +3,9 @@ ticker: VNET
 name: "VNET Group, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -38.25
-quant_composite_score: 30.87
-market_cap: 612538999.0
+net_score: -38.24
+quant_composite_score: 30.88
+market_cap: 587366163.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 4f57bafb12fcb93795d4339386dc5fea7af0eb58a5bed8e0cd3174a96495ae11
+wiki_state_hash: 21e97d17c8a397f07666b1acfb227e97fb1d4da5c97222cbf92548945876abaa
 ---
 
 # VNET Group, Inc. (VNET)
@@ -32,9 +32,9 @@ wiki_state_hash: 4f57bafb12fcb93795d4339386dc5fea7af0eb58a5bed8e0cd3174a96495ae1
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -38.25 / 30.87 |
-| Market Cap | $612.5M (Sweet Spot $2B-$80B: No) |
-| Price | 2.19 |
+| Net Score / Quant Composite | -38.24 / 30.88 |
+| Market Cap | $587.4M (Sweet Spot $2B-$80B: No) |
+| Price | 2.10 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.321 / 0.664 |
@@ -54,7 +54,7 @@ wiki_state_hash: 4f57bafb12fcb93795d4339386dc5fea7af0eb58a5bed8e0cd3174a96495ae1
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: DTCR (1.04%)
+- Constituent ETFs: DTCR (0.98%)
 
 ## Adversarial Red Team
 

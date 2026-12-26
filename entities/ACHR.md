@@ -3,9 +3,9 @@ ticker: ACHR
 name: "Archer Aviation Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 33.63
-quant_composite_score: 66.81
-market_cap: 2785456080.0
+net_score: 28.57
+quant_composite_score: 64.29
+market_cap: 2804213360.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -15.83
-s5_sv_pct: 50.11
-s5_dtc: 3.93
-s5_pc_vol: 1.113
-s5_em_5d_pct: 11.41
-s5_div: 0.014
+s5_d30: -4.01
+s5_sv_pct: 39.24
+s5_dtc: 4.49
+s5_pc_vol: 2.207
+s5_em_5d_pct: 9.28
+s5_div: 0.051
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/defense
 - etf/jedi
@@ -31,8 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 2880affb1e31cc51c7cc3332e6762fd904decf23ec098148d7ba802a901af834
+wiki_state_hash: 02e78e02c3b64f958c19ad15d6d3b2c73a5257664ec59502c57dc5f372dcf4d4
 ---
 
 # Archer Aviation Inc. (ACHR)
@@ -43,12 +42,12 @@ wiki_state_hash: 2880affb1e31cc51c7cc3332e6762fd904decf23ec098148d7ba802a901af83
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 33.63 / 66.81 |
-| Market Cap | $2.79B (Sweet Spot $2B-$80B: Yes) |
-| Price | 2.97 |
+| Net Score / Quant Composite | 28.57 / 64.29 |
+| Market Cap | $2.80B (Sweet Spot $2B-$80B: Yes) |
+| Price | 2.99 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / OK |
-| Bull / Bear Edge | 0.597 / 0.299 |
+| Bull / Bear Edge | 0.576 / 0.327 |
 
 ## 45-DTE Options Surface
 
@@ -65,20 +64,19 @@ wiki_state_hash: 2880affb1e31cc51c7cc3332e6762fd904decf23ec098148d7ba802a901af83
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (2.39%)
+- Constituent ETFs: JEDI (2.50%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[BETA]], [[JOBY]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -15.83 | 50.11% | 3.93 | 1.1135 | 11.41% | 0.0143 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[BETA]]
+| -4.01 | 39.24% | 4.49 | 2.2068 | 9.28% | 0.0511 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $9.98 was 240% above ACHR's recorded price of $2.93 (9 analysts)
-- **[high] `options_pc_ratio_extreme`:** ACHR put/call volume ratio reached the 99th percentile of its 1-year range (1.11): put activity is unusually heavy relative to this stock's own history.
-- **[medium] `sentiment_price_divergence`:** ACHR sentiment reads bullish (0.17) while the share price fell 3.3% on Dec 22
+- **[medium] `analyst_target_divergence`:** Analyst mean target $9.98 was 233% above ACHR's recorded price of $2.99 (9 analysts)
+- **[high] `options_pc_ratio_extreme`:** ACHR put/call volume ratio reached the 100th percentile of its 1-year range (2.21): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `price_sentiment_divergence`:** ACHR price up 2.0% with significantly lower volume (9.64M vs 22.33M average, 0.4x), weak move that may not be sustainable
 <!-- STAGE5_END -->

@@ -3,10 +3,10 @@ ticker: CDNS
 name: "Cadence Design Systems, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -56.59
-quant_composite_score: 21.7
-market_cap: 88989341070.0
-execution_sweet_spot: false
+net_score: -41.21
+quant_composite_score: 29.39
+market_cap: 76721855980.0
+execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "SINGLE_LEG_45D"
@@ -15,25 +15,25 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -7.7
-s5_sv_pct: 46.45
-s5_dtc: 3.47
-s5_pc_vol: 1.001
-s5_em_5d_pct: 5.64
-s5_div: 0.063
+s5_d30: -36.44
+s5_sv_pct: 41.04
+s5_dtc: 2.99
+s5_pc_vol: 0.861
+s5_em_5d_pct: 5.71
+s5_div: 0.157
 s5_wc_mat: 0.842
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
-- etf/robo
 - etf/smh
-- mcap/mega_corridor
+- mcap/large
+- mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 587611f1943e7045e656b5242b619e1b4e8c7d6296c0c4216a7d7a50d0224323
+wiki_state_hash: b3a3a6597fc0eb6c51e86c72eec1f15b155ebc74fa4665ef9ee471bce2f1f8f2
 ---
 
 # Cadence Design Systems, Inc. (CDNS)
@@ -44,12 +44,12 @@ wiki_state_hash: 587611f1943e7045e656b5242b619e1b4e8c7d6296c0c4216a7d7a50d022432
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -56.59 / 21.70 |
-| Market Cap | $88.99B (Sweet Spot $2B-$80B: No) |
-| Price | 324.33 |
+| Net Score / Quant Composite | -41.21 / 29.39 |
+| Market Cap | $76.72B (Sweet Spot $2B-$80B: Yes) |
+| Price | 279.62 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.331 / 0.876 |
+| Bull / Bear Edge | 0.400 / 0.772 |
 
 ## 45-DTE Options Surface
 
@@ -65,22 +65,22 @@ wiki_state_hash: 587611f1943e7045e656b5242b619e1b4e8c7d6296c0c4216a7d7a50d022432
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 54, tag: CLEAN_WINDOW)
-- Constituent ETFs: SMH (2.43%), ROBO (1.56%), QTUM (1.12%)
+- Earnings: 2027-02-16 (days: 52, tag: CLEAN_WINDOW)
+- Constituent ETFs: SMH (2.31%), QTUM (1.00%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[SNPS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -7.7 | 46.45% | 3.47 | 1.0009 | 5.64% | 0.063 | 0.842 |
+| -36.44 | 41.04% | 2.99 | 0.8612 | 5.71% | 0.1574 | 0.842 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $409.28 was 46% above CDNS's recorded price of $278.68 (24 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $409.28 was 46% above CDNS's recorded price of $279.62 (24 analysts)
+- **[medium] `volume_drop_anomaly`:** CDNS shows unusual volume drop: 1.09M vs 2.49M average (0.4x normal), indicating decreased interest or consolidation phase
 - **[medium] `sentisense_score_3std_deviation`:** CDNS SentiSense Score is significantly below, 3.4 standard deviations below baseline (current: -42.28, baseline: 8.39)
-- **[medium] `sentisense_score_3std_deviation`:** CDNS SentiSense Score is significantly below, 3.4 standard deviations below baseline (current: -40.99, baseline: 8.39)
 
 ### SEC Item 1A Risk Diff (10-Q 2026-10-28, mat=0.842)
 - [MODIFIED] Our operations and financial results are subject to various risks and uncertainties, including those described in the “Risk Factors” sections in our Annual Report and this Quarterly Report, that could

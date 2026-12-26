@@ -3,9 +3,9 @@ ticker: ONTO
 name: "Onto Innovation Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -26.38
-quant_composite_score: 36.81
-market_cap: 9246009591.0
+net_score: -26.36
+quant_composite_score: 36.82
+market_cap: 8281503096.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 27.55
-s5_sv_pct: 40.29
-s5_dtc: 2.69
-s5_pc_vol: 2.291
+s5_d30: 20.06
+s5_sv_pct: 45.93
+s5_dtc: 3.75
+s5_pc_vol: 3.026
 s5_em_5d_pct: 9.01
-s5_div: 0.213
+s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - action/veto_squeeze
 - signal/squeeze_veto
-wiki_state_hash: 28a7be36c1204a2db6c16a684271c766f3a0cd2171eb933d6aa25b3648399e61
+wiki_state_hash: d6ec7663e4a1465e071b7b647f4002ae21010fc2919c99442113e097c60a2aad
 ---
 
 # Onto Innovation Inc. (ONTO)
@@ -43,12 +43,12 @@ wiki_state_hash: 28a7be36c1204a2db6c16a684271c766f3a0cd2171eb933d6aa25b3648399e6
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -26.38 / 36.81 |
-| Market Cap | $9.25B (Sweet Spot $2B-$80B: Yes) |
-| Price | 188.37 |
+| Net Score / Quant Composite | -26.36 / 36.82 |
+| Market Cap | $8.28B (Sweet Spot $2B-$80B: Yes) |
+| Price | 168.72 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.500 / 0.730 |
+| Bull / Bear Edge | 0.501 / 0.730 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +64,8 @@ wiki_state_hash: 28a7be36c1204a2db6c16a684271c766f3a0cd2171eb933d6aa25b3648399e6
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-18 (days: 56, tag: CLEAN_WINDOW)
-- Constituent ETFs: QTUM (0.96%)
+- Earnings: 2027-02-18 (days: 54, tag: CLEAN_WINDOW)
+- Constituent ETFs: QTUM (1.04%)
 
 ## Adversarial Red Team
 
@@ -79,16 +79,16 @@ wiki_state_hash: 28a7be36c1204a2db6c16a684271c766f3a0cd2171eb933d6aa25b3648399e6
 | Tribunal Summary | Onto Innovation is experiencing a clear margin compression event, with gross margins falling from 52.2% to 49.7% due to excess inventory write-downs and restructuring costs, signaling operational inefficiency or demand softness in key segments. While revenue grew slightly (2%), the quality of earnings is deteriorating, with net income dropping significantly from $201M to $136M. The company faces structural headwinds from U.S. export controls reducing China sales, a key market for semiconductor equipment. Although dilution is minimal (1% YoY), the combination of margin erosion, China exposure,  |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[CAMT]], [[KLAC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 27.55 | 40.29% | 2.69 | 2.2906 | 9.01% | 0.2132 | 0.0 |
+| 20.06 | 45.93% | 3.75 | 3.0263 | 9.01% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $319.00 was 86% above ONTO's recorded price of $171.42 (12 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $319.00 was 89% above ONTO's recorded price of $168.72 (12 analysts)
+- **[high] `volume_drop_anomaly`:** ONTO shows unusual volume drop: 202.90K vs 791.18K average (0.3x normal), indicating decreased interest or consolidation phase
 - **[medium] `price_sentiment_divergence`:** ONTO price down 8.1% with lower than average volume (583.70K vs 837.91K average, 0.7x), weak move that may not be sustainable
-- **[medium] `mention_anomaly`:** ONTO experiencing significant mention volume spike: 11 mentions (2.0σ above its recent baseline)
 <!-- STAGE5_END -->

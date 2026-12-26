@@ -3,9 +3,9 @@ ticker: LITE
 name: "Lumentum Holdings Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 47.73
-quant_composite_score: 73.86
-market_cap: 62680505708.0
+net_score: 42.63
+quant_composite_score: 71.32
+market_cap: 57342791670.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 28.08
-s5_sv_pct: 52.82
-s5_dtc: 1.46
-s5_pc_vol: 0.198
-s5_em_5d_pct: 8.73
-s5_div: 0.185
+s5_d30: 1.01
+s5_sv_pct: 51.16
+s5_dtc: 1.8
+s5_pc_vol: 0.708
+s5_em_5d_pct: 8.39
+s5_div: 0.135
 s5_wc_mat: 0.735
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/ai_infra
 - mcap/large
@@ -34,7 +34,8 @@ tags:
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 3a7404cc6fadacaad9d9388d352c7bd0ebfd0300c80d32b978a34ca7d9dfe34f
+- signal/sympathy_lag
+wiki_state_hash: 455f7384a4b56f24528ba3310a94116e9d2e34075f2e03fe9680d53a628ffdae
 ---
 
 # Lumentum Holdings Inc. (LITE)
@@ -45,12 +46,12 @@ wiki_state_hash: 3a7404cc6fadacaad9d9388d352c7bd0ebfd0300c80d32b978a34ca7d9dfe34
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 47.73 / 73.86 |
-| Market Cap | $62.68B (Sweet Spot $2B-$80B: Yes) |
-| Price | 691.19 |
+| Net Score / Quant Composite | 42.63 / 71.32 |
+| Market Cap | $57.34B (Sweet Spot $2B-$80B: Yes) |
+| Price | 632.33 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.747 / 0.305 |
+| Bull / Bear Edge | 0.723 / 0.336 |
 
 ## 45-DTE Options Surface
 
@@ -65,7 +66,7 @@ wiki_state_hash: 3a7404cc6fadacaad9d9388d352c7bd0ebfd0300c80d32b978a34ca7d9dfe34
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 40, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 38, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -79,18 +80,19 @@ wiki_state_hash: 3a7404cc6fadacaad9d9388d352c7bd0ebfd0300c80d32b978a34ca7d9dfe34
 | Tribunal Summary | Lumentum faces a significant capital structure risk with $1.55B in convertible notes and $2.35B in purchase obligations, creating a heavy fixed-cost burden if revenue growth stalls. However, the 31.58% YoY share count increase is not a dilution spiral; it is flagged as accretive funding for hyper-growth (PSFV 0.82), suggesting the equity issuance is supporting a capex ramp rather than masking insolvency. With an Altman Z-score of 5.43 and a 99-quarter runway, the balance sheet is fortress-grade, negating the typical 'dilution + debt' kill vector. The absence of specific customer concentration  |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[AAOI]], [[COHR]], [[MRVL]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 28.08 | 52.82% | 1.46 | 0.1984 | 8.73% | 0.1852 | 0.735 |
+| 1.01 | 51.16% | 1.8 | 0.7075 | 8.39% | 0.1354 | 0.735 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[MRVL]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $1027.07 was 59% above LITE's recorded price of $643.99 (25 analysts)
-- **[high] `options_pc_ratio_extreme`:** LITE put/call volume ratio fell to the 0th percentile of its 1-year range (0.20): call activity is unusually dominant relative to this stock's own history.
-- **[medium] `volume_drop_anomaly`:** LITE shows unusual volume drop: 1.76M vs 3.68M average (0.5x normal), indicating decreased interest or consolidation phase
+- **[medium] `analyst_target_divergence`:** Analyst mean target $1027.07 was 62% above LITE's recorded price of $632.33 (25 analysts)
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on LITE surged to 34% of volume, well above its 20-day avg of 18%
+- **[medium] `sentiment_price_divergence`:** LITE sentiment reads bullish (0.31) while the share price fell 1.8% on Dec 24
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-03, mat=0.735)
 - [MODIFIED] Our business, financial condition and results of operations are subject to a number of trends, risks and uncertainties. We review and, where applicable, update our risk factors each quarter. There hav

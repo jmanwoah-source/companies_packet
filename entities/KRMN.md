@@ -3,9 +3,9 @@ ticker: KRMN
 name: "Karman Holdings Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -31.38
-quant_composite_score: 34.31
-market_cap: 5094595428.0
+net_score: -36.34
+quant_composite_score: 31.83
+market_cap: 5034955263.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 74.43
-s5_dtc: 6.11
-s5_pc_vol: 0.236
-s5_em_5d_pct: 9.21
-s5_div: -0.014
+s5_d30: -4.01
+s5_sv_pct: 73.77
+s5_dtc: 5.99
+s5_pc_vol: 0.509
+s5_em_5d_pct: 8.18
+s5_div: -0.095
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/defense
 - etf/shld
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 012e6d00fdc57a09ec59da70e478237b396c5d5db4fa702cd77ff3f2fa4dc6ce
+wiki_state_hash: 920a3b98ef46cd1c3f97e052c4ddae2d9bf3c37d46fe55717df994af79ba3339
 ---
 
 # Karman Holdings Inc. (KRMN)
@@ -41,12 +41,12 @@ wiki_state_hash: 012e6d00fdc57a09ec59da70e478237b396c5d5db4fa702cd77ff3f2fa4dc6c
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -31.38 / 34.31 |
-| Market Cap | $5.09B (Sweet Spot $2B-$80B: Yes) |
-| Price | 38.44 |
+| Net Score / Quant Composite | -36.34 / 31.83 |
+| Market Cap | $5.03B (Sweet Spot $2B-$80B: Yes) |
+| Price | 37.99 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.350 / 0.626 |
+| Bull / Bear Edge | 0.329 / 0.653 |
 
 ## 45-DTE Options Surface
 
@@ -66,16 +66,16 @@ wiki_state_hash: 012e6d00fdc57a09ec59da70e478237b396c5d5db4fa702cd77ff3f2fa4dc6c
 - Constituent ETFs: SHLD (0.74%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[KTOS]], [[MRCY]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 74.43% | 6.11 | 0.2357 | 9.21% | -0.0136 | 0.0 |
+| -4.01 | 73.77% | 5.99 | 0.5091 | 8.18% | -0.0951 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $66.00 was 72% above KRMN's recorded price of $38.33 (13 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $66.00 was 73% above KRMN's recorded price of $37.99 (13 analysts)
+- **[high] `volume_drop_anomaly`:** KRMN shows unusual volume drop: 668.03K vs 2.73M average (0.2x normal), indicating decreased interest or consolidation phase
 - **[medium] `volume_drop_anomaly`:** KRMN shows unusual volume drop: 1.02M vs 2.87M average (0.4x normal), indicating decreased interest or consolidation phase
-- **[medium] `price_sentiment_divergence`:** KRMN price down 7.1% with lower than average volume (2.06M vs 2.94M average, 0.7x), weak move that may not be sustainable
 <!-- STAGE5_END -->

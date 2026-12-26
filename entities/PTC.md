@@ -3,9 +3,9 @@ ticker: PTC
 name: "PTC Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -12.79
-quant_composite_score: 43.6
-market_cap: 21358131887.0
+net_score: -18.13
+quant_composite_score: 40.93
+market_cap: 21471518601.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 23.13
-s5_sv_pct: 25.51
-s5_dtc: 2.06
-s5_pc_vol: 0.333
-s5_em_5d_pct: 0.69
-s5_div: -0.059
+s5_d30: 1.22
+s5_sv_pct: 26.25
+s5_dtc: 2.88
+s5_pc_vol: null
+s5_em_5d_pct: 0.96
+s5_div: -0.104
 s5_wc_mat: 0.741
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/ai_infra
 - etf/robo
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 1479b65c5d9f172cdbb8c3484ab8b84a70ee7442445ffcd3bbce56fa9589546d
+wiki_state_hash: 7ff524c6ef42fe02dd77265c4182068364a2a9ca03831f27da88aca63e85f596
 ---
 
 # PTC Inc. (PTC)
@@ -43,12 +43,12 @@ wiki_state_hash: 1479b65c5d9f172cdbb8c3484ab8b84a70ee7442445ffcd3bbce56fa9589546
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -12.79 / 43.60 |
-| Market Cap | $21.36B (Sweet Spot $2B-$80B: Yes) |
-| Price | 195.90 |
+| Net Score / Quant Composite | -18.13 / 40.93 |
+| Market Cap | $21.47B (Sweet Spot $2B-$80B: Yes) |
+| Price | 196.94 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.422 / 0.531 |
+| Bull / Bear Edge | 0.402 / 0.557 |
 
 ## 45-DTE Options Surface
 
@@ -64,22 +64,22 @@ wiki_state_hash: 1479b65c5d9f172cdbb8c3484ab8b84a70ee7442445ffcd3bbce56fa9589546
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 41, tag: CLEAN_WINDOW)
-- Constituent ETFs: ROBO (1.99%)
+- Earnings: 2027-02-03 (days: 39, tag: CLEAN_WINDOW)
+- Constituent ETFs: ROBO (1.24%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ADSK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 23.13 | 25.51% | 2.06 | 0.3333 | 0.69% | -0.0593 | 0.741 |
+| 1.22 | 26.25% | 2.88 | None | 0.96% | -0.1045 | 0.741 |
 
 ### PRO Anomalies
+- **[high] `volume_drop_anomaly`:** PTC shows unusual volume drop: 286.12K vs 1.34M average (0.2x normal), indicating decreased interest or consolidation phase
 - **[high] `volume_drop_anomaly`:** PTC shows unusual volume drop: 392.82K vs 1.40M average (0.3x normal), indicating decreased interest or consolidation phase
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on PTC surged to 18% of volume, well above its 20-day avg of 11%
-- **[medium] `options_pc_ratio_extreme`:** PTC put/call volume ratio fell to the 3rd percentile of its 1-year range (0.00): call activity is unusually dominant relative to this stock's own history.
 
 ### SEC Item 1A Risk Diff (10-K 2026-11-20, mat=0.741)
 - [MODIFIED] I. Risks Related to Our Products, Technology, and Competitive Position

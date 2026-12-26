@@ -3,9 +3,9 @@ ticker: BE
 name: "Bloom Energy Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 61.56
-quant_composite_score: 80.78
-market_cap: 62936439387.0
+net_score: 61.57
+quant_composite_score: 80.79
+market_cap: 62803393877.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 30.39
-s5_sv_pct: 64.83
-s5_dtc: 1.4
-s5_pc_vol: 0.672
-s5_em_5d_pct: 10.17
-s5_div: 0.276
+s5_d30: 18.21
+s5_sv_pct: 56.49
+s5_dtc: 1.6
+s5_pc_vol: 0.47
+s5_em_5d_pct: 9.76
+s5_div: 0.373
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - mcap/large
@@ -33,7 +33,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 15f81a9bb182c32b3368018c75fa7c090cb0611b74500768fd1ae92af1505cd8
+wiki_state_hash: 75e869c3e640c3556dff9ea317e6420549be84110b0963a989ce6f6c95531b47
 ---
 
 # Bloom Energy Corporation (BE)
@@ -44,9 +44,9 @@ wiki_state_hash: 15f81a9bb182c32b3368018c75fa7c090cb0611b74500768fd1ae92af1505cd
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 61.56 / 80.78 |
-| Market Cap | $62.94B (Sweet Spot $2B-$80B: Yes) |
-| Price | 212.87 |
+| Net Score / Quant Composite | 61.57 / 80.79 |
+| Market Cap | $62.80B (Sweet Spot $2B-$80B: Yes) |
+| Price | 212.42 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
 | Bull / Bear Edge | 0.871 / 0.261 |
@@ -64,20 +64,20 @@ wiki_state_hash: 15f81a9bb182c32b3368018c75fa7c090cb0611b74500768fd1ae92af1505cd
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 42, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 40, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[ENPH]], [[FCEL]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 30.39 | 64.83% | 1.4 | 0.6723 | 10.17% | 0.2756 | 0.0 |
+| 18.21 | 56.49% | 1.6 | 0.4701 | 9.76% | 0.3729 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $274.68 was 26% above BE's recorded price of $217.51 (25 analysts)
-- **[medium] `price_sentiment_divergence`:** BE price up 5.1% with significantly lower volume (0 vs 11.43M average, 0.0x), weak move that may not be sustainable
-- **[medium] `analyst_called_it`:** BE rose 21.0% over the 5 sessions to Dec 18. Maheep Mandloi at Mizuho Securities raised its price target to $351 on Sep 14, 88 days before the move began. Of the 12 firms that published a price target on BE in the 90 days before the move, 7 had revised upward, 3 had revised downward and 2 left targets unchanged.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $274.68 was 29% above BE's recorded price of $212.42 (25 analysts)
+- **[medium] `sentiment_price_divergence`:** BE sentiment reads bullish (0.25) while the share price fell 2.3% on Dec 24
+- **[medium] `options_pc_ratio_extreme`:** BE put/call volume ratio fell to the 4th percentile of its 1-year range (0.47): call activity is unusually dominant relative to this stock's own history.
 <!-- STAGE5_END -->

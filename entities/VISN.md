@@ -3,9 +3,9 @@ ticker: VISN
 name: "Vistance Networks, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -74.05
+net_score: -74.04
 quant_composite_score: 12.98
-market_cap: 897807830.0
+market_cap: 934453048.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -15,21 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -14.45
-s5_sv_pct: 43.35
-s5_dtc: 5.81
-s5_pc_vol: 0.575
-s5_em_5d_pct: 6.81
+s5_d30: -4.01
+s5_sv_pct: 53.12
+s5_dtc: 9.82
+s5_pc_vol: null
+s5_em_5d_pct: 5.91
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/ai_infra
 - mcap/small
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: 5f329cabf0d6a78d624b2b4ecfff85485ba2b899258b670e4b0c458f7abef4ea
+wiki_state_hash: 350804ee6bca566438e35d7d857622e2ac971f9c101dcf46d337f4360e600adb
 ---
 
 # Vistance Networks, Inc. (VISN)
@@ -40,9 +40,9 @@ wiki_state_hash: 5f329cabf0d6a78d624b2b4ecfff85485ba2b899258b670e4b0c458f7abef4e
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -74.05 / 12.98 |
-| Market Cap | $897.8M (Sweet Spot $2B-$80B: No) |
-| Price | 4.41 |
+| Net Score / Quant Composite | -74.04 / 12.98 |
+| Market Cap | $934.5M (Sweet Spot $2B-$80B: No) |
+| Price | 4.59 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.120 / 0.929 |
@@ -65,16 +65,16 @@ wiki_state_hash: 5f329cabf0d6a78d624b2b4ecfff85485ba2b899258b670e4b0c458f7abef4e
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -14.45 | 43.35% | 5.81 | 0.5747 | 6.81% | None | 0.0 |
+| -4.01 | 53.12% | 9.82 | None | 5.91% | None | 0.0 |
 
 ### PRO Anomalies
+- **[high] `volume_drop_anomaly`:** VISN shows unusual volume drop: 1.02M vs 4.77M average (0.2x normal), indicating decreased interest or consolidation phase
 - **[medium] `price_sentiment_divergence`:** VISN price up 3.4% with lower than average volume (4.24M vs 5.34M average, 0.8x), weak move that may not be sustainable
 - **[medium] `analyst_target_divergence`:** Analyst mean target $5.67 was 31% above VISN's recorded price of $4.31 (3 analysts)
-- **[medium] `price_sentiment_divergence`:** VISN price up 3.4% with significantly lower volume (0 vs 4.61M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

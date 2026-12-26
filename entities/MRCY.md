@@ -3,9 +3,9 @@ ticker: MRCY
 name: "Mercury Systems, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 28.66
-quant_composite_score: 64.33
-market_cap: 5320335726.0
+net_score: 28.67
+quant_composite_score: 64.34
+market_cap: 5307542064.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -5.53
-s5_sv_pct: 48.98
-s5_dtc: 10.9
-s5_pc_vol: 0.684
-s5_em_5d_pct: 6.87
-s5_div: -0.073
+s5_d30: 0.0
+s5_sv_pct: 54.55
+s5_dtc: 10.31
+s5_pc_vol: 3.25
+s5_em_5d_pct: 6.6
+s5_div: -0.059
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/defense
 - etf/jedi
@@ -32,7 +32,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: a188d90292e4de622bf207260c0ebe882a9f99162df25aa738d90d4b439940fb
+wiki_state_hash: 457069ad90d1e651d1bb6729a27edaae2616f3c723e0fbcae02523b0af4c2f93
 ---
 
 # Mercury Systems, Inc. (MRCY)
@@ -43,9 +43,9 @@ wiki_state_hash: a188d90292e4de622bf207260c0ebe882a9f99162df25aa738d90d4b439940f
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 28.66 / 64.33 |
-| Market Cap | $5.32B (Sweet Spot $2B-$80B: Yes) |
-| Price | 87.33 |
+| Net Score / Quant Composite | 28.67 / 64.34 |
+| Market Cap | $5.31B (Sweet Spot $2B-$80B: Yes) |
+| Price | 87.12 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.447 / 0.196 |
@@ -64,20 +64,20 @@ wiki_state_hash: a188d90292e4de622bf207260c0ebe882a9f99162df25aa738d90d4b439940f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 40, tag: CLEAN_WINDOW)
-- Constituent ETFs: JEDI (1.74%), SHLD (0.90%)
+- Earnings: 2027-02-02 (days: 38, tag: CLEAN_WINDOW)
+- Constituent ETFs: JEDI (1.68%), SHLD (0.85%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[KRMN]], [[KTOS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -5.53 | 48.98% | 10.9 | 0.6842 | 6.87% | -0.0728 | 0.0 |
+| 0.0 | 54.55% | 10.31 | 3.25 | 6.6% | -0.0589 | 0.0 |
 
 ### PRO Anomalies
+- **[high] `volume_drop_anomaly`:** MRCY shows unusual volume drop: 137.20K vs 591.97K average (0.2x normal), indicating decreased interest or consolidation phase
 - **[medium] `price_sentiment_divergence`:** MRCY price down 2.3% with lower than average volume (362.76K vs 627.53K average, 0.6x), weak move that may not be sustainable
 - **[medium] `price_sentiment_divergence`:** MRCY price down 3.4% with lower than average volume (464.33K vs 639.45K average, 0.7x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** MRCY sentiment reads bearish (-0.29) while the share price rose 6.4% on Dec 21
 <!-- STAGE5_END -->

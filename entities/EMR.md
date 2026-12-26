@@ -3,9 +3,9 @@ ticker: EMR
 name: "Emerson Electric Co."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -20.97
-quant_composite_score: 39.52
-market_cap: 89169444000.0
+net_score: -15.65
+quant_composite_score: 42.17
+market_cap: 90184354000.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -6.15
-s5_sv_pct: 50.58
-s5_dtc: 3.77
-s5_pc_vol: 0.35
-s5_em_5d_pct: 3.65
-s5_div: -0.066
+s5_d30: 1.22
+s5_sv_pct: 61.75
+s5_dtc: 3.2
+s5_pc_vol: 0.852
+s5_em_5d_pct: 3.58
+s5_div: -0.097
 s5_wc_mat: 0.123
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,8 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 6b5bc8d88853a52563c99a41ed66d7335cd0b9ad15981158a924b6810de031a0
+wiki_state_hash: 3a938f20535a1a7e83742f9619470c54736e45b886376368c99a6ce6020a8ae9
 ---
 
 # Emerson Electric Co. (EMR)
@@ -43,12 +42,12 @@ wiki_state_hash: 6b5bc8d88853a52563c99a41ed66d7335cd0b9ad15981158a924b6810de031a
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -20.97 / 39.52 |
-| Market Cap | $89.17B (Sweet Spot $2B-$80B: No) |
-| Price | 162.54 |
+| Net Score / Quant Composite | -15.65 / 42.17 |
+| Market Cap | $90.18B (Sweet Spot $2B-$80B: No) |
+| Price | 164.39 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.505 / 0.686 |
+| Bull / Bear Edge | 0.526 / 0.660 |
 
 ## 45-DTE Options Surface
 
@@ -64,21 +63,20 @@ wiki_state_hash: 6b5bc8d88853a52563c99a41ed66d7335cd0b9ad15981158a924b6810de031a
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 40, tag: CLEAN_WINDOW)
-- Constituent ETFs: ROBO (1.73%), GRID (0.45%)
+- Earnings: 2027-02-02 (days: 38, tag: CLEAN_WINDOW)
+- Constituent ETFs: ROBO (1.42%), GRID (0.43%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ETN]], [[HON]], [[ROK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -6.15 | 50.58% | 3.77 | 0.3501 | 3.65% | -0.0663 | 0.123 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[ETN]]
+| 1.22 | 61.75% | 3.2 | 0.8524 | 3.58% | -0.0966 | 0.123 |
 
 ### PRO Anomalies
+- **[high] `volume_drop_anomaly`:** EMR shows unusual volume drop: 795.39K vs 3.23M average (0.2x normal), indicating decreased interest or consolidation phase
 - **[medium] `volume_drop_anomaly`:** EMR shows unusual volume drop: 1.57M vs 3.37M average (0.5x normal), indicating decreased interest or consolidation phase
 - **[medium] `price_sentiment_divergence`:** EMR price up 4.4% with significantly lower volume (0 vs 3.22M average, 0.0x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** EMR price down 2.6% with significantly lower volume (0 vs 3.03M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

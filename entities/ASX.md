@@ -5,7 +5,7 @@ pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
 net_score: -85.8
 quant_composite_score: 7.1
-market_cap: 73865419917.0
+market_cap: 66230550454.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,21 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -9.54
-s5_sv_pct: 35.49
-s5_dtc: 1.02
-s5_pc_vol: 0.304
-s5_em_5d_pct: 7.42
-s5_div: 0.096
+s5_d30: -8.03
+s5_sv_pct: 41.7
+s5_dtc: 1.42
+s5_pc_vol: 0.202
+s5_em_5d_pct: 7.91
+s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 2234d28ba749c37b176a90a7e84973756d9ac10ac3c8f4a20e4e72976fcb0ad3
+wiki_state_hash: 4177e2bca5f560437dd8c83a13e13c2d2ad94abb4ad84e65fa11778eaee0d8d6
 ---
 
 # ASE Technology Holding Co., Ltd. (ASX)
@@ -41,8 +41,8 @@ wiki_state_hash: 2234d28ba749c37b176a90a7e84973756d9ac10ac3c8f4a20e4e72976fcb0ad
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -85.80 / 7.10 |
-| Market Cap | $73.87B (Sweet Spot $2B-$80B: Yes) |
-| Price | 33.46 |
+| Market Cap | $66.23B (Sweet Spot $2B-$80B: Yes) |
+| Price | 30.89 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.133 / 1.226 |
@@ -61,20 +61,20 @@ wiki_state_hash: 2234d28ba749c37b176a90a7e84973756d9ac10ac3c8f4a20e4e72976fcb0ad
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 42, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 40, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[AMKR]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -9.54 | 35.49% | 1.02 | 0.3044 | 7.42% | 0.096 | None |
+| -8.03 | 41.7% | 1.42 | 0.2019 | 7.91% | None | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $52.99 was 68% above ASX's recorded price of $31.45 (3 analysts)
-- **[medium] `short_interest_spike`:** Short interest in ASX rose 33% to 14.06M shares (~1.0 days to cover)
-- **[medium] `options_oi_wall_concentration`:** ASX has a large call open-interest wall at the $37.50 strike for 2027-01-15: 17,368 contracts, 16% of all call open interest. Large walls often act as reference levels into expiry.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $52.99 was 71% above ASX's recorded price of $30.89 (3 analysts)
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on ASX surged to 12% of volume, well above its 20-day avg of 7%
+- **[medium] `options_oi_wall_concentration`:** ASX has a large call open-interest wall at the $37.50 strike for 2027-01-15: 17,417 contracts, 15% of all call open interest. Large walls often act as reference levels into expiry.
 <!-- STAGE5_END -->

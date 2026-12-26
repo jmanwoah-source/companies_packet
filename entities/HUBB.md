@@ -3,9 +3,9 @@ ticker: HUBB
 name: "Hubbell Incorporated"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 42.56
-quant_composite_score: 71.28
-market_cap: 23004359000.0
+net_score: 38.68
+quant_composite_score: 69.34
+market_cap: 23502064700.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.82
-s5_sv_pct: 59.2
-s5_dtc: 6.17
-s5_pc_vol: 0.024
-s5_em_5d_pct: 4.19
+s5_d30: 0.0
+s5_sv_pct: 59.57
+s5_dtc: 5.55
+s5_pc_vol: 5.0
+s5_em_5d_pct: 3.92
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,8 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 59bb91faa35c28f9c8c8661bf26cebaaca479bc75a1b1236c9a0c0a3bdb99d99
+wiki_state_hash: 6d3ddb782ac3ae7aa94e036f1d3d0de12f69df9995882da613458641329ea726
 ---
 
 # Hubbell Incorporated (HUBB)
@@ -43,12 +42,12 @@ wiki_state_hash: 59bb91faa35c28f9c8c8661bf26cebaaca479bc75a1b1236c9a0c0a3bdb99d9
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 42.56 / 71.28 |
-| Market Cap | $23.00B (Sweet Spot $2B-$80B: Yes) |
-| Price | 435.40 |
+| Net Score / Quant Composite | 38.68 / 69.34 |
+| Market Cap | $23.50B (Sweet Spot $2B-$80B: Yes) |
+| Price | 444.82 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.658 / 0.272 |
+| Bull / Bear Edge | 0.641 / 0.295 |
 
 ## 45-DTE Options Surface
 
@@ -64,21 +63,20 @@ wiki_state_hash: 59bb91faa35c28f9c8c8661bf26cebaaca479bc75a1b1236c9a0c0a3bdb99d9
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 40, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (2.62%)
+- Earnings: 2027-02-02 (days: 38, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (2.77%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ETN]], [[FPS]], [[NVT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.82 | 59.2% | 6.17 | 0.0238 | 4.19% | None | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[AMSC]], [[ETN]]
+| 0.0 | 59.57% | 5.55 | 5.0 | 3.92% | None | 0.0 |
 
 ### PRO Anomalies
+- **[high] `volume_drop_anomaly`:** HUBB shows unusual volume drop: 106.63K vs 429.37K average (0.2x normal), indicating decreased interest or consolidation phase
 - **[medium] `price_sentiment_divergence`:** HUBB price up 2.5% with lower than average volume (326.71K vs 458.41K average, 0.7x), weak move that may not be sustainable
 - **[medium] `sentiment_price_divergence`:** HUBB sentiment reads bullish (0.40) while the share price fell 1.8% on Dec 22
-- **[medium] `sentiment_price_divergence`:** HUBB sentiment reads bearish (-0.50) while the share price rose 1.8% on Dec 17
 <!-- STAGE5_END -->

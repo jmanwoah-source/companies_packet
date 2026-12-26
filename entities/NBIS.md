@@ -3,9 +3,9 @@ ticker: NBIS
 name: "Nebius Group N.V."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -5.07
-quant_composite_score: 47.47
-market_cap: 25480800000.0
+net_score: -5.04
+quant_composite_score: 47.48
+market_cap: 22840800000.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 17.94
-s5_sv_pct: 48.64
-s5_dtc: 1.67
-s5_pc_vol: 0.708
-s5_em_5d_pct: 12.3
-s5_div: 0.336
+s5_d30: 15.94
+s5_sv_pct: 48.98
+s5_dtc: 2.55
+s5_pc_vol: 0.71
+s5_em_5d_pct: 11.75
+s5_div: 0.362
 s5_wc_mat: null
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -34,8 +34,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: e20cadb98de2be65f96755237e7a2ea0fb74cb5c647b69c8b2443e5b87064944
+wiki_state_hash: cc204ad005c2ad43aa8690f6eb509aaae2c796f5a02b77c9dbae46dd0ab7aeef
 ---
 
 # Nebius Group N.V. (NBIS)
@@ -46,9 +45,9 @@ wiki_state_hash: e20cadb98de2be65f96755237e7a2ea0fb74cb5c647b69c8b2443e5b8706494
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -5.07 / 47.47 |
-| Market Cap | $25.48B (Sweet Spot $2B-$80B: Yes) |
-| Price | 106.17 |
+| Net Score / Quant Composite | -5.04 / 47.48 |
+| Market Cap | $22.84B (Sweet Spot $2B-$80B: Yes) |
+| Price | 95.17 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
 | Bull / Bear Edge | 0.583 / 0.626 |
@@ -66,21 +65,20 @@ wiki_state_hash: e20cadb98de2be65f96755237e7a2ea0fb74cb5c647b69c8b2443e5b8706494
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 49, tag: CLEAN_WINDOW)
-- Constituent ETFs: QTUM (0.65%)
+- Earnings: 2027-02-11 (days: 47, tag: CLEAN_WINDOW)
+- Constituent ETFs: QTUM (1.06%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[CRWV]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 17.94 | 48.64% | 1.67 | 0.7083 | 12.3% | 0.3357 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[CRWV]]
+| 15.94 | 48.98% | 2.55 | 0.7098 | 11.75% | 0.3623 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $218.27 was 129% above NBIS's recorded price of $95.31 (22 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $218.27 was 129% above NBIS's recorded price of $95.17 (22 analysts)
+- **[medium] `volume_drop_anomaly`:** NBIS shows unusual volume drop: 7.13M vs 20.03M average (0.4x normal), indicating decreased interest or consolidation phase
 - **[medium] `price_sentiment_divergence`:** NBIS price up 2.5% with lower than average volume (11.42M vs 21.58M average, 0.5x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** NBIS sentiment reads bullish (0.15) while the share price fell 6.4% on Dec 22
 <!-- STAGE5_END -->

@@ -3,9 +3,9 @@ ticker: VMI
 name: "Valmont Industries, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 45.91
-quant_composite_score: 72.95
-market_cap: 7748414218.0
+net_score: 42.14
+quant_composite_score: 71.07
+market_cap: 7881053871.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 61a58470f44014afcb1282371b5aa44fd9373b5619c86f4d7d9882bc0212761e
+wiki_state_hash: 20c67280361735832edc1e706b328aa60e9d7bc80ea4b67634fa0f707391ce50
 ---
 
 # Valmont Industries, Inc. (VMI)
@@ -33,12 +33,12 @@ wiki_state_hash: 61a58470f44014afcb1282371b5aa44fd9373b5619c86f4d7d9882bc0212761
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 45.91 / 72.95 |
-| Market Cap | $7.75B (Sweet Spot $2B-$80B: Yes) |
-| Price | 404.83 |
+| Net Score / Quant Composite | 42.14 / 71.07 |
+| Market Cap | $7.88B (Sweet Spot $2B-$80B: Yes) |
+| Price | 411.76 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.678 / 0.257 |
+| Bull / Bear Edge | 0.661 / 0.279 |
 
 ## 45-DTE Options Surface
 
@@ -54,7 +54,7 @@ wiki_state_hash: 61a58470f44014afcb1282371b5aa44fd9373b5619c86f4d7d9882bc0212761
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 52, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.04%)
 
 <!-- STAGE5_START -->

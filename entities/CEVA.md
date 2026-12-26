@@ -3,9 +3,9 @@ ticker: CEVA
 name: "CEVA, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -79.91
+net_score: -79.9
 quant_composite_score: 10.05
-market_cap: 785926399.0
+market_cap: 723166396.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -1.09
-s5_sv_pct: 36.6
-s5_dtc: 4.82
-s5_pc_vol: 9.8
-s5_em_5d_pct: 10.79
+s5_d30: -9.54
+s5_sv_pct: 46.51
+s5_dtc: 7.43
+s5_pc_vol: 0.25
+s5_em_5d_pct: 11.89
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/sympathy_lag
-wiki_state_hash: 927905bf54f05e9917d5e270ffc8c0e8a26a9222d66529ff16b697567aa76467
+wiki_state_hash: 65b20bbba34fcf508d5be62b4e8b98293ce51b6dd8ff3d2df9795b73a7ae9a06
 ---
 
 # CEVA, Inc. (CEVA)
@@ -41,9 +41,9 @@ wiki_state_hash: 927905bf54f05e9917d5e270ffc8c0e8a26a9222d66529ff16b697567aa7646
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -79.91 / 10.05 |
-| Market Cap | $785.9M (Sweet Spot $2B-$80B: No) |
-| Price | 27.55 |
+| Net Score / Quant Composite | -79.90 / 10.05 |
+| Market Cap | $723.2M (Sweet Spot $2B-$80B: No) |
+| Price | 25.35 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.080 / 1.012 |
@@ -62,21 +62,21 @@ wiki_state_hash: 927905bf54f05e9917d5e270ffc8c0e8a26a9222d66529ff16b697567aa7646
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 54, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (0.76%)
+- Earnings: 2027-02-16 (days: 52, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (0.60%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ARM]], [[RMBS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -1.09 | 36.6% | 4.82 | 9.8 | 10.79% | None | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[ARM]], [[RMBS]]
+| -9.54 | 46.51% | 7.43 | 0.25 | 11.89% | None | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ARM]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $37.11 was 40% above CEVA's recorded price of $26.43 (9 analysts)
-- **[medium] `price_sentiment_divergence`:** CEVA price up 3.7% with significantly lower volume (0 vs 383.65K average, 0.0x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** CEVA price down 6.0% with significantly lower volume (0 vs 374.45K average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $37.11 was 46% above CEVA's recorded price of $25.35 (9 analysts)
+- **[medium] `price_sentiment_divergence`:** CEVA price down 4.1% with significantly lower volume (143.27K vs 371.34K average, 0.4x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** CEVA shows unusual volume drop: 143.27K vs 371.34K average (0.4x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

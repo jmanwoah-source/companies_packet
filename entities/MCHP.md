@@ -3,9 +3,9 @@ ticker: MCHP
 name: "Microchip Technology Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -72.6
-quant_composite_score: 13.7
-market_cap: 35107866178.0
+net_score: -77.86
+quant_composite_score: 11.07
+market_cap: 36626250097.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 38.17
-s5_sv_pct: 29.06
-s5_dtc: 2.26
-s5_pc_vol: 0.418
-s5_em_5d_pct: 6.39
-s5_div: -0.097
+s5_d30: 1.22
+s5_sv_pct: 22.99
+s5_dtc: 3.33
+s5_pc_vol: 0.035
+s5_em_5d_pct: 6.32
+s5_div: -0.054
 s5_wc_mat: 0.284
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - etf/dtcr
@@ -36,7 +36,8 @@ tags:
 - gate/approved
 - liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: b78bf30ce9bfe54f1d103fa1de629fd8af3cc126ca4876d2e0682cab9c86990b
+- signal/sympathy_lag
+wiki_state_hash: 24d073c6487391fce1f0bad3a90d152e3e9aadc9067f418d011051aed6113923
 ---
 
 # Microchip Technology Incorporated (MCHP)
@@ -47,12 +48,12 @@ wiki_state_hash: b78bf30ce9bfe54f1d103fa1de629fd8af3cc126ca4876d2e0682cab9c86990
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -72.60 / 13.70 |
-| Market Cap | $35.11B (Sweet Spot $2B-$80B: Yes) |
-| Price | 64.51 |
+| Net Score / Quant Composite | -77.86 / 11.07 |
+| Market Cap | $36.63B (Sweet Spot $2B-$80B: Yes) |
+| Price | 67.30 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.236 / 1.018 |
+| Bull / Bear Edge | 0.195 / 1.081 |
 
 ## 45-DTE Options Surface
 
@@ -67,8 +68,8 @@ wiki_state_hash: b78bf30ce9bfe54f1d103fa1de629fd8af3cc126ca4876d2e0682cab9c86990
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 42, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.43%), DTCR (1.69%), ROBO (1.30%), QTUM (0.97%), SMH (0.83%)
+- Earnings: 2027-02-04 (days: 40, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.75%), DTCR (1.75%), ROBO (1.41%), QTUM (1.23%), SMH (1.02%)
 
 ## Adversarial Red Team
 
@@ -81,16 +82,17 @@ wiki_state_hash: b78bf30ce9bfe54f1d103fa1de629fd8af3cc126ca4876d2e0682cab9c86990
 | Tribunal Summary | Fortress balance sheet (Z=3.79) and strong backlog growth contradict pure distress thesis. Management guides for sequential growth in Dec Q (ex-one-offs) and expects March Q to be stronger. High margin PCIe wins provide fundamental floor. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ADI]], [[NXPI]], [[ON]], [[SLAB]], [[TXN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 38.17 | 29.06% | 2.26 | 0.4182 | 6.39% | -0.097 | 0.284 |
+| 1.22 | 22.99% | 3.33 | 0.0347 | 6.32% | -0.0539 | 0.284 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ADI]], [[NXPI]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $84.48 was 26% above MCHP's recorded price of $66.85 (25 analysts)
-- **[medium] `options_oi_wall_concentration`:** MCHP has a large call open-interest wall at the $65 strike for 2026-12-18: 55,463 contracts, 27% of all call open interest. Large walls often act as reference levels into expiry.
-- **[medium] `price_sentiment_divergence`:** MCHP price up 7.3% with significantly lower volume (0 vs 14.02M average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $84.48 was 25% above MCHP's recorded price of $67.30 (25 analysts)
+- **[medium] `options_pc_ratio_extreme`:** MCHP put/call volume ratio fell to the 3rd percentile of its 1-year range (0.03): call activity is unusually dominant relative to this stock's own history.
+- **[high] `volume_drop_anomaly`:** MCHP shows unusual volume drop: 4.70M vs 16.83M average (0.3x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

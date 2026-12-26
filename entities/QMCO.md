@@ -3,9 +3,9 @@ ticker: QMCO
 name: "Quantum Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -67.33
-quant_composite_score: 16.34
-market_cap: 755546206.0
+net_score: -71.62
+quant_composite_score: 14.19
+market_cap: 825167218.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -15,20 +15,20 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -24.89
-s5_sv_pct: 52.54
-s5_dtc: 5.18
-s5_pc_vol: 0.049
-s5_em_5d_pct: 14.09
-s5_div: 0.27
+s5_d30: -4.6
+s5_sv_pct: 50.02
+s5_dtc: 3.53
+s5_pc_vol: 0.08
+s5_em_5d_pct: 14.98
+s5_div: 0.301
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/ai_infra
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: b88cfbd341dccfbc657d65f0bbc3c32700e29484b3402453344906247ab55994
+wiki_state_hash: ad0fa4e4b29c22df69a615b29bc4540e5875a85abf02e60120469c23473b88d5
 ---
 
 # Quantum Corporation (QMCO)
@@ -39,12 +39,12 @@ wiki_state_hash: b88cfbd341dccfbc657d65f0bbc3c32700e29484b3402453344906247ab5599
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -67.33 / 16.34 |
-| Market Cap | $755.5M (Sweet Spot $2B-$80B: No) |
-| Price | 19.10 |
+| Net Score / Quant Composite | -71.62 / 14.19 |
+| Market Cap | $825.2M (Sweet Spot $2B-$80B: No) |
+| Price | 20.86 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.070 / 0.764 |
+| Bull / Bear Edge | 0.042 / 0.807 |
 
 ## 45-DTE Options Surface
 
@@ -60,7 +60,7 @@ wiki_state_hash: b88cfbd341dccfbc657d65f0bbc3c32700e29484b3402453344906247ab5599
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 54, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 52, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -74,18 +74,18 @@ wiki_state_hash: b88cfbd341dccfbc657d65f0bbc3c32700e29484b3402453344906247ab5599
 | Tribunal Summary | High mention anomaly (92 mentions) and analyst target divergence ($29.33 vs $13.96) suggest potential short squeeze or retail frenzy. However, fundamental distress (Z=-9.19) outweighs sentiment for 30-60 DTE. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[NTAP]], [[P]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -24.89 | 52.54% | 5.18 | 0.0485 | 14.09% | 0.2696 | 0.0 |
+| -4.6 | 50.02% | 3.53 | 0.0803 | 14.98% | 0.3008 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $29.33 was 49% above QMCO's recorded price of $19.57 (3 analysts)
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on QMCO surged to 33% of volume, well above its 20-day avg of 18%
-- **[medium] `price_sentiment_divergence`:** QMCO price up 3.5% with lower than average volume (1.10M vs 2.11M average, 0.5x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $29.33 was 40% above QMCO's recorded price of $20.86 (3 analysts)
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on QMCO surged to 30% of volume, well above its 20-day avg of 19%
+- **[medium] `short_interest_spike`:** Short interest in QMCO rose 26% to 7.55M shares (34.6% of float, ~3.5 days to cover)
 
 ### Active Narratives
 - Eight Tech Firms Back US Push to Speed Post-Quantum Encryption After NSA Warning on AI Findings *(sent=0.25)*

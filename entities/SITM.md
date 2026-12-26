@@ -3,9 +3,9 @@ ticker: SITM
 name: "SiTime Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -77.87
-quant_composite_score: 11.07
-market_cap: 15872796862.0
+net_score: -74.44
+quant_composite_score: 12.78
+market_cap: 14354757879.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 22.23
-s5_sv_pct: 62.14
-s5_dtc: 2.85
-s5_pc_vol: 1.192
-s5_em_5d_pct: 10.45
-s5_div: 0.247
+s5_action: "MONITOR"
+s5_d30: 8.03
+s5_sv_pct: 79.05
+s5_dtc: 3.38
+s5_pc_vol: 0.196
+s5_em_5d_pct: 11.55
+s5_div: -0.154
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,10 +30,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 00532fa1bab96e6bb54eca3f344bda8566eb8a6477d545271b00869fc97cf1a6
+wiki_state_hash: 4745d355721f1e91fd80ff82f1a9a0928196d3b25febc9a95f3b59f662a4ea1f
 ---
 
 # SiTime Corporation (SITM)
@@ -44,12 +42,12 @@ wiki_state_hash: 00532fa1bab96e6bb54eca3f344bda8566eb8a6477d545271b00869fc97cf1a
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -77.87 / 11.07 |
-| Market Cap | $15.87B (Sweet Spot $2B-$80B: Yes) |
-| Price | 175.14 |
+| Net Score / Quant Composite | -74.44 / 12.78 |
+| Market Cap | $14.35B (Sweet Spot $2B-$80B: Yes) |
+| Price | 158.39 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.216 / 1.101 |
+| Bull / Bear Edge | 0.243 / 1.060 |
 
 ## 45-DTE Options Surface
 
@@ -65,20 +63,20 @@ wiki_state_hash: 00532fa1bab96e6bb54eca3f344bda8566eb8a6477d545271b00869fc97cf1a
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 41, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.50%)
+- Earnings: 2027-02-03 (days: 39, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.86%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MCHP]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 22.23 | 62.14% | 2.85 | 1.1917 | 10.45% | 0.2469 | 0.0 |
+| 8.03 | 79.05% | 3.38 | 0.1963 | 11.55% | -0.1538 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $232.97 was 44% above SITM's recorded price of $161.54 (12 analysts)
-- **[medium] `options_skew_extreme`:** SITM 25-delta skew steepened to the 100th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `volume_drop_anomaly`:** SITM shows unusual volume drop: 583.58K vs 1.50M average (0.4x normal), indicating decreased interest or consolidation phase
+- **[medium] `analyst_target_divergence`:** Analyst mean target $232.97 was 47% above SITM's recorded price of $158.39 (12 analysts)
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on SITM surged to 43% of volume, well above its 20-day avg of 23%
+- **[medium] `sentiment_price_divergence`:** SITM sentiment reads bullish (0.50) while the share price fell 1.9% on Dec 24
 <!-- STAGE5_END -->

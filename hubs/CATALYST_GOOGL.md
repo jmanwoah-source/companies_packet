@@ -7,14 +7,14 @@ tags:
   - hub/catalyst
   - pillar/nextgen_compute
   - etf/qtum
-wiki_state_hash: 2d2dac62bf13b2926fe6f8aa4f8f724f3a1d9b7c94cb7fec90958513c6fc4dc3
+wiki_state_hash: 15be16711c65181782832684b0251ec2c426345097d4535b435e814042cdbf4d
 ---
 
 # Mega-Cap Catalyst Hub: Alphabet Inc (GOOGL)
 
 - Role: Upstream / sector catalyst bellwether (not scored in $500M-$300B entity set)
 - Primary Pillar Hub: [[HUB_NEXTGEN_COMPUTE]]
-- ETF Benchmark Weights: QTUM (1.05%)
+- ETF Benchmark Weights: QTUM (1.15%)
 
 ## Linked Corridor Entities
 

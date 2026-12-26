@@ -7,7 +7,7 @@ entity_count: 17
 tags:
   - hub/pillar
   - pillar/physical_ai_robotics
-wiki_state_hash: 1bb0886188c63ed58843ddb5b640b0dda08f54a3c5f6e4fba851d4aecda8f88a
+wiki_state_hash: 9bde32c6ead4f81ec2035d454d48848ffdb1c034e3049b428897f5379bd45950
 ---
 
 # Physical AI & Robotics (HUB_PHYSICAL_AI_ROBOTICS)
@@ -28,20 +28,20 @@ wiki_state_hash: 1bb0886188c63ed58843ddb5b640b0dda08f54a3c5f6e4fba851d4aecda8f88
 
 ## All Entities (17)
 
-- [[AMBA]] — NEUTRAL (net -71.78, APPROVED)
-- [[CGNX]] — NEUTRAL (net 41.23, APPROVED)
-- [[COHR]] — NEUTRAL (net -41.22, APPROVED)
-- [[DE]] — NEUTRAL (net -63.60, APPROVED)
-- [[GXO]] — NEUTRAL (net -13.49, NOTE_LOW_LIQ)
-- [[IPGP]] — NEUTRAL (net 49.20, NOTE_LOW_LIQ)
-- [[JBTM]] — NEUTRAL (net 30.15, NOTE_LOW_LIQ)
-- [[JOBY]] — NEUTRAL (net -30.56, APPROVED)
-- [[NDSN]] — NEUTRAL (net 55.89, NOTE_LOW_LIQ)
-- [[NOVT]] — NEUTRAL (net -57.25, NOTE_LOW_LIQ)
-- [[OCTV]] — NEUTRAL (net 63.12, NOTE_CONVEXITY)
-- [[ONDS]] — NEUTRAL (net -0.28, APPROVED)
-- [[OUST]] — NEUTRAL (net -73.01, NOTE_LOW_LIQ)
-- [[ROK]] — NEUTRAL (net 17.30, NOTE_CONVEXITY)
-- [[SYM]] — NEUTRAL (net 72.74, APPROVED)
+- [[AMBA]] — NEUTRAL (net -41.20, APPROVED)
+- [[CGNX]] — NEUTRAL (net 32.61, APPROVED)
+- [[COHR]] — NEUTRAL (net -53.20, APPROVED)
+- [[DE]] — NEUTRAL (net -70.82, APPROVED)
+- [[GXO]] — NEUTRAL (net -32.37, NOTE_LOW_LIQ)
+- [[IPGP]] — NEUTRAL (net 49.21, NOTE_LOW_LIQ)
+- [[JBTM]] — NEUTRAL (net 38.97, NOTE_LOW_LIQ)
+- [[JOBY]] — NEUTRAL (net 8.10, APPROVED)
+- [[NDSN]] — NEUTRAL (net 55.91, NOTE_LOW_LIQ)
+- [[NOVT]] — NEUTRAL (net -66.74, NOTE_LOW_LIQ)
+- [[OCTV]] — NEUTRAL (net 55.44, NOTE_CONVEXITY)
+- [[ONDS]] — NEUTRAL (net -0.26, APPROVED)
+- [[OUST]] — NEUTRAL (net -73.00, NOTE_LOW_LIQ)
+- [[ROK]] — NEUTRAL (net 17.32, NOTE_CONVEXITY)
+- [[SYM]] — NEUTRAL (net 78.40, APPROVED)
 - [[XPEV]] — WATCHLIST (net -83.76, APPROVED)
-- [[ZBRA]] — NEUTRAL (net -18.72, NOTE_CONVEXITY)
+- [[ZBRA]] — NEUTRAL (net -28.16, NOTE_CONVEXITY)

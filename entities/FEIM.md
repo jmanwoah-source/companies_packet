@@ -3,9 +3,9 @@ ticker: FEIM
 name: "Frequency Electronics, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 73.75
-quant_composite_score: 86.88
-market_cap: 1158916134.0
+net_score: 70.22
+quant_composite_score: 85.11
+market_cap: 1091268534.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 43348527d45fc77d20616ee47318915be9fd61c7865ae780b71f25c2a7897cfe
+wiki_state_hash: 522f70bc364e88a1f129933b3f853c60a4ac95897751f91844da35e340fe610e
 ---
 
 # Frequency Electronics, Inc. (FEIM)
@@ -32,12 +32,12 @@ wiki_state_hash: 43348527d45fc77d20616ee47318915be9fd61c7865ae780b71f25c2a7897cf
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 73.75 / 86.88 |
-| Market Cap | $1.16B (Sweet Spot $2B-$80B: No) |
-| Price | 102.79 |
+| Net Score / Quant Composite | 70.22 / 85.11 |
+| Market Cap | $1.09B (Sweet Spot $2B-$80B: No) |
+| Price | 96.79 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.022 / 0.219 |
+| Bull / Bear Edge | 0.929 / 0.188 |
 
 ## 45-DTE Options Surface
 
@@ -53,8 +53,8 @@ wiki_state_hash: 43348527d45fc77d20616ee47318915be9fd61c7865ae780b71f25c2a7897cf
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-09 (days: -15, tag: POST_EARNINGS_DRIFT)
-- Constituent ETFs: JEDI (4.89%)
+- Earnings: 2026-12-09 (days: -17, tag: CLEAN_WINDOW)
+- Constituent ETFs: JEDI (4.71%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

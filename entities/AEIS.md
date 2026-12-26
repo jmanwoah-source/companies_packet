@@ -3,9 +3,9 @@ ticker: AEIS
 name: "Advanced Energy Industries, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -11.52
-quant_composite_score: 44.24
-market_cap: 9402752050.0
+net_score: -6.86
+quant_composite_score: 46.57
+market_cap: 8855840351.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NEUTRAL"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 7.16
-s5_sv_pct: 46.14
-s5_dtc: 2.8
-s5_pc_vol: 0.154
-s5_em_5d_pct: 8.18
+s5_d30: -11.81
+s5_sv_pct: 49.54
+s5_dtc: 3.28
+s5_pc_vol: 0.75
+s5_em_5d_pct: 7.97
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -32,8 +32,7 @@ tags:
 - gate/note_convexity
 - liquidity/thin_risk
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 96bb4480c4d0e007e8ff6aa768869adb9f325e3281324b05f16fe3690c1f630c
+wiki_state_hash: 1b1b91a67b08cb56ff2c6d8f076a7fd75c750180a9b3a581d865ef977ef1e31f
 ---
 
 # Advanced Energy Industries, Inc. (AEIS)
@@ -44,12 +43,12 @@ wiki_state_hash: 96bb4480c4d0e007e8ff6aa768869adb9f325e3281324b05f16fe3690c1f630
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -11.52 / 44.24 |
-| Market Cap | $9.40B (Sweet Spot $2B-$80B: Yes) |
-| Price | 232.27 |
+| Net Score / Quant Composite | -6.86 / 46.57 |
+| Market Cap | $8.86B (Sweet Spot $2B-$80B: Yes) |
+| Price | 218.76 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.469 / 0.567 |
+| Bull / Bear Edge | 0.486 / 0.544 |
 
 ## 45-DTE Options Surface
 
@@ -65,7 +64,7 @@ wiki_state_hash: 96bb4480c4d0e007e8ff6aa768869adb9f325e3281324b05f16fe3690c1f630
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 48, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 46, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.04%)
 
 ## Adversarial Red Team
@@ -80,17 +79,16 @@ wiki_state_hash: 96bb4480c4d0e007e8ff6aa768869adb9f325e3281324b05f16fe3690c1f630
 | Tribunal Summary | The bear case relies on the opacity of the customer base, as the sliced 10-K contains no Item 8 notes on major customers or concentration, forcing a default assumption of low concentration that may mask hidden dependencies. While the engine signals show a robust financial fortress with an Altman Z of 4.88 and positive gross margin momentum (+38.83 bps QoQ), the lack of backlog or deferred revenue growth evidence (only +6.43% QoQ) in the text prevents confirming the S-curve ramp narrative. The 4.76% YoY share count growth is manageable and not flagged as a dilution kill, but without visible RPO |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MKSI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 7.16 | 46.14% | 2.8 | 0.1538 | 8.18% | None | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[MKSI]]
+| -11.81 | 49.54% | 3.28 | 0.75 | 7.97% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $361.92 was 63% above AEIS's recorded price of $222.03 (12 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $361.92 was 65% above AEIS's recorded price of $218.76 (12 analysts)
+- **[high] `volume_drop_anomaly`:** AEIS shows unusual volume drop: 111.23K vs 500.91K average (0.2x normal), indicating decreased interest or consolidation phase
 - **[medium] `sentiment_price_divergence`:** AEIS sentiment reads bullish (0.42) while the share price fell 4.4% on Dec 22
-- **[medium] `price_sentiment_divergence`:** AEIS price down 4.4% with significantly lower volume (0 vs 527.55K average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

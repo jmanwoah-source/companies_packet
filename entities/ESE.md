@@ -3,9 +3,9 @@ ticker: ESE
 name: "ESCO Technologies Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 62.55
+net_score: 62.57
 quant_composite_score: 81.28
-market_cap: 5851483083.0
+market_cap: 5863141488.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -16,13 +16,13 @@ pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: 0.0
-s5_sv_pct: 43.97
-s5_dtc: 1.81
-s5_pc_vol: 0.0
-s5_em_5d_pct: 4.13
+s5_sv_pct: 53.51
+s5_dtc: 2.35
+s5_pc_vol: null
+s5_em_5d_pct: 3.99
 s5_div: null
 s5_wc_mat: 0.476
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 75608a6792371e18c6501898b68f12acfcdde01fb4433a3e2c40062c3979786f
+wiki_state_hash: 4c1cee0297ae721218879870c8421ce6857d7d7efb8f6931c00e063c21192e8f
 ---
 
 # ESCO Technologies Inc. (ESE)
@@ -43,12 +43,12 @@ wiki_state_hash: 75608a6792371e18c6501898b68f12acfcdde01fb4433a3e2c40062c3979786
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 62.55 / 81.28 |
-| Market Cap | $5.85B (Sweet Spot $2B-$80B: Yes) |
-| Price | 225.86 |
+| Net Score / Quant Composite | 62.57 / 81.28 |
+| Market Cap | $5.86B (Sweet Spot $2B-$80B: Yes) |
+| Price | 226.31 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.737 / 0.113 |
+| Bull / Bear Edge | 0.738 / 0.113 |
 
 ## 45-DTE Options Surface
 
@@ -64,22 +64,22 @@ wiki_state_hash: 75608a6792371e18c6501898b68f12acfcdde01fb4433a3e2c40062c3979786
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 42, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (0.03%)
+- Earnings: 2027-02-04 (days: 40, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (0.02%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 43.97% | 1.81 | 0.0 | 4.13% | None | 0.476 |
+| 0.0 | 53.51% | 2.35 | None | 3.99% | None | 0.476 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $326.20 was 43% above ESE's recorded price of $227.66 (5 analysts)
-- **[medium] `volume_drop_anomaly`:** ESE shows unusual volume drop: 140.72K vs 306.24K average (0.5x normal), indicating decreased interest or consolidation phase
-- **[medium] `sentiment_price_divergence`:** ESE sentiment reads bullish (0.67) while the share price fell 2.4% on Dec 15
+- **[medium] `analyst_target_divergence`:** Analyst mean target $326.20 was 44% above ESE's recorded price of $226.31 (5 analysts)
+- **[medium] `options_skew_extreme`:** ESE 25-delta skew flattened to the 2nd percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
+- **[high] `volume_drop_anomaly`:** ESE shows unusual volume drop: 50.16K vs 291.47K average (0.2x normal), indicating decreased interest or consolidation phase
 
 ### SEC Item 1A Risk Diff (10-K 2026-11-30, mat=0.476)
 - [MODIFIED] This Form 10 K, including Item 1, Business, Item 2, Properties, Item 3, Legal Proceedings, Item 7, Management’s Discussion and Analysis of Financial Condition and Results of Operations, and Item 7A, Q

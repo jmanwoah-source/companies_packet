@@ -10,14 +10,14 @@ tags:
   - etf/qtum
   - etf/smh
   - etf/xsd
-wiki_state_hash: 762cae40724eb68263f6144419b2e25ea77c85aaa0abaa6c64084c6db1327b82
+wiki_state_hash: cf0ad4ce9ae6c23a2c6a6cddc9343e9b848f6d11cb23baa80eccfe8545a249d8
 ---
 
 # Mega-Cap Catalyst Hub: Advanced Micro Devices Inc (AMD)
 
 - Role: Upstream / sector catalyst bellwether (not scored in $500M-$300B entity set)
 - Primary Pillar Hub: [[HUB_SEMI_SUBSYSTEMS]]
-- ETF Benchmark Weights: SMH (6.00%), XSD (2.71%), DTCR (2.20%), QTUM (1.50%)
+- ETF Benchmark Weights: SMH (5.36%), XSD (2.79%), DTCR (2.04%), QTUM (1.22%)
 
 ## Linked Corridor Entities
 

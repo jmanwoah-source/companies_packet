@@ -3,9 +3,9 @@ ticker: SLAB
 name: "Silicon Laboratories Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -25.58
-quant_composite_score: 37.21
-market_cap: 7539499020.0
+net_score: -35.04
+quant_composite_score: 32.48
+market_cap: 7503110188.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -9.54
-s5_sv_pct: 48.28
-s5_dtc: 4.86
-s5_pc_vol: 0.153
-s5_em_5d_pct: 1.86
-s5_div: 0.694
+s5_action: "VETO_SQUEEZE"
+s5_d30: 1.22
+s5_sv_pct: 40.16
+s5_dtc: 6.02
+s5_pc_vol: null
+s5_em_5d_pct: 1.24
+s5_div: 0.75
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,9 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 917ef00138728f88db0c144951785d03b5a7fbb750de33509d622b0787a2ada7
+wiki_state_hash: 457ce7b5426a96a22527c37cae9b046a3912ee17aef7feb1b859736aaf3e62bc
 ---
 
 # Silicon Laboratories Inc. (SLAB)
@@ -43,12 +44,12 @@ wiki_state_hash: 917ef00138728f88db0c144951785d03b5a7fbb750de33509d622b0787a2ada
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -25.58 / 37.21 |
-| Market Cap | $7.54B (Sweet Spot $2B-$80B: Yes) |
-| Price | 225.84 |
+| Net Score / Quant Composite | -35.04 / 32.48 |
+| Market Cap | $7.50B (Sweet Spot $2B-$80B: Yes) |
+| Price | 224.75 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.356 / 0.578 |
+| Bull / Bear Edge | 0.321 / 0.632 |
 
 ## 45-DTE Options Surface
 
@@ -64,21 +65,20 @@ wiki_state_hash: 917ef00138728f88db0c144951785d03b5a7fbb750de33509d622b0787a2ada
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 41, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.86%)
+- Earnings: 2027-02-03 (days: 39, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.52%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[MCHP]], [[ON]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -9.54 | 48.28% | 4.86 | 0.1529 | 1.86% | 0.6936 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[MCHP]]
+| 1.22 | 40.16% | 6.02 | None | 1.24% | 0.7504 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `volume_drop_anomaly`:** SLAB shows unusual volume drop: 150.16K vs 454.34K average (0.3x normal), indicating decreased interest or consolidation phase
 - **[medium] `options_skew_extreme`:** SLAB 25-delta skew flattened to the 5th percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
 - **[medium] `options_skew_extreme`:** SLAB 25-delta skew flattened to the 4th percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
-- **[high] `short_volume_ratio_spike`:** Short selling pressure on SLAB surged to 46% of volume, well above its 20-day avg of 19%
 <!-- STAGE5_END -->

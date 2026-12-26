@@ -4,8 +4,8 @@ name: "York Space Systems, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
 net_score: -81.55
-quant_composite_score: 9.22
-market_cap: 558545928.0
+quant_composite_score: 9.23
+market_cap: 561257316.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: ba846d6bb16303424a943badf602de6aad1584ad67531ce33a98a3c3379428bf
+wiki_state_hash: 626ec51f54bba37a9f61f128c06bc1d39358f6f2c62303a6a39c4b381878a82d
 ---
 
 # York Space Systems, Inc. (YSS)
@@ -32,9 +32,9 @@ wiki_state_hash: ba846d6bb16303424a943badf602de6aad1584ad67531ce33a98a3c3379428b
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -81.55 / 9.22 |
-| Market Cap | $558.5M (Sweet Spot $2B-$80B: No) |
-| Price | 4.12 |
+| Net Score / Quant Composite | -81.55 / 9.23 |
+| Market Cap | $561.3M (Sweet Spot $2B-$80B: No) |
+| Price | 4.14 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.123 / 1.095 |
@@ -54,7 +54,7 @@ wiki_state_hash: ba846d6bb16303424a943badf602de6aad1584ad67531ce33a98a3c3379428b
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SHLD (0.05%)
+- Constituent ETFs: SHLD (0.06%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

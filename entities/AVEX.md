@@ -3,9 +3,9 @@ ticker: AVEX
 name: "Aevex Corp."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -88.6
-quant_composite_score: 5.7
-market_cap: 1024371841.0
+net_score: -89.8
+quant_composite_score: 5.1
+market_cap: 1089877427.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 7cde1510a0e3cfd5d05418549fc99acd80875190c447f337fffca11ff811a3f4
+wiki_state_hash: 91917df974e46be24747acc2b2c83d49789c6e604a9fc5019c11d05056f31e9a
 ---
 
 # Aevex Corp. (AVEX)
@@ -31,12 +31,12 @@ wiki_state_hash: 7cde1510a0e3cfd5d05418549fc99acd80875190c447f337fffca11ff811a3f
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -88.60 / 5.70 |
-| Market Cap | $1.02B (Sweet Spot $2B-$80B: No) |
-| Price | 18.14 |
+| Net Score / Quant Composite | -89.80 / 5.10 |
+| Market Cap | $1.09B (Sweet Spot $2B-$80B: No) |
+| Price | 19.30 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.059 / 1.252 |
+| Bull / Bear Edge | 0.037 / 1.280 |
 
 ## 45-DTE Options Surface
 

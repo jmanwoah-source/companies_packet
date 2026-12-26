@@ -3,9 +3,9 @@ ticker: PWR
 name: "Quanta Services, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -37.44
-quant_composite_score: 31.28
-market_cap: 99146972770.0
+net_score: -37.43
+quant_composite_score: 31.29
+market_cap: 100629634450.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -14,15 +14,15 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -4.95
-s5_sv_pct: 51.79
-s5_dtc: 2.53
-s5_pc_vol: 0.757
-s5_em_5d_pct: 5.43
-s5_div: 0.198
+s5_action: "VETO_SQUEEZE"
+s5_d30: 22.97
+s5_sv_pct: 61.28
+s5_dtc: 3.05
+s5_pc_vol: 1.375
+s5_em_5d_pct: 5.36
+s5_div: 0.211
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,8 +30,10 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/thin_risk
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 25c33c19d066a9c1fe4bfdcf5094933ab83b572f3ee184549b60f16de731e863
+wiki_state_hash: f0f9eee0bb40342421959ab224422f2a0d0a3d2d02cf55d148bf515690f7db76
 ---
 
 # Quanta Services, Inc. (PWR)
@@ -42,9 +44,9 @@ wiki_state_hash: 25c33c19d066a9c1fe4bfdcf5094933ab83b572f3ee184549b60f16de731e86
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -37.44 / 31.28 |
-| Market Cap | $99.15B (Sweet Spot $2B-$80B: No) |
-| Price | 658.01 |
+| Net Score / Quant Composite | -37.43 / 31.29 |
+| Market Cap | $100.63B (Sweet Spot $2B-$80B: No) |
+| Price | 667.85 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.432 / 0.767 |
@@ -62,20 +64,20 @@ wiki_state_hash: 25c33c19d066a9c1fe4bfdcf5094933ab83b572f3ee184549b60f16de731e86
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-18 (days: 56, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (9.65%)
+- Earnings: 2027-02-18 (days: 54, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (8.67%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[ETN]], [[MYRG]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.95 | 51.79% | 2.53 | 0.7567 | 5.43% | 0.198 | 0.0 |
+| 22.97 | 61.28% | 3.05 | 1.375 | 5.36% | 0.2111 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on PWR surged to 28% of volume, well above its 20-day avg of 15%
+- **[high] `volume_drop_anomaly`:** PWR shows unusual volume drop: 362.67K vs 1.34M average (0.3x normal), indicating decreased interest or consolidation phase
 - **[medium] `options_pc_ratio_extreme`:** PWR put/call volume ratio fell to the 2nd percentile of its 1-year range (0.25): call activity is unusually dominant relative to this stock's own history.
-- **[medium] `price_sentiment_divergence`:** PWR price up 7.7% with significantly lower volume (0 vs 1.49M average, 0.0x), weak move that may not be sustainable
-- **[medium] `analyst_target_divergence`:** Analyst mean target $763.02 was 25% above PWR's recorded price of $606.01 (31 analysts)
 <!-- STAGE5_END -->

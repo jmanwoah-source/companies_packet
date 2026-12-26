@@ -3,9 +3,9 @@ ticker: VOYG
 name: "Voyager Technologies, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -82.37
+net_score: -82.36
 quant_composite_score: 8.82
-market_cap: 1291308651.0
+market_cap: 1298632828.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 58c266ae5cbb7165055459372bc9bc957daa92fe775038a7051a659f9847ddf6
+wiki_state_hash: 6d4e70c156690289a033d4e315cbc722f2234bccbed885898d94841545ca40c7
 ---
 
 # Voyager Technologies, Inc. (VOYG)
@@ -32,9 +32,9 @@ wiki_state_hash: 58c266ae5cbb7165055459372bc9bc957daa92fe775038a7051a659f9847ddf
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -82.37 / 8.82 |
-| Market Cap | $1.29B (Sweet Spot $2B-$80B: No) |
-| Price | 22.92 |
+| Net Score / Quant Composite | -82.36 / 8.82 |
+| Market Cap | $1.30B (Sweet Spot $2B-$80B: No) |
+| Price | 23.05 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.041 / 1.034 |
@@ -54,7 +54,7 @@ wiki_state_hash: 58c266ae5cbb7165055459372bc9bc957daa92fe775038a7051a659f9847ddf
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: SHLD (0.18%)
+- Constituent ETFs: SHLD (0.20%)
 
 ## Adversarial Red Team
 

@@ -3,9 +3,9 @@ ticker: NXPI
 name: "NXP Semiconductors N.V."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -79.65
-quant_composite_score: 10.18
-market_cap: 68959180270.0
+net_score: -78.1
+quant_composite_score: 10.95
+market_cap: 67429218560.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 2.17
-s5_sv_pct: 46.79
+s5_d30: 19.08
+s5_sv_pct: 18.49
 s5_dtc: 1.44
-s5_pc_vol: 0.244
-s5_em_5d_pct: 5.71
-s5_div: -0.138
+s5_pc_vol: 0.669
+s5_em_5d_pct: 5.78
+s5_div: 0.175
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - etf/grid
@@ -36,7 +36,7 @@ tags:
 - liquidity/thin_risk
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 2ff377abb3b2ef058bf915586063ae12dc3e76665c7b5d519ec5caec0973604c
+wiki_state_hash: 7bb0b1ba4dfa237f00e6e943266f5827ae0505de39b91775af6bf61468bca58c
 ---
 
 # NXP Semiconductors N.V. (NXPI)
@@ -47,12 +47,12 @@ wiki_state_hash: 2ff377abb3b2ef058bf915586063ae12dc3e76665c7b5d519ec5caec0973604
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -79.65 / 10.18 |
-| Market Cap | $68.96B (Sweet Spot $2B-$80B: Yes) |
-| Price | 273.59 |
+| Net Score / Quant Composite | -78.10 / 10.95 |
+| Market Cap | $67.43B (Sweet Spot $2B-$80B: Yes) |
+| Price | 267.52 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.179 / 1.105 |
+| Bull / Bear Edge | 0.193 / 1.084 |
 
 ## 45-DTE Options Surface
 
@@ -68,8 +68,8 @@ wiki_state_hash: 2ff377abb3b2ef058bf915586063ae12dc3e76665c7b5d519ec5caec0973604
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-01 (days: 39, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (3.40%), SMH (1.52%), QTUM (1.28%), GRID (0.32%)
+- Earnings: 2027-02-01 (days: 37, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.58%), SMH (1.75%), QTUM (1.14%), GRID (0.31%)
 
 ## Adversarial Red Team
 
@@ -82,17 +82,17 @@ wiki_state_hash: 2ff377abb3b2ef058bf915586063ae12dc3e76665c7b5d519ec5caec0973604
 | Tribunal Summary | The PUT thesis relies on distress, but NXPI exhibits a fortress balance sheet (AltmanZ 3.78) and strong operational fundamentals (PiotroskiF 8). While revenue declined, the company is actively acquiring (TTTech, Kinara) to drive growth in automotive/IoT. The strong financial position acts as a floor against the severe downside required for the PUT to profit, creating a significant bear-trap risk. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ADI]], [[AMBA]], [[MCHP]], [[QCOM]], [[TXN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 2.17 | 46.79% | 1.44 | 0.2437 | 5.71% | -0.1376 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[ADI]], [[AMBA]], [[MCHP]]
+| 19.08 | 18.49% | 1.44 | 0.6687 | 5.78% | 0.175 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ADI]]
 
 ### PRO Anomalies
-- **[medium] `options_oi_wall_concentration`:** NXPI has a large call open-interest wall at the $320 strike for 2027-01-15: 13,456 contracts, 19% of all call open interest. Large walls often act as reference levels into expiry.
+- **[medium] `options_oi_wall_concentration`:** NXPI has a large call open-interest wall at the $320 strike for 2027-01-15: 13,456 contracts, 18% of all call open interest. Large walls often act as reference levels into expiry.
+- **[medium] `volume_drop_anomaly`:** NXPI shows unusual volume drop: 1.56M vs 4.71M average (0.3x normal), indicating decreased interest or consolidation phase
 - **[medium] `volume_drop_anomaly`:** NXPI shows unusual volume drop: 2.13M vs 4.95M average (0.4x normal), indicating decreased interest or consolidation phase
-- **[medium] `price_sentiment_divergence`:** NXPI price down 2.7% with lower than average volume (3.84M vs 5.17M average, 0.7x), weak move that may not be sustainable
 <!-- STAGE5_END -->

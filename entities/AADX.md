@@ -3,9 +3,9 @@ ticker: AADX
 name: "Applied Aerospace & Defense, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -41.13
-quant_composite_score: 29.43
-market_cap: 1453277357.0
+net_score: -41.12
+quant_composite_score: 29.44
+market_cap: 1477412449.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 13fd2df72edb62f919950125885707b23f9fef5a696acf8a5001e0394e5945fc
+wiki_state_hash: 0cf5d18ecb44e00b20decacb64aee08dc0f2d09f8f32b502c3abbf5c89bcbdfb
 ---
 
 # Applied Aerospace & Defense, Inc. (AADX)
@@ -32,9 +32,9 @@ wiki_state_hash: 13fd2df72edb62f919950125885707b23f9fef5a696acf8a5001e0394e5945f
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -41.13 / 29.43 |
-| Market Cap | $1.45B (Sweet Spot $2B-$80B: No) |
-| Price | 8.43 |
+| Net Score / Quant Composite | -41.12 / 29.44 |
+| Market Cap | $1.48B (Sweet Spot $2B-$80B: No) |
+| Price | 8.57 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.309 / 0.680 |

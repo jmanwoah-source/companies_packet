@@ -3,9 +3,9 @@ ticker: GNRC
 name: "Generac Holdings Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -45.47
+net_score: -45.46
 quant_composite_score: 27.27
-market_cap: 13723790850.0
+market_cap: 14130814950.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -5.96
-s5_sv_pct: 58.76
-s5_dtc: 2.87
-s5_pc_vol: 1.044
-s5_em_5d_pct: 6.39
-s5_div: -0.026
+s5_d30: 3.39
+s5_sv_pct: 45.51
+s5_dtc: 4.64
+s5_pc_vol: 0.604
+s5_em_5d_pct: 6.67
+s5_div: -0.106
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -32,7 +32,7 @@ tags:
 - gate/approved
 - liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: 6a737e5da900d0279d654c70af38199384384f1f4ad7f354cbd48a6054ce274a
+wiki_state_hash: c09c5e5a3090906c3f85deb323ee1c100f41f585536b9ad3b72b3fbe81fe5312
 ---
 
 # Generac Holdings Inc. (GNRC)
@@ -43,9 +43,9 @@ wiki_state_hash: 6a737e5da900d0279d654c70af38199384384f1f4ad7f354cbd48a6054ce274
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -45.47 / 27.27 |
-| Market Cap | $13.72B (Sweet Spot $2B-$80B: Yes) |
-| Price | 232.65 |
+| Net Score / Quant Composite | -45.46 / 27.27 |
+| Market Cap | $14.13B (Sweet Spot $2B-$80B: Yes) |
+| Price | 239.55 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
 | Bull / Bear Edge | 0.331 / 0.748 |
@@ -63,20 +63,20 @@ wiki_state_hash: 6a737e5da900d0279d654c70af38199384384f1f4ad7f354cbd48a6054ce274
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 48, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 46, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.06%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ETN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -5.96 | 58.76% | 2.87 | 1.0444 | 6.39% | -0.0256 | 0.0 |
+| 3.39 | 45.51% | 4.64 | 0.6039 | 6.67% | -0.1056 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $289.22 was 28% above GNRC's recorded price of $225.12 (18 analysts)
-- **[medium] `price_sentiment_divergence`:** GNRC price down 3.0% with lower than average volume (562.64K vs 822.14K average, 0.7x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** GNRC price up 4.2% with significantly lower volume (0 vs 871.83K average, 0.0x), weak move that may not be sustainable
+- **[high] `mention_anomaly`:** GNRC experiencing extreme mention volume spike: 36 mentions (4.4σ above its recent baseline)
+- **[high] `mentions_3std_deviation`:** GNRC Mentions is significantly above, 7.5 standard deviations above baseline (current: 36.00, baseline: 5.10)
+- **[high] `sentisense_score_3std_deviation`:** GNRC SentiSense Score is significantly above, 4.5 standard deviations above baseline (current: 49.03, baseline: 0.43)
 <!-- STAGE5_END -->

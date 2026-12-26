@@ -3,9 +3,9 @@ ticker: PSN
 name: "Parsons Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 6.87
-quant_composite_score: 53.43
-market_cap: 6063215550.0
+net_score: 17.95
+quant_composite_score: 58.97
+market_cap: 5903851660.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 5.53
-s5_sv_pct: 46.73
-s5_dtc: 5.77
-s5_pc_vol: 0.5
-s5_em_5d_pct: 5.36
-s5_div: -0.123
+s5_action: "VETO_SQUEEZE"
+s5_d30: 18.46
+s5_sv_pct: 25.01
+s5_dtc: 5.16
+s5_pc_vol: 0.0
+s5_em_5d_pct: 6.46
+s5_div: -0.042
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/defense
 - etf/jedi
@@ -31,7 +31,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 3ed4bd4ccfe8a8a1073cd2c80e1e973bd978cadeeeb170182b8481817300db59
+- action/veto_squeeze
+- signal/squeeze_veto
+wiki_state_hash: e28a144e02c91120c19193ec264c6c9584b33d8425a5d2730ef0a38b690936d9
 ---
 
 # Parsons Corporation (PSN)
@@ -42,12 +44,12 @@ wiki_state_hash: 3ed4bd4ccfe8a8a1073cd2c80e1e973bd978cadeeeb170182b8481817300db5
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 6.87 / 53.43 |
-| Market Cap | $6.06B (Sweet Spot $2B-$80B: Yes) |
-| Price | 57.45 |
+| Net Score / Quant Composite | 17.95 / 58.97 |
+| Market Cap | $5.90B (Sweet Spot $2B-$80B: Yes) |
+| Price | 55.94 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.494 / 0.435 |
+| Bull / Bear Edge | 0.535 / 0.381 |
 
 ## 45-DTE Options Surface
 
@@ -63,17 +65,17 @@ wiki_state_hash: 3ed4bd4ccfe8a8a1073cd2c80e1e973bd978cadeeeb170182b8481817300db5
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 48, tag: CLEAN_WINDOW)
-- Constituent ETFs: JEDI (1.72%), SHLD (1.02%)
+- Earnings: 2027-02-10 (days: 46, tag: CLEAN_WINDOW)
+- Constituent ETFs: JEDI (1.62%), SHLD (0.94%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[LDOS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.53 | 46.73% | 5.77 | 0.5 | 5.36% | -0.1227 | 0.0 |
+| 18.46 | 25.01% | 5.16 | 0.0 | 6.46% | -0.0424 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `price_sentiment_divergence`:** PSN price down 2.0% with lower than average volume (687.84K vs 1.01M average, 0.7x), weak move that may not be sustainable

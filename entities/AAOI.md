@@ -3,9 +3,9 @@ ticker: AAOI
 name: "Applied Optoelectronics, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 28.58
-quant_composite_score: 64.29
-market_cap: 3213311312.0
+net_score: 51.43
+quant_composite_score: 75.71
+market_cap: 2921934778.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 21.81
-s5_sv_pct: 38.21
-s5_dtc: 1.47
-s5_pc_vol: 0.398
+s5_d30: -7.17
+s5_sv_pct: 53.19
+s5_dtc: 2.14
+s5_pc_vol: 0.339
 s5_em_5d_pct: 12.99
-s5_div: 0.195
+s5_div: 0.313
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/ai_infra
 - mcap/mid
@@ -31,7 +31,7 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 3f413b8697cf87a8b98ac801cfa0b09c8f2dd892e8e9f1c89a85586fac17a1f1
+wiki_state_hash: 708742be43717914e0e9de6b7d142e5137efcaff43c9f747c1551cde6046ef16
 ---
 
 # Applied Optoelectronics, Inc. (AAOI)
@@ -42,12 +42,12 @@ wiki_state_hash: 3f413b8697cf87a8b98ac801cfa0b09c8f2dd892e8e9f1c89a85586fac17a1f
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 28.58 / 64.29 |
-| Market Cap | $3.21B (Sweet Spot $2B-$80B: Yes) |
-| Price | 35.40 |
+| Net Score / Quant Composite | 51.43 / 75.71 |
+| Market Cap | $2.92B (Sweet Spot $2B-$80B: Yes) |
+| Price | 32.19 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.595 / 0.345 |
+| Bull / Bear Edge | 0.696 / 0.212 |
 
 ## 45-DTE Options Surface
 
@@ -66,16 +66,16 @@ wiki_state_hash: 3f413b8697cf87a8b98ac801cfa0b09c8f2dd892e8e9f1c89a85586fac17a1f
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[COHR]], [[LITE]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 21.81 | 38.21% | 1.47 | 0.3977 | 12.99% | 0.1952 | 0.0 |
+| -7.17 | 53.19% | 2.14 | 0.3388 | 12.99% | 0.3131 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $97.00 was 199% above AAOI's recorded price of $32.34 (6 analysts)
-- **[medium] `sentiment_price_divergence`:** AAOI sentiment reads bearish (-0.25) while the share price rose 2.2% on Dec 23
-- **[medium] `price_sentiment_divergence`:** AAOI price up 2.2% with lower than average volume (6.68M vs 9.08M average, 0.7x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $97.00 was 201% above AAOI's recorded price of $32.19 (6 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on AAOI surged to 30% of volume, well above its 20-day avg of 14%
+- **[medium] `volume_drop_anomaly`:** AAOI shows unusual volume drop: 4.26M vs 8.82M average (0.5x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

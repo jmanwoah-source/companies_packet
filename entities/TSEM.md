@@ -3,9 +3,9 @@ ticker: TSEM
 name: "Tower Semiconductor Ltd."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 67.91
-quant_composite_score: 83.95
-market_cap: 16667798899.0
+net_score: 73.41
+quant_composite_score: 86.71
+market_cap: 15105795815.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 5.87
-s5_sv_pct: 57.68
-s5_dtc: 2.22
-s5_pc_vol: 0.142
-s5_em_5d_pct: 9.69
-s5_div: 0.365
+s5_action: "MONITOR"
+s5_d30: -22.65
+s5_sv_pct: 60.77
+s5_dtc: 3.13
+s5_pc_vol: 0.172
+s5_em_5d_pct: 9.28
+s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -30,10 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
-- signal/sympathy_lag
-wiki_state_hash: e8e61cc2da592db3d1ab309cfd1da74a107201b27d90a9af7e2528863a41c64b
+wiki_state_hash: 3e15acfe276b8c4e6d9e09de1d55638eda78da38d3bcb09d249428036d8b0069
 ---
 
 # Tower Semiconductor Ltd. (TSEM)
@@ -44,12 +41,12 @@ wiki_state_hash: e8e61cc2da592db3d1ab309cfd1da74a107201b27d90a9af7e2528863a41c64
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 67.91 / 83.95 |
-| Market Cap | $16.67B (Sweet Spot $2B-$80B: Yes) |
-| Price | 146.83 |
+| Net Score / Quant Composite | 73.41 / 86.71 |
+| Market Cap | $15.11B (Sweet Spot $2B-$80B: Yes) |
+| Price | 133.07 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.912 / 0.209 |
+| Bull / Bear Edge | 0.953 / 0.157 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +62,8 @@ wiki_state_hash: e8e61cc2da592db3d1ab309cfd1da74a107201b27d90a9af7e2528863a41c64
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 48, tag: CLEAN_WINDOW)
-- Constituent ETFs: QTUM (0.86%)
+- Earnings: 2027-02-10 (days: 46, tag: CLEAN_WINDOW)
+- Constituent ETFs: QTUM (1.14%)
 
 ## Adversarial Red Team
 
@@ -79,17 +76,16 @@ wiki_state_hash: e8e61cc2da592db3d1ab309cfd1da74a107201b27d90a9af7e2528863a41c64
 | Tribunal Summary | Bullish fundamentals (record rev, AI photonics) clash with structural options risk (thin short wing) and rising short interest (6.28M shares). Thin liquidity amplifies downside if short squeeze reverses. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[GFS]], [[INTC]], [[UMC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.87 | 57.68% | 2.22 | 0.1418 | 9.69% | 0.3653 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[INTC]]
+| -22.65 | 60.77% | 3.13 | 0.1718 | 9.28% | None | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $262.20 was 89% above TSEM's recorded price of $138.20 (10 analysts)
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on TSEM surged to 29% of volume, well above its 20-day avg of 17%
-- **[medium] `price_sentiment_divergence`:** TSEM price up 3.2% with lower than average volume (1.20M vs 2.16M average, 0.6x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $262.20 was 97% above TSEM's recorded price of $133.07 (10 analysts)
+- **[medium] `price_sentiment_divergence`:** TSEM price down 3.7% with significantly lower volume (789.63K vs 2.08M average, 0.4x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** TSEM shows unusual volume drop: 789.63K vs 2.08M average (0.4x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

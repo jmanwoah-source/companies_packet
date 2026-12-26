@@ -3,9 +3,9 @@ ticker: FPS
 name: "Forgent Power Solutions, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 12.17
-quant_composite_score: 56.08
-market_cap: 6742385576.0
+net_score: 32.95
+quant_composite_score: 66.47
+market_cap: 6506292270.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 2.67
-s5_sv_pct: 29.75
-s5_dtc: 2.01
-s5_pc_vol: 0.909
-s5_em_5d_pct: 10.17
-s5_div: 0.17
+s5_d30: 7.42
+s5_sv_pct: 16.66
+s5_dtc: 2.14
+s5_pc_vol: 0.521
+s5_em_5d_pct: 10.24
+s5_div: 0.274
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -32,8 +32,7 @@ tags:
 - gate/approved
 - liquidity/normal
 - signal/retail_crowded
-- signal/sympathy_lag
-wiki_state_hash: e32d144f2154ef0f3e099b52a39a237d061d81c6b68f44a35ca3db18e9f0abd4
+wiki_state_hash: cf197204f0c81e4d3f36abf42971916bed922a89d4875dabb700d0d938443698
 ---
 
 # Forgent Power Solutions, Inc. (FPS)
@@ -44,12 +43,12 @@ wiki_state_hash: e32d144f2154ef0f3e099b52a39a237d061d81c6b68f44a35ca3db18e9f0abd
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 12.17 / 56.08 |
-| Market Cap | $6.74B (Sweet Spot $2B-$80B: Yes) |
-| Price | 24.56 |
+| Net Score / Quant Composite | 32.95 / 66.47 |
+| Market Cap | $6.51B (Sweet Spot $2B-$80B: Yes) |
+| Price | 23.70 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.625 / 0.522 |
+| Bull / Bear Edge | 0.708 / 0.417 |
 
 ## 45-DTE Options Surface
 
@@ -64,8 +63,8 @@ wiki_state_hash: e32d144f2154ef0f3e099b52a39a237d061d81c6b68f44a35ca3db18e9f0abd
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-15 (days: 53, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (0.63%)
+- Earnings: 2027-02-15 (days: 51, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (0.65%)
 
 ## Adversarial Red Team
 
@@ -78,17 +77,16 @@ wiki_state_hash: e32d144f2154ef0f3e099b52a39a237d061d81c6b68f44a35ca3db18e9f0abd
 | Tribunal Summary | The long thesis relies on a narrative of AI-driven demand, but the financial signals reveal a company in distress. A 31.88% year-over-year increase in share count is a massive dilution event that erodes equity value, while the -100% quarter-over-quarter change in deferred revenue suggests a complete collapse in future revenue visibility or a significant accounting restatement. Although backlog grew 256%, the lack of evidence for inventory management combined with the extreme dilution and revenue recognition red flags creates a high probability of structural failure. The 'fortress' financial me |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[HUBB]], [[NVT]], [[VRT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 2.67 | 29.75% | 2.01 | 0.9092 | 10.17% | 0.1699 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[VRT]]
+| 7.42 | 16.66% | 2.14 | 0.521 | 10.24% | 0.2738 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $38.00 was 57% above FPS's recorded price of $24.08 (13 analysts)
-- **[medium] `price_sentiment_divergence`:** FPS price up 2.2% with lower than average volume (4.82M vs 6.71M average, 0.7x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** FPS price down 7.8% with significantly lower volume (0 vs 6.77M average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $38.00 was 60% above FPS's recorded price of $23.70 (13 analysts)
+- **[medium] `sentiment_price_divergence`:** FPS sentiment reads bullish (0.33) while the share price fell 1.6% on Dec 24
+- **[medium] `volume_drop_anomaly`:** FPS shows unusual volume drop: 2.91M vs 6.46M average (0.5x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

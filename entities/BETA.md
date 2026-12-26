@@ -3,9 +3,9 @@ ticker: BETA
 name: "BETA Technologies, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -38.53
-quant_composite_score: 30.74
-market_cap: 3557711862.0
+net_score: -33.63
+quant_composite_score: 33.19
+market_cap: 3598474951.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -14,24 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 20.01
-s5_sv_pct: 48.41
-s5_dtc: 4.85
-s5_pc_vol: 0.723
-s5_em_5d_pct: 8.59
+s5_action: "MONITOR"
+s5_d30: -1.67
+s5_sv_pct: 54.92
+s5_dtc: 8.77
+s5_pc_vol: 1.275
+s5_em_5d_pct: 8.73
 s5_div: 0.515
 s5_wc_mat: null
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/defense
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
-wiki_state_hash: c553cfae3988a717f115fe2de2c41478b87a9bcde3457114bd36abaf6d6375cf
+wiki_state_hash: cf5214087a4469f6287c075795f8eabe37049b745b6eb1718cc7ec105e1cdfd6
 ---
 
 # BETA Technologies, Inc. (BETA)
@@ -42,12 +40,12 @@ wiki_state_hash: c553cfae3988a717f115fe2de2c41478b87a9bcde3457114bd36abaf6d6375c
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -38.53 / 30.74 |
-| Market Cap | $3.56B (Sweet Spot $2B-$80B: Yes) |
-| Price | 15.71 |
+| Net Score / Quant Composite | -33.63 / 33.19 |
+| Market Cap | $3.60B (Sweet Spot $2B-$80B: Yes) |
+| Price | 15.89 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.362 / 0.708 |
+| Bull / Bear Edge | 0.383 / 0.680 |
 
 ## 45-DTE Options Surface
 
@@ -67,16 +65,16 @@ wiki_state_hash: c553cfae3988a717f115fe2de2c41478b87a9bcde3457114bd36abaf6d6375c
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ACHR]], [[JOBY]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 20.01 | 48.41% | 4.85 | 0.7231 | 8.59% | 0.5146 | None |
+| -1.67 | 54.92% | 8.77 | 1.275 | 8.73% | 0.5146 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $31.33 was 99% above BETA's recorded price of $15.74 (9 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $31.33 was 97% above BETA's recorded price of $15.89 (9 analysts)
+- **[medium] `volume_drop_anomaly`:** BETA shows unusual volume drop: 629.02K vs 1.77M average (0.4x normal), indicating decreased interest or consolidation phase
 - **[medium] `price_sentiment_divergence`:** BETA price down 2.1% with lower than average volume (1.13M vs 1.88M average, 0.6x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** BETA sentiment reads bearish (-0.50) while the share price rose 7.0% on Dec 18
 <!-- STAGE5_END -->

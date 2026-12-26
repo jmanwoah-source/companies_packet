@@ -3,9 +3,9 @@ ticker: VSAT
 name: "Viasat, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -77.34
-quant_composite_score: 11.33
-market_cap: 8941538555.0
+net_score: -75.03
+quant_composite_score: 12.48
+market_cap: 8484996736.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
@@ -14,15 +14,15 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -33.09
-s5_sv_pct: 59.07
-s5_dtc: 6.72
-s5_pc_vol: 0.248
-s5_em_5d_pct: 9.14
-s5_div: null
+s5_action: "VETO_SQUEEZE"
+s5_d30: 1.22
+s5_sv_pct: 51.19
+s5_dtc: 2.62
+s5_pc_vol: 0.429
+s5_em_5d_pct: 8.94
+s5_div: 0.155
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/ai_infra
 - mcap/mid
@@ -30,8 +30,10 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/thin_risk
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 32275c5091d969cb18c660b210ea05eb640adaf9bd3500feb1dbaf7faf7dca9d
+wiki_state_hash: 146f9c3492acd8057b7a13ee36e322f5670b94fba0910d2db06be6589b5e3954
 ---
 
 # Viasat, Inc. (VSAT)
@@ -42,12 +44,12 @@ wiki_state_hash: 32275c5091d969cb18c660b210ea05eb640adaf9bd3500feb1dbaf7faf7dca9
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -77.34 / 11.33 |
-| Market Cap | $8.94B (Sweet Spot $2B-$80B: Yes) |
-| Price | 64.24 |
+| Net Score / Quant Composite | -75.03 / 12.48 |
+| Market Cap | $8.48B (Sweet Spot $2B-$80B: Yes) |
+| Price | 60.96 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.134 / 1.009 |
+| Bull / Bear Edge | 0.154 / 0.982 |
 
 ## 45-DTE Options Surface
 
@@ -62,20 +64,20 @@ wiki_state_hash: 32275c5091d969cb18c660b210ea05eb640adaf9bd3500feb1dbaf7faf7dca9
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 42, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 40, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[IRDM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -33.09 | 59.07% | 6.72 | 0.248 | 9.14% | None | 0.0 |
+| 1.22 | 51.19% | 2.62 | 0.4291 | 8.94% | 0.1553 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $106.49 was 66% above VSAT's recorded price of $63.92 (11 analysts)
-- **[medium] `options_oi_wall_concentration`:** VSAT has a large put open-interest wall at the $60 strike for 2027-01-15: 30,559 contracts, 53% of all put open interest. Large walls often act as reference levels into expiry.
-- **[high] `volume_drop_anomaly`:** VSAT shows unusual volume drop: 1.05M vs 3.51M average (0.3x normal), indicating decreased interest or consolidation phase
+- **[medium] `sentiment_price_divergence`:** VSAT sentiment reads bullish (0.11) while the share price fell 4.6% on Dec 24
+- **[medium] `analyst_target_divergence`:** Analyst mean target $106.49 was 74% above VSAT's recorded price of $60.96 (11 analysts)
+- **[medium] `options_oi_wall_concentration`:** VSAT has a large put open-interest wall at the $60 strike for 2027-01-15: 30,583 contracts, 53% of all put open interest. Large walls often act as reference levels into expiry.
 <!-- STAGE5_END -->

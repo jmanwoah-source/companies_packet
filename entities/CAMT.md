@@ -3,9 +3,9 @@ ticker: CAMT
 name: "Camtek Ltd."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -75.84
+net_score: -75.83
 quant_composite_score: 12.08
-market_cap: 4322548252.0
+market_cap: 3801095020.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -15,22 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 9.93
-s5_sv_pct: 48.03
-s5_dtc: 7.69
-s5_pc_vol: 9.441
-s5_em_5d_pct: 9.62
-s5_div: 0.062
+s5_d30: 10.44
+s5_sv_pct: 52.26
+s5_dtc: 5.3
+s5_pc_vol: 0.585
+s5_em_5d_pct: 9.35
+s5_div: 0.049
 s5_wc_mat: null
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- signal/sympathy_lag
-wiki_state_hash: e1eedecabc94a9fc08e549d458c66840cad6c5473887cb2f7df71ac5001d0bc0
+wiki_state_hash: 44a4b707d65f7469cb20c826cef38640b828999285403846d6702d1929e6052c
 ---
 
 # Camtek Ltd. (CAMT)
@@ -41,9 +40,9 @@ wiki_state_hash: e1eedecabc94a9fc08e549d458c66840cad6c5473887cb2f7df71ac5001d0bc
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -75.84 / 12.08 |
-| Market Cap | $4.32B (Sweet Spot $2B-$80B: Yes) |
-| Price | 92.51 |
+| Net Score / Quant Composite | -75.83 / 12.08 |
+| Market Cap | $3.80B (Sweet Spot $2B-$80B: Yes) |
+| Price | 81.35 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.132 / 0.976 |
@@ -62,21 +61,20 @@ wiki_state_hash: e1eedecabc94a9fc08e549d458c66840cad6c5473887cb2f7df71ac5001d0bc
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-17 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-17 (days: 53, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ONTO]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 9.93 | 48.03% | 7.69 | 9.4411 | 9.62% | 0.0622 | None |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[ONTO]]
+| 10.44 | 52.26% | 5.3 | 0.5845 | 9.35% | 0.0491 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $139.36 was 70% above CAMT's recorded price of $81.88 (11 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $139.36 was 71% above CAMT's recorded price of $81.35 (11 analysts)
 - **[medium] `price_sentiment_divergence`:** CAMT price down 10.2% with significantly lower volume (0 vs 689.13K average, 0.0x), weak move that may not be sustainable
 - **[medium] `analyst_called_it`:** CAMT fell 20.4% over the 5 sessions to Dec 10. Shane Brett at Morgan Stanley cut its price target to $152 on Sep 28, 66 days before the move began. Of the 5 firms that published a price target on CAMT in the 90 days before the move, 3 had revised downward, 2 had revised upward and 0 left targets unchanged.
 <!-- STAGE5_END -->

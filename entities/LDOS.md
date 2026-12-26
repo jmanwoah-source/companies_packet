@@ -3,9 +3,9 @@ ticker: LDOS
 name: "Leidos Holdings, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 44.91
-quant_composite_score: 72.45
-market_cap: 16960964850.0
+net_score: 48.25
+quant_composite_score: 74.13
+market_cap: 17034161850.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "RICH_VOL"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -0.34
-s5_sv_pct: 45.1
-s5_dtc: 4.0
-s5_pc_vol: 1.591
-s5_em_5d_pct: 4.13
-s5_div: -0.106
+s5_d30: -10.44
+s5_sv_pct: 11.24
+s5_dtc: 3.79
+s5_pc_vol: 0.122
+s5_em_5d_pct: 4.33
+s5_div: -0.128
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/defense
 - etf/jedi
@@ -33,7 +33,8 @@ tags:
 - gate/note_convexity
 - liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 8ba9103cd799e208b6492d4ac3759184ec4b0c12d10b175e7e4dac712b265e8e
+- signal/sympathy_lag
+wiki_state_hash: 6e06f2e092badf1b16bca33c19880dee5bf4039dfe3f50719dd0bb7b7613679b
 ---
 
 # Leidos Holdings, Inc. (LDOS)
@@ -44,12 +45,12 @@ wiki_state_hash: 8ba9103cd799e208b6492d4ac3759184ec4b0c12d10b175e7e4dac712b265e8
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 44.91 / 72.45 |
-| Market Cap | $16.96B (Sweet Spot $2B-$80B: Yes) |
-| Price | 139.03 |
+| Net Score / Quant Composite | 48.25 / 74.13 |
+| Market Cap | $17.03B (Sweet Spot $2B-$80B: Yes) |
+| Price | 139.63 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.542 / 0.131 |
+| Bull / Bear Edge | 0.556 / 0.109 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +66,8 @@ wiki_state_hash: 8ba9103cd799e208b6492d4ac3759184ec4b0c12d10b175e7e4dac712b265e8
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 54, tag: CLEAN_WINDOW)
-- Constituent ETFs: SHLD (2.82%), JEDI (1.27%)
+- Earnings: 2027-02-16 (days: 52, tag: CLEAN_WINDOW)
+- Constituent ETFs: SHLD (2.74%), JEDI (1.26%)
 
 ## Adversarial Red Team
 
@@ -79,18 +80,19 @@ wiki_state_hash: 8ba9103cd799e208b6492d4ac3759184ec4b0c12d10b175e7e4dac712b265e8
 | Tribunal Summary | Strong book-to-bill (1.2x) and fortress balance sheet (AltmanZ 3.15) support the call thesis. However, the 30% FCF decline and pending VA contract RFP introduce margin and binary execution risks that temper the bullish conviction for a 30-60 DTE horizon. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[CACI]], [[LHX]], [[PSN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -0.34 | 45.1% | 4.0 | 1.5915 | 4.13% | -0.1057 | 0.0 |
+| -10.44 | 11.24% | 3.79 | 0.122 | 4.33% | -0.128 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[PSN]]
 
 ### PRO Anomalies
+- **[medium] `short_interest_spike`:** Short interest in LDOS rose 26% to 4.76M shares (3.9% of float, ~3.8 days to cover)
+- **[medium] `volume_drop_anomaly`:** LDOS shows unusual volume drop: 600.39K vs 1.41M average (0.4x normal), indicating decreased interest or consolidation phase
 - **[medium] `options_skew_extreme`:** LDOS 25-delta skew flattened to the 0th percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
-- **[medium] `volume_drop_anomaly`:** LDOS shows unusual volume drop: 493.87K vs 1.45M average (0.3x normal), indicating decreased interest or consolidation phase
-- **[medium] `mentions_3std_deviation`:** LDOS Mentions is significantly above, 3.0 standard deviations above baseline (current: 27.00, baseline: 9.07)
 
 ### Active Narratives
 - BofA Downgrades Leidos Holdings Amidst Healthcare Challenges *(sent=-0.7142857142857143)*

@@ -3,9 +3,9 @@ ticker: MPWR
 name: "Monolithic Power Systems, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -56.89
-quant_composite_score: 21.55
-market_cap: 74989090560.0
+net_score: -56.88
+quant_composite_score: 21.56
+market_cap: 69995247360.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 43.75
-s5_sv_pct: 56.12
-s5_dtc: 1.53
-s5_pc_vol: 1.816
-s5_em_5d_pct: 7.84
-s5_div: 0.188
+s5_d30: 28.69
+s5_sv_pct: 57.27
+s5_dtc: 2.7
+s5_pc_vol: 3.11
+s5_em_5d_pct: 7.7
+s5_div: 0.215
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - etf/smh
@@ -35,7 +35,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 10e3e607a18db4e81394cb209b4d7fa1401b2676aa5c68f1de52341bdf397097
+wiki_state_hash: 22aa176364e1e466e5a1483ee888e1efa306e6927c21266644057d4f5cf97fda
 ---
 
 # Monolithic Power Systems, Inc. (MPWR)
@@ -46,9 +46,9 @@ wiki_state_hash: 10e3e607a18db4e81394cb209b4d7fa1401b2676aa5c68f1de52341bdf39709
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -56.89 / 21.55 |
-| Market Cap | $74.99B (Sweet Spot $2B-$80B: Yes) |
-| Price | 1537.67 |
+| Net Score / Quant Composite | -56.88 / 21.56 |
+| Market Cap | $70.00B (Sweet Spot $2B-$80B: Yes) |
+| Price | 1435.27 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.303 / 0.852 |
@@ -67,8 +67,8 @@ wiki_state_hash: 10e3e607a18db4e81394cb209b4d7fa1401b2676aa5c68f1de52341bdf39709
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 42, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (3.56%), SMH (1.77%)
+- Earnings: 2027-02-04 (days: 40, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.68%), SMH (1.66%)
 
 ## Adversarial Red Team
 
@@ -81,16 +81,16 @@ wiki_state_hash: 10e3e607a18db4e81394cb209b4d7fa1401b2676aa5c68f1de52341bdf39709
 | Tribunal Summary | While the balance sheet is fortress-like with an Altman Z of 11.83 and minimal debt, the company has admitted to a material weakness in internal controls, necessitating a restatement of the prior year and three quarters of the current year. This restatement, driven by an error in accounting for foreign tax incentives, introduces significant legal, regulatory, and reputational risk that could depress valuation multiples. The risk factors highlight heavy dependence on Asia and China, exposing the company to geopolitical and supply chain shocks that are outside its control. Although margins are i |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[ON]], [[POWI]], [[TXN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 43.75 | 56.12% | 1.53 | 1.8158 | 7.84% | 0.1883 | 0.0 |
+| 28.69 | 57.27% | 2.7 | 3.1095 | 7.7% | 0.2147 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $1831.36 was 26% above MPWR's recorded price of $1449.62 (14 analysts)
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on MPWR surged to 20% of volume, well above its 20-day avg of 13%
-- **[medium] `price_sentiment_divergence`:** MPWR price up 2.2% with lower than average volume (492.13K vs 838.83K average, 0.6x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $1831.36 was 27% above MPWR's recorded price of $1435.27 (14 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on MPWR surged to 29% of volume, well above its 20-day avg of 13%
+- **[medium] `short_interest_spike`:** Short interest in MPWR rose 20% to 1.83M shares (3.9% of float, ~2.7 days to cover)
 <!-- STAGE5_END -->

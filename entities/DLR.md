@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: NEUTRAL
 net_score: -65.66
 quant_composite_score: 17.17
-market_cap: 65393629049.0
+market_cap: 66074615641.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -14.63
-s5_sv_pct: 33.34
-s5_dtc: 2.58
-s5_pc_vol: 1.095
-s5_em_5d_pct: 3.51
-s5_div: 0.113
+s5_d30: 0.0
+s5_sv_pct: 81.02
+s5_dtc: 3.44
+s5_pc_vol: 1.175
+s5_em_5d_pct: 3.65
+s5_div: -0.159
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/ai_infra
 - etf/dtcr
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: a2e39bb0da77d38d2e55f23bef2be775eb24fc630d45e1c27dc9dd9da334ea86
+wiki_state_hash: 4f5a5cd8a314e44e6d8ca0f2149f12f3334704eee9e3e64b218e80bd1cb445b5
 ---
 
 # Digital Realty Trust, Inc. (DLR)
@@ -43,8 +43,8 @@ wiki_state_hash: a2e39bb0da77d38d2e55f23bef2be775eb24fc630d45e1c27dc9dd9da334ea8
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -65.66 / 17.17 |
-| Market Cap | $65.39B (Sweet Spot $2B-$80B: Yes) |
-| Price | 172.85 |
+| Market Cap | $66.07B (Sweet Spot $2B-$80B: Yes) |
+| Price | 174.65 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.181 / 0.850 |
@@ -63,20 +63,20 @@ wiki_state_hash: a2e39bb0da77d38d2e55f23bef2be775eb24fc630d45e1c27dc9dd9da334ea8
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 49, tag: CLEAN_WINDOW)
-- Constituent ETFs: DTCR (13.45%)
+- Earnings: 2027-02-11 (days: 47, tag: CLEAN_WINDOW)
+- Constituent ETFs: DTCR (13.36%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[EQIX]], [[GDS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -14.63 | 33.34% | 2.58 | 1.0953 | 3.51% | 0.1129 | 0.0 |
+| 0.0 | 81.02% | 3.44 | 1.1753 | 3.65% | -0.1593 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $221.91 was 27% above DLR's recorded price of $173.76 (33 analysts)
-- **[medium] `volume_drop_anomaly`:** DLR shows unusual volume drop: 1.11M vs 2.35M average (0.5x normal), indicating decreased interest or consolidation phase
-- **[medium] `sentiment_price_divergence`:** DLR sentiment reads bullish (0.50) while the share price fell 0.8% on Dec 22
+- **[medium] `analyst_target_divergence`:** Analyst mean target $221.91 was 27% above DLR's recorded price of $174.65 (33 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on DLR surged to 55% of volume, well above its 20-day avg of 12%
+- **[high] `volume_drop_anomaly`:** DLR shows unusual volume drop: 674.86K vs 2.29M average (0.3x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

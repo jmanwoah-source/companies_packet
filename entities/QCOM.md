@@ -3,9 +3,9 @@ ticker: QCOM
 name: "QUALCOMM Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -81.08
-quant_composite_score: 9.46
-market_cap: 180669500000.0
+net_score: -76.46
+quant_composite_score: 11.77
+market_cap: 176400200000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -10.43
-s5_sv_pct: 39.22
-s5_dtc: 2.41
-s5_pc_vol: 0.513
-s5_em_5d_pct: 5.98
-s5_div: 0.096
+s5_d30: -6.95
+s5_sv_pct: 33.58
+s5_dtc: 4.62
+s5_pc_vol: 0.173
+s5_em_5d_pct: 5.91
+s5_div: 0.113
 s5_wc_mat: 0.706
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -35,7 +35,8 @@ tags:
 - liquidity/normal
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: a592024fca280a6013df9f4ce87cf956e6b1c6a161d974216a4944beaf59a9d3
+- signal/sympathy_lag
+wiki_state_hash: afd57e8447ba2aa12c05db45fccdd40a74fe5a71ed993967166d0be34c8bd1c8
 ---
 
 # QUALCOMM Incorporated (QCOM)
@@ -46,12 +47,12 @@ wiki_state_hash: a592024fca280a6013df9f4ce87cf956e6b1c6a161d974216a4944beaf59a9d
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -81.08 / 9.46 |
-| Market Cap | $180.67B (Sweet Spot $2B-$80B: No) |
-| Price | 168.85 |
+| Net Score / Quant Composite | -76.46 / 11.77 |
+| Market Cap | $176.40B (Sweet Spot $2B-$80B: No) |
+| Price | 164.86 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.165 / 1.125 |
+| Bull / Bear Edge | 0.207 / 1.063 |
 
 ## 45-DTE Options Surface
 
@@ -66,8 +67,8 @@ wiki_state_hash: a592024fca280a6013df9f4ce87cf956e6b1c6a161d974216a4944beaf59a9d
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 41, tag: CLEAN_WINDOW)
-- Constituent ETFs: SMH (4.42%), XSD (2.65%), ROBO (1.45%), QTUM (1.18%)
+- Earnings: 2027-02-03 (days: 39, tag: CLEAN_WINDOW)
+- Constituent ETFs: SMH (4.42%), XSD (2.56%), ROBO (1.28%), QTUM (1.14%)
 
 ## Adversarial Red Team
 
@@ -80,18 +81,19 @@ wiki_state_hash: a592024fca280a6013df9f4ce87cf956e6b1c6a161d974216a4944beaf59a9d
 | Tribunal Summary | QCOM is a high-quality tech giant with massive cash reserves and low AltmanZ distress risk. The PUT thesis relies on fundamental deterioration, but the balance sheet is a fortress. Customer concentration in premium smartphones provides a stable revenue floor. High probability of a bounce or range-bound action rather than a crash. The 'distress' metrics are absent; instead, we see a 'fortress' prof |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[NXPI]], [[TXN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -10.43 | 39.22% | 2.41 | 0.5129 | 5.98% | 0.0964 | 0.706 |
+| -6.95 | 33.58% | 4.62 | 0.1735 | 5.91% | 0.1128 | 0.706 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[NXPI]]
 
 ### PRO Anomalies
+- **[medium] `options_pc_ratio_extreme`:** QCOM put/call volume ratio fell to the 1st percentile of its 1-year range (0.17): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `volume_drop_anomaly`:** QCOM shows unusual volume drop: 3.43M vs 10.08M average (0.3x normal), indicating decreased interest or consolidation phase
 - **[medium] `price_sentiment_divergence`:** QCOM price down 2.0% with significantly lower volume (0 vs 10.62M average, 0.0x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** QCOM price up 6.9% with significantly lower volume (0 vs 10.58M average, 0.0x), weak move that may not be sustainable
-- **[high] `trending_stock_bullish`:** QCOM is trending bullish with a 5.9% price move and positive sentiment shift
 
 ### SEC Item 1A Risk Diff (10-K 2026-11-04, mat=0.706)
 - [MODIFIED] RISKS RELATED TO REVENUE AND CUSTOMER CONCENTRATION

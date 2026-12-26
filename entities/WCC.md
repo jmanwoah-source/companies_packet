@@ -3,9 +3,9 @@ ticker: WCC
 name: "WESCO International, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -64.32
-quant_composite_score: 17.84
-market_cap: 15577264830.0
+net_score: -61.47
+quant_composite_score: 19.26
+market_cap: 15622041070.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NEUTRAL"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 9.54
-s5_sv_pct: 54.84
-s5_dtc: 1.9
-s5_pc_vol: 1.737
-s5_em_5d_pct: 5.78
+s5_d30: 0.0
+s5_sv_pct: 77.76
+s5_dtc: 2.35
+s5_pc_vol: 0.167
+s5_em_5d_pct: 5.43
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - liquidity/thin_risk
-wiki_state_hash: 4789fab2567e671a997b8f721e5ca71634e238cd702148ead84c303759108138
+wiki_state_hash: a4f335f7f0229999583032aeca96df499b1162d0d13f8ebed49d4f46f5d6d42b
 ---
 
 # WESCO International, Inc. (WCC)
@@ -42,12 +42,12 @@ wiki_state_hash: 4789fab2567e671a997b8f721e5ca71634e238cd702148ead84c30375910813
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -64.32 / 17.84 |
-| Market Cap | $15.58B (Sweet Spot $2B-$80B: Yes) |
-| Price | 320.06 |
+| Net Score / Quant Composite | -61.47 / 19.26 |
+| Market Cap | $15.62B (Sweet Spot $2B-$80B: Yes) |
+| Price | 320.98 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.213 / 0.862 |
+| Bull / Bear Edge | 0.230 / 0.839 |
 
 ## 45-DTE Options Surface
 
@@ -63,20 +63,20 @@ wiki_state_hash: 4789fab2567e671a997b8f721e5ca71634e238cd702148ead84c30375910813
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 47, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (0.08%)
+- Earnings: 2027-02-09 (days: 45, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (0.07%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 9.54 | 54.84% | 1.9 | 1.7368 | 5.78% | None | 0.0 |
+| 0.0 | 77.76% | 2.35 | 0.1667 | 5.43% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $416.55 was 29% above WCC's recorded price of $321.68 (11 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $416.55 was 29% above WCC's recorded price of $320.98 (11 analysts)
+- **[high] `short_volume_ratio_spike`:** Short selling pressure on WCC surged to 48% of volume, well above its 20-day avg of 16%
 - **[medium] `short_interest_spike`:** Short interest in WCC rose 25% to 1.28M shares (2.7% of float, ~1.9 days to cover)
-- **[medium] `price_sentiment_divergence`:** WCC price up 2.1% with lower than average volume (271.80K vs 509.33K average, 0.5x), weak move that may not be sustainable
 <!-- STAGE5_END -->

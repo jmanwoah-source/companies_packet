@@ -1,6 +1,6 @@
 ---
 list_type: mirage_short
-generated: "2026-12-24 16:42 EST"
+generated: "2026-12-26 07:13 EST"
 count: 1
 tags:
   - hub/tier_list
@@ -9,8 +9,8 @@ tags:
 
 # Mirage Short List — Top Put Breakdowns
 
-**Generated:** 2026-12-24 16:42 EST · **Tickers:** 1
+**Generated:** 2026-12-26 07:13 EST · **Tickers:** 1
 
 | # | Ticker | Pillar | Net Score | Quant | Gate | Structure | Liquidity | Short Wing | Sweet Spot | Mcap |
 |---:|---|---|---:|---:|---|---|---|---|---|---|
-| 1 | [[SEDG]] | [[HUB_ENERGY_MATERIALS]] | -69.39 | 15.30 | NOTE_LOW_LIQ | DEBIT_SPREAD_45D | N/A | THIN_SHORT_WING | No | $1.35B |
+| 1 | [[FLNC]] | [[HUB_ENERGY_MATERIALS]] | -80.03 | 9.98 | APPROVED | DEBIT_SPREAD_45D | THIN_RISK | THIN_SHORT_WING | No | $1.30B |

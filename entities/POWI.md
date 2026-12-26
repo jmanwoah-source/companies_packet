@@ -3,9 +3,9 @@ ticker: POWI
 name: "Power Integrations, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 56.59
-quant_composite_score: 78.29
-market_cap: 2526984040.0
+net_score: 54.19
+quant_composite_score: 77.09
+market_cap: 2509660620.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 5.53
-s5_sv_pct: 66.24
-s5_dtc: 6.98
-s5_pc_vol: 0.682
-s5_em_5d_pct: 7.42
+s5_d30: 0.0
+s5_sv_pct: 70.89
+s5_dtc: 8.17
+s5_pc_vol: 0.0
+s5_em_5d_pct: 9.07
 s5_div: 0.044
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 8fd9c2d68c0987d09e98c8fcb438c0f32a4acec77273343d8e2e481aa7364d17
+wiki_state_hash: f1ebdda4f34cf1b30a8a089d836c712364758f22f1cb6d5b37bcaf6b9596e2c7
 ---
 
 # Power Integrations, Inc. (POWI)
@@ -43,12 +43,12 @@ wiki_state_hash: 8fd9c2d68c0987d09e98c8fcb438c0f32a4acec77273343d8e2e481aa7364d1
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 56.59 / 78.29 |
-| Market Cap | $2.53B (Sweet Spot $2B-$80B: Yes) |
-| Price | 45.22 |
+| Net Score / Quant Composite | 54.19 / 77.09 |
+| Market Cap | $2.51B (Sweet Spot $2B-$80B: Yes) |
+| Price | 44.91 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.672 / 0.127 |
+| Bull / Bear Edge | 0.660 / 0.145 |
 
 ## 45-DTE Options Surface
 
@@ -64,21 +64,21 @@ wiki_state_hash: 8fd9c2d68c0987d09e98c8fcb438c0f32a4acec77273343d8e2e481aa7364d1
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 42, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.58%)
+- Earnings: 2027-02-04 (days: 40, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.12%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[DIOD]], [[MPWR]], [[NVTS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.53 | 66.24% | 6.98 | 0.6818 | 7.42% | 0.0437 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[MPWR]], [[NVTS]]
+| 0.0 | 70.89% | 8.17 | 0.0 | 9.07% | 0.0437 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[MPWR]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $58.50 was 26% above POWI's recorded price of $46.23 (4 analysts)
-- **[medium] `price_sentiment_divergence`:** POWI price up 7.0% with significantly lower volume (0 vs 772.95K average, 0.0x), weak move that may not be sustainable
-- **[medium] `options_skew_extreme`:** POWI 25-delta skew flattened to the 4th percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $58.50 was 30% above POWI's recorded price of $44.91 (4 analysts)
+- **[medium] `options_skew_extreme`:** POWI 25-delta skew steepened to the 95th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `price_sentiment_divergence`:** POWI price down 2.9% with significantly lower volume (274.69K vs 750.52K average, 0.4x), weak move that may not be sustainable
 <!-- STAGE5_END -->

@@ -3,9 +3,9 @@ ticker: AVAV
 name: "AeroVironment, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -65.0
-quant_composite_score: 17.5
-market_cap: 6978794741.0
+net_score: -64.99
+quant_composite_score: 17.51
+market_cap: 6880208403.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 15.51
-s5_sv_pct: 44.83
-s5_dtc: 4.39
-s5_pc_vol: 1.094
-s5_em_5d_pct: 8.25
-s5_div: 0.062
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 42.82
+s5_dtc: 2.72
+s5_pc_vol: 0.474
+s5_em_5d_pct: 8.11
+s5_div: -0.11
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/defense
 - etf/jedi
@@ -31,10 +31,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 2dab82922c4f6ae5fec2835140d13fec71487800934fb38415a7e160bff03b13
+wiki_state_hash: 58b72a7502adca299a93dae0a068b55b33e582ff51eb89375f13f145fca9399e
 ---
 
 # AeroVironment, Inc. (AVAV)
@@ -45,9 +43,9 @@ wiki_state_hash: 2dab82922c4f6ae5fec2835140d13fec71487800934fb38415a7e160bff03b1
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -65.00 / 17.50 |
-| Market Cap | $6.98B (Sweet Spot $2B-$80B: Yes) |
-| Price | 137.33 |
+| Net Score / Quant Composite | -64.99 / 17.51 |
+| Market Cap | $6.88B (Sweet Spot $2B-$80B: Yes) |
+| Price | 135.39 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.311 / 0.970 |
@@ -66,8 +64,8 @@ wiki_state_hash: 2dab82922c4f6ae5fec2835140d13fec71487800934fb38415a7e160bff03b1
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-08 (days: -16, tag: CLEAN_WINDOW)
-- Constituent ETFs: JEDI (3.56%), SHLD (0.88%)
+- Earnings: 2026-12-08 (days: -18, tag: CLEAN_WINDOW)
+- Constituent ETFs: JEDI (3.43%), SHLD (0.84%)
 
 ## Adversarial Red Team
 
@@ -81,16 +79,16 @@ wiki_state_hash: 2dab82922c4f6ae5fec2835140d13fec71487800934fb38415a7e160bff03b1
 | Tribunal Summary | The long thesis is structurally compromised by the explicit admission that the Space reporting unit's carrying value exceeded fair value due to a stop-work order and customer termination, resulting in a $241M impairment. This is not a temporary dip but a signal of failed commercialization or program cancellation in a core growth pillar. Concurrently, gross margins have collapsed by over 560 bps quarter-over-quarter, suggesting severe cost overruns or pricing pressure that the company cannot currently absorb. With a negative PSFV and no backlog carveout, the 6.27% YoY share dilution is dilutive |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[KTOS]], [[ONDS]], [[RDW]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 15.51 | 44.83% | 4.39 | 1.0939 | 8.25% | 0.0622 | 0.0 |
+| 0.0 | 42.82% | 2.72 | 0.4736 | 8.11% | -0.1102 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $201.32 was 46% above AVAV's recorded price of $137.47 (24 analysts)
-- **[medium] `sentiment_price_divergence`:** AVAV sentiment reads bullish (0.67) while the share price fell 1.4% on Dec 23
-- **[medium] `volume_drop_anomaly`:** AVAV shows unusual volume drop: 735.92K vs 2.07M average (0.4x normal), indicating decreased interest or consolidation phase
+- **[medium] `analyst_target_divergence`:** Analyst mean target $201.32 was 48% above AVAV's recorded price of $135.39 (24 analysts)
+- **[medium] `sentiment_price_divergence`:** AVAV sentiment reads bullish (1.00) while the share price fell 1.5% on Dec 24
+- **[high] `volume_drop_anomaly`:** AVAV shows unusual volume drop: 388.79K vs 2.02M average (0.2x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

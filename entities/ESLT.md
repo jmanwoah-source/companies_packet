@@ -3,9 +3,9 @@ ticker: ESLT
 name: "Elbit Systems Ltd."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -11.18
-quant_composite_score: 44.41
-market_cap: 39733575871.0
+net_score: -6.95
+quant_composite_score: 46.53
+market_cap: 39105056160.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "RICH_VOL"
@@ -16,13 +16,13 @@ pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: -14.45
-s5_sv_pct: 56.79
-s5_dtc: 2.49
-s5_pc_vol: 0.571
-s5_em_5d_pct: 4.33
+s5_sv_pct: 69.38
+s5_dtc: 3.97
+s5_pc_vol: 0.2
+s5_em_5d_pct: 4.26
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/defense
 - etf/jedi
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - liquidity/thin_risk
-wiki_state_hash: d35bb88e5374a55f595413f00c5c29ba3a3201c725b63ee79679e6921f63432c
+wiki_state_hash: 805b78882910042a87bea121789f57f0c02b89a3b8dc15328d00fb3c25c4a878
 ---
 
 # Elbit Systems Ltd. (ESLT)
@@ -42,12 +42,12 @@ wiki_state_hash: d35bb88e5374a55f595413f00c5c29ba3a3201c725b63ee79679e6921f63432
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -11.18 / 44.41 |
-| Market Cap | $39.73B (Sweet Spot $2B-$80B: Yes) |
-| Price | 847.52 |
+| Net Score / Quant Composite | -6.95 / 46.53 |
+| Market Cap | $39.11B (Sweet Spot $2B-$80B: Yes) |
+| Price | 833.98 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.340 / 0.435 |
+| Bull / Bear Edge | 0.354 / 0.414 |
 
 ## 45-DTE Options Surface
 
@@ -64,19 +64,19 @@ wiki_state_hash: d35bb88e5374a55f595413f00c5c29ba3a3201c725b63ee79679e6921f63432
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (0.84%)
+- Constituent ETFs: JEDI (0.79%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -14.45 | 56.79% | 2.49 | 0.5714 | 4.33% | None | None |
+| -14.45 | 69.38% | 3.97 | 0.2 | 4.26% | None | None |
 
 ### PRO Anomalies
+- **[medium] `short_interest_spike`:** Short interest in ESLT rose 47% to 285.41K shares (1.0% of float, ~4.0 days to cover)
 - **[high] `company_kpi_trend`:** ESLT: Other Countries Revenue down 34.3% year over year, Q3 2025 to Q3 2026 (unfavorable)
 - **[high] `company_kpi_trend`:** ESLT: Latin America Revenue up 244.0% year over year, Q3 2025 to Q3 2026 (favorable)
-- **[high] `company_kpi_trend`:** ESLT: Operating Income (GAAP) up 35.6% year over year, Q3 2025 to Q3 2026 (favorable)
 <!-- STAGE5_END -->

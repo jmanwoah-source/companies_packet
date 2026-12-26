@@ -3,9 +3,9 @@ ticker: ETN
 name: "Eaton Corporation plc"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -75.25
+net_score: -75.24
 quant_composite_score: 12.38
-market_cap: 130279590000.0
+market_cap: 130256280000.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
@@ -14,15 +14,15 @@ liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 18.25
-s5_sv_pct: 34.95
-s5_dtc: 2.67
-s5_pc_vol: 0.784
-s5_em_5d_pct: 4.81
-s5_div: 0.01
+s5_action: "MONITOR"
+s5_d30: -15.44
+s5_sv_pct: 40.34
+s5_dtc: 3.15
+s5_pc_vol: 1.065
+s5_em_5d_pct: 4.88
+s5_div: 0.006
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,10 +30,9 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - liquidity/thin_risk
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 004f21687f4037d53e252d4f523eecbe5e2f5205cc7be50b649fcdb6bcd381c4
+- signal/sympathy_lag
+wiki_state_hash: a7d3837f6f77abda9e7d54fc669636c21842e4b8246226994d92e5d3e527b421
 ---
 
 # Eaton Corporation plc (ETN)
@@ -44,9 +43,9 @@ wiki_state_hash: 004f21687f4037d53e252d4f523eecbe5e2f5205cc7be50b649fcdb6bcd381c
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -75.25 / 12.38 |
-| Market Cap | $130.28B (Sweet Spot $2B-$80B: No) |
-| Price | 335.34 |
+| Net Score / Quant Composite | -75.24 / 12.38 |
+| Market Cap | $130.26B (Sweet Spot $2B-$80B: No) |
+| Price | 335.28 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.185 / 1.017 |
@@ -65,20 +64,21 @@ wiki_state_hash: 004f21687f4037d53e252d4f523eecbe5e2f5205cc7be50b649fcdb6bcd381c
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 40, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (7.41%)
+- Earnings: 2027-02-02 (days: 38, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (7.86%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[EMR]], [[HUBB]], [[ROK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 18.25 | 34.95% | 2.67 | 0.7845 | 4.81% | 0.0104 | 0.0 |
+| -15.44 | 40.34% | 3.15 | 1.0654 | 4.88% | 0.0063 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[PWR]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $436.46 was 29% above ETN's recorded price of $335.89 (26 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $436.46 was 30% above ETN's recorded price of $335.28 (26 analysts)
+- **[high] `volume_drop_anomaly`:** ETN shows unusual volume drop: 596.07K vs 2.78M average (0.2x normal), indicating decreased interest or consolidation phase
 - **[medium] `politician_sell_cluster`:** 3 members of Congress disclosed sales of $ETN in the past 30 days (1 Dem, 2 Reps); trades dated 2024-09-17 to 2026-12-15
-- **[medium] `price_sentiment_divergence`:** ETN price down 2.3% with significantly lower volume (0 vs 2.90M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

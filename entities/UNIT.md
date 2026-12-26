@@ -4,8 +4,8 @@ name: "Uniti Group Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
 net_score: -75.43
-quant_composite_score: 12.28
-market_cap: 1131572967.0
+quant_composite_score: 12.29
+market_cap: 1017444363.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 9a009cb36906e4db1c36921ecc5bff4ae145e9856e6479f37d23367c3eca818a
+wiki_state_hash: 22b72fd1317aa375bc10da815c6be2c29fb19201943f523b0501b4408e281179
 ---
 
 # Uniti Group Inc. (UNIT)
@@ -32,12 +32,12 @@ wiki_state_hash: 9a009cb36906e4db1c36921ecc5bff4ae145e9856e6479f37d23367c3eca818
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -75.43 / 12.28 |
-| Market Cap | $1.13B (Sweet Spot $2B-$80B: No) |
-| Price | 4.66 |
+| Net Score / Quant Composite | -75.43 / 12.29 |
+| Market Cap | $1.02B (Sweet Spot $2B-$80B: No) |
+| Price | 4.19 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.014 / 0.850 |
+| Bull / Bear Edge | 0.014 / 0.849 |
 
 ## 45-DTE Options Surface
 
@@ -54,7 +54,7 @@ wiki_state_hash: 9a009cb36906e4db1c36921ecc5bff4ae145e9856e6479f37d23367c3eca818
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: DTCR (1.72%)
+- Constituent ETFs: DTCR (1.66%)
 
 ## Adversarial Red Team
 

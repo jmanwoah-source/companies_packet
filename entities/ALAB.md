@@ -3,9 +3,9 @@ ticker: ALAB
 name: "Astera Labs, Inc. Common Stock"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 17.58
-quant_composite_score: 58.79
-market_cap: 42056061683.0
+net_score: 39.86
+quant_composite_score: 69.93
+market_cap: 36188627594.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 29.58
-s5_sv_pct: 43.61
-s5_dtc: 1.69
-s5_pc_vol: 0.477
-s5_em_5d_pct: 11.0
-s5_div: 0.115
+s5_d30: 0.86
+s5_sv_pct: 36.62
+s5_dtc: 2.15
+s5_pc_vol: 0.582
+s5_em_5d_pct: 10.72
+s5_div: 0.305
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -34,7 +34,7 @@ tags:
 - gate/approved
 - liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 94d06314970350a003d17b4942c090fe9685e0fc05a82a6ab819ea16b217b6be
+wiki_state_hash: c7571f7d3c9a572bcb8aa896a502696c58bda0070495b13b7a5fa6962a747757
 ---
 
 # Astera Labs, Inc. Common Stock (ALAB)
@@ -45,12 +45,12 @@ wiki_state_hash: 94d06314970350a003d17b4942c090fe9685e0fc05a82a6ab819ea16b217b6b
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 17.58 / 58.79 |
-| Market Cap | $42.06B (Sweet Spot $2B-$80B: Yes) |
-| Price | 240.62 |
+| Net Score / Quant Composite | 39.86 / 69.93 |
+| Market Cap | $36.19B (Sweet Spot $2B-$80B: Yes) |
+| Price | 207.05 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.629 / 0.478 |
+| Bull / Bear Edge | 0.712 / 0.353 |
 
 ## 45-DTE Options Surface
 
@@ -65,8 +65,8 @@ wiki_state_hash: 94d06314970350a003d17b4942c090fe9685e0fc05a82a6ab819ea16b217b6b
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 47, tag: CLEAN_WINDOW)
-- Constituent ETFs: XSD (2.20%), SMH (0.98%), QTUM (0.96%)
+- Earnings: 2027-02-09 (days: 45, tag: CLEAN_WINDOW)
+- Constituent ETFs: XSD (2.77%), QTUM (1.20%), SMH (1.04%)
 
 ## Adversarial Red Team
 
@@ -81,16 +81,16 @@ wiki_state_hash: 94d06314970350a003d17b4942c090fe9685e0fc05a82a6ab819ea16b217b6b
 | Tribunal Summary | A=65 B=58 C=55 fin=78 mc=33085343421 kill=25% MODERATE_BULL |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CRDO]], [[MRVL]], [[RMBS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 29.58 | 43.61% | 1.69 | 0.4769 | 11.0% | 0.1154 | 0.0 |
+| 0.86 | 36.62% | 2.15 | 0.5821 | 10.72% | 0.3055 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $326.30 was 53% above ALAB's recorded price of $211.97 (24 analysts)
-- **[medium] `price_sentiment_divergence`:** ALAB price down 7.2% with significantly lower volume (0 vs 4.84M average, 0.0x), weak move that may not be sustainable
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on ALAB surged to 27% of volume, well above its 20-day avg of 15%
+- **[medium] `analyst_target_divergence`:** Analyst mean target $326.30 was 57% above ALAB's recorded price of $207.05 (24 analysts)
+- **[medium] `sentiment_price_divergence`:** ALAB sentiment reads bullish (1.00) while the share price fell 2.3% on Dec 24
+- **[medium] `price_sentiment_divergence`:** ALAB price down 2.3% with significantly lower volume (1.39M vs 4.16M average, 0.3x), weak move that may not be sustainable
 <!-- STAGE5_END -->

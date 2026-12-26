@@ -3,9 +3,9 @@ ticker: AMKR
 name: "Amkor Technology, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -34.64
-quant_composite_score: 32.68
-market_cap: 8214907765.0
+net_score: -30.99
+quant_composite_score: 34.5
+market_cap: 7578035580.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 8.39
-s5_sv_pct: 31.27
-s5_dtc: 3.61
-s5_pc_vol: 0.503
+s5_d30: 1.22
+s5_sv_pct: 22.22
+s5_dtc: 4.89
+s5_pc_vol: 1.18
 s5_em_5d_pct: 8.8
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - liquidity/thin_risk
-wiki_state_hash: f00aefd1a6fca0cd8d4134821d1af06b54ef086e048fa5f080b84815d8830845
+wiki_state_hash: d0806e1899ce3a18e78e7a5a6371c661ca0311b0662701cd59cc17988508e45f
 ---
 
 # Amkor Technology, Inc. (AMKR)
@@ -41,12 +41,12 @@ wiki_state_hash: f00aefd1a6fca0cd8d4134821d1af06b54ef086e048fa5f080b84815d883084
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -34.64 / 32.68 |
-| Market Cap | $8.21B (Sweet Spot $2B-$80B: Yes) |
-| Price | 33.15 |
+| Net Score / Quant Composite | -30.99 / 34.50 |
+| Market Cap | $7.58B (Sweet Spot $2B-$80B: Yes) |
+| Price | 30.58 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.399 / 0.707 |
+| Bull / Bear Edge | 0.413 / 0.686 |
 
 ## 45-DTE Options Surface
 
@@ -62,7 +62,7 @@ wiki_state_hash: f00aefd1a6fca0cd8d4134821d1af06b54ef086e048fa5f080b84815d883084
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 46, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -76,16 +76,16 @@ wiki_state_hash: f00aefd1a6fca0cd8d4134821d1af06b54ef086e048fa5f080b84815d883084
 | Tribunal Summary | Amkor is a capital-intensive OSAT with no backlog, meaning its revenue is entirely spot-market and subject to immediate cyclical volatility. The 2025 print shows a classic operating leverage failure: revenue grew only 6.2%, but gross margin compressed 80 bps to 14.0% due to rising overhead and compensation costs, indicating that the company is buying growth with margin rather than scaling efficiently. With a high fixed-cost base and no contractual demand visibility (backlog), any slight dip in semiconductor demand will trigger a severe earnings cliff. The thesis relies on 'technology leadershi |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ASX]], [[INTC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 8.39 | 31.27% | 3.61 | 0.503 | 8.8% | None | 0.0 |
+| 1.22 | 22.22% | 4.89 | 1.1804 | 8.8% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $64.60 was 110% above AMKR's recorded price of $30.71 (10 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $64.60 was 111% above AMKR's recorded price of $30.58 (10 analysts)
 - **[medium] `sentiment_price_divergence`:** AMKR sentiment reads bearish (-0.40) while the share price rose 1.5% on Dec 23
-- **[medium] `price_sentiment_divergence`:** AMKR price down 6.7% with significantly lower volume (0 vs 3.29M average, 0.0x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** AMKR shows unusual volume drop: 1.23M vs 3.20M average (0.4x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

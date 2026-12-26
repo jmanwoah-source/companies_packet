@@ -3,9 +3,9 @@ ticker: LFUS
 name: "Littelfuse, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 19.98
-quant_composite_score: 59.99
-market_cap: 10071471610.0
+net_score: 24.44
+quant_composite_score: 62.22
+market_cap: 9997801460.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NEUTRAL"
@@ -15,23 +15,23 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -9.24
-s5_sv_pct: 37.95
-s5_dtc: 5.77
+s5_d30: -4.01
+s5_sv_pct: 61.16
+s5_dtc: 7.75
 s5_pc_vol: 3.0
-s5_em_5d_pct: 5.5
+s5_em_5d_pct: 5.36
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - etf/grid
-- mcap/large
+- mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
 - liquidity/thin_risk
-wiki_state_hash: e76d3ab4660fd4d45f6d17a1fe41714d4a7722a08e8f421a409cbfac9ae75586
+wiki_state_hash: fa06192f9b44d8b8ba360e9b638af03d98a2964deadd3f2bfbc34d313a16ace5
 ---
 
 # Littelfuse, Inc. (LFUS)
@@ -42,12 +42,12 @@ wiki_state_hash: e76d3ab4660fd4d45f6d17a1fe41714d4a7722a08e8f421a409cbfac9ae7558
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 19.98 / 59.99 |
-| Market Cap | $10.07B (Sweet Spot $2B-$80B: Yes) |
-| Price | 396.46 |
+| Net Score / Quant Composite | 24.44 / 62.22 |
+| Market Cap | $10.00B (Sweet Spot $2B-$80B: Yes) |
+| Price | 393.56 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.580 / 0.408 |
+| Bull / Bear Edge | 0.598 / 0.386 |
 
 ## 45-DTE Options Surface
 
@@ -63,20 +63,20 @@ wiki_state_hash: e76d3ab4660fd4d45f6d17a1fe41714d4a7722a08e8f421a409cbfac9ae7558
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 34, tag: PRE_EARNINGS_RUNUP)
-- Constituent ETFs: GRID (0.05%)
+- Earnings: 2027-01-27 (days: 32, tag: PRE_EARNINGS_RUNUP)
+- Constituent ETFs: GRID (0.04%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[DIOD]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -9.24 | 37.95% | 5.77 | 3.0 | 5.5% | None | 0.0 |
+| -4.01 | 61.16% | 7.75 | 3.0 | 5.36% | None | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on LFUS surged to 26% of volume, well above its 20-day avg of 14%
+- **[medium] `volume_drop_anomaly`:** LFUS shows unusual volume drop: 63.39K vs 166.01K average (0.4x normal), indicating decreased interest or consolidation phase
 - **[medium] `price_sentiment_divergence`:** LFUS price down 2.2% with lower than average volume (123.49K vs 174.33K average, 0.7x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** LFUS price up 4.3% with significantly lower volume (0 vs 175.83K average, 0.0x), weak move that may not be sustainable
-- **[medium] `analyst_target_divergence`:** Analyst mean target $477.00 was 26% above LFUS's recorded price of $376.45 (6 analysts)
 <!-- STAGE5_END -->

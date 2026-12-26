@@ -3,9 +3,9 @@ ticker: ICHR
 name: "Ichor Holdings, Ltd."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 52.29
-quant_composite_score: 76.14
-market_cap: 1197932444.0
+net_score: 52.3
+quant_composite_score: 76.15
+market_cap: 1064536579.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 37b1db27e662461683b22c0ae9df3e631fed937544ea22b9cd0df73a1f7b2226
+wiki_state_hash: 94c8fdd909ba079046a78da4a20132f67d3a25ff7fe40c58092c3148b4d321b6
 ---
 
 # Ichor Holdings, Ltd. (ICHR)
@@ -31,9 +31,9 @@ wiki_state_hash: 37b1db27e662461683b22c0ae9df3e631fed937544ea22b9cd0df73a1f7b222
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 52.29 / 76.14 |
-| Market Cap | $1.20B (Sweet Spot $2B-$80B: No) |
-| Price | 31.88 |
+| Net Score / Quant Composite | 52.30 / 76.15 |
+| Market Cap | $1.06B (Sweet Spot $2B-$80B: No) |
+| Price | 28.33 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.656 / 0.163 |
@@ -52,7 +52,7 @@ wiki_state_hash: 37b1db27e662461683b22c0ae9df3e631fed937544ea22b9cd0df73a1f7b222
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 46, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

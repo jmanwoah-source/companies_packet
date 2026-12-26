@@ -12,14 +12,14 @@ tags:
   - etf/robo
   - etf/smh
   - etf/xsd
-wiki_state_hash: 91dce3cb3dd2e2802695f4a89c6a15c0281f254fc6fb19644b94d3d58557427c
+wiki_state_hash: a9a9260a2363558757b30f1e48395aa25913bffd77400f885ccaf5b0e56ce5c6
 ---
 
 # Mega-Cap Catalyst Hub: Nvidia Corp (NVDA)
 
 - Role: Upstream / sector catalyst bellwether (not scored in $500M-$300B entity set)
 - Primary Pillar Hub: [[HUB_SEMI_SUBSYSTEMS]]
-- ETF Benchmark Weights: SMH (15.18%), XSD (1.71%), DTCR (1.49%), GRID (1.40%), QTUM (0.92%), ROBO (0.87%)
+- ETF Benchmark Weights: SMH (14.99%), XSD (2.66%), GRID (1.80%), DTCR (1.50%), ROBO (1.28%), QTUM (1.19%)
 
 ## Linked Corridor Entities
 

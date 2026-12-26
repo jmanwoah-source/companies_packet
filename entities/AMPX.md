@@ -3,9 +3,9 @@ ticker: AMPX
 name: "Amprius Technologies, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -83.47
-quant_composite_score: 8.27
-market_cap: 1277265869.0
+net_score: -81.72
+quant_composite_score: 9.14
+market_cap: 1206876935.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -16,19 +16,19 @@ pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: -24.34
-s5_sv_pct: 37.46
-s5_dtc: 3.65
-s5_pc_vol: 0.521
-s5_em_5d_pct: 10.45
+s5_sv_pct: 39.31
+s5_dtc: 5.17
+s5_pc_vol: 0.159
+s5_em_5d_pct: 10.72
 s5_div: null
 s5_wc_mat: 0.241
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 6a7ae8e03e93c38b3d303abd3e41bec3fffe7ebd87ac0e0d2daa66aa8b1215b0
+wiki_state_hash: 342250dc3ae96a28eb42a7bb962ffc106be1a61d8218f08287b683bcacda5cc3
 ---
 
 # Amprius Technologies, Inc. (AMPX)
@@ -39,12 +39,12 @@ wiki_state_hash: 6a7ae8e03e93c38b3d303abd3e41bec3fffe7ebd87ac0e0d2daa66aa8b1215b
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -83.47 / 8.27 |
-| Market Cap | $1.28B (Sweet Spot $2B-$80B: No) |
-| Price | 8.71 |
+| Net Score / Quant Composite | -81.72 / 9.14 |
+| Market Cap | $1.21B (Sweet Spot $2B-$80B: No) |
+| Price | 8.23 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.151 / 1.173 |
+| Bull / Bear Edge | 0.171 / 1.147 |
 
 ## 45-DTE Options Surface
 
@@ -64,16 +64,16 @@ wiki_state_hash: 6a7ae8e03e93c38b3d303abd3e41bec3fffe7ebd87ac0e0d2daa66aa8b1215b
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -24.34 | 37.46% | 3.65 | 0.5212 | 10.45% | None | 0.241 |
+| -24.34 | 39.31% | 5.17 | 0.1588 | 10.72% | None | 0.241 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $19.20 was 140% above AMPX's recorded price of $7.99 (10 analysts)
-- **[medium] `sentiment_price_divergence`:** AMPX sentiment reads bullish (0.10) while the share price fell 4.2% on Dec 23
-- **[medium] `price_sentiment_divergence`:** AMPX price down 4.2% with significantly lower volume (0 vs 4.98M average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $19.20 was 133% above AMPX's recorded price of $8.23 (10 analysts)
+- **[medium] `price_sentiment_divergence`:** AMPX price up 3.0% with significantly lower volume (1.92M vs 4.79M average, 0.4x), weak move that may not be sustainable
+- **[medium] `volume_drop_anomaly`:** AMPX shows unusual volume drop: 1.92M vs 4.79M average (0.4x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

@@ -3,9 +3,9 @@ ticker: NLST
 name: "Netlist, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -5.31
-quant_composite_score: 47.35
-market_cap: 2107065828.0
+net_score: -15.59
+quant_composite_score: 42.2
+market_cap: 2072142085.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: aac4f642c72ff1e46427ffbaf6964f4bacb0db5a693ccf571279474c497212d5
+wiki_state_hash: 3e3ee2307b3f2bf81d64431e51601f71884c3c20384a4d7369a8a6b102493faa
 ---
 
 # Netlist, Inc. (NLST)
@@ -32,12 +32,12 @@ wiki_state_hash: aac4f642c72ff1e46427ffbaf6964f4bacb0db5a693ccf571279474c497212d
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -5.31 / 47.35 |
-| Market Cap | $2.11B (Sweet Spot $2B-$80B: Yes) |
-| Price | 5.43 |
+| Net Score / Quant Composite | -15.59 / 42.20 |
+| Market Cap | $2.07B (Sweet Spot $2B-$80B: Yes) |
+| Price | 5.34 |
 | Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.425 / 0.470 |
+| Bull / Bear Edge | 0.390 / 0.524 |
 
 ## 45-DTE Options Surface
 

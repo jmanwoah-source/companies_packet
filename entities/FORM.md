@@ -3,9 +3,9 @@ ticker: FORM
 name: "FormFactor, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 61.65
-quant_composite_score: 80.83
-market_cap: 6601541020.0
+net_score: 65.8
+quant_composite_score: 82.9
+market_cap: 5754787540.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 18.12
-s5_sv_pct: 40.84
-s5_dtc: 2.08
-s5_pc_vol: 0.317
-s5_em_5d_pct: 9.97
-s5_div: 0.262
+s5_d30: 8.03
+s5_sv_pct: 62.2
+s5_dtc: 2.58
+s5_pc_vol: 0.502
+s5_em_5d_pct: 9.62
+s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 4f0bb2029d34c970f38e5cb712d8dd3f04949e044b028da769cc4319bf80b4f4
+wiki_state_hash: 975e8ee22a78e6d7d26c70d05d1c04afc0b40e8a992788fb78afa4ebd636728a
 ---
 
 # FormFactor, Inc. (FORM)
@@ -41,12 +41,12 @@ wiki_state_hash: 4f0bb2029d34c970f38e5cb712d8dd3f04949e044b028da769cc4319bf80b4f
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 61.65 / 80.83 |
-| Market Cap | $6.60B (Sweet Spot $2B-$80B: Yes) |
-| Price | 84.20 |
+| Net Score / Quant Composite | 65.80 / 82.90 |
+| Market Cap | $5.75B (Sweet Spot $2B-$80B: Yes) |
+| Price | 73.40 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.702 / 0.090 |
+| Bull / Bear Edge | 0.725 / 0.054 |
 
 ## 45-DTE Options Surface
 
@@ -62,20 +62,20 @@ wiki_state_hash: 4f0bb2029d34c970f38e5cb712d8dd3f04949e044b028da769cc4319bf80b4f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 41, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 39, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[AEHR]], [[COHU]], [[KLAC]], [[TER]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 18.12 | 40.84% | 2.08 | 0.3167 | 9.97% | 0.2622 | 0.0 |
+| 8.03 | 62.2% | 2.58 | 0.5021 | 9.62% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $135.20 was 78% above FORM's recorded price of $75.78 (10 analysts)
-- **[medium] `price_sentiment_divergence`:** FORM price down 7.9% with significantly lower volume (0 vs 1.02M average, 0.0x), weak move that may not be sustainable
-- **[medium] `options_skew_extreme`:** FORM 25-delta skew steepened to the 96th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $135.20 was 84% above FORM's recorded price of $73.40 (10 analysts)
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on FORM surged to 26% of volume, well above its 20-day avg of 16%
+- **[medium] `sentiment_price_divergence`:** FORM sentiment reads bullish (1.00) while the share price fell 3.1% on Dec 24
 <!-- STAGE5_END -->

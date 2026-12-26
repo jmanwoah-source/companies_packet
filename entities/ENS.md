@@ -3,9 +3,9 @@ ticker: ENS
 name: "EnerSys"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 59.01
+net_score: 59.02
 quant_composite_score: 79.51
-market_cap: 4809190557.0
+market_cap: 4731611488.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -11.79
-s5_sv_pct: 41.89
-s5_dtc: 4.46
-s5_pc_vol: 0.32
-s5_em_5d_pct: 5.29
-s5_div: 0.383
+s5_d30: -4.01
+s5_sv_pct: 54.37
+s5_dtc: 5.8
+s5_pc_vol: 0.333
+s5_em_5d_pct: 5.43
+s5_div: 0.389
 s5_wc_mat: 0.945
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 4eb9f25e57486e5a6e35743bae3fdec66efb7efdb3b5771af36d1caff33a866c
+wiki_state_hash: 9569c03e5feffaa9a3752fe9e9fb63879166e5d73e69f61a54ea43a431829ef3
 ---
 
 # EnerSys (ENS)
@@ -43,9 +43,9 @@ wiki_state_hash: 4eb9f25e57486e5a6e35743bae3fdec66efb7efdb3b5771af36d1caff33a866
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 59.01 / 79.51 |
-| Market Cap | $4.81B (Sweet Spot $2B-$80B: Yes) |
-| Price | 135.14 |
+| Net Score / Quant Composite | 59.02 / 79.51 |
+| Market Cap | $4.73B (Sweet Spot $2B-$80B: Yes) |
+| Price | 132.96 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.576 / 0.000 |
@@ -64,7 +64,7 @@ wiki_state_hash: 4eb9f25e57486e5a6e35743bae3fdec66efb7efdb3b5771af36d1caff33a866
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 41, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 39, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.02%)
 
 ## Adversarial Red Team
@@ -78,18 +78,18 @@ wiki_state_hash: 4eb9f25e57486e5a6e35743bae3fdec66efb7efdb3b5771af36d1caff33a866
 | Tribunal Summary | CALL thesis supported by fortress balance sheet and strong fundamentals. Primary risks are external (weather/climate) rather than internal operational failures. No dilution or customer concentration red flags. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -11.79 | 41.89% | 4.46 | 0.32 | 5.29% | 0.3833 | 0.945 |
+| -4.01 | 54.37% | 5.8 | 0.3333 | 5.43% | 0.3889 | 0.945 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $231.98 was 75% above ENS's recorded price of $132.28 (4 analysts)
-- **[medium] `sentisense_score_3std_deviation`:** ENS SentiSense Score is significantly below, 3.3 standard deviations below baseline (current: -18.64, baseline: 4.80)
-- **[medium] `options_skew_extreme`:** ENS 25-delta skew steepened to the 96th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $231.98 was 74% above ENS's recorded price of $132.96 (4 analysts)
+- **[medium] `sentisense_score_3std_deviation`:** ENS SentiSense Score is significantly below, 3.4 standard deviations below baseline (current: -18.64, baseline: 5.32)
+- **[high] `volume_drop_anomaly`:** ENS shows unusual volume drop: 170.23K vs 550.78K average (0.3x normal), indicating decreased interest or consolidation phase
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-12, mat=0.945)
 - [MODIFIED] Risk Factors in our 2026 Annual Report and our Quarterly Report on Form 10-Q for the period ended July 5, 2026, which could materially affect our business, financial condition or future results. We ma

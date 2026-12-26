@@ -3,9 +3,9 @@ ticker: AMSC
 name: "American Superconductor Corporation"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -69.98
+net_score: -69.97
 quant_composite_score: 15.01
-market_cap: 1289389067.0
+market_cap: 1227851144.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -14,24 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 29.37
-s5_sv_pct: 41.64
-s5_dtc: 6.02
-s5_pc_vol: 2.389
-s5_em_5d_pct: 8.59
+s5_action: "MONITOR"
+s5_d30: 5.24
+s5_sv_pct: 43.21
+s5_dtc: 6.36
+s5_pc_vol: 1.238
+s5_em_5d_pct: 8.39
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
-wiki_state_hash: 9f3cdc0a6fe3fbd858955e0e70be08303a1c10bace091a8285162104ca9e81e6
+wiki_state_hash: 820f3b6675c302728c23539d8041c4fc398010e172164789a91c6db75c6d0fe5
 ---
 
 # American Superconductor Corporation (AMSC)
@@ -42,9 +40,9 @@ wiki_state_hash: 9f3cdc0a6fe3fbd858955e0e70be08303a1c10bace091a8285162104ca9e81e
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -69.98 / 15.01 |
-| Market Cap | $1.29B (Sweet Spot $2B-$80B: No) |
-| Price | 26.61 |
+| Net Score / Quant Composite | -69.97 / 15.01 |
+| Market Cap | $1.23B (Sweet Spot $2B-$80B: No) |
+| Price | 25.34 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.170 / 0.907 |
@@ -63,8 +61,8 @@ wiki_state_hash: 9f3cdc0a6fe3fbd858955e0e70be08303a1c10bace091a8285162104ca9e81e
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 41, tag: CLEAN_WINDOW)
-- Constituent ETFs: GRID (0.17%)
+- Earnings: 2027-02-03 (days: 39, tag: CLEAN_WINDOW)
+- Constituent ETFs: GRID (0.16%)
 
 ## Adversarial Red Team
 
@@ -77,16 +75,16 @@ wiki_state_hash: 9f3cdc0a6fe3fbd858955e0e70be08303a1c10bace091a8285162104ca9e81e
 | Tribunal Summary | Weak fundamentals (Piotroski 3/9) support PUT, but recent acquisitions and government contract exposure create potential support levels. Backlog is not guaranteed revenue. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[HUBB]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 29.37 | 41.64% | 6.02 | 2.3893 | 8.59% | None | 0.0 |
+| 5.24 | 43.21% | 6.36 | 1.2381 | 8.39% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $50.75 was 97% above AMSC's recorded price of $25.64 (4 analysts)
-- **[medium] `sentiment_price_divergence`:** AMSC sentiment reads bearish (-1.00) while the share price rose 0.3% on Dec 18
-- **[medium] `price_sentiment_divergence`:** AMSC price up 7.0% with significantly lower volume (0 vs 747.60K average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $50.75 was 100% above AMSC's recorded price of $25.34 (4 analysts)
+- **[medium] `sentiment_price_divergence`:** AMSC sentiment reads bullish (1.00) while the share price fell 1.2% on Dec 24
+- **[medium] `volume_drop_anomaly`:** AMSC shows unusual volume drop: 212.20K vs 623.71K average (0.3x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

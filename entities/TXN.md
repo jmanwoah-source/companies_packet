@@ -3,9 +3,9 @@ ticker: TXN
 name: "Texas Instruments Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 39.33
-quant_composite_score: 69.67
-market_cap: 274039623000.0
+net_score: 28.59
+quant_composite_score: 64.29
+market_cap: 268365111300.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -15.86
-s5_sv_pct: 39.87
-s5_dtc: 2.66
-s5_pc_vol: 1.127
-s5_em_5d_pct: 5.23
-s5_div: 0.12
+s5_d30: -10.53
+s5_sv_pct: 24.22
+s5_dtc: 3.66
+s5_pc_vol: 0.271
+s5_em_5d_pct: 5.29
+s5_div: 0.083
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - etf/grid
@@ -35,7 +35,7 @@ tags:
 - liquidity/normal
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: 9a8645467741f83ec44201cc8606bbe1ec1134540046faeaff76a3c3d2dce21a
+wiki_state_hash: 16783e910893ca5b12877ea63c43745b51c944df56eb492bd749f2621f8dbfe7
 ---
 
 # Texas Instruments Incorporated (TXN)
@@ -46,12 +46,12 @@ wiki_state_hash: 9a8645467741f83ec44201cc8606bbe1ec1134540046faeaff76a3c3d2dce21
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 39.33 / 69.67 |
-| Market Cap | $274.04B (Sweet Spot $2B-$80B: No) |
-| Price | 299.90 |
+| Net Score / Quant Composite | 28.59 / 64.29 |
+| Market Cap | $268.37B (Sweet Spot $2B-$80B: No) |
+| Price | 293.69 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.731 / 0.377 |
+| Bull / Bear Edge | 0.689 / 0.440 |
 
 ## 45-DTE Options Surface
 
@@ -66,8 +66,8 @@ wiki_state_hash: 9a8645467741f83ec44201cc8606bbe1ec1134540046faeaff76a3c3d2dce21
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 33, tag: PRE_EARNINGS_RUNUP)
-- Constituent ETFs: SMH (6.16%), XSD (3.10%), QTUM (1.38%), GRID (1.28%)
+- Earnings: 2027-01-26 (days: 31, tag: PRE_EARNINGS_RUNUP)
+- Constituent ETFs: SMH (4.47%), XSD (2.59%), GRID (1.20%), QTUM (1.15%)
 
 ## Adversarial Red Team
 
@@ -81,17 +81,17 @@ wiki_state_hash: 9a8645467741f83ec44201cc8606bbe1ec1134540046faeaff76a3c3d2dce21
 | Tribunal Summary | Texas Instruments presents a fortress balance sheet with a high Altman Z-score and negligible dilution, making a fundamental collapse unlikely in the near term. However, the long thesis is vulnerable to the cyclical nature of the industrial semiconductor market, where any macroeconomic contraction could lead to sharp inventory destocking by customers. The lack of specific customer concentration data in the provided slice prevents identifying a single point of failure, but the broad exposure to industrial end-markets means the company is a beta play on global manufacturing health. The bear case |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ADI]], [[MCHP]], [[MPWR]], [[NXPI]], [[QCOM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -15.86 | 39.87% | 2.66 | 1.127 | 5.23% | 0.1198 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[ADI]], [[MCHP]], [[MPWR]]
+| -10.53 | 24.22% | 3.66 | 0.2707 | 5.29% | 0.083 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ADI]], [[MPWR]], [[NXPI]]
 
 ### PRO Anomalies
+- **[medium] `options_pc_ratio_extreme`:** TXN put/call volume ratio fell to the 4th percentile of its 1-year range (0.27): call activity is unusually dominant relative to this stock's own history.
+- **[high] `volume_drop_anomaly`:** TXN shows unusual volume drop: 2.07M vs 7.56M average (0.3x normal), indicating decreased interest or consolidation phase
 - **[medium] `volume_drop_anomaly`:** TXN shows unusual volume drop: 3.43M vs 7.76M average (0.4x normal), indicating decreased interest or consolidation phase
-- **[medium] `trending_stock_bearish`:** TXN is trending bearish with a -2.4% price move and negative sentiment shift
-- **[medium] `price_sentiment_divergence`:** TXN price down 2.4% with lower than average volume (5.17M vs 7.91M average, 0.7x), weak move that may not be sustainable
 <!-- STAGE5_END -->

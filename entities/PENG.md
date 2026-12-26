@@ -3,9 +3,9 @@ ticker: PENG
 name: "Penguin Solutions, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -33.45
-quant_composite_score: 33.27
-market_cap: 2631972772.0
+net_score: -28.47
+quant_composite_score: 35.76
+market_cap: 2417390008.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 5.53
-s5_sv_pct: 46.48
-s5_dtc: 3.19
-s5_pc_vol: 0.513
-s5_em_5d_pct: 14.36
-s5_div: -0.053
+s5_d30: -10.36
+s5_sv_pct: 45.57
+s5_dtc: 4.22
+s5_pc_vol: 0.285
+s5_em_5d_pct: 13.81
+s5_div: 0.067
 s5_wc_mat: 0.521
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/ai_infra
 - etf/xsd
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/sympathy_lag
-wiki_state_hash: 9973586797c6bc0aa89da3e802654759796beaa48f42c1ff25efd46e0fa2a613
+wiki_state_hash: c67dca6ba24c935e1bc5038e2d03ee6b8fabf7485337a54effd70a1a4fe0f6c3
 ---
 
 # Penguin Solutions, Inc. (PENG)
@@ -43,12 +43,12 @@ wiki_state_hash: 9973586797c6bc0aa89da3e802654759796beaa48f42c1ff25efd46e0fa2a61
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -33.45 / 33.27 |
-| Market Cap | $2.63B (Sweet Spot $2B-$80B: Yes) |
-| Price | 43.42 |
+| Net Score / Quant Composite | -28.47 / 35.76 |
+| Market Cap | $2.42B (Sweet Spot $2B-$80B: Yes) |
+| Price | 39.88 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.421 / 0.717 |
+| Bull / Bear Edge | 0.441 / 0.690 |
 
 ## 45-DTE Options Surface
 
@@ -64,23 +64,23 @@ wiki_state_hash: 9973586797c6bc0aa89da3e802654759796beaa48f42c1ff25efd46e0fa2a61
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-05 (days: 12, tag: PRE_EARNINGS_RUNUP)
-- Constituent ETFs: XSD (2.16%)
+- Earnings: 2027-01-05 (days: 10, tag: PRE_EARNINGS_RUNUP)
+- Constituent ETFs: XSD (2.09%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[SMCI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.53 | 46.48% | 3.19 | 0.5129 | 14.36% | -0.0535 | 0.521 |
+| -10.36 | 45.57% | 4.22 | 0.2849 | 13.81% | 0.0667 | 0.521 |
 - **Sympathy Lag Alert:** Trailing surging peer(s): [[SMCI]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $85.63 was 111% above PENG's recorded price of $40.45 (8 analysts)
-- **[medium] `price_sentiment_divergence`:** PENG price up 3.0% with lower than average volume (1.12M vs 1.95M average, 0.6x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** PENG price down 6.5% with lower than average volume (1.40M vs 1.96M average, 0.7x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $85.63 was 114% above PENG's recorded price of $39.88 (8 analysts)
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on PENG surged to 27% of volume, well above its 20-day avg of 15%
+- **[medium] `short_interest_spike`:** Short interest in PENG rose 23% to 8.20M shares (13.7% of float, ~4.2 days to cover)
 
 ### SEC Item 1A Risk Diff (10-K 2026-10-20, mat=0.521)
 - [MODIFIED] Our business, financial condition, operating results and common stock price could be materially affected by the risks described below and elsewhere in this Annual Report, including in Item 7 and the f

@@ -3,9 +3,9 @@ ticker: TDC
 name: "Teradata Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 51.9
-quant_composite_score: 75.95
-market_cap: 3022598000.0
+net_score: 51.91
+quant_composite_score: 75.96
+market_cap: 2991522000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 89c267fd4afc2f733a19c570c4d980e6e3c66c4946d5c2e899286e2d4f9fcd28
+wiki_state_hash: 6fc6f2fc5f29193f4fc4ab74c3e317323bd1f038d7d8d0fac70a92fbc803954a
 ---
 
 # Teradata Corporation (TDC)
@@ -33,9 +33,9 @@ wiki_state_hash: 89c267fd4afc2f733a19c570c4d980e6e3c66c4946d5c2e899286e2d4f9fcd2
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 51.90 / 75.95 |
-| Market Cap | $3.02B (Sweet Spot $2B-$80B: Yes) |
-| Price | 33.07 |
+| Net Score / Quant Composite | 51.91 / 75.96 |
+| Market Cap | $2.99B (Sweet Spot $2B-$80B: Yes) |
+| Price | 32.73 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.545 / 0.056 |
@@ -54,8 +54,8 @@ wiki_state_hash: 89c267fd4afc2f733a19c570c4d980e6e3c66c4946d5c2e899286e2d4f9fcd2
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 47, tag: CLEAN_WINDOW)
-- Constituent ETFs: QTUM (1.26%)
+- Earnings: 2027-02-09 (days: 45, tag: CLEAN_WINDOW)
+- Constituent ETFs: QTUM (1.05%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry

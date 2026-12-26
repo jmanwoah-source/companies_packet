@@ -3,9 +3,9 @@ ticker: ALNT
 name: "Allient Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 16.42
-quant_composite_score: 58.21
-market_cap: 1416320297.0
+net_score: 16.44
+quant_composite_score: 58.22
+market_cap: 1386051956.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 67f64178912984ea9a5af78dd9e8233818ccb4431b42f74bfb0c28a95afa33d0
+wiki_state_hash: 9a9482cd66c8be84ddb7197bde091812350a1ac25908669f8b922fb28f2c46c9
 ---
 
 # Allient Inc. (ALNT)
@@ -31,9 +31,9 @@ wiki_state_hash: 67f64178912984ea9a5af78dd9e8233818ccb4431b42f74bfb0c28a95afa33d
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 16.42 / 58.21 |
-| Market Cap | $1.42B (Sweet Spot $2B-$80B: No) |
-| Price | 83.29 |
+| Net Score / Quant Composite | 16.44 / 58.22 |
+| Market Cap | $1.39B (Sweet Spot $2B-$80B: No) |
+| Price | 81.51 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.636 / 0.495 |

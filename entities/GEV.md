@@ -3,9 +3,9 @@ ticker: GEV
 name: "GE Vernova Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -6.23
-quant_composite_score: 46.89
-market_cap: 216415849786.0
+net_score: 4.77
+quant_composite_score: 52.39
+market_cap: 215378315687.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -35.8
-s5_sv_pct: 51.27
-s5_dtc: 2.61
-s5_pc_vol: 1.237
-s5_em_5d_pct: 5.98
-s5_div: 0.097
+s5_d30: 10.62
+s5_sv_pct: 49.0
+s5_dtc: 3.24
+s5_pc_vol: 0.807
+s5_em_5d_pct: 5.78
+s5_div: 0.089
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,7 +31,7 @@ tags:
 - gate/approved
 - liquidity/normal
 - signal/skew_extreme
-wiki_state_hash: c68a669d8d510187d814132163f2b290b1e2fa43463c955949023acbf6ec951a
+wiki_state_hash: 4e87269f2765c4eb9d0f506cde5d9643304c92ceff9aa51e0992bd8dd80d0373
 ---
 
 # GE Vernova Inc. (GEV)
@@ -42,12 +42,12 @@ wiki_state_hash: c68a669d8d510187d814132163f2b290b1e2fa43463c955949023acbf6ec951
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -6.23 / 46.89 |
-| Market Cap | $216.42B (Sweet Spot $2B-$80B: No) |
-| Price | 817.66 |
+| Net Score / Quant Composite | 4.77 / 52.39 |
+| Market Cap | $215.38B (Sweet Spot $2B-$80B: No) |
+| Price | 813.74 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.573 / 0.626 |
+| Bull / Bear Edge | 0.614 / 0.574 |
 
 ## 45-DTE Options Surface
 
@@ -62,20 +62,20 @@ wiki_state_hash: c68a669d8d510187d814132163f2b290b1e2fa43463c955949023acbf6ec951
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 34, tag: PRE_EARNINGS_RUNUP)
-- Constituent ETFs: GRID (0.97%)
+- Earnings: 2027-01-27 (days: 32, tag: PRE_EARNINGS_RUNUP)
+- Constituent ETFs: GRID (0.98%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -35.8 | 51.27% | 2.61 | 1.2372 | 5.98% | 0.0974 | 0.0 |
+| 10.62 | 49.0% | 3.24 | 0.8069 | 5.78% | 0.0889 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $1097.46 was 34% above GEV's recorded price of $814.77 (33 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $1097.46 was 34% above GEV's recorded price of $813.74 (33 analysts)
+- **[high] `volume_drop_anomaly`:** GEV shows unusual volume drop: 818.76K vs 3.23M average (0.3x normal), indicating decreased interest or consolidation phase
 - **[medium] `volume_drop_anomaly`:** GEV shows unusual volume drop: 1.56M vs 3.37M average (0.5x normal), indicating decreased interest or consolidation phase
-- **[medium] `sentiment_price_divergence`:** GEV sentiment reads bullish (0.25) while the share price fell 2.8% on Dec 22
 <!-- STAGE5_END -->

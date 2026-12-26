@@ -3,9 +3,9 @@ ticker: TER
 name: "Teradyne, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 78.63
+net_score: 78.65
 quant_composite_score: 89.32
-market_cap: 38325565000.0
+market_cap: 34402143750.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 13.95
-s5_sv_pct: 48.95
-s5_dtc: 2.23
-s5_pc_vol: 0.305
-s5_em_5d_pct: 8.39
-s5_div: 0.112
+s5_action: "MONITOR"
+s5_d30: 2.39
+s5_sv_pct: 33.34
+s5_dtc: 3.07
+s5_pc_vol: 0.339
+s5_em_5d_pct: 8.66
+s5_div: 0.156
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -32,10 +32,8 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 8d352ee3aec03651a148deeeb5994147276ff8ef31251becc89b48e635f0606b
+wiki_state_hash: 98ed9f52acccb6586cb1c6d8de5d447f251d91eb46d1d79345d7b0050fa0fb6b
 ---
 
 # Teradyne, Inc. (TER)
@@ -46,12 +44,12 @@ wiki_state_hash: 8d352ee3aec03651a148deeeb5994147276ff8ef31251becc89b48e635f0606
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 78.63 / 89.32 |
-| Market Cap | $38.33B (Sweet Spot $2B-$80B: Yes) |
-| Price | 245.48 |
+| Net Score / Quant Composite | 78.65 / 89.32 |
+| Market Cap | $34.40B (Sweet Spot $2B-$80B: Yes) |
+| Price | 220.35 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.923 / 0.021 |
+| Bull / Bear Edge | 0.924 / 0.021 |
 
 ## 45-DTE Options Surface
 
@@ -67,8 +65,8 @@ wiki_state_hash: 8d352ee3aec03651a148deeeb5994147276ff8ef31251becc89b48e635f0606
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 34, tag: PRE_EARNINGS_RUNUP)
-- Constituent ETFs: ROBO (1.26%), SMH (1.04%), QTUM (0.98%)
+- Earnings: 2027-01-27 (days: 32, tag: PRE_EARNINGS_RUNUP)
+- Constituent ETFs: ROBO (1.47%), QTUM (1.07%), SMH (1.02%)
 
 ## Adversarial Red Team
 
@@ -81,18 +79,18 @@ wiki_state_hash: 8d352ee3aec03651a148deeeb5994147276ff8ef31251becc89b48e635f0606
 | Tribunal Summary | Strong AI-driven growth (70% YoY) and >60% AI revenue mix support bullish thesis. Customer concentration is acknowledged but stable. Inventory build is balanced (50/50). No dilution or churn risks identified in transcript or 10-K. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[COHU]], [[FORM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 13.95 | 48.95% | 2.23 | 0.305 | 8.39% | 0.1116 | 0.0 |
+| 2.39 | 33.34% | 3.07 | 0.3391 | 8.66% | 0.1564 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $376.81 was 66% above TER's recorded price of $226.39 (16 analysts)
-- **[medium] `price_sentiment_divergence`:** TER price down 8.3% with significantly lower volume (0 vs 3.37M average, 0.0x), weak move that may not be sustainable
-- **[medium] `price_sentiment_divergence`:** TER price up 7.4% with significantly lower volume (0 vs 3.15M average, 0.0x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $376.81 was 71% above TER's recorded price of $220.35 (16 analysts)
+- **[medium] `sentiment_price_divergence`:** TER sentiment reads bullish (0.75) while the share price fell 2.7% on Dec 24
+- **[medium] `price_sentiment_divergence`:** TER price down 2.7% with significantly lower volume (1.31M vs 3.18M average, 0.4x), weak move that may not be sustainable
 
 ### Active Narratives
 - Teradyne Beats Q3 Estimates on AI Test Demand as Stock Slides 6% *(sent=0.3888888888888889)*

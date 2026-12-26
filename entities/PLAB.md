@@ -3,9 +3,9 @@ ticker: PLAB
 name: "Photronics, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 60.2
-quant_composite_score: 80.1
-market_cap: 1180533312.0
+net_score: 51.83
+quant_composite_score: 75.92
+market_cap: 1117575258.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
@@ -15,21 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 52.1
-s5_dtc: 4.79
-s5_pc_vol: 0.235
-s5_em_5d_pct: 6.81
+s5_d30: -4.01
+s5_sv_pct: 65.47
+s5_dtc: 2.58
+s5_pc_vol: 0.82
+s5_em_5d_pct: 5.84
 s5_div: null
 s5_wc_mat: 0.308
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 98d2ac5c29cb4f3fd0091f36cb3697cbd2f98fc801ab42d33c5e9dba0e3f61ad
+wiki_state_hash: 4bd21fb8e5b37891868daddf81af8af27191497c52bb799dcecedf26e5d900e1
 ---
 
 # Photronics, Inc. (PLAB)
@@ -40,12 +40,12 @@ wiki_state_hash: 98d2ac5c29cb4f3fd0091f36cb3697cbd2f98fc801ab42d33c5e9dba0e3f61a
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 60.20 / 80.10 |
-| Market Cap | $1.18B (Sweet Spot $2B-$80B: No) |
-| Price | 20.01 |
+| Net Score / Quant Composite | 51.83 / 75.92 |
+| Market Cap | $1.12B (Sweet Spot $2B-$80B: No) |
+| Price | 19.02 |
 | Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.841 / 0.249 |
+| Bull / Bear Edge | 0.737 / 0.249 |
 
 ## 45-DTE Options Surface
 
@@ -61,20 +61,20 @@ wiki_state_hash: 98d2ac5c29cb4f3fd0091f36cb3697cbd2f98fc801ab42d33c5e9dba0e3f61a
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-09 (days: -15, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2027-02-24 (days: 60, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
+## Stage 5: Live Signal Telemetry (2026-12-25)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 52.1% | 4.79 | 0.2346 | 6.81% | None | 0.308 |
+| -4.01 | 65.47% | 2.58 | 0.82 | 5.84% | None | 0.308 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $28.00 was 46% above PLAB's recorded price of $19.05 (3 analysts)
-- **[medium] `volume_drop_anomaly`:** PLAB shows unusual volume drop: 862.65K vs 2.18M average (0.4x normal), indicating decreased interest or consolidation phase
-- **[medium] `options_pc_ratio_extreme`:** PLAB put/call volume ratio reached the 96th percentile of its 1-year range (2.14): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $28.00 was 47% above PLAB's recorded price of $19.02 (3 analysts)
+- **[medium] `short_interest_spike`:** Short interest in PLAB rose 37% to 6.14M shares (10.8% of float, ~2.6 days to cover)
+- **[high] `volume_drop_anomaly`:** PLAB shows unusual volume drop: 373.59K vs 2.13M average (0.2x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

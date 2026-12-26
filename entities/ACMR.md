@@ -3,9 +3,9 @@ ticker: ACMR
 name: "ACM Research, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 9.26
-quant_composite_score: 54.63
-market_cap: 2700253606.0
+net_score: 22.81
+quant_composite_score: 61.4
+market_cap: 2379058017.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
@@ -14,15 +14,15 @@ liquidity_tier: "TIGHT"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 15.47
-s5_sv_pct: 37.27
-s5_dtc: 2.75
-s5_pc_vol: 0.248
-s5_em_5d_pct: 10.03
-s5_div: 0.109
+s5_action: "MONITOR"
+s5_d30: 9.54
+s5_sv_pct: 46.21
+s5_dtc: 3.09
+s5_pc_vol: 2.609
+s5_em_5d_pct: 10.38
+s5_div: 0.125
 s5_wc_mat: 0.0
-s5_updated: "2026-12-24"
+s5_updated: "2026-12-25"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
@@ -30,11 +30,8 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/tight
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 3c641234bd21756b3e95609f86e3eeb874cb291f232f91678d80e8aaa8f3a39b
+wiki_state_hash: f8e4314113cf811c618ca259e1b4e3bb92d878c83e6d166d4a0d6bbe8ff863c0
 ---
 
 # ACM Research, Inc. (ACMR)
@@ -45,12 +42,12 @@ wiki_state_hash: 3c641234bd21756b3e95609f86e3eeb874cb291f232f91678d80e8aaa8f3a39
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 9.26 / 54.63 |
-| Market Cap | $2.70B (Sweet Spot $2B-$80B: Yes) |
-| Price | 41.53 |
+| Net Score / Quant Composite | 22.81 / 61.40 |
+| Market Cap | $2.38B (Sweet Spot $2B-$80B: Yes) |
+| Price | 36.59 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.513 / 0.434 |
+| Bull / Bear Edge | 0.559 / 0.361 |
 
 ## 45-DTE Options Surface
 
@@ -69,17 +66,16 @@ wiki_state_hash: 3c641234bd21756b3e95609f86e3eeb874cb291f232f91678d80e8aaa8f3a39
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ACLS]], [[AEHR]], [[LRCX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 15.47 | 37.27% | 2.75 | 0.2482 | 10.03% | 0.1094 | 0.0 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[LRCX]]
+| 9.54 | 46.21% | 3.09 | 2.6094 | 10.38% | 0.125 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $93.10 was 150% above ACMR's recorded price of $37.18 (10 analysts)
-- **[medium] `short_interest_spike`:** Short interest in ACMR rose 27% to 3.74M shares (6.4% of float, ~2.8 days to cover)
-- **[medium] `mention_anomaly`:** ACMR experiencing significant mention volume spike: 13 mentions (2.3σ above its recent baseline)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $93.10 was 154% above ACMR's recorded price of $36.59 (10 analysts)
+- **[medium] `sentiment_price_divergence`:** ACMR sentiment reads bullish (0.50) while the share price fell 1.6% on Dec 24
+- **[high] `options_pc_ratio_extreme`:** ACMR put/call volume ratio reached the 99th percentile of its 1-year range (2.61): put activity is unusually heavy relative to this stock's own history.
 <!-- STAGE5_END -->

@@ -2,10 +2,10 @@
 ticker: SEDG
 name: "SolarEdge Technologies, Inc."
 pillar: ENERGY_MATERIALS
-tier: MIRAGE_SHORT
-net_score: -69.39
-quant_composite_score: 15.3
-market_cap: 1351591352.0
+tier: NEUTRAL
+net_score: -65.52
+quant_composite_score: 17.24
+market_cap: 1274198352.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
@@ -14,25 +14,22 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "CLEAN_SHORT"
-s5_d30: -36.68
-s5_sv_pct: 44.36
-s5_dtc: 3.15
-s5_pc_vol: 0.502
-s5_em_5d_pct: 10.03
-s5_div: 0.158
-s5_wc_mat: 0.722
-s5_updated: "2026-12-24"
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 28.79
+s5_dtc: 5.89
+s5_pc_vol: 0.839
+s5_em_5d_pct: 9.76
+s5_div: 0.067
+s5_wc_mat: null
+s5_updated: "2026-12-25"
 tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/small
-- tier/mirage_short
+- tier/neutral
 - gate/note_low_liq
-- action/clean_short
-- signal/filing_risk
-- signal/sympathy_lag
-wiki_state_hash: 45985cd6acb53670040699f21cf3d05c2c1c4ed10cb6862629f1a01128eaf2d6
+wiki_state_hash: eba03e274ed15d7c9da2bba6c888805d9e6dda6cbe0ce6bd3465bd7bd6ae8422
 ---
 
 # SolarEdge Technologies, Inc. (SEDG)
@@ -42,13 +39,13 @@ wiki_state_hash: 45985cd6acb53670040699f21cf3d05c2c1c4ed10cb6862629f1a01128eaf2d
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
-| Tier | MIRAGE_SHORT |
-| Net Score / Quant Composite | -69.39 / 15.30 |
-| Market Cap | $1.35B (Sweet Spot $2B-$80B: No) |
-| Price | 21.83 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -65.52 / 17.24 |
+| Market Cap | $1.27B (Sweet Spot $2B-$80B: No) |
+| Price | 20.58 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.071 / 0.798 |
+| Bull / Bear Edge | 0.095 / 0.762 |
 
 ## 45-DTE Options Surface
 
@@ -64,7 +61,7 @@ wiki_state_hash: 45985cd6acb53670040699f21cf3d05c2c1c4ed10cb6862629f1a01128eaf2d
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-17 (days: 55, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-17 (days: 53, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.15%)
 
 ## Adversarial Red Team
@@ -79,17 +76,16 @@ wiki_state_hash: 45985cd6acb53670040699f21cf3d05c2c1c4ed10cb6862629f1a01128eaf2d
 | Tribunal Summary | SolarEdge exhibits severe financial distress (AltmanZ 0.40) with $405M net loss. Material channel inventory issues ($50M write-down) and market exits confirm fragility. High customer concentration and lack of fortress cash/FCF eliminate bear trap risk, supporting the PUT thesis. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-24)
-- **Action:** `CLEAN_SHORT` | **Signal Hubs:** [[HUB_SIGNAL_CLEAN_SHORT]] | [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-25)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ENPH]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -36.68 | 44.36% | 3.15 | 0.5021 | 10.03% | 0.1581 | 0.722 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[ENPH]]
+| 0.0 | 28.79% | 5.89 | 0.8392 | 9.76% | 0.0669 | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $27.78 was 37% above SEDG's recorded price of $20.20 (18 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $27.78 was 34% above SEDG's recorded price of $20.58 (18 analysts)
 - **[medium] `price_sentiment_divergence`:** SEDG price down 3.3% with significantly lower volume (0 vs 2.51M average, 0.0x), weak move that may not be sustainable
 - **[medium] `price_sentiment_divergence`:** SEDG price down 3.2% with significantly lower volume (0 vs 2.39M average, 0.0x), weak move that may not be sustainable
 

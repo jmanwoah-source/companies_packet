@@ -5,7 +5,7 @@ pillar: AI_INFRA
 tier: NEUTRAL
 net_score: -74.36
 quant_composite_score: 12.82
-market_cap: 747711022.0
+market_cap: 744602037.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
@@ -22,7 +22,7 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/tight
-wiki_state_hash: 7559a9bb4a5e1155b64d55ccedba5bc4c88e87b86891c6e2d83953500ad25f3a
+wiki_state_hash: f2a721fbf2268cc3f3e8541be547a63dd0f872479fc8de385c662a50823bf7bc
 ---
 
 # C3.ai, Inc. (AI)
@@ -34,11 +34,11 @@ wiki_state_hash: 7559a9bb4a5e1155b64d55ccedba5bc4c88e87b86891c6e2d83953500ad25f3
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
 | Net Score / Quant Composite | -74.36 / 12.82 |
-| Market Cap | $747.7M (Sweet Spot $2B-$80B: No) |
-| Price | 4.81 |
+| Market Cap | $744.6M (Sweet Spot $2B-$80B: No) |
+| Price | 4.79 |
 | Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | TIGHT / UNKNOWN |
-| Bull / Bear Edge | 0.193 / 1.008 |
+| Bull / Bear Edge | 0.193 / 1.007 |
 
 ## 45-DTE Options Surface
 
@@ -54,7 +54,7 @@ wiki_state_hash: 7559a9bb4a5e1155b64d55ccedba5bc4c88e87b86891c6e2d83953500ad25f3
 ## Catalyst & Constituent ETFs
 
 - Earnings: None scheduled in window
-- Constituent ETFs: JEDI (1.69%)
+- Constituent ETFs: JEDI (1.59%)
 
 <!-- STAGE5_START -->
 ## Stage 5: Live Signal Telemetry
