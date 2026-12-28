@@ -3,14 +3,14 @@ ticker: BKSY
 name: "BlackSky Technology Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -61.02
-quant_composite_score: 19.49
+net_score: -59.23
+quant_composite_score: 20.39
 market_cap: 731610402.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "APPROVED"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -21,8 +21,9 @@ tags:
 - etf/shld
 - mcap/small
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: 1495ade73e6e9a641dbe5c9250565e9e4016c8292b50cb5d00e3b6139fae1e94
+- gate/approved
+- liquidity/thin_risk
+wiki_state_hash: e723df407ac835307ffd4ecc54c0d021379b295a3b8517f0a14443bd4bf7ec52
 ---
 
 # BlackSky Technology Inc. (BKSY)
@@ -33,28 +34,27 @@ wiki_state_hash: 1495ade73e6e9a641dbe5c9250565e9e4016c8292b50cb5d00e3b6139fae1e9
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -61.02 / 19.49 |
+| Net Score / Quant Composite | -59.23 / 20.39 |
 | Market Cap | $731.6M (Sweet Spot $2B-$80B: No) |
 | Price | 17.80 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.336 / 0.939 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.261 / 0.840 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8345 / 0.9331 / 0.894 |
-| Primary 0.45d Spread / OI / DTE | 22.22% / 363 / 57 |
-| 25d Skew Norm / 5d Delta | 0.0046 / -0.0570 |
-| 25d Call Wing (Spread / OI) | 100.00% / 10.0 |
-| 25d Put Wing (Spread / OI) | 40.00% / 150.0 |
-| Risk Note |  | convexity_gate: spread 22.2% |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.8648 / 0.9276 / 0.932 |
+| Primary 0.45d Spread / OI / DTE | 14.63% / 230 / 53 |
+| 25d Skew Norm / 5d Delta | -0.0683 / 0.0452 |
+| 25d Call Wing (Spread / OI) | 66.67% / 337.0 |
+| 25d Put Wing (Spread / OI) | 63.16% / 158.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-25 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (4.03%), SHLD (0.10%)
 
 <!-- STAGE5_START -->

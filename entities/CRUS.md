@@ -3,13 +3,13 @@ ticker: CRUS
 name: "Cirrus Logic, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 83.63
-quant_composite_score: 91.82
+net_score: 80.09
+quant_composite_score: 90.05
 market_cap: 5450426151.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+conv_flag: "NEUTRAL"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
@@ -22,7 +22,7 @@ s5_pc_vol: 4.917
 s5_em_5d_pct: 4.54
 s5_div: null
 s5_wc_mat: 0.745
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -32,7 +32,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/filing_risk
-wiki_state_hash: bd3d12e137f61d65200ee67237efcdf1c47ae80f85b9bb96b6ae745b48aa6823
+wiki_state_hash: 1ff199b638eb0bcde48d88cf7f5223f50ad2b1bae7bbf4034e395e5b11f40854
 ---
 
 # Cirrus Logic, Inc. (CRUS)
@@ -43,28 +43,28 @@ wiki_state_hash: bd3d12e137f61d65200ee67237efcdf1c47ae80f85b9bb96b6ae745b48aa682
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 83.63 / 91.82 |
+| Net Score / Quant Composite | 80.09 / 90.05 |
 | Market Cap | $5.45B (Sweet Spot $2B-$80B: Yes) |
 | Price | 109.31 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.028 / 0.000 |
+| Bull / Bear Edge | 0.936 / 0.000 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3615 / 0.4361 / 0.829 |
-| Primary 0.45d Spread / OI / DTE | 69.82% / 2 / 57 |
-| 25d Skew Norm / 5d Delta | 0.0465 / N/A |
-| 25d Call Wing (Spread / OI) | 149.30% / 0.0 |
-| 25d Put Wing (Spread / OI) | 85.15% / 2.0 |
-| Risk Note |  | convexity_gate: spread 69.8%; OI 2 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.3906 / 0.4296 / 0.909 |
+| Primary 0.45d Spread / OI / DTE | 86.36% / 2 / 53 |
+| 25d Skew Norm / 5d Delta | 0.0113 / 0.0187 |
+| 25d Call Wing (Spread / OI) | 106.09% / 0.0 |
+| 25d Put Wing (Spread / OI) | 88.00% / 2.0 |
+| Risk Note |  | convexity_gate: spread 86.4%; OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 38, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 36, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.59%), QTUM (1.15%)
 
 ## Adversarial Red Team
@@ -78,7 +78,7 @@ wiki_state_hash: bd3d12e137f61d65200ee67237efcdf1c47ae80f85b9bb96b6ae745b48aa682
 | Tribunal Summary | Bull trap risk: Management acknowledges 'severe' margin pressure and wafer cost headwinds from RF providers. Gross margins expected to decline from 51-53% peak. While backlog is strong, margin compression threatens EPS growth for 30-60 DTE call holders. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
+## Stage 5: Live Signal Telemetry (2026-12-28)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[SWKS]]
 

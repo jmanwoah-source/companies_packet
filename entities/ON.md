@@ -3,26 +3,26 @@ ticker: ON
 name: "ON Semiconductor Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -68.5
-quant_composite_score: 15.75
+net_score: -69.26
+quant_composite_score: 15.37
 market_cap: 26856736896.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "THIN_RISK"
-short_wing_warning: "OK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -10.65
+s5_d30: -22.65
 s5_sv_pct: 26.79
 s5_dtc: 3.33
 s5_pc_vol: 0.888
 s5_em_5d_pct: 7.01
-s5_div: 1.053
+s5_div: 0.989
 s5_wc_mat: 0.582
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -35,8 +35,7 @@ tags:
 - liquidity/thin_risk
 - signal/filing_risk
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 875e04bbadcc6d5c33893f6d9b8d797f8e1e19b90112da803e32bb00ee69d88f
+wiki_state_hash: 7fb737be329ed47560dc7d00ff76d8de7866e61715e5f1e12a94c8508e390d01
 ---
 
 # ON Semiconductor Corporation (ON)
@@ -47,27 +46,27 @@ wiki_state_hash: 875e04bbadcc6d5c33893f6d9b8d797f8e1e19b90112da803e32bb00ee69d88
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -68.50 / 15.75 |
+| Net Score / Quant Composite | -69.26 / 15.37 |
 | Market Cap | $26.86B (Sweet Spot $2B-$80B: Yes) |
 | Price | 68.99 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / OK |
-| Bull / Bear Edge | 0.264 / 0.977 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.259 / 0.984 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5616 / 0.7144 / 0.786 |
-| Primary 0.45d Spread / OI / DTE | 18.87% / 806 / 57 |
-| 25d Skew Norm / 5d Delta | 0.0926 / -0.1062 |
-| 25d Call Wing (Spread / OI) | 11.52% / 556.0 |
-| 25d Put Wing (Spread / OI) | 14.88% / 2286.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.5716 / 0.7144 / 0.800 |
+| Primary 0.45d Spread / OI / DTE | 12.88% / 382 / 53 |
+| 25d Skew Norm / 5d Delta | 0.1071 / 0.0327 |
+| 25d Call Wing (Spread / OI) | 37.50% / 556.0 |
+| 25d Put Wing (Spread / OI) | 29.71% / 2230.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.70%), QTUM (1.19%), SMH (0.69%)
 
 ## Adversarial Red Team
@@ -83,14 +82,13 @@ wiki_state_hash: 875e04bbadcc6d5c33893f6d9b8d797f8e1e19b90112da803e32bb00ee69d88
 | Tribunal Summary | A=65 B=52 C=95 fin=50 mc=24645600999 kill=50% HIGH_RISK |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-28)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ALGM]], [[MCHP]], [[MPWR]], [[SLAB]], [[TXN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -10.65 | 26.79% | 3.33 | 0.8881 | 7.01% | 1.0532 | 0.582 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[ADI]], [[MPWR]]
+| -22.65 | 26.79% | 3.33 | 0.8881 | 7.01% | 0.9894 | 0.582 |
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $93.48 was 35% above ON's recorded price of $68.99 (25 analysts)

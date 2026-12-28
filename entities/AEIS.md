@@ -3,8 +3,8 @@ ticker: AEIS
 name: "Advanced Energy Industries, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -6.86
-quant_composite_score: 46.57
+net_score: -19.31
+quant_composite_score: 40.34
 market_cap: 8855840351.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -11.81
+s5_d30: -21.34
 s5_sv_pct: 49.54
 s5_dtc: 3.28
 s5_pc_vol: 0.75
 s5_em_5d_pct: 7.97
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - liquidity/thin_risk
 - signal/skew_extreme
-wiki_state_hash: 1b1b91a67b08cb56ff2c6d8f076a7fd75c750180a9b3a581d865ef977ef1e31f
+wiki_state_hash: 7f091c86dffe8df6b732a42299aa13c4f750daa0d395bba2af877faf8369ce79
 ---
 
 # Advanced Energy Industries, Inc. (AEIS)
@@ -43,28 +43,28 @@ wiki_state_hash: 1b1b91a67b08cb56ff2c6d8f076a7fd75c750180a9b3a581d865ef977ef1e31
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -6.86 / 46.57 |
+| Net Score / Quant Composite | -19.31 / 40.34 |
 | Market Cap | $8.86B (Sweet Spot $2B-$80B: Yes) |
 | Price | 218.76 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.486 / 0.544 |
+| Bull / Bear Edge | 0.425 / 0.591 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.6383 / 0.5941 / 1.074 |
-| Primary 0.45d Spread / OI / DTE | 18.38% / 1 / 57 |
-| 25d Skew Norm / 5d Delta | 0.0465 / -0.0418 |
-| 25d Call Wing (Spread / OI) | 29.79% / 1.0 |
-| 25d Put Wing (Spread / OI) | 24.34% / 1.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6376 / 0.5956 / 1.071 |
+| Primary 0.45d Spread / OI / DTE | 15.82% / 1 / 53 |
+| 25d Skew Norm / 5d Delta | 0.1071 / 0.0395 |
+| 25d Call Wing (Spread / OI) | 37.40% / 1.0 |
+| 25d Put Wing (Spread / OI) | 23.46% / 1.0 |
 | Risk Note |  | convexity_gate: OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 46, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.04%)
 
 ## Adversarial Red Team
@@ -79,13 +79,13 @@ wiki_state_hash: 1b1b91a67b08cb56ff2c6d8f076a7fd75c750180a9b3a581d865ef977ef1e31
 | Tribunal Summary | The bear case relies on the opacity of the customer base, as the sliced 10-K contains no Item 8 notes on major customers or concentration, forcing a default assumption of low concentration that may mask hidden dependencies. While the engine signals show a robust financial fortress with an Altman Z of 4.88 and positive gross margin momentum (+38.83 bps QoQ), the lack of backlog or deferred revenue growth evidence (only +6.43% QoQ) in the text prevents confirming the S-curve ramp narrative. The 4.76% YoY share count growth is manageable and not flagged as a dilution kill, but without visible RPO |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
+## Stage 5: Live Signal Telemetry (2026-12-28)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MKSI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -11.81 | 49.54% | 3.28 | 0.75 | 7.97% | None | 0.0 |
+| -21.34 | 49.54% | 3.28 | 0.75 | 7.97% | None | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $361.92 was 65% above AEIS's recorded price of $218.76 (12 analysts)

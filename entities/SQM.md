@@ -3,8 +3,8 @@ ticker: SQM
 name: "Sociedad Química y Minera de Chile S.A."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 6.88
-quant_composite_score: 53.44
+net_score: 23.14
+quant_composite_score: 61.57
 market_cap: 13967689691.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 84362bd5456970838ee14e3e2faedcabb4ad9002745c7f22f51524c3dd206490
+wiki_state_hash: 29dee0376250b03813c4e6cc2b37a46b5bef167c4ac394af0e920c2a5ffabfa1
 ---
 
 # Sociedad Química y Minera de Chile S.A. (SQM)
@@ -33,28 +33,28 @@ wiki_state_hash: 84362bd5456970838ee14e3e2faedcabb4ad9002745c7f22f51524c3dd20649
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 6.88 / 53.44 |
+| Net Score / Quant Composite | 23.14 / 61.57 |
 | Market Cap | $13.97B (Sweet Spot $2B-$80B: Yes) |
 | Price | 48.90 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.391 / 0.332 |
+| Bull / Bear Edge | 0.451 / 0.251 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4909 / 0.2662 / 1.844 |
-| Primary 0.45d Spread / OI / DTE | 68.66% / 1 / 57 |
-| 25d Skew Norm / 5d Delta | 0.1839 / 0.5068 |
-| 25d Call Wing (Spread / OI) | 92.68% / 35.0 |
-| 25d Put Wing (Spread / OI) | 127.87% / 0.0 |
-| Risk Note |  | convexity_gate: spread 68.7%; OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4791 / 0.2606 / 1.839 |
+| Primary 0.45d Spread / OI / DTE | 120.00% / 1 / 53 |
+| 25d Skew Norm / 5d Delta | 0.1238 / -0.1087 |
+| 25d Call Wing (Spread / OI) | 146.15% / 1.0 |
+| 25d Put Wing (Spread / OI) | 177.53% / 0.0 |
+| Risk Note |  | convexity_gate: spread 120.0%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-26 (days: 60, tag: CLEAN_WINDOW)
 - Constituent ETFs: REMX (6.59%)
 
 <!-- STAGE5_START -->

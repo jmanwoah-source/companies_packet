@@ -3,8 +3,8 @@ ticker: RGTI
 name: "Rigetti Computing, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -45.4
-quant_composite_score: 27.3
+net_score: -49.59
+quant_composite_score: 25.21
 market_cap: 3695200740.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -5.53
+s5_d30: -3.15
 s5_sv_pct: 54.07
 s5_dtc: 2.86
 s5_pc_vol: 0.323
 s5_em_5d_pct: 11.55
-s5_div: 0.017
+s5_div: 0.19
 s5_wc_mat: 0.752
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -34,8 +34,7 @@ tags:
 - liquidity/normal
 - signal/filing_risk
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 4229e880f8ab4022ddac2203cd5a998640e4b61f1cd36d9f3be6803b8c06e1cb
+wiki_state_hash: 23c47dcf735d851a9c66c8855bc62243d063f3dbbff0396253c66ff29443f34e
 ---
 
 # Rigetti Computing, Inc. (RGTI)
@@ -46,23 +45,23 @@ wiki_state_hash: 4229e880f8ab4022ddac2203cd5a998640e4b61f1cd36d9f3be6803b8c06e1c
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -45.40 / 27.30 |
+| Net Score / Quant Composite | -49.59 / 25.21 |
 | Market Cap | $3.70B (Sweet Spot $2B-$80B: Yes) |
 | Price | 10.78 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.418 / 0.834 |
+| Bull / Bear Edge | 0.403 / 0.865 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8713 / 1.2459 / 0.699 |
-| Primary 0.45d Spread / OI / DTE | 10.53% / 2482 / 57 |
-| 25d Skew Norm / 5d Delta | -0.0140 / -0.2729 |
-| 25d Call Wing (Spread / OI) | 14.63% / 2892.0 |
-| 25d Put Wing (Spread / OI) | 13.11% / 2424.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8750 / 1.2444 / 0.703 |
+| Primary 0.45d Spread / OI / DTE | 11.61% / 2487 / 53 |
+| 25d Skew Norm / 5d Delta | 0.0025 / 0.1497 |
+| 25d Call Wing (Spread / OI) | 9.52% / 7050.0 |
+| 25d Put Wing (Spread / OI) | 11.43% / 2423.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -70,14 +69,13 @@ wiki_state_hash: 4229e880f8ab4022ddac2203cd5a998640e4b61f1cd36d9f3be6803b8c06e1c
 - Constituent ETFs: XSD (2.37%), QTUM (1.06%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-28)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[INFQ]], [[IONQ]], [[QBTS]], [[QNT]], [[QUBT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -5.53 | 54.07% | 2.86 | 0.3232 | 11.55% | 0.0168 | 0.752 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[INFQ]]
+| -3.15 | 54.07% | 2.86 | 0.3232 | 11.55% | 0.1902 | 0.752 |
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $18.45 was 71% above RGTI's recorded price of $10.78 (13 analysts)

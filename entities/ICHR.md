@@ -3,8 +3,8 @@ ticker: ICHR
 name: "Ichor Holdings, Ltd."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 52.3
-quant_composite_score: 76.15
+net_score: 64.48
+quant_composite_score: 82.24
 market_cap: 1064536579.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 94c8fdd909ba079046a78da4a20132f67d3a25ff7fe40c58092c3148b4d321b6
+wiki_state_hash: 4ea9a5013051ff99e8421345c2448e3f4d19fc02bf4608a5e4637abea6474c55
 ---
 
 # Ichor Holdings, Ltd. (ICHR)
@@ -31,28 +31,28 @@ wiki_state_hash: 94c8fdd909ba079046a78da4a20132f67d3a25ff7fe40c58092c3148b4d321b
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 52.30 / 76.15 |
+| Net Score / Quant Composite | 64.48 / 82.24 |
 | Market Cap | $1.06B (Sweet Spot $2B-$80B: No) |
 | Price | 28.33 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.656 / 0.163 |
+| Bull / Bear Edge | 0.805 / 0.154 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.8545 / 0.9487 / 0.901 |
-| Primary 0.45d Spread / OI / DTE | 29.13% / 14 / 57 |
-| 25d Skew Norm / 5d Delta | 0.0833 / -0.0450 |
-| 25d Call Wing (Spread / OI) | 54.55% / 78.0 |
-| 25d Put Wing (Spread / OI) | 27.27% / 127.0 |
-| Risk Note |  | convexity_gate: spread 29.1%; OI 14 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.8571 / 0.9437 / 0.908 |
+| Primary 0.45d Spread / OI / DTE | 171.72% / 14 / 53 |
+| 25d Skew Norm / 5d Delta | -0.0663 / -0.1034 |
+| 25d Call Wing (Spread / OI) | 188.57% / 78.0 |
+| 25d Put Wing (Spread / OI) | 121.95% / 128.0 |
+| Risk Note |  | convexity_gate: spread 171.7%; OI 14 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

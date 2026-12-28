@@ -3,14 +3,14 @@ ticker: AI
 name: "C3.ai, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -74.36
-quant_composite_score: 12.82
+net_score: -71.41
+quant_composite_score: 14.29
 market_cap: 744602037.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "TIGHT"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
@@ -20,9 +20,8 @@ tags:
 - etf/jedi
 - mcap/small
 - tier/neutral
-- gate/approved
-- liquidity/tight
-wiki_state_hash: f2a721fbf2268cc3f3e8541be547a63dd0f872479fc8de385c662a50823bf7bc
+- gate/note_low_liq
+wiki_state_hash: 7854d95b592913dff92dbe7f8b89df853c74cf59b20165260af7c1b50f41b521
 ---
 
 # C3.ai, Inc. (AI)
@@ -33,23 +32,24 @@ wiki_state_hash: f2a721fbf2268cc3f3e8541be547a63dd0f872479fc8de385c662a50823bf7b
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -74.36 / 12.82 |
+| Net Score / Quant Composite | -71.41 / 14.29 |
 | Market Cap | $744.6M (Sweet Spot $2B-$80B: No) |
 | Price | 4.79 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | TIGHT / UNKNOWN |
-| Bull / Bear Edge | 0.193 / 1.007 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.211 / 0.972 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6563 / 1.5926 / 0.412 |
-| Primary 0.45d Spread / OI / DTE | 4.76% / 989 / 57 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.6654 / 1.5835 / 0.420 |
+| Primary 0.45d Spread / OI / DTE | 23.38% / 1018 / 53 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 23.4% |
 
 ## Catalyst & Constituent ETFs
 

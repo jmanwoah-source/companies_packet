@@ -3,8 +3,8 @@ ticker: SMCI
 name: "Super Micro Computer, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -72.54
-quant_composite_score: 13.73
+net_score: -69.63
+quant_composite_score: 15.18
 market_cap: 18247413519.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -14,15 +14,15 @@ liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 20.92
+s5_action: "MONITOR"
+s5_d30: -17.33
 s5_sv_pct: 38.05
 s5_dtc: 2.76
 s5_pc_vol: 0.229
 s5_em_5d_pct: 9.35
-s5_div: 0.174
+s5_div: 0.088
 s5_wc_mat: 0.0
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/ai_infra
 - etf/dtcr
@@ -31,10 +31,8 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/tight
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 6b7423575c34c9bd1b6f5d370dd6c68d90604bcd0cc0c24744f33475a4d3feba
+wiki_state_hash: a3e26821f090dd77ab95c6d1ee13cde2688b305f97a287b8bb7a5f5f34834f5d
 ---
 
 # Super Micro Computer, Inc. (SMCI)
@@ -45,27 +43,27 @@ wiki_state_hash: 6b7423575c34c9bd1b6f5d370dd6c68d90604bcd0cc0c24744f33475a4d3feb
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -72.54 / 13.73 |
+| Net Score / Quant Composite | -69.63 / 15.18 |
 | Market Cap | $18.25B (Sweet Spot $2B-$80B: Yes) |
 | Price | 27.68 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.174 / 0.956 |
+| Bull / Bear Edge | 0.191 / 0.922 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.7771 / 0.7716 / 1.007 |
-| Primary 0.45d Spread / OI / DTE | 3.54% / 5643 / 57 |
-| 25d Skew Norm / 5d Delta | 0.0448 / -0.0685 |
-| 25d Call Wing (Spread / OI) | 5.71% / 2182.0 |
-| 25d Put Wing (Spread / OI) | 8.38% / 2389.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7942 / 0.7678 / 1.034 |
+| Primary 0.45d Spread / OI / DTE | 3.62% / 1987 / 53 |
+| 25d Skew Norm / 5d Delta | 0.0434 / -0.0367 |
+| 25d Call Wing (Spread / OI) | 8.51% / 3852.0 |
+| 25d Put Wing (Spread / OI) | 7.31% / 2443.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 38, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-02 (days: 36, tag: CLEAN_WINDOW)
 - Constituent ETFs: DTCR (2.31%)
 
 ## Adversarial Red Team
@@ -79,13 +77,13 @@ wiki_state_hash: 6b7423575c34c9bd1b6f5d370dd6c68d90604bcd0cc0c24744f33475a4d3feb
 | Tribunal Summary | Strong balance sheet (AltmanZ 3.47) and oversold technicals (MFI 29.3) pose significant bear-trap risk for a PUT. While customer concentration is a valid fragility, the financial fortress status and potential for a short-squeeze rebound make this a moderate-risk short setup. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-28)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[DELL]], [[HPE]], [[PENG]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 20.92 | 38.05% | 2.76 | 0.2288 | 9.35% | 0.174 | 0.0 |
+| -17.33 | 38.05% | 2.76 | 0.2288 | 9.35% | 0.0877 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $43.07 was 55% above SMCI's recorded price of $27.68 (15 analysts)

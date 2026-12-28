@@ -3,34 +3,35 @@ ticker: KRMN
 name: "Karman Holdings Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -36.34
-quant_composite_score: 31.83
+net_score: -27.26
+quant_composite_score: 36.37
 market_cap: 5034955263.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "NOTE_CONVEXITY"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.01
+s5_d30: 0.0
 s5_sv_pct: 73.77
 s5_dtc: 5.99
 s5_pc_vol: 0.509
 s5_em_5d_pct: 8.18
-s5_div: -0.095
+s5_div: -0.134
 s5_wc_mat: 0.0
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/defense
 - etf/shld
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: 920a3b98ef46cd1c3f97e052c4ddae2d9bf3c37d46fe55717df994af79ba3339
+- gate/note_convexity
+- liquidity/thin_risk
+wiki_state_hash: 6f39ffdc2adc3c7d34f86a381e3fdb9883cbd2f3c7f02f7662743b9719994ce7
 ---
 
 # Karman Holdings Inc. (KRMN)
@@ -41,24 +42,24 @@ wiki_state_hash: 920a3b98ef46cd1c3f97e052c4ddae2d9bf3c37d46fe55717df994af79ba333
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -36.34 / 31.83 |
+| Net Score / Quant Composite | -27.26 / 36.37 |
 | Market Cap | $5.03B (Sweet Spot $2B-$80B: Yes) |
 | Price | 37.99 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.329 / 0.653 |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.418 / 0.656 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.7875 / 0.7929 / 0.993 |
-| Primary 0.45d Spread / OI / DTE | 30.00% / 16 / 57 |
-| 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 35.29% / 18.0 |
-| 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 30.0%; OI 16 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.7500 / 0.7969 / 0.941 |
+| Primary 0.45d Spread / OI / DTE | 15.38% / 16 / 53 |
+| 25d Skew Norm / 5d Delta | 0.0261 / 0.0529 |
+| 25d Call Wing (Spread / OI) | 86.96% / 18.0 |
+| 25d Put Wing (Spread / OI) | 61.82% / 28.0 |
+| Risk Note |  | convexity_gate: OI 16 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -66,13 +67,13 @@ wiki_state_hash: 920a3b98ef46cd1c3f97e052c4ddae2d9bf3c37d46fe55717df994af79ba333
 - Constituent ETFs: SHLD (0.74%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
+## Stage 5: Live Signal Telemetry (2026-12-28)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[KTOS]], [[MRCY]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 73.77% | 5.99 | 0.5091 | 8.18% | -0.0951 | 0.0 |
+| 0.0 | 73.77% | 5.99 | 0.5091 | 8.18% | -0.1342 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $66.00 was 73% above KRMN's recorded price of $37.99 (13 analysts)

@@ -3,38 +3,35 @@ ticker: HII
 name: "Huntington Ingalls Industries, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 46.14
-quant_composite_score: 73.07
+net_score: 50.4
+quant_composite_score: 75.2
 market_cap: 12695844411.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 5.53
+s5_action: "MONITOR"
+s5_d30: -4.01
 s5_sv_pct: 76.97
 s5_dtc: 3.47
 s5_pc_vol: 0.273
 s5_em_5d_pct: 3.85
-s5_div: 0.185
+s5_div: 0.34
 s5_wc_mat: 0.0
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/defense
 - etf/shld
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
-- action/veto_squeeze
-- signal/squeeze_veto
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 6288f5501e9084242b8ab455b54fa2fe59c5073c10084fb7038aa4e7b771c2d9
+wiki_state_hash: 81e301a760941af5582391b289233800bd7d5183354a6644d16cfe140516d1cb
 ---
 
 # Huntington Ingalls Industries, Inc. (HII)
@@ -45,28 +42,28 @@ wiki_state_hash: 6288f5501e9084242b8ab455b54fa2fe59c5073c10084fb7038aa4e7b771c2d
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 46.14 / 73.07 |
+| Net Score / Quant Composite | 50.40 / 75.20 |
 | Market Cap | $12.70B (Sweet Spot $2B-$80B: Yes) |
 | Price | 322.18 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.533 / 0.109 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.577 / 0.105 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4045 / 0.2714 / 1.490 |
-| Primary 0.45d Spread / OI / DTE | 17.56% / 10 / 57 |
-| 25d Skew Norm / 5d Delta | 0.1201 / -0.0906 |
-| 25d Call Wing (Spread / OI) | 29.73% / 1.0 |
-| 25d Put Wing (Spread / OI) | 42.42% / 0.0 |
-| Risk Note |  | convexity_gate: OI 10 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.4304 / 0.2665 / 1.615 |
+| Primary 0.45d Spread / OI / DTE | 21.18% / 12 / 53 |
+| 25d Skew Norm / 5d Delta | 0.0125 / 0.0022 |
+| 25d Call Wing (Spread / OI) | 31.29% / 3.0 |
+| 25d Put Wing (Spread / OI) | 15.58% / 0.0 |
+| Risk Note |  | convexity_gate: spread 21.2%; OI 12 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 40, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 38, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (2.03%)
 
 ## Adversarial Red Team
@@ -81,18 +78,18 @@ wiki_state_hash: 6288f5501e9084242b8ab455b54fa2fe59c5073c10084fb7038aa4e7b771c2d
 | Tribunal Summary | Thesis holds. Defense prime with 100% gov revenue is standard. Key risk is political budget cuts, not operational. Q3 results beat, guidance raised, margins improving. AltmanZ 2.94 is safe. Thin short wing is a liquidity risk, not a fundamental kill. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-28)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[GD]], [[LMT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5.53 | 76.97% | 3.47 | 0.2734 | 3.85% | 0.1852 | 0.0 |
+| -4.01 | 76.97% | 3.47 | 0.2734 | 3.85% | 0.3403 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `options_skew_extreme`:** HII 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on HII surged to 38% of volume, well above its 20-day avg of 24%
 - **[medium] `options_skew_extreme`:** HII 25-delta skew steepened to the 97th percentile of its 1-year range: demand for downside protection is unusually strong.
-- **[medium] `volume_drop_anomaly`:** HII shows unusual volume drop: 172.93K vs 387.37K average (0.4x normal), indicating decreased interest or consolidation phase
 
 ### Active Narratives
 - Vanguard Discloses Multi-Billion Dollar Stake in Several Large-Cap Stocks *(sent=0.0)*

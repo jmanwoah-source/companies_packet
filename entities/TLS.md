@@ -3,8 +3,8 @@ ticker: TLS
 name: "Telos Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 6.67
-quant_composite_score: 53.33
+net_score: 9.24
+quant_composite_score: 54.62
 market_cap: 844526505.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -22,14 +22,14 @@ s5_pc_vol: 0.056
 s5_em_5d_pct: 11.48
 s5_div: 0.0
 s5_wc_mat: 0.0
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/defense
 - etf/jedi
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 21c90bec28ae15342bfa7b018729f6e5bcbbbd7095932f53225c30c58c93d108
+wiki_state_hash: d395ea64283ca40600262a4eb6fc72f1dd73877b5bb2e5517fedd18abf8da60c
 ---
 
 # Telos Corporation (TLS)
@@ -40,24 +40,24 @@ wiki_state_hash: 21c90bec28ae15342bfa7b018729f6e5bcbbbd7095932f53225c30c58c93d10
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 6.67 / 53.33 |
+| Net Score / Quant Composite | 9.24 / 54.62 |
 | Market Cap | $844.5M (Sweet Spot $2B-$80B: No) |
 | Price | 11.48 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.383 / 0.327 |
+| Bull / Bear Edge | 0.394 / 0.315 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.8500 / 0.6004 / 1.416 |
-| Primary 0.45d Spread / OI / DTE | 63.83% / 99 / 57 |
-| 25d Skew Norm / 5d Delta | -0.0636 / N/A |
-| 25d Call Wing (Spread / OI) | 31.58% / 47.0 |
-| 25d Put Wing (Spread / OI) | 120.00% / 34.0 |
-| Risk Note |  | convexity_gate: spread 63.8%; OI 99 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7672 / 0.6076 / 1.263 |
+| Primary 0.45d Spread / OI / DTE | 50.98% / 99 / 53 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 56.00% / 84.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 51.0%; OI 99 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -65,7 +65,7 @@ wiki_state_hash: 21c90bec28ae15342bfa7b018729f6e5bcbbbd7095932f53225c30c58c93d10
 - Constituent ETFs: JEDI (1.95%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
+## Stage 5: Live Signal Telemetry (2026-12-28)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CACI]]
 

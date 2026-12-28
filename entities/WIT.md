@@ -3,26 +3,26 @@ ticker: WIT
 name: "Wipro Limited"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 28.81
-quant_composite_score: 64.4
+net_score: 36.18
+quant_composite_score: 68.09
 market_cap: 20283523450.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -42.92
+s5_d30: -9.54
 s5_sv_pct: 47.52
 s5_dtc: 12.99
 s5_pc_vol: 3.333
 s5_em_5d_pct: 26.8
-s5_div: 0.286
+s5_div: 0.25
 s5_wc_mat: null
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: af6f725113f00c98e880e981c83b4f92c138f7672a3dd7f7456295ba6ecdd2fb
+wiki_state_hash: 98e862ffab54b80bdc954cf541aa2da5727470c72f173c0a20427abfab26d26a
 ---
 
 # Wipro Limited (WIT)
@@ -41,12 +41,12 @@ wiki_state_hash: af6f725113f00c98e880e981c83b4f92c138f7672a3dd7f7456295ba6ecdd2f
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 28.81 / 64.40 |
+| Net Score / Quant Composite | 36.18 / 68.09 |
 | Market Cap | $20.28B (Sweet Spot $2B-$80B: Yes) |
 | Price | 2.05 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.615 / 0.363 |
+| Bull / Bear Edge | 0.672 / 0.350 |
 
 ## 45-DTE Options Surface
 
@@ -62,17 +62,17 @@ wiki_state_hash: af6f725113f00c98e880e981c83b4f92c138f7672a3dd7f7456295ba6ecdd2f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-15 (days: 20, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-15 (days: 18, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: QTUM (1.01%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
+## Stage 5: Live Signal Telemetry (2026-12-28)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -42.92 | 47.52% | 12.99 | 3.3333 | 26.8% | 0.2859 | None |
+| -9.54 | 47.52% | 12.99 | 3.3333 | 26.8% | 0.25 | None |
 
 ### PRO Anomalies
 - **[medium] `volume_drop_anomaly`:** WIT shows unusual volume drop: 2.52M vs 7.08M average (0.4x normal), indicating decreased interest or consolidation phase

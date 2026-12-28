@@ -3,38 +3,36 @@ ticker: QBTS
 name: "D-Wave Quantum Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 45.87
-quant_composite_score: 72.94
+net_score: 53.51
+quant_composite_score: 76.75
 market_cap: 3459821714.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
-short_wing_warning: "OK"
+liquidity_tier: null
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -1.87
+s5_d30: 4.19
 s5_sv_pct: 51.77
 s5_dtc: 4.03
 s5_pc_vol: 0.298
 s5_em_5d_pct: 11.68
-s5_div: 0.003
+s5_div: -0.038
 s5_wc_mat: 0.886
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/ai_infra
 - etf/qtum
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/tight
+- gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: 0f20c9431b88e53fe02e2c5b3d3873dbb204373d4cd0b7a5160b1d12f82ca6a4
+wiki_state_hash: 803622a030be6815a2389242b67c81cc495f92f1f64337f3214403a4214f4db3
 ---
 
 # D-Wave Quantum Inc. (QBTS)
@@ -45,27 +43,28 @@ wiki_state_hash: 0f20c9431b88e53fe02e2c5b3d3873dbb204373d4cd0b7a5160b1d12f82ca6a
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 45.87 / 72.94 |
+| Net Score / Quant Composite | 53.51 / 76.75 |
 | Market Cap | $3.46B (Sweet Spot $2B-$80B: Yes) |
 | Price | 9.18 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.788 / 0.366 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.861 / 0.353 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8592 / 1.1061 / 0.777 |
-| Primary 0.45d Spread / OI / DTE | 6.38% / 287 / 57 |
-| 25d Skew Norm / 5d Delta | 0.0214 / -0.0962 |
-| 25d Call Wing (Spread / OI) | 10.53% / 554.0 |
-| 25d Put Wing (Spread / OI) | 15.83% / 242.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.9593 / 1.1033 / 0.870 |
+| Primary 0.45d Spread / OI / DTE | 40.96% / 290 / 53 |
+| 25d Skew Norm / 5d Delta | -0.1234 / -0.0339 |
+| 25d Call Wing (Spread / OI) | 74.16% / 566.0 |
+| 25d Put Wing (Spread / OI) | 28.57% / 144.0 |
+| Risk Note |  | convexity_gate: spread 41.0% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-25 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.02%)
 
 ## Adversarial Red Team
@@ -79,14 +78,13 @@ wiki_state_hash: 0f20c9431b88e53fe02e2c5b3d3873dbb204373d4cd0b7a5160b1d12f82ca6a
 | Tribunal Summary | Strong bookings growth and fortress balance sheet support thesis. However, thin short wing in low-liquidity options creates execution risk. Weak Piotroski score (2/9) highlights fundamental fragility despite recent revenue acceleration. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-28)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[INFQ]], [[IONQ]], [[QNT]], [[QUBT]], [[RGTI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -1.87 | 51.77% | 4.03 | 0.2982 | 11.68% | 0.0033 | 0.886 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[INFQ]]
+| 4.19 | 51.77% | 4.03 | 0.2982 | 11.68% | -0.0384 | 0.886 |
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $23.13 was 151% above QBTS's recorded price of $9.18 (17 analysts)

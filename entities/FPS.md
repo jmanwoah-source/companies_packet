@@ -3,8 +3,8 @@ ticker: FPS
 name: "Forgent Power Solutions, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 32.95
-quant_composite_score: 66.47
+net_score: 35.86
+quant_composite_score: 67.93
 market_cap: 6506292270.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 7.42
+s5_d30: 8.03
 s5_sv_pct: 16.66
 s5_dtc: 2.14
 s5_pc_vol: 0.521
 s5_em_5d_pct: 10.24
-s5_div: 0.274
+s5_div: 0.499
 s5_wc_mat: 0.0
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -31,8 +31,7 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/normal
-- signal/retail_crowded
-wiki_state_hash: cf197204f0c81e4d3f36abf42971916bed922a89d4875dabb700d0d938443698
+wiki_state_hash: b853e1a41940d504654d1508cee42b468d0ca45117227f1251d456a7193cf55f
 ---
 
 # Forgent Power Solutions, Inc. (FPS)
@@ -43,27 +42,27 @@ wiki_state_hash: cf197204f0c81e4d3f36abf42971916bed922a89d4875dabb700d0d93844369
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 32.95 / 66.47 |
+| Net Score / Quant Composite | 35.86 / 67.93 |
 | Market Cap | $6.51B (Sweet Spot $2B-$80B: Yes) |
 | Price | 23.70 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.708 / 0.417 |
+| Bull / Bear Edge | 0.731 / 0.412 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8022 / 0.8968 / 0.894 |
-| Primary 0.45d Spread / OI / DTE | 9.90% / 2961 / 57 |
-| 25d Skew Norm / 5d Delta | 0.0620 / -0.0837 |
-| 25d Call Wing (Spread / OI) | 17.39% / 2173.0 |
-| 25d Put Wing (Spread / OI) | 32.73% / 954.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8013 / 0.9026 / 0.888 |
+| Primary 0.45d Spread / OI / DTE | 10.31% / 2956 / 53 |
+| 25d Skew Norm / 5d Delta | 0.1093 / -0.1538 |
+| 25d Call Wing (Spread / OI) | 20.00% / 2185.0 |
+| 25d Put Wing (Spread / OI) | 26.42% / 954.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-15 (days: 51, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-15 (days: 49, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.65%)
 
 ## Adversarial Red Team
@@ -77,13 +76,13 @@ wiki_state_hash: cf197204f0c81e4d3f36abf42971916bed922a89d4875dabb700d0d93844369
 | Tribunal Summary | The long thesis relies on a narrative of AI-driven demand, but the financial signals reveal a company in distress. A 31.88% year-over-year increase in share count is a massive dilution event that erodes equity value, while the -100% quarter-over-quarter change in deferred revenue suggests a complete collapse in future revenue visibility or a significant accounting restatement. Although backlog grew 256%, the lack of evidence for inventory management combined with the extreme dilution and revenue recognition red flags creates a high probability of structural failure. The 'fortress' financial me |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
+## Stage 5: Live Signal Telemetry (2026-12-28)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[HUBB]], [[NVT]], [[VRT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 7.42 | 16.66% | 2.14 | 0.521 | 10.24% | 0.2738 | 0.0 |
+| 8.03 | 16.66% | 2.14 | 0.521 | 10.24% | 0.4989 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $38.00 was 60% above FPS's recorded price of $23.70 (13 analysts)

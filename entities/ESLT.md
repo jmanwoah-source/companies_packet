@@ -3,14 +3,14 @@ ticker: ESLT
 name: "Elbit Systems Ltd."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -6.95
-quant_composite_score: 46.53
+net_score: -1.36
+quant_composite_score: 49.32
 market_cap: 39105056160.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -22,16 +22,15 @@ s5_pc_vol: 0.2
 s5_em_5d_pct: 4.26
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/defense
 - etf/jedi
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
-wiki_state_hash: 805b78882910042a87bea121789f57f0c02b89a3b8dc15328d00fb3c25c4a878
+- gate/note_low_liq
+wiki_state_hash: 682deb4d8dfee43b52fd931f4da5f8c744c7fb0c0f142e43fbff611f68ac6db8
 ---
 
 # Elbit Systems Ltd. (ESLT)
@@ -42,24 +41,24 @@ wiki_state_hash: 805b78882910042a87bea121789f57f0c02b89a3b8dc15328d00fb3c25c4a87
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -6.95 / 46.53 |
+| Net Score / Quant Composite | -1.36 / 49.32 |
 | Market Cap | $39.11B (Sweet Spot $2B-$80B: Yes) |
 | Price | 833.98 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.354 / 0.414 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.387 / 0.399 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.3277 / 0.2330 / 1.406 |
-| Primary 0.45d Spread / OI / DTE | 13.41% / 0 / 57 |
-| 25d Skew Norm / 5d Delta | 0.0311 / -0.0809 |
-| 25d Call Wing (Spread / OI) | 37.94% / 30.0 |
-| 25d Put Wing (Spread / OI) | 35.99% / 2.0 |
-| Risk Note |  | convexity_gate: OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.3221 / 0.2466 / 1.306 |
+| Primary 0.45d Spread / OI / DTE | 25.82% / 0 / 53 |
+| 25d Skew Norm / 5d Delta | 0.0469 / -0.0422 |
+| 25d Call Wing (Spread / OI) | 66.67% / 30.0 |
+| 25d Put Wing (Spread / OI) | 52.15% / 2.0 |
+| Risk Note |  | convexity_gate: spread 25.8%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -67,7 +66,7 @@ wiki_state_hash: 805b78882910042a87bea121789f57f0c02b89a3b8dc15328d00fb3c25c4a87
 - Constituent ETFs: JEDI (0.79%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
+## Stage 5: Live Signal Telemetry (2026-12-28)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 

@@ -3,13 +3,13 @@ ticker: AADX
 name: "Applied Aerospace & Defense, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -41.12
-quant_composite_score: 29.44
+net_score: -35.84
+quant_composite_score: 32.08
 market_cap: 1477412449.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 0cf5d18ecb44e00b20decacb64aee08dc0f2d09f8f32b502c3abbf5c89bcbdfb
+wiki_state_hash: 02d5ca6d30ebf78baa2d7d2943df53773cf0d226ef1b53e5243316c709a33b08
 ---
 
 # Applied Aerospace & Defense, Inc. (AADX)
@@ -32,12 +32,12 @@ wiki_state_hash: 0cf5d18ecb44e00b20decacb64aee08dc0f2d09f8f32b502c3abbf5c89bcbdf
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -41.12 / 29.44 |
+| Net Score / Quant Composite | -35.84 / 32.08 |
 | Market Cap | $1.48B (Sweet Spot $2B-$80B: No) |
 | Price | 8.57 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.309 / 0.680 |
+| Bull / Bear Edge | 0.338 / 0.656 |
 
 ## 45-DTE Options Surface
 

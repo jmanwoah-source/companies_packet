@@ -3,26 +3,26 @@ ticker: LSCC
 name: "Lattice Semiconductor Corporation"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -12.55
-quant_composite_score: 43.73
+net_score: -5.43
+quant_composite_score: 47.29
 market_cap: 26368643111.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.01
+s5_d30: 0.0
 s5_sv_pct: 41.58
 s5_dtc: 2.03
 s5_pc_vol: 1.113
 s5_em_5d_pct: 9.28
-s5_div: 0.172
+s5_div: 0.171
 s5_wc_mat: 0.87
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -31,9 +31,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/normal
+- liquidity/thin_risk
 - signal/filing_risk
-wiki_state_hash: b3c07319ba0821a6df9c9991c4bcf482ae5215cd14882caff8daed5d858ac83f
+wiki_state_hash: 7a8f56816576e19883df45b950cb87f3d2de45424d31543dbc1219ddfd051b77
 ---
 
 # Lattice Semiconductor Corporation (LSCC)
@@ -44,27 +44,27 @@ wiki_state_hash: b3c07319ba0821a6df9c9991c4bcf482ae5215cd14882caff8daed5d858ac83
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -12.55 / 43.73 |
+| Net Score / Quant Composite | -5.43 / 47.29 |
 | Market Cap | $26.37B (Sweet Spot $2B-$80B: Yes) |
 | Price | 185.40 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.446 / 0.553 |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.487 / 0.534 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.7805 / 0.8028 / 0.972 |
-| Primary 0.45d Spread / OI / DTE | 9.80% / 657 / 57 |
-| 25d Skew Norm / 5d Delta | 0.0606 / 0.0883 |
-| 25d Call Wing (Spread / OI) | 19.72% / 396.0 |
-| 25d Put Wing (Spread / OI) | 14.01% / 129.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7691 / 0.7841 / 0.981 |
+| Primary 0.45d Spread / OI / DTE | 15.83% / 677 / 53 |
+| 25d Skew Norm / 5d Delta | 0.0512 / 0.0275 |
+| 25d Call Wing (Spread / OI) | 50.38% / 24.0 |
+| 25d Put Wing (Spread / OI) | 29.17% / 45.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (3.31%), QTUM (1.48%)
 
 ## Adversarial Red Team
@@ -80,13 +80,13 @@ wiki_state_hash: b3c07319ba0821a6df9c9991c4bcf482ae5215cd14882caff8daed5d858ac83
 | Tribunal Summary | A=65 B=58 C=55 fin=60 mc=14915990600 kill=20% MODERATE_BULL |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
+## Stage 5: Live Signal Telemetry (2026-12-28)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[MCHP]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 41.58% | 2.03 | 1.1129 | 9.28% | 0.1716 | 0.87 |
+| 0.0 | 41.58% | 2.03 | 1.1129 | 9.28% | 0.1712 | 0.87 |
 
 ### PRO Anomalies
 - **[medium] `short_interest_spike`:** Short interest in LSCC rose 47% to 11.59M shares (8.5% of float, ~2.0 days to cover)

@@ -3,26 +3,26 @@ ticker: QCOM
 name: "QUALCOMM Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -76.46
-quant_composite_score: 11.77
+net_score: -64.95
+quant_composite_score: 17.53
 market_cap: 176400200000.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
-liquidity_tier: "NORMAL"
+structure_hint: "DEBIT_SPREAD_45D"
+liquidity_tier: "THIN_RISK"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -6.95
+s5_d30: -10.8
 s5_sv_pct: 33.58
 s5_dtc: 4.62
 s5_pc_vol: 0.173
 s5_em_5d_pct: 5.91
-s5_div: 0.113
+s5_div: 0.061
 s5_wc_mat: 0.706
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -32,11 +32,10 @@ tags:
 - mcap/mega_corridor
 - tier/neutral
 - gate/approved
-- liquidity/normal
+- liquidity/thin_risk
 - signal/filing_risk
 - signal/skew_extreme
-- signal/sympathy_lag
-wiki_state_hash: afd57e8447ba2aa12c05db45fccdd40a74fe5a71ed993967166d0be34c8bd1c8
+wiki_state_hash: 085d0de441d7b57360c2ad25723266dd5bceccf3feaf4d6a906a3483c67b828f
 ---
 
 # QUALCOMM Incorporated (QCOM)
@@ -47,27 +46,27 @@ wiki_state_hash: afd57e8447ba2aa12c05db45fccdd40a74fe5a71ed993967166d0be34c8bd1c
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -76.46 / 11.77 |
+| Net Score / Quant Composite | -64.95 / 17.53 |
 | Market Cap | $176.40B (Sweet Spot $2B-$80B: No) |
 | Price | 164.86 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.207 / 1.063 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / OK |
+| Bull / Bear Edge | 0.284 / 0.942 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4968 / 0.6214 / 0.799 |
-| Primary 0.45d Spread / OI / DTE | 11.44% / 1096 / 57 |
-| 25d Skew Norm / 5d Delta | 0.0602 / 0.0272 |
-| 25d Call Wing (Spread / OI) | 17.02% / 2434.0 |
-| 25d Put Wing (Spread / OI) | 13.33% / 1127.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.4961 / 0.6161 / 0.805 |
+| Primary 0.45d Spread / OI / DTE | 17.81% / 1082 / 53 |
+| 25d Skew Norm / 5d Delta | 0.0230 / 0.0002 |
+| 25d Call Wing (Spread / OI) | 15.56% / 2441.0 |
+| 25d Put Wing (Spread / OI) | 12.24% / 2246.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 39, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 37, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (4.42%), XSD (2.56%), ROBO (1.28%), QTUM (1.14%)
 
 ## Adversarial Red Team
@@ -81,19 +80,18 @@ wiki_state_hash: afd57e8447ba2aa12c05db45fccdd40a74fe5a71ed993967166d0be34c8bd1c
 | Tribunal Summary | QCOM is a high-quality tech giant with massive cash reserves and low AltmanZ distress risk. The PUT thesis relies on fundamental deterioration, but the balance sheet is a fortress. Customer concentration in premium smartphones provides a stable revenue floor. High probability of a bounce or range-bound action rather than a crash. The 'distress' metrics are absent; instead, we see a 'fortress' prof |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-28)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[NXPI]], [[TXN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -6.95 | 33.58% | 4.62 | 0.1735 | 5.91% | 0.1128 | 0.706 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[NXPI]]
+| -10.8 | 33.58% | 4.62 | 0.1735 | 5.91% | 0.0612 | 0.706 |
 
 ### PRO Anomalies
 - **[medium] `options_pc_ratio_extreme`:** QCOM put/call volume ratio fell to the 1st percentile of its 1-year range (0.17): call activity is unusually dominant relative to this stock's own history.
-- **[medium] `volume_drop_anomaly`:** QCOM shows unusual volume drop: 3.43M vs 10.08M average (0.3x normal), indicating decreased interest or consolidation phase
-- **[medium] `price_sentiment_divergence`:** QCOM price down 2.0% with significantly lower volume (0 vs 10.62M average, 0.0x), weak move that may not be sustainable
+- **[high] `company_kpi_trend`:** QCOM: Free Cash Flow down 49.2% year over year, Q4 FY2025 to Q4 FY2026 (unfavorable)
+- **[medium] `options_pc_ratio_extreme`:** QCOM put/call volume ratio fell to the 1st percentile of its 1-year range (0.17): call activity is unusually dominant relative to this stock's own history.
 
 ### SEC Item 1A Risk Diff (10-K 2026-11-04, mat=0.706)
 - [MODIFIED] RISKS RELATED TO REVENUE AND CUSTOMER CONCENTRATION

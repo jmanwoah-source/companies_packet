@@ -3,26 +3,26 @@ ticker: FSLR
 name: "First Solar, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -45.41
-quant_composite_score: 27.3
+net_score: -34.48
+quant_composite_score: 32.76
 market_cap: 16098504180.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
-short_wing_warning: "OK"
+liquidity_tier: "TIGHT"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -6.15
+s5_d30: 10.44
 s5_sv_pct: 44.24
 s5_dtc: 5.38
 s5_pc_vol: 0.279
 s5_em_5d_pct: 6.53
-s5_div: 0.172
+s5_div: 0.15
 s5_wc_mat: 0.337
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,9 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/normal
+- liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: f61af0898960c4d1af636bbdd88926b75807e8be5941b1930e777936d4cfa880
+wiki_state_hash: 92188da4581dcb75e75a0192c9cbf8582a0ddb0fc1f8341e52afacdb9ded714b
 ---
 
 # First Solar, Inc. (FSLR)
@@ -43,37 +43,37 @@ wiki_state_hash: f61af0898960c4d1af636bbdd88926b75807e8be5941b1930e777936d4cfa88
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -45.41 / 27.30 |
+| Net Score / Quant Composite | -34.48 / 32.76 |
 | Market Cap | $16.10B (Sweet Spot $2B-$80B: Yes) |
 | Price | 149.78 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.193 / 0.609 |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.227 / 0.532 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4860 / 0.4030 / 1.206 |
-| Primary 0.45d Spread / OI / DTE | 10.97% / 196 / 57 |
-| 25d Skew Norm / 5d Delta | 0.1010 / 0.0231 |
-| 25d Call Wing (Spread / OI) | 15.38% / 1834.0 |
-| 25d Put Wing (Spread / OI) | 10.13% / 317.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.4998 / 0.4038 / 1.238 |
+| Primary 0.45d Spread / OI / DTE | 5.74% / 227 / 53 |
+| 25d Skew Norm / 5d Delta | 0.0828 / -0.0060 |
+| 25d Call Wing (Spread / OI) | 24.82% / 1913.0 |
+| 25d Put Wing (Spread / OI) | 36.00% / 106.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-23 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-23 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.58%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
+## Stage 5: Live Signal Telemetry (2026-12-28)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -6.15 | 44.24% | 5.38 | 0.2794 | 6.53% | 0.1724 | 0.337 |
+| 10.44 | 44.24% | 5.38 | 0.2794 | 6.53% | 0.1502 | 0.337 |
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $239.57 was 59% above FSLR's recorded price of $149.78 (30 analysts)

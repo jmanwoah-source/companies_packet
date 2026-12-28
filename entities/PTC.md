@@ -3,26 +3,26 @@ ticker: PTC
 name: "PTC Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -18.13
-quant_composite_score: 40.93
+net_score: -11.57
+quant_composite_score: 44.21
 market_cap: 21471518601.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 1.22
+s5_d30: 0.0
 s5_sv_pct: 26.25
 s5_dtc: 2.88
 s5_pc_vol: null
 s5_em_5d_pct: 0.96
-s5_div: -0.104
+s5_div: -0.134
 s5_wc_mat: 0.741
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/ai_infra
 - etf/robo
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 7ff524c6ef42fe02dd77265c4182068364a2a9ca03831f27da88aca63e85f596
+wiki_state_hash: 13caf5be09576f421926754689cfbcb3e9e83f4489fe2dded6690383fbc646ff
 ---
 
 # PTC Inc. (PTC)
@@ -43,12 +43,12 @@ wiki_state_hash: 7ff524c6ef42fe02dd77265c4182068364a2a9ca03831f27da88aca63e85f59
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -18.13 / 40.93 |
+| Net Score / Quant Composite | -11.57 / 44.21 |
 | Market Cap | $21.47B (Sweet Spot $2B-$80B: Yes) |
 | Price | 196.94 |
-| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.402 / 0.557 |
+| Bull / Bear Edge | 0.439 / 0.538 |
 
 ## 45-DTE Options Surface
 
@@ -64,17 +64,17 @@ wiki_state_hash: 7ff524c6ef42fe02dd77265c4182068364a2a9ca03831f27da88aca63e85f59
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 39, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 37, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.24%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
+## Stage 5: Live Signal Telemetry (2026-12-28)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ADSK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 1.22 | 26.25% | 2.88 | None | 0.96% | -0.1045 | 0.741 |
+| 0.0 | 26.25% | 2.88 | None | 0.96% | -0.1341 | 0.741 |
 
 ### PRO Anomalies
 - **[high] `volume_drop_anomaly`:** PTC shows unusual volume drop: 286.12K vs 1.34M average (0.2x normal), indicating decreased interest or consolidation phase

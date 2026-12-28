@@ -3,26 +3,26 @@ ticker: AMAT
 name: "Applied Materials, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 65.12
-quant_composite_score: 82.56
+net_score: 78.39
+quant_composite_score: 89.19
 market_cap: 234186322560.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "NORMAL"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 13.86
+s5_action: "MONITOR"
+s5_d30: -12.81
 s5_sv_pct: 26.03
 s5_dtc: 3.64
 s5_pc_vol: 1.103
 s5_em_5d_pct: 7.56
-s5_div: 0.127
+s5_div: 0.089
 s5_wc_mat: 0.707
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -31,11 +31,9 @@ tags:
 - tier/neutral
 - gate/approved
 - liquidity/normal
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: ecca51cc3487e6c2615272560c6aefcbf324d173d66be6ce55fa9936ff848dbe
+wiki_state_hash: 7c2ae04b1ac55e54eb69824cfbe82c4205b0a33ace8e4d24f71e63f5a7c4c0f1
 ---
 
 # Applied Materials, Inc. (AMAT)
@@ -46,27 +44,27 @@ wiki_state_hash: ecca51cc3487e6c2615272560c6aefcbf324d173d66be6ce55fa9936ff848db
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 65.12 / 82.56 |
+| Net Score / Quant Composite | 78.39 / 89.19 |
 | Market Cap | $234.19B (Sweet Spot $2B-$80B: No) |
 | Price | 297.52 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | NORMAL / OK |
-| Bull / Bear Edge | 0.785 / 0.125 |
+| Bull / Bear Edge | 1.015 / 0.118 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5998 / 0.7227 / 0.830 |
-| Primary 0.45d Spread / OI / DTE | 8.56% / 802 / 57 |
-| 25d Skew Norm / 5d Delta | 0.0885 / -0.0184 |
-| 25d Call Wing (Spread / OI) | 12.03% / 1069.0 |
-| 25d Put Wing (Spread / OI) | 9.41% / 531.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6235 / 0.7116 / 0.876 |
+| Primary 0.45d Spread / OI / DTE | 10.36% / 807 / 53 |
+| 25d Skew Norm / 5d Delta | 0.0289 / -0.0347 |
+| 25d Call Wing (Spread / OI) | 13.89% / 1069.0 |
+| 25d Put Wing (Spread / OI) | 11.05% / 3035.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 47, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 45, tag: CLEAN_WINDOW)
 - Constituent ETFs: SMH (4.01%), QTUM (1.02%)
 
 ## Adversarial Red Team
@@ -80,13 +78,13 @@ wiki_state_hash: ecca51cc3487e6c2615272560c6aefcbf324d173d66be6ce55fa9936ff848db
 | Tribunal Summary | Thin short wing and low liquidity (IV 63%) pose execution risk, but fundamentals are pristine. Bearish sentiment anomaly (-5.7% move) contradicts strong guidance. No bull traps found. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-28)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ACLS]], [[KLAC]], [[LRCX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 13.86 | 26.03% | 3.64 | 1.1027 | 7.56% | 0.1273 | 0.707 |
+| -12.81 | 26.03% | 3.64 | 1.1027 | 7.56% | 0.0893 | 0.707 |
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $539.69 was 81% above AMAT's recorded price of $297.52 (35 analysts)

@@ -3,13 +3,13 @@ ticker: FEIM
 name: "Frequency Electronics, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 70.22
-quant_composite_score: 85.11
+net_score: 75.36
+quant_composite_score: 87.68
 market_cap: 1091268534.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 522f70bc364e88a1f129933b3f853c60a4ac95897751f91844da35e340fe610e
+wiki_state_hash: e110c0c82ec904e92a4554c7f65ad7da4e3b74230b6ea57f12dbb0815de5dea1
 ---
 
 # Frequency Electronics, Inc. (FEIM)
@@ -32,28 +32,28 @@ wiki_state_hash: 522f70bc364e88a1f129933b3f853c60a4ac95897751f91844da35e340fe610
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 70.22 / 85.11 |
+| Net Score / Quant Composite | 75.36 / 87.68 |
 | Market Cap | $1.09B (Sweet Spot $2B-$80B: No) |
 | Price | 96.79 |
-| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.929 / 0.188 |
+| Bull / Bear Edge | 1.015 / 0.181 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6977 / 1.0192 / 0.685 |
-| Primary 0.45d Spread / OI / DTE | 33.77% / 55 / 57 |
-| 25d Skew Norm / 5d Delta | -0.1025 / -0.1625 |
-| 25d Call Wing (Spread / OI) | 71.60% / 6.0 |
-| 25d Put Wing (Spread / OI) | 72.94% / 8.0 |
-| Risk Note |  | convexity_gate: spread 33.8%; OI 55 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7242 / 1.0446 / 0.693 |
+| Primary 0.45d Spread / OI / DTE | 33.33% / 31 / 53 |
+| 25d Skew Norm / 5d Delta | -0.0272 / -0.1124 |
+| 25d Call Wing (Spread / OI) | 89.47% / 37.0 |
+| 25d Put Wing (Spread / OI) | 71.79% / 3.0 |
+| Risk Note |  | convexity_gate: spread 33.3%; OI 31 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-09 (days: -17, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-09 (days: -19, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (4.71%)
 
 <!-- STAGE5_START -->

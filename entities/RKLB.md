@@ -3,26 +3,26 @@ ticker: RKLB
 name: "Rocket Lab USA, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -38.51
-quant_composite_score: 30.74
+net_score: -42.33
+quant_composite_score: 28.83
 market_cap: 35671260443.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
-structure_hint: "SINGLE_LEG_45D"
+structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 3.02
+s5_d30: 6.11
 s5_sv_pct: 36.94
 s5_dtc: 3.76
 s5_pc_vol: 0.526
 s5_em_5d_pct: 9.07
-s5_div: 0.252
+s5_div: 0.278
 s5_wc_mat: 0.83
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/defense
 - etf/jedi
@@ -34,7 +34,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/filing_risk
-wiki_state_hash: 31193785a583b0f33ce595d15e93aad8e187f26cc9b8eed288a0ae168a03d49d
+wiki_state_hash: 339dd1b13e7a45f8db49f01240c50c193e581696d550c9df4cb3f789a5747365
 ---
 
 # Rocket Lab USA, Inc. (RKLB)
@@ -45,37 +45,37 @@ wiki_state_hash: 31193785a583b0f33ce595d15e93aad8e187f26cc9b8eed288a0ae168a03d49
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -38.51 / 30.74 |
+| Net Score / Quant Composite | -42.33 / 28.83 |
 | Market Cap | $35.67B (Sweet Spot $2B-$80B: Yes) |
 | Price | 56.44 |
-| Options Gate / Structure | APPROVED / SINGLE_LEG_45D |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.362 / 0.707 |
+| Bull / Bear Edge | 0.351 / 0.735 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.6831 / 0.7339 / 0.931 |
-| Primary 0.45d Spread / OI / DTE | 5.24% / 584 / 57 |
-| 25d Skew Norm / 5d Delta | 0.0280 / -0.0979 |
-| 25d Call Wing (Spread / OI) | 11.32% / 498.0 |
-| 25d Put Wing (Spread / OI) | 5.55% / 245.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6952 / 0.7390 / 0.941 |
+| Primary 0.45d Spread / OI / DTE | 3.64% / 327 / 53 |
+| 25d Skew Norm / 5d Delta | 0.0226 / 0.0207 |
+| 25d Call Wing (Spread / OI) | 4.81% / 523.0 |
+| 25d Put Wing (Spread / OI) | 7.16% / 484.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: None scheduled in window
+- Earnings: 2027-02-25 (days: 59, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (5.37%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
+## Stage 5: Live Signal Telemetry (2026-12-28)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[LUNR]], [[RDW]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 3.02 | 36.94% | 3.76 | 0.5258 | 9.07% | 0.2519 | 0.83 |
+| 6.11 | 36.94% | 3.76 | 0.5258 | 9.07% | 0.278 | 0.83 |
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $89.77 was 59% above RKLB's recorded price of $56.44 (22 analysts)

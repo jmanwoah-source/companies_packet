@@ -3,36 +3,35 @@ ticker: NVTS
 name: "Navitas Semiconductor Corp"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -69.06
-quant_composite_score: 15.47
+net_score: -51.07
+quant_composite_score: 24.46
 market_cap: 1910808374.0
 execution_sweet_spot: false
-options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -1.76
+s5_d30: -4.01
 s5_sv_pct: 23.73
 s5_dtc: 6.08
 s5_pc_vol: 0.365
 s5_em_5d_pct: 10.79
-s5_div: 0.654
+s5_div: 0.719
 s5_wc_mat: 0.876
-s5_updated: "2026-12-25"
+s5_updated: "2026-12-28"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
 - mcap/small
 - tier/neutral
-- gate/approved
-- liquidity/normal
+- gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: f6473f665b36cd93f2feceb33e8e0bdcebfdd51062d6a8520b6c9e5eed822259
+wiki_state_hash: be20f5e773cde167695f304805ad9c72c2a45007e7c0ac0254125d7d1f59e48a
 ---
 
 # Navitas Semiconductor Corp (NVTS)
@@ -43,37 +42,38 @@ wiki_state_hash: f6473f665b36cd93f2feceb33e8e0bdcebfdd51062d6a8520b6c9e5eed82225
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -69.06 / 15.47 |
+| Net Score / Quant Composite | -51.07 / 24.46 |
 | Market Cap | $1.91B (Sweet Spot $2B-$80B: No) |
 | Price | 7.09 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.234 / 0.956 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.306 / 0.785 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7938 / 0.9579 / 0.829 |
-| Primary 0.45d Spread / OI / DTE | 8.85% / 389 / 57 |
-| 25d Skew Norm / 5d Delta | 0.0632 / 0.0111 |
-| 25d Call Wing (Spread / OI) | 8.96% / 1207.0 |
-| 25d Put Wing (Spread / OI) | 28.57% / 415.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.8607 / 0.9466 / 0.909 |
+| Primary 0.45d Spread / OI / DTE | 33.04% / 437 / 53 |
+| 25d Skew Norm / 5d Delta | -0.0706 / -0.0306 |
+| 25d Call Wing (Spread / OI) | 58.46% / 1283.0 |
+| 25d Put Wing (Spread / OI) | 28.57% / 418.0 |
+| Risk Note |  | convexity_gate: spread 33.0% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-23 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-23 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (1.53%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-25)
+## Stage 5: Live Signal Telemetry (2026-12-28)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[POWI]], [[WOLF]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -1.76 | 23.73% | 6.08 | 0.3651 | 10.79% | 0.6536 | 0.876 |
+| -4.01 | 23.73% | 6.08 | 0.3651 | 10.79% | 0.7187 | 0.876 |
 
 ### PRO Anomalies
 - **[medium] `volume_drop_anomaly`:** NVTS shows unusual volume drop: 4.33M vs 8.92M average (0.5x normal), indicating decreased interest or consolidation phase

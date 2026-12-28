@@ -7,7 +7,7 @@ entity_count: 48
 tags:
   - hub/pillar
   - pillar/energy_materials
-wiki_state_hash: 8b7ee91581d84ed6d0b54907f52f78782ad490a4f4887ef31309b9cae8105be9
+wiki_state_hash: 4f9b99c95d4251b6f3ba1680b344a753bd1dee0aa2f50e35565e9011c02634bf
 ---
 
 # Energy & Critical Materials (HUB_ENERGY_MATERIALS)
@@ -16,7 +16,7 @@ wiki_state_hash: 8b7ee91581d84ed6d0b54907f52f78782ad490a4f4887ef31309b9cae8105be
 
 | Benchmark | Price | 20d RS (%) | 20d RV | Verdict | Regime Mult | US10Y |
 |---|---|---|---|---|---|---|
-| URA | 30.71 | 10.83 | 0.3878 | CAUTIOUS_FRICTION | 0.82 | 5.04 |
+| URA | 30.42 | 4.29 | 0.3499 | NEUTRAL | 0.85 | 5.04 |
 
 ## GOLDEN Setups
 
@@ -24,57 +24,55 @@ wiki_state_hash: 8b7ee91581d84ed6d0b54907f52f78782ad490a4f4887ef31309b9cae8105be
 
 ## MIRAGE_SHORT Setups
 
-| Ticker | Net Score | Gate | Liquidity | Sweet Spot |
-|---|---|---|---|---|
-| [[FLNC]] | -80.03 | APPROVED | THIN_RISK | No |
+- None
 
 ## All Entities (48)
 
-- [[AEIS]] — NEUTRAL (net -6.86, NOTE_CONVEXITY)
-- [[AES]] — NEUTRAL (net -41.12, NOTE_CONVEXITY)
-- [[ALB]] — NEUTRAL (net -49.13, APPROVED)
-- [[ALM]] — NEUTRAL (net -16.25, APPROVED)
-- [[ALNT]] — NEUTRAL (net 16.44, NOTE_LOW_LIQ)
-- [[AMPX]] — NEUTRAL (net -81.72, NOTE_LOW_LIQ)
-- [[AMSC]] — NEUTRAL (net -69.97, NOTE_LOW_LIQ)
-- [[AZZ]] — NEUTRAL (net 49.96, NOTE_LOW_LIQ)
-- [[BDC]] — NEUTRAL (net -54.61, NOTE_LOW_LIQ)
-- [[BE]] — NEUTRAL (net 61.57, APPROVED)
-- [[DGII]] — NEUTRAL (net 36.79, NOTE_LOW_LIQ)
-- [[EMR]] — NEUTRAL (net -15.65, NOTE_LOW_LIQ)
-- [[ENPH]] — NEUTRAL (net 28.01, APPROVED)
-- [[ENS]] — NEUTRAL (net 59.02, NOTE_LOW_LIQ)
-- [[ESE]] — NEUTRAL (net 62.57, NOTE_LOW_LIQ)
-- [[ETN]] — NEUTRAL (net -75.24, NOTE_CONVEXITY)
-- [[FCEL]] — WATCHLIST (net -89.47, NOTE_LOW_LIQ)
-- [[FLNC]] — MIRAGE_SHORT (net -80.03, APPROVED)
-- [[FPS]] — NEUTRAL (net 32.95, APPROVED)
-- [[GEV]] — NEUTRAL (net 4.77, APPROVED)
-- [[GNRC]] — NEUTRAL (net -45.46, APPROVED)
-- [[HMDPF]] — NEUTRAL (net -78.03, NOTE_CONVEXITY)
-- [[HON]] — NEUTRAL (net 20.92, APPROVED)
-- [[HUBB]] — NEUTRAL (net 38.68, NOTE_LOW_LIQ)
-- [[IBM]] — NEUTRAL (net -38.87, APPROVED)
-- [[ITRI]] — NEUTRAL (net -26.82, NOTE_LOW_LIQ)
-- [[JCI]] — NEUTRAL (net -28.66, NOTE_LOW_LIQ)
-- [[LAR]] — NEUTRAL (net -74.09, NOTE_LOW_LIQ)
-- [[LEU]] — NEUTRAL (net -55.32, NOTE_CONVEXITY)
-- [[LFUS]] — NEUTRAL (net 24.44, NOTE_CONVEXITY)
-- [[MP]] — NEUTRAL (net -53.66, APPROVED)
-- [[MTZ]] — NEUTRAL (net -58.36, APPROVED)
-- [[MYRG]] — NEUTRAL (net 70.78, NOTE_LOW_LIQ)
-- [[NRGV]] — NEUTRAL (net -83.46, NOTE_LOW_LIQ)
-- [[NVT]] — NEUTRAL (net 22.98, APPROVED)
-- [[OKLO]] — NEUTRAL (net 59.63, APPROVED)
-- [[PLPC]] — NEUTRAL (net 3.14, NOTE_CONVEXITY)
-- [[PRIM]] — NEUTRAL (net 68.06, NOTE_LOW_LIQ)
-- [[PWR]] — NEUTRAL (net -37.43, APPROVED)
-- [[SEDG]] — NEUTRAL (net -65.52, NOTE_LOW_LIQ)
-- [[SMR]] — NEUTRAL (net -10.87, NOTE_CONVEXITY)
-- [[SQM]] — NEUTRAL (net 6.88, NOTE_LOW_LIQ)
-- [[UEC]] — NEUTRAL (net -67.07, NOTE_CONVEXITY)
-- [[VGNT]] — NEUTRAL (net 75.71, NOTE_LOW_LIQ)
-- [[VMI]] — NEUTRAL (net 42.14, NOTE_LOW_LIQ)
-- [[VRT]] — NEUTRAL (net 54.29, APPROVED)
-- [[WCC]] — NEUTRAL (net -61.47, NOTE_CONVEXITY)
-- [[WLDN]] — NEUTRAL (net 58.48, NOTE_LOW_LIQ)
+- [[AEIS]] — NEUTRAL (net -19.31, NOTE_CONVEXITY)
+- [[AES]] — NEUTRAL (net -39.31, NOTE_CONVEXITY)
+- [[ALB]] — NEUTRAL (net -54.16, APPROVED)
+- [[ALM]] — NEUTRAL (net -20.00, NOTE_LOW_LIQ)
+- [[ALNT]] — NEUTRAL (net 7.65, NOTE_LOW_LIQ)
+- [[AMPX]] — NEUTRAL (net -80.94, NOTE_LOW_LIQ)
+- [[AMSC]] — NEUTRAL (net -71.00, NOTE_LOW_LIQ)
+- [[AZZ]] — NEUTRAL (net 68.67, NOTE_LOW_LIQ)
+- [[BDC]] — NEUTRAL (net -52.77, NOTE_LOW_LIQ)
+- [[BE]] — NEUTRAL (net 60.12, APPROVED)
+- [[DGII]] — NEUTRAL (net 34.21, NOTE_LOW_LIQ)
+- [[EMR]] — NEUTRAL (net -12.75, NOTE_LOW_LIQ)
+- [[ENPH]] — NEUTRAL (net 27.76, APPROVED)
+- [[ENS]] — NEUTRAL (net 62.61, NOTE_LOW_LIQ)
+- [[ESE]] — NEUTRAL (net 60.49, NOTE_LOW_LIQ)
+- [[ETN]] — NEUTRAL (net -77.37, NOTE_LOW_LIQ)
+- [[FCEL]] — WATCHLIST (net -89.04, NOTE_LOW_LIQ)
+- [[FLNC]] — WATCHLIST (net -74.56, NOTE_LOW_LIQ)
+- [[FPS]] — NEUTRAL (net 35.86, APPROVED)
+- [[GEV]] — NEUTRAL (net 7.93, APPROVED)
+- [[GNRC]] — NEUTRAL (net -51.16, APPROVED)
+- [[HMDPF]] — NEUTRAL (net -77.34, NOTE_CONVEXITY)
+- [[HON]] — NEUTRAL (net 8.73, NOTE_LOW_LIQ)
+- [[HUBB]] — NEUTRAL (net 34.18, NOTE_LOW_LIQ)
+- [[IBM]] — NEUTRAL (net -24.28, APPROVED)
+- [[ITRI]] — NEUTRAL (net -17.50, NOTE_LOW_LIQ)
+- [[JCI]] — NEUTRAL (net -31.04, NOTE_CONVEXITY)
+- [[LAR]] — NEUTRAL (net -73.27, NOTE_LOW_LIQ)
+- [[LEU]] — NEUTRAL (net -57.26, NOTE_CONVEXITY)
+- [[LFUS]] — NEUTRAL (net 27.09, NOTE_CONVEXITY)
+- [[MP]] — NEUTRAL (net -47.31, APPROVED)
+- [[MTZ]] — NEUTRAL (net -51.51, APPROVED)
+- [[MYRG]] — NEUTRAL (net 62.93, NOTE_LOW_LIQ)
+- [[NRGV]] — NEUTRAL (net -82.76, NOTE_LOW_LIQ)
+- [[NVT]] — NEUTRAL (net 20.86, NOTE_LOW_LIQ)
+- [[OKLO]] — NEUTRAL (net 63.93, APPROVED)
+- [[PLPC]] — NEUTRAL (net 5.62, NOTE_CONVEXITY)
+- [[PRIM]] — NEUTRAL (net 69.99, NOTE_LOW_LIQ)
+- [[PWR]] — NEUTRAL (net -22.90, APPROVED)
+- [[SEDG]] — NEUTRAL (net -67.53, NOTE_LOW_LIQ)
+- [[SMR]] — NEUTRAL (net -8.50, NOTE_CONVEXITY)
+- [[SQM]] — NEUTRAL (net 23.14, NOTE_LOW_LIQ)
+- [[UEC]] — NEUTRAL (net -66.01, NOTE_CONVEXITY)
+- [[VGNT]] — NEUTRAL (net 75.26, NOTE_LOW_LIQ)
+- [[VMI]] — NEUTRAL (net 49.44, NOTE_LOW_LIQ)
+- [[VRT]] — NEUTRAL (net 53.45, APPROVED)
+- [[WCC]] — NEUTRAL (net -63.25, NOTE_CONVEXITY)
+- [[WLDN]] — NEUTRAL (net 62.15, NOTE_LOW_LIQ)
