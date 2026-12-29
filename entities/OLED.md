@@ -3,15 +3,15 @@ ticker: OLED
 name: "Universal Display Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 32.13
-quant_composite_score: 66.06
+net_score: 26.65
+quant_composite_score: 63.32
 market_cap: 3416856941.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 7e163d45eed3b622219754b7831c3fa8cb0b6c51c938bbf5cd0bfd4f7897c630
+wiki_state_hash: 803b722b00640e703a28ebdbb6660e213c65bd6730d6d69edbf00e7e8409976c
 ---
 
 # Universal Display Corporation (OLED)
@@ -33,28 +33,28 @@ wiki_state_hash: 7e163d45eed3b622219754b7831c3fa8cb0b6c51c938bbf5cd0bfd4f7897c63
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 32.13 / 66.06 |
+| Net Score / Quant Composite | 26.65 / 63.32 |
 | Market Cap | $3.42B (Sweet Spot $2B-$80B: Yes) |
 | Price | 75.89 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.715 / 0.432 |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.664 / 0.432 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4301 / 0.5111 / 0.842 |
-| Primary 0.45d Spread / OI / DTE | 34.67% / 11 / 53 |
-| 25d Skew Norm / 5d Delta | 0.0832 / -0.2067 |
-| 25d Call Wing (Spread / OI) | 150.77% / 8.0 |
-| 25d Put Wing (Spread / OI) | 75.68% / 2.0 |
-| Risk Note |  | convexity_gate: spread 34.7%; OI 11 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4295 / 0.5099 / 0.842 |
+| Primary 0.45d Spread / OI / DTE | 54.95% / 0 / 52 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 54.9%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-18 (days: 52, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-18 (days: 51, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.51%)
 
 <!-- STAGE5_START -->

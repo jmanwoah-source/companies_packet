@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 26.25
+s5_d30: -18.46
+s5_sv_pct: 24.91
 s5_dtc: 2.88
-s5_pc_vol: null
-s5_em_5d_pct: 0.96
-s5_div: -0.134
+s5_pc_vol: 3.667
+s5_em_5d_pct: 0.76
+s5_div: -0.072
 s5_wc_mat: 0.741
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/ai_infra
 - etf/robo
@@ -32,7 +32,7 @@ tags:
 - gate/note_convexity
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 13caf5be09576f421926754689cfbcb3e9e83f4489fe2dded6690383fbc646ff
+wiki_state_hash: 7e0937c68c94246fb6220043fe19d5c3e6d8d42ff3ab2f9faedbf93f53c2351e
 ---
 
 # PTC Inc. (PTC)
@@ -64,22 +64,22 @@ wiki_state_hash: 13caf5be09576f421926754689cfbcb3e9e83f4489fe2dded6690383fbc646f
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 37, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 36, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.24%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ADSK]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 26.25% | 2.88 | None | 0.96% | -0.1341 | 0.741 |
+| -18.46 | 24.91% | 2.88 | 3.6667 | 0.76% | -0.072 | 0.741 |
 
 ### PRO Anomalies
+- **[high] `volume_drop_anomaly`:** PTC shows unusual volume drop: 409.13K vs 1.28M average (0.3x normal), indicating decreased interest or consolidation phase
 - **[high] `volume_drop_anomaly`:** PTC shows unusual volume drop: 286.12K vs 1.34M average (0.2x normal), indicating decreased interest or consolidation phase
 - **[high] `volume_drop_anomaly`:** PTC shows unusual volume drop: 392.82K vs 1.40M average (0.3x normal), indicating decreased interest or consolidation phase
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on PTC surged to 18% of volume, well above its 20-day avg of 11%
 
 ### SEC Item 1A Risk Diff (10-K 2026-11-20, mat=0.741)
 - [MODIFIED] I. Risks Related to Our Products, Technology, and Competitive Position

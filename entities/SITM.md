@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.01
-s5_sv_pct: 79.05
+s5_d30: -5.21
+s5_sv_pct: 54.83
 s5_dtc: 3.38
-s5_pc_vol: 0.196
-s5_em_5d_pct: 11.55
+s5_pc_vol: 0.291
+s5_em_5d_pct: 9.83
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,8 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
+- signal/retail_crowded
 - signal/skew_extreme
-wiki_state_hash: db0d72353866eed96741df65c88246c99439a839673aff03a1f75e0557986294
+wiki_state_hash: add645bf16281ba401113b86f2b7f3f98dfa4e40950c03ce086198e565441239
 ---
 
 # SiTime Corporation (SITM)
@@ -54,29 +55,29 @@ wiki_state_hash: db0d72353866eed96741df65c88246c99439a839673aff03a1f75e055798629
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8346 / 1.0162 / 0.821 |
-| Primary 0.45d Spread / OI / DTE | 62.12% / 181 / 53 |
-| 25d Skew Norm / 5d Delta | 0.0689 / 0.0818 |
-| 25d Call Wing (Spread / OI) | 111.61% / 21.0 |
-| 25d Put Wing (Spread / OI) | 73.80% / 249.0 |
-| Risk Note |  | convexity_gate: spread 62.1% |
+| IV 45d / RV 20d / Vol Ratio | 0.8604 / 0.9936 / 0.866 |
+| Primary 0.45d Spread / OI / DTE | 63.67% / 396 / 52 |
+| 25d Skew Norm / 5d Delta | 0.0760 / 0.1015 |
+| 25d Call Wing (Spread / OI) | 73.50% / 15.0 |
+| 25d Put Wing (Spread / OI) | 73.05% / 51.0 |
+| Risk Note |  | convexity_gate: spread 63.7% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 37, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 36, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.86%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MCHP]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 79.05% | 3.38 | 0.1963 | 11.55% | None | 0.0 |
+| -5.21 | 54.83% | 3.38 | 0.2915 | 9.83% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `options_skew_extreme`:** SITM 25-delta skew steepened to the 98th percentile of its 1-year range: demand for downside protection is unusually strong.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $232.97 was 47% above SITM's recorded price of $158.15 (12 analysts)
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on SITM surged to 43% of volume, well above its 20-day avg of 23%
-- **[medium] `analyst_target_divergence`:** Analyst mean target $232.97 was 47% above SITM's recorded price of $158.39 (12 analysts)
+- **[medium] `volume_drop_anomaly`:** SITM shows unusual volume drop: 555.15K vs 1.26M average (0.4x normal), indicating decreased interest or consolidation phase
 <!-- STAGE5_END -->

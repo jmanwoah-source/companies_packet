@@ -3,26 +3,26 @@ ticker: SNDK
 name: "Sandisk Corporation"
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 86.71
-quant_composite_score: 93.36
+net_score: 80.09
+quant_composite_score: 90.05
 market_cap: 99557029900.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "TIGHT"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -34.16
-s5_sv_pct: 44.49
+s5_d30: -68.73
+s5_sv_pct: 41.61
 s5_dtc: 1.0
-s5_pc_vol: 0.537
-s5_em_5d_pct: 10.79
-s5_div: 0.033
+s5_pc_vol: 0.691
+s5_em_5d_pct: 11.82
+s5_div: 0.207
 s5_wc_mat: 0.0
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/ai_infra
 - mcap/mega_corridor
@@ -30,7 +30,7 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: dc47463602d1b94496c9fbebc99814a2b780f67125842a86334ee5af377dde1f
+wiki_state_hash: 29ae08925f1a1cc7ce573e46f131811dfa5f8e102ed8dbc4baeaae357be218a1
 ---
 
 # Sandisk Corporation (SNDK)
@@ -41,27 +41,27 @@ wiki_state_hash: dc47463602d1b94496c9fbebc99814a2b780f67125842a86334ee5af377dde1
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 86.71 / 93.36 |
+| Net Score / Quant Composite | 80.09 / 90.05 |
 | Market Cap | $99.56B (Sweet Spot $2B-$80B: No) |
 | Price | 87.46 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 1.123 / 0.000 |
+| Bull / Bear Edge | 0.936 / 0.000 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8800 / 1.0793 / 0.815 |
-| Primary 0.45d Spread / OI / DTE | 7.32% / 1522 / 53 |
-| 25d Skew Norm / 5d Delta | 0.0030 / -0.0106 |
-| 25d Call Wing (Spread / OI) | 8.22% / 448.0 |
-| 25d Put Wing (Spread / OI) | 5.50% / 3635.0 |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.8836 / 0.9452 / 0.935 |
+| Primary 0.45d Spread / OI / DTE | 5.00% / 787 / 52 |
+| 25d Skew Norm / 5d Delta | 0.0135 / -0.0158 |
+| 25d Call Wing (Spread / OI) | 8.22% / 9330.0 |
+| 25d Put Wing (Spread / OI) | 7.55% / 3290.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 38, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 37, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -75,17 +75,17 @@ wiki_state_hash: dc47463602d1b94496c9fbebc99814a2b780f67125842a86334ee5af377dde1
 | Tribunal Summary | Transcript confirms strong AI-driven NAND demand and results above guidance. No dilution, churn, or WIP stalls detected. 10-K confirms separation from WDC but no risk mismatches. Setup appears fundamentally sound for 30-60 DTE. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[STX]], [[WDC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -34.16 | 44.49% | 1.0 | 0.5371 | 10.79% | 0.0325 | 0.0 |
+| -68.73 | 41.61% | 1.0 | 0.6908 | 11.82% | 0.207 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $220.45 was 151% above SNDK's recorded price of $87.70 (24 analysts)
 - **[medium] `options_pc_ratio_extreme`:** SNDK put/call volume ratio fell to the 4th percentile of its 1-year range (0.54): call activity is unusually dominant relative to this stock's own history.
-- **[medium] `analyst_target_divergence`:** Analyst mean target $220.45 was 152% above SNDK's recorded price of $87.46 (24 analysts)
 - **[medium] `options_pc_ratio_extreme`:** SNDK put/call volume ratio fell to the 4th percentile of its 1-year range (0.54): call activity is unusually dominant relative to this stock's own history.
 
 ### Active Narratives

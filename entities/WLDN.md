@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 299767468c534d47458ff01b249baf61354529b6fd05b10c91f8e7021336a776
+wiki_state_hash: d13ffb69a463408669e5bfaf42b77c183870216ade94c6235e135ed84d615d4e
 ---
 
 # Willdan Group, Inc. (WLDN)
@@ -44,16 +44,16 @@ wiki_state_hash: 299767468c534d47458ff01b249baf61354529b6fd05b10c91f8e7021336a77
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4805 / 0.2630 / 1.827 |
-| Primary 0.45d Spread / OI / DTE | 93.98% / 4 / 53 |
-| 25d Skew Norm / 5d Delta | 0.0475 / -0.0684 |
-| 25d Call Wing (Spread / OI) | 193.33% / 8.0 |
-| 25d Put Wing (Spread / OI) | 135.71% / 103.0 |
-| Risk Note |  | convexity_gate: spread 94.0%; OI 4 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4991 / 0.2482 / 2.011 |
+| Primary 0.45d Spread / OI / DTE | 108.57% / 4 / 52 |
+| 25d Skew Norm / 5d Delta | 0.0170 / -0.0238 |
+| 25d Call Wing (Spread / OI) | 133.33% / 47.0 |
+| 25d Put Wing (Spread / OI) | 166.67% / 24.0 |
+| Risk Note |  | convexity_gate: spread 108.6%; OI 4 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-25 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-25 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.15%)
 
 ## Adversarial Red Team

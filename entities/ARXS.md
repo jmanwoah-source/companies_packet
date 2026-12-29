@@ -3,8 +3,8 @@ ticker: ARXS
 name: "Arxis, Inc. Class A Common Stock"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -23.63
-quant_composite_score: 38.18
+net_score: -12.55
+quant_composite_score: 43.72
 market_cap: 24383042494.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -18.46
-s5_sv_pct: 38.35
+s5_d30: -18.64
+s5_sv_pct: 50.91
 s5_dtc: 2.32
-s5_pc_vol: 4.0
-s5_em_5d_pct: 6.87
-s5_div: 0.047
+s5_pc_vol: 0.0
+s5_em_5d_pct: 8.25
+s5_div: null
 s5_wc_mat: 0.027
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/defense
 - mcap/large
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/sympathy_lag
-wiki_state_hash: 97c4f8c45691110c6f8050b7c46aca541dc0139489d2d66eff13a0d1ab391f34
+wiki_state_hash: 97a4265e63d83f0b8f53ac6b6154f727dfa30ef748a52f9c3de1bb4fe69e8c7f
 ---
 
 # Arxis, Inc. Class A Common Stock (ARXS)
@@ -41,38 +41,38 @@ wiki_state_hash: 97c4f8c45691110c6f8050b7c46aca541dc0139489d2d66eff13a0d1ab391f3
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -23.63 / 38.18 |
+| Net Score / Quant Composite | -12.55 / 43.72 |
 | Market Cap | $24.38B (Sweet Spot $2B-$80B: Yes) |
 | Price | 56.65 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.472 / 0.677 |
+| Bull / Bear Edge | 0.517 / 0.625 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.5232 / 0.4956 / 1.056 |
-| Primary 0.45d Spread / OI / DTE | 33.85% / 1229 / 53 |
-| 25d Skew Norm / 5d Delta | -0.0377 / 0.2483 |
-| 25d Call Wing (Spread / OI) | 90.11% / 40.0 |
-| 25d Put Wing (Spread / OI) | 168.42% / 182.0 |
-| Risk Note |  | convexity_gate: spread 33.8% |
+| IV 45d / RV 20d / Vol Ratio | 0.5316 / 0.4834 / 1.100 |
+| Primary 0.45d Spread / OI / DTE | 42.02% / 1229 / 52 |
+| 25d Skew Norm / 5d Delta | -0.3076 / -0.0216 |
+| 25d Call Wing (Spread / OI) | 98.99% / 40.0 |
+| 25d Put Wing (Spread / OI) | 120.00% / 182.0 |
+| Risk Note |  | convexity_gate: spread 42.0% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 30, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-27 (days: 29, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[HWM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -18.46 | 38.35% | 2.32 | 4.0 | 6.87% | 0.0467 | 0.027 |
+| -18.64 | 50.91% | 2.32 | 0.0 | 8.25% | None | 0.027 |
 - **Sympathy Lag Alert:** Trailing surging peer(s): [[HWM]]
 
 ### PRO Anomalies

@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 63206a10b97d009d160212219b2de62f01072f5dcedfbaca6ebbded128298152
+wiki_state_hash: 9e1074cf460e7f356bc25da3ec42707d3eb16a68527f3fbcf49f27dc3f15f539
 ---
 
 # Corsair Gaming, Inc. (CRSR)
@@ -43,16 +43,16 @@ wiki_state_hash: 63206a10b97d009d160212219b2de62f01072f5dcedfbaca6ebbded12829815
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.7071 / 0.4087 / 1.730 |
-| Primary 0.45d Spread / OI / DTE | 45.16% / 1053 / 53 |
-| 25d Skew Norm / 5d Delta | 0.0037 / -0.0017 |
-| 25d Call Wing (Spread / OI) | 85.71% / 234.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7777 / 0.3828 / 2.032 |
+| Primary 0.45d Spread / OI / DTE | 77.78% / 1065 / 52 |
+| 25d Skew Norm / 5d Delta | -0.0235 / -0.0061 |
+| 25d Call Wing (Spread / OI) | 100.00% / 235.0 |
 | 25d Put Wing (Spread / OI) | 104.76% / 301.0 |
-| Risk Note |  | convexity_gate: spread 45.2% |
+| Risk Note |  | convexity_gate: spread 77.8% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

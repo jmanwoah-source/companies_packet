@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 4ea9a5013051ff99e8421345c2448e3f4d19fc02bf4608a5e4637abea6474c55
+wiki_state_hash: e098d84556788c537de9f51de94f8042cabfe8309504033e65efa29cacf81fea
 ---
 
 # Ichor Holdings, Ltd. (ICHR)
@@ -43,16 +43,16 @@ wiki_state_hash: 4ea9a5013051ff99e8421345c2448e3f4d19fc02bf4608a5e4637abea6474c5
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.8571 / 0.9437 / 0.908 |
-| Primary 0.45d Spread / OI / DTE | 171.72% / 14 / 53 |
-| 25d Skew Norm / 5d Delta | -0.0663 / -0.1034 |
-| 25d Call Wing (Spread / OI) | 188.57% / 78.0 |
-| 25d Put Wing (Spread / OI) | 121.95% / 128.0 |
-| Risk Note |  | convexity_gate: spread 171.7%; OI 14 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.8892 / 0.9437 / 0.942 |
+| Primary 0.45d Spread / OI / DTE | 158.88% / 41 / 52 |
+| 25d Skew Norm / 5d Delta | -0.1212 / -0.2045 |
+| 25d Call Wing (Spread / OI) | 187.10% / 78.0 |
+| 25d Put Wing (Spread / OI) | 79.37% / 61.0 |
+| Risk Note |  | convexity_gate: spread 158.9%; OI 41 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 42, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 41, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

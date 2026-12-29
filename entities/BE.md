@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -21.0
-s5_sv_pct: 56.49
+s5_d30: -31.36
+s5_sv_pct: 60.83
 s5_dtc: 1.6
-s5_pc_vol: 0.47
-s5_em_5d_pct: 9.76
-s5_div: 0.136
+s5_pc_vol: 0.885
+s5_em_5d_pct: 10.58
+s5_div: 0.08
 s5_wc_mat: 0.0
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/energy_materials
 - mcap/large
@@ -31,7 +31,8 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 7a0a0c463441d1ba767141e6f6ae19be7eb41a7d785a4c2da41ccea1b5d458b7
+- signal/sympathy_lag
+wiki_state_hash: 9756e65ef44c696e965b6f77264711728eb16bb3e46f5904dcef3c3e51f8aae7
 ---
 
 # Bloom Energy Corporation (BE)
@@ -54,28 +55,29 @@ wiki_state_hash: 7a0a0c463441d1ba767141e6f6ae19be7eb41a7d785a4c2da41ccea1b5d458b
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8234 / 1.1107 / 0.741 |
-| Primary 0.45d Spread / OI / DTE | 3.40% / 3406 / 53 |
-| 25d Skew Norm / 5d Delta | 0.0398 / -0.0001 |
-| 25d Call Wing (Spread / OI) | 13.81% / 1840.0 |
-| 25d Put Wing (Spread / OI) | 5.09% / 889.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8506 / 1.0965 / 0.776 |
+| Primary 0.45d Spread / OI / DTE | 7.68% / 1681 / 52 |
+| 25d Skew Norm / 5d Delta | 0.0363 / 0.0086 |
+| 25d Call Wing (Spread / OI) | 6.38% / 1889.0 |
+| 25d Put Wing (Spread / OI) | 6.65% / 3405.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 38, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 37, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-29)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ENPH]], [[FCEL]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -21.0 | 56.49% | 1.6 | 0.4701 | 9.76% | 0.1363 | 0.0 |
+| -31.36 | 60.83% | 1.6 | 0.8846 | 10.58% | 0.0796 | 0.0 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ENPH]]
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $274.68 was 28% above BE's recorded price of $214.14 (25 analysts)
 - **[medium] `options_pc_ratio_extreme`:** BE put/call volume ratio fell to the 4th percentile of its 1-year range (0.47): call activity is unusually dominant relative to this stock's own history.
 - **[high] `company_kpi_trend`:** BE: Non-GAAP Basic EPS up 586.7% year over year, Q3 2025 to Q3 2026 (favorable)
-- **[medium] `analyst_target_divergence`:** Analyst mean target $274.68 was 29% above BE's recorded price of $212.42 (25 analysts)
 <!-- STAGE5_END -->

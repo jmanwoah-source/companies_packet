@@ -3,12 +3,12 @@ ticker: NRGV
 name: "Energy Vault Holdings, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: -82.76
-quant_composite_score: 8.62
+net_score: -82.95
+quant_composite_score: 8.53
 market_cap: 615998090.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 75dc89af92d5a1b66d5c03a70efdc167ca33fcec3e4d42c80eefc2972ea99fbd
+wiki_state_hash: 45ee511d4f5548b0f392fcf70b70bbd2bd9e86e4624748bd49133c6844f9761c
 ---
 
 # Energy Vault Holdings, Inc. (NRGV)
@@ -32,24 +32,24 @@ wiki_state_hash: 75dc89af92d5a1b66d5c03a70efdc167ca33fcec3e4d42c80eefc2972ea99fb
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -82.76 / 8.62 |
+| Net Score / Quant Composite | -82.95 / 8.53 |
 | Market Cap | $616.0M (Sweet Spot $2B-$80B: No) |
 | Price | 3.34 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.155 / 1.159 |
+| Bull / Bear Edge | 0.053 / 1.062 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8723 / 0.9909 / 0.880 |
-| Primary 0.45d Spread / OI / DTE | 75.00% / 885 / 53 |
-| 25d Skew Norm / 5d Delta | -0.1044 / -0.3640 |
-| 25d Call Wing (Spread / OI) | 133.33% / 2733.0 |
-| 25d Put Wing (Spread / OI) | 66.67% / 352.0 |
-| Risk Note |  | convexity_gate: spread 75.0% |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.9031 / 0.9828 / 0.919 |
+| Primary 0.45d Spread / OI / DTE | 57.14% / 885 / 52 |
+| 25d Skew Norm / 5d Delta | 0.1094 / 0.4117 |
+| 25d Call Wing (Spread / OI) | 133.33% / 123.0 |
+| 25d Put Wing (Spread / OI) | 85.71% / 1012.0 |
+| Risk Note |  | convexity_gate: spread 57.1% |
 
 ## Catalyst & Constituent ETFs
 

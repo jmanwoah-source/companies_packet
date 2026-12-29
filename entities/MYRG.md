@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 70.98
+s5_action: "VETO_SQUEEZE"
+s5_d30: 14.45
+s5_sv_pct: 67.28
 s5_dtc: 4.24
-s5_pc_vol: 0.0
+s5_pc_vol: 0.5
 s5_em_5d_pct: 6.53
-s5_div: -0.015
+s5_div: -0.032
 s5_wc_mat: 0.0
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/energy_materials
 - etf/grid
@@ -30,8 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 3a8f68fa73c4b40ed82befe05806b7d5ffd3f3dc3b2ccc9dd01ea9b4fac8cac2
+wiki_state_hash: 38facb18f44cd4bb7e90b88d30c54359eea819413822d1ffbda0d91b606ee6fc
 ---
 
 # MYR Group Inc. (MYRG)
@@ -54,26 +56,26 @@ wiki_state_hash: 3a8f68fa73c4b40ed82befe05806b7d5ffd3f3dc3b2ccc9dd01ea9b4fac8cac
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4679 / 0.5756 / 0.813 |
-| Primary 0.45d Spread / OI / DTE | 97.14% / 0 / 53 |
-| 25d Skew Norm / 5d Delta | 0.0532 / 0.0504 |
-| 25d Call Wing (Spread / OI) | 124.05% / 1.0 |
-| 25d Put Wing (Spread / OI) | 127.87% / 0.0 |
-| Risk Note |  | convexity_gate: spread 97.1%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4672 / 0.5658 / 0.826 |
+| Primary 0.45d Spread / OI / DTE | 92.68% / 0 / 52 |
+| 25d Skew Norm / 5d Delta | 0.1177 / 0.1149 |
+| 25d Call Wing (Spread / OI) | 117.81% / 2.0 |
+| 25d Put Wing (Spread / OI) | 143.73% / 0.0 |
+| Risk Note |  | convexity_gate: spread 92.7%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-24 (days: 58, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-24 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.57%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-29)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[MTZ]], [[PRIM]], [[PWR]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 70.98% | 4.24 | 0.0 | 6.53% | -0.0146 | 0.0 |
+| 14.45 | 67.28% | 4.24 | 0.5 | 6.53% | -0.0321 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `short_interest_spike`:** Short interest in MYRG rose 20% to 792.11K shares (5.2% of float, ~3.1 days to cover)

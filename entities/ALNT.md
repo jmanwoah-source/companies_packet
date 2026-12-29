@@ -3,12 +3,12 @@ ticker: ALNT
 name: "Allient Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 7.65
-quant_composite_score: 53.83
+net_score: 8.02
+quant_composite_score: 54.01
 market_cap: 1386051956.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 58c87db8952d1534c8d7836a8325a4ce638da8d1512223f59c73ba5d32564b0e
+wiki_state_hash: ab0fedabd99ad72829b47b4c786c89eac511fa17bf9b89f428a36e8a21d5bb09
 ---
 
 # Allient Inc. (ALNT)
@@ -31,24 +31,24 @@ wiki_state_hash: 58c87db8952d1534c8d7836a8325a4ce638da8d1512223f59c73ba5d32564b0
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 7.65 / 53.83 |
+| Net Score / Quant Composite | 8.02 / 54.01 |
 | Market Cap | $1.39B (Sweet Spot $2B-$80B: No) |
 | Price | 81.51 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.616 / 0.551 |
+| Bull / Bear Edge | 0.548 / 0.479 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5358 / 0.6680 / 0.802 |
-| Primary 0.45d Spread / OI / DTE | 66.67% / 2 / 53 |
-| 25d Skew Norm / 5d Delta | 0.1387 / 0.1275 |
-| 25d Call Wing (Spread / OI) | 190.70% / 5.0 |
-| 25d Put Wing (Spread / OI) | 125.00% / 1.0 |
-| Risk Note |  | convexity_gate: spread 66.7%; OI 2 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.5670 / 0.6098 / 0.930 |
+| Primary 0.45d Spread / OI / DTE | 61.68% / 2 / 52 |
+| 25d Skew Norm / 5d Delta | 0.0090 / 0.0842 |
+| 25d Call Wing (Spread / OI) | 100.92% / 5.0 |
+| 25d Put Wing (Spread / OI) | 160.00% / 31.0 |
+| Risk Note |  | convexity_gate: spread 61.7%; OI 2 < 100 |
 
 ## Catalyst & Constituent ETFs
 

@@ -23,7 +23,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - liquidity/thin_risk
-wiki_state_hash: e92975e64a4d562697528d82f400af673687cc990cd82791480ada0bf15aaf49
+wiki_state_hash: 73e44aa16bf18cb7573a3dc9ab99e9c9d982da19029ee9b0de78fb7e2e4ebb7c
 ---
 
 # Amentum Holdings, Inc. (AMTM)
@@ -46,16 +46,16 @@ wiki_state_hash: e92975e64a4d562697528d82f400af673687cc990cd82791480ada0bf15aaf4
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4681 / 0.3239 / 1.445 |
-| Primary 0.45d Spread / OI / DTE | 14.49% / 12 / 53 |
+| IV 45d / RV 20d / Vol Ratio | 0.4852 / 0.3239 / 1.498 |
+| Primary 0.45d Spread / OI / DTE | 13.33% / 13 / 52 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 40.00% / 27.0 |
-| Risk Note |  | convexity_gate: OI 12 < 100 |
+| 25d Put Wing (Spread / OI) | 27.03% / 27.0 |
+| Risk Note |  | convexity_gate: OI 13 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 42, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 41, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (0.80%)
 
 ## Adversarial Red Team

@@ -3,33 +3,33 @@ ticker: VISN
 name: "Vistance Networks, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -71.61
-quant_composite_score: 14.19
+net_score: -77.26
+quant_composite_score: 11.37
 market_cap: 934453048.0
 execution_sweet_spot: false
-options_gate: "NOTE_CONVEXITY"
-conv_flag: "NO_DATA"
+options_gate: "NOTE_LOW_LIQ"
+conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.01
-s5_sv_pct: 53.12
+s5_d30: 0.0
+s5_sv_pct: 50.06
 s5_dtc: 9.82
 s5_pc_vol: null
-s5_em_5d_pct: 5.91
+s5_em_5d_pct: 9.83
 s5_div: -0.175
 s5_wc_mat: 0.0
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/ai_infra
 - mcap/small
 - tier/neutral
-- gate/note_convexity
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 96249511df5ddba1c5756dbc0d3f82ddc23bf837200a7fd87afe27f2fe98a91b
+wiki_state_hash: 9c76f040bb664b4e9d41cbff89f2e572d90827d7471913f381e3c6d56652f887
 ---
 
 # Vistance Networks, Inc. (VISN)
@@ -40,24 +40,24 @@ wiki_state_hash: 96249511df5ddba1c5756dbc0d3f82ddc23bf837200a7fd87afe27f2fe98a91
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -71.61 / 14.19 |
+| Net Score / Quant Composite | -77.26 / 11.37 |
 | Market Cap | $934.5M (Sweet Spot $2B-$80B: No) |
 | Price | 4.59 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.132 / 0.896 |
+| Bull / Bear Edge | 0.158 / 1.031 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
-| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.1145 / 0.4008 / 0.285 |
+| Primary 0.45d Spread / OI / DTE | 35.29% / 0 / 52 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | 40.00% / 374.0 |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
+| Risk Note |  | convexity_gate: spread 35.3%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -65,13 +65,13 @@ wiki_state_hash: 96249511df5ddba1c5756dbc0d3f82ddc23bf837200a7fd87afe27f2fe98a91
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 53.12% | 9.82 | None | 5.91% | -0.175 | 0.0 |
+| 0.0 | 50.06% | 9.82 | None | 9.83% | -0.175 | 0.0 |
 
 ### PRO Anomalies
 - **[high] `volume_drop_anomaly`:** VISN shows unusual volume drop: 1.02M vs 4.77M average (0.2x normal), indicating decreased interest or consolidation phase

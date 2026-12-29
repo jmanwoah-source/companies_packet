@@ -11,18 +11,18 @@ options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.01
-s5_sv_pct: 36.62
+s5_d30: -30.7
+s5_sv_pct: 45.83
 s5_dtc: 2.15
-s5_pc_vol: 0.582
-s5_em_5d_pct: 10.72
-s5_div: 0.177
+s5_pc_vol: 1.437
+s5_em_5d_pct: 11.34
+s5_div: 0.245
 s5_wc_mat: 0.0
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -33,7 +33,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: accd60d3e2866a80fdd65799a6d16932308aa24adbda56c70e70030f18bacb06
+wiki_state_hash: de686d9850e140f50dedd56da8f0bd1b7c7cca0f6a400881edab449c92cba531
 ---
 
 # Astera Labs, Inc. Common Stock (ALAB)
@@ -48,7 +48,7 @@ wiki_state_hash: accd60d3e2866a80fdd65799a6d16932308aa24adbda56c70e70030f18bacb0
 | Market Cap | $36.19B (Sweet Spot $2B-$80B: Yes) |
 | Price | 207.05 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Liquidity Tier / Short Wing | N/A / OK |
 | Bull / Bear Edge | 0.745 / 0.395 |
 
 ## 45-DTE Options Surface
@@ -56,16 +56,16 @@ wiki_state_hash: accd60d3e2866a80fdd65799a6d16932308aa24adbda56c70e70030f18bacb0
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8477 / 1.0529 / 0.805 |
-| Primary 0.45d Spread / OI / DTE | 26.86% / 148 / 53 |
-| 25d Skew Norm / 5d Delta | 0.0783 / 0.0261 |
-| 25d Call Wing (Spread / OI) | 55.23% / 49.0 |
-| 25d Put Wing (Spread / OI) | 46.46% / 32.0 |
-| Risk Note |  | convexity_gate: spread 26.9% |
+| IV 45d / RV 20d / Vol Ratio | 0.8335 / 1.0112 / 0.824 |
+| Primary 0.45d Spread / OI / DTE | 37.04% / 88 / 52 |
+| 25d Skew Norm / 5d Delta | 0.0529 / 0.0395 |
+| 25d Call Wing (Spread / OI) | 9.47% / 85.0 |
+| 25d Put Wing (Spread / OI) | 10.53% / 627.0 |
+| Risk Note |  | convexity_gate: spread 37.0%; OI 88 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.77%), QTUM (1.20%), SMH (1.04%)
 
 ## Adversarial Red Team
@@ -81,16 +81,16 @@ wiki_state_hash: accd60d3e2866a80fdd65799a6d16932308aa24adbda56c70e70030f18bacb0
 | Tribunal Summary | A=65 B=58 C=55 fin=78 mc=33085343421 kill=25% MODERATE_BULL |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CRDO]], [[MRVL]], [[RMBS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 36.62% | 2.15 | 0.5821 | 10.72% | 0.177 | 0.0 |
+| -30.7 | 45.83% | 2.15 | 1.4372 | 11.34% | 0.2452 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $326.30 was 57% above ALAB's recorded price of $207.05 (24 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $326.30 was 56% above ALAB's recorded price of $208.85 (24 analysts)
+- **[medium] `options_pc_ratio_extreme`:** ALAB put/call volume ratio reached the 99th percentile of its 1-year range (1.44): put activity is unusually heavy relative to this stock's own history.
 - **[medium] `sentiment_price_divergence`:** ALAB sentiment reads bullish (1.00) while the share price fell 2.3% on Dec 24
-- **[medium] `price_sentiment_divergence`:** ALAB price down 2.3% with significantly lower volume (1.39M vs 4.16M average, 0.3x), weak move that may not be sustainable
 <!-- STAGE5_END -->

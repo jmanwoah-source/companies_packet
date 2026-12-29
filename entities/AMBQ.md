@@ -3,12 +3,12 @@ ticker: AMBQ
 name: "Ambiq Micro, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 51.98
-quant_composite_score: 75.99
+net_score: 52.76
+quant_composite_score: 76.38
 market_cap: 1224387711.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
+conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 72c2ce63fb3a5895428658f911087041d620d1c559b23b9b710999e9a81236ac
+wiki_state_hash: bd90d286410ec814ac3d6773319cf4958a95c0b9ee6d51e170096a87b33dbfea
 ---
 
 # Ambiq Micro, Inc. (AMBQ)
@@ -32,24 +32,24 @@ wiki_state_hash: 72c2ce63fb3a5895428658f911087041d620d1c559b23b9b710999e9a81236a
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 51.98 / 75.99 |
+| Net Score / Quant Composite | 52.76 / 76.38 |
 | Market Cap | $1.22B (Sweet Spot $2B-$80B: No) |
 | Price | 49.21 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.814 / 0.324 |
+| Bull / Bear Edge | 0.738 / 0.239 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7183 / 0.8783 / 0.818 |
-| Primary 0.45d Spread / OI / DTE | 60.16% / 8 / 53 |
-| 25d Skew Norm / 5d Delta | 0.1584 / -0.0308 |
-| 25d Call Wing (Spread / OI) | 107.25% / 84.0 |
-| 25d Put Wing (Spread / OI) | 58.54% / 2.0 |
-| Risk Note |  | convexity_gate: spread 60.2%; OI 8 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.8099 / 0.8568 / 0.945 |
+| Primary 0.45d Spread / OI / DTE | 52.87% / 15 / 52 |
+| 25d Skew Norm / 5d Delta | -0.0649 / -0.0991 |
+| 25d Call Wing (Spread / OI) | 92.54% / 84.0 |
+| 25d Put Wing (Spread / OI) | 79.52% / 2.0 |
+| Risk Note |  | convexity_gate: spread 52.9%; OI 15 < 100 |
 
 ## Catalyst & Constituent ETFs
 

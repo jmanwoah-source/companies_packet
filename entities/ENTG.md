@@ -15,21 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.01
-s5_sv_pct: 63.01
+s5_d30: -29.07
+s5_sv_pct: 63.26
 s5_dtc: 3.07
-s5_pc_vol: 1.591
-s5_em_5d_pct: 8.66
-s5_div: 0.067
+s5_pc_vol: 0.644
+s5_em_5d_pct: 9.28
+s5_div: 0.09
 s5_wc_mat: 0.0
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/semi_subsystems
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 5500c179fa3ccd133c628564fee02ad03bbf779567c6c6ed4f369632d4bd2ba3
+wiki_state_hash: aff59dfb24b136b1448a0881cc3039e87b72f724eed7209992036360b547a453
 ---
 
 # Entegris, Inc. (ENTG)
@@ -52,29 +52,29 @@ wiki_state_hash: 5500c179fa3ccd133c628564fee02ad03bbf779567c6c6ed4f369632d4bd2ba
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6840 / 0.9662 / 0.708 |
-| Primary 0.45d Spread / OI / DTE | 20.56% / 23 / 53 |
-| 25d Skew Norm / 5d Delta | 0.1325 / 0.0608 |
-| 25d Call Wing (Spread / OI) | 48.15% / 214.0 |
-| 25d Put Wing (Spread / OI) | 31.11% / 48.0 |
-| Risk Note |  | convexity_gate: spread 20.6%; OI 23 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6925 / 0.9496 / 0.729 |
+| Primary 0.45d Spread / OI / DTE | 24.07% / 63 / 52 |
+| 25d Skew Norm / 5d Delta | 0.0956 / 0.0339 |
+| 25d Call Wing (Spread / OI) | 44.44% / 216.0 |
+| 25d Put Wing (Spread / OI) | 37.24% / 49.0 |
+| Risk Note |  | convexity_gate: spread 24.1%; OI 63 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MKSI]], [[Q]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 63.01% | 3.07 | 1.5909 | 8.66% | 0.0667 | 0.0 |
+| -29.07 | 63.26% | 3.07 | 0.6438 | 9.28% | 0.0897 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** ENTG sentiment reads bearish (-0.50) while the share price rose 2.5% on Dec 28
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on ENTG surged to 49% of volume, well above its 20-day avg of 21%
-- **[medium] `analyst_target_divergence`:** Analyst mean target $183.00 was 27% above ENTG's recorded price of $143.93 (15 analysts)
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on ENTG surged to 32% of volume, well above its 20-day avg of 20%
+- **[medium] `price_sentiment_divergence`:** ENTG price up 2.5% with lower than average volume (1.56M vs 2.92M average, 0.5x), weak move that may not be sustainable
 <!-- STAGE5_END -->

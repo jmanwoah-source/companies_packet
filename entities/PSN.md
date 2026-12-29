@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 25.01
+s5_d30: 9.54
+s5_sv_pct: 41.51
 s5_dtc: 5.16
-s5_pc_vol: 0.0
-s5_em_5d_pct: 6.46
+s5_pc_vol: 0.414
+s5_em_5d_pct: 4.81
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/defense
 - etf/jedi
@@ -31,7 +31,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 2f3c87c83b8282baff1484c029788212db53a4926ae8e6ff7a1bb843575791c7
+wiki_state_hash: 6adbc321198f1e56869b549fa856e67de1136120452b94a0dea5a28caec11977
 ---
 
 # Parsons Corporation (PSN)
@@ -55,25 +55,25 @@ wiki_state_hash: 2f3c87c83b8282baff1484c029788212db53a4926ae8e6ff7a1bb843575791c
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 53 |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 52 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
-| 25d Call Wing (Spread / OI) | 81.82% / 9.0 |
-| 25d Put Wing (Spread / OI) | 85.71% / 4.0 |
+| 25d Call Wing (Spread / OI) | 120.00% / 19.0 |
+| 25d Put Wing (Spread / OI) | 174.19% / 4.0 |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-10 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-10 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (1.62%), SHLD (0.94%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[LDOS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 25.01% | 5.16 | 0.0 | 6.46% | None | 0.0 |
+| 9.54 | 41.51% | 5.16 | 0.4138 | 4.81% | None | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `price_sentiment_divergence`:** PSN price down 2.0% with lower than average volume (687.84K vs 1.01M average, 0.7x), weak move that may not be sustainable

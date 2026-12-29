@@ -3,35 +3,34 @@ ticker: P
 name: "Everpure, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -11.87
-quant_composite_score: 44.07
+net_score: -7.68
+quant_composite_score: 46.16
 market_cap: 47076984350.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: "NORMAL"
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 41.39
+s5_d30: -28.18
+s5_sv_pct: 55.61
 s5_dtc: 3.76
-s5_pc_vol: 0.095
-s5_em_5d_pct: 8.04
-s5_div: -0.144
+s5_pc_vol: 0.435
+s5_em_5d_pct: 8.59
+s5_div: -0.045
 s5_wc_mat: 0.0
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/ai_infra
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/thin_risk
-- signal/retail_crowded
-wiki_state_hash: 6b31f044f2cad7eede82c2b78359b190e4ce40a1253b4cc4bc178d668878df32
+- liquidity/normal
+wiki_state_hash: f05625361f495a4fe7d57ebec8d0937d49f808127900ee7e271c7219d83fdaed
 ---
 
 # Everpure, Inc. (P)
@@ -42,40 +41,40 @@ wiki_state_hash: 6b31f044f2cad7eede82c2b78359b190e4ce40a1253b4cc4bc178d668878df3
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -11.87 / 44.07 |
+| Net Score / Quant Composite | -7.68 / 46.16 |
 | Market Cap | $47.08B (Sweet Spot $2B-$80B: Yes) |
 | Price | 140.69 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.462 / 0.563 |
+| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.498 / 0.563 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.7213 / 0.6730 / 1.072 |
-| Primary 0.45d Spread / OI / DTE | 18.87% / 869 / 53 |
-| 25d Skew Norm / 5d Delta | 0.0645 / -0.0301 |
-| 25d Call Wing (Spread / OI) | 43.48% / 285.0 |
-| 25d Put Wing (Spread / OI) | 16.04% / 114.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.7207 / 0.6614 / 1.090 |
+| Primary 0.45d Spread / OI / DTE | 11.52% / 869 / 52 |
+| 25d Skew Norm / 5d Delta | 0.0357 / -0.0202 |
+| 25d Call Wing (Spread / OI) | 43.14% / 142.0 |
+| 25d Put Wing (Spread / OI) | 14.88% / 192.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-24 (days: 58, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-24 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[DELL]], [[NTAP]], [[NTNX]], [[QMCO]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 41.39% | 3.76 | 0.0948 | 8.04% | -0.144 | 0.0 |
+| -28.18 | 55.61% | 3.76 | 0.4348 | 8.59% | -0.0447 | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `price_sentiment_divergence`:** P price down 2.1% with lower than average volume (1.35M vs 2.61M average, 0.5x), weak move that may not be sustainable
 - **[medium] `volume_drop_anomaly`:** P shows unusual volume drop: 1.18M vs 2.60M average (0.5x normal), indicating decreased interest or consolidation phase
 - **[medium] `price_sentiment_divergence`:** P price up 2.6% with significantly lower volume (0 vs 2.84M average, 0.0x), weak move that may not be sustainable
-- **[medium] `analyst_called_it`:** P rose 27.0% over the 5 sessions to Dec 18. Northland Securities raised its price target to $167 on Sep 24, 78 days before the move began. Of the 10 firms that published a price target on P in the 90 days before the move, 10 had revised upward, 0 had revised downward and 0 left targets unchanged.
 <!-- STAGE5_END -->

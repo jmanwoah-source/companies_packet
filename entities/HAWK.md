@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: c740210cc5725a1b472347cbd13937145d3a5928292723d20331f8d674d8186d
+wiki_state_hash: 0211899c1966a57c172f77a8e08daa93c1cc4db08905d9c04e6f02fc4ca6321c
 ---
 
 # HawkEye 360, Inc. (HAWK)
@@ -44,16 +44,16 @@ wiki_state_hash: c740210cc5725a1b472347cbd13937145d3a5928292723d20331f8d674d8186
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.7768 / 0.7288 / 1.066 |
-| Primary 0.45d Spread / OI / DTE | 57.78% / 177 / 53 |
+| IV 45d / RV 20d / Vol Ratio | 0.7465 / 0.7013 / 1.064 |
+| Primary 0.45d Spread / OI / DTE | 34.15% / 177 / 52 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 53.33% / 529.0 |
-| Risk Note |  | convexity_gate: spread 57.8% |
+| 25d Put Wing (Spread / OI) | 100.00% / 529.0 |
+| Risk Note |  | convexity_gate: spread 34.1% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 45, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 44, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

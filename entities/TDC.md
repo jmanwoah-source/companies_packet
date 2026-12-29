@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: fc952cb127eb8d177926d8d55d53b0fc69130b54992778d337ca8cc61d335e54
+wiki_state_hash: e7bdc93f5ba1e730f8c7d4fe6d87103d86e4bc60eb410fc80851bb66c55cb1d3
 ---
 
 # Teradata Corporation (TDC)
@@ -45,16 +45,16 @@ wiki_state_hash: fc952cb127eb8d177926d8d55d53b0fc69130b54992778d337ca8cc61d335e5
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.6065 / 0.4505 / 1.346 |
-| Primary 0.45d Spread / OI / DTE | 30.59% / 7 / 53 |
-| 25d Skew Norm / 5d Delta | 0.0012 / -0.0318 |
-| 25d Call Wing (Spread / OI) | 112.20% / 21.0 |
-| 25d Put Wing (Spread / OI) | 70.00% / 154.0 |
-| Risk Note |  | convexity_gate: spread 30.6%; OI 7 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5996 / 0.4481 / 1.338 |
+| Primary 0.45d Spread / OI / DTE | 44.71% / 27 / 52 |
+| 25d Skew Norm / 5d Delta | 0.0445 / -0.1344 |
+| 25d Call Wing (Spread / OI) | 97.67% / 21.0 |
+| 25d Put Wing (Spread / OI) | 79.07% / 154.0 |
+| Risk Note |  | convexity_gate: spread 44.7%; OI 27 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.05%)
 
 <!-- STAGE5_START -->

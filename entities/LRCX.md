@@ -3,8 +3,8 @@ ticker: LRCX
 name: "Lam Research Corporation"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 76.5
-quant_composite_score: 88.25
+net_score: 78.5
+quant_composite_score: 89.25
 market_cap: 223664067550.0
 execution_sweet_spot: false
 options_gate: "APPROVED"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.91
-s5_sv_pct: 27.39
+s5_d30: -19.89
+s5_sv_pct: 29.14
 s5_dtc: 3.18
-s5_pc_vol: 0.559
-s5_em_5d_pct: 7.84
-s5_div: 0.017
+s5_pc_vol: 0.793
+s5_em_5d_pct: 9.69
+s5_div: -0.016
 s5_wc_mat: 0.712
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/semi_subsystems
 - etf/qtum
@@ -33,7 +33,7 @@ tags:
 - liquidity/tight
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 51efda4c39ee72392fb355ffbbbff7d0c07812833f4efb12558794d32d87ce30
+wiki_state_hash: 7c967bdc466fe60eba44309d9167b4af99c61e0e2e02fca111653ed326699961
 ---
 
 # Lam Research Corporation (LRCX)
@@ -44,27 +44,27 @@ wiki_state_hash: 51efda4c39ee72392fb355ffbbbff7d0c07812833f4efb12558794d32d87ce3
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 76.50 / 88.25 |
+| Net Score / Quant Composite | 78.50 / 89.25 |
 | Market Cap | $223.66B (Sweet Spot $2B-$80B: No) |
 | Price | 179.05 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.891 / 0.034 |
+| Bull / Bear Edge | 0.934 / 0.034 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.6677 / 0.7323 / 0.912 |
-| Primary 0.45d Spread / OI / DTE | 7.00% / 989 / 53 |
-| 25d Skew Norm / 5d Delta | 0.0857 / 0.0119 |
-| 25d Call Wing (Spread / OI) | 2.77% / 977.0 |
-| 25d Put Wing (Spread / OI) | 15.38% / 871.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6751 / 0.7301 / 0.925 |
+| Primary 0.45d Spread / OI / DTE | 6.77% / 420 / 52 |
+| 25d Skew Norm / 5d Delta | 0.0680 / -0.0280 |
+| 25d Call Wing (Spread / OI) | 4.44% / 993.0 |
+| 25d Put Wing (Spread / OI) | 5.71% / 891.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 30, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-27 (days: 29, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: SMH (4.10%), QTUM (1.04%)
 
 ## Adversarial Red Team
@@ -78,18 +78,18 @@ wiki_state_hash: 51efda4c39ee72392fb355ffbbbff7d0c07812833f4efb12558794d32d87ce3
 | Tribunal Summary | Clean CALL setup. LRCX exhibits fortress balance sheet and strong fundamentals. No material red flags like dilution, churn, or inventory stalls. Standard semi cyclicality is the only headwind. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ACMR]], [[AMAT]], [[KLAC]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.91 | 27.39% | 3.18 | 0.5594 | 7.84% | 0.0174 | 0.712 |
+| -19.89 | 29.14% | 3.18 | 0.7934 | 9.69% | -0.0158 | 0.712 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $327.23 was 82% above LRCX's recorded price of $179.05 (30 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $327.23 was 76% above LRCX's recorded price of $185.93 (30 analysts)
+- **[medium] `price_sentiment_divergence`:** LRCX price up 3.8% with lower than average volume (9.43M vs 12.13M average, 0.8x), weak move that may not be sustainable
 - **[high] `volume_drop_anomaly`:** LRCX shows unusual volume drop: 3.76M vs 12.14M average (0.3x normal), indicating decreased interest or consolidation phase
-- **[medium] `options_pc_ratio_extreme`:** LRCX put/call volume ratio reached the 99th percentile of its 1-year range (2.81): put activity is unusually heavy relative to this stock's own history.
 
 ### SEC Item 1A Risk Diff (10-Q 2026-10-22, mat=0.712)
 - [MODIFIED] Lam Research Corporation 2027 Q1 10-Q 24

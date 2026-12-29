@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 02d5ca6d30ebf78baa2d7d2943df53773cf0d226ef1b53e5243316c709a33b08
+wiki_state_hash: ba14101b4d2676ffeeab84c51aee50b524c44c05914c182eec3964af59328a5c
 ---
 
 # Applied Aerospace & Defense, Inc. (AADX)
@@ -48,7 +48,7 @@ wiki_state_hash: 02d5ca6d30ebf78baa2d7d2943df53773cf0d226ef1b53e5243316c709a33b0
 | Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 52.63% / 577.0 |
+| 25d Put Wing (Spread / OI) | 66.67% / 577.0 |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs

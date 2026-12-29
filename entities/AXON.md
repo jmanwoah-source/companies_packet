@@ -3,8 +3,8 @@ ticker: AXON
 name: "Axon Enterprise, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -46.58
-quant_composite_score: 26.71
+net_score: -54.33
+quant_composite_score: 22.84
 market_cap: 35873547331.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,21 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -10.44
-s5_sv_pct: 41.11
+s5_d30: -41.14
+s5_sv_pct: 56.72
 s5_dtc: 4.42
-s5_pc_vol: 1.368
-s5_em_5d_pct: 7.15
-s5_div: -0.228
+s5_pc_vol: 2.702
+s5_em_5d_pct: 7.42
+s5_div: -0.263
 s5_wc_mat: 0.0
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/defense
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 8b50563f813d80f98505b5fd25bb08d7bbcc3e0f6e524360763fef18891df927
+wiki_state_hash: 67b6786d6f2f2e482f3ce7ce04c12b2f73172cb4b6dbe68034f8cd64e26d01d2
 ---
 
 # Axon Enterprise, Inc. (AXON)
@@ -40,28 +40,28 @@ wiki_state_hash: 8b50563f813d80f98505b5fd25bb08d7bbcc3e0f6e524360763fef18891df92
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -46.58 / 26.71 |
+| Net Score / Quant Composite | -54.33 / 22.84 |
 | Market Cap | $35.87B (Sweet Spot $2B-$80B: Yes) |
 | Price | 440.53 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.306 / 0.735 |
+| Bull / Bear Edge | 0.270 / 0.787 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.5337 / 0.5309 / 1.005 |
-| Primary 0.45d Spread / OI / DTE | 29.61% / 44 / 53 |
-| 25d Skew Norm / 5d Delta | 0.0193 / -0.0005 |
-| 25d Call Wing (Spread / OI) | 46.40% / 11.0 |
-| 25d Put Wing (Spread / OI) | 13.72% / 6.0 |
-| Risk Note |  | convexity_gate: spread 29.6%; OI 44 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.5403 / 0.5140 / 1.051 |
+| Primary 0.45d Spread / OI / DTE | 25.96% / 110 / 52 |
+| 25d Skew Norm / 5d Delta | 0.0900 / 0.0839 |
+| 25d Call Wing (Spread / OI) | 72.34% / 44.0 |
+| 25d Put Wing (Spread / OI) | 62.94% / 15.0 |
+| Risk Note |  | convexity_gate: spread 26.0% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-23 (days: 57, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-23 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -77,13 +77,13 @@ wiki_state_hash: 8b50563f813d80f98505b5fd25bb08d7bbcc3e0f6e524360763fef18891df92
 | Tribunal Summary | A=67 B=53 C=65 fin={'total': 56, 'adjusted': 56, 'data_coverage': 1.0, 'sub_scores': {'revenue_growth_20': 20, 'margin_profile_20': 0, 'balance_sheet_20': 20, 'cash_liquidity_20': 8, 'profitability_20': 8}, 'gap_bands': []} mc=24485998563 kill=10% MODERATE_BULL |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -10.44 | 41.11% | 4.42 | 1.3683 | 7.15% | -0.2283 | 0.0 |
+| -41.14 | 56.72% | 4.42 | 2.7018 | 7.42% | -0.2627 | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `price_sentiment_divergence`:** AXON price up 3.9% with lower than average volume (769.74K vs 1.48M average, 0.5x), weak move that may not be sustainable

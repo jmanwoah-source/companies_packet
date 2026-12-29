@@ -7,31 +7,30 @@ net_score: 27.09
 quant_composite_score: 63.55
 market_cap: 9997801460.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_ENERGY_MATERIALS]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: 0.0
-s5_sv_pct: 61.16
+s5_sv_pct: 54.87
 s5_dtc: 7.75
 s5_pc_vol: 3.0
-s5_em_5d_pct: 5.36
+s5_em_5d_pct: 5.57
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/energy_materials
 - etf/grid
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
-wiki_state_hash: b166db049c121a1f83e562d1824eecd803863da4522bf8717c424c69e6f33cea
+- gate/note_low_liq
+wiki_state_hash: b057ff70937883f22555baf3ae9e7691b4ff27fff5c89362898fb889289f61bf
 ---
 
 # Littelfuse, Inc. (LFUS)
@@ -45,35 +44,35 @@ wiki_state_hash: b166db049c121a1f83e562d1824eecd803863da4522bf8717c424c69e6f33ce
 | Net Score / Quant Composite | 27.09 / 63.55 |
 | Market Cap | $10.00B (Sweet Spot $2B-$80B: Yes) |
 | Price | 393.56 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.617 / 0.381 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.4589 / 0.4367 / 1.051 |
-| Primary 0.45d Spread / OI / DTE | 16.59% / 0 / 53 |
-| 25d Skew Norm / 5d Delta | 0.1111 / 0.0007 |
-| 25d Call Wing (Spread / OI) | 39.22% / 0.0 |
-| 25d Put Wing (Spread / OI) | 33.96% / 0.0 |
-| Risk Note |  | convexity_gate: OI 0 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.4652 / 0.4157 / 1.119 |
+| Primary 0.45d Spread / OI / DTE | 20.33% / 0 / 52 |
+| 25d Skew Norm / 5d Delta | 0.1363 / 0.0064 |
+| 25d Call Wing (Spread / OI) | 51.69% / 0.0 |
+| 25d Put Wing (Spread / OI) | 35.81% / 18.0 |
+| Risk Note |  | convexity_gate: spread 20.3%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 30, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-27 (days: 29, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: GRID (0.04%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[DIOD]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 61.16% | 7.75 | 3.0 | 5.36% | None | 0.0 |
+| 0.0 | 54.87% | 7.75 | 3.0 | 5.57% | None | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on LFUS surged to 26% of volume, well above its 20-day avg of 14%

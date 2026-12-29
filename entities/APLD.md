@@ -7,34 +7,31 @@ net_score: -58.08
 quant_composite_score: 20.96
 market_cap: 3556072766.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 8.03
-s5_sv_pct: 44.87
+s5_action: "MONITOR"
+s5_d30: -25.53
+s5_sv_pct: 32.89
 s5_dtc: 2.56
-s5_pc_vol: 0.294
-s5_em_5d_pct: 15.19
-s5_div: 0.148
+s5_pc_vol: 0.318
+s5_em_5d_pct: 14.36
+s5_div: 0.168
 s5_wc_mat: 0.0
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/ai_infra
 - etf/dtcr
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/thin_risk
-- action/veto_squeeze
-- signal/squeeze_veto
+- gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: eb768ae2ae9f6b5f2b62d017364215b1bcc548c422a701fb8ebbb3cfae5d7545
+wiki_state_hash: 11905642f21870a668139511b0f02b0f0525e2e3334ac69583dfbbd778b4669b
 ---
 
 # Applied Digital Corp. (APLD)
@@ -48,24 +45,25 @@ wiki_state_hash: eb768ae2ae9f6b5f2b62d017364215b1bcc548c422a701fb8ebbb3cfae5d754
 | Net Score / Quant Composite | -58.08 / 20.96 |
 | Market Cap | $3.56B (Sweet Spot $2B-$80B: Yes) |
 | Price | 11.76 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.307 / 0.871 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 1.0101 / 1.0770 / 0.938 |
-| Primary 0.45d Spread / OI / DTE | 12.39% / 977 / 53 |
-| 25d Skew Norm / 5d Delta | 0.0358 / -0.0546 |
-| 25d Call Wing (Spread / OI) | 36.00% / 356.0 |
-| 25d Put Wing (Spread / OI) | 16.09% / 1189.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 1.0617 / 1.0572 / 1.004 |
+| Primary 0.45d Spread / OI / DTE | 28.78% / 523 / 52 |
+| 25d Skew Norm / 5d Delta | -0.0375 / -0.0743 |
+| 25d Call Wing (Spread / OI) | 13.95% / 720.0 |
+| 25d Put Wing (Spread / OI) | 23.73% / 1260.0 |
+| Risk Note |  | convexity_gate: spread 28.8% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-07 (days: 10, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-07 (days: 9, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: DTCR (2.05%)
 
 ## Adversarial Red Team
@@ -79,16 +77,16 @@ wiki_state_hash: eb768ae2ae9f6b5f2b62d017364215b1bcc548c422a701fb8ebbb3cfae5d754
 | Tribunal Summary | Low AltmanZ (0.46) confirms distress thesis. However, CEO explicitly notes bond market challenges and reliance on refinancing, introducing liquidity risk that could support stock if debt is restructured favorably. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
+## Stage 5: Live Signal Telemetry (2026-12-29)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 8.03 | 44.87% | 2.56 | 0.2945 | 15.19% | 0.1482 | 0.0 |
+| -25.53 | 32.89% | 2.56 | 0.3181 | 14.36% | 0.1676 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $49.12 was 317% above APLD's recorded price of $11.76 (17 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $49.12 was 312% above APLD's recorded price of $11.91 (17 analysts)
 - **[medium] `sentiment_price_divergence`:** APLD sentiment reads bearish (-0.30) while the share price rose 8.4% on Dec 23
 - **[high] `options_pc_ratio_extreme`:** APLD put/call volume ratio reached the 100th percentile of its 1-year range (1.06): put activity is unusually heavy relative to this stock's own history.
 

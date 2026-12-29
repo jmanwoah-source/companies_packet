@@ -3,8 +3,8 @@ ticker: FEIM
 name: "Frequency Electronics, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 75.36
-quant_composite_score: 87.68
+net_score: 66.17
+quant_composite_score: 83.09
 market_cap: 1091268534.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: e110c0c82ec904e92a4554c7f65ad7da4e3b74230b6ea57f12dbb0815de5dea1
+wiki_state_hash: c836f6c9e23ec28e222e13f4863278dbb0daf17f716a3f4b40c9b70f7cc4e59f
 ---
 
 # Frequency Electronics, Inc. (FEIM)
@@ -32,28 +32,28 @@ wiki_state_hash: e110c0c82ec904e92a4554c7f65ad7da4e3b74230b6ea57f12dbb0815de5dea
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 75.36 / 87.68 |
+| Net Score / Quant Composite | 66.17 / 83.09 |
 | Market Cap | $1.09B (Sweet Spot $2B-$80B: No) |
 | Price | 96.79 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.015 / 0.181 |
+| Bull / Bear Edge | 0.918 / 0.241 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7242 / 1.0446 / 0.693 |
-| Primary 0.45d Spread / OI / DTE | 33.33% / 31 / 53 |
-| 25d Skew Norm / 5d Delta | -0.0272 / -0.1124 |
-| 25d Call Wing (Spread / OI) | 89.47% / 37.0 |
-| 25d Put Wing (Spread / OI) | 71.79% / 3.0 |
-| Risk Note |  | convexity_gate: spread 33.3%; OI 31 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6799 / 1.0571 / 0.643 |
+| Primary 0.45d Spread / OI / DTE | 41.56% / 55 / 52 |
+| 25d Skew Norm / 5d Delta | 0.1112 / 0.2137 |
+| 25d Call Wing (Spread / OI) | 84.06% / 6.0 |
+| 25d Put Wing (Spread / OI) | 73.91% / 9.0 |
+| Risk Note |  | convexity_gate: spread 41.6%; OI 55 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-09 (days: -19, tag: CLEAN_WINDOW)
+- Earnings: 2026-12-09 (days: -20, tag: CLEAN_WINDOW)
 - Constituent ETFs: JEDI (4.71%)
 
 <!-- STAGE5_START -->

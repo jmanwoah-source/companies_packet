@@ -2,9 +2,9 @@
 ticker: CRWV
 name: "CoreWeave, Inc. Class A Common Stock"
 pillar: NEXTGEN_COMPUTE
-tier: NEUTRAL
-net_score: -84.68
-quant_composite_score: 7.66
+tier: WATCHLIST
+net_score: -87.26
+quant_composite_score: 6.37
 market_cap: 32126320557.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -15,25 +15,25 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 3.16
-s5_sv_pct: 41.09
+s5_d30: -21.1
+s5_sv_pct: 43.47
 s5_dtc: 2.1
-s5_pc_vol: 0.523
-s5_em_5d_pct: 10.65
-s5_div: 0.024
+s5_pc_vol: 0.867
+s5_em_5d_pct: 11.48
+s5_div: 0.066
 s5_wc_mat: 0.704
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
 - mcap/large
 - mcap/sweet_spot_2b_80b
-- tier/neutral
+- tier/watchlist
 - gate/approved
 - liquidity/tight
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 0db12d750954a5a2a8a43f02e606d45be4230c3bc62eff4bfe162e5a64a42ab1
+wiki_state_hash: 6c74541e16d8ef3bbb97e27929ca69093c4da256f231b014631514090644c008
 ---
 
 # CoreWeave, Inc. Class A Common Stock (CRWV)
@@ -43,28 +43,28 @@ wiki_state_hash: 0db12d750954a5a2a8a43f02e606d45be4230c3bc62eff4bfe162e5a64a42ab
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
-| Tier | NEUTRAL |
-| Net Score / Quant Composite | -84.68 / 7.66 |
+| Tier | WATCHLIST |
+| Net Score / Quant Composite | -87.26 / 6.37 |
 | Market Cap | $32.13B (Sweet Spot $2B-$80B: Yes) |
 | Price | 57.05 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.099 / 1.157 |
+| Bull / Bear Edge | 0.043 / 1.185 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8203 / 1.0565 / 0.776 |
-| Primary 0.45d Spread / OI / DTE | 4.30% / 5056 / 53 |
-| 25d Skew Norm / 5d Delta | 0.0963 / -0.0231 |
-| 25d Call Wing (Spread / OI) | 3.57% / 19877.0 |
-| 25d Put Wing (Spread / OI) | 15.79% / 14178.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8365 / 1.0534 / 0.794 |
+| Primary 0.45d Spread / OI / DTE | 6.06% / 6343 / 52 |
+| 25d Skew Norm / 5d Delta | 0.0636 / -0.0111 |
+| 25d Call Wing (Spread / OI) | 7.07% / 19972.0 |
+| 25d Put Wing (Spread / OI) | 4.94% / 13825.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-25 (days: 59, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-25 (days: 58, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.35%)
 
 ## Adversarial Red Team
@@ -78,17 +78,17 @@ wiki_state_hash: 0db12d750954a5a2a8a43f02e606d45be4230c3bc62eff4bfe162e5a64a42ab
 | Tribunal Summary | PUT thesis is fundamentally broken. Despite low AltmanZ, the 10-K and transcript reveal a hyper-growth monopoly with $133B backlog, rising margins, and sold-out capacity through 2027. This is a classic short-squeeze setup, not a distress play. The 'distress' metrics are misleading for a high-growth infra provider. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[NBIS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 3.16 | 41.09% | 2.1 | 0.5233 | 10.65% | 0.0238 | 0.704 |
+| -21.1 | 43.47% | 2.1 | 0.8672 | 11.48% | 0.0661 | 0.704 |
 
 ### PRO Anomalies
+- **[medium] `analyst_target_divergence`:** Analyst mean target $105.68 was 82% above CRWV's recorded price of $57.79 (41 analysts)
 - **[high] `company_kpi_trend`:** CRWV: Active Power (Approximate MW) up 188.1% year over year, Q3 2025 to Q3 2026 (favorable)
-- **[medium] `analyst_target_divergence`:** Analyst mean target $105.68 was 85% above CRWV's recorded price of $57.05 (41 analysts)
 - **[medium] `price_sentiment_divergence`:** CRWV price up 2.4% with lower than average volume (27.04M vs 51.77M average, 0.5x), weak move that may not be sustainable
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-12, mat=0.704)

@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 7854d95b592913dff92dbe7f8b89df853c74cf59b20165260af7c1b50f41b521
+wiki_state_hash: bcbae008ffd6158f212f398f575fd4b6ff31a99d7d24bc60233aa82902dbf739
 ---
 
 # C3.ai, Inc. (AI)
@@ -44,12 +44,12 @@ wiki_state_hash: 7854d95b592913dff92dbe7f8b89df853c74cf59b20165260af7c1b50f41b52
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6654 / 1.5835 / 0.420 |
-| Primary 0.45d Spread / OI / DTE | 23.38% / 1018 / 53 |
+| IV 45d / RV 20d / Vol Ratio | 0.6620 / 1.5723 / 0.421 |
+| Primary 0.45d Spread / OI / DTE | 28.57% / 1402 / 52 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 23.4% |
+| Risk Note |  | convexity_gate: spread 28.6% |
 
 ## Catalyst & Constituent ETFs
 

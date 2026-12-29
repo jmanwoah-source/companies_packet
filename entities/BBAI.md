@@ -11,25 +11,25 @@ options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -13.56
-s5_sv_pct: 52.83
+s5_d30: 9.1
+s5_sv_pct: 52.51
 s5_dtc: 6.35
-s5_pc_vol: 0.064
-s5_em_5d_pct: 38.14
+s5_pc_vol: 0.174
+s5_em_5d_pct: 13.61
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/defense
 - etf/shld
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: fe7cf80bde560fdb2d829d7ec9c72bfa18f38d2757adcc38cc9a22d8c04e3de7
+wiki_state_hash: 0f86e44dce4b789d65ad1018132c69c09eb4964334e01c7f6be7c26cb4afcae8
 ---
 
 # BigBear.ai Holdings, Inc. (BBAI)
@@ -44,7 +44,7 @@ wiki_state_hash: fe7cf80bde560fdb2d829d7ec9c72bfa18f38d2757adcc38cc9a22d8c04e3de
 | Market Cap | $794.3M (Sweet Spot $2B-$80B: No) |
 | Price | 1.65 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
 | Bull / Bear Edge | 0.180 / 0.840 |
 
 ## 45-DTE Options Surface
@@ -53,10 +53,10 @@ wiki_state_hash: fe7cf80bde560fdb2d829d7ec9c72bfa18f38d2757adcc38cc9a22d8c04e3de
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 52 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 175.00% / 119.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
@@ -65,13 +65,13 @@ wiki_state_hash: fe7cf80bde560fdb2d829d7ec9c72bfa18f38d2757adcc38cc9a22d8c04e3de
 - Constituent ETFs: SHLD (0.13%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -13.56 | 52.83% | 6.35 | 0.0639 | 38.14% | None | 0.0 |
+| 9.1 | 52.51% | 6.35 | 0.1744 | 13.61% | None | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `analyst_target_divergence`:** Analyst mean target $3.50 was 112% above BBAI's recorded price of $1.65 (3 analysts)

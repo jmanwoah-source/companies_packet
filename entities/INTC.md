@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -8.32
-s5_sv_pct: 30.56
+s5_d30: -19.74
+s5_sv_pct: 44.63
 s5_dtc: 2.09
-s5_pc_vol: 0.41
-s5_em_5d_pct: 8.59
-s5_div: 0.037
+s5_pc_vol: 0.664
+s5_em_5d_pct: 10.31
+s5_div: 0.061
 s5_wc_mat: 0.0
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/semi_subsystems
 - etf/dtcr
@@ -34,7 +34,7 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 861e26106102b79a31268ae553607196b8086a96e25d6d26ad08aa8d58c1f3cf
+wiki_state_hash: 53bdd92b79f64e37e4a6eea093250a2b941cea0ed9129a34f6e392a363b15f7b
 ---
 
 # Intel Corp. (INTC)
@@ -57,28 +57,28 @@ wiki_state_hash: 861e26106102b79a31268ae553607196b8086a96e25d6d26ad08aa8d58c1f3c
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.6782 / 0.7338 / 0.924 |
-| Primary 0.45d Spread / OI / DTE | 2.70% / 51126 / 53 |
-| 25d Skew Norm / 5d Delta | 0.0162 / -0.0074 |
-| 25d Call Wing (Spread / OI) | 4.97% / 16602.0 |
-| 25d Put Wing (Spread / OI) | 2.56% / 22019.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.6862 / 0.7147 / 0.960 |
+| Primary 0.45d Spread / OI / DTE | 2.99% / 31584 / 52 |
+| 25d Skew Norm / 5d Delta | 0.0315 / -0.0193 |
+| 25d Call Wing (Spread / OI) | 2.78% / 16915.0 |
+| 25d Put Wing (Spread / OI) | 1.94% / 20930.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-28 (days: 31, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-28 (days: 30, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: SMH (4.36%), XSD (2.53%), DTCR (1.24%), QTUM (1.10%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[GFS]], [[TSEM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -8.32 | 30.56% | 2.09 | 0.41 | 8.59% | 0.0374 | 0.0 |
+| -19.74 | 44.63% | 2.09 | 0.6637 | 10.31% | 0.0615 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $86.81 was 52% above INTC's recorded price of $57.07 (42 analysts)
-- **[medium] `volume_drop_anomaly`:** INTC shows unusual volume drop: 39.51M vs 89.83M average (0.4x normal), indicating decreased interest or consolidation phase
-- **[high] `options_pc_ratio_extreme`:** INTC put/call volume ratio reached the 99th percentile of its 1-year range (1.30): put activity is unusually heavy relative to this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $86.81 was 48% above INTC's recorded price of $58.44 (42 analysts)
+- **[medium] `sentiment_price_divergence`:** INTC sentiment reads bearish (-0.24) while the share price rose 2.4% on Dec 28
+- **[medium] `price_sentiment_divergence`:** INTC price up 2.4% with significantly lower volume (0 vs 87.27M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

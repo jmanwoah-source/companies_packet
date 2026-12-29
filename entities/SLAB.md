@@ -16,13 +16,13 @@ pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
 s5_d30: 0.0
-s5_sv_pct: 40.16
+s5_sv_pct: 46.85
 s5_dtc: 6.02
-s5_pc_vol: null
-s5_em_5d_pct: 1.24
+s5_pc_vol: 9.0
+s5_em_5d_pct: 1.38
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -31,7 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - signal/skew_extreme
-wiki_state_hash: db7b38099801f6fc70d7ce64c7a4d7985009a708fc8b26090174df55d683c2c5
+wiki_state_hash: b5eafc0101ad53f425286dd12e174b0353d65882a67d7a6424075dc9e379727a
 ---
 
 # Silicon Laboratories Inc. (SLAB)
@@ -63,20 +63,20 @@ wiki_state_hash: db7b38099801f6fc70d7ce64c7a4d7985009a708fc8b26090174df55d683c2c
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 37, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 36, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.52%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MCHP]], [[ON]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 40.16% | 6.02 | None | 1.24% | None | 0.0 |
+| 0.0 | 46.85% | 6.02 | 9.0 | 1.38% | None | 0.0 |
 
 ### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** SLAB sentiment reads bullish (1.00) while the share price fell 0.6% on Dec 28
 - **[medium] `volume_drop_anomaly`:** SLAB shows unusual volume drop: 150.16K vs 454.34K average (0.3x normal), indicating decreased interest or consolidation phase
 - **[medium] `options_skew_extreme`:** SLAB 25-delta skew flattened to the 5th percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
-- **[medium] `options_skew_extreme`:** SLAB 25-delta skew flattened to the 4th percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
 <!-- STAGE5_END -->

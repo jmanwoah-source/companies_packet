@@ -3,8 +3,8 @@ ticker: WIT
 name: "Wipro Limited"
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 36.18
-quant_composite_score: 68.09
+net_score: 31.42
+quant_composite_score: 65.71
 market_cap: 20283523450.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -9.54
-s5_sv_pct: 47.52
+s5_d30: -28.1
+s5_sv_pct: 60.07
 s5_dtc: 12.99
-s5_pc_vol: 3.333
-s5_em_5d_pct: 26.8
-s5_div: 0.25
+s5_pc_vol: 1.0
+s5_em_5d_pct: 21.92
+s5_div: 0.389
 s5_wc_mat: null
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 98e862ffab54b80bdc954cf541aa2da5727470c72f173c0a20427abfab26d26a
+wiki_state_hash: 767a3154a7dc0a41cdfcc96c0958c0de25d73616518af467901597a9adb7093e
 ---
 
 # Wipro Limited (WIT)
@@ -41,12 +41,12 @@ wiki_state_hash: 98e862ffab54b80bdc954cf541aa2da5727470c72f173c0a20427abfab26d26
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 36.18 / 68.09 |
+| Net Score / Quant Composite | 31.42 / 65.71 |
 | Market Cap | $20.28B (Sweet Spot $2B-$80B: Yes) |
 | Price | 2.05 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.672 / 0.350 |
+| Bull / Bear Edge | 0.635 / 0.358 |
 
 ## 45-DTE Options Surface
 
@@ -62,17 +62,17 @@ wiki_state_hash: 98e862ffab54b80bdc954cf541aa2da5727470c72f173c0a20427abfab26d26
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-15 (days: 18, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-15 (days: 17, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: QTUM (1.01%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -9.54 | 47.52% | 12.99 | 3.3333 | 26.8% | 0.25 | None |
+| -28.1 | 60.07% | 12.99 | 1.0 | 21.92% | 0.3889 | None |
 
 ### PRO Anomalies
 - **[medium] `volume_drop_anomaly`:** WIT shows unusual volume drop: 2.52M vs 7.08M average (0.4x normal), indicating decreased interest or consolidation phase

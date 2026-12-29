@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 4.01
-s5_sv_pct: 46.11
+s5_d30: 9.54
+s5_sv_pct: 61.47
 s5_dtc: 4.51
-s5_pc_vol: 0.127
-s5_em_5d_pct: 7.56
+s5_pc_vol: 0.157
+s5_em_5d_pct: 8.11
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 57321e51ffba62175d3fba93b1f24464a4180ba56b985dc1394f531a41b7349c
+wiki_state_hash: 9117cbadf288a9247343276a59e66961ee0fd9da6e49e674fb7bd271869e1f7b
 ---
 
 # Axcelis Technologies, Inc. (ACLS)
@@ -53,29 +53,29 @@ wiki_state_hash: 57321e51ffba62175d3fba93b1f24464a4180ba56b985dc1394f531a41b7349
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6077 / 0.7263 / 0.837 |
-| Primary 0.45d Spread / OI / DTE | 66.67% / 6 / 53 |
-| 25d Skew Norm / 5d Delta | 0.0142 / -0.1049 |
-| 25d Call Wing (Spread / OI) | 92.68% / 4.0 |
-| 25d Put Wing (Spread / OI) | 80.70% / 1.0 |
-| Risk Note |  | convexity_gate: spread 66.7%; OI 6 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6102 / 0.6903 / 0.884 |
+| Primary 0.45d Spread / OI / DTE | 58.99% / 0 / 52 |
+| 25d Skew Norm / 5d Delta | 0.0264 / -0.0594 |
+| 25d Call Wing (Spread / OI) | 116.13% / 8.0 |
+| 25d Put Wing (Spread / OI) | 97.14% / 3.0 |
+| Risk Note |  | convexity_gate: spread 59.0%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 50, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 49, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[ACMR]], [[AEHR]], [[AMAT]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4.01 | 46.11% | 4.51 | 0.127 | 7.56% | None | 0.0 |
+| 9.54 | 61.47% | 4.51 | 0.1569 | 8.11% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $128.33 was 33% above ACLS's recorded price of $96.24 (3 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $128.33 was 32% above ACLS's recorded price of $96.85 (3 analysts)
 - **[medium] `short_interest_spike`:** Short interest in ACLS rose 32% to 1.76M shares (5.8% of float, ~5.1 days to cover)
 - **[medium] `price_sentiment_divergence`:** ACLS price down 2.6% with significantly lower volume (68.19K vs 308.81K average, 0.2x), weak move that may not be sustainable
 <!-- STAGE5_END -->

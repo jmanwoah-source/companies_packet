@@ -3,8 +3,8 @@ ticker: HWM
 name: "Howmet Aerospace Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 78.35
-quant_composite_score: 89.18
+net_score: 79.93
+quant_composite_score: 89.97
 market_cap: 99351496822.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 13.56
-s5_sv_pct: 68.32
+s5_d30: 26.52
+s5_sv_pct: 47.92
 s5_dtc: 3.9
-s5_pc_vol: 0.67
-s5_em_5d_pct: 4.26
-s5_div: 0.002
+s5_pc_vol: 0.32
+s5_em_5d_pct: 4.4
+s5_div: -0.084
 s5_wc_mat: 0.0
-s5_updated: "2026-12-28"
+s5_updated: "2026-12-29"
 tags:
 - pillar/defense
 - mcap/mega_corridor
@@ -31,7 +31,7 @@ tags:
 - action/veto_squeeze
 - signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: d78a69a3b25e0decdd09556c31e5e70af957c67d55c65c14fad9207c13ad654d
+wiki_state_hash: fe4135ac080eb36777b2f7708125dc579dd56357070d7016e42a3ecf4e1fbee5
 ---
 
 # Howmet Aerospace Inc. (HWM)
@@ -42,28 +42,28 @@ wiki_state_hash: d78a69a3b25e0decdd09556c31e5e70af957c67d55c65c14fad9207c13ad654
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 78.35 / 89.18 |
+| Net Score / Quant Composite | 79.93 / 89.97 |
 | Market Cap | $99.35B (Sweet Spot $2B-$80B: No) |
 | Price | 249.84 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.922 / 0.026 |
+| Bull / Bear Edge | 0.959 / 0.026 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3532 / 0.3313 / 1.066 |
-| Primary 0.45d Spread / OI / DTE | 26.18% / 25 / 53 |
-| 25d Skew Norm / 5d Delta | 0.0685 / -0.0989 |
-| 25d Call Wing (Spread / OI) | 93.17% / 15.0 |
-| 25d Put Wing (Spread / OI) | 57.14% / 3.0 |
-| Risk Note |  | convexity_gate: spread 26.2%; OI 25 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3559 / 0.3233 / 1.101 |
+| Primary 0.45d Spread / OI / DTE | 20.00% / 30 / 52 |
+| 25d Skew Norm / 5d Delta | 0.0253 / -0.0836 |
+| 25d Call Wing (Spread / OI) | 61.44% / 15.0 |
+| 25d Put Wing (Spread / OI) | 48.65% / 4.0 |
+| Risk Note |  | convexity_gate: spread 20.0%; OI 30 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 50, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 49, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 ## Adversarial Red Team
@@ -77,13 +77,13 @@ wiki_state_hash: d78a69a3b25e0decdd09556c31e5e70af957c67d55c65c14fad9207c13ad654
 | Tribunal Summary | Risk: Labor disputes, environmental compliance, climate regulation costs. Sentiment anomaly (-0.50) and short vol positioning (41.95%) suggest short-term volatility, but fundamentals (29% rev growth, 32.5% margin) and fortress balance sheet support the long call thesis. No dilution or churn. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-28)
+## Stage 5: Live Signal Telemetry (2026-12-29)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]]
 - **Sympathy Peers:** [[ARXS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 13.56 | 68.32% | 3.9 | 0.6702 | 4.26% | 0.0021 | 0.0 |
+| 26.52 | 47.92% | 3.9 | 0.3204 | 4.4% | -0.0843 | 0.0 |
 
 ### PRO Anomalies
 - **[high] `short_volume_ratio_spike`:** Short selling pressure on HWM surged to 33% of volume, well above its 20-day avg of 15%
