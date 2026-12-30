@@ -15,21 +15,21 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 9.1
-s5_sv_pct: 52.51
+s5_d30: -13.43
+s5_sv_pct: 49.89
 s5_dtc: 6.35
-s5_pc_vol: 0.174
-s5_em_5d_pct: 13.61
+s5_pc_vol: 0.234
+s5_em_5d_pct: 12.99
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-29"
+s5_updated: "2026-12-30"
 tags:
 - pillar/defense
 - etf/shld
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 0f86e44dce4b789d65ad1018132c69c09eb4964334e01c7f6be7c26cb4afcae8
+wiki_state_hash: 6a0f8bde639cd867adec6d329ec8c9571aa00e297483bc08b76e56f071d77ffe
 ---
 
 # BigBear.ai Holdings, Inc. (BBAI)
@@ -53,7 +53,7 @@ wiki_state_hash: 0f86e44dce4b789d65ad1018132c69c09eb4964334e01c7f6be7c26cb4afcae
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 52 |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
@@ -65,16 +65,16 @@ wiki_state_hash: 0f86e44dce4b789d65ad1018132c69c09eb4964334e01c7f6be7c26cb4afcae
 - Constituent ETFs: SHLD (0.13%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-29)
+## Stage 5: Live Signal Telemetry (2026-12-30)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 9.1 | 52.51% | 6.35 | 0.1744 | 13.61% | None | 0.0 |
+| -13.43 | 49.89% | 6.35 | 0.2337 | 12.99% | None | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $3.50 was 112% above BBAI's recorded price of $1.65 (3 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $3.50 was 105% above BBAI's recorded price of $1.70 (3 analysts)
+- **[medium] `price_sentiment_divergence`:** BBAI price up 3.0% with significantly lower volume (0 vs 24.07M average, 0.0x), weak move that may not be sustainable
 - **[medium] `price_sentiment_divergence`:** BBAI price up 2.5% with lower than average volume (14.36M vs 21.73M average, 0.7x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** BBAI sentiment reads bullish (0.33) while the share price fell 3.0% on Dec 23
 <!-- STAGE5_END -->

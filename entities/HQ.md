@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: a63dcce714b869327b7953debf65daaccdbeb5f4631ce58f558d84e6200d1a77
+wiki_state_hash: 22a1fc8ec0bdd8e3f2cb758e882711a2c57b8774d0c2900a4c77f0fd9e8413af
 ---
 
 # Horizon Quantum Holdings Ltd. Class A Ordinary Shares (HQ)
@@ -44,12 +44,12 @@ wiki_state_hash: a63dcce714b869327b7953debf65daaccdbeb5f4631ce58f558d84e6200d1a7
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 1.1232 / 1.0033 / 1.119 |
-| Primary 0.45d Spread / OI / DTE | 136.36% / 38 / 52 |
+| IV 45d / RV 20d / Vol Ratio | 0.9747 / 0.9997 / 0.975 |
+| Primary 0.45d Spread / OI / DTE | 58.82% / 38 / 51 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 144.44% / 266.0 |
-| Risk Note |  | convexity_gate: spread 136.4%; OI 38 < 100 |
+| 25d Put Wing (Spread / OI) | 110.00% / 271.0 |
+| Risk Note |  | convexity_gate: spread 58.8%; OI 38 < 100 |
 
 ## Catalyst & Constituent ETFs
 

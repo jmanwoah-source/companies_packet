@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 383d0a98ed54c5bd8229ef68c99dc691a05bc37afba48bd61b40a769a08e4a80
+wiki_state_hash: 75c5f68fbd56e596185cf25c2f7938b6a8c283aad5432385e838ccd5a60bfaa9
 ---
 
 # Astronics Corporation (ATRO)
@@ -44,12 +44,12 @@ wiki_state_hash: 383d0a98ed54c5bd8229ef68c99dc691a05bc37afba48bd61b40a769a08e4a8
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.5181 / 0.3213 / 1.613 |
-| Primary 0.45d Spread / OI / DTE | 67.96% / 180 / 52 |
-| 25d Skew Norm / 5d Delta | 0.1172 / 0.0930 |
-| 25d Call Wing (Spread / OI) | 181.82% / 2.0 |
-| 25d Put Wing (Spread / OI) | 144.95% / 0.0 |
-| Risk Note |  | convexity_gate: spread 68.0% |
+| IV 45d / RV 20d / Vol Ratio | 0.4936 / 0.3240 / 1.523 |
+| Primary 0.45d Spread / OI / DTE | 75.13% / 181 / 51 |
+| 25d Skew Norm / 5d Delta | 0.0926 / 0.0684 |
+| 25d Call Wing (Spread / OI) | 145.68% / 2.0 |
+| 25d Put Wing (Spread / OI) | 140.59% / 0.0 |
+| Risk Note |  | convexity_gate: spread 75.1% |
 
 ## Catalyst & Constituent ETFs
 

@@ -10,19 +10,19 @@ execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "TIGHT"
+liquidity_tier: "NORMAL"
 short_wing_warning: "OK"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -21.1
-s5_sv_pct: 43.47
+s5_d30: -45.8
+s5_sv_pct: 40.72
 s5_dtc: 2.1
-s5_pc_vol: 0.867
-s5_em_5d_pct: 11.48
-s5_div: 0.066
+s5_pc_vol: 0.954
+s5_em_5d_pct: 11.55
+s5_div: 0.059
 s5_wc_mat: 0.704
-s5_updated: "2026-12-29"
+s5_updated: "2026-12-30"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -30,10 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/watchlist
 - gate/approved
-- liquidity/tight
+- liquidity/normal
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 6c74541e16d8ef3bbb97e27929ca69093c4da256f231b014631514090644c008
+wiki_state_hash: 3280066c9c8b2d2a1273b92ea7964de4044995b41013877ca7406c205b87e722
 ---
 
 # CoreWeave, Inc. Class A Common Stock (CRWV)
@@ -48,7 +48,7 @@ wiki_state_hash: 6c74541e16d8ef3bbb97e27929ca69093c4da256f231b014631514090644c00
 | Market Cap | $32.13B (Sweet Spot $2B-$80B: Yes) |
 | Price | 57.05 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
+| Liquidity Tier / Short Wing | NORMAL / OK |
 | Bull / Bear Edge | 0.043 / 1.185 |
 
 ## 45-DTE Options Surface
@@ -56,15 +56,15 @@ wiki_state_hash: 6c74541e16d8ef3bbb97e27929ca69093c4da256f231b014631514090644c00
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8365 / 1.0534 / 0.794 |
-| Primary 0.45d Spread / OI / DTE | 6.06% / 6343 / 52 |
-| 25d Skew Norm / 5d Delta | 0.0636 / -0.0111 |
-| 25d Call Wing (Spread / OI) | 7.07% / 19972.0 |
-| 25d Put Wing (Spread / OI) | 4.94% / 13825.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8681 / 1.0278 / 0.845 |
+| Primary 0.45d Spread / OI / DTE | 10.53% / 6272 / 51 |
+| 25d Skew Norm / 5d Delta | 0.0935 / 0.0188 |
+| 25d Call Wing (Spread / OI) | 3.90% / 26337.0 |
+| 25d Put Wing (Spread / OI) | 3.12% / 10064.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-25 (days: 58, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-25 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.35%)
 
 ## Adversarial Red Team
@@ -78,18 +78,18 @@ wiki_state_hash: 6c74541e16d8ef3bbb97e27929ca69093c4da256f231b014631514090644c00
 | Tribunal Summary | PUT thesis is fundamentally broken. Despite low AltmanZ, the 10-K and transcript reveal a hyper-growth monopoly with $133B backlog, rising margins, and sold-out capacity through 2027. This is a classic short-squeeze setup, not a distress play. The 'distress' metrics are misleading for a high-growth infra provider. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-29)
+## Stage 5: Live Signal Telemetry (2026-12-30)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[NBIS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -21.1 | 43.47% | 2.1 | 0.8672 | 11.48% | 0.0661 | 0.704 |
+| -45.8 | 40.72% | 2.1 | 0.9535 | 11.55% | 0.0587 | 0.704 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $105.68 was 82% above CRWV's recorded price of $57.79 (41 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $105.68 was 87% above CRWV's recorded price of $56.46 (41 analysts)
+- **[medium] `price_sentiment_divergence`:** CRWV price down 2.3% with significantly lower volume (0 vs 49.52M average, 0.0x), weak move that may not be sustainable
 - **[high] `company_kpi_trend`:** CRWV: Active Power (Approximate MW) up 188.1% year over year, Q3 2025 to Q3 2026 (favorable)
-- **[medium] `price_sentiment_divergence`:** CRWV price up 2.4% with lower than average volume (27.04M vs 51.77M average, 0.5x), weak move that may not be sustainable
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-12, mat=0.704)
 - [MODIFIED] A description of the risks and uncertainties associated with our business is set forth below. You should carefully consider the risks and uncertainties described below, together with the other informa

@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 808a674f1fcf5762be0aecd4393152eec0ac4fe4c6384c88a166c044aa30c42c
+wiki_state_hash: e59c329b668a3e846d63e510afdc6d316c2d40a096491f04d7dccc91dafeefc0
 ---
 
 # Aevex Corp. (AVEX)
@@ -43,12 +43,12 @@ wiki_state_hash: 808a674f1fcf5762be0aecd4393152eec0ac4fe4c6384c88a166c044aa30c42
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.8283 / 0.7989 / 1.037 |
-| Primary 0.45d Spread / OI / DTE | 58.82% / 37 / 52 |
-| 25d Skew Norm / 5d Delta | -0.0251 / -0.1812 |
-| 25d Call Wing (Spread / OI) | 66.67% / 23.0 |
-| 25d Put Wing (Spread / OI) | 103.45% / 30.0 |
-| Risk Note |  | convexity_gate: spread 58.8%; OI 37 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7829 / 0.8287 / 0.945 |
+| Primary 0.45d Spread / OI / DTE | 47.62% / 56 / 51 |
+| 25d Skew Norm / 5d Delta | 0.0273 / -0.1288 |
+| 25d Call Wing (Spread / OI) | 46.15% / 12.0 |
+| 25d Put Wing (Spread / OI) | 58.33% / 7.0 |
+| Risk Note |  | convexity_gate: spread 47.6%; OI 56 < 100 |
 
 ## Catalyst & Constituent ETFs
 

@@ -3,12 +3,12 @@ ticker: HLIT
 name: "Harmonic Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -20.17
-quant_composite_score: 39.91
+net_score: -31.47
+quant_composite_score: 34.26
 market_cap: 1200219728.0
 execution_sweet_spot: false
-options_gate: "NOTE_LOW_LIQ"
-conv_flag: "RICH_VOL"
+options_gate: "NOTE_CONVEXITY"
+conv_flag: "NO_DATA"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
@@ -19,8 +19,8 @@ tags:
 - pillar/ai_infra
 - mcap/small
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: cfe7d98444b1052f032bc6d297d4afb256f73252ea968fbb26a5a0353d5b4bc3
+- gate/note_convexity
+wiki_state_hash: b52d46b5d625a54c147efff8ec0295be7279697c9aef76ed553e3390367c0a70
 ---
 
 # Harmonic Inc. (HLIT)
@@ -31,28 +31,28 @@ wiki_state_hash: cfe7d98444b1052f032bc6d297d4afb256f73252ea968fbb26a5a0353d5b4bc
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -20.17 / 39.91 |
+| Net Score / Quant Composite | -31.47 / 34.26 |
 | Market Cap | $1.20B (Sweet Spot $2B-$80B: No) |
 | Price | 11.17 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.318 / 0.492 |
+| Bull / Bear Edge | 0.352 / 0.629 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.7724 / 0.4809 / 1.606 |
-| Primary 0.45d Spread / OI / DTE | 85.71% / 4 / 52 |
-| 25d Skew Norm / 5d Delta | -0.2857 / -0.0584 |
-| 25d Call Wing (Spread / OI) | 171.43% / 7.0 |
-| 25d Put Wing (Spread / OI) | 93.33% / 0.0 |
-| Risk Note |  | convexity_gate: spread 85.7%; OI 4 < 100 |
+| Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
+| IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 171.43% / 18.0 |
+| 25d Put Wing (Spread / OI) | 66.67% / 2.0 |
+| Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 41, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 40, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

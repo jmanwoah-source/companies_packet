@@ -14,15 +14,15 @@ liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 9.54
-s5_sv_pct: 62.75
+s5_action: "VETO_SQUEEZE"
+s5_d30: 2.52
+s5_sv_pct: 65.22
 s5_dtc: 3.17
-s5_pc_vol: 0.667
-s5_em_5d_pct: 3.37
+s5_pc_vol: 0.0
+s5_em_5d_pct: 2.96
 s5_div: null
 s5_wc_mat: 0.469
-s5_updated: "2026-12-29"
+s5_updated: "2026-12-30"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -30,9 +30,11 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 90a27ca4260f3927c95bfb83e46d88b70662b4e2e12dc00243cf4b76bcce2e85
+wiki_state_hash: 80de3e507be44cb212018f85949a7fe7d760b6ba167965651381cd57121d5628
 ---
 
 # Nordson Corporation (NDSN)
@@ -55,16 +57,16 @@ wiki_state_hash: 90a27ca4260f3927c95bfb83e46d88b70662b4e2e12dc00243cf4b76bcce2e8
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.2360 / 0.2895 / 0.815 |
-| Primary 0.45d Spread / OI / DTE | 41.21% / 1 / 52 |
-| 25d Skew Norm / 5d Delta | 0.0924 / 0.0531 |
-| 25d Call Wing (Spread / OI) | 116.55% / 1.0 |
-| 25d Put Wing (Spread / OI) | 64.22% / 0.0 |
-| Risk Note |  | convexity_gate: spread 41.2%; OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.2489 / 0.2899 / 0.859 |
+| Primary 0.45d Spread / OI / DTE | 43.39% / 1 / 51 |
+| 25d Skew Norm / 5d Delta | 0.0755 / 0.0362 |
+| 25d Call Wing (Spread / OI) | 140.98% / 1.0 |
+| 25d Put Wing (Spread / OI) | 66.67% / 0.0 |
+| Risk Note |  | convexity_gate: spread 43.4%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-15 (days: -14, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2026-12-15 (days: -15, tag: POST_EARNINGS_DRIFT)
 - Constituent ETFs: ROBO (1.35%)
 
 ## Adversarial Red Team
@@ -78,18 +80,18 @@ wiki_state_hash: 90a27ca4260f3927c95bfb83e46d88b70662b4e2e12dc00243cf4b76bcce2e8
 | Tribunal Summary | Low risk. Strong balance sheet, positive earnings momentum, no dilution, no customer concentration, no inventory stall. Thin short wing is the only structural risk. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-29)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-30)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 9.54 | 62.75% | 3.17 | 0.6667 | 3.37% | None | 0.469 |
+| 2.52 | 65.22% | 3.17 | 0.0 | 2.96% | None | 0.469 |
 
 ### PRO Anomalies
+- **[medium] `sentiment_price_divergence`:** NDSN sentiment reads bullish (0.50) while the share price fell 0.9% on Dec 28
 - **[medium] `sentiment_price_divergence`:** NDSN sentiment reads bullish (1.00) while the share price fell 0.9% on Dec 28
 - **[medium] `sentiment_price_divergence`:** NDSN sentiment reads bullish (0.90) while the share price fell 0.5% on Dec 23
-- **[medium] `sentiment_price_divergence`:** NDSN sentiment reads bullish (1.00) while the share price fell 0.5% on Dec 23
 
 ### SEC Item 1A Risk Diff (10-K 2026-12-16, mat=0.469)
 - [MODIFIED] In an enterprise as diverse as ours, a wide range of factors could affect future performance. We discuss in this section the material risk factors that could materially and adversely affect our busine

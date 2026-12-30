@@ -2,9 +2,9 @@
 ticker: GDS
 name: "GDS Holdings Limited"
 pillar: AI_INFRA
-tier: WATCHLIST
-net_score: -85.28
-quant_composite_score: 7.36
+tier: NEUTRAL
+net_score: -83.89
+quant_composite_score: 8.06
 market_cap: 2623740975.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,22 +15,22 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -2.16
-s5_sv_pct: 62.3
+s5_d30: 0.0
+s5_sv_pct: 71.65
 s5_dtc: 9.46
-s5_pc_vol: 12.829
-s5_em_5d_pct: 10.45
+s5_pc_vol: 1.677
+s5_em_5d_pct: 9.9
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-29"
+s5_updated: "2026-12-30"
 tags:
 - pillar/ai_infra
 - etf/dtcr
 - mcap/mid
 - mcap/sweet_spot_2b_80b
-- tier/watchlist
+- tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 4c7093884cee705fc3635140c2b973a8fab36a9a0cfd641cefd5c7b963db493c
+wiki_state_hash: d2a0266024ab6083a1666cf3b5fe6592565d0e4bf52d68c218a30a9ae46af850
 ---
 
 # GDS Holdings Limited (GDS)
@@ -40,25 +40,25 @@ wiki_state_hash: 4c7093884cee705fc3635140c2b973a8fab36a9a0cfd641cefd5c7b963db493
 | Metric | Value |
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
-| Tier | WATCHLIST |
-| Net Score / Quant Composite | -85.28 / 7.36 |
+| Tier | NEUTRAL |
+| Net Score / Quant Composite | -83.89 / 8.06 |
 | Market Cap | $2.62B (Sweet Spot $2B-$80B: Yes) |
 | Price | 13.46 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.017 / 1.093 |
+| Bull / Bear Edge | 0.042 / 1.076 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.7640 / 0.6718 / 1.137 |
-| Primary 0.45d Spread / OI / DTE | 21.28% / 44 / 52 |
-| 25d Skew Norm / 5d Delta | 0.2385 / 0.2661 |
-| 25d Call Wing (Spread / OI) | 171.43% / 1.0 |
-| 25d Put Wing (Spread / OI) | 177.14% / 18.0 |
-| Risk Note |  | convexity_gate: spread 21.3%; OI 44 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.7641 / 0.6766 / 1.129 |
+| Primary 0.45d Spread / OI / DTE | 19.05% / 44 / 51 |
+| 25d Skew Norm / 5d Delta | 0.0644 / 0.0920 |
+| 25d Call Wing (Spread / OI) | 178.95% / 1.0 |
+| 25d Put Wing (Spread / OI) | 178.38% / 18.0 |
+| Risk Note |  | convexity_gate: spread 19.0%; OI 44 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -76,16 +76,16 @@ wiki_state_hash: 4c7093884cee705fc3635140c2b973a8fab36a9a0cfd641cefd5c7b963db493
 | Tribunal Summary | PUT thesis supported by AltmanZ 0.46 distress, 5.1x net debt/EBITDA, and RMB 4B CB redemption liability. No fortress cash or FCF buffer. High customer concentration (top 3) and mixed fundamentals (Piotroski 5) increase fragility. No severe bear trap floor detected. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-29)
+## Stage 5: Live Signal Telemetry (2026-12-30)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[DLR]], [[EQIX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -2.16 | 62.3% | 9.46 | 12.8286 | 10.45% | None | None |
+| 0.0 | 71.65% | 9.46 | 1.6765 | 9.9% | None | None |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $38.57 was 187% above GDS's recorded price of $13.41 (16 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $38.68 was 195% above GDS's recorded price of $13.10 (16 analysts)
 - **[medium] `sentiment_price_divergence`:** GDS sentiment reads bearish (-1.00) while the share price rose 5.1% on Dec 23
-- **[medium] `short_interest_spike`:** Short interest in GDS rose 32% to 19.22M shares (~3.0 days to cover)
+- **[medium] `price_sentiment_divergence`:** GDS price down 2.3% with significantly lower volume (0 vs 1.99M average, 0.0x), weak move that may not be sustainable
 <!-- STAGE5_END -->

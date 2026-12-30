@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -22.46
-s5_sv_pct: 43.79
+s5_d30: -11.5
+s5_sv_pct: 46.78
 s5_dtc: 3.21
-s5_pc_vol: 0.356
-s5_em_5d_pct: 4.19
-s5_div: -0.152
+s5_pc_vol: 0.706
+s5_em_5d_pct: 4.33
+s5_div: -0.125
 s5_wc_mat: 0.0
-s5_updated: "2026-12-29"
+s5_updated: "2026-12-30"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -32,7 +32,7 @@ tags:
 - gate/note_low_liq
 - signal/skew_extreme
 - signal/sympathy_lag
-wiki_state_hash: fc08f7e30916abd51bb05d5b2e8c99e08c6b8a4192ac274e158174b695326c10
+wiki_state_hash: b905a9f3f49b1efd8c6e6326b4655c57226897308d93bfa7bd1ad794d8d95bf6
 ---
 
 # Lockheed Martin Corporation (LMT)
@@ -55,16 +55,16 @@ wiki_state_hash: fc08f7e30916abd51bb05d5b2e8c99e08c6b8a4192ac274e158174b695326c1
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.3055 / 0.2426 / 1.259 |
-| Primary 0.45d Spread / OI / DTE | 21.67% / 20 / 52 |
-| 25d Skew Norm / 5d Delta | -0.0049 / -0.0510 |
-| 25d Call Wing (Spread / OI) | 47.89% / 5.0 |
-| 25d Put Wing (Spread / OI) | 35.59% / 4.0 |
-| Risk Note |  | convexity_gate: spread 21.7%; OI 20 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3180 / 0.2421 / 1.314 |
+| Primary 0.45d Spread / OI / DTE | 25.94% / 27 / 51 |
+| 25d Skew Norm / 5d Delta | -0.0226 / -0.0687 |
+| 25d Call Wing (Spread / OI) | 8.78% / 5.0 |
+| 25d Put Wing (Spread / OI) | 65.47% / 2.0 |
+| Risk Note |  | convexity_gate: spread 25.9%; OI 27 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-26 (days: 28, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-26 (days: 27, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: SHLD (7.51%), QTUM (1.12%)
 
 ## Adversarial Red Team
@@ -78,13 +78,13 @@ wiki_state_hash: fc08f7e30916abd51bb05d5b2e8c99e08c6b8a4192ac274e158174b695326c1
 | Tribunal Summary | Strong bull case: Record backlog $292B, raised FY guidance, F-35 upside. No dilution, churn, or margin compression. Geopolitical tailwinds support durability. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-29)
+## Stage 5: Live Signal Telemetry (2026-12-30)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[GD]], [[HII]], [[NOC]], [[RTX]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -22.46 | 43.79% | 3.21 | 0.3558 | 4.19% | -0.1516 | 0.0 |
+| -11.5 | 46.78% | 3.21 | 0.7056 | 4.33% | -0.1247 | 0.0 |
 - **Sympathy Lag Alert:** Trailing surging peer(s): [[LHX]]
 
 ### PRO Anomalies

@@ -3,8 +3,8 @@ ticker: VGNT
 name: "Versigent PLC"
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 67.07
-quant_composite_score: 83.53
+net_score: 80.86
+quant_composite_score: 90.43
 market_cap: 3436674360.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 7b1107b960941801b5a73d1f28a45cb7f64f990cb0b3ee3c2a47c2c389539d0f
+wiki_state_hash: 44e92013163a266d4bc6424845b8c7705bf032af54681078be9f4d81431b368a
 ---
 
 # Versigent PLC (VGNT)
@@ -32,28 +32,28 @@ wiki_state_hash: 7b1107b960941801b5a73d1f28a45cb7f64f990cb0b3ee3c2a47c2c389539d0
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 67.07 / 83.53 |
+| Net Score / Quant Composite | 80.86 / 90.43 |
 | Market Cap | $3.44B (Sweet Spot $2B-$80B: Yes) |
 | Price | 48.51 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.904 / 0.214 |
+| Bull / Bear Edge | 1.057 / 0.103 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4131 / 0.5962 / 0.693 |
-| Primary 0.45d Spread / OI / DTE | 38.30% / 46 / 52 |
-| 25d Skew Norm / 5d Delta | 0.1656 / 0.2047 |
-| 25d Call Wing (Spread / OI) | 76.19% / 26.0 |
-| 25d Put Wing (Spread / OI) | 96.30% / 758.0 |
-| Risk Note |  | convexity_gate: spread 38.3%; OI 46 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4049 / 0.5933 / 0.682 |
+| Primary 0.45d Spread / OI / DTE | 49.41% / 46 / 51 |
+| 25d Skew Norm / 5d Delta | -0.0232 / 0.0159 |
+| 25d Call Wing (Spread / OI) | 87.18% / 26.0 |
+| 25d Put Wing (Spread / OI) | 52.31% / 758.0 |
+| Risk Note |  | convexity_gate: spread 49.4%; OI 46 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 36, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 35, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

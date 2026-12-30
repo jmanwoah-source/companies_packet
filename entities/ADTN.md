@@ -3,8 +3,8 @@ ticker: ADTN
 name: "ADTRAN Holdings Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: 5.17
-quant_composite_score: 52.58
+net_score: 0.58
+quant_composite_score: 50.29
 market_cap: 591659508.0
 execution_sweet_spot: false
 options_gate: "NOTE_CONVEXITY"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: f3947b56913f5e407e716924e9dce65d3105e3eae91b693ec4676a06fe26d4ca
+wiki_state_hash: 9acd459a4543e41c73d00f492adf5f1e3f65a892a6cb520f7c7adc167f537401
 ---
 
 # ADTRAN Holdings Inc. (ADTN)
@@ -31,12 +31,12 @@ wiki_state_hash: f3947b56913f5e407e716924e9dce65d3105e3eae91b693ec4676a06fe26d4c
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 5.17 / 52.58 |
+| Net Score / Quant Composite | 0.58 / 50.29 |
 | Market Cap | $591.7M (Sweet Spot $2B-$80B: No) |
 | Price | 7.26 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.505 / 0.461 |
+| Bull / Bear Edge | 0.477 / 0.472 |
 
 ## 45-DTE Options Surface
 
@@ -44,15 +44,15 @@ wiki_state_hash: f3947b56913f5e407e716924e9dce65d3105e3eae91b693ec4676a06fe26d4c
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / 52 |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 51 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | 163.64% / 114.0 |
-| 25d Put Wing (Spread / OI) | 146.67% / 10057.0 |
+| 25d Put Wing (Spread / OI) | 127.27% / 10062.0 |
 | Risk Note |  | convexity_gate: no quoted contracts in 0.38-0.55 call delta band |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-24 (days: 57, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-24 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

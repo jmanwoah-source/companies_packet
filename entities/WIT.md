@@ -15,14 +15,14 @@ short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -28.1
-s5_sv_pct: 60.07
+s5_d30: -27.48
+s5_sv_pct: 55.71
 s5_dtc: 12.99
-s5_pc_vol: 1.0
-s5_em_5d_pct: 21.92
-s5_div: 0.389
+s5_pc_vol: 2.704
+s5_em_5d_pct: 30.44
+s5_div: 0.467
 s5_wc_mat: null
-s5_updated: "2026-12-29"
+s5_updated: "2026-12-30"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 767a3154a7dc0a41cdfcc96c0958c0de25d73616518af467901597a9adb7093e
+wiki_state_hash: e3c54333b5998e0e593b2ed776713d94ddbb4052f64b70505d6e29388f3dc2d5
 ---
 
 # Wipro Limited (WIT)
@@ -54,7 +54,7 @@ wiki_state_hash: 767a3154a7dc0a41cdfcc96c0958c0de25d73616518af467901597a9adb7093
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / NO_DATA |
 | IV 45d / RV 20d / Vol Ratio | N/A / N/A / N/A |
-| Primary 0.45d Spread / OI / DTE | N/A / N/A / N/A |
+| Primary 0.45d Spread / OI / DTE | N/A / N/A / 51 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
@@ -62,17 +62,17 @@ wiki_state_hash: 767a3154a7dc0a41cdfcc96c0958c0de25d73616518af467901597a9adb7093
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-15 (days: 17, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-15 (days: 16, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: QTUM (1.01%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-29)
+## Stage 5: Live Signal Telemetry (2026-12-30)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -28.1 | 60.07% | 12.99 | 1.0 | 21.92% | 0.3889 | None |
+| -27.48 | 55.71% | 12.99 | 2.7037 | 30.44% | 0.4667 | None |
 
 ### PRO Anomalies
 - **[medium] `volume_drop_anomaly`:** WIT shows unusual volume drop: 2.52M vs 7.08M average (0.4x normal), indicating decreased interest or consolidation phase

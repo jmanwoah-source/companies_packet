@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -9.92
-s5_sv_pct: 45.02
+s5_d30: -9.02
+s5_sv_pct: 43.32
 s5_dtc: 2.72
-s5_pc_vol: 0.597
-s5_em_5d_pct: 8.39
-s5_div: -0.071
+s5_pc_vol: 0.415
+s5_em_5d_pct: 8.73
+s5_div: 0.128
 s5_wc_mat: 0.0
-s5_updated: "2026-12-29"
+s5_updated: "2026-12-30"
 tags:
 - pillar/defense
 - etf/jedi
@@ -32,7 +32,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 82306dcf7a27ab050eef394fd727f4511e9bf99129e1154aa6ec5ca80a6df9d3
+wiki_state_hash: d15beec88cd1f61d5479db8194da299acc70bd1e880ac3a74d8b5d73618696f3
 ---
 
 # AeroVironment, Inc. (AVAV)
@@ -55,12 +55,12 @@ wiki_state_hash: 82306dcf7a27ab050eef394fd727f4511e9bf99129e1154aa6ec5ca80a6df9d
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6143 / 1.1914 / 0.516 |
-| Primary 0.45d Spread / OI / DTE | 54.55% / 13 / 52 |
-| 25d Skew Norm / 5d Delta | 0.0267 / 0.0068 |
-| 25d Call Wing (Spread / OI) | 15.38% / 14.0 |
-| 25d Put Wing (Spread / OI) | 71.30% / 241.0 |
-| Risk Note |  | convexity_gate: spread 54.5%; OI 13 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6889 / 1.1916 / 0.578 |
+| Primary 0.45d Spread / OI / DTE | 45.30% / 42 / 51 |
+| 25d Skew Norm / 5d Delta | 0.0109 / -0.0090 |
+| 25d Call Wing (Spread / OI) | 74.85% / 16.0 |
+| 25d Put Wing (Spread / OI) | 35.71% / 241.0 |
+| Risk Note |  | convexity_gate: spread 45.3%; OI 42 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -79,16 +79,16 @@ wiki_state_hash: 82306dcf7a27ab050eef394fd727f4511e9bf99129e1154aa6ec5ca80a6df9d
 | Tribunal Summary | The long thesis is structurally compromised by the explicit admission that the Space reporting unit's carrying value exceeded fair value due to a stop-work order and customer termination, resulting in a $241M impairment. This is not a temporary dip but a signal of failed commercialization or program cancellation in a core growth pillar. Concurrently, gross margins have collapsed by over 560 bps quarter-over-quarter, suggesting severe cost overruns or pricing pressure that the company cannot currently absorb. With a negative PSFV and no backlog carveout, the 6.27% YoY share dilution is dilutive |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-29)
+## Stage 5: Live Signal Telemetry (2026-12-30)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[KTOS]], [[ONDS]], [[RDW]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -9.92 | 45.02% | 2.72 | 0.5971 | 8.39% | -0.0708 | 0.0 |
+| -9.02 | 43.32% | 2.72 | 0.415 | 8.73% | 0.128 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $199.20 was 52% above AVAV's recorded price of $130.62 (23 analysts)
-- **[medium] `sentiment_price_divergence`:** AVAV sentiment reads bullish (0.29) while the share price fell 3.5% on Dec 28
-- **[medium] `price_sentiment_divergence`:** AVAV price down 3.5% with significantly lower volume (910.85K vs 2.08M average, 0.4x), weak move that may not be sustainable
+- **[medium] `analyst_target_divergence`:** Analyst mean target $199.20 was 55% above AVAV's recorded price of $128.23 (23 analysts)
+- **[medium] `volume_drop_anomaly`:** AVAV shows unusual volume drop: 895.21K vs 1.99M average (0.4x normal), indicating decreased interest or consolidation phase
+- **[medium] `sentiment_price_divergence`:** AVAV sentiment reads bullish (0.13) while the share price fell 3.5% on Dec 28
 <!-- STAGE5_END -->

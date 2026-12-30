@@ -3,8 +3,8 @@ ticker: ASTS
 name: "AST SpaceMobile, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -65.92
-quant_composite_score: 17.04
+net_score: -71.41
+quant_composite_score: 14.29
 market_cap: 11399046160.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -15,14 +15,14 @@ short_wing_warning: "OK"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -27.63
-s5_sv_pct: 53.78
+s5_d30: -23.23
+s5_sv_pct: 53.58
 s5_dtc: 6.33
-s5_pc_vol: 0.473
-s5_em_5d_pct: 12.78
-s5_div: 0.211
+s5_pc_vol: 0.349
+s5_em_5d_pct: 13.13
+s5_div: 0.175
 s5_wc_mat: 0.742
-s5_updated: "2026-12-29"
+s5_updated: "2026-12-30"
 tags:
 - pillar/defense
 - etf/jedi
@@ -33,7 +33,7 @@ tags:
 - liquidity/tight
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: c8ace89cc20f4e8ca1fb027022164f389b829114c0aaac31bb0a6787a73a0716
+wiki_state_hash: ac4a15a6b5bbbaabd749553b48244795c9b1670099f6906323711b026e0ee839
 ---
 
 # AST SpaceMobile, Inc. (ASTS)
@@ -44,23 +44,23 @@ wiki_state_hash: c8ace89cc20f4e8ca1fb027022164f389b829114c0aaac31bb0a6787a73a071
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -65.92 / 17.04 |
+| Net Score / Quant Composite | -71.41 / 14.29 |
 | Market Cap | $11.40B (Sweet Spot $2B-$80B: Yes) |
 | Price | 27.83 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.194 / 0.866 |
+| Bull / Bear Edge | 0.158 / 0.919 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.9404 / 1.0351 / 0.908 |
-| Primary 0.45d Spread / OI / DTE | 4.78% / 4886 / 52 |
-| 25d Skew Norm / 5d Delta | 0.0225 / 0.0179 |
-| 25d Call Wing (Spread / OI) | 12.27% / 4650.0 |
-| 25d Put Wing (Spread / OI) | 8.65% / 1782.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.9860 / 1.0077 / 0.979 |
+| Primary 0.45d Spread / OI / DTE | 7.09% / 5127 / 51 |
+| 25d Skew Norm / 5d Delta | 0.0510 / 0.0464 |
+| 25d Call Wing (Spread / OI) | 16.07% / 4793.0 |
+| 25d Put Wing (Spread / OI) | 14.29% / 6190.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -68,16 +68,16 @@ wiki_state_hash: c8ace89cc20f4e8ca1fb027022164f389b829114c0aaac31bb0a6787a73a071
 - Constituent ETFs: JEDI (2.96%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-29)
+## Stage 5: Live Signal Telemetry (2026-12-30)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[IRDM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -27.63 | 53.78% | 6.33 | 0.4727 | 12.78% | 0.2112 | 0.742 |
+| -23.23 | 53.58% | 6.33 | 0.3494 | 13.13% | 0.1751 | 0.742 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $53.32 was 101% above ASTS's recorded price of $26.50 (13 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $53.32 was 101% above ASTS's recorded price of $26.47 (13 analysts)
 - **[medium] `price_sentiment_divergence`:** ASTS price down 4.8% with significantly lower volume (0 vs 16.65M average, 0.0x), weak move that may not be sustainable
 - **[medium] `sentiment_price_divergence`:** ASTS sentiment reads bullish (0.24) while the share price fell 2.6% on Dec 24
 

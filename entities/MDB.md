@@ -10,19 +10,19 @@ execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
-short_wing_warning: "OK"
+liquidity_tier: "TIGHT"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -11.14
-s5_sv_pct: 37.27
+s5_d30: 4.33
+s5_sv_pct: 45.08
 s5_dtc: 1.0
-s5_pc_vol: 1.826
-s5_em_5d_pct: 6.94
-s5_div: -0.205
+s5_pc_vol: 0.581
+s5_em_5d_pct: 6.81
+s5_div: -0.213
 s5_wc_mat: 0.567
-s5_updated: "2026-12-29"
+s5_updated: "2026-12-30"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -30,10 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/approved
-- liquidity/normal
+- liquidity/tight
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: c55109a715ee13fa1249a8f893b0e677c638faedc3af764d285c86e49a8890e7
+wiki_state_hash: d446d28704aaf1c44395fdc5e1922e37b0bea5dcb13200da9e613f6067ea3ce9
 ---
 
 # MongoDB, Inc. (MDB)
@@ -48,7 +48,7 @@ wiki_state_hash: c55109a715ee13fa1249a8f893b0e677c638faedc3af764d285c86e49a8890e
 | Market Cap | $22.71B (Sweet Spot $2B-$80B: Yes) |
 | Price | 282.11 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / OK |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.978 / 0.052 |
 
 ## 45-DTE Options Surface
@@ -56,11 +56,11 @@ wiki_state_hash: c55109a715ee13fa1249a8f893b0e677c638faedc3af764d285c86e49a8890e
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.4961 / 0.8625 / 0.575 |
-| Primary 0.45d Spread / OI / DTE | 11.63% / 275 / 52 |
-| 25d Skew Norm / 5d Delta | 0.0619 / -0.0050 |
-| 25d Call Wing (Spread / OI) | 17.72% / 534.0 |
-| 25d Put Wing (Spread / OI) | 16.81% / 507.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.5182 / 0.8550 / 0.606 |
+| Primary 0.45d Spread / OI / DTE | 1.80% / 270 / 51 |
+| 25d Skew Norm / 5d Delta | 0.0791 / 0.0122 |
+| 25d Call Wing (Spread / OI) | 30.23% / 186.0 |
+| 25d Put Wing (Spread / OI) | 24.11% / 268.0 |
 
 ## Catalyst & Constituent ETFs
 
@@ -78,18 +78,18 @@ wiki_state_hash: c55109a715ee13fa1249a8f893b0e677c638faedc3af764d285c86e49a8890e
 | Tribunal Summary | Thesis holds: Strong balance sheet, accelerating revenue, AI tailwinds. Risk is purely structural (liquidity/wing thinness) and valuation sensitivity, not fundamental deterioration. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-29)
+## Stage 5: Live Signal Telemetry (2026-12-30)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[ESTC]], [[SNOW]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -11.14 | 37.27% | 1.0 | 1.8261 | 6.94% | -0.2052 | 0.567 |
+| 4.33 | 45.08% | 1.0 | 0.5808 | 6.81% | -0.2132 | 0.567 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $406.84 was 44% above MDB's recorded price of $282.14 (37 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $406.84 was 45% above MDB's recorded price of $279.66 (37 analysts)
+- **[medium] `sentiment_price_divergence`:** MDB sentiment reads bullish (0.67) while the share price fell 0.9% on Dec 29
 - **[high] `volume_drop_anomaly`:** MDB shows unusual volume drop: 462.97K vs 1.73M average (0.3x normal), indicating decreased interest or consolidation phase
-- **[medium] `trending_stock_bullish`:** MDB is trending bullish with a 2.6% price move and positive sentiment shift
 
 ### SEC Item 1A Risk Diff (10-Q 2026-12-01, mat=0.567)
 - [ADDED] •We rely on the performance of highly skilled personnel, including senior management and our engineering, professional services, sales and technology professionals; if we are unable to retain or motiv

@@ -3,14 +3,14 @@ ticker: GXO
 name: "GXO Logistics, Inc."
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: -14.22
-quant_composite_score: 42.89
+net_score: -26.15
+quant_composite_score: 36.93
 market_cap: 6617858079.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "NORMAL"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
@@ -21,9 +21,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/normal
-wiki_state_hash: 6651e811813c9fc79f6e567b16a00f8724abd6b16bec4f640352d8ecdf836f3c
+- gate/note_low_liq
+wiki_state_hash: dea10afd865762a09914caeb3e7ed992a01fb2d08bd5a02d86a8294618250c39
 ---
 
 # GXO Logistics, Inc. (GXO)
@@ -34,27 +33,28 @@ wiki_state_hash: 6651e811813c9fc79f6e567b16a00f8724abd6b16bec4f640352d8ecdf836f3
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -14.22 / 42.89 |
+| Net Score / Quant Composite | -26.15 / 36.93 |
 | Market Cap | $6.62B (Sweet Spot $2B-$80B: Yes) |
 | Price | 58.55 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | NORMAL / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.334 / 0.455 |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.262 / 0.490 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.3392 / 0.2785 / 1.218 |
-| Primary 0.45d Spread / OI / DTE | 9.90% / 429 / 52 |
-| 25d Skew Norm / 5d Delta | -0.0321 / -0.2569 |
-| 25d Call Wing (Spread / OI) | 30.00% / 13662.0 |
-| 25d Put Wing (Spread / OI) | 48.00% / 28.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.3591 / 0.2704 / 1.328 |
+| Primary 0.45d Spread / OI / DTE | 40.00% / 430 / 51 |
+| 25d Skew Norm / 5d Delta | 0.2211 / -0.0037 |
+| 25d Call Wing (Spread / OI) | 63.16% / 13701.0 |
+| 25d Put Wing (Spread / OI) | 113.73% / 20.0 |
+| Risk Note |  | convexity_gate: spread 40.0% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 42, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 41, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.02%)
 
 <!-- STAGE5_START -->

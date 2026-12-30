@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: b194706693673d85f8459fc4dfeaeb92953802c2f979cf095579188afca1b006
+wiki_state_hash: 3ed18aaecc2630a7b613337426a9dd60a777863c73135c9137cf0ad51a975174
 ---
 
 # Octave Intelligence plc (OCTV)
@@ -54,7 +54,7 @@ wiki_state_hash: b194706693673d85f8459fc4dfeaeb92953802c2f979cf095579188afca1b00
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-25 (days: 58, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-25 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (0.97%)
 
 ## Adversarial Red Team

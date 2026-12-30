@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -20.34
-s5_sv_pct: 56.7
+s5_d30: -11.18
+s5_sv_pct: 51.45
 s5_dtc: 3.97
-s5_pc_vol: 1.571
+s5_pc_vol: 5.923
 s5_em_5d_pct: 4.26
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-29"
+s5_updated: "2026-12-30"
 tags:
 - pillar/defense
 - etf/jedi
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 825fe8d66accb5100b06c73e8d049ddd2f29e5ab7d467c50912991bb414bd9fd
+wiki_state_hash: 3f1bb773859692689373ff8adebbb2514d6a524b4ee053e8050ee90e8f47ab7b
 ---
 
 # Elbit Systems Ltd. (ESLT)
@@ -53,12 +53,12 @@ wiki_state_hash: 825fe8d66accb5100b06c73e8d049ddd2f29e5ab7d467c50912991bb414bd9f
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.3204 / 0.2328 / 1.377 |
-| Primary 0.45d Spread / OI / DTE | 24.85% / 0 / 52 |
-| 25d Skew Norm / 5d Delta | 0.0428 / 0.0117 |
-| 25d Call Wing (Spread / OI) | 62.46% / 30.0 |
-| 25d Put Wing (Spread / OI) | 55.02% / 2.0 |
-| Risk Note |  | convexity_gate: spread 24.9%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3201 / 0.2291 / 1.397 |
+| Primary 0.45d Spread / OI / DTE | 30.34% / 0 / 51 |
+| 25d Skew Norm / 5d Delta | 0.0453 / 0.0142 |
+| 25d Call Wing (Spread / OI) | 55.07% / 0.0 |
+| 25d Put Wing (Spread / OI) | 47.95% / 1.0 |
+| Risk Note |  | convexity_gate: spread 30.3%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -66,13 +66,13 @@ wiki_state_hash: 825fe8d66accb5100b06c73e8d049ddd2f29e5ab7d467c50912991bb414bd9f
 - Constituent ETFs: JEDI (0.79%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-29)
+## Stage 5: Live Signal Telemetry (2026-12-30)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -20.34 | 56.7% | 3.97 | 1.5714 | 4.26% | None | None |
+| -11.18 | 51.45% | 3.97 | 5.9231 | 4.26% | None | None |
 
 ### PRO Anomalies
 - **[medium] `short_interest_spike`:** Short interest in ESLT rose 47% to 285.41K shares (1.0% of float, ~4.0 days to cover)

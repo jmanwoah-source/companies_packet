@@ -3,8 +3,8 @@ ticker: AI
 name: "C3.ai, Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -71.41
-quant_composite_score: 14.29
+net_score: -73.36
+quant_composite_score: 13.32
 market_cap: 744602037.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: bcbae008ffd6158f212f398f575fd4b6ff31a99d7d24bc60233aa82902dbf739
+wiki_state_hash: 8b1d1075de0c4e538af9c8a98aa6d698f2078f6916b7ccb50af1244ecaedb50d
 ---
 
 # C3.ai, Inc. (AI)
@@ -32,24 +32,24 @@ wiki_state_hash: bcbae008ffd6158f212f398f575fd4b6ff31a99d7d24bc60233aa82902dbf73
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -71.41 / 14.29 |
+| Net Score / Quant Composite | -73.36 / 13.32 |
 | Market Cap | $744.6M (Sweet Spot $2B-$80B: No) |
 | Price | 4.79 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.211 / 0.972 |
+| Bull / Bear Edge | 0.199 / 0.995 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.6620 / 1.5723 / 0.421 |
-| Primary 0.45d Spread / OI / DTE | 28.57% / 1402 / 52 |
+| IV 45d / RV 20d / Vol Ratio | 0.6471 / 1.5701 / 0.412 |
+| Primary 0.45d Spread / OI / DTE | 29.33% / 1416 / 51 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
 | 25d Put Wing (Spread / OI) | N/A / N/A |
-| Risk Note |  | convexity_gate: spread 28.6% |
+| Risk Note |  | convexity_gate: spread 29.3% |
 
 ## Catalyst & Constituent ETFs
 

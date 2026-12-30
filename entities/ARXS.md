@@ -3,8 +3,8 @@ ticker: ARXS
 name: "Arxis, Inc. Class A Common Stock"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -12.55
-quant_composite_score: 43.72
+net_score: -34.91
+quant_composite_score: 32.55
 market_cap: 24383042494.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,22 +15,21 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -18.64
-s5_sv_pct: 50.91
+s5_d30: 0.0
+s5_sv_pct: 81.71
 s5_dtc: 2.32
-s5_pc_vol: 0.0
-s5_em_5d_pct: 8.25
+s5_pc_vol: 2.0
+s5_em_5d_pct: 8.18
 s5_div: null
 s5_wc_mat: 0.027
-s5_updated: "2026-12-29"
+s5_updated: "2026-12-30"
 tags:
 - pillar/defense
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- signal/sympathy_lag
-wiki_state_hash: 97a4265e63d83f0b8f53ac6b6154f727dfa30ef748a52f9c3de1bb4fe69e8c7f
+wiki_state_hash: ccf5cf341a3587164c1be2b8eac05cf93a5a1352a6a9d75e96d96188c33792c0
 ---
 
 # Arxis, Inc. Class A Common Stock (ARXS)
@@ -41,39 +40,38 @@ wiki_state_hash: 97a4265e63d83f0b8f53ac6b6154f727dfa30ef748a52f9c3de1bb4fe69e8c7
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -12.55 / 43.72 |
+| Net Score / Quant Composite | -34.91 / 32.55 |
 | Market Cap | $24.38B (Sweet Spot $2B-$80B: Yes) |
 | Price | 56.65 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.517 / 0.625 |
+| Bull / Bear Edge | 0.409 / 0.719 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.5316 / 0.4834 / 1.100 |
-| Primary 0.45d Spread / OI / DTE | 42.02% / 1229 / 52 |
-| 25d Skew Norm / 5d Delta | -0.3076 / -0.0216 |
-| 25d Call Wing (Spread / OI) | 98.99% / 40.0 |
-| 25d Put Wing (Spread / OI) | 120.00% / 182.0 |
-| Risk Note |  | convexity_gate: spread 42.0% |
+| IV 45d / RV 20d / Vol Ratio | 0.4940 / 0.4868 / 1.015 |
+| Primary 0.45d Spread / OI / DTE | 22.22% / 1229 / 51 |
+| 25d Skew Norm / 5d Delta | 0.1514 / 0.4374 |
+| 25d Call Wing (Spread / OI) | 169.23% / 40.0 |
+| 25d Put Wing (Spread / OI) | 149.43% / 182.0 |
+| Risk Note |  | convexity_gate: spread 22.2% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-27 (days: 29, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-27 (days: 28, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-29)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
+## Stage 5: Live Signal Telemetry (2026-12-30)
+- **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[HWM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -18.64 | 50.91% | 2.32 | 0.0 | 8.25% | None | 0.027 |
-- **Sympathy Lag Alert:** Trailing surging peer(s): [[HWM]]
+| 0.0 | 81.71% | 2.32 | 2.0 | 8.18% | None | 0.027 |
 
 ### PRO Anomalies
 - **[medium] `sentiment_price_divergence`:** ARXS sentiment reads bearish (-0.75) while the share price rose 1.4% on Dec 23

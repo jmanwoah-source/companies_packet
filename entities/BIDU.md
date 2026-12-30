@@ -3,34 +3,36 @@ ticker: BIDU
 name: "Baidu, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: 14.53
-quant_composite_score: 57.26
+net_score: 5.62
+quant_composite_score: 52.81
 market_cap: 21540280300.0
 execution_sweet_spot: true
-options_gate: "NOTE_LOW_LIQ"
+options_gate: "APPROVED"
 conv_flag: "NEUTRAL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: null
-short_wing_warning: "OK"
+liquidity_tier: "THIN_RISK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: 1.53
-s5_sv_pct: 48.12
+s5_d30: 1.0
+s5_sv_pct: 48.41
 s5_dtc: 4.48
-s5_pc_vol: 0.606
-s5_em_5d_pct: 5.5
-s5_div: -0.041
+s5_pc_vol: 0.404
+s5_em_5d_pct: 6.12
+s5_div: -0.013
 s5_wc_mat: null
-s5_updated: "2026-12-29"
+s5_updated: "2026-12-30"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_low_liq
-wiki_state_hash: ca3734af2edee33a31cf11beb8b00a7cfd69f7e199d41d5815b803bc764a30f7
+- gate/approved
+- liquidity/thin_risk
+- signal/sympathy_lag
+wiki_state_hash: 084d74cc18adcaddec051aa66477551cb5326091b0e3a8c44dea44726621233d
 ---
 
 # Baidu, Inc. (BIDU)
@@ -41,28 +43,27 @@ wiki_state_hash: ca3734af2edee33a31cf11beb8b00a7cfd69f7e199d41d5815b803bc764a30f
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 14.53 / 57.26 |
+| Net Score / Quant Composite | 5.62 / 52.81 |
 | Market Cap | $21.54B (Sweet Spot $2B-$80B: Yes) |
 | Price | 63.41 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / OK |
-| Bull / Bear Edge | 0.572 / 0.448 |
+| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.496 / 0.448 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.4243 / 0.4313 / 0.984 |
-| Primary 0.45d Spread / OI / DTE | 20.41% / 491 / 52 |
-| 25d Skew Norm / 5d Delta | 0.0349 / -0.0610 |
-| 25d Call Wing (Spread / OI) | 16.22% / 785.0 |
-| 25d Put Wing (Spread / OI) | 18.75% / 787.0 |
-| Risk Note |  | convexity_gate: spread 20.4% |
+| Status / Conv Flag | APPROVED / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.4533 / 0.4329 / 1.047 |
+| Primary 0.45d Spread / OI / DTE | 18.70% / 530 / 51 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 23.53% / 789.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-25 (days: 58, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-25 (days: 57, tag: CLEAN_WINDOW)
 - Constituent ETFs: QTUM (1.10%)
 
 ## Adversarial Red Team
@@ -76,18 +77,19 @@ wiki_state_hash: ca3734af2edee33a31cf11beb8b00a7cfd69f7e199d41d5815b803bc764a30f
 | Tribunal Summary | Bullish AI Cloud growth (94% YoY) is offset by AltmanZ 1.19 distress signal and explicit margin pressure from ad headwinds/capex. Thin short wing amplifies downside if AI monetization lags. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-29)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-30)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[BABA]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 1.53 | 48.12% | 4.48 | 0.6064 | 5.5% | -0.0414 | None |
+| 1.0 | 48.41% | 4.48 | 0.4044 | 6.12% | -0.0128 | None |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[BABA]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $113.91 was 87% above BIDU's recorded price of $60.90 (31 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $114.06 was 92% above BIDU's recorded price of $59.39 (31 analysts)
+- **[medium] `price_sentiment_divergence`:** BIDU price down 2.5% with significantly lower volume (0 vs 2.84M average, 0.0x), weak move that may not be sustainable
 - **[medium] `price_sentiment_divergence`:** BIDU price down 4.0% with significantly lower volume (0 vs 2.76M average, 0.0x), weak move that may not be sustainable
-- **[medium] `short_volume_ratio_spike`:** Short selling pressure on BIDU surged to 29% of volume, well above its 20-day avg of 18%
 
 ### Active Narratives
 - US Approves Nearly 900,000 Nvidia and AMD AI Chips for Chinese Firms Including Alibaba and Tencent *(sent=0.4827586206896552)*

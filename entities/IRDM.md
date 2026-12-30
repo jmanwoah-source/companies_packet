@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: b6d8a840f194346228c0e7c9cf34917bdb053645b9f05bd31b3ed3d83dd1461c
+wiki_state_hash: 0aedf3e9cc0bf7c47863bd8abe178053c3948e35d9a655f86a04b81fb8ae2b8d
 ---
 
 # Iridium Communications Inc. (IRDM)
@@ -53,7 +53,7 @@ wiki_state_hash: b6d8a840f194346228c0e7c9cf34917bdb053645b9f05bd31b3ed3d83dd1461
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 44, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 43, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

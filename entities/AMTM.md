@@ -7,10 +7,10 @@ net_score: 57.48
 quant_composite_score: 78.74
 market_cap: 6096070051.0
 execution_sweet_spot: true
-options_gate: "NOTE_CONVEXITY"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
@@ -21,9 +21,8 @@ tags:
 - mcap/mid
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/note_convexity
-- liquidity/thin_risk
-wiki_state_hash: 73e44aa16bf18cb7573a3dc9ab99e9c9d982da19029ee9b0de78fb7e2e4ebb7c
+- gate/note_low_liq
+wiki_state_hash: ad92be86c308228030173d05e5b9f051b74798e254f6e3d66522e4d76b236f66
 ---
 
 # Amentum Holdings, Inc. (AMTM)
@@ -37,25 +36,25 @@ wiki_state_hash: 73e44aa16bf18cb7573a3dc9ab99e9c9d982da19029ee9b0de78fb7e2e4ebb7
 | Net Score / Quant Composite | 57.48 / 78.74 |
 | Market Cap | $6.10B (Sweet Spot $2B-$80B: Yes) |
 | Price | 24.93 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
+| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
 | Bull / Bear Edge | 0.599 / 0.042 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_CONVEXITY / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4852 / 0.3239 / 1.498 |
-| Primary 0.45d Spread / OI / DTE | 13.33% / 13 / 52 |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.4837 / 0.3126 / 1.547 |
+| Primary 0.45d Spread / OI / DTE | 36.07% / 13 / 51 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 27.03% / 27.0 |
-| Risk Note |  | convexity_gate: OI 13 < 100 |
+| 25d Put Wing (Spread / OI) | 18.18% / 38.0 |
+| Risk Note |  | convexity_gate: spread 36.1%; OI 13 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 41, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 40, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (0.80%)
 
 ## Adversarial Red Team

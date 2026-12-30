@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: bc0fb219534df1a6d4070c3db523bcbc5209b505a58f2fb473d4c169e6dad6c2
+wiki_state_hash: 1f9c8cdd065be2ed23a3ef91df6b6f43c36b8c3269c857a50b605ba4e48d2c35
 ---
 
 # Valmont Industries, Inc. (VMI)
@@ -45,16 +45,16 @@ wiki_state_hash: bc0fb219534df1a6d4070c3db523bcbc5209b505a58f2fb473d4c169e6dad6c
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.3369 / 0.3237 / 1.041 |
-| Primary 0.45d Spread / OI / DTE | 21.97% / 0 / 52 |
-| 25d Skew Norm / 5d Delta | 0.0315 / -0.1429 |
-| 25d Call Wing (Spread / OI) | 54.78% / 1.0 |
-| 25d Put Wing (Spread / OI) | 37.97% / 0.0 |
-| Risk Note |  | convexity_gate: spread 22.0%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3379 / 0.3215 / 1.051 |
+| Primary 0.45d Spread / OI / DTE | 30.72% / 0 / 51 |
+| 25d Skew Norm / 5d Delta | 0.0065 / -0.1679 |
+| 25d Call Wing (Spread / OI) | 60.16% / 1.0 |
+| 25d Put Wing (Spread / OI) | 46.15% / 0.0 |
+| Risk Note |  | convexity_gate: spread 30.7%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-16 (days: 49, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-16 (days: 48, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.04%)
 
 <!-- STAGE5_START -->

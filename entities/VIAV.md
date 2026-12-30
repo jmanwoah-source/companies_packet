@@ -3,26 +3,26 @@ ticker: VIAV
 name: "Viavi Solutions Inc."
 pillar: AI_INFRA
 tier: NEUTRAL
-net_score: -48.33
-quant_composite_score: 25.84
+net_score: -41.0
+quant_composite_score: 29.5
 market_cap: 8228554202.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "NEUTRAL"
+conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_AI_INFRA]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -22.23
-s5_sv_pct: 66.89
+s5_d30: -7.06
+s5_sv_pct: 48.92
 s5_dtc: 2.58
-s5_pc_vol: 0.268
-s5_em_5d_pct: 9.49
+s5_pc_vol: 0.457
+s5_em_5d_pct: 10.1
 s5_div: null
 s5_wc_mat: 0.651
-s5_updated: "2026-12-29"
+s5_updated: "2026-12-30"
 tags:
 - pillar/ai_infra
 - mcap/mid
@@ -31,7 +31,7 @@ tags:
 - gate/note_low_liq
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: afeba28bcfe06818c2e659a8baa2f5a30b07b50781644be3d7843cfb5e40b15d
+wiki_state_hash: 75347de3478459c864accae8abf79b15e1bf5065c2865ed786ba59ca70d7e78f
 ---
 
 # Viavi Solutions Inc. (VIAV)
@@ -42,41 +42,41 @@ wiki_state_hash: afeba28bcfe06818c2e659a8baa2f5a30b07b50781644be3d7843cfb5e40b15
 |---|---|
 | Pillar | [[HUB_AI_INFRA]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -48.33 / 25.84 |
+| Net Score / Quant Composite | -41.00 / 29.50 |
 | Market Cap | $8.23B (Sweet Spot $2B-$80B: Yes) |
 | Price | 33.46 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.321 / 0.769 |
+| Bull / Bear Edge | 0.260 / 0.630 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.7651 / 0.7870 / 0.972 |
-| Primary 0.45d Spread / OI / DTE | 45.05% / 39 / 52 |
-| 25d Skew Norm / 5d Delta | 0.0278 / 0.0667 |
-| 25d Call Wing (Spread / OI) | 56.00% / 61.0 |
-| 25d Put Wing (Spread / OI) | 34.67% / 666.0 |
-| Risk Note |  | convexity_gate: spread 45.0%; OI 39 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
+| IV 45d / RV 20d / Vol Ratio | 0.8666 / 0.7449 / 1.163 |
+| Primary 0.45d Spread / OI / DTE | 24.00% / 39 / 51 |
+| 25d Skew Norm / 5d Delta | 0.0006 / 0.0395 |
+| 25d Call Wing (Spread / OI) | 78.26% / 61.0 |
+| 25d Put Wing (Spread / OI) | 33.33% / 668.0 |
+| Risk Note |  | convexity_gate: spread 24.0%; OI 39 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-03 (days: 36, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-03 (days: 35, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-29)
+## Stage 5: Live Signal Telemetry (2026-12-30)
 - **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[COHR]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -22.23 | 66.89% | 2.58 | 0.2679 | 9.49% | None | 0.651 |
+| -7.06 | 48.92% | 2.58 | 0.4573 | 10.1% | None | 0.651 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $56.00 was 70% above VIAV's recorded price of $32.94 (7 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $56.00 was 72% above VIAV's recorded price of $32.45 (7 analysts)
 - **[medium] `volume_drop_anomaly`:** VIAV shows unusual volume drop: 1.62M vs 4.06M average (0.4x normal), indicating decreased interest or consolidation phase
 - **[medium] `options_pc_ratio_extreme`:** VIAV put/call volume ratio fell to the 5th percentile of its 1-year range (0.03): call activity is unusually dominant relative to this stock's own history.
 
