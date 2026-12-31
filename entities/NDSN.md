@@ -3,26 +3,26 @@ ticker: NDSN
 name: "Nordson Corporation"
 pillar: PHYSICAL_AI_ROBOTICS
 tier: NEUTRAL
-net_score: 45.47
-quant_composite_score: 72.74
+net_score: 39.5
+quant_composite_score: 69.75
 market_cap: 18096791007.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
-conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
+conv_flag: "NEUTRAL"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_PHYSICAL_AI_ROBOTICS]]"
 related_links: []
-s5_action: "VETO_SQUEEZE"
-s5_d30: 2.52
-s5_sv_pct: 65.22
+s5_action: "MONITOR"
+s5_d30: 0.0
+s5_sv_pct: 64.31
 s5_dtc: 3.17
-s5_pc_vol: 0.0
-s5_em_5d_pct: 2.96
+s5_pc_vol: 2.0
+s5_em_5d_pct: 3.3
 s5_div: null
 s5_wc_mat: 0.469
-s5_updated: "2026-12-30"
+s5_updated: "2026-12-31"
 tags:
 - pillar/physical_ai_robotics
 - etf/robo
@@ -30,11 +30,9 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-- action/veto_squeeze
-- signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 80de3e507be44cb212018f85949a7fe7d760b6ba167965651381cd57121d5628
+wiki_state_hash: e9f74c5204a898348e9707babc18920cbc242e83c7f858e45884fd7d31ff8015
 ---
 
 # Nordson Corporation (NDSN)
@@ -45,28 +43,28 @@ wiki_state_hash: 80de3e507be44cb212018f85949a7fe7d760b6ba167965651381cd57121d562
 |---|---|
 | Pillar | [[HUB_PHYSICAL_AI_ROBOTICS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 45.47 / 72.74 |
+| Net Score / Quant Composite | 39.50 / 69.75 |
 | Market Cap | $18.10B (Sweet Spot $2B-$80B: Yes) |
 | Price | 326.45 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.842 / 0.425 |
+| Bull / Bear Edge | 0.659 / 0.304 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.2489 / 0.2899 / 0.859 |
-| Primary 0.45d Spread / OI / DTE | 43.39% / 1 / 51 |
-| 25d Skew Norm / 5d Delta | 0.0755 / 0.0362 |
-| 25d Call Wing (Spread / OI) | 140.98% / 1.0 |
-| 25d Put Wing (Spread / OI) | 66.67% / 0.0 |
-| Risk Note |  | convexity_gate: spread 43.4%; OI 1 < 100 |
+| Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
+| IV 45d / RV 20d / Vol Ratio | 0.2530 / 0.2677 / 0.945 |
+| Primary 0.45d Spread / OI / DTE | 36.36% / 0 / 50 |
+| 25d Skew Norm / 5d Delta | 0.0877 / N/A |
+| 25d Call Wing (Spread / OI) | 107.69% / 159.0 |
+| 25d Put Wing (Spread / OI) | 85.43% / 1.0 |
+| Risk Note |  | convexity_gate: spread 36.4%; OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2026-12-15 (days: -15, tag: POST_EARNINGS_DRIFT)
+- Earnings: 2027-02-17 (days: 48, tag: CLEAN_WINDOW)
 - Constituent ETFs: ROBO (1.35%)
 
 ## Adversarial Red Team
@@ -80,13 +78,13 @@ wiki_state_hash: 80de3e507be44cb212018f85949a7fe7d760b6ba167965651381cd57121d562
 | Tribunal Summary | Low risk. Strong balance sheet, positive earnings momentum, no dilution, no customer concentration, no inventory stall. Thin short wing is the only structural risk. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-30)
-- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-31)
+- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 2.52 | 65.22% | 3.17 | 0.0 | 2.96% | None | 0.469 |
+| 0.0 | 64.31% | 3.17 | 2.0 | 3.3% | None | 0.469 |
 
 ### PRO Anomalies
 - **[medium] `sentiment_price_divergence`:** NDSN sentiment reads bullish (0.50) while the share price fell 0.9% on Dec 28

@@ -3,33 +3,34 @@ ticker: ENTG
 name: "Entegris, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -49.1
-quant_composite_score: 25.45
+net_score: -46.28
+quant_composite_score: 26.86
 market_cap: 21992504000.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -37.64
-s5_sv_pct: 57.86
+s5_d30: -11.62
+s5_sv_pct: 58.8
 s5_dtc: 3.07
-s5_pc_vol: 2.491
-s5_em_5d_pct: 9.76
+s5_pc_vol: 7.024
+s5_em_5d_pct: 9.62
 s5_div: 0.023
 s5_wc_mat: 0.0
-s5_updated: "2026-12-30"
+s5_updated: "2026-12-31"
 tags:
 - pillar/semi_subsystems
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 11b0e6a06296d077f62f47e3a2cd8dbf37c238db73888a77039e9944f5dd8c01
+- signal/retail_crowded
+wiki_state_hash: a2e813966d0caceec2dd2aaf8638bb465e8e976a3f90b6268afcbc831f5b5b5f
 ---
 
 # Entegris, Inc. (ENTG)
@@ -40,41 +41,41 @@ wiki_state_hash: 11b0e6a06296d077f62f47e3a2cd8dbf37c238db73888a77039e9944f5dd8c0
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -49.10 / 25.45 |
+| Net Score / Quant Composite | -46.28 / 26.86 |
 | Market Cap | $21.99B (Sweet Spot $2B-$80B: Yes) |
 | Price | 143.93 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.365 / 0.821 |
+| Bull / Bear Edge | 0.365 / 0.791 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.7181 / 0.9187 / 0.782 |
-| Primary 0.45d Spread / OI / DTE | 22.44% / 67 / 51 |
-| 25d Skew Norm / 5d Delta | 0.0436 / -0.0181 |
-| 25d Call Wing (Spread / OI) | 39.25% / 150.0 |
-| 25d Put Wing (Spread / OI) | 21.94% / 53.0 |
-| Risk Note |  | convexity_gate: spread 22.4%; OI 67 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6922 / 0.8922 / 0.776 |
+| Primary 0.45d Spread / OI / DTE | 22.22% / 86 / 50 |
+| 25d Skew Norm / 5d Delta | 0.1332 / N/A |
+| 25d Call Wing (Spread / OI) | 43.30% / 288.0 |
+| 25d Put Wing (Spread / OI) | 31.58% / 91.0 |
+| Risk Note |  | convexity_gate: spread 22.2%; OI 86 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-09 (days: 41, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-09 (days: 40, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-30)
+## Stage 5: Live Signal Telemetry (2026-12-31)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[MKSI]], [[Q]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -37.64 | 57.86% | 3.07 | 2.4914 | 9.76% | 0.0233 | 0.0 |
+| -11.62 | 58.8% | 3.07 | 7.0238 | 9.62% | 0.0233 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $183.00 was 27% above ENTG's recorded price of $143.66 (15 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $183.00 was 29% above ENTG's recorded price of $141.54 (15 analysts)
+- **[medium] `volume_drop_anomaly`:** ENTG shows unusual volume drop: 1.38M vs 2.79M average (0.5x normal), indicating decreased interest or consolidation phase
 - **[medium] `price_sentiment_divergence`:** ENTG price down 2.6% with significantly lower volume (0 vs 2.88M average, 0.0x), weak move that may not be sustainable
-- **[medium] `sentiment_price_divergence`:** ENTG sentiment reads bearish (-0.50) while the share price rose 2.5% on Dec 28
 <!-- STAGE5_END -->

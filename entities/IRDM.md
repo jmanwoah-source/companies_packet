@@ -3,13 +3,13 @@ ticker: IRDM
 name: "Iridium Communications Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 40.36
-quant_composite_score: 70.18
+net_score: 51.63
+quant_composite_score: 75.81
 market_cap: 5135866010.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "DEBIT_SPREAD_45D"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
@@ -21,7 +21,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
-wiki_state_hash: 0aedf3e9cc0bf7c47863bd8abe178053c3948e35d9a655f86a04b81fb8ae2b8d
+wiki_state_hash: 23dabcf16b0ef39c173aedf41ae11c145babd2c01ce28672c2ee6285356d59ab
 ---
 
 # Iridium Communications Inc. (IRDM)
@@ -32,12 +32,12 @@ wiki_state_hash: 0aedf3e9cc0bf7c47863bd8abe178053c3948e35d9a655f86a04b81fb8ae2b8
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 40.36 / 70.18 |
+| Net Score / Quant Composite | 51.63 / 75.81 |
 | Market Cap | $5.14B (Sweet Spot $2B-$80B: Yes) |
 | Price | 48.46 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.652 / 0.289 |
+| Bull / Bear Edge | 0.738 / 0.252 |
 
 ## 45-DTE Options Surface
 
@@ -53,7 +53,7 @@ wiki_state_hash: 0aedf3e9cc0bf7c47863bd8abe178053c3948e35d9a655f86a04b81fb8ae2b8
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

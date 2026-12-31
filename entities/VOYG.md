@@ -3,8 +3,8 @@ ticker: VOYG
 name: "Voyager Technologies, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -77.2
-quant_composite_score: 11.4
+net_score: -77.1
+quant_composite_score: 11.45
 market_cap: 1298632828.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: f7861540c58df208f755b77964ff37d4c8207c558a7f754a3d8d7a09c890aaa6
+wiki_state_hash: 715d32d82c268c433b48cc60320fbc118d768e356c6346652eae22e55aa9f2a9
 ---
 
 # Voyager Technologies, Inc. (VOYG)
@@ -32,24 +32,24 @@ wiki_state_hash: f7861540c58df208f755b77964ff37d4c8207c558a7f754a3d8d7a09c890aaa
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -77.20 / 11.40 |
+| Net Score / Quant Composite | -77.10 / 11.45 |
 | Market Cap | $1.30B (Sweet Spot $2B-$80B: No) |
 | Price | 23.05 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.126 / 0.998 |
+| Bull / Bear Edge | 0.088 / 0.958 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.9970 / 0.8746 / 1.140 |
-| Primary 0.45d Spread / OI / DTE | 63.74% / 1 / 51 |
-| 25d Skew Norm / 5d Delta | -0.0823 / -0.1544 |
-| 25d Call Wing (Spread / OI) | 94.74% / 0.0 |
-| 25d Put Wing (Spread / OI) | 72.73% / 1.0 |
-| Risk Note |  | convexity_gate: spread 63.7%; OI 1 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.9696 / 0.8718 / 1.112 |
+| Primary 0.45d Spread / OI / DTE | 53.16% / 1 / 50 |
+| 25d Skew Norm / 5d Delta | 0.0177 / N/A |
+| 25d Call Wing (Spread / OI) | 108.57% / 12.0 |
+| 25d Put Wing (Spread / OI) | 56.60% / 1.0 |
+| Risk Note |  | convexity_gate: spread 53.2%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 

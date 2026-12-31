@@ -3,8 +3,8 @@ ticker: AIP
 name: "Arteris, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -43.9
-quant_composite_score: 28.05
+net_score: -44.46
+quant_composite_score: 27.77
 market_cap: 932035099.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -20,7 +20,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 2389de01b76b5cc9c64600c46c339df9e4e1a2f0c89c0faaf4b448933861af44
+wiki_state_hash: 8e63ba0014512550b8318ec79a0654a89776940e7c0d37548eb73bd7fb084e71
 ---
 
 # Arteris, Inc. (AIP)
@@ -31,28 +31,28 @@ wiki_state_hash: 2389de01b76b5cc9c64600c46c339df9e4e1a2f0c89c0faaf4b448933861af4
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -43.90 / 28.05 |
+| Net Score / Quant Composite | -44.46 / 27.77 |
 | Market Cap | $932.0M (Sweet Spot $2B-$80B: No) |
 | Price | 18.74 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.214 / 0.614 |
+| Bull / Bear Edge | 0.185 / 0.592 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.8318 / 0.7169 / 1.160 |
-| Primary 0.45d Spread / OI / DTE | 98.41% / 1 / 51 |
-| 25d Skew Norm / 5d Delta | -0.0504 / -0.0323 |
-| 25d Call Wing (Spread / OI) | 178.95% / 3.0 |
-| 25d Put Wing (Spread / OI) | 170.37% / 0.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8849 / 0.7166 / 1.235 |
+| Primary 0.45d Spread / OI / DTE | 98.41% / 1 / 50 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | N/A / N/A |
+| 25d Put Wing (Spread / OI) | 136.84% / 0.0 |
 | Risk Note |  | convexity_gate: spread 98.4%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-11 (days: 43, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-11 (days: 42, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->

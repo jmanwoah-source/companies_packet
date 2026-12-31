@@ -3,26 +3,26 @@ ticker: SYNA
 name: "Synaptics Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -80.53
-quant_composite_score: 9.73
+net_score: -75.36
+quant_composite_score: 12.32
 market_cap: 4659358480.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
 conv_flag: "NO_DATA"
-structure_hint: "DEBIT_SPREAD_45D"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
 short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: 0.0
-s5_sv_pct: 66.35
+s5_action: "VETO_SQUEEZE"
+s5_d30: 18.64
+s5_sv_pct: 88.79
 s5_dtc: 3.29
-s5_pc_vol: 1.75
-s5_em_5d_pct: 1.93
+s5_pc_vol: 0.333
+s5_em_5d_pct: 1.45
 s5_div: null
 s5_wc_mat: 0.814
-s5_updated: "2026-12-30"
+s5_updated: "2026-12-31"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -30,8 +30,10 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_convexity
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/filing_risk
-wiki_state_hash: a04054938053725f861f98480ca1d3539de0f766184edb26349b74082d38ae66
+wiki_state_hash: e1398da16bd77865de5b8d4bcca21dd0b8bfdc16b3991b6978a7e15fc8b85686
 ---
 
 # Synaptics Incorporated (SYNA)
@@ -42,12 +44,12 @@ wiki_state_hash: a04054938053725f861f98480ca1d3539de0f766184edb26349b74082d38ae6
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -80.53 / 9.73 |
+| Net Score / Quant Composite | -75.36 / 12.32 |
 | Market Cap | $4.66B (Sweet Spot $2B-$80B: Yes) |
 | Price | 117.28 |
-| Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_CONVEXITY / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / UNKNOWN |
-| Bull / Bear Edge | 0.071 / 1.018 |
+| Bull / Bear Edge | 0.146 / 0.980 |
 
 ## 45-DTE Options Surface
 
@@ -63,22 +65,22 @@ wiki_state_hash: a04054938053725f861f98480ca1d3539de0f766184edb26349b74082d38ae6
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 36, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 35, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: XSD (2.54%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-30)
-- **Action:** `MONITOR` | **Signal Hubs:** [[HUB_SIGNAL_FILING_RISK]]
+## Stage 5: Live Signal Telemetry (2026-12-31)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.0 | 66.35% | 3.29 | 1.75 | 1.93% | None | 0.814 |
+| 18.64 | 88.79% | 3.29 | 0.3333 | 1.45% | None | 0.814 |
 
 ### PRO Anomalies
+- **[medium] `short_volume_ratio_spike`:** Short selling pressure on SYNA surged to 40% of volume, well above its 20-day avg of 20%
 - **[medium] `volume_drop_anomaly`:** SYNA shows unusual volume drop: 455.14K vs 930.08K average (0.5x normal), indicating decreased interest or consolidation phase
 - **[medium] `volume_drop_anomaly`:** SYNA shows unusual volume drop: 344.93K vs 1.00M average (0.3x normal), indicating decreased interest or consolidation phase
-- **[medium] `options_pc_ratio_extreme`:** SYNA put/call volume ratio fell to the 4th percentile of its 1-year range (0.00): call activity is unusually dominant relative to this stock's own history.
 
 ### SEC Item 1A Risk Diff (10-Q 2026-11-05, mat=0.814)
 - [MODIFIED] We refer you to the Company’s risk factors set forth in Part I, Item 1A, “Risk Factors,” of our Annual Report on Form 10-K for the fiscal year ended June 27, 2026, for material risks that may affect o

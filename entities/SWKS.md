@@ -3,8 +3,8 @@ ticker: SWKS
 name: "Skyworks Solutions, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -22.42
-quant_composite_score: 38.79
+net_score: -18.8
+quant_composite_score: 40.6
 market_cap: 18421996393.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "VETO_SQUEEZE"
-s5_d30: 14.45
-s5_sv_pct: 71.32
+s5_d30: 21.25
+s5_sv_pct: 70.95
 s5_dtc: 7.95
-s5_pc_vol: 0.498
-s5_em_5d_pct: 5.98
+s5_pc_vol: 0.092
+s5_em_5d_pct: 6.94
 s5_div: null
 s5_wc_mat: 0.714
-s5_updated: "2026-12-30"
+s5_updated: "2026-12-31"
 tags:
 - pillar/semi_subsystems
 - etf/xsd
@@ -35,7 +35,7 @@ tags:
 - signal/squeeze_veto
 - signal/filing_risk
 - signal/skew_extreme
-wiki_state_hash: 08084e2b04025c3e4eb45a462a975700f1c7000e61d3a931b10eef43865f98fb
+wiki_state_hash: ace796d7a4b79e4e4f4d025159ea8bf91f38294088fa7fcd609b9fd21a488106
 ---
 
 # Skyworks Solutions, Inc. (SWKS)
@@ -46,37 +46,37 @@ wiki_state_hash: 08084e2b04025c3e4eb45a462a975700f1c7000e61d3a931b10eef43865f98f
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -22.42 / 38.79 |
+| Net Score / Quant Composite | -18.80 / 40.60 |
 | Market Cap | $18.42B (Sweet Spot $2B-$80B: Yes) |
 | Price | 78.44 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.449 / 0.643 |
+| Bull / Bear Edge | 0.457 / 0.619 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.5695 / 0.5144 / 1.107 |
-| Primary 0.45d Spread / OI / DTE | 14.93% / 106 / 51 |
-| 25d Skew Norm / 5d Delta | -0.0068 / -0.0441 |
-| 25d Call Wing (Spread / OI) | 16.00% / 146.0 |
-| 25d Put Wing (Spread / OI) | 34.48% / 86.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.5508 / 0.5150 / 1.070 |
+| Primary 0.45d Spread / OI / DTE | 15.38% / 106 / 50 |
+| 25d Skew Norm / 5d Delta | 0.0481 / N/A |
+| 25d Call Wing (Spread / OI) | 31.33% / 497.0 |
+| 25d Put Wing (Spread / OI) | 43.14% / 33.0 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-02 (days: 34, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-02-02 (days: 33, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: XSD (2.50%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-30)
+## Stage 5: Live Signal Telemetry (2026-12-31)
 - **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_FILING_RISK]]
 - **Sympathy Peers:** [[CRUS]], [[MTSI]], [[QCOM]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| 14.45 | 71.32% | 7.95 | 0.4984 | 5.98% | None | 0.714 |
+| 21.25 | 70.95% | 7.95 | 0.0923 | 6.94% | None | 0.714 |
 
 ### PRO Anomalies
 - **[medium] `short_interest_spike`:** Short interest in SWKS rose 35% to 28.63M shares (19.1% of float, ~8.0 days to cover)

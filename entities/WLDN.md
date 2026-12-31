@@ -3,8 +3,8 @@ ticker: WLDN
 name: "Willdan Group, Inc."
 pillar: ENERGY_MATERIALS
 tier: NEUTRAL
-net_score: 59.95
-quant_composite_score: 79.98
+net_score: 64.3
+quant_composite_score: 82.15
 market_cap: 1174439043.0
 execution_sweet_spot: false
 options_gate: "NOTE_LOW_LIQ"
@@ -21,7 +21,7 @@ tags:
 - mcap/small
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 066eeb8befec3f17c4f1887063c339049989a292c4bff734538e19512d3e1c24
+wiki_state_hash: 53e1b8a60fff4cf6b0f847081a2242c23b57499b58b0733df2d37ea061c3e6b5
 ---
 
 # Willdan Group, Inc. (WLDN)
@@ -32,28 +32,28 @@ wiki_state_hash: 066eeb8befec3f17c4f1887063c339049989a292c4bff734538e19512d3e1c2
 |---|---|
 | Pillar | [[HUB_ENERGY_MATERIALS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 59.95 / 79.98 |
+| Net Score / Quant Composite | 64.30 / 82.15 |
 | Market Cap | $1.17B (Sweet Spot $2B-$80B: No) |
 | Price | 76.63 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.606 / 0.018 |
+| Bull / Bear Edge | 0.666 / 0.017 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4794 / 0.2644 / 1.813 |
-| Primary 0.45d Spread / OI / DTE | 76.92% / 26 / 51 |
-| 25d Skew Norm / 5d Delta | 0.0448 / 0.0040 |
-| 25d Call Wing (Spread / OI) | 135.48% / 47.0 |
-| 25d Put Wing (Spread / OI) | 184.00% / 25.0 |
-| Risk Note |  | convexity_gate: spread 76.9%; OI 26 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.4994 / 0.2640 / 1.892 |
+| Primary 0.45d Spread / OI / DTE | 104.23% / 45 / 50 |
+| 25d Skew Norm / 5d Delta | -0.0202 / N/A |
+| 25d Call Wing (Spread / OI) | 195.51% / 4.0 |
+| 25d Put Wing (Spread / OI) | 172.82% / 25.0 |
+| Risk Note |  | convexity_gate: spread 104.2%; OI 45 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-25 (days: 57, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-25 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: GRID (0.15%)
 
 ## Adversarial Red Team

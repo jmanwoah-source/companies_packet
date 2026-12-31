@@ -3,26 +3,26 @@ ticker: SAIC
 name: "Science Applications International Corporation"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 83.35
-quant_composite_score: 91.68
+net_score: 89.45
+quant_composite_score: 94.73
 market_cap: 6205392177.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
+structure_hint: "SINGLE_LEG_45D"
 liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -4.01
-s5_sv_pct: 70.35
+s5_d30: 0.0
+s5_sv_pct: 48.89
 s5_dtc: 3.05
-s5_pc_vol: 0.667
-s5_em_5d_pct: 4.68
+s5_pc_vol: 0.286
+s5_em_5d_pct: 4.88
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-30"
+s5_updated: "2026-12-31"
 tags:
 - pillar/defense
 - etf/jedi
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 34b5798552b9aac673511119210e373fafc423105f6bf8ff47fe85d21f11298d
+wiki_state_hash: 4a03eb1d1658cec84d0424d0663f8c64e910aa93e80559bc885cb1ff8d4819b2
 ---
 
 # Science Applications International Corporation (SAIC)
@@ -41,24 +41,24 @@ wiki_state_hash: 34b5798552b9aac673511119210e373fafc423105f6bf8ff47fe85d21f11298
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 83.35 / 91.68 |
+| Net Score / Quant Composite | 89.45 / 94.73 |
 | Market Cap | $6.21B (Sweet Spot $2B-$80B: Yes) |
 | Price | 147.86 |
-| Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 1.080 / 0.060 |
+| Bull / Bear Edge | 1.227 / 0.000 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.3193 / 0.5441 / 0.587 |
-| Primary 0.45d Spread / OI / DTE | 65.62% / 4 / 51 |
-| 25d Skew Norm / 5d Delta | 0.0799 / 0.1076 |
-| 25d Call Wing (Spread / OI) | 78.26% / 11.0 |
-| 25d Put Wing (Spread / OI) | 124.75% / 7.0 |
-| Risk Note |  | convexity_gate: spread 65.6%; OI 4 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3142 / 0.5465 / 0.575 |
+| Primary 0.45d Spread / OI / DTE | 78.10% / 4 / 50 |
+| 25d Skew Norm / 5d Delta | -0.0153 / N/A |
+| 25d Call Wing (Spread / OI) | 146.15% / 11.0 |
+| 25d Put Wing (Spread / OI) | 156.36% / 7.0 |
+| Risk Note |  | convexity_gate: spread 78.1%; OI 4 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -76,13 +76,13 @@ wiki_state_hash: 34b5798552b9aac673511119210e373fafc423105f6bf8ff47fe85d21f11298
 | Tribunal Summary | SAIC is a pure-play Gov contractor (98% rev). Bull trap risk stems from binary budget/CR exposure and high customer concentration. CFO guidance admits margin step-down in Q4, contradicting CEO's 'strong margin performance' spin. No dilution, but execution risk is high. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-30)
+## Stage 5: Live Signal Telemetry (2026-12-31)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[CACI]], [[LDOS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -4.01 | 70.35% | 3.05 | 0.6667 | 4.68% | None | 0.0 |
+| 0.0 | 48.89% | 3.05 | 0.2857 | 4.88% | None | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `volume_drop_anomaly`:** SAIC shows unusual volume drop: 232.96K vs 517.13K average (0.5x normal), indicating decreased interest or consolidation phase

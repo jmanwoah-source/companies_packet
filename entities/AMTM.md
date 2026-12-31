@@ -3,15 +3,15 @@ ticker: AMTM
 name: "Amentum Holdings, Inc."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 57.48
-quant_composite_score: 78.74
+net_score: 61.81
+quant_composite_score: 80.91
 market_cap: 6096070051.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
 conv_flag: "RICH_VOL"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: null
-short_wing_warning: "THIN_SHORT_WING"
+short_wing_warning: "UNKNOWN"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "UNCOVERED"
@@ -22,7 +22,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: ad92be86c308228030173d05e5b9f051b74798e254f6e3d66522e4d76b236f66
+wiki_state_hash: b83e55e8ffce9fba70d6ab90e29b47d7264e610a580a3a8d977d243719bfb67d
 ---
 
 # Amentum Holdings, Inc. (AMTM)
@@ -33,28 +33,28 @@ wiki_state_hash: ad92be86c308228030173d05e5b9f051b74798e254f6e3d66522e4d76b236f6
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 57.48 / 78.74 |
+| Net Score / Quant Composite | 61.81 / 80.91 |
 | Market Cap | $6.10B (Sweet Spot $2B-$80B: Yes) |
 | Price | 24.93 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.599 / 0.042 |
+| Liquidity Tier / Short Wing | N/A / UNKNOWN |
+| Bull / Bear Edge | 0.654 / 0.040 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4837 / 0.3126 / 1.547 |
-| Primary 0.45d Spread / OI / DTE | 36.07% / 13 / 51 |
+| IV 45d / RV 20d / Vol Ratio | 0.4421 / 0.3129 / 1.413 |
+| Primary 0.45d Spread / OI / DTE | 38.30% / 13 / 50 |
 | 25d Skew Norm / 5d Delta | N/A / N/A |
 | 25d Call Wing (Spread / OI) | N/A / N/A |
-| 25d Put Wing (Spread / OI) | 18.18% / 38.0 |
-| Risk Note |  | convexity_gate: spread 36.1%; OI 13 < 100 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
+| Risk Note |  | convexity_gate: spread 38.3%; OI 13 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-08 (days: 40, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-08 (days: 39, tag: CLEAN_WINDOW)
 - Constituent ETFs: SHLD (0.80%)
 
 ## Adversarial Red Team

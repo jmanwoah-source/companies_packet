@@ -3,26 +3,26 @@ ticker: IONQ
 name: "IonQ, Inc."
 pillar: NEXTGEN_COMPUTE
 tier: NEUTRAL
-net_score: -80.94
-quant_composite_score: 9.53
+net_score: -82.48
+quant_composite_score: 8.76
 market_cap: 14358596414.0
 execution_sweet_spot: true
 options_gate: "APPROVED"
 conv_flag: "CHEAP_CONVEXITY"
 structure_hint: "DEBIT_SPREAD_45D"
 liquidity_tier: "TIGHT"
-short_wing_warning: "OK"
+short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_NEXTGEN_COMPUTE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -22.55
-s5_sv_pct: 55.95
+s5_d30: -24.08
+s5_sv_pct: 62.47
 s5_dtc: 1.47
-s5_pc_vol: 0.285
-s5_em_5d_pct: 12.03
-s5_div: -0.093
+s5_pc_vol: 0.363
+s5_em_5d_pct: 12.16
+s5_div: -0.057
 s5_wc_mat: 0.0
-s5_updated: "2026-12-30"
+s5_updated: "2026-12-31"
 tags:
 - pillar/nextgen_compute
 - etf/qtum
@@ -33,7 +33,7 @@ tags:
 - gate/approved
 - liquidity/tight
 - signal/skew_extreme
-wiki_state_hash: 5339762be220431a44ca2db1a5d2ec7150f553d5a9282c0d9c3578b9e01365d5
+wiki_state_hash: bab50e0f2a5ffd176cdf67165a726d35c80e8c2353f0d89846a27ba802b1fc73
 ---
 
 # IonQ, Inc. (IONQ)
@@ -44,27 +44,27 @@ wiki_state_hash: 5339762be220431a44ca2db1a5d2ec7150f553d5a9282c0d9c3578b9e01365d
 |---|---|
 | Pillar | [[HUB_NEXTGEN_COMPUTE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -80.94 / 9.53 |
+| Net Score / Quant Composite | -82.48 / 8.76 |
 | Market Cap | $14.36B (Sweet Spot $2B-$80B: Yes) |
 | Price | 31.02 |
 | Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | TIGHT / OK |
-| Bull / Bear Edge | 0.177 / 1.133 |
+| Liquidity Tier / Short Wing | TIGHT / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.093 / 1.089 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.8528 / 1.1608 / 0.735 |
-| Primary 0.45d Spread / OI / DTE | 1.27% / 947 / 51 |
-| 25d Skew Norm / 5d Delta | -0.0412 / -0.0774 |
-| 25d Call Wing (Spread / OI) | 16.33% / 978.0 |
-| 25d Put Wing (Spread / OI) | 9.48% / 1138.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.8912 / 1.1588 / 0.769 |
+| Primary 0.45d Spread / OI / DTE | 1.50% / 1132 / 50 |
+| 25d Skew Norm / 5d Delta | N/A / N/A |
+| 25d Call Wing (Spread / OI) | 26.09% / 1816.0 |
+| 25d Put Wing (Spread / OI) | N/A / N/A |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-24 (days: 56, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-24 (days: 55, tag: CLEAN_WINDOW)
 - Constituent ETFs: XSD (2.43%), QTUM (1.07%)
 
 ## Adversarial Red Team
@@ -78,18 +78,18 @@ wiki_state_hash: 5339762be220431a44ca2db1a5d2ec7150f553d5a9282c0d9c3578b9e01365d
 | Tribunal Summary | High AltmanZ (4.09) and recent $2B raise create a 'Fortress' scenario, reducing immediate downside risk. Weak PiotroskiF (2) and accumulated deficit ($1.19B) confirm fragility, but liquidity is strong. Bear trap risk is moderate due to cash runway. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-30)
+## Stage 5: Live Signal Telemetry (2026-12-31)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[INFQ]], [[QBTS]], [[QNT]], [[QUBT]], [[RGTI]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -22.55 | 55.95% | 1.47 | 0.2851 | 12.03% | -0.093 | 0.0 |
+| -24.08 | 62.47% | 1.47 | 0.3632 | 12.16% | -0.0573 | 0.0 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $53.46 was 66% above IONQ's recorded price of $32.05 (15 analysts)
-- **[high] `mentions_3std_deviation`:** IONQ Mentions is significantly above, 5.3 standard deviations above baseline (current: 134.00, baseline: 27.90)
-- **[medium] `mention_anomaly`:** IONQ experiencing significant mention volume spike: 134 mentions (3.7σ above its recent baseline)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $53.46 was 57% above IONQ's recorded price of $33.92 (15 analysts)
+- **[medium] `price_sentiment_divergence`:** IONQ price up 5.8% with significantly lower volume (0 vs 30.61M average, 0.0x), weak move that may not be sustainable
+- **[medium] `volume_spike_anomaly`:** IONQ shows unusual volume spike: 64.24M vs 30.57M average (2.1x normal), indicating increased interest or potential news catalyst
 
 ### Active Narratives
 - IonQ Reports 336% Revenue Growth and Raises Full-Year Guidance *(sent=0.2916666666666667)*

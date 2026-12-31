@@ -3,8 +3,8 @@ ticker: ESLT
 name: "Elbit Systems Ltd."
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: -5.06
-quant_composite_score: 47.47
+net_score: -2.55
+quant_composite_score: 48.72
 market_cap: 39105056160.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -11.18
-s5_sv_pct: 51.45
+s5_d30: -10.44
+s5_sv_pct: 58.5
 s5_dtc: 3.97
-s5_pc_vol: 5.923
-s5_em_5d_pct: 4.26
+s5_pc_vol: 0.043
+s5_em_5d_pct: 4.19
 s5_div: null
 s5_wc_mat: null
-s5_updated: "2026-12-30"
+s5_updated: "2026-12-31"
 tags:
 - pillar/defense
 - etf/jedi
@@ -30,7 +30,7 @@ tags:
 - mcap/sweet_spot_2b_80b
 - tier/neutral
 - gate/note_low_liq
-wiki_state_hash: 3f1bb773859692689373ff8adebbb2514d6a524b4ee053e8050ee90e8f47ab7b
+wiki_state_hash: 3f56f75e7b8db92fbcb4c9cf1b4be19aa72b29b65c8a22f3408d2c3facd92465
 ---
 
 # Elbit Systems Ltd. (ESLT)
@@ -41,24 +41,24 @@ wiki_state_hash: 3f1bb773859692689373ff8adebbb2514d6a524b4ee053e8050ee90e8f47ab7
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -5.06 / 47.47 |
+| Net Score / Quant Composite | -2.55 / 48.72 |
 | Market Cap | $39.11B (Sweet Spot $2B-$80B: Yes) |
 | Price | 833.98 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.356 / 0.399 |
+| Bull / Bear Edge | 0.361 / 0.383 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.3201 / 0.2291 / 1.397 |
-| Primary 0.45d Spread / OI / DTE | 30.34% / 0 / 51 |
-| 25d Skew Norm / 5d Delta | 0.0453 / 0.0142 |
-| 25d Call Wing (Spread / OI) | 55.07% / 0.0 |
-| 25d Put Wing (Spread / OI) | 47.95% / 1.0 |
-| Risk Note |  | convexity_gate: spread 30.3%; OI 0 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.3166 / 0.2283 / 1.387 |
+| Primary 0.45d Spread / OI / DTE | 22.85% / 1 / 50 |
+| 25d Skew Norm / 5d Delta | 0.0540 / N/A |
+| 25d Call Wing (Spread / OI) | 44.52% / 30.0 |
+| 25d Put Wing (Spread / OI) | 46.63% / 2.0 |
+| Risk Note |  | convexity_gate: spread 22.8%; OI 1 < 100 |
 
 ## Catalyst & Constituent ETFs
 
@@ -66,13 +66,13 @@ wiki_state_hash: 3f1bb773859692689373ff8adebbb2514d6a524b4ee053e8050ee90e8f47ab7
 - Constituent ETFs: JEDI (0.79%)
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-30)
+## Stage 5: Live Signal Telemetry (2026-12-31)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -11.18 | 51.45% | 3.97 | 5.9231 | 4.26% | None | None |
+| -10.44 | 58.5% | 3.97 | 0.0435 | 4.19% | None | None |
 
 ### PRO Anomalies
 - **[medium] `short_interest_spike`:** Short interest in ESLT rose 47% to 285.41K shares (1.0% of float, ~4.0 days to cover)

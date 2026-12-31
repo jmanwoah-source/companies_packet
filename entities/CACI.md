@@ -3,8 +3,8 @@ ticker: CACI
 name: "CACI International Inc"
 pillar: DEFENSE
 tier: NEUTRAL
-net_score: 8.87
-quant_composite_score: 54.44
+net_score: 16.95
+quant_composite_score: 58.48
 market_cap: 15671757608.0
 execution_sweet_spot: true
 options_gate: "NOTE_CONVEXITY"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_DEFENSE]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -24.74
-s5_sv_pct: 55.5
+s5_d30: -18.65
+s5_sv_pct: 54.09
 s5_dtc: 3.55
-s5_pc_vol: 6.923
-s5_em_5d_pct: 5.16
+s5_pc_vol: 0.914
+s5_em_5d_pct: 5.23
 s5_div: null
 s5_wc_mat: 0.0
-s5_updated: "2026-12-30"
+s5_updated: "2026-12-31"
 tags:
 - pillar/defense
 - etf/jedi
@@ -31,8 +31,7 @@ tags:
 - tier/neutral
 - gate/note_convexity
 - liquidity/thin_risk
-- signal/retail_crowded
-wiki_state_hash: 14bdd4e86a876e52140c7efb1ed72fa0f83cdaba5414b904c95dbcf10e085d4e
+wiki_state_hash: 7c4693b8f9f7382665118afa486042af258cbb3eb4bb1fcb5cc4332b1f161202
 ---
 
 # CACI International Inc (CACI)
@@ -43,28 +42,28 @@ wiki_state_hash: 14bdd4e86a876e52140c7efb1ed72fa0f83cdaba5414b904c95dbcf10e085d4
 |---|---|
 | Pillar | [[HUB_DEFENSE]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 8.87 / 54.44 |
+| Net Score / Quant Composite | 16.95 / 58.48 |
 | Market Cap | $15.67B (Sweet Spot $2B-$80B: Yes) |
 | Price | 705.56 |
 | Options Gate / Structure | NOTE_CONVEXITY / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.454 / 0.378 |
+| Bull / Bear Edge | 0.468 / 0.323 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_CONVEXITY / RICH_VOL |
-| IV 45d / RV 20d / Vol Ratio | 0.4388 / 0.3638 / 1.206 |
-| Primary 0.45d Spread / OI / DTE | 18.72% / 0 / 51 |
-| 25d Skew Norm / 5d Delta | 0.0105 / 0.0300 |
-| 25d Call Wing (Spread / OI) | 42.94% / 0.0 |
-| 25d Put Wing (Spread / OI) | 31.41% / 0.0 |
+| IV 45d / RV 20d / Vol Ratio | 0.4218 / 0.3653 / 1.155 |
+| Primary 0.45d Spread / OI / DTE | 16.84% / 0 / 50 |
+| 25d Skew Norm / 5d Delta | 0.0768 / N/A |
+| 25d Call Wing (Spread / OI) | 36.76% / 1.0 |
+| 25d Put Wing (Spread / OI) | 35.35% / 0.0 |
 | Risk Note |  | convexity_gate: OI 0 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-01-20 (days: 21, tag: PRE_EARNINGS_RUNUP)
+- Earnings: 2027-01-20 (days: 20, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: JEDI (1.33%)
 
 ## Adversarial Red Team
@@ -79,13 +78,13 @@ wiki_state_hash: 14bdd4e86a876e52140c7efb1ed72fa0f83cdaba5414b904c95dbcf10e085d4
 | Tribunal Summary | CACI is not a diversified tech firm but a leveraged bet on the U.S. federal defense budget, with 95.6% of revenue derived from the government and over half tied to the Department of War. The 10-K explicitly flags that changes in budgetary priorities, continuing resolutions, or debarment would materially and adversely affect the business, creating a single-point-of-failure risk that no amount of backlog can mitigate if the sovereign customer shifts spending. While the GFY27 PBR proposes increased defense spending, the reliance on annual appropriations and reconciliation bills introduces signifi |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-30)
+## Stage 5: Live Signal Telemetry (2026-12-31)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** [[LDOS]], [[SAIC]], [[TLS]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -24.74 | 55.5% | 3.55 | 6.9231 | 5.16% | None | 0.0 |
+| -18.65 | 54.09% | 3.55 | 0.9143 | 5.23% | None | 0.0 |
 
 ### PRO Anomalies
 - **[medium] `sentiment_price_divergence`:** CACI sentiment reads bullish (1.00) while the share price fell 0.4% on Dec 28

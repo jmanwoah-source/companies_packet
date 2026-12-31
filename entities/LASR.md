@@ -3,8 +3,8 @@ ticker: LASR
 name: "nLIGHT, Inc."
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: 51.62
-quant_composite_score: 75.81
+net_score: 64.65
+quant_composite_score: 82.33
 market_cap: 2459226043.0
 execution_sweet_spot: true
 options_gate: "NOTE_LOW_LIQ"
@@ -15,14 +15,14 @@ short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
 s5_action: "MONITOR"
-s5_d30: -18.54
-s5_sv_pct: 36.25
+s5_d30: 4.01
+s5_sv_pct: 47.34
 s5_dtc: 3.53
-s5_pc_vol: 0.427
-s5_em_5d_pct: 9.01
+s5_pc_vol: 0.162
+s5_em_5d_pct: 9.21
 s5_div: null
 s5_wc_mat: 0.056
-s5_updated: "2026-12-30"
+s5_updated: "2026-12-31"
 tags:
 - pillar/semi_subsystems
 - mcap/mid
@@ -30,7 +30,7 @@ tags:
 - tier/neutral
 - gate/note_low_liq
 - signal/skew_extreme
-wiki_state_hash: 526bc0b2bc75a5db67648d68cf67c1b7381bed7178c335fc9296f3b10dcbd663
+wiki_state_hash: 3ec6087bab5fc034d473e7e230d5e139872401e4becc43b0ae2043ce990e6c52
 ---
 
 # nLIGHT, Inc. (LASR)
@@ -41,41 +41,41 @@ wiki_state_hash: 526bc0b2bc75a5db67648d68cf67c1b7381bed7178c335fc9296f3b10dcbd66
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | 51.62 / 75.81 |
+| Net Score / Quant Composite | 64.65 / 82.33 |
 | Market Cap | $2.46B (Sweet Spot $2B-$80B: Yes) |
 | Price | 42.23 |
 | Options Gate / Structure | NOTE_LOW_LIQ / DEBIT_SPREAD_45D |
 | Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.667 / 0.181 |
+| Bull / Bear Edge | 0.774 / 0.120 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
 | Status / Conv Flag | NOTE_LOW_LIQ / NEUTRAL |
-| IV 45d / RV 20d / Vol Ratio | 0.6367 / 0.6935 / 0.918 |
-| Primary 0.45d Spread / OI / DTE | 59.34% / 11 / 51 |
-| 25d Skew Norm / 5d Delta | 0.0686 / 0.0332 |
-| 25d Call Wing (Spread / OI) | 97.67% / 50.0 |
-| 25d Put Wing (Spread / OI) | 68.85% / 22.0 |
-| Risk Note |  | convexity_gate: spread 59.3%; OI 11 < 100 |
+| IV 45d / RV 20d / Vol Ratio | 0.6757 / 0.6676 / 1.012 |
+| Primary 0.45d Spread / OI / DTE | 34.97% / 7 / 50 |
+| 25d Skew Norm / 5d Delta | -0.0013 / N/A |
+| 25d Call Wing (Spread / OI) | 85.71% / 50.0 |
+| 25d Put Wing (Spread / OI) | 55.56% / 22.0 |
+| Risk Note |  | convexity_gate: spread 35.0%; OI 7 < 100 |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-25 (days: 57, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-25 (days: 56, tag: CLEAN_WINDOW)
 - Constituent ETFs: None
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-30)
+## Stage 5: Live Signal Telemetry (2026-12-31)
 - **Action:** `MONITOR` | **Signal Hubs:** None
 - **Sympathy Peers:** None
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -18.54 | 36.25% | 3.53 | 0.4268 | 9.01% | None | 0.056 |
+| 4.01 | 47.34% | 3.53 | 0.1617 | 9.21% | None | 0.056 |
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $57.00 was 38% above LASR's recorded price of $41.21 (8 analysts)
+- **[medium] `analyst_target_divergence`:** Analyst mean target $57.00 was 40% above LASR's recorded price of $40.51 (8 analysts)
+- **[medium] `sentiment_price_divergence`:** LASR sentiment reads bullish (1.00) while the share price fell 1.7% on Dec 30
 - **[medium] `short_volume_ratio_spike`:** Short selling pressure on LASR surged to 27% of volume, well above its 20-day avg of 17%
-- **[medium] `options_pc_ratio_extreme`:** LASR put/call volume ratio reached the 98th percentile of its 1-year range (3.51): put activity is unusually heavy relative to this stock's own history.
 <!-- STAGE5_END -->

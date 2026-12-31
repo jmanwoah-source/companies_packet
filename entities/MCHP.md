@@ -3,26 +3,26 @@ ticker: MCHP
 name: "Microchip Technology Incorporated"
 pillar: SEMI_SUBSYSTEMS
 tier: NEUTRAL
-net_score: -79.0
-quant_composite_score: 10.5
+net_score: -72.12
+quant_composite_score: 13.94
 market_cap: 36626250097.0
 execution_sweet_spot: true
-options_gate: "APPROVED"
+options_gate: "NOTE_LOW_LIQ"
 conv_flag: "CHEAP_CONVEXITY"
-structure_hint: "DEBIT_SPREAD_45D"
-liquidity_tier: "THIN_RISK"
+structure_hint: "SINGLE_LEG_45D"
+liquidity_tier: null
 short_wing_warning: "THIN_SHORT_WING"
 pillar_hub: "[[HUB_SEMI_SUBSYSTEMS]]"
 related_links: []
-s5_action: "MONITOR"
-s5_d30: -8.49
-s5_sv_pct: 27.58
+s5_action: "VETO_SQUEEZE"
+s5_d30: 12.83
+s5_sv_pct: 34.3
 s5_dtc: 3.33
-s5_pc_vol: 1.702
-s5_em_5d_pct: 7.29
-s5_div: -0.242
+s5_pc_vol: 0.221
+s5_em_5d_pct: 6.67
+s5_div: -0.137
 s5_wc_mat: 0.284
-s5_updated: "2026-12-30"
+s5_updated: "2026-12-31"
 tags:
 - pillar/semi_subsystems
 - etf/dtcr
@@ -33,10 +33,12 @@ tags:
 - mcap/large
 - mcap/sweet_spot_2b_80b
 - tier/neutral
-- gate/approved
-- liquidity/thin_risk
+- gate/note_low_liq
+- action/veto_squeeze
+- signal/squeeze_veto
 - signal/skew_extreme
-wiki_state_hash: 0e4e2d59e9635ec618577711497ee9274281d4ba29b150f4e8c43e9fa504de12
+- signal/sympathy_lag
+wiki_state_hash: 70291e826d4f960837275954b2d79cb529382b44bc15f32d0f14011026ad2752
 ---
 
 # Microchip Technology Incorporated (MCHP)
@@ -47,27 +49,28 @@ wiki_state_hash: 0e4e2d59e9635ec618577711497ee9274281d4ba29b150f4e8c43e9fa504de1
 |---|---|
 | Pillar | [[HUB_SEMI_SUBSYSTEMS]] |
 | Tier | NEUTRAL |
-| Net Score / Quant Composite | -79.00 / 10.50 |
+| Net Score / Quant Composite | -72.12 / 13.94 |
 | Market Cap | $36.63B (Sweet Spot $2B-$80B: Yes) |
 | Price | 67.30 |
-| Options Gate / Structure | APPROVED / DEBIT_SPREAD_45D |
-| Liquidity Tier / Short Wing | THIN_RISK / THIN_SHORT_WING |
-| Bull / Bear Edge | 0.157 / 1.068 |
+| Options Gate / Structure | NOTE_LOW_LIQ / SINGLE_LEG_45D |
+| Liquidity Tier / Short Wing | N/A / THIN_SHORT_WING |
+| Bull / Bear Edge | 0.255 / 1.028 |
 
 ## 45-DTE Options Surface
 
 | Field | Value |
 |---|---|
-| Status / Conv Flag | APPROVED / CHEAP_CONVEXITY |
-| IV 45d / RV 20d / Vol Ratio | 0.5778 / 0.6583 / 0.878 |
-| Primary 0.45d Spread / OI / DTE | 12.35% / 1070 / 51 |
-| 25d Skew Norm / 5d Delta | 0.0786 / 0.0113 |
-| 25d Call Wing (Spread / OI) | 54.55% / 130.0 |
-| 25d Put Wing (Spread / OI) | 25.29% / 97.0 |
+| Status / Conv Flag | NOTE_LOW_LIQ / CHEAP_CONVEXITY |
+| IV 45d / RV 20d / Vol Ratio | 0.5658 / 0.6510 / 0.869 |
+| Primary 0.45d Spread / OI / DTE | 40.91% / 734 / 50 |
+| 25d Skew Norm / 5d Delta | 0.0958 / N/A |
+| 25d Call Wing (Spread / OI) | 78.48% / 103.0 |
+| 25d Put Wing (Spread / OI) | 61.05% / 123.0 |
+| Risk Note |  | convexity_gate: spread 40.9% |
 
 ## Catalyst & Constituent ETFs
 
-- Earnings: 2027-02-04 (days: 36, tag: CLEAN_WINDOW)
+- Earnings: 2027-02-04 (days: 35, tag: PRE_EARNINGS_RUNUP)
 - Constituent ETFs: XSD (2.75%), DTCR (1.75%), ROBO (1.41%), QTUM (1.23%), SMH (1.02%)
 
 ## Adversarial Red Team
@@ -81,16 +84,17 @@ wiki_state_hash: 0e4e2d59e9635ec618577711497ee9274281d4ba29b150f4e8c43e9fa504de1
 | Tribunal Summary | Fortress balance sheet (Z=3.79) and strong backlog growth contradict pure distress thesis. Management guides for sequential growth in Dec Q (ex-one-offs) and expects March Q to be stronger. High margin PCIe wins provide fundamental floor. |
 
 <!-- STAGE5_START -->
-## Stage 5: Live Signal Telemetry (2026-12-30)
-- **Action:** `MONITOR` | **Signal Hubs:** None
+## Stage 5: Live Signal Telemetry (2026-12-31)
+- **Action:** `VETO_SQUEEZE` | **Signal Hubs:** [[HUB_SIGNAL_SQUEEZE_VETO]] | [[HUB_SIGNAL_SYMPATHY_RADAR]]
 - **Sympathy Peers:** [[ADI]], [[NXPI]], [[ON]], [[SLAB]], [[TXN]]
 
 | d30 Sent | Short Vol% | DTC | P/C Vol | 5d 1σ Move | Retail-Analyst Div | SEC Mat |
 |---:|---:|---:|---:|---:|---:|---:|
-| -8.49 | 27.58% | 3.33 | 1.7019 | 7.29% | -0.2422 | 0.284 |
+| 12.83 | 34.3% | 3.33 | 0.2206 | 6.67% | -0.1374 | 0.284 |
+- **Sympathy Lag Alert:** Trailing surging peer(s): [[ADI]], [[SITM]]
 
 ### PRO Anomalies
-- **[medium] `analyst_target_divergence`:** Analyst mean target $84.48 was 25% above MCHP's recorded price of $67.37 (25 analysts)
-- **[medium] `volume_drop_anomaly`:** MCHP shows unusual volume drop: 6.63M vs 16.06M average (0.4x normal), indicating decreased interest or consolidation phase
-- **[medium] `options_pc_ratio_extreme`:** MCHP put/call volume ratio fell to the 3rd percentile of its 1-year range (0.03): call activity is unusually dominant relative to this stock's own history.
+- **[medium] `analyst_target_divergence`:** Analyst mean target $84.48 was 28% above MCHP's recorded price of $65.90 (25 analysts)
+- **[medium] `options_skew_extreme`:** MCHP 25-delta skew flattened to the 5th percentile of its 1-year range: downside protection is unusually cheap versus this stock's own history.
+- **[medium] `price_sentiment_divergence`:** MCHP price down 2.2% with significantly lower volume (6.03M vs 15.66M average, 0.4x), weak move that may not be sustainable
 <!-- STAGE5_END -->
